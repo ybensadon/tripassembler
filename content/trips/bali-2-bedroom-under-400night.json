@@ -43,7 +43,12 @@
       "why": "A small Seminyak villa hotel. The two-bedroom villa has a private pool and two king bedrooms. The hotel's own description lists tea and coffee, not a full kitchen, so do not book it as a cooking trip. The rate for this villa often sits under $400 outside August and the Christmas holidays.",
       "price_range": "$250-480",
       "url": "https://theelysian.com/",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://theelysian.com/wp-content/uploads/2023/01/unnamed-2023-01-24T111845.083.jpg",
+        "title": "The Elysian Boutique Villa Hotel"
+      },
+      "image_url": "https://theelysian.com/wp-content/uploads/2023/01/unnamed-2023-01-24T111845.083.jpg"
     },
     {
       "name": "Lv8 Resort Hotel",
@@ -68,7 +73,14 @@
         "Dinner within a 10-minute ride. If you are at Peppers, one night in is reasonable because the kitchen is real. The other two hotels are restaurant nights."
       ],
       "tips": "Canggu traffic at sunset is slow. Eat near the villa on night one.",
-      "wiki_title": "Seminyak"
+      "wiki_title": "Seminyak",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Seminyak%2C_Bali.jpg/960px-Seminyak%2C_Bali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Seminyak",
+        "title": "Seminyak"
+      }
     },
     {
       "day": 2,
@@ -83,7 +95,14 @@
         "Dinner out: seafood or a simple Indonesian grill. Sleep at the villa, not in a club."
       ],
       "tips": "Tanah Lot's stair and the wet rocks are slippery. It is a lookout as much as a visit.",
-      "wiki_title": "Tanah Lot"
+      "wiki_title": "Tanah Lot",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/TanahLot_2014.JPG/960px-TanahLot_2014.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Tanah_Lot",
+        "title": "Tanah Lot"
+      }
     },
     {
       "day": 3,
@@ -98,7 +117,14 @@
         "Cook at Peppers if you bought groceries in the morning, or eat near the villa. A second night in Ubud is a different trip."
       ],
       "tips": "Do not ride a scooter over the hills after a long lunch.",
-      "wiki_title": "Ubud"
+      "wiki_title": "Ubud",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ubud_%2849818456887%29.jpg/960px-Ubud_%2849818456887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Ubud",
+        "title": "Ubud"
+      }
     },
     {
       "day": 4,
@@ -113,7 +139,14 @@
         "Eat before you go. Airport food is the letdown after a villa kitchen or a Petitenget grill."
       ],
       "tips": "Photograph the villa on day one. Day four is bags and pool water.",
-      "wiki_title": "Kuta, Bali"
+      "wiki_title": "Kuta, Bali",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kuta_Beach_%286924448550%29.jpg/960px-Kuta_Beach_%286924448550%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Kuta,_Bali",
+        "title": "Kuta, Bali"
+      }
     }
   ],
   "attractions": [
@@ -121,7 +154,14 @@
       "name": "Seminyak Beach",
       "why": "The sunset beach closest to the Petitenget villas.",
       "tip": "Walk it in the late afternoon and leave the main club strip when you have seen it.",
-      "wiki_title": "Seminyak"
+      "wiki_title": "Seminyak",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Seminyak%2C_Bali.jpg/960px-Seminyak%2C_Bali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Seminyak",
+        "title": "Seminyak"
+      }
     },
     {
       "name": "Berawa and Batu Bolong",
@@ -133,13 +173,27 @@
       "name": "Tanah Lot",
       "why": "The sea temple worth the short morning drive from these villas.",
       "tip": "Go early. The sunset crowd is the postcard and the traffic.",
-      "wiki_title": "Tanah Lot"
+      "wiki_title": "Tanah Lot",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/TanahLot_2014.JPG/960px-TanahLot_2014.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Tanah_Lot",
+        "title": "Tanah Lot"
+      }
     },
     {
       "name": "Ubud",
       "why": "A day of town lanes and a forest temple, then back to a pool that is yours.",
       "tip": "Keep the luggage at the villa. Do not try to sleep in both places.",
-      "wiki_title": "Ubud"
+      "wiki_title": "Ubud",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ubud_%2849818456887%29.jpg/960px-Ubud_%2849818456887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Ubud",
+        "title": "Ubud"
+      }
     },
     {
       "name": "Sacred Monkey Forest Sanctuary",
@@ -235,20 +289,46 @@
       "name": "Tanah Lot",
       "city": "Tabanan",
       "country": "Indonesia",
-      "wiki_title": "Tanah Lot"
+      "wiki_title": "Tanah Lot",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/TanahLot_2014.JPG/960px-TanahLot_2014.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Tanah_Lot",
+        "title": "Tanah Lot"
+      }
     },
     {
       "name": "Ubud",
       "city": "Ubud",
       "country": "Indonesia",
-      "wiki_title": "Ubud"
+      "wiki_title": "Ubud",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ubud_%2849818456887%29.jpg/960px-Ubud_%2849818456887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Ubud",
+        "title": "Ubud"
+      }
     },
     {
       "name": "Seminyak Beach",
       "city": "Seminyak",
       "country": "Indonesia",
-      "wiki_title": "Seminyak"
+      "wiki_title": "Seminyak",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Seminyak%2C_Bali.jpg/960px-Seminyak%2C_Bali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Seminyak",
+        "title": "Seminyak"
+      }
     }
   ],
-  "budget_notes": "The two-bedroom pool villa is the whole budget: $220-400 in shoulder months, often more in August and late December. Food drops if you cook at Peppers and rises if you eat on the Seminyak beach. A driver for Ubud is a modest extra beside the room. Do not add a cliff-hotel night to 'balance' the trip; that single night can cost more than the four villa nights."
+  "budget_notes": "The two-bedroom pool villa is the whole budget: $220-400 in shoulder months, often more in August and late December. Food drops if you cook at Peppers and rises if you eat on the Seminyak beach. A driver for Ubud is a modest extra beside the room. Do not add a cliff-hotel night to 'balance' the trip; that single night can cost more than the four villa nights.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Seminyak%2C_Bali.jpg/960px-Seminyak%2C_Bali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Seminyak",
+    "page": "https://en.wikipedia.org/wiki/Seminyak"
+  }
 }

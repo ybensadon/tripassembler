@@ -50,7 +50,12 @@
       "why": "The Mayfair hotel. The windows look at the neighborhood, not at water of any kind. Afternoon tea is a separate reservation and it sells out. The evening dress code is real enough that you should not arrive in train clothes.",
       "price_range": "$900–1,800",
       "url": "https://www.claridges.co.uk/",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://library.maybourne.com/transform/445fa452-4fc4-4cf6-8fa5-fcd7dbca4914/CLA-EXTERIOR-01-jpeg",
+        "title": "Claridge's"
+      },
+      "image_url": "https://library.maybourne.com/transform/445fa452-4fc4-4cf6-8fa5-fcd7dbca4914/CLA-EXTERIOR-01-jpeg"
     }
   ],
   "itinerary": [
@@ -67,7 +72,14 @@
         "Dinner at Rules, on Maiden Lane, if you booked. It is older than these hotels and it is a short walk from the Savoy. Mayfair guests can eat nearer Brook Street and do the river tomorrow instead."
       ],
       "tips": "A Strand-facing Savoy room is a fine hotel and the wrong answer to this search.",
-      "wiki_title": "River Thames"
+      "wiki_title": "River Thames",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Thames_Sunset_panorama_-_Feb_2008.jpg/960px-London_Thames_Sunset_panorama_-_Feb_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 238,
+        "page": "https://en.wikipedia.org/wiki/River_Thames",
+        "title": "River Thames"
+      }
     },
     {
       "day": 2,
@@ -82,7 +94,14 @@
         "If you booked afternoon tea, it is today, and it was booked weeks ago. Claridge's is the room people mean. One sitting. Then a light dinner, because tea is dinner."
       ],
       "tips": "Tea without a reservation is a lobby and a refusal. Have a backup restaurant.",
-      "wiki_title": "National Gallery"
+      "wiki_title": "National Gallery",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG/960px-Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 339,
+        "page": "https://en.wikipedia.org/wiki/National_Gallery",
+        "title": "National Gallery"
+      }
     },
     {
       "day": 3,
@@ -97,7 +116,14 @@
         "Eat before the platform. The hotel breakfast is the one to pay for on the morning you are not rushing."
       ],
       "tips": "Brighton is an hour by train and it is not a morning add-on. The sea is a separate trip.",
-      "wiki_title": "Burlington Arcade"
+      "wiki_title": "Burlington Arcade",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Burlington_Arcade%2C_north_entrance.jpg/960px-Burlington_Arcade%2C_north_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 449,
+        "page": "https://en.wikipedia.org/wiki/Burlington_Arcade",
+        "title": "Burlington Arcade"
+      }
     }
   ],
   "attractions": [
@@ -105,37 +131,79 @@
       "name": "River Thames",
       "why": "The only water in this booking. Brown, tidal, and worth a dusk walk.",
       "tip": "A Savoy river room, or the Embankment on foot. Not the Atlantic.",
-      "wiki_title": "River Thames"
+      "wiki_title": "River Thames",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Thames_Sunset_panorama_-_Feb_2008.jpg/960px-London_Thames_Sunset_panorama_-_Feb_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 238,
+        "page": "https://en.wikipedia.org/wiki/River_Thames",
+        "title": "River Thames"
+      }
     },
     {
       "name": "Hyde Park, London",
       "why": "The view from Park Lane, and the walk for the other two hotels.",
       "tip": "Serpentine, then back. A festival weekend is not a quiet luxury morning.",
-      "wiki_title": "Hyde Park, London"
+      "wiki_title": "Hyde Park, London",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hyde_Park_London_from_the_air.jpg/960px-Hyde_Park_London_from_the_air.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Hyde_Park,_London",
+        "title": "Hyde Park, London"
+      }
     },
     {
       "name": "National Gallery",
       "why": "The one museum, because it is free and it is near the Savoy.",
       "tip": "Opening time. One wing.",
-      "wiki_title": "National Gallery"
+      "wiki_title": "National Gallery",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG/960px-Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 339,
+        "page": "https://en.wikipedia.org/wiki/National_Gallery",
+        "title": "National Gallery"
+      }
     },
     {
       "name": "St James's Park",
       "why": "The green piece between Mayfair and the river.",
       "tip": "A morning walk if Hyde Park was yesterday.",
-      "wiki_title": "St James's Park"
+      "wiki_title": "St James's Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/St_James%27s_Park_Lake_%E2%80%93_East_from_the_Blue_Bridge_-_2012-10-06.jpg/960px-St_James%27s_Park_Lake_%E2%80%93_East_from_the_Blue_Bridge_-_2012-10-06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 325,
+        "page": "https://en.wikipedia.org/wiki/St_James%27s_Park",
+        "title": "St James's Park"
+      }
     },
     {
       "name": "Waterloo Bridge",
       "why": "The best ordinary viewpoint, a few minutes from the Savoy.",
       "tip": "Stand in the middle. The City one way, Westminster the other.",
-      "wiki_title": "Waterloo Bridge"
+      "wiki_title": "Waterloo Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/River_Thames_and_Waterloo_Bridge%2C_London-17Aug2009.jpg/960px-River_Thames_and_Waterloo_Bridge%2C_London-17Aug2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 425,
+        "page": "https://en.wikipedia.org/wiki/Waterloo_Bridge",
+        "title": "Waterloo Bridge"
+      }
     },
     {
       "name": "Burlington Arcade",
       "why": "A short, covered Mayfair walk on the last morning.",
       "tip": "Look, then coffee. It is not a duty-free itinerary.",
-      "wiki_title": "Burlington Arcade"
+      "wiki_title": "Burlington Arcade",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Burlington_Arcade%2C_north_entrance.jpg/960px-Burlington_Arcade%2C_north_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 449,
+        "page": "https://en.wikipedia.org/wiki/Burlington_Arcade",
+        "title": "Burlington Arcade"
+      }
     }
   ],
   "scenic_routes": [
@@ -207,7 +275,14 @@
       "name": "River Thames",
       "city": "London",
       "country": "United Kingdom",
-      "wiki_title": "River Thames"
+      "wiki_title": "River Thames",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Thames_Sunset_panorama_-_Feb_2008.jpg/960px-London_Thames_Sunset_panorama_-_Feb_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 238,
+        "page": "https://en.wikipedia.org/wiki/River_Thames",
+        "title": "River Thames"
+      }
     },
     {
       "name": "The Savoy",
@@ -219,26 +294,59 @@
       "name": "Hyde Park",
       "city": "London",
       "country": "United Kingdom",
-      "wiki_title": "Hyde Park, London"
+      "wiki_title": "Hyde Park, London",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hyde_Park_London_from_the_air.jpg/960px-Hyde_Park_London_from_the_air.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Hyde_Park,_London",
+        "title": "Hyde Park, London"
+      }
     },
     {
       "name": "National Gallery",
       "city": "London",
       "country": "United Kingdom",
-      "wiki_title": "National Gallery"
+      "wiki_title": "National Gallery",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG/960px-Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 339,
+        "page": "https://en.wikipedia.org/wiki/National_Gallery",
+        "title": "National Gallery"
+      }
     },
     {
       "name": "Waterloo Bridge",
       "city": "London",
       "country": "United Kingdom",
-      "wiki_title": "Waterloo Bridge"
+      "wiki_title": "Waterloo Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/River_Thames_and_Waterloo_Bridge%2C_London-17Aug2009.jpg/960px-River_Thames_and_Waterloo_Bridge%2C_London-17Aug2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 425,
+        "page": "https://en.wikipedia.org/wiki/Waterloo_Bridge",
+        "title": "Waterloo Bridge"
+      }
     },
     {
       "name": "Burlington Arcade",
       "city": "London",
       "country": "United Kingdom",
-      "wiki_title": "Burlington Arcade"
+      "wiki_title": "Burlington Arcade",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Burlington_Arcade%2C_north_entrance.jpg/960px-Burlington_Arcade%2C_north_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 449,
+        "page": "https://en.wikipedia.org/wiki/Burlington_Arcade",
+        "title": "Burlington Arcade"
+      }
     }
   ],
-  "budget_notes": "A room at these three is often $800–1,600, and a confirmed river room or a park suite goes above that. Afternoon tea and a Rules dinner are the two meals to plan; the rest can be a Wolseley lunch and a bakery. The National Gallery is free. The ocean you searched for is a Brighton hotel, not a line item on this bill."
+  "budget_notes": "A room at these three is often $800–1,600, and a confirmed river room or a park suite goes above that. Afternoon tea and a Rules dinner are the two meals to plan; the rest can be a Wolseley lunch and a bakery. The National Gallery is free. The ocean you searched for is a Brighton hotel, not a line item on this bill.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Thames_Sunset_panorama_-_Feb_2008.jpg/960px-London_Thames_Sunset_panorama_-_Feb_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "River Thames",
+    "page": "https://en.wikipedia.org/wiki/River_Thames"
+  }
 }

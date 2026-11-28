@@ -50,7 +50,12 @@
       "why": "A reliable walkable base on the Herengracht with a lobby people actually use. Rooms are compact; the location is the point.",
       "price_range": "$180–340",
       "url": "https://thehoxton.com/amsterdam/",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://thehoxton.com/wp-content/uploads/sites/5/2023/02/THLLOYD_Hero_Image_Selects_08.jpg",
+        "title": "The Hoxton, Amsterdam"
+      },
+      "image_url": "https://thehoxton.com/wp-content/uploads/sites/5/2023/02/THLLOYD_Hero_Image_Selects_08.jpg"
     }
   ],
   "itinerary": [
@@ -67,7 +72,14 @@
         "Dinner in the Jordaan. Café de Reiger or Toscanini if you booked; a simpler stop is a broodje haring from a street stall and bitterballen afterward."
       ],
       "tips": "Trams are for rain. The hotel-to-dinner walk should be under 20 minutes.",
-      "wiki_title": "Jordaan"
+      "wiki_title": "Jordaan",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Eerste_Leliedwarsstraat.jpg/960px-Eerste_Leliedwarsstraat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Jordaan",
+        "title": "Jordaan"
+      }
     },
     {
       "day": 2,
@@ -82,7 +94,14 @@
         "Walk back via the Leidsegracht at dusk. Dinner around Utrechtsestraat, which has better restaurants than Leidseplein."
       ],
       "tips": "Book the Rijksmuseum for a 9:00 or 10:00 entry. Afternoon tickets are a shuffle.",
-      "wiki_title": "Rijksmuseum"
+      "wiki_title": "Rijksmuseum",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg/960px-South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 466,
+        "page": "https://en.wikipedia.org/wiki/Rijksmuseum",
+        "title": "Rijksmuseum"
+      }
     },
     {
       "day": 3,
@@ -97,7 +116,14 @@
         "Dinner in De Pijp if you want a neighborhood that is not performing for visitors. It is a 25-minute walk or one tram."
       ],
       "tips": "The Red Light District is on this route. Walk through; you do not need to linger.",
-      "wiki_title": "Begijnhof, Amsterdam"
+      "wiki_title": "Begijnhof, Amsterdam",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/BegijnhofAmsterdamPanorama.jpg/960px-BegijnhofAmsterdamPanorama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 349,
+        "page": "https://en.wikipedia.org/wiki/Begijnhof,_Amsterdam",
+        "title": "Begijnhof, Amsterdam"
+      }
     },
     {
       "day": 4,
@@ -112,7 +138,14 @@
         "Leave for Schiphol from Centraal. The train is about 15 minutes. Eat before you go; the station food is a compromise."
       ],
       "tips": "Anne Frank tickets go on sale about six weeks out and sell through. Have a plan that does not depend on them.",
-      "wiki_title": "Anne Frank House"
+      "wiki_title": "Anne Frank House",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg/960px-Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 499,
+        "page": "https://en.wikipedia.org/wiki/Anne_Frank_House",
+        "title": "Anne Frank House"
+      }
     }
   ],
   "attractions": [
@@ -120,43 +153,92 @@
       "name": "Rijksmuseum",
       "why": "The Dutch Golden Age, in the building that was designed to hold it.",
       "tip": "Enter through the bike-tunnel side and go straight to the Gallery of Honour.",
-      "wiki_title": "Rijksmuseum"
+      "wiki_title": "Rijksmuseum",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg/960px-South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 466,
+        "page": "https://en.wikipedia.org/wiki/Rijksmuseum",
+        "title": "Rijksmuseum"
+      }
     },
     {
       "name": "Anne Frank House",
       "why": "The actual annex. It is small, and that is the point.",
       "tip": "Tickets are timed and online. Without one, see the exterior and Westerkerk.",
-      "wiki_title": "Anne Frank House"
+      "wiki_title": "Anne Frank House",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg/960px-Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 499,
+        "page": "https://en.wikipedia.org/wiki/Anne_Frank_House",
+        "title": "Anne Frank House"
+      }
     },
     {
       "name": "Vondelpark",
       "why": "The city's front lawn, a 20-minute walk from the museums.",
       "tip": "The rose garden is at the far end, away from the Leidseplein entrance.",
-      "wiki_title": "Vondelpark"
+      "wiki_title": "Vondelpark",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg/960px-Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Vondelpark",
+        "title": "Vondelpark"
+      }
     },
     {
       "name": "Begijnhof",
       "why": "A 14th-century courtyard of almshouses one block from the noise of Spui.",
       "tip": "Keep your voice down. People live here.",
-      "wiki_title": "Begijnhof, Amsterdam"
+      "wiki_title": "Begijnhof, Amsterdam",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/BegijnhofAmsterdamPanorama.jpg/960px-BegijnhofAmsterdamPanorama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 349,
+        "page": "https://en.wikipedia.org/wiki/Begijnhof,_Amsterdam",
+        "title": "Begijnhof, Amsterdam"
+      }
     },
     {
       "name": "Jordaan",
       "why": "The walkable neighborhood: canals, shops, and cafés with no single sight.",
       "tip": "Monday and Saturday mornings are Noordermarkt.",
-      "wiki_title": "Jordaan"
+      "wiki_title": "Jordaan",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Eerste_Leliedwarsstraat.jpg/960px-Eerste_Leliedwarsstraat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Jordaan",
+        "title": "Jordaan"
+      }
     },
     {
       "name": "Royal Palace of Amsterdam",
       "why": "The city hall that became a palace, sitting on thousands of wooden piles on Dam Square.",
       "tip": "The Citizen's Hall is the room. The rest is context.",
-      "wiki_title": "Royal Palace of Amsterdam"
+      "wiki_title": "Royal Palace of Amsterdam",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Paleis_op_de_Dam_2026.jpg/960px-Paleis_op_de_Dam_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Royal_Palace_of_Amsterdam",
+        "title": "Royal Palace of Amsterdam"
+      }
     },
     {
       "name": "Ons' Lieve Heer op Solder",
       "why": "A complete secret church built into a canal-house attic.",
       "tip": "Combine it with a walk up the Zeedijk rather than a museum sprint.",
-      "wiki_title": "Ons' Lieve Heer op Solder"
+      "wiki_title": "Ons' Lieve Heer op Solder",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ons%27_Lieve_Heer_op_Solder_2396.jpg/960px-Ons%27_Lieve_Heer_op_Solder_2396.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 601,
+        "page": "https://en.wikipedia.org/wiki/Ons%27_Lieve_Heer_op_Solder",
+        "title": "Ons' Lieve Heer op Solder"
+      }
     }
   ],
   "scenic_routes": [
@@ -228,38 +310,85 @@
       "name": "Rijksmuseum",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "wiki_title": "Rijksmuseum"
+      "wiki_title": "Rijksmuseum",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg/960px-South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 466,
+        "page": "https://en.wikipedia.org/wiki/Rijksmuseum",
+        "title": "Rijksmuseum"
+      }
     },
     {
       "name": "Vondelpark",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "wiki_title": "Vondelpark"
+      "wiki_title": "Vondelpark",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg/960px-Amsterdam%2C_Vondelpark%2C_at_the_pond-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Vondelpark",
+        "title": "Vondelpark"
+      }
     },
     {
       "name": "Begijnhof",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "wiki_title": "Begijnhof, Amsterdam"
+      "wiki_title": "Begijnhof, Amsterdam",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/BegijnhofAmsterdamPanorama.jpg/960px-BegijnhofAmsterdamPanorama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 349,
+        "page": "https://en.wikipedia.org/wiki/Begijnhof,_Amsterdam",
+        "title": "Begijnhof, Amsterdam"
+      }
     },
     {
       "name": "Jordaan",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "wiki_title": "Jordaan"
+      "wiki_title": "Jordaan",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Eerste_Leliedwarsstraat.jpg/960px-Eerste_Leliedwarsstraat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Jordaan",
+        "title": "Jordaan"
+      }
     },
     {
       "name": "Anne Frank House",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "wiki_title": "Anne Frank House"
+      "wiki_title": "Anne Frank House",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg/960px-Amsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 499,
+        "page": "https://en.wikipedia.org/wiki/Anne_Frank_House",
+        "title": "Anne Frank House"
+      }
     },
     {
       "name": "Amsterdam Centraal station",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "wiki_title": "Amsterdam Centraal station"
+      "wiki_title": "Amsterdam Centraal station",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Amsterdam_Centraal_2016-09-13.jpg/960px-Amsterdam_Centraal_2016-09-13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 306,
+        "page": "https://en.wikipedia.org/wiki/Amsterdam_Centraal_station",
+        "title": "Amsterdam Centraal station"
+      }
     }
   ],
-  "budget_notes": "Lodging is the swing factor: $180–320 for a proper small hotel on the canals, more at Pulitzer on weekends. Food can stay at $60–90 a day if you mix stalls, cafés, and one sit-down dinner. Museums are about $25 each. The walk itself is free."
+  "budget_notes": "Lodging is the swing factor: $180–320 for a proper small hotel on the canals, more at Pulitzer on weekends. Food can stay at $60–90 a day if you mix stalls, cafés, and one sit-down dinner. Museums are about $25 each. The walk itself is free.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg/960px-South_facade_of_the_Rijksmuseum_Amsterdam_%28DSCF0528%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Rijksmuseum",
+    "page": "https://en.wikipedia.org/wiki/Rijksmuseum"
+  }
 }

@@ -67,7 +67,14 @@
         "Cook, swim if the pool is open, sleep. Santa Monica at night can wait."
       ],
       "tips": "If you are at Homewood, the first evening is not the moment to 'just pop' to the beach. That is a morning.",
-      "wiki_title": "Santa Monica State Beach"
+      "wiki_title": "Santa Monica State Beach",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Santa_Monica_State_Beach.jpg/960px-Santa_Monica_State_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Santa_Monica_State_Beach",
+        "title": "Santa Monica State Beach"
+      }
     },
     {
       "day": 2,
@@ -82,7 +89,14 @@
         "A simple dinner in the suite. Tacos only if cooking failed."
       ],
       "tips": "Parking at the beach is the enemy. Walking from Cal Mar is the luxury.",
-      "wiki_title": "Santa Monica Pier"
+      "wiki_title": "Santa Monica Pier",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Santa_monica_pier_entrance_evening.jpg/960px-Santa_monica_pier_entrance_evening.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 498,
+        "page": "https://en.wikipedia.org/wiki/Santa_Monica_Pier",
+        "title": "Santa Monica Pier"
+      }
     },
     {
       "day": 3,
@@ -97,7 +111,14 @@
         "Cook the bigger dinner. The children have had their two outings."
       ],
       "tips": "Do not add a studio tour. You will lose the afternoon the kitchen was meant to save.",
-      "wiki_title": "Griffith Observatory"
+      "wiki_title": "Griffith Observatory",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Griffith_observatory_2006.jpg/960px-Griffith_observatory_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 310,
+        "page": "https://en.wikipedia.org/wiki/Griffith_Observatory",
+        "title": "Griffith Observatory"
+      }
     },
     {
       "day": 4,
@@ -112,7 +133,14 @@
         "Eat the leftovers before you go."
       ],
       "tips": "Sunday traffic toward LAX is not a theory. Look at the clock.",
-      "wiki_title": "Griffith Park"
+      "wiki_title": "Griffith Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ferndell_griffith_park.jpg/960px-Ferndell_griffith_park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Griffith_Park",
+        "title": "Griffith Park"
+      }
     }
   ],
   "attractions": [
@@ -120,31 +148,66 @@
       "name": "Santa Monica State Beach",
       "why": "The family swim and sand, in the morning.",
       "tip": "Flags, cool water, and a plan to leave for lunch at the suite.",
-      "wiki_title": "Santa Monica State Beach"
+      "wiki_title": "Santa Monica State Beach",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Santa_Monica_State_Beach.jpg/960px-Santa_Monica_State_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Santa_Monica_State_Beach",
+        "title": "Santa Monica State Beach"
+      }
     },
     {
       "name": "Santa Monica Pier",
       "why": "The amusement edge of the same morning, if the children ask.",
       "tip": "It is optional. The beach does not require the rides.",
-      "wiki_title": "Santa Monica Pier"
+      "wiki_title": "Santa Monica Pier",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Santa_monica_pier_entrance_evening.jpg/960px-Santa_monica_pier_entrance_evening.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 498,
+        "page": "https://en.wikipedia.org/wiki/Santa_Monica_Pier",
+        "title": "Santa Monica Pier"
+      }
     },
     {
       "name": "Griffith Observatory",
       "why": "The one view that makes the driving feel worthwhile.",
       "tip": "Morning. Bring layers. It is cooler and windier than the beach.",
-      "wiki_title": "Griffith Observatory"
+      "wiki_title": "Griffith Observatory",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Griffith_observatory_2006.jpg/960px-Griffith_observatory_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 310,
+        "page": "https://en.wikipedia.org/wiki/Griffith_Observatory",
+        "title": "Griffith Observatory"
+      }
     },
     {
       "name": "Griffith Park",
       "why": "Open space around the observatory.",
       "tip": "A short walk, water, and no ambition to reach a summit with tired children.",
-      "wiki_title": "Griffith Park"
+      "wiki_title": "Griffith Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ferndell_griffith_park.jpg/960px-Ferndell_griffith_park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Griffith_Park",
+        "title": "Griffith Park"
+      }
     },
     {
       "name": "La Brea Tar Pits",
       "why": "The indoor-outdoor museum to add only if you are skipping something else. One extra, not a third day of attractions.",
       "tip": "It sits in Mid-Wilshire, a separate drive. Do not bolt it onto Griffith.",
-      "wiki_title": "La Brea Tar Pits"
+      "wiki_title": "La Brea Tar Pits",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/La_Brea_Tar_Pits_logo.svg/960px-La_Brea_Tar_Pits_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 640,
+        "page": "https://en.wikipedia.org/wiki/La_Brea_Tar_Pits",
+        "title": "La Brea Tar Pits"
+      }
     },
     {
       "name": "Venice Beach",
@@ -222,32 +285,72 @@
       "name": "Santa Monica State Beach",
       "city": "Los Angeles",
       "country": "United States",
-      "wiki_title": "Santa Monica State Beach"
+      "wiki_title": "Santa Monica State Beach",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Santa_Monica_State_Beach.jpg/960px-Santa_Monica_State_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Santa_Monica_State_Beach",
+        "title": "Santa Monica State Beach"
+      }
     },
     {
       "name": "Santa Monica Pier",
       "city": "Los Angeles",
       "country": "United States",
-      "wiki_title": "Santa Monica Pier"
+      "wiki_title": "Santa Monica Pier",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Santa_monica_pier_entrance_evening.jpg/960px-Santa_monica_pier_entrance_evening.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 498,
+        "page": "https://en.wikipedia.org/wiki/Santa_Monica_Pier",
+        "title": "Santa Monica Pier"
+      }
     },
     {
       "name": "Griffith Observatory",
       "city": "Los Angeles",
       "country": "United States",
-      "wiki_title": "Griffith Observatory"
+      "wiki_title": "Griffith Observatory",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Griffith_observatory_2006.jpg/960px-Griffith_observatory_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 310,
+        "page": "https://en.wikipedia.org/wiki/Griffith_Observatory",
+        "title": "Griffith Observatory"
+      }
     },
     {
       "name": "Griffith Park",
       "city": "Los Angeles",
       "country": "United States",
-      "wiki_title": "Griffith Park"
+      "wiki_title": "Griffith Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ferndell_griffith_park.jpg/960px-Ferndell_griffith_park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Griffith_Park",
+        "title": "Griffith Park"
+      }
     },
     {
       "name": "La Brea Tar Pits",
       "city": "Los Angeles",
       "country": "United States",
-      "wiki_title": "La Brea Tar Pits"
+      "wiki_title": "La Brea Tar Pits",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/La_Brea_Tar_Pits_logo.svg/960px-La_Brea_Tar_Pits_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 640,
+        "page": "https://en.wikipedia.org/wiki/La_Brea_Tar_Pits",
+        "title": "La Brea Tar Pits"
+      }
     }
   ],
-  "budget_notes": "These kitchens are often $170–350 a night, more on summer weekends in Santa Monica. Groceries for breakfast and two dinners are the savings. Rideshares to the beach and Griffith can run $30–70 a round trip each. A rental car changes the math if parking is free at the hotel and brutal at the beach. Theme-park tickets are not in this budget because they are not in this trip."
+  "budget_notes": "These kitchens are often $170–350 a night, more on summer weekends in Santa Monica. Groceries for breakfast and two dinners are the savings. Rideshares to the beach and Griffith can run $30–70 a round trip each. A rental car changes the math if parking is free at the hotel and brutal at the beach. Theme-park tickets are not in this budget because they are not in this trip.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Santa_Monica_State_Beach.jpg/960px-Santa_Monica_State_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Santa Monica State Beach",
+    "page": "https://en.wikipedia.org/wiki/Santa_Monica_State_Beach"
+  }
 }

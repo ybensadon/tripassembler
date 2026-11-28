@@ -34,7 +34,12 @@
       "why": "The calm beachfront hotel with the orchid pool. The pool is shared. The rooms do not have private pools. You are paying for the beach, the service, and a quieter lobby than the rest of the strip. Often $500-900.",
       "price_range": "$500-900",
       "url": "https://www.halekulani.com/",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://www.halekulani.com/wp-content/uploads/2022/07/HKU_Pool_Sunrise-web-1024x778.jpg",
+        "title": "Halekulani"
+      },
+      "image_url": "https://www.halekulani.com/wp-content/uploads/2022/07/HKU_Pool_Sunrise-web-1024x778.jpg"
     },
     {
       "name": "The Royal Hawaiian",
@@ -42,7 +47,12 @@
       "why": "The pink hotel, opened in 1927, with a courtyard pool and a beach. The pool is shared. A tower room with a lanai is still a tower room. Do not book it expecting a plunge pool. Often $350-700.",
       "price_range": "$350-700",
       "url": "https://www.royal-hawaiian.com/",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://www.royal-hawaiian.com/ogp.jpg",
+        "title": "The Royal Hawaiian"
+      },
+      "image_url": "https://www.royal-hawaiian.com/ogp.jpg"
     },
     {
       "name": "Moana Surfrider",
@@ -82,7 +92,14 @@
         "A proper dinner. Halekulani's restaurant is the expensive version. A simpler grill is a valid choice."
       ],
       "tips": "Start the crater walk with water. Turning around in the sun is common and fine.",
-      "wiki_title": "Diamond Head, Hawaii"
+      "wiki_title": "Diamond Head, Hawaii",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Diamond_Head_Hawaii_From_Round_Top_Rd.JPG/960px-Diamond_Head_Hawaii_From_Round_Top_Rd.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii",
+        "title": "Diamond Head, Hawaii"
+      }
     },
     {
       "day": 3,
@@ -112,7 +129,14 @@
         "Eat before you go. A malasada is not lunch."
       ],
       "tips": "If a Ko Olina suite was supposed to solve the private pool, that booking had to be confirmed before this morning. A Waikiki checkout is too late.",
-      "wiki_title": "Honolulu"
+      "wiki_title": "Honolulu",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2022_Views_from_Diamond_Head_02.jpg/960px-2022_Views_from_Diamond_Head_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Honolulu",
+        "title": "Honolulu"
+      }
     }
   ],
   "attractions": [
@@ -138,7 +162,14 @@
       "name": "Diamond Head",
       "why": "The crater walk above Waikiki. A reservation, a hot path, a view.",
       "tip": "Timed entry. Without it, do not drive up and hope.",
-      "wiki_title": "Diamond Head, Hawaii"
+      "wiki_title": "Diamond Head, Hawaii",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Diamond_Head_Hawaii_From_Round_Top_Rd.JPG/960px-Diamond_Head_Hawaii_From_Round_Top_Rd.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii",
+        "title": "Diamond Head, Hawaii"
+      }
     },
     {
       "name": "Kailua Beach",
@@ -150,7 +181,14 @@
       "name": "USS Arizona Memorial",
       "why": "The Pearl Harbor memorial. A separate morning, and a reservation.",
       "tip": "It does not combine with Diamond Head. Choose.",
-      "wiki_title": "USS Arizona Memorial"
+      "wiki_title": "USS Arizona Memorial",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/USS_Arizona_Memorial_%28aerial_view%29.jpg/960px-USS_Arizona_Memorial_%28aerial_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 417,
+        "page": "https://en.wikipedia.org/wiki/USS_Arizona_Memorial",
+        "title": "USS Arizona Memorial"
+      }
     }
   ],
   "scenic_routes": [
@@ -240,7 +278,14 @@
       "name": "Diamond Head",
       "city": "Honolulu",
       "country": "United States",
-      "wiki_title": "Diamond Head, Hawaii"
+      "wiki_title": "Diamond Head, Hawaii",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Diamond_Head_Hawaii_From_Round_Top_Rd.JPG/960px-Diamond_Head_Hawaii_From_Round_Top_Rd.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii",
+        "title": "Diamond Head, Hawaii"
+      }
     },
     {
       "name": "Kailua Beach",
@@ -249,5 +294,10 @@
       "wiki_title": ""
     }
   ],
-  "budget_notes": "These Waikiki hotels often run $300-900 a night for a beach room, and the pool in that rate is shared. A house with a private pool can cost the same or more and will not be on the sand in Waikiki. Food can stay moderate on poke and plate lunch, or jump with one hotel dinner. The car is only essential on the day you leave town. There is no honest $400 add-on that puts a private pool inside the Royal Hawaiian."
+  "budget_notes": "These Waikiki hotels often run $300-900 a night for a beach room, and the pool in that rate is shared. A house with a private pool can cost the same or more and will not be on the sand in Waikiki. Food can stay moderate on poke and plate lunch, or jump with one hotel dinner. The car is only essential on the day you leave town. There is no honest $400 add-on that puts a private pool inside the Royal Hawaiian.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Diamond_Head_Hawaii_From_Round_Top_Rd.JPG/960px-Diamond_Head_Hawaii_From_Round_Top_Rd.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Diamond Head, Hawaii",
+    "page": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii"
+  }
 }

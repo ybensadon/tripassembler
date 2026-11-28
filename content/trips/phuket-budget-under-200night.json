@@ -42,7 +42,12 @@
       "why": "A hillside resort between Kata and Kata Noi, on a site that has taken guests for decades. The beach is a short walk or the hotel shuttle, not a private sand strip. Rooms often sit well under $200, including a lot of the high season. There is a pool and a separate children's pool.",
       "price_range": "$70-160",
       "url": "https://www.orchidacearesort.com/",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://www.orchidacearesort.com/wp-content/uploads/2025/09/og-orchidacearesort.webp",
+        "title": "Orchidacea Resort"
+      },
+      "image_url": "https://www.orchidacearesort.com/wp-content/uploads/2025/09/og-orchidacearesort.webp"
     },
     {
       "name": "Katathani Phuket Beach Resort",
@@ -112,7 +117,14 @@
         "Eat the seafood lunch, not the airport pad thai, if you can help it."
       ],
       "tips": "A private car to the airport, booked by the hotel, beats a last-minute negotiation with wet hair.",
-      "wiki_title": "Wat Chalong"
+      "wiki_title": "Wat Chalong",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Wat_chalong_pagoda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 1200,
+        "page": "https://en.wikipedia.org/wiki/Wat_Chalong",
+        "title": "Wat Chalong"
+      }
     }
   ],
   "attractions": [
@@ -150,7 +162,14 @@
       "name": "Wat Chalong",
       "why": "The island's best-known temple, inland, with a tall chedi.",
       "tip": "Cover shoulders and knees. It is a working temple, not a set.",
-      "wiki_title": "Wat Chalong"
+      "wiki_title": "Wat Chalong",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Wat_chalong_pagoda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 1200,
+        "page": "https://en.wikipedia.org/wiki/Wat_Chalong",
+        "title": "Wat Chalong"
+      }
     }
   ],
   "scenic_routes": [
@@ -246,8 +265,20 @@
       "name": "Wat Chalong",
       "city": "Phuket",
       "country": "Thailand",
-      "wiki_title": "Wat Chalong"
+      "wiki_title": "Wat Chalong",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Wat_chalong_pagoda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 1200,
+        "page": "https://en.wikipedia.org/wiki/Wat_Chalong",
+        "title": "Wat Chalong"
+      }
     }
   ],
-  "budget_notes": "Rooms at $70-190 are realistic at The Kee and Orchidacea, and at Katathani outside high season. Food can stay near $20-35 a day on noodles and one seafood dinner, or twice that if every meal is a beach club. Taxis add up: budget $15-30 for a one-way coast hop. A Phi Phi boat is often $80-120 and is the optional splurge, not the daily plan. Christmas week is a different price list."
+  "budget_notes": "Rooms at $70-190 are realistic at The Kee and Orchidacea, and at Katathani outside high season. Food can stay near $20-35 a day on noodles and one seafood dinner, or twice that if every meal is a beach club. Taxis add up: budget $15-30 for a one-way coast hop. A Phi Phi boat is often $80-120 and is the optional splurge, not the daily plan. Christmas week is a different price list.",
+  "card_image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Wat_chalong_pagoda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "title": "Wat Chalong",
+    "page": "https://en.wikipedia.org/wiki/Wat_Chalong"
+  }
 }

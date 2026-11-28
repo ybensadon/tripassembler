@@ -67,7 +67,14 @@
         "Dinner in the hotel the first night. Faena and The Setai are built for that. Fontainebleau has many tables; reserve the one you actually want."
       ],
       "tips": "A luxury room that faces the wrong way is a completed mistake. Fix it on hour one.",
-      "wiki_title": "Miami Beach, Florida"
+      "wiki_title": "Miami Beach, Florida",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ocean_drive_day_2009j.JPG/960px-Ocean_drive_day_2009j.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 369,
+        "page": "https://en.wikipedia.org/wiki/Miami_Beach,_Florida",
+        "title": "Miami Beach, Florida"
+      }
     },
     {
       "day": 2,
@@ -82,7 +89,14 @@
         "A reserved dinner, not a walk-in on Collins. The Setai and Faena reward staying in. Fontainebleau guests can do the same or go south for the evening."
       ],
       "tips": "Chairs on the public beach are a few steps from a very expensive room. Use the hotel's setup.",
-      "wiki_title": "South Beach"
+      "wiki_title": "South Beach",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ocean_drive_day_2009j.JPG/960px-Ocean_drive_day_2009j.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 369,
+        "page": "https://en.wikipedia.org/wiki/South_Beach",
+        "title": "South Beach"
+      }
     },
     {
       "day": 3,
@@ -97,7 +111,14 @@
         "The expensive dinner. One of them. Stone crab at Joe's if it is October through May and you booked ahead. Out of season, do not invent a crab."
       ],
       "tips": "Joe's is a South Beach institution and a wait. It is not a secret.",
-      "wiki_title": "Bill Baggs Cape Florida State Park"
+      "wiki_title": "Bill Baggs Cape Florida State Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bill_Baggs_Cape_Florida_State_Park.jpg/960px-Bill_Baggs_Cape_Florida_State_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+        "title": "Bill Baggs Cape Florida State Park"
+      }
     },
     {
       "day": 4,
@@ -112,7 +133,14 @@
         "Eat at the hotel. You are past the point of optimizing."
       ],
       "tips": "Check the folio for a resort fee. It will be there.",
-      "wiki_title": "Miami"
+      "wiki_title": "Miami",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Miami%2C_Florida%2C_Skyline_4.jpg/960px-Miami%2C_Florida%2C_Skyline_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 321,
+        "page": "https://en.wikipedia.org/wiki/Miami",
+        "title": "Miami"
+      }
     }
   ],
   "attractions": [
@@ -144,7 +172,14 @@
       "name": "Bill Baggs and Cape Florida Light",
       "why": "A lighthouse and a public beach on Key Biscayne. The hour away from the cabana.",
       "tip": "Go in the morning and be back for the pool.",
-      "wiki_title": "Cape Florida Light"
+      "wiki_title": "Cape Florida Light",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/CapeFloridaLight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 1280,
+        "page": "https://en.wikipedia.org/wiki/Cape_Florida_Light",
+        "title": "Cape Florida Light"
+      }
     },
     {
       "name": "The Bass Museum",
@@ -240,7 +275,14 @@
       "name": "Bill Baggs Cape Florida State Park",
       "city": "Key Biscayne",
       "country": "United States",
-      "wiki_title": "Bill Baggs Cape Florida State Park"
+      "wiki_title": "Bill Baggs Cape Florida State Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bill_Baggs_Cape_Florida_State_Park.jpg/960px-Bill_Baggs_Cape_Florida_State_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+        "title": "Bill Baggs Cape Florida State Park"
+      }
     },
     {
       "name": "Joe's Stone Crab",
@@ -249,5 +291,10 @@
       "wiki_title": ""
     }
   ],
-  "budget_notes": "Budget $500-1,500 a night and then look again at the oceanfront column, which is the top of the range. Food and drinks at this tier are a daily $100-200 a person if you stay on property. A resort fee will appear. Key Biscayne is the cheap day. The expensive mistake is a non-ocean room at an ocean price because the photo was cropped."
+  "budget_notes": "Budget $500-1,500 a night and then look again at the oceanfront column, which is the top of the range. Food and drinks at this tier are a daily $100-200 a person if you stay on property. A resort fee will appear. Key Biscayne is the cheap day. The expensive mistake is a non-ocean room at an ocean price because the photo was cropped.",
+  "card_image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/CapeFloridaLight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "title": "Cape Florida Light",
+    "page": "https://en.wikipedia.org/wiki/Cape_Florida_Light"
+  }
 }

@@ -34,7 +34,12 @@
       "why": "Book an apartment suite, not a standard room. Accor equips the apartment suites with a kitchenette plus a living and dining area, including two-bedroom layouts. There is a kids' club, a lagoon pool, and a shuttle to the beach club about two minutes away. A kitchenette means a small stove and a fridge, not a chef's kitchen.",
       "price_range": "$160-320",
       "url": "https://all.accor.com/hotel/6328/index.en.shtml",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://www.ahstatic.com/photos/6328_ho_00_p_1024x768.jpg",
+        "title": "Novotel Bali Nusa Dua Hotel & Residences"
+      },
+      "image_url": "https://www.ahstatic.com/photos/6328_ho_00_p_1024x768.jpg"
     },
     {
       "name": "Marriott's Bali Nusa Dua Gardens",
@@ -67,7 +72,14 @@
         "Dinner in the apartment or a simple hotel meal before 7:30. The first night is not Jimbaran."
       ],
       "tips": "Ask for a crib, a high chair, and where breakfast ingredients actually are. A 'kitchenette' without pans is a fridge.",
-      "wiki_title": "Sanur, Bali"
+      "wiki_title": "Sanur, Bali",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sanur_Beach.JPG/960px-Sanur_Beach.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 426,
+        "page": "https://en.wikipedia.org/wiki/Sanur,_Bali",
+        "title": "Sanur, Bali"
+      }
     },
     {
       "day": 2,
@@ -82,7 +94,14 @@
         "A short dinner out if energy remains: Nusa Dua's Bali Collection for something easy, or a Canggu warung a few minutes away. Otherwise cook again."
       ],
       "tips": "Reef shoes help on the rocky bits of sand. The midday sun is the real hazard; swim before 10:30 and after 3:30.",
-      "wiki_title": "Kuta, Bali"
+      "wiki_title": "Kuta, Bali",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kuta_Beach_%286924448550%29.jpg/960px-Kuta_Beach_%286924448550%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Kuta,_Bali",
+        "title": "Kuta, Bali"
+      }
     },
     {
       "day": 3,
@@ -150,7 +169,14 @@
       "name": "Ubud, another trip",
       "why": "Rice fields and the monkey forest are wonderful and a long day from Nusa Dua with kids.",
       "tip": "Save Ubud for a visit when the drive is the plan, not an add-on.",
-      "wiki_title": "Ubud"
+      "wiki_title": "Ubud",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ubud_%2849818456887%29.jpg/960px-Ubud_%2849818456887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Ubud",
+        "title": "Ubud"
+      }
     }
   ],
   "scenic_routes": [
@@ -249,5 +275,10 @@
       "wiki_title": ""
     }
   ],
-  "budget_notes": "Lodging at $160-420 covers a kitchenette apartment in Nusa Dua or a two-bedroom pool villa at The Wina in ordinary months. Cooking breakfast and one dinner pulls food down toward $40-70 for a family, against $100-plus if every meal is a restaurant. The kids' club at the Novotel is included for guests; surf lessons and taxis are not. Peak school-holiday weeks can wipe out the two-bedroom inventory."
+  "budget_notes": "Lodging at $160-420 covers a kitchenette apartment in Nusa Dua or a two-bedroom pool villa at The Wina in ordinary months. Cooking breakfast and one dinner pulls food down toward $40-70 for a family, against $100-plus if every meal is a restaurant. The kids' club at the Novotel is included for guests; surf lessons and taxis are not. Peak school-holiday weeks can wipe out the two-bedroom inventory.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ubud_%2849818456887%29.jpg/960px-Ubud_%2849818456887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Ubud",
+    "page": "https://en.wikipedia.org/wiki/Ubud"
+  }
 }

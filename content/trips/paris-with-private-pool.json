@@ -67,7 +67,14 @@
         "Dinner outside the hotel. One palace meal in three nights is a choice; three of them will double the trip. A bistro near Madeleine, in the 16th, or off Parc Monceau."
       ],
       "tips": "Ask at booking whether the pool is included, billed as spa entry, or reserved by the hour. A photo of water is not an access policy.",
-      "wiki_title": "Place de la Concorde"
+      "wiki_title": "Place de la Concorde",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Place_de_la_Concorde_from_the_Eiffel_Tower%2C_Paris_April_2011.jpg/960px-Place_de_la_Concorde_from_the_Eiffel_Tower%2C_Paris_April_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Place_de_la_Concorde",
+        "title": "Place de la Concorde"
+      }
     },
     {
       "day": 2,
@@ -82,7 +89,14 @@
         "A simple dinner. Angelina on rue de Rivoli is the hot chocolate if you are near Concorde and you go at opening or late, not at 3 p.m. It is not dinner."
       ],
       "tips": "Orsay is closed Monday. The Louvre is closed Tuesday. Pick the morning that is actually open.",
-      "wiki_title": "Musée d'Orsay"
+      "wiki_title": "Musée d'Orsay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg/960px-Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 293,
+        "page": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay",
+        "title": "Musée d'Orsay"
+      }
     },
     {
       "day": 3,
@@ -97,7 +111,14 @@
         "CDG and Orly from these hotels are a taxi or the RER from a nearby station. Eat a jambon-beurre from a bakery so the last meal is not a $90 club sandwich."
       ],
       "tips": "A buyout of the pool, if you inquire, is an event contract. It is not included in the room.",
-      "wiki_title": "Tuileries Garden"
+      "wiki_title": "Tuileries Garden",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Crowd_in_the_Jardin_des_Tuileries%2C_Paris_July_2014.jpg/960px-Crowd_in_the_Jardin_des_Tuileries%2C_Paris_July_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Tuileries_Garden",
+        "title": "Tuileries Garden"
+      }
     }
   ],
   "attractions": [
@@ -105,37 +126,79 @@
       "name": "Place de la Concorde",
       "why": "The square outside Crillon, which is the view the address is selling.",
       "tip": "Cross it carefully. The Tuileries gate is the walk.",
-      "wiki_title": "Place de la Concorde"
+      "wiki_title": "Place de la Concorde",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Place_de_la_Concorde_from_the_Eiffel_Tower%2C_Paris_April_2011.jpg/960px-Place_de_la_Concorde_from_the_Eiffel_Tower%2C_Paris_April_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Place_de_la_Concorde",
+        "title": "Place de la Concorde"
+      }
     },
     {
       "name": "Tuileries Garden",
       "why": "The park between Concorde and the Louvre.",
       "tip": "Chairs by the fountains, not a march to the pyramid unless you are going in.",
-      "wiki_title": "Tuileries Garden"
+      "wiki_title": "Tuileries Garden",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Crowd_in_the_Jardin_des_Tuileries%2C_Paris_July_2014.jpg/960px-Crowd_in_the_Jardin_des_Tuileries%2C_Paris_July_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Tuileries_Garden",
+        "title": "Tuileries Garden"
+      }
     },
     {
       "name": "Palais de Chaillot",
       "why": "The terrace across the river from the Eiffel Tower.",
       "tip": "The view is the visit. The tower ticket is a different trip.",
-      "wiki_title": "Palais de Chaillot"
+      "wiki_title": "Palais de Chaillot",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Palais_de_Chaillot_-_20150801_16h02_%2810625%29.jpg/960px-Palais_de_Chaillot_-_20150801_16h02_%2810625%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Palais_de_Chaillot",
+        "title": "Palais de Chaillot"
+      }
     },
     {
       "name": "Parc Monceau",
       "why": "The 8th-arrondissement park next to Royal Monceau.",
       "tip": "A morning loop. The gates close in the evening.",
-      "wiki_title": "Parc Monceau"
+      "wiki_title": "Parc Monceau",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Rotonde_Chartres_Paris_3.jpg/960px-Rotonde_Chartres_Paris_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Parc_Monceau",
+        "title": "Parc Monceau"
+      }
     },
     {
       "name": "Musée d'Orsay",
       "why": "The one museum that fits a three-night pool stay.",
       "tip": "Morning, timed, then back to the hotel. Closed Mondays.",
-      "wiki_title": "Musée d'Orsay"
+      "wiki_title": "Musée d'Orsay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg/960px-Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 293,
+        "page": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay",
+        "title": "Musée d'Orsay"
+      }
     },
     {
       "name": "Arc de Triomphe",
       "why": "A short walk from the Peninsula if you want one monument.",
       "tip": "The roof is optional and it is a queue. The avenue itself is the evening walk.",
-      "wiki_title": "Arc de Triomphe"
+      "wiki_title": "Arc de Triomphe",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/960px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+        "title": "Arc de Triomphe"
+      }
     }
   ],
   "scenic_routes": [
@@ -207,38 +270,85 @@
       "name": "Place de la Concorde",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Place de la Concorde"
+      "wiki_title": "Place de la Concorde",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Place_de_la_Concorde_from_the_Eiffel_Tower%2C_Paris_April_2011.jpg/960px-Place_de_la_Concorde_from_the_Eiffel_Tower%2C_Paris_April_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Place_de_la_Concorde",
+        "title": "Place de la Concorde"
+      }
     },
     {
       "name": "Tuileries Garden",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Tuileries Garden"
+      "wiki_title": "Tuileries Garden",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Crowd_in_the_Jardin_des_Tuileries%2C_Paris_July_2014.jpg/960px-Crowd_in_the_Jardin_des_Tuileries%2C_Paris_July_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Tuileries_Garden",
+        "title": "Tuileries Garden"
+      }
     },
     {
       "name": "Palais de Chaillot",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Palais de Chaillot"
+      "wiki_title": "Palais de Chaillot",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Palais_de_Chaillot_-_20150801_16h02_%2810625%29.jpg/960px-Palais_de_Chaillot_-_20150801_16h02_%2810625%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Palais_de_Chaillot",
+        "title": "Palais de Chaillot"
+      }
     },
     {
       "name": "Parc Monceau",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Parc Monceau"
+      "wiki_title": "Parc Monceau",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Rotonde_Chartres_Paris_3.jpg/960px-Rotonde_Chartres_Paris_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Parc_Monceau",
+        "title": "Parc Monceau"
+      }
     },
     {
       "name": "Musée d'Orsay",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Musée d'Orsay"
+      "wiki_title": "Musée d'Orsay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg/960px-Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 293,
+        "page": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay",
+        "title": "Musée d'Orsay"
+      }
     },
     {
       "name": "Arc de Triomphe",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Arc de Triomphe"
+      "wiki_title": "Arc de Triomphe",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/960px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+        "title": "Arc de Triomphe"
+      }
     }
   ],
-  "budget_notes": "These are palace rates: $800–1,600 a night is the band, and a park-facing or square-facing suite goes higher. A hotel dinner is $150-plus a person, which is why two of the three dinners should be a bistro or a bakery. The pool may be included or it may be a spa charge. Ask. The museum is about $25. The privacy you originally wanted is not for sale in these buildings."
+  "budget_notes": "These are palace rates: $800–1,600 a night is the band, and a park-facing or square-facing suite goes higher. A hotel dinner is $150-plus a person, which is why two of the three dinners should be a bistro or a bakery. The pool may be included or it may be a spa charge. Ask. The museum is about $25. The privacy you originally wanted is not for sale in these buildings.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Place_de_la_Concorde_from_the_Eiffel_Tower%2C_Paris_April_2011.jpg/960px-Place_de_la_Concorde_from_the_Eiffel_Tower%2C_Paris_April_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Place de la Concorde",
+    "page": "https://en.wikipedia.org/wiki/Place_de_la_Concorde"
+  }
 }

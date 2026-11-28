@@ -67,7 +67,14 @@
         "Dinner in the apartment. The first night is not the night to queue for a restaurant with tired children."
       ],
       "tips": "Ask which bedroom has the door that closes. Open-plan sleeping is not two bedrooms.",
-      "wiki_title": "Dubai Marina"
+      "wiki_title": "Dubai Marina",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dubai_Marina_Skyline.jpg/960px-Dubai_Marina_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Marina",
+        "title": "Dubai Marina"
+      }
     },
     {
       "day": 2,
@@ -82,7 +89,14 @@
         "A short Dubai Mall trip after 4 p.m. Choose the aquarium or a simple wander, then leave."
       ],
       "tips": "The mall is 20 to 30 minutes by taxi. Do not start the visit at lunchtime in August.",
-      "wiki_title": "Dubai Mall"
+      "wiki_title": "Dubai Mall",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dubai_Mall_10.jpg/960px-Dubai_Mall_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Mall",
+        "title": "Dubai Mall"
+      }
     },
     {
       "day": 3,
@@ -97,7 +111,14 @@
         "If you want one outing, take a taxi to Al Bastakiya and the creek for an hour, then come home to cook."
       ],
       "tips": "Do not add a water park onto this day. Aquaventure is its own full day and its own ticket.",
-      "wiki_title": "Al Bastakiya"
+      "wiki_title": "Al Bastakiya",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Al_Bastakiya_of_Dubai.jpg/960px-Al_Bastakiya_of_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 959,
+        "page": "https://en.wikipedia.org/wiki/Al_Bastakiya",
+        "title": "Al Bastakiya"
+      }
     },
     {
       "day": 4,
@@ -112,7 +133,14 @@
         "Taxi to DXB. From the Marina it is a long cross-town ride; leave a full hour and a half before you think you should."
       ],
       "tips": "Friday departures meet weekend traffic. Add time.",
-      "wiki_title": "Palm Jumeirah"
+      "wiki_title": "Palm Jumeirah",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg/960px-Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 624,
+        "page": "https://en.wikipedia.org/wiki/Palm_Jumeirah",
+        "title": "Palm Jumeirah"
+      }
     }
   ],
   "attractions": [
@@ -120,7 +148,14 @@
       "name": "Dubai Marina",
       "why": "The neighborhood you are staying in: promenade, boats, and a beach nearby.",
       "tip": "Walk it in the morning or after 4 p.m.",
-      "wiki_title": "Dubai Marina"
+      "wiki_title": "Dubai Marina",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dubai_Marina_Skyline.jpg/960px-Dubai_Marina_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Marina",
+        "title": "Dubai Marina"
+      }
     },
     {
       "name": "Jumeirah Beach",
@@ -132,7 +167,14 @@
       "name": "Dubai Mall",
       "why": "One indoor visit, not the whole trip.",
       "tip": "Pick the aquarium or the fountain. Skip the third mall activity.",
-      "wiki_title": "Dubai Mall"
+      "wiki_title": "Dubai Mall",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dubai_Mall_10.jpg/960px-Dubai_Mall_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Mall",
+        "title": "Dubai Mall"
+      }
     },
     {
       "name": "Dubai Aquarium and Underwater Zoo",
@@ -144,13 +186,27 @@
       "name": "Palm Jumeirah",
       "why": "A look from the Marina side, or a short taxi onto the Palm.",
       "tip": "Seeing the Palm is not the same as spending the day at Atlantis.",
-      "wiki_title": "Palm Jumeirah"
+      "wiki_title": "Palm Jumeirah",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg/960px-Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 624,
+        "page": "https://en.wikipedia.org/wiki/Palm_Jumeirah",
+        "title": "Palm Jumeirah"
+      }
     },
     {
       "name": "Al Bastakiya",
       "why": "A quiet old-Dubai hour when the Marina starts to feel like one long balcony.",
       "tip": "Go early. Strollers and summer noon do not mix in these lanes.",
-      "wiki_title": "Al Bastakiya"
+      "wiki_title": "Al Bastakiya",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Al_Bastakiya_of_Dubai.jpg/960px-Al_Bastakiya_of_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 959,
+        "page": "https://en.wikipedia.org/wiki/Al_Bastakiya",
+        "title": "Al Bastakiya"
+      }
     }
   ],
   "scenic_routes": [
@@ -222,32 +278,72 @@
       "name": "Dubai Marina",
       "city": "Dubai",
       "country": "United Arab Emirates",
-      "wiki_title": "Dubai Marina"
+      "wiki_title": "Dubai Marina",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dubai_Marina_Skyline.jpg/960px-Dubai_Marina_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Marina",
+        "title": "Dubai Marina"
+      }
     },
     {
       "name": "Palm Jumeirah",
       "city": "Dubai",
       "country": "United Arab Emirates",
-      "wiki_title": "Palm Jumeirah"
+      "wiki_title": "Palm Jumeirah",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg/960px-Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 624,
+        "page": "https://en.wikipedia.org/wiki/Palm_Jumeirah",
+        "title": "Palm Jumeirah"
+      }
     },
     {
       "name": "Dubai Mall",
       "city": "Dubai",
       "country": "United Arab Emirates",
-      "wiki_title": "Dubai Mall"
+      "wiki_title": "Dubai Mall",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dubai_Mall_10.jpg/960px-Dubai_Mall_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Mall",
+        "title": "Dubai Mall"
+      }
     },
     {
       "name": "Al Bastakiya",
       "city": "Dubai",
       "country": "United Arab Emirates",
-      "wiki_title": "Al Bastakiya"
+      "wiki_title": "Al Bastakiya",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Al_Bastakiya_of_Dubai.jpg/960px-Al_Bastakiya_of_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 959,
+        "page": "https://en.wikipedia.org/wiki/Al_Bastakiya",
+        "title": "Al Bastakiya"
+      }
     },
     {
       "name": "Dubai Creek",
       "city": "Dubai",
       "country": "United Arab Emirates",
-      "wiki_title": "Dubai Creek"
+      "wiki_title": "Dubai Creek",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_view_of_Dubai_Creek.jpg/960px-The_view_of_Dubai_Creek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Creek",
+        "title": "Dubai Creek"
+      }
     }
   ],
-  "budget_notes": "Jannah Place two-bedrooms are the ones that can sit near or under $300 in quieter weeks. JA Oasis and Grosvenor House apartments are larger and often $400–700. Groceries for breakfast and two dinners change the trip's cost more than another attraction ticket. Taxis to the mall and the airport are the other line item. A water-park day is optional and not cheap."
+  "budget_notes": "Jannah Place two-bedrooms are the ones that can sit near or under $300 in quieter weeks. JA Oasis and Grosvenor House apartments are larger and often $400–700. Groceries for breakfast and two dinners change the trip's cost more than another attraction ticket. Taxis to the mall and the airport are the other line item. A water-park day is optional and not cheap.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dubai_Marina_Skyline.jpg/960px-Dubai_Marina_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Dubai Marina",
+    "page": "https://en.wikipedia.org/wiki/Dubai_Marina"
+  }
 }

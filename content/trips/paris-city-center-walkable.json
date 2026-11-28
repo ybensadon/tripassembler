@@ -50,7 +50,12 @@
       "why": "A reliable base just north of the 1st, with a lobby people use. Walk south to the Palais-Royal and the river in about 20 minutes. Ask for a room off the street if you hate noise.",
       "price_range": "$230–420",
       "url": "https://thehoxton.com/paris/",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://thehoxton.com/wp-content/uploads/sites/5/2020/05/Paris_Hero.jpg",
+        "title": "The Hoxton Paris"
+      },
+      "image_url": "https://thehoxton.com/wp-content/uploads/sites/5/2020/05/Paris_Hero.jpg"
     }
   ],
   "itinerary": [
@@ -67,7 +72,14 @@
         "Dinner on rue Saint-Louis-en-l'Île, or walk into the Marais if you want a louder street. Ice cream from Berthillon only when the line is short."
       ],
       "tips": "Book Notre-Dame's free interior slot and Sainte-Chapelle before you book dinner. The outside of the cathedral is the backup.",
-      "wiki_title": "Notre-Dame de Paris"
+      "wiki_title": "Notre-Dame de Paris",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 423,
+        "page": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+        "title": "Notre-Dame de Paris"
+      }
     },
     {
       "day": 2,
@@ -82,7 +94,14 @@
         "Dinner in the Marais. Breizh Café on rue Vieille du Temple for a galette if you booked. L'As du Fallafel on rue des Rosiers is the lunch line, not a romantic dinner."
       ],
       "tips": "The Louvre is closed on Tuesdays. If that is your morning, swap in the Musée d'Orsay and skip the Louvre for the trip.",
-      "wiki_title": "Louvre"
+      "wiki_title": "Louvre",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 269,
+        "page": "https://en.wikipedia.org/wiki/Louvre",
+        "title": "Louvre"
+      }
     },
     {
       "day": 3,
@@ -112,7 +131,14 @@
         "CDG is the RER B from Saint-Michel or Châtelet. Orly is metro 14 from Châtelet. Eat before the station."
       ],
       "tips": "If you still have an unused Notre-Dame interior slot, use it at opening and cut the market.",
-      "wiki_title": "Place des Vosges"
+      "wiki_title": "Place des Vosges",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Place_des_Vosges_vue_a%C3%A9rienne.png/960px-Place_des_Vosges_vue_a%C3%A9rienne.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Place_des_Vosges",
+        "title": "Place des Vosges"
+      }
     }
   ],
   "attractions": [
@@ -120,19 +146,40 @@
       "name": "Notre-Dame de Paris",
       "why": "The island church, which you will walk past more than once.",
       "tip": "The interior is free and timed. The outside is the plan if the slot is gone.",
-      "wiki_title": "Notre-Dame de Paris"
+      "wiki_title": "Notre-Dame de Paris",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 423,
+        "page": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+        "title": "Notre-Dame de Paris"
+      }
     },
     {
       "name": "Sainte-Chapelle",
       "why": "The upper chapel, which is the reason to queue.",
       "tip": "First slot of the day. The lower chapel is the warmup, not the point.",
-      "wiki_title": "Sainte-Chapelle"
+      "wiki_title": "Sainte-Chapelle",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/960px-Sainte_Chapelle_-_Upper_level_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 1269,
+        "page": "https://en.wikipedia.org/wiki/Sainte-Chapelle",
+        "title": "Sainte-Chapelle"
+      }
     },
     {
       "name": "Louvre",
       "why": "One wing, in the morning, in a building you will not finish.",
       "tip": "Denon wing. Carrousel entrance. Out through the Tuileries.",
-      "wiki_title": "Louvre"
+      "wiki_title": "Louvre",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 269,
+        "page": "https://en.wikipedia.org/wiki/Louvre",
+        "title": "Louvre"
+      }
     },
     {
       "name": "Luxembourg Gardens",
@@ -144,19 +191,40 @@
       "name": "Place des Vosges",
       "why": "The square the Marais walk is actually for.",
       "tip": "Sit. The shops in the arcades can wait.",
-      "wiki_title": "Place des Vosges"
+      "wiki_title": "Place des Vosges",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Place_des_Vosges_vue_a%C3%A9rienne.png/960px-Place_des_Vosges_vue_a%C3%A9rienne.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Place_des_Vosges",
+        "title": "Place des Vosges"
+      }
     },
     {
       "name": "Île Saint-Louis",
       "why": "The smaller island, which is a residential street with a view.",
       "tip": "Walk the quays once. Berthillon is optional.",
-      "wiki_title": "Île Saint-Louis"
+      "wiki_title": "Île Saint-Louis",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Le_quai_de_B%C3%A9thune_dans_l%27%C3%AEle_St_Louis%2C_le_pont_de_la_Tournelle_et_la_Seine.jpg/960px-Le_quai_de_B%C3%A9thune_dans_l%27%C3%AEle_St_Louis%2C_le_pont_de_la_Tournelle_et_la_Seine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/%C3%8Ele_Saint-Louis",
+        "title": "Île Saint-Louis"
+      }
     },
     {
       "name": "Musée d'Orsay",
       "why": "The alternate museum if the Louvre is closed or if you care more about Impressionists.",
       "tip": "It is a single building. Ninety minutes is a real visit. Closed Mondays.",
-      "wiki_title": "Musée d'Orsay"
+      "wiki_title": "Musée d'Orsay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg/960px-Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 293,
+        "page": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay",
+        "title": "Musée d'Orsay"
+      }
     }
   ],
   "scenic_routes": [
@@ -228,19 +296,40 @@
       "name": "Notre-Dame de Paris",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Notre-Dame de Paris"
+      "wiki_title": "Notre-Dame de Paris",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 423,
+        "page": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+        "title": "Notre-Dame de Paris"
+      }
     },
     {
       "name": "Sainte-Chapelle",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Sainte-Chapelle"
+      "wiki_title": "Sainte-Chapelle",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/960px-Sainte_Chapelle_-_Upper_level_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 1269,
+        "page": "https://en.wikipedia.org/wiki/Sainte-Chapelle",
+        "title": "Sainte-Chapelle"
+      }
     },
     {
       "name": "Louvre",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Louvre"
+      "wiki_title": "Louvre",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 269,
+        "page": "https://en.wikipedia.org/wiki/Louvre",
+        "title": "Louvre"
+      }
     },
     {
       "name": "Luxembourg Gardens",
@@ -252,14 +341,33 @@
       "name": "Place des Vosges",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Place des Vosges"
+      "wiki_title": "Place des Vosges",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Place_des_Vosges_vue_a%C3%A9rienne.png/960px-Place_des_Vosges_vue_a%C3%A9rienne.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Place_des_Vosges",
+        "title": "Place des Vosges"
+      }
     },
     {
       "name": "Île Saint-Louis",
       "city": "Paris",
       "country": "France",
-      "wiki_title": "Île Saint-Louis"
+      "wiki_title": "Île Saint-Louis",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Le_quai_de_B%C3%A9thune_dans_l%27%C3%AEle_St_Louis%2C_le_pont_de_la_Tournelle_et_la_Seine.jpg/960px-Le_quai_de_B%C3%A9thune_dans_l%27%C3%AEle_St_Louis%2C_le_pont_de_la_Tournelle_et_la_Seine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/%C3%8Ele_Saint-Louis",
+        "title": "Île Saint-Louis"
+      }
     }
   ],
-  "budget_notes": "Lodging is $180–350 for a real room in these arrondissements. Jeanne d'Arc is the cheap end; the Hoxton and des Grands Hommes climb on weekends. A sit-down dinner is $50–80 a person. The Louvre is about $25, Sainte-Chapelle about $15, and the walks are free. One museum keeps the daily number honest."
+  "budget_notes": "Lodging is $180–350 for a real room in these arrondissements. Jeanne d'Arc is the cheap end; the Hoxton and des Grands Hommes climb on weekends. A sit-down dinner is $50–80 a person. The Louvre is about $25, Sainte-Chapelle about $15, and the walks are free. One museum keeps the daily number honest.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Notre-Dame de Paris",
+    "page": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  }
 }

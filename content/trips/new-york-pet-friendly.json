@@ -67,7 +67,14 @@
         "Dinner. Most of these dining rooms do not allow dogs. One person stays, or you use room service, or you eat at an outdoor table that has said yes."
       ],
       "tips": "Pavement in summer: test it with your hand. Paw burns are the stupid injury.",
-      "wiki_title": "Central Park"
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
     },
     {
       "day": 2,
@@ -82,7 +89,14 @@
         "Madison Square's dog run if you want an off-leash hour and your dog is a dog-run dog. Otherwise repeat a calmer park edge."
       ],
       "tips": "Dog runs have their own rules and busy times. A leash walk is the default.",
-      "wiki_title": "Madison Square and Madison Square Park"
+      "wiki_title": "Madison Square and Madison Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Madison_Square_Park_from_Above_at_Night_New_York_City.jpg/960px-Madison_Square_Park_from_Above_at_Night_New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 441,
+        "page": "https://en.wikipedia.org/wiki/Madison_Square_and_Madison_Square_Park",
+        "title": "Madison Square and Madison Square Park"
+      }
     },
     {
       "day": 3,
@@ -97,7 +111,14 @@
         "Night walk near the hotel only. New York at night is fine on a known block and pointless as a tour with a tired dog."
       ],
       "tips": "Not every taxi will take a dog cheerfully. A car service you have already told is kinder.",
-      "wiki_title": "Tompkins Square Park"
+      "wiki_title": "Tompkins Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tompkins_Square_Park.JPG/960px-Tompkins_Square_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Tompkins_Square_Park",
+        "title": "Tompkins Square Park"
+      }
     },
     {
       "day": 4,
@@ -112,7 +133,14 @@
         "Papers, water, and a towel. Eat."
       ],
       "tips": "Do not plan the Statue of Liberty. The ferry is not a dog plan.",
-      "wiki_title": "Hudson River"
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
     }
   ],
   "attractions": [
@@ -120,37 +148,79 @@
       "name": "Central Park",
       "why": "The walk. South end from 61st is enough; the whole park is not the assignment.",
       "tip": "Leash laws apply. Carry water and bags.",
-      "wiki_title": "Central Park"
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
     },
     {
       "name": "Madison Square and Madison Square Park",
       "why": "A smaller park, and a dog run nearby, useful from Archer.",
       "tip": "The run is for dogs that already like dog runs.",
-      "wiki_title": "Madison Square and Madison Square Park"
+      "wiki_title": "Madison Square and Madison Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Madison_Square_Park_from_Above_at_Night_New_York_City.jpg/960px-Madison_Square_Park_from_Above_at_Night_New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 441,
+        "page": "https://en.wikipedia.org/wiki/Madison_Square_and_Madison_Square_Park",
+        "title": "Madison Square and Madison Square Park"
+      }
     },
     {
       "name": "Tompkins Square Park",
       "why": "The downtown dog-run outing.",
       "tip": "Go and leave. The East Village is a lot of stimulation for one hour.",
-      "wiki_title": "Tompkins Square Park"
+      "wiki_title": "Tompkins Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tompkins_Square_Park.JPG/960px-Tompkins_Square_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Tompkins_Square_Park",
+        "title": "Tompkins Square Park"
+      }
     },
     {
       "name": "Hudson River",
       "why": "The west-side path, a calmer alternative walk if the park is packed.",
       "tip": "Enter at the nearest access and do an out-and-back, not a pilgrimage to the tip of the island.",
-      "wiki_title": "Hudson River"
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
     },
     {
       "name": "Brooklyn Bridge",
       "why": "A human view you can skip with a dog. The crowds and the stairs are a poor match.",
       "tip": "See it from a distance or on a different, dogless trip.",
-      "wiki_title": "Brooklyn Bridge"
+      "wiki_title": "Brooklyn Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 213,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+        "title": "Brooklyn Bridge"
+      }
     },
     {
       "name": "The High Line",
       "why": "Not a reliable dog plan. Skip it rather than discover the rule at the entrance.",
       "tip": "Use the park and the runs instead.",
-      "wiki_title": "High Line"
+      "wiki_title": "High Line",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/High_Line_Park%2C_Section_1a.jpg/960px-High_Line_Park%2C_Section_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 443,
+        "page": "https://en.wikipedia.org/wiki/High_Line",
+        "title": "High Line"
+      }
     }
   ],
   "scenic_routes": [
@@ -222,32 +292,72 @@
       "name": "Central Park",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "Central Park"
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
     },
     {
       "name": "Madison Square Park",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "Madison Square and Madison Square Park"
+      "wiki_title": "Madison Square and Madison Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Madison_Square_Park_from_Above_at_Night_New_York_City.jpg/960px-Madison_Square_Park_from_Above_at_Night_New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 441,
+        "page": "https://en.wikipedia.org/wiki/Madison_Square_and_Madison_Square_Park",
+        "title": "Madison Square and Madison Square Park"
+      }
     },
     {
       "name": "Tompkins Square Park",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "Tompkins Square Park"
+      "wiki_title": "Tompkins Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tompkins_Square_Park.JPG/960px-Tompkins_Square_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Tompkins_Square_Park",
+        "title": "Tompkins Square Park"
+      }
     },
     {
       "name": "Hudson River",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "Hudson River"
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
     },
     {
       "name": "High Line",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "High Line"
+      "wiki_title": "High Line",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/High_Line_Park%2C_Section_1a.jpg/960px-High_Line_Park%2C_Section_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 443,
+        "page": "https://en.wikipedia.org/wiki/High_Line",
+        "title": "High Line"
+      }
     }
   ],
-  "budget_notes": "These are expensive Manhattan hotels, often $300–800, plus a pet fee that is annoying and not the main cost. A dog walker is the extra if you want a museum or a real dinner. Budget for a car to the airport. Meals can be takeout. Do not add a boarding kennel unless you actually want one; the point was to bring the dog."
+  "budget_notes": "These are expensive Manhattan hotels, often $300–800, plus a pet fee that is annoying and not the main cost. A dog walker is the extra if you want a museum or a real dinner. Budget for a car to the airport. Meals can be takeout. Do not add a boarding kennel unless you actually want one; the point was to bring the dog.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Central Park",
+    "page": "https://en.wikipedia.org/wiki/Central_Park"
+  }
 }

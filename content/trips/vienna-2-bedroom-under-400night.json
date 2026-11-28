@@ -67,7 +67,14 @@
         "A short Ring walk after dinner. The opera and the lights are enough."
       ],
       "tips": "Photo the floor plan against the room you received.",
-      "wiki_title": "Vienna State Opera"
+      "wiki_title": "Vienna State Opera",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wiener_Staatsoper_Front.jpg/960px-Wiener_Staatsoper_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 414,
+        "page": "https://en.wikipedia.org/wiki/Vienna_State_Opera",
+        "title": "Vienna State Opera"
+      }
     },
     {
       "day": 2,
@@ -82,7 +89,14 @@
         "Home to cook, or Figlmüller if you want the famous schnitzel and you booked. It is crowded. One night of it is plenty."
       ],
       "tips": "The U4 back at rush hour is busy and fine.",
-      "wiki_title": "Schönbrunn Palace"
+      "wiki_title": "Schönbrunn Palace",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/960px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 437,
+        "page": "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace",
+        "title": "Schönbrunn Palace"
+      }
     },
     {
       "day": 3,
@@ -97,7 +111,14 @@
         "Dinner out that is not schnitzel again if you had it yesterday. Tafelspitz at Plachutta is the other famous plate, and it also needs a booking."
       ],
       "tips": "Adagio to Belvedere is a walk or a short tram. Do not make it a third transit day.",
-      "wiki_title": "Belvedere, Vienna"
+      "wiki_title": "Belvedere, Vienna",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg/960px-Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 282,
+        "page": "https://en.wikipedia.org/wiki/Belvedere,_Vienna",
+        "title": "Belvedere, Vienna"
+      }
     },
     {
       "day": 4,
@@ -112,7 +133,14 @@
         "Airport from Wien Mitte. Adagio is the closest of the three to that train."
       ],
       "tips": "Do not leave cheese in the fridge.",
-      "wiki_title": "Naschmarkt"
+      "wiki_title": "Naschmarkt",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wien_-_Naschmarkt.JPG/960px-Wien_-_Naschmarkt.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 264,
+        "page": "https://en.wikipedia.org/wiki/Naschmarkt",
+        "title": "Naschmarkt"
+      }
     }
   ],
   "attractions": [
@@ -120,31 +148,66 @@
       "name": "Schönbrunn Palace",
       "why": "The one big outing. Gardens even if you skip the rooms.",
       "tip": "U4, morning, picnic.",
-      "wiki_title": "Schönbrunn Palace"
+      "wiki_title": "Schönbrunn Palace",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/960px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 437,
+        "page": "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace",
+        "title": "Schönbrunn Palace"
+      }
     },
     {
       "name": "St. Stephen's Cathedral, Vienna",
       "why": "The center, a short walk from all three stays.",
       "tip": "Exterior and a short visit.",
-      "wiki_title": "St. Stephen's Cathedral, Vienna"
+      "wiki_title": "St. Stephen's Cathedral, Vienna",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/960px-Wien_-_Stephansdom_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 960,
+        "page": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna",
+        "title": "St. Stephen's Cathedral, Vienna"
+      }
     },
     {
       "name": "Naschmarkt",
       "why": "Groceries and lunch in one place.",
       "tip": "Go hungry. Leave before you buy a third jar of anything.",
-      "wiki_title": "Naschmarkt"
+      "wiki_title": "Naschmarkt",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wien_-_Naschmarkt.JPG/960px-Wien_-_Naschmarkt.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 264,
+        "page": "https://en.wikipedia.org/wiki/Naschmarkt",
+        "title": "Naschmarkt"
+      }
     },
     {
       "name": "Belvedere, Vienna",
       "why": "Klimt, if you want a museum.",
       "tip": "Upper palace. Book the slot.",
-      "wiki_title": "Belvedere, Vienna"
+      "wiki_title": "Belvedere, Vienna",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg/960px-Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 282,
+        "page": "https://en.wikipedia.org/wiki/Belvedere,_Vienna",
+        "title": "Belvedere, Vienna"
+      }
     },
     {
       "name": "Vienna State Opera",
       "why": "The easy evening walk from the center.",
       "tip": "Outside is enough.",
-      "wiki_title": "Vienna State Opera"
+      "wiki_title": "Vienna State Opera",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wiener_Staatsoper_Front.jpg/960px-Wiener_Staatsoper_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 414,
+        "page": "https://en.wikipedia.org/wiki/Vienna_State_Opera",
+        "title": "Vienna State Opera"
+      }
     },
     {
       "name": "Stadtpark",
@@ -222,32 +285,72 @@
       "name": "St. Stephen's Cathedral",
       "city": "Vienna",
       "country": "Austria",
-      "wiki_title": "St. Stephen's Cathedral, Vienna"
+      "wiki_title": "St. Stephen's Cathedral, Vienna",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/960px-Wien_-_Stephansdom_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 960,
+        "page": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna",
+        "title": "St. Stephen's Cathedral, Vienna"
+      }
     },
     {
       "name": "Schönbrunn Palace",
       "city": "Vienna",
       "country": "Austria",
-      "wiki_title": "Schönbrunn Palace"
+      "wiki_title": "Schönbrunn Palace",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/960px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 437,
+        "page": "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace",
+        "title": "Schönbrunn Palace"
+      }
     },
     {
       "name": "Naschmarkt",
       "city": "Vienna",
       "country": "Austria",
-      "wiki_title": "Naschmarkt"
+      "wiki_title": "Naschmarkt",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wien_-_Naschmarkt.JPG/960px-Wien_-_Naschmarkt.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 264,
+        "page": "https://en.wikipedia.org/wiki/Naschmarkt",
+        "title": "Naschmarkt"
+      }
     },
     {
       "name": "Belvedere",
       "city": "Vienna",
       "country": "Austria",
-      "wiki_title": "Belvedere, Vienna"
+      "wiki_title": "Belvedere, Vienna",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg/960px-Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 282,
+        "page": "https://en.wikipedia.org/wiki/Belvedere,_Vienna",
+        "title": "Belvedere, Vienna"
+      }
     },
     {
       "name": "Vienna State Opera",
       "city": "Vienna",
       "country": "Austria",
-      "wiki_title": "Vienna State Opera"
+      "wiki_title": "Vienna State Opera",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wiener_Staatsoper_Front.jpg/960px-Wiener_Staatsoper_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 414,
+        "page": "https://en.wikipedia.org/wiki/Vienna_State_Opera",
+        "title": "Vienna State Opera"
+      }
     }
   ],
-  "budget_notes": "Adagio and the Starlight suites commonly sit between $150 and $340 outside holiday weeks. A two-bedroom at the top of that range still clears $400 less often than a Prague bridge terrace does. Groceries pull daily food down. Figlmüller and Plachutta are the splurges, not the baseline."
+  "budget_notes": "Adagio and the Starlight suites commonly sit between $150 and $340 outside holiday weeks. A two-bedroom at the top of that range still clears $400 less often than a Prague bridge terrace does. Groceries pull daily food down. Figlmüller and Plachutta are the splurges, not the baseline.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/960px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Schönbrunn Palace",
+    "page": "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace"
+  }
 }

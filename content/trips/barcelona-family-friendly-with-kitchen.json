@@ -82,7 +82,14 @@
         "Dinner in. You already did the hard ticket."
       ],
       "tips": "Book the family slot before you book the flights. Same-day entry is how the morning collapses.",
-      "wiki_title": "Sagrada Família"
+      "wiki_title": "Sagrada Família",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/960px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 932,
+        "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+        "title": "Sagrada Família"
+      }
     },
     {
       "day": 3,
@@ -112,7 +119,14 @@
         "Eat before the airport."
       ],
       "tips": "If the flight is early, the Gothic Quarter can wait for another trip.",
-      "wiki_title": "Gothic Quarter, Barcelona"
+      "wiki_title": "Gothic Quarter, Barcelona",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Barcelona_-_Carrer_del_Bisbe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 794,
+        "height": 1094,
+        "page": "https://en.wikipedia.org/wiki/Gothic_Quarter,_Barcelona",
+        "title": "Gothic Quarter, Barcelona"
+      }
     }
   ],
   "attractions": [
@@ -120,7 +134,14 @@
       "name": "Sagrada Família",
       "why": "The one prepaid family sight. It works because the room looks like a forest.",
       "tip": "Timed tickets. Towers optional and a poor idea for small children.",
-      "wiki_title": "Sagrada Família"
+      "wiki_title": "Sagrada Família",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/960px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 932,
+        "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+        "title": "Sagrada Família"
+      }
     },
     {
       "name": "Consell de Cent superblock",
@@ -132,7 +153,14 @@
       "name": "Parc de la Ciutadella",
       "why": "The big park with shade, a lake, and room to run.",
       "tip": "A metro hop from the apartments. Bring water.",
-      "wiki_title": "Parc de la Ciutadella"
+      "wiki_title": "Parc de la Ciutadella",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ciutadella_Park_fountain.jpg/960px-Ciutadella_Park_fountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Parc_de_la_Ciutadella",
+        "title": "Parc de la Ciutadella"
+      }
     },
     {
       "name": "Barceloneta beach",
@@ -144,13 +172,27 @@
       "name": "Gothic Quarter, Barcelona",
       "why": "A short last-morning walk if you have the time.",
       "tip": "One loop. Do not add the Rambla as the route.",
-      "wiki_title": "Gothic Quarter, Barcelona"
+      "wiki_title": "Gothic Quarter, Barcelona",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Barcelona_-_Carrer_del_Bisbe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 794,
+        "height": 1094,
+        "page": "https://en.wikipedia.org/wiki/Gothic_Quarter,_Barcelona",
+        "title": "Gothic Quarter, Barcelona"
+      }
     },
     {
       "name": "Park Güell",
       "why": "Only with tickets already in hand and older children who want the hill.",
       "tip": "It is a half day. It does not fit beside the beach and the basilica.",
-      "wiki_title": "Park Güell"
+      "wiki_title": "Park Güell",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/960px-Parc_guell_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Park_G%C3%BCell",
+        "title": "Park Güell"
+      }
     }
   ],
   "scenic_routes": [
@@ -222,32 +264,72 @@
       "name": "Sagrada Família",
       "city": "Barcelona",
       "country": "Spain",
-      "wiki_title": "Sagrada Família"
+      "wiki_title": "Sagrada Família",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/960px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 932,
+        "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+        "title": "Sagrada Família"
+      }
     },
     {
       "name": "Parc de la Ciutadella",
       "city": "Barcelona",
       "country": "Spain",
-      "wiki_title": "Parc de la Ciutadella"
+      "wiki_title": "Parc de la Ciutadella",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ciutadella_Park_fountain.jpg/960px-Ciutadella_Park_fountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Parc_de_la_Ciutadella",
+        "title": "Parc de la Ciutadella"
+      }
     },
     {
       "name": "Gothic Quarter",
       "city": "Barcelona",
       "country": "Spain",
-      "wiki_title": "Gothic Quarter, Barcelona"
+      "wiki_title": "Gothic Quarter, Barcelona",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Barcelona_-_Carrer_del_Bisbe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 794,
+        "height": 1094,
+        "page": "https://en.wikipedia.org/wiki/Gothic_Quarter,_Barcelona",
+        "title": "Gothic Quarter, Barcelona"
+      }
     },
     {
       "name": "Park Güell",
       "city": "Barcelona",
       "country": "Spain",
-      "wiki_title": "Park Güell"
+      "wiki_title": "Park Güell",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/960px-Parc_guell_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Park_G%C3%BCell",
+        "title": "Park Güell"
+      }
     },
     {
       "name": "La Boqueria",
       "city": "Barcelona",
       "country": "Spain",
-      "wiki_title": "La Boqueria"
+      "wiki_title": "La Boqueria",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Barcelona_-_Mercat_de_Sant_Josep_%28la_Boqueria%29_-_Entrance.jpg/960px-Barcelona_-_Mercat_de_Sant_Josep_%28la_Boqueria%29_-_Entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 361,
+        "page": "https://en.wikipedia.org/wiki/La_Boqueria",
+        "title": "La Boqueria"
+      }
     }
   ],
-  "budget_notes": "Eric Vökel two-bedrooms often sit in a family range under or around $400 outside peak weeks. Citadines is similar money for less peace. Groceries are the saving. Sagrada tickets for a family are the shock. The beach and the superblock are free, and a careless hour on the sand is how a phone gets expensive."
+  "budget_notes": "Eric Vökel two-bedrooms often sit in a family range under or around $400 outside peak weeks. Citadines is similar money for less peace. Groceries are the saving. Sagrada tickets for a family are the shock. The beach and the superblock are free, and a careless hour on the sand is how a phone gets expensive.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/960px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Sagrada Família",
+    "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+  }
 }

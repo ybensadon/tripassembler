@@ -67,7 +67,14 @@
         "The dinner you reserved. One sitting, somewhere you chose weeks ago, close enough to walk home."
       ],
       "tips": "If you did not reserve, you are now in the wrong city for spontaneity at 8 p.m. Fix it before you land.",
-      "wiki_title": "Greenwich Village"
+      "wiki_title": "Greenwich Village",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Greenwich_Village_%2827483343909%29.jpg/960px-Greenwich_Village_%2827483343909%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Greenwich_Village",
+        "title": "Greenwich Village"
+      }
     },
     {
       "day": 2,
@@ -82,7 +89,14 @@
         "A drink near the hotel, not a second neighborhood. The night is for the room and an early morning."
       ],
       "tips": "Sunset can be lovely and it can be a crush. If the path looks packed, look from the promenade instead.",
-      "wiki_title": "Brooklyn Bridge"
+      "wiki_title": "Brooklyn Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 213,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+        "title": "Brooklyn Bridge"
+      }
     },
     {
       "day": 3,
@@ -97,7 +111,14 @@
         "You are done. A quiet trip ends quietly."
       ],
       "tips": "Penn Station and Times Square are not required to leave New York. Keep it that way.",
-      "wiki_title": "Hudson River"
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
     }
   ],
   "attractions": [
@@ -105,31 +126,66 @@
       "name": "Greenwich Village",
       "why": "The walkable point of the stay. Streets, not a single building.",
       "tip": "Morning and late afternoon. Saturday night is busier and still not Times Square.",
-      "wiki_title": "Greenwich Village"
+      "wiki_title": "Greenwich Village",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Greenwich_Village_%2827483343909%29.jpg/960px-Greenwich_Village_%2827483343909%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Greenwich_Village",
+        "title": "Greenwich Village"
+      }
     },
     {
       "name": "Brooklyn Bridge",
       "why": "The one monument, walked at a sane hour.",
       "tip": "Weekday late morning, or the promenade view if the path is a parade.",
-      "wiki_title": "Brooklyn Bridge"
+      "wiki_title": "Brooklyn Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 213,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+        "title": "Brooklyn Bridge"
+      }
     },
     {
       "name": "Brooklyn Heights",
       "why": "The quiet continuation of the bridge walk.",
       "tip": "A few blocks of the promenade and a lunch. Then go home.",
-      "wiki_title": "Brooklyn Heights"
+      "wiki_title": "Brooklyn Heights",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Brooklyn_Heights_%2855268557434%29.jpg/960px-Brooklyn_Heights_%2855268557434%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Heights",
+        "title": "Brooklyn Heights"
+      }
     },
     {
       "name": "Hudson River",
       "why": "The Tribeca and West Village waterfront, a flat walk with a wide sky.",
       "tip": "Sunset from a pier, then dinner. Do not turn it into a run to Midtown.",
-      "wiki_title": "Hudson River"
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
     },
     {
       "name": "The High Line",
       "why": "Optional, and a little more planned than this trip needs.",
       "tip": "If you go, go early, walk a short section, and get off. It is not the romantic core.",
-      "wiki_title": "High Line"
+      "wiki_title": "High Line",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/High_Line_Park%2C_Section_1a.jpg/960px-High_Line_Park%2C_Section_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 443,
+        "page": "https://en.wikipedia.org/wiki/High_Line",
+        "title": "High Line"
+      }
     },
     {
       "name": "Washington Square Park",
@@ -207,32 +263,72 @@
       "name": "Greenwich Village",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "Greenwich Village"
+      "wiki_title": "Greenwich Village",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Greenwich_Village_%2827483343909%29.jpg/960px-Greenwich_Village_%2827483343909%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Greenwich_Village",
+        "title": "Greenwich Village"
+      }
     },
     {
       "name": "Brooklyn Bridge",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "Brooklyn Bridge"
+      "wiki_title": "Brooklyn Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 213,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+        "title": "Brooklyn Bridge"
+      }
     },
     {
       "name": "Brooklyn Heights",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "Brooklyn Heights"
+      "wiki_title": "Brooklyn Heights",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Brooklyn_Heights_%2855268557434%29.jpg/960px-Brooklyn_Heights_%2855268557434%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Heights",
+        "title": "Brooklyn Heights"
+      }
     },
     {
       "name": "Hudson River",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "Hudson River"
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
     },
     {
       "name": "High Line",
       "city": "New York",
       "country": "United States",
-      "wiki_title": "High Line"
+      "wiki_title": "High Line",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/High_Line_Park%2C_Section_1a.jpg/960px-High_Line_Park%2C_Section_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 443,
+        "page": "https://en.wikipedia.org/wiki/High_Line",
+        "title": "High Line"
+      }
     }
   ],
-  "budget_notes": "The hotel sets the range: The Marlton can be the relative deal, and The Greenwich Hotel is a splurge. The dinner reservation is the other planned cost. Walking is free. A car to the airport and a long lunch in Brooklyn are the rest. Three nights is the right length; a fourth becomes a city break with errands."
+  "budget_notes": "The hotel sets the range: The Marlton can be the relative deal, and The Greenwich Hotel is a splurge. The dinner reservation is the other planned cost. Walking is free. A car to the airport and a long lunch in Brooklyn are the rest. Three nights is the right length; a fourth becomes a city break with errands.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Greenwich_Village_%2827483343909%29.jpg/960px-Greenwich_Village_%2827483343909%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Greenwich Village",
+    "page": "https://en.wikipedia.org/wiki/Greenwich_Village"
+  }
 }

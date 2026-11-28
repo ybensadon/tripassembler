@@ -34,7 +34,12 @@
       "why": "A Grove hotel built around a garden courtyard. You can walk to dinner and reach Bill Baggs in about 20 minutes. The view is leaves and the neighborhood, not a peak. Often $250-500. Useful, and on the correct side of the bay for the nature days.",
       "price_range": "$250-500",
       "url": "https://www.mayfairhousemiami.com/",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://www.mayfairhousemiami.com/content/uploads/2023/10/mayfair-hero.jpg",
+        "title": "Mayfair House Hotel & Garden"
+      },
+      "image_url": "https://www.mayfairhousemiami.com/content/uploads/2023/10/mayfair-hero.jpg"
     },
     {
       "name": "Mr. C Miami Coconut Grove",
@@ -82,7 +87,14 @@
         "An early dinner. You got up early. The city at night is optional."
       ],
       "tips": "Do not bring a dog on the Anhinga boardwalk. This is not the pet page, and the wildlife is the point.",
-      "wiki_title": "Everglades National Park"
+      "wiki_title": "Everglades National Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg/960px-Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+        "title": "Everglades National Park"
+      }
     },
     {
       "day": 3,
@@ -97,7 +109,14 @@
         "Dinner in the Grove again, or a casual place on Key Biscayne before you recross the causeway."
       ],
       "tips": "The toll and the parking are the logistics. The lighthouse is the picture.",
-      "wiki_title": "Bill Baggs Cape Florida State Park"
+      "wiki_title": "Bill Baggs Cape Florida State Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bill_Baggs_Cape_Florida_State_Park.jpg/960px-Bill_Baggs_Cape_Florida_State_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+        "title": "Bill Baggs Cape Florida State Park"
+      }
     },
     {
       "day": 4,
@@ -112,7 +131,14 @@
         "Eat first. A nature morning without lunch is how the airport becomes dinner."
       ],
       "tips": "You will not see the trip's best hour from the Four Seasons window. You will see a handsome bay. Both things can be true.",
-      "wiki_title": "Oleta River State Park"
+      "wiki_title": "Oleta River State Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Oleta_River_State_Park_-_Entrance_Sign.jpg/960px-Oleta_River_State_Park_-_Entrance_Sign.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Oleta_River_State_Park",
+        "title": "Oleta River State Park"
+      }
     }
   ],
   "attractions": [
@@ -120,37 +146,79 @@
       "name": "Anhinga Trail",
       "why": "A boardwalk over the sawgrass and the slough, with alligators and wading birds at close range.",
       "tip": "Go early. Do not feed or approach anything. The animals are not a show.",
-      "wiki_title": "Everglades National Park"
+      "wiki_title": "Everglades National Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg/960px-Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+        "title": "Everglades National Park"
+      }
     },
     {
       "name": "Everglades National Park",
       "why": "The river of grass at the edge of the metro area. The nature this city actually has.",
       "tip": "Ernest Coe entrance, Royal Palm, then leave before the thunderstorm or the boredom, whichever comes first.",
-      "wiki_title": "Everglades National Park"
+      "wiki_title": "Everglades National Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg/960px-Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+        "title": "Everglades National Park"
+      }
     },
     {
       "name": "Bill Baggs Cape Florida State Park",
       "why": "Beach, shade, and a lighthouse at the end of Key Biscayne.",
       "tip": "Swim in the morning. The causeway is the approach.",
-      "wiki_title": "Bill Baggs Cape Florida State Park"
+      "wiki_title": "Bill Baggs Cape Florida State Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bill_Baggs_Cape_Florida_State_Park.jpg/960px-Bill_Baggs_Cape_Florida_State_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+        "title": "Bill Baggs Cape Florida State Park"
+      }
     },
     {
       "name": "Cape Florida Light",
       "why": "The old lighthouse at the park. Climb only if it is open that day.",
       "tip": "If the tower is closed, the ground and the beach still count.",
-      "wiki_title": "Cape Florida Light"
+      "wiki_title": "Cape Florida Light",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/CapeFloridaLight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 1280,
+        "page": "https://en.wikipedia.org/wiki/Cape_Florida_Light",
+        "title": "Cape Florida Light"
+      }
     },
     {
       "name": "Oleta River State Park",
       "why": "Mangrove kayaking on the north side of the bay. A different ecosystem from the glades boardwalk.",
       "tip": "A morning rental. Do not plan it after a late Everglades return.",
-      "wiki_title": "Oleta River State Park"
+      "wiki_title": "Oleta River State Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Oleta_River_State_Park_-_Entrance_Sign.jpg/960px-Oleta_River_State_Park_-_Entrance_Sign.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Oleta_River_State_Park",
+        "title": "Oleta River State Park"
+      }
     },
     {
       "name": "Vizcaya Museum and Gardens",
       "why": "The formal version of Miami nature: a garden on the bay.",
       "tip": "The first afternoon, so the park days stay wilder.",
-      "wiki_title": "Vizcaya Museum and Gardens"
+      "wiki_title": "Vizcaya Museum and Gardens",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Villa_Vizcaya_20110228.jpg/960px-Villa_Vizcaya_20110228.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 355,
+        "page": "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens",
+        "title": "Vizcaya Museum and Gardens"
+      }
     }
   ],
   "scenic_routes": [
@@ -222,25 +290,53 @@
       "name": "Anhinga Trail",
       "city": "Homestead",
       "country": "United States",
-      "wiki_title": "Everglades National Park"
+      "wiki_title": "Everglades National Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg/960px-Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+        "title": "Everglades National Park"
+      }
     },
     {
       "name": "Bill Baggs Cape Florida State Park",
       "city": "Key Biscayne",
       "country": "United States",
-      "wiki_title": "Bill Baggs Cape Florida State Park"
+      "wiki_title": "Bill Baggs Cape Florida State Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bill_Baggs_Cape_Florida_State_Park.jpg/960px-Bill_Baggs_Cape_Florida_State_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Bill_Baggs_Cape_Florida_State_Park",
+        "title": "Bill Baggs Cape Florida State Park"
+      }
     },
     {
       "name": "Oleta River State Park",
       "city": "North Miami Beach",
       "country": "United States",
-      "wiki_title": "Oleta River State Park"
+      "wiki_title": "Oleta River State Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Oleta_River_State_Park_-_Entrance_Sign.jpg/960px-Oleta_River_State_Park_-_Entrance_Sign.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Oleta_River_State_Park",
+        "title": "Oleta River State Park"
+      }
     },
     {
       "name": "Vizcaya Museum and Gardens",
       "city": "Miami",
       "country": "United States",
-      "wiki_title": "Vizcaya Museum and Gardens"
+      "wiki_title": "Vizcaya Museum and Gardens",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Villa_Vizcaya_20110228.jpg/960px-Villa_Vizcaya_20110228.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 355,
+        "page": "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens",
+        "title": "Vizcaya Museum and Gardens"
+      }
     },
     {
       "name": "Mayfair House Hotel & Garden",
@@ -249,5 +345,10 @@
       "wiki_title": ""
     }
   ],
-  "budget_notes": "Grove hotels often run $250-600. The Four Seasons runs higher for a view of the bay. Park entries are modest next to the room: budget the car, the causeway toll, and a kayak rental. Food stays reasonable if the Everglades lunch is packed and dinner is in the Grove. No tour needs to sell you a mountain overlook. If someone does, they are describing a different state."
+  "budget_notes": "Grove hotels often run $250-600. The Four Seasons runs higher for a view of the bay. Park entries are modest next to the room: budget the car, the causeway toll, and a kayak rental. Food stays reasonable if the Everglades lunch is packed and dinner is in the Grove. No tour needs to sell you a mountain overlook. If someone does, they are describing a different state.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg/960px-Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Everglades National Park",
+    "page": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+  }
 }

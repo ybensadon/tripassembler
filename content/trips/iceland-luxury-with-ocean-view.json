@@ -67,7 +67,14 @@
         "Dinner near the harbor. You are not driving tonight."
       ],
       "tips": "The Retreat is on the same water as the public lagoon and is a different hotel at a different price. Do not wander into it as a nightcap.",
-      "wiki_title": "Harpa (concert hall)"
+      "wiki_title": "Harpa (concert hall)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Harpa_Concert_Hall%2C_Reykjavik.jpg/960px-Harpa_Concert_Hall%2C_Reykjavik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Harpa_(concert_hall)",
+        "title": "Harpa (concert hall)"
+      }
     },
     {
       "day": 2,
@@ -82,7 +89,14 @@
         "Back to the harbor for a late dinner. The day is long enough."
       ],
       "tips": "A bus tour is the right choice if you do not want to drive. Do not drive this and the south coast on the same date.",
-      "wiki_title": "Golden Circle (Iceland)"
+      "wiki_title": "Golden Circle (Iceland)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Strokkur.jpg/960px-Strokkur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 960,
+        "page": "https://en.wikipedia.org/wiki/Golden_Circle_(Iceland)",
+        "title": "Golden Circle (Iceland)"
+      }
     },
     {
       "day": 3,
@@ -112,7 +126,14 @@
         "Eat before the terminal or at the lagoon's café if you are booked there. Do not invent a third excursion."
       ],
       "tips": "Reykjanes eruptions have closed the lagoon before. Check the week you fly, even with a reservation.",
-      "wiki_title": "Hallgrímskirkja"
+      "wiki_title": "Hallgrímskirkja",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hallgrimskirkja_mai_2026.jpg/960px-Hallgrimskirkja_mai_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 562,
+        "page": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja",
+        "title": "Hallgrímskirkja"
+      }
     }
   ],
   "attractions": [
@@ -120,31 +141,66 @@
       "name": "Harpa",
       "why": "The concert hall on the harbor, all glass and geometry, and the easiest ocean-adjacent walk from these hotels.",
       "tip": "Go inside even without a ticket for a show. The lobby is the public part.",
-      "wiki_title": "Harpa (concert hall)"
+      "wiki_title": "Harpa (concert hall)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Harpa_Concert_Hall%2C_Reykjavik.jpg/960px-Harpa_Concert_Hall%2C_Reykjavik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Harpa_(concert_hall)",
+        "title": "Harpa (concert hall)"
+      }
     },
     {
       "name": "Hallgrímskirkja",
       "why": "The concrete church on the hill above downtown. The tower is the city view.",
       "tip": "Walk up from the harbor so you feel the distance. The tower is a small fee.",
-      "wiki_title": "Hallgrímskirkja"
+      "wiki_title": "Hallgrímskirkja",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hallgrimskirkja_mai_2026.jpg/960px-Hallgrimskirkja_mai_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 562,
+        "page": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja",
+        "title": "Hallgrímskirkja"
+      }
     },
     {
       "name": "Blue Lagoon",
       "why": "Milky geothermal water near the airport. Excellent, and a timed ticket.",
       "tip": "Book it. The public lagoon is this trip. The Retreat is the splurge next door, not the default.",
-      "wiki_title": "Blue Lagoon (geothermal spa)"
+      "wiki_title": "Blue Lagoon (geothermal spa)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/Blue_Lagoon_Main_Building.JPG/960px-Blue_Lagoon_Main_Building.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Blue_Lagoon_(geothermal_spa)",
+        "title": "Blue Lagoon (geothermal spa)"
+      }
     },
     {
       "name": "Golden Circle",
       "why": "Þingvellir, Geysir, and Gullfoss in one loop from the city.",
       "tip": "One day. A tour if you would rather not drive. Do not bolt the south coast onto it.",
-      "wiki_title": "Golden Circle (Iceland)"
+      "wiki_title": "Golden Circle (Iceland)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Strokkur.jpg/960px-Strokkur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 960,
+        "page": "https://en.wikipedia.org/wiki/Golden_Circle_(Iceland)",
+        "title": "Golden Circle (Iceland)"
+      }
     },
     {
       "name": "Þingvellir",
       "why": "The rift valley and the old parliament site. The part of the Circle that is a landscape, not a roadside stop.",
       "tip": "Walk the path between the plates. Give it more than a parking-lot photo.",
-      "wiki_title": "Þingvellir"
+      "wiki_title": "Þingvellir",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%C3%9Eingvellir_from_the_information_centre.JPG/960px-%C3%9Eingvellir_from_the_information_centre.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/%C3%9Eingvellir",
+        "title": "Þingvellir"
+      }
     },
     {
       "name": "Reynisfjara",
@@ -222,19 +278,40 @@
       "name": "Harpa",
       "city": "Reykjavik",
       "country": "Iceland",
-      "wiki_title": "Harpa (concert hall)"
+      "wiki_title": "Harpa (concert hall)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Harpa_Concert_Hall%2C_Reykjavik.jpg/960px-Harpa_Concert_Hall%2C_Reykjavik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Harpa_(concert_hall)",
+        "title": "Harpa (concert hall)"
+      }
     },
     {
       "name": "Hallgrímskirkja",
       "city": "Reykjavik",
       "country": "Iceland",
-      "wiki_title": "Hallgrímskirkja"
+      "wiki_title": "Hallgrímskirkja",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hallgrimskirkja_mai_2026.jpg/960px-Hallgrimskirkja_mai_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 562,
+        "page": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja",
+        "title": "Hallgrímskirkja"
+      }
     },
     {
       "name": "Þingvellir",
       "city": "Þingvellir",
       "country": "Iceland",
-      "wiki_title": "Þingvellir"
+      "wiki_title": "Þingvellir",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%C3%9Eingvellir_from_the_information_centre.JPG/960px-%C3%9Eingvellir_from_the_information_centre.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/%C3%9Eingvellir",
+        "title": "Þingvellir"
+      }
     },
     {
       "name": "Reynisfjara",
@@ -246,8 +323,20 @@
       "name": "Blue Lagoon",
       "city": "Grindavík",
       "country": "Iceland",
-      "wiki_title": "Blue Lagoon (geothermal spa)"
+      "wiki_title": "Blue Lagoon (geothermal spa)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/Blue_Lagoon_Main_Building.JPG/960px-Blue_Lagoon_Main_Building.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Blue_Lagoon_(geothermal_spa)",
+        "title": "Blue Lagoon (geothermal spa)"
+      }
     }
   ],
-  "budget_notes": "A harbor luxury room is roughly $350–800, more at the EDITION on a weekend. The Retreat is a separate, much higher number and not assumed here. The car, fuel, and one good dinner per day matter as much as the room. The Blue Lagoon is a prepaid ticket. Golden Circle parking and the Hallgrímskirkja tower are small. Reynisfjara is free and unforgiving."
+  "budget_notes": "A harbor luxury room is roughly $350–800, more at the EDITION on a weekend. The Retreat is a separate, much higher number and not assumed here. The car, fuel, and one good dinner per day matter as much as the room. The Blue Lagoon is a prepaid ticket. Golden Circle parking and the Hallgrímskirkja tower are small. Reynisfjara is free and unforgiving.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Harpa_Concert_Hall%2C_Reykjavik.jpg/960px-Harpa_Concert_Hall%2C_Reykjavik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Harpa (concert hall)",
+    "page": "https://en.wikipedia.org/wiki/Harpa_(concert_hall)"
+  }
 }

@@ -42,7 +42,12 @@
       "why": "A hotel in the forest above the city, not a base in Gion. Budget a 30- to 40-minute transfer from Kyoto Station each time you go in. The view is trees and a garden.",
       "price_range": "$1,200–2,500",
       "url": "https://www.aman.com/resorts/aman-kyoto",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://www.aman.com/sites/default/files/2021-02/Aman-Kyoto_Homepage_1.jpg",
+        "title": "Aman Kyoto"
+      },
+      "image_url": "https://www.aman.com/sites/default/files/2021-02/Aman-Kyoto_Homepage_1.jpg"
     },
     {
       "name": "Hiiragiya",
@@ -67,7 +72,14 @@
         "Dinner in the hotel. Hiiragiya's kaiseki is the reason to be there. Do not book a second dinner."
       ],
       "tips": "Tell Aman in advance which hours you want a car. The hills are not a casual subway hop.",
-      "wiki_title": "Kamo River"
+      "wiki_title": "Kamo River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kamogawa_sakura.jpg/960px-Kamogawa_sakura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Kamo_River",
+        "title": "Kamo River"
+      }
     },
     {
       "day": 2,
@@ -82,7 +94,14 @@
         "A quiet evening. Gion is a walk from Hiiragiya and a plan from Aman. See it once, without a performance unless you booked one."
       ],
       "tips": "The temple sits on a hill. The street back down is the pretty one and the crowded one.",
-      "wiki_title": "Kiyomizu-dera"
+      "wiki_title": "Kiyomizu-dera",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Kiyomizu-dera",
+        "title": "Kiyomizu-dera"
+      }
     },
     {
       "day": 3,
@@ -97,7 +116,14 @@
         "Dinner at the hotel again if you are at the ryokan. One restaurant night is plenty on this trip."
       ],
       "tips": "Arashiyama at opening is a different place from Arashiyama at 11 a.m.",
-      "wiki_title": "Arashiyama"
+      "wiki_title": "Arashiyama",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Arashiyama%2C_Part_II_-_Arashiyama7534.jpg/960px-Arashiyama%2C_Part_II_-_Arashiyama7534.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 389,
+        "page": "https://en.wikipedia.org/wiki/Arashiyama",
+        "title": "Arashiyama"
+      }
     },
     {
       "day": 4,
@@ -112,7 +138,14 @@
         "The shinkansen or the Haruka to the airport. Eat before you go if dinner was your habit; station food is a backup."
       ],
       "tips": "Do not schedule Fushimi Inari on the way to a train. The mountain of gates takes longer than a cab detour.",
-      "wiki_title": "Fushimi Inari-taisha"
+      "wiki_title": "Fushimi Inari-taisha",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
+        "title": "Fushimi Inari-taisha"
+      }
     }
   ],
   "attractions": [
@@ -120,37 +153,79 @@
       "name": "Kiyomizu-dera",
       "why": "The wooden stage over the hillside. The Higashiyama temple to see if you see one.",
       "tip": "Early. The lane below it is the crowd.",
-      "wiki_title": "Kiyomizu-dera"
+      "wiki_title": "Kiyomizu-dera",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Kiyomizu-dera",
+        "title": "Kiyomizu-dera"
+      }
     },
     {
       "name": "Kamo River",
       "why": "The city's water. Couples sit on the banks in season. It is a river, and it is the correct answer to 'what water is in Kyoto?'",
       "tip": "Walk a section near Pontocho rather than trying to follow it for miles.",
-      "wiki_title": "Kamo River"
+      "wiki_title": "Kamo River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kamogawa_sakura.jpg/960px-Kamogawa_sakura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Kamo_River",
+        "title": "Kamo River"
+      }
     },
     {
       "name": "Arashiyama",
       "why": "The western edge: bamboo, a river, and hills.",
       "tip": "A morning, not a full day added to a temple list.",
-      "wiki_title": "Arashiyama"
+      "wiki_title": "Arashiyama",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Arashiyama%2C_Part_II_-_Arashiyama7534.jpg/960px-Arashiyama%2C_Part_II_-_Arashiyama7534.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 389,
+        "page": "https://en.wikipedia.org/wiki/Arashiyama",
+        "title": "Arashiyama"
+      }
     },
     {
       "name": "Bamboo Forest (Kyoto)",
       "why": "The grove everyone means when they say Arashiyama.",
       "tip": "It is short. Go early and then do something else nearby or leave.",
-      "wiki_title": "Bamboo Forest (Kyoto)"
+      "wiki_title": "Bamboo Forest (Kyoto)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bamboo_Park%2C_Kyoto_Japan%3B_by_Don_Ramey_Logan.jpg/960px-Bamboo_Park%2C_Kyoto_Japan%3B_by_Don_Ramey_Logan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Bamboo_Forest_(Kyoto)",
+        "title": "Bamboo Forest (Kyoto)"
+      }
     },
     {
       "name": "Fushimi Inari-taisha",
       "why": "The torii gates. Worth it on a day you can give it, not on a transfer day.",
       "tip": "Walk uphill until the crowd thins. You do not have to reach the summit.",
-      "wiki_title": "Fushimi Inari-taisha"
+      "wiki_title": "Fushimi Inari-taisha",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
+        "title": "Fushimi Inari-taisha"
+      }
     },
     {
       "name": "Philosopher's Walk",
       "why": "A canal path in the northern east of the city. Best in blossom or autumn, ordinary and still pleasant otherwise.",
       "tip": "Pair it with nothing huge. It is a walk.",
-      "wiki_title": "Philosopher's Walk"
+      "wiki_title": "Philosopher's Walk",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Japan_Kyoto_philosophers_walk_DSC00297.jpg/960px-Japan_Kyoto_philosophers_walk_DSC00297.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Philosopher%27s_Walk",
+        "title": "Philosopher's Walk"
+      }
     }
   ],
   "scenic_routes": [
@@ -222,32 +297,72 @@
       "name": "Kiyomizu-dera",
       "city": "Kyoto",
       "country": "Japan",
-      "wiki_title": "Kiyomizu-dera"
+      "wiki_title": "Kiyomizu-dera",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Kiyomizu-dera",
+        "title": "Kiyomizu-dera"
+      }
     },
     {
       "name": "Kamo River",
       "city": "Kyoto",
       "country": "Japan",
-      "wiki_title": "Kamo River"
+      "wiki_title": "Kamo River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kamogawa_sakura.jpg/960px-Kamogawa_sakura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Kamo_River",
+        "title": "Kamo River"
+      }
     },
     {
       "name": "Arashiyama",
       "city": "Kyoto",
       "country": "Japan",
-      "wiki_title": "Arashiyama"
+      "wiki_title": "Arashiyama",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Arashiyama%2C_Part_II_-_Arashiyama7534.jpg/960px-Arashiyama%2C_Part_II_-_Arashiyama7534.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 389,
+        "page": "https://en.wikipedia.org/wiki/Arashiyama",
+        "title": "Arashiyama"
+      }
     },
     {
       "name": "Fushimi Inari-taisha",
       "city": "Kyoto",
       "country": "Japan",
-      "wiki_title": "Fushimi Inari-taisha"
+      "wiki_title": "Fushimi Inari-taisha",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/960px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
+        "title": "Fushimi Inari-taisha"
+      }
     },
     {
       "name": "Philosopher's Walk",
       "city": "Kyoto",
       "country": "Japan",
-      "wiki_title": "Philosopher's Walk"
+      "wiki_title": "Philosopher's Walk",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Japan_Kyoto_philosophers_walk_DSC00297.jpg/960px-Japan_Kyoto_philosophers_walk_DSC00297.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Philosopher%27s_Walk",
+        "title": "Philosopher's Walk"
+      }
     }
   ],
-  "budget_notes": "All three hotels are luxury, and Aman and Hiiragiya's per-person meal rates can put a couple well above $1,000 a night. The Four Seasons is often the most straightforward room rate of the three. Taxis and the Aman car are the transport cost. Temple tickets are minor. Eating kaiseki out on top of a ryokan plan is how the budget doubles for no reason."
+  "budget_notes": "All three hotels are luxury, and Aman and Hiiragiya's per-person meal rates can put a couple well above $1,000 a night. The Four Seasons is often the most straightforward room rate of the three. Taxis and the Aman car are the transport cost. Temple tickets are minor. Eating kaiseki out on top of a ryokan plan is how the budget doubles for no reason.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Kiyomizu-dera",
+    "page": "https://en.wikipedia.org/wiki/Kiyomizu-dera"
+  }
 }

@@ -67,7 +67,14 @@
         "Dinner at the hotel the first night. You did not book a view in order to leave it at 6 p.m."
       ],
       "tips": "Valley-facing and forest-facing are different. Confirm the category.",
-      "wiki_title": "Banff Springs Hotel"
+      "wiki_title": "Banff Springs Hotel",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+        "title": "Banff Springs Hotel"
+      }
     },
     {
       "day": 2,
@@ -82,7 +89,14 @@
         "Hotel dinner or a taxi down to town and back up. Do not pretend the walk down is casual after a full day."
       ],
       "tips": "The gondola and the Rimrock are neighbors. From Banff Springs or Tunnel Mountain you still need a ride.",
-      "wiki_title": "Sulphur Mountain (Alberta)"
+      "wiki_title": "Sulphur Mountain (Alberta)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Day267jsulphurmountain.JPG/960px-Day267jsulphurmountain.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Sulphur_Mountain_(Alberta)",
+        "title": "Sulphur Mountain (Alberta)"
+      }
     },
     {
       "day": 3,
@@ -97,7 +111,14 @@
         "A quiet dinner. The view at dusk from the hotel is the second half of the day."
       ],
       "tips": "Moraine Lake Road is closed to private cars. A reservation or a tour seat is the only way up. 'We will just drive' is the plan that fails.",
-      "wiki_title": "Moraine Lake"
+      "wiki_title": "Moraine Lake",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Moraine_Lake_17092005.jpg/960px-Moraine_Lake_17092005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Moraine_Lake",
+        "title": "Moraine Lake"
+      }
     },
     {
       "day": 4,
@@ -112,7 +133,14 @@
         "Leave the mountains in daylight if you can. The park is the memory, not the airport mall."
       ],
       "tips": "Smoke, snow, and a full shuttle are all ordinary. The hotel view still counts.",
-      "wiki_title": "Bow River"
+      "wiki_title": "Bow River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bow_River_1.jpg/960px-Bow_River_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Bow_River",
+        "title": "Bow River"
+      }
     }
   ],
   "attractions": [
@@ -120,37 +148,79 @@
       "name": "Banff Springs Hotel",
       "why": "The view hotel and, if you are staying elsewhere, the castle to look at.",
       "tip": "A valley-facing room is the point. A parking-lot room is a waste of the rate.",
-      "wiki_title": "Banff Springs Hotel"
+      "wiki_title": "Banff Springs Hotel",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+        "title": "Banff Springs Hotel"
+      }
     },
     {
       "name": "Sulphur Mountain (Alberta)",
       "why": "The gondola summit. Peaks in every direction when the air is clear.",
       "tip": "Buy the ticket when you can see the top. Cloud and smoke make it a short, pricey ride.",
-      "wiki_title": "Sulphur Mountain (Alberta)"
+      "wiki_title": "Sulphur Mountain (Alberta)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Day267jsulphurmountain.JPG/960px-Day267jsulphurmountain.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Sulphur_Mountain_(Alberta)",
+        "title": "Sulphur Mountain (Alberta)"
+      }
     },
     {
       "name": "Moraine Lake",
       "why": "The other famous turquoise, and the one you cannot casually drive to.",
       "tip": "Shuttle reservation, or do not go. The lakeshore is the visit.",
-      "wiki_title": "Moraine Lake"
+      "wiki_title": "Moraine Lake",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Moraine_Lake_17092005.jpg/960px-Moraine_Lake_17092005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Moraine_Lake",
+        "title": "Moraine Lake"
+      }
     },
     {
       "name": "Lake Louise, Alberta",
       "why": "The backup famous lake, served by a bus from town.",
       "tip": "Go early. The shore path, not necessarily the teahouse hike.",
-      "wiki_title": "Lake Louise, Alberta"
+      "wiki_title": "Lake Louise, Alberta",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Lake_Louise_17092005_%28cropped%29.jpg/960px-Lake_Louise_17092005_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 435,
+        "page": "https://en.wikipedia.org/wiki/Lake_Louise,_Alberta",
+        "title": "Lake Louise, Alberta"
+      }
     },
     {
       "name": "Johnston Creek (Alberta)",
       "why": "The canyon walk, a good last morning.",
       "tip": "Lower falls if you are short on time. The catwalk is slick when it is cold.",
-      "wiki_title": "Johnston Creek (Alberta)"
+      "wiki_title": "Johnston Creek (Alberta)",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/JohnstonCanyonUpperFalls.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 533,
+        "height": 800,
+        "page": "https://en.wikipedia.org/wiki/Johnston_Creek_(Alberta)",
+        "title": "Johnston Creek (Alberta)"
+      }
     },
     {
       "name": "Bow River",
       "why": "The water in the valley the castle looks at.",
       "tip": "A flat walk, useful when the shuttle days are done.",
-      "wiki_title": "Bow River"
+      "wiki_title": "Bow River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bow_River_1.jpg/960px-Bow_River_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Bow_River",
+        "title": "Bow River"
+      }
     }
   ],
   "scenic_routes": [
@@ -222,32 +292,72 @@
       "name": "Banff Springs Hotel",
       "city": "Banff",
       "country": "Canada",
-      "wiki_title": "Banff Springs Hotel"
+      "wiki_title": "Banff Springs Hotel",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+        "title": "Banff Springs Hotel"
+      }
     },
     {
       "name": "Sulphur Mountain",
       "city": "Banff",
       "country": "Canada",
-      "wiki_title": "Sulphur Mountain (Alberta)"
+      "wiki_title": "Sulphur Mountain (Alberta)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Day267jsulphurmountain.JPG/960px-Day267jsulphurmountain.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Sulphur_Mountain_(Alberta)",
+        "title": "Sulphur Mountain (Alberta)"
+      }
     },
     {
       "name": "Moraine Lake",
       "city": "Lake Louise",
       "country": "Canada",
-      "wiki_title": "Moraine Lake"
+      "wiki_title": "Moraine Lake",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Moraine_Lake_17092005.jpg/960px-Moraine_Lake_17092005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Moraine_Lake",
+        "title": "Moraine Lake"
+      }
     },
     {
       "name": "Lake Louise",
       "city": "Lake Louise",
       "country": "Canada",
-      "wiki_title": "Lake Louise, Alberta"
+      "wiki_title": "Lake Louise, Alberta",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Lake_Louise_17092005_%28cropped%29.jpg/960px-Lake_Louise_17092005_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 435,
+        "page": "https://en.wikipedia.org/wiki/Lake_Louise,_Alberta",
+        "title": "Lake Louise, Alberta"
+      }
     },
     {
       "name": "Bow River",
       "city": "Banff",
       "country": "Canada",
-      "wiki_title": "Bow River"
+      "wiki_title": "Bow River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bow_River_1.jpg/960px-Bow_River_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Bow_River",
+        "title": "Bow River"
+      }
     }
   ],
-  "budget_notes": "A view room at the Springs is often $400–900. The Rimrock and Buffalo Mountain Lodge can be less and still face the right direction. Shuttles are modest until a private taxi up and down the hill every night becomes the plan. One hotel dinner is worth it. A missed Moraine reservation is free to replace with Louise. Do not buy a tour on top of a shuttle you already hold."
+  "budget_notes": "A view room at the Springs is often $400–900. The Rimrock and Buffalo Mountain Lodge can be less and still face the right direction. Shuttles are modest until a private taxi up and down the hill every night becomes the plan. One hotel dinner is worth it. A missed Moraine reservation is free to replace with Louise. Do not buy a tour on top of a shuttle you already hold.",
+  "card_image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "title": "Banff Springs Hotel",
+    "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel"
+  }
 }

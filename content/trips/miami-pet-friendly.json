@@ -34,7 +34,12 @@
       "why": "A known dog hotel: up to two dogs, each under 50 pounds, no pet fee on the hotel's published policy, with beds and bowls. Dogs stay leashed, do not sit by the pool, and are not left loose in the room. The hotel itself says pets are not allowed on the beach. Often $400-900.",
       "price_range": "$400-900",
       "url": "https://www.1hotels.com/south-beach",
-      "url_kind": "official"
+      "url_kind": "official",
+      "image": {
+        "src": "https://www.1hotels.com/sites/1hotels.com/files/brandfolder/7b9bx9cbk65j9ngxk35fq7bv/Main_Pool_4w1440.png",
+        "title": "1 Hotel South Beach"
+      },
+      "image_url": "https://www.1hotels.com/sites/1hotels.com/files/brandfolder/7b9bx9cbk65j9ngxk35fq7bv/Main_Pool_4w1440.png"
     },
     {
       "name": "The Betsy",
@@ -67,7 +72,14 @@
         "Dinner you can reach on foot, early. Patio seating is a question to ask, not a right."
       ],
       "tips": "A 50-pound limit at 1 Hotel means 50 pounds. Weigh the dog before you fly.",
-      "wiki_title": "South Beach"
+      "wiki_title": "South Beach",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ocean_drive_day_2009j.JPG/960px-Ocean_drive_day_2009j.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 369,
+        "page": "https://en.wikipedia.org/wiki/South_Beach",
+        "title": "South Beach"
+      }
     },
     {
       "day": 2,
@@ -82,7 +94,14 @@
         "An early dinner. The Betsy's Ocean Drive block is busier; Surfcomber and 1 Hotel are a slightly easier exit."
       ],
       "tips": "Do not leave the dog on a balcony. It is an old-hotel temptation and a bad idea.",
-      "wiki_title": "Miami Beach, Florida"
+      "wiki_title": "Miami Beach, Florida",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ocean_drive_day_2009j.JPG/960px-Ocean_drive_day_2009j.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 369,
+        "page": "https://en.wikipedia.org/wiki/Miami_Beach,_Florida",
+        "title": "Miami Beach, Florida"
+      }
     },
     {
       "day": 3,
@@ -112,7 +131,14 @@
         "Eat. Give the dog water. The rest is a terminal."
       ],
       "tips": "A third-party booking at The Betsy may have added the pet fee you thought you had avoided. Direct means direct.",
-      "wiki_title": "Miami"
+      "wiki_title": "Miami",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Miami%2C_Florida%2C_Skyline_4.jpg/960px-Miami%2C_Florida%2C_Skyline_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 321,
+        "page": "https://en.wikipedia.org/wiki/Miami",
+        "title": "Miami"
+      }
     }
   ],
   "attractions": [
@@ -246,8 +272,19 @@
       "name": "South Beach",
       "city": "Miami Beach",
       "country": "United States",
-      "wiki_title": "South Beach"
+      "wiki_title": "South Beach",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ocean_drive_day_2009j.JPG/960px-Ocean_drive_day_2009j.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 369,
+        "page": "https://en.wikipedia.org/wiki/South_Beach",
+        "title": "South Beach"
+      }
     }
   ],
-  "budget_notes": "Rooms often run $250-800, more at 1 Hotel in winter. The pet fee is $0 at 1 Hotel and the Surfcomber on their current published rules, and $0 at The Betsy only when you book direct. Food is ordinary South Beach pricing plus the occasional room-service night. A dog daycare, if you want a full human day, is the extra line. The beach chair is the one thing you are not buying for the dog."
+  "budget_notes": "Rooms often run $250-800, more at 1 Hotel in winter. The pet fee is $0 at 1 Hotel and the Surfcomber on their current published rules, and $0 at The Betsy only when you book direct. Food is ordinary South Beach pricing plus the occasional room-service night. A dog daycare, if you want a full human day, is the extra line. The beach chair is the one thing you are not buying for the dog.",
+  "card_image": {
+    "src": "https://www.1hotels.com/sites/1hotels.com/files/brandfolder/7b9bx9cbk65j9ngxk35fq7bv/Main_Pool_4w1440.png",
+    "title": "1 Hotel South Beach"
+  }
 }
