@@ -24,7 +24,10 @@ log = logging.getLogger("tripassembler")
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 STATIC_DIR = os.path.join(ROOT_DIR, "static")
 LEGACY_DIR = os.path.join(ROOT_DIR, "legacy_pages")
+CONTENT_DIR = os.path.join(ROOT_DIR, "content", "trips")
 STYLES_PATH = os.path.join(STATIC_DIR, "styles.css")
+# Curated legacy trips changed together; sitemap lastmod uses this date.
+CONTENT_LASTMOD = "2026-11-22"
 HOME_TEMPLATE = os.path.join(STATIC_DIR, "home.html")
 
 PAGES_DIR = os.getenv("PAGES_DIR", "/opt/render/project/src/pages")
@@ -39,7 +42,9 @@ MAPS_KEY = os.getenv("GOOGLE_MAPS_API_KEY", "")
 # Maps Embed API allows up to 20 intermediate waypoints plus origin and destination.
 MAX_WAYPOINTS = 20
 MODEL = "gpt-4o-mini"
-MAX_OUTPUT_TOKENS = 2400
+MAX_OUTPUT_TOKENS = 4000
+# Hotel og:image lookups hit the open web. Tests turn this off.
+FETCH_HOTEL_IMAGES = True
 
 # In-process jobs are enough for a single Render instance. A restart forgets them.
 JOBS = {}
@@ -55,13 +60,12 @@ _IMAGE_NEGATIVE_TTL = 6 * 3600
 _image_cache = {}
 _cache_loaded = False
 
-# Served pages (legacy files and older generated HTML) get one pass that adds
-# photos, related trips, and the current tagline. The marker makes that pass idempotent.
+# Served disk pages get one pass that strips generic city heroes, refreshes
+# related trips, and applies the current tagline. The marker makes it idempotent.
 TAGLINE = "Assemble the perfect Trip"
-# v2 drops paintings, pre-1990 photos, and pictures of the wrong place.
-# Older pages still say <!-- ta-enhanced --> and are rebuilt on the next view.
-ENHANCED_MARKER = "<!-- ta-enhanced v2 -->"
-ASSIGN_VERSION = 2
+# v3 removes generic city heroes. v2 and the original marker are rebuilt on the next view.
+ENHANCED_MARKER = "<!-- ta-enhanced v3 -->"
+ASSIGN_VERSION = 3
 ENHANCE_TIMEOUT = 6.0
 RELATED_LIMIT = 6
 _page_mem = {}
@@ -108,17 +112,35 @@ Schema:
 {
   "title": "appealing title",
   "location": "City or region, Country",
-  "wiki_title": "English Wikipedia article for the destination, or empty",
-  "summary": "2-3 sentence overview",
+  "summary": "2-3 sentence overview a traveler would bookmark",
+  "who": "who this trip is for",
+  "best_time": "best months or season, and why",
+  "length_label": "4 nights",
+  "nights": 4,
+  "budget_lodging": "$ per night for lodging",
+  "budget_daily": "$ per day total",
   "constraints": ["constraint", "constraint", "constraint"],
+  "neighborhoods": [
+    {"name": "neighborhood", "why": "why stay here for this trip"}
+  ],
   "hotels": [
-    {"name": "", "why": "", "price_range": "$ per night", "area": "neighborhood", "url": "https://"}
+    {"name": "real property", "why": "why it fits this theme and budget", "price_range": "$ per night", "area": "neighborhood", "url": "https://"}
   ],
   "itinerary": [
-    {"day": 1, "title": "theme", "description": "2 sentences", "activities": ["specific", "specific", "specific"], "tips": "practical tip", "activity_urls": ["https://"], "wiki_title": "English Wikipedia article for the day's main sight, or empty"}
+    {"day": 1, "title": "theme", "description": "2 sentences", "morning": "specific place", "afternoon": "specific place", "evening": "food or neighborhood", "activities": ["morning thing", "afternoon thing", "evening thing"], "tips": "practical tip", "activity_urls": [], "wiki_title": "exact English Wikipedia title of the day's main sight, or empty"}
   ],
+  "attractions": [
+    {"name": "specific sight", "why": "one line", "tip": "one practical tip", "wiki_title": "exact English Wikipedia article title, or empty"}
+  ],
+  "scenic_routes": [
+    {"name": "walk, drive, or train", "detail": "what you see", "distance": "distance or time"}
+  ],
+  "food": [
+    {"name": "dish or meal", "where": "specific area or market", "note": "what to order or expect"}
+  ],
+  "tips": ["practical tip"],
   "map_places": [
-    {"name": "Place", "city": "City", "country": "Country", "wiki_title": "English Wikipedia article title, or empty"}
+    {"name": "Place", "city": "City", "country": "Country", "wiki_title": "exact English Wikipedia article title, or empty"}
   ],
   "faqs": [{"question": "", "answer": ""}],
   "transport": "how to get around",
@@ -126,12 +148,16 @@ Schema:
 }
 
 Rules:
-- Match the requested destination, length, budget, group, and must-haves.
-- 2 or 3 real hotels or apartments with believable nightly prices and a booking or official URL.
-- Itinerary length matches the request. Each day: short description, 3 specific activities, one tip.
+- Match the requested destination, length, budget, group, and must-haves. If a constraint is a poor fit (no ocean in an inland city, pets rarely allowed), say so and plan the closest honest version.
+- 3 real, currently operating hotels or apartments that fit the theme and budget. Name famous or long-established properties. If unsure a property fits, pick another.
+- Hotel url: the official website only when you know that exact URL. Otherwise use a Google Maps search for the exact name and city: https://www.google.com/maps/search/?api=1&query=Property+Name+City . Never invent a direct URL. Do not use another property's photo or link.
+- 1 or 2 neighborhoods with why they fit.
+- Itinerary length matches the request. Each day has morning, afternoon, and evening with specific real places.
+- 5 to 8 attractions with a one-line why and a tip. wiki_title is the exact English Wikipedia article title of THAT place, or "" if you are not sure. Never use the city article.
+- 2 or 3 scenic routes or day trips with distance or time.
+- 3 or 4 food highlights, 3 or 4 practical tips, 3 to 5 FAQs.
 - map_places: 4 to 6 on-the-ground stops in visit order, inside the destination only. No home airports or overseas connections.
-- wiki_title fields are exact English Wikipedia article titles when you know them, otherwise "".
-- 3 short practical FAQs.
+- Do not include a destination-wide hero image.
 - JSON only.
 
 Trip request:
@@ -301,6 +327,41 @@ def legacy_slugs():
             slugs.append(slug)
     slugs.sort()
     return slugs
+
+
+def curated_path(slug):
+    return os.path.join(CONTENT_DIR, slug + ".json")
+
+
+def curated_slugs():
+    if not os.path.isdir(CONTENT_DIR):
+        return []
+    slugs = []
+    for name in os.listdir(CONTENT_DIR):
+        if not name.endswith(".json"):
+            continue
+        slug = name[:-5]
+        if _SLUG_RE.fullmatch(slug):
+            slugs.append(slug)
+    slugs.sort()
+    return slugs
+
+
+def load_curated(slug):
+    if not _SLUG_RE.fullmatch(slug or ""):
+        return None
+    path = curated_path(slug)
+    if not os.path.isfile(path) or not _inside(path, CONTENT_DIR):
+        return None
+    try:
+        with open(path, encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return None
+    if not isinstance(data, dict):
+        return None
+    data["slug"] = slug
+    return data
 
 
 def resolve_page_file(raw):
@@ -474,6 +535,9 @@ def _parse_query(data):
     for page in ordered:
         if not isinstance(page, dict) or "missing" in page:
             continue
+        props = page.get("pageprops") or {}
+        if isinstance(props, dict) and "disambiguation" in props:
+            continue
         thumb = page.get("thumbnail") or {}
         image = _wiki_image(
             thumb.get("source"),
@@ -521,18 +585,42 @@ async def _get_json(http, url, params=None):
     return None
 
 
+def _norm_title(value):
+    text = str(value or "").replace("_", " ")
+    return re.sub(r"\s+", " ", text).strip().casefold()
+
+
+def titles_match(requested, resolved):
+    """True when two Wikipedia titles are the same article name."""
+    left = _norm_title(requested)
+    right = _norm_title(resolved)
+    return bool(left) and left == right
+
+
 async def fetch_by_title(http, title):
-    """Exact article via the MediaWiki API, asking for a 640px thumbnail."""
+    """Lead image of the exact article. A redirect to a different title is a miss."""
     data = await _get_json(http, WIKI_API, {
         "action": "query",
         "titles": title,
-        "prop": "pageimages|info",
+        "prop": "pageimages|info|pageprops",
         "inprop": "url",
         "pithumbsize": "640",
         "redirects": "1",
         "format": "json",
     })
-    return _parse_query(data)
+    if not isinstance(data, dict):
+        return None
+    query = data.get("query") or {}
+    for item in query.get("redirects") or []:
+        if not isinstance(item, dict):
+            continue
+        # "NYC" -> "New York City" is a different article. Do not borrow its photo.
+        if not titles_match(title, item.get("to")):
+            return None
+    image = _parse_query(data)
+    if not image or not titles_match(title, image.get("title")):
+        return None
+    return image
 
 
 async def fetch_summary(http, title):
@@ -567,19 +655,18 @@ async def fetch_search(http, query):
 
 
 async def lookup_image(http, wiki_title="", query=""):
-    """One image for a stop or destination. Misses return None and never raise."""
+    """Lead image of one exact Wikipedia article. Search is never used.
+
+    `query` is ignored on purpose: a search can return a photo of a different place.
+    """
     title = opt_text(wiki_title, 120)
-    query = opt_text(query, 160)
-    image = None
-    if title:
-        image = await fetch_by_title(http, title)
-        if not image:
-            image = await fetch_summary(http, title)
-    if not image:
-        search_for = query or title
-        if search_for and (not title or search_for.casefold() != title.casefold()):
-            image = await fetch_search(http, search_for)
-    return image
+    if not title:
+        return None
+    try:
+        return await fetch_by_title(http, title)
+    except Exception:
+        log.info("exact wikipedia lookup failed for %s", title, exc_info=True)
+        return None
 
 
 # Maps, flags, logos, and icons are not trip photos. Match the file name, not the city name.
@@ -1362,7 +1449,11 @@ def _assignment_lock():
 
 
 async def assign_hero_image(info, avoid_files=None, timeout=6.0, extra_queries=None):
-    """Give this slug a photo of its city that other pages of that city are not using."""
+    """Retired. Generic city heroes are not shown.
+
+    The pool builder stays importable, but nothing on the request path selects a city photo.
+    """
+    return None
     slug = info.get("slug") or ""
     loc = location_key(info)
     if not slug or not loc:
@@ -1418,7 +1509,8 @@ async def assign_hero_image(info, avoid_files=None, timeout=6.0, extra_queries=N
 
 
 def assigned_image(slug):
-    """The photo already chosen for a page, from memory or the on-disk assignment file."""
+    """City-pool photos are retired, including ones cached under a page slug."""
+    return None
     if not slug:
         return None
     image, hit = cache_get("slug:" + slug.casefold())
@@ -1599,81 +1691,83 @@ def _without_used_photo(image, used):
     return image
 
 
+def _exact_image(image, wiki_title):
+    """Keep a photo only when it is the lead image of this exact article."""
+    if not isinstance(image, dict) or not safe_url(image.get("src")):
+        return None
+    if not opt_text(wiki_title, 120):
+        return None
+    if image.get("title") and not titles_match(wiki_title, image.get("title")):
+        return None
+    return image
+
+
 async def attach_images(assembly, records, slug=""):
+    """Photos of named sights only. No destination-wide hero."""
     specs = []
+    assembly.pop("hero_image", None)
     for index, record in enumerate(records[:8]):
         wiki = opt_text(record.get("wiki_title"), 120)
-        label = record.get("label") or ""
-        if wiki or label:
-            specs.append((f"stop:{index}", wiki, label or wiki))
+        if wiki and not _exact_image(record.get("image"), wiki):
+            specs.append((f"stop:{index}", wiki, wiki))
+        elif isinstance(record, dict) and not wiki:
+            record.pop("image", None)
     itinerary = assembly.get("itinerary") if isinstance(assembly.get("itinerary"), list) else []
     for index, day in enumerate(itinerary):
         if not isinstance(day, dict):
             continue
         wiki = opt_text(day.get("wiki_title"), 120)
-        if wiki:
+        if wiki and not _exact_image(day.get("image"), wiki):
             specs.append((f"day:{index}", wiki, wiki))
+        elif not wiki:
+            day.pop("image", None)
+    attractions = assembly.get("attractions") if isinstance(assembly.get("attractions"), list) else []
+    for index, attraction in enumerate(attractions):
+        if not isinstance(attraction, dict):
+            continue
+        wiki = opt_text(attraction.get("wiki_title"), 120)
+        if wiki and not _exact_image(attraction.get("image"), wiki):
+            specs.append((f"attraction:{index}", wiki, wiki))
+        elif not wiki:
+            attraction.pop("image", None)
     try:
         found = await resolve_images(specs)
     except Exception:
         log.warning("image attachment failed", exc_info=True)
         found = {}
-    stop_files = set()
+
+    def take(image, wiki):
+        return _exact_image(image, wiki)
+
     for index, record in enumerate(records[:8]):
-        image = found.get(f"stop:{index}")
-        if not isinstance(image, dict) or not image.get("src"):
-            continue
-        key = image.get("file") or photo_file_key(image.get("src"))
-        if key and key in stop_files:
-            continue
-        if key:
-            stop_files.add(key)
-        record["image"] = image
-    title = str(assembly.get("title") or "").strip()
-    location = opt_text(assembly.get("location"), 160)
-    info = describe_trip(slug, title, location)
-    hero = None
-    if slug and location_key(info):
-        try:
-            hero = await assign_hero_image(info, avoid_files=stop_files)
-        except Exception:
-            log.warning("unique hero failed", exc_info=True)
-            hero = None
-    if not hero:
-        hero_wiki = opt_text(assembly.get("wiki_title"), 120)
-        try:
-            fallback = await resolve_images([("hero", hero_wiki, hero_wiki or location or title)])
-        except Exception:
-            fallback = {}
-        hero = fallback.get("hero")
-        hero_key = photo_file_key(hero.get("src")) if isinstance(hero, dict) else ""
-        if hero_key and hero_key in stop_files:
-            hero = None
-        elif hero and slug:
-            remember_image(hero, slug)
-    if hero:
-        assembly["hero_image"] = hero
-        hero_key = hero.get("file") or photo_file_key(hero.get("src"))
-    else:
-        hero_key = ""
+        wiki = record.get("wiki_title") if isinstance(record, dict) else ""
+        image = take(found.get(f"stop:{index}"), wiki) or _exact_image(
+            record.get("image") if isinstance(record, dict) else None, wiki
+        )
+        if image and isinstance(record, dict):
+            record["image"] = image
+        elif isinstance(record, dict):
+            record.pop("image", None)
     for index, day in enumerate(itinerary):
         if not isinstance(day, dict):
             continue
-        image = found.get(f"day:{index}")
-        if not isinstance(image, dict) or not image.get("src"):
+        image = take(found.get(f"day:{index}"), day.get("wiki_title")) or _exact_image(
+            day.get("image"), day.get("wiki_title")
+        )
+        if image:
+            day["image"] = image
+        else:
+            day.pop("image", None)
+    for index, attraction in enumerate(attractions):
+        if not isinstance(attraction, dict):
             continue
-        key = image.get("file") or photo_file_key(image.get("src"))
-        if key and key == hero_key:
-            continue
-        day["image"] = image
-    if hero_key:
-        for record in records[:8]:
-            image = record.get("image")
-            if not isinstance(image, dict):
-                continue
-            key = image.get("file") or photo_file_key(image.get("src"))
-            if key == hero_key:
-                record.pop("image", None)
+        image = take(found.get(f"attraction:{index}"), attraction.get("wiki_title")) or _exact_image(
+            attraction.get("image"), attraction.get("wiki_title")
+        )
+        if image:
+            attraction["image"] = image
+        else:
+            attraction.pop("image", None)
 
 
 def photo_figure(image, alt, css_class):
@@ -1766,23 +1860,193 @@ def map_block_html(records, location, map_url, open_url):
     return heading + iframe + link_html + stops_html
 
 
+def _hotel_initial(name):
+    text = re.sub(r"[^A-Za-z0-9]", "", str(name or ""))
+    return (text[:1] or "H").upper()
+
+
+def hotel_link_label(hotel):
+    url = str((hotel or {}).get("url") or "")
+    kind = str((hotel or {}).get("url_kind") or "")
+    if "google.com/maps" in url:
+        return "View on map"
+    if "booking.com/searchresults" in url or "booking.com/search" in url:
+        return "Search on Booking.com"
+    if kind == "official":
+        return "Official site"
+    return "Book / View"
+
+
+def hotel_media_html(hotel):
+    """Official-site preview when we stored one. Otherwise a letter placeholder."""
+    image = hotel.get("image") if isinstance(hotel.get("image"), dict) else {}
+    src = safe_url(image.get("src") or hotel.get("image_url"))
+    name = str(hotel.get("name") or "Stay")
+    if src:
+        alt = esc(image.get("title") or name)
+        return (
+            f'<img class="stay-thumb" src="{src}" width="84" height="84" alt="{alt}" '
+            f'loading="lazy" decoding="async">'
+        )
+    return f'<div class="stay-placeholder" aria-hidden="true">{esc(_hotel_initial(name))}</div>'
+
+
 def hotels_to_html(hotels):
     parts = []
     for h in hotels or []:
         if not isinstance(h, dict):
             continue
         url = safe_url(h.get("url"))
-        link = f' <a href="{url}" target="_blank" rel="noopener noreferrer">Book / View</a>' if url else ""
-        parts.append(
-            "<p><strong>{}</strong> ({}) — {} ({}){}</p>".format(
-                esc(h.get("name", "")),
-                esc(h.get("area", "")),
-                esc(h.get("why", "")),
-                esc(h.get("price_range", "")),
-                link,
+        link = ""
+        if url:
+            link = (
+                f'<p class="stay-link"><a href="{url}" target="_blank" rel="noopener noreferrer">'
+                f'{esc(hotel_link_label(h))}</a></p>'
             )
+        area = str(h.get("area") or "").strip()
+        price = str(h.get("price_range") or "").strip()
+        meta = " · ".join(bit for bit in (area, price) if bit)
+        meta_html = f'<p class="stay-meta">{esc(meta)}</p>' if meta else ""
+        parts.append(
+            '<article class="stay">'
+            f'{hotel_media_html(h)}'
+            '<div class="stay-body">'
+            f'<h3>{esc(h.get("name", ""))}</h3>'
+            f"{meta_html}"
+            f'<p>{esc(h.get("why", ""))}</p>'
+            f"{link}"
+            "</div></article>"
         )
     return "".join(parts)
+
+
+def _labeled_bits(pairs):
+    bits = []
+    for label, value in pairs:
+        text = " ".join(str(value or "").split())
+        if text:
+            bits.append(f"<p><strong>{esc(label)}.</strong> {esc(text)}</p>")
+    return "".join(bits)
+
+
+def facts_to_html(assembly):
+    budget = assembly.get("budget") if isinstance(assembly.get("budget"), dict) else {}
+    lodging = budget.get("lodging_per_night") or assembly.get("budget_lodging") or ""
+    daily = budget.get("per_day_total") or assembly.get("budget_daily") or ""
+    money = " · ".join(
+        bit for bit in (
+            f"{lodging} lodging" if str(lodging).strip() else "",
+            f"{daily} per day" if str(daily).strip() else "",
+        ) if bit
+    )
+    length = assembly.get("length_label") or (
+        f"{assembly.get('nights')} nights" if assembly.get("nights") else ""
+    )
+    return _labeled_bits((
+        ("Who it's for", assembly.get("who")),
+        ("Best time", assembly.get("best_time")),
+        ("Suggested length", length),
+        ("Budget", money),
+    ))
+
+
+def neighborhoods_to_html(items):
+    parts = []
+    for item in items or []:
+        if not isinstance(item, dict) or not item.get("name"):
+            continue
+        parts.append(f"<h3>{esc(item.get('name'))}</h3><p>{esc(item.get('why'))}</p>")
+    if not parts:
+        return ""
+    return '<div class="card"><h2>Where to stay</h2>' + "".join(parts) + "</div>"
+
+
+def attractions_to_html(items):
+    parts = []
+    for item in items or []:
+        if not isinstance(item, dict) or not item.get("name"):
+            continue
+        image = item.get("image") if isinstance(item.get("image"), dict) else None
+        media = ""
+        attr = ""
+        if image and safe_url(image.get("src")):
+            src = safe_url(image.get("src"))
+            alt = esc(image.get("title") or item.get("name"))
+            media = (
+                f'<img class="attraction-thumb" src="{src}" width="96" height="96" alt="{alt}" '
+                f'loading="lazy" decoding="async">'
+            )
+            page = safe_url(image.get("page"))
+            if page:
+                credit = image.get("title") or item.get("name")
+                attr = (
+                    f'<p class="wiki-attr-line"><a href="{page}" target="_blank" '
+                    f'rel="noopener noreferrer">{esc(credit)}</a> · Wikipedia</p>'
+                )
+        tip = str(item.get("tip") or "").strip()
+        tip_html = f'<p class="tip"><em>{esc(tip)}</em></p>' if tip else ""
+        parts.append(
+            '<article class="attraction">'
+            f"{media}<div><h3>{esc(item.get('name'))}</h3>"
+            f"<p>{esc(item.get('why'))}</p>{tip_html}{attr}</div></article>"
+        )
+    if not parts:
+        return ""
+    return '<div class="card"><h2>Top attractions</h2>' + "".join(parts) + "</div>"
+
+
+def routes_to_html(items):
+    parts = []
+    for item in items or []:
+        if not isinstance(item, dict) or not item.get("name"):
+            continue
+        distance = str(item.get("distance") or "").strip()
+        meta = f'<p class="route-meta">{esc(distance)}</p>' if distance else ""
+        parts.append(
+            '<article class="route"><h3>'
+            f'{esc(item.get("name"))}</h3><p>{esc(item.get("detail"))}</p>{meta}</article>'
+        )
+    if not parts:
+        return ""
+    return '<div class="card"><h2>Scenic routes and day trips</h2>' + "".join(parts) + "</div>"
+
+
+def food_to_html(items):
+    parts = []
+    for item in items or []:
+        if isinstance(item, str) and item.strip():
+            parts.append(f"<li>{esc(item)}</li>")
+            continue
+        if not isinstance(item, dict):
+            continue
+        name = str(item.get("name") or "").strip()
+        where = str(item.get("where") or "").strip()
+        note = str(item.get("note") or "").strip()
+        if not (name or note):
+            continue
+        line = f"<strong>{esc(name)}</strong>" if name else ""
+        if where:
+            line += f" — {esc(where)}"
+        if note:
+            line += f". {esc(note)}"
+        parts.append(f"<li>{line}</li>")
+    if not parts:
+        return ""
+    return '<div class="card"><h2>Food and drink</h2><ul>' + "".join(parts) + "</ul></div>"
+
+
+def tips_to_html(items):
+    parts = []
+    for item in items or []:
+        text = item if isinstance(item, str) else ""
+        if isinstance(item, dict):
+            text = item.get("text") or item.get("tip") or ""
+        text = " ".join(str(text or "").split())
+        if text:
+            parts.append(f"<li>{esc(text)}</li>")
+    if not parts:
+        return ""
+    return '<div class="card"><h2>Practical tips</h2><ul>' + "".join(parts) + "</ul></div>"
 
 
 def itinerary_to_html(itinerary):
@@ -1810,12 +2074,18 @@ def itinerary_to_html(itinerary):
                 lis.append(f"<li>{text}</li>")
         description = d.get("description") or ""
         desc_html = f"<p>{esc(description)}</p>" if description else ""
+        periods = _labeled_bits((
+            ("Morning", d.get("morning")),
+            ("Afternoon", d.get("afternoon")),
+            ("Evening", d.get("evening")),
+        ))
         tips = d.get("tips") or ""
         tips_html = f"<p><em>{esc(tips)}</em></p>" if tips else ""
         photo = photo_figure(d.get("image"), str(d.get("title") or "Itinerary day"), "day-photo")
         parts.append(
             f'<div class="day">{photo}<h3>Day {esc(d.get("day", "?"))}: {esc(d.get("title", ""))}</h3>'
             f"{desc_html}"
+            f"{periods}"
             f'<ul>{"".join(lis)}</ul>'
             f"{tips_html}</div>"
         )
@@ -2193,7 +2463,9 @@ PAGE_TEMPLATE = """
     <h3 style="margin-top:0;">Key constraints</h3>
     <p>{constraints}</p>
     <p>{summary}</p>
+    {facts_html}
   </div>
+  {neighborhoods_html}
   <div class="card">
     {map_html}
   </div>
@@ -2205,10 +2477,14 @@ PAGE_TEMPLATE = """
     <h2>Suggested Itinerary</h2>
     {itinerary_html}
   </div>
+  {attractions_html}
+  {routes_html}
   <div class="card">
     <h2>Getting Around</h2>
     <p>{transport}</p>
   </div>
+  {food_html}
+  {tips_html}
   <div class="card">
     <h2>Budget Notes</h2>
     <p>{budget_notes}</p>
@@ -2224,24 +2500,138 @@ PAGE_TEMPLATE = """
   </div>
 </div>
 <footer>TripAssembler · Custom assemblies for real travel constraints · <a href="/sitemap.xml">Sitemap</a></footer>
-<!-- ta-enhanced v2 -->
+<!-- ta-enhanced v3 -->
 </body>
 </html>
 """
 
 
-def persist_assembly(assembly, records, slug="", created_at=None):
-    created_at = created_at or datetime.now(timezone.utc)
+def content_image_url(assembly, records):
+    """A photo of a named sight or the hotel's own preview. Never a city hero."""
+    candidates = []
+    for item in assembly.get("attractions") or []:
+        if isinstance(item, dict):
+            candidates.append(item.get("image"))
+    for record in records or []:
+        if isinstance(record, dict):
+            candidates.append(record.get("image"))
+    for day in assembly.get("itinerary") or []:
+        if isinstance(day, dict):
+            candidates.append(day.get("image"))
+    for hotel in assembly.get("hotels") or []:
+        if isinstance(hotel, dict):
+            candidates.append(hotel.get("image"))
+            if hotel.get("image_url"):
+                candidates.append({"src": hotel.get("image_url")})
+    for image in candidates:
+        if not isinstance(image, dict):
+            continue
+        src = str(image.get("src") or "")
+        if src.startswith("https://"):
+            return src
+    return ""
+
+
+_OG_IMAGE_RE = re.compile(
+    r'<meta[^>]+(?:property|name)\s*=\s*["\']og:image(?::secure_url)?["\'][^>]*>',
+    re.I,
+)
+_OG_CONTENT_RE = re.compile(r'content\s*=\s*["\']([^"\']+)["\']', re.I)
+
+
+def is_generic_listing_url(url):
+    parsed = urlparse(str(url or ""))
+    host = (parsed.hostname or "").lower()
+    path = (parsed.path or "").lower()
+    if "google." in host and "/maps" in path:
+        return True
+    if "booking.com" in host and "search" in path:
+        return True
+    return False
+
+
+def _og_image_from_html(page_url, body):
+    for tag in _OG_IMAGE_RE.findall(body or ""):
+        found = _OG_CONTENT_RE.search(tag)
+        if not found:
+            continue
+        src = found.group(1).strip()
+        if src.startswith("//"):
+            src = "https:" + src
+        elif src.startswith("/"):
+            parsed = urlparse(page_url)
+            src = f"{parsed.scheme}://{parsed.netloc}{src}"
+        if src.startswith("https://") or src.startswith("http://"):
+            return src
+    return ""
+
+
+async def fetch_hotel_image(http, url):
+    """og:image from a hotel's own page, and only if that image itself loads."""
+    if is_generic_listing_url(url) or not safe_url(url):
+        return None
+    try:
+        response = await http.get(url, headers={"User-Agent": WIKI_UA, "Accept": "text/html"})
+    except httpx.HTTPError:
+        return None
+    if response.status_code != 200:
+        return None
+    src = _og_image_from_html(str(response.url), response.text[:200000])
+    if not src or not safe_url(src):
+        return None
+    try:
+        image = await http.get(src, headers={"User-Agent": WIKI_UA, "Accept": "image/*"})
+    except httpx.HTTPError:
+        return None
+    if image.status_code != 200:
+        return None
+    ctype = (image.headers.get("content-type") or "").lower()
+    if ctype and not ctype.startswith("image/"):
+        return None
+    if len(image.content) < 800:
+        return None
+    return {"src": src, "title": ""}
+
+
+async def attach_hotel_images(hotels, timeout=6.0):
+    """Store a preview only when the property's own page exposes an og:image."""
+    if not FETCH_HOTEL_IMAGES:
+        return
+    pending = []
+    for hotel in hotels or []:
+        if not isinstance(hotel, dict):
+            continue
+        if isinstance(hotel.get("image"), dict) and hotel["image"].get("src"):
+            continue
+        if hotel.get("url_kind") != "official":
+            continue
+        pending.append(hotel)
+    if not pending:
+        return
+    try:
+        async with httpx.AsyncClient(timeout=httpx.Timeout(3.0, connect=2.0), follow_redirects=True) as http:
+            async def one(hotel):
+                image = await fetch_hotel_image(http, hotel.get("url"))
+                if image:
+                    image["title"] = str(hotel.get("name") or "Stay")
+                    hotel["image"] = image
+                    hotel["image_url"] = image["src"]
+
+            tasks = [asyncio.create_task(one(hotel)) for hotel in pending[:4]]
+            done, not_done = await asyncio.wait(tasks, timeout=timeout)
+            for task in not_done:
+                task.cancel()
+    except Exception:
+        log.info("hotel image lookup failed", exc_info=True)
+
+
+def build_trip_html(assembly, records, slug):
+    """The shared trip page. Generated trips and curated legacy trips both use it."""
     title = str(assembly.get("title") or "").strip() or "Your trip assembly"
     location = str(assembly.get("location") or "").strip()
-    if not slug:
-        stamp = created_at.strftime("%Y%m%d%H%M")
-        slug = f"{slugify(title)}-{stamp}-{secrets.token_hex(2)}"
-
     labels = [record["label"] for record in records]
     map_url, open_url = build_map_urls(labels, location)
     map_html = map_block_html(records, location, map_url, open_url)
-
     hotels = assembly.get("hotels") if isinstance(assembly.get("hotels"), list) else []
     itinerary = assembly.get("itinerary") if isinstance(assembly.get("itinerary"), list) else []
     faqs = assembly.get("faqs") if isinstance(assembly.get("faqs"), list) else []
@@ -2250,23 +2640,13 @@ def persist_assembly(assembly, records, slug="", created_at=None):
     faqs_html = faqs_to_html(faqs)
     if faqs_html:
         faqs_html = f'<div class="card">{faqs_html}</div>'
-
-    index = load_index()
-    related_html = related_to_html(index, slug, location, title=title)
-    if isinstance(assembly.get("hero_image"), dict):
-        remember_image(assembly.get("hero_image"), slug, location, title)
-
+    related_html = related_to_html([], slug, location, title=title)
     page_url = f"{BASE_URL}/pages/{slug}.html"
     summary = assembly.get("summary", "")
     if not isinstance(summary, str):
         summary = str(summary or "")
     desc = meta_description(summary)
-    hero = assembly.get("hero_image") if isinstance(assembly.get("hero_image"), dict) else None
-    hero_html = photo_figure(hero, location or title, "hero-photo")
-    icon_html = "" if hero_html else ICON_HTML
-    image_url = ""
-    if hero and isinstance(hero.get("src"), str) and hero["src"].startswith("https://") and _wiki_host(hero["src"]):
-        image_url = hero["src"]
+    image_url = content_image_url(assembly, records)
     json_ld = build_json_ld(
         page_url, title, summary, location, itinerary, faqs, image_url=image_url
     )
@@ -2279,37 +2659,53 @@ def persist_assembly(assembly, records, slug="", created_at=None):
         )
     else:
         social_extra = '<meta name="twitter:card" content="summary">'
-
     raw_constraints = assembly.get("constraints") or []
     if isinstance(raw_constraints, str):
         raw_constraints = [raw_constraints]
     elif not isinstance(raw_constraints, list):
         raw_constraints = []
     constraints = ", ".join(str(item) for item in raw_constraints if str(item).strip())
-
-    html_out = PAGE_TEMPLATE.format(
+    return PAGE_TEMPLATE.format(
         title=esc(title),
         meta_desc=esc(desc),
         page_url=esc(page_url),
         json_ld=json_ld,
         styles_href=html.escape(STYLES_HREF, quote=True),
         social_extra=social_extra,
-        hero_html=hero_html,
-        icon_html=icon_html,
+        hero_html="",
+        icon_html=ICON_HTML,
         location=esc(location),
         constraints=esc(constraints),
         summary=esc(summary),
+        facts_html=facts_to_html(assembly),
+        neighborhoods_html=neighborhoods_to_html(assembly.get("neighborhoods")),
         map_html=map_html,
         hotels_html=hotels_html,
         itinerary_html=itinerary_html,
+        attractions_html=attractions_to_html(assembly.get("attractions")),
+        routes_html=routes_to_html(assembly.get("scenic_routes")),
         transport=esc(assembly.get("transport", "")),
+        food_html=food_to_html(assembly.get("food")),
+        tips_html=tips_to_html(assembly.get("tips")),
         budget_notes=esc(assembly.get("budget_notes", "")),
         faqs_html=faqs_html,
         related_html=related_html,
     )
+
+
+def persist_assembly(assembly, records, slug="", created_at=None):
+    created_at = created_at or datetime.now(timezone.utc)
+    title = str(assembly.get("title") or "").strip() or "Your trip assembly"
+    location = str(assembly.get("location") or "").strip()
+    if not slug:
+        stamp = created_at.strftime("%Y%m%d%H%M")
+        slug = f"{slugify(title)}-{stamp}-{secrets.token_hex(2)}"
+
+    html_out = build_trip_html(assembly, records, slug)
     os.makedirs(PAGES_DIR, exist_ok=True)
     with open(os.path.join(PAGES_DIR, f"{slug}.html"), "w", encoding="utf-8") as handle:
         handle.write(html_out)
+    index = load_index()
     index.insert(0, {
         "slug": slug,
         "title": title,
@@ -2349,6 +2745,7 @@ async def run_job(job_id, request_text):
         created_at = datetime.now(timezone.utc)
         slug = f"{slugify(title)}-{created_at.strftime('%Y%m%d%H%M')}-{secrets.token_hex(2)}"
         await attach_images(assembly, records, slug=slug)
+        await attach_hotel_images(assembly.get("hotels") or [])
         job["redirect"] = persist_assembly(assembly, records, slug=slug, created_at=created_at)
         job["status"] = "done"
     except Exception:
@@ -2518,11 +2915,15 @@ async def sitemap():
 
     urls = [{"loc": f"{BASE_URL}/", "lastmod": None}]
     seen = set()
-    for slug in legacy_slugs():
+    curated = set(curated_slugs())
+    legacy = set(legacy_slugs())
+    public = list(dict.fromkeys(legacy_slugs() + curated_slugs()))
+    for slug in public:
         seen.add(slug)
+        lastmod = CONTENT_LASTMOD if slug in curated or slug in legacy else generated_lastmod.get(slug)
         urls.append({
             "loc": f"{BASE_URL}/pages/{slug}.html",
-            "lastmod": generated_lastmod.get(slug),
+            "lastmod": lastmod,
         })
     for slug in generated_order:
         if slug in seen:
@@ -2810,7 +3211,15 @@ def _catalog_stamp():
         except OSError:
             continue
         legacy_key.append((slug, stat.st_mtime_ns, stat.st_size))
-    return (LEGACY_DIR, index_key, tuple(legacy_key))
+    content_key = []
+    for slug in curated_slugs():
+        path = curated_path(slug)
+        try:
+            stat = os.stat(path)
+        except OSError:
+            continue
+        content_key.append((slug, stat.st_mtime_ns, stat.st_size))
+    return (LEGACY_DIR, CONTENT_DIR, index_key, tuple(legacy_key), tuple(content_key))
 
 
 def trip_catalog():
@@ -2826,6 +3235,24 @@ def trip_catalog():
         except OSError:
             continue
         items[slug] = describe_trip(slug, title or slug.replace("-", " "))
+    for slug in curated_slugs():
+        data = load_curated(slug)
+        if not data:
+            continue
+        item = describe_trip(
+            slug,
+            str(data.get("title") or ""),
+            str(data.get("location") or ""),
+            created_at=CONTENT_LASTMOD,
+        )
+        item["hook"] = str(data.get("hook") or "")
+        item["nights"] = data.get("nights") or ""
+        budget = data.get("budget") if isinstance(data.get("budget"), dict) else {}
+        item["budget_label"] = str(budget.get("lodging_per_night") or "")
+        thumb = data.get("card_image") if isinstance(data.get("card_image"), dict) else None
+        if thumb and safe_url(thumb.get("src")):
+            item["thumb"] = thumb
+        items[slug] = item
     try:
         index = load_index()
     except (OSError, ValueError):
@@ -2881,13 +3308,44 @@ def rank_related(current, pool, limit=RELATED_LIMIT):
     return [row[-1] for row in ranked[:limit]]
 
 
-def cached_thumb(item, avoid_files=None):
-    """This page's own photo. A shared city image would make every card look the same."""
-    image = assigned_image(item.get("slug") or "")
-    if not image:
-        return None
-    key = image.get("file") or photo_file_key(image.get("src"))
-    if key and key in (avoid_files or set()):
+_THEME_HOOKS = {
+    "walkable": "Walkable",
+    "pet-friendly": "Pet-friendly",
+    "family": "Family",
+    "budget": "Under $200/night",
+    "beach": "Beach",
+    "luxury": "Luxury",
+    "pool": "Private pool",
+    "romantic": "Quiet romantic",
+    "nature": "Nature",
+    "kitchen": "Kitchen",
+}
+
+
+def theme_hook(item):
+    """One line for a related-trip card: nights, budget, and theme."""
+    if item.get("hook"):
+        return str(item["hook"]).strip()
+    bits = []
+    try:
+        nights = int(item.get("nights") or 0)
+    except (TypeError, ValueError):
+        nights = 0
+    if nights:
+        bits.append(f"{nights} nights")
+    if item.get("budget_label"):
+        bits.append(str(item["budget_label"]))
+    for theme in item.get("themes") or []:
+        label = _THEME_HOOKS.get(theme)
+        if label and label not in bits:
+            bits.append(label)
+    return " · ".join(bits[:3]) if bits else "Custom trip"
+
+
+def content_thumb(item):
+    """A thumbnail stored with this trip. City-pool photos are not used."""
+    image = item.get("thumb") if isinstance(item.get("thumb"), dict) else None
+    if not image or not safe_url(image.get("src")):
         return None
     return image
 
@@ -2897,37 +3355,28 @@ def related_card_html(item, avoid_files=None):
     title = esc(item.get("title") or "Trip")
     meta = item.get("city") or item.get("location") or ""
     meta_html = f"<small>{esc(meta)}</small>" if meta else ""
+    hook = theme_hook(item)
+    hook_html = f'<p class="related-hook">{esc(hook)}</p>' if hook else ""
     media = ""
     attr = ""
-    image = cached_thumb(item, avoid_files)
-    if image and avoid_files is not None:
-        key = image.get("file") or photo_file_key(image.get("src"))
-        if key:
-            avoid_files.add(key)
+    image = content_thumb(item)
     if image:
         src = safe_url(image.get("src"))
-        if src:
-            try:
-                width = int(image.get("width") or 640)
-                height = int(image.get("height") or 480)
-            except (TypeError, ValueError):
-                width, height = 640, 480
-            alt = esc(image.get("title") or item.get("title") or "Trip photo")
-            media = (
-                f'<img class="related-thumb" src="{src}" width="{width}" height="{height}" '
-                f'alt="{alt}" loading="lazy" decoding="async">'
+        alt = esc(image.get("title") or item.get("title") or "Trip photo")
+        media = (
+            f'<img class="related-thumb" src="{src}" alt="{alt}" '
+            f'loading="lazy" decoding="async">'
+        )
+        page = safe_url(image.get("page"))
+        if page:
+            attr = (
+                f'<p class="wiki-attr-line"><a href="{page}" target="_blank" '
+                f'rel="noopener noreferrer">{esc(image.get("title") or "Source")}</a></p>'
             )
-            page = safe_url(image.get("page"))
-            if page:
-                attr = (
-                    f'<p class="wiki-attr-line"><a href="{page}" target="_blank" '
-                    f'rel="noopener noreferrer">{esc(image.get("title") or "Wikipedia")}</a>'
-                    f" · Wikipedia</p>"
-                )
     return (
         '<article class="related-card">'
         f'<a class="related-link" href="{href}">{media}'
-        f'<span class="related-title">{title}</span>{meta_html}</a>'
+        f'<span class="related-title">{title}</span>{meta_html}{hook_html}</a>'
         f"{attr}</article>"
     )
 
@@ -2948,13 +3397,7 @@ def related_section_html(slug, title, location, limit=RELATED_LIMIT):
     picks = rank_related(described, pool, limit=limit)
     if not picks:
         return ""
-    used_files = set()
-    current_image = assigned_image(slug)
-    if current_image:
-        current_key = current_image.get("file") or photo_file_key(current_image.get("src"))
-        if current_key:
-            used_files.add(current_key)
-    cards = "".join(related_card_html(item, used_files) for item in picks)
+    cards = "".join(related_card_html(item) for item in picks)
     section = (
         '<section class="related-trips" id="related-trips">'
         "<h2>Related trips</h2>"
@@ -3184,10 +3627,40 @@ async def inject_images(document, info):
     return document
 
 
-def strip_enhanced_media(document):
-    """Remove a previous photo and related-trips pass so it can be built again."""
+def strip_generic_heroes(document):
+    """Drop destination-wide hero photos. Day photos and the written copy stay."""
     document = re.sub(r"\s*<figure class=\"hero-photo\">.*?</figure>", "", document or "", flags=re.S)
-    document = re.sub(r"<figure class=\"day-photo\">.*?</figure>", "", document, flags=re.S)
+    document = re.sub(r"\s*<meta property=\"og:image\"[^>]*>", "", document, flags=re.I)
+    document = re.sub(r"\s*<meta name=\"twitter:image\"[^>]*>", "", document, flags=re.I)
+    document = document.replace('content="summary_large_image"', 'content="summary"')
+    match = re.search(
+        r'(<script type="application/ld\+json">)(.*?)(</script>)',
+        document,
+        re.S | re.I,
+    )
+    if not match:
+        return document
+    try:
+        data = json.loads(match.group(2).strip().replace("<\\/", "</"))
+    except ValueError:
+        return document
+    nodes = data.get("@graph") if isinstance(data, dict) else None
+    if not isinstance(nodes, list):
+        return document
+    changed = False
+    for node in nodes:
+        if isinstance(node, dict) and node.get("@type") == "TouristTrip" and node.get("image"):
+            node.pop("image", None)
+            changed = True
+    if not changed:
+        return document
+    payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return document[:match.start(2)] + payload + document[match.end(2):]
+
+
+def strip_enhanced_media(document):
+    """Remove a previous hero and related-trips pass so related cards can be rebuilt."""
+    document = strip_generic_heroes(document)
     document = re.sub(
         r"\s*<section class=\"related-trips\" id=\"related-trips\">.*?</section>",
         "",
@@ -3195,19 +3668,26 @@ def strip_enhanced_media(document):
         flags=re.S,
     )
     document = document.replace(ENHANCED_MARKER, "")
+    document = document.replace("<!-- ta-enhanced v2 -->", "")
     document = document.replace("<!-- ta-enhanced -->", "")
     return document
 
 
+def _enhancement_done(document):
+    return (
+        ENHANCED_MARKER in (document or "")
+        and 'id="related-trips"' in document
+        and 'class="hero-photo"' not in document
+    )
+
+
 async def enhance_document(slug, document):
-    """Add photos, related trips, and the tagline. Raises if image lookup itself raises."""
-    if ENHANCED_MARKER in document and 'id="related-trips"' in document:
+    """Strip generic city heroes and refresh related trips. Leave the written plan alone."""
+    if _enhancement_done(document):
         return apply_tagline(document)
     document = strip_enhanced_media(document)
     document = apply_tagline(document)
     info = context_for(slug, document)
-    if needs_image_lookup(document):
-        document = await inject_images(document, info)
     if 'id="related-trips"' not in document:
         section = related_section_html(
             slug,
@@ -3235,7 +3715,7 @@ async def prepare_served_page(slug, path):
         if cached and cached.get("stamp") == stamp:
             return cached["html"]
         document = read_text(path)
-        if ENHANCED_MARKER in document and 'id="related-trips"' in document:
+        if _enhancement_done(document):
             document = apply_tagline(document)
             _page_mem[slug] = {"stamp": stamp, "html": document}
             return document
@@ -3247,7 +3727,7 @@ async def prepare_served_page(slug, path):
             and os.stat(side).st_mtime_ns >= stat.st_mtime_ns
         ):
             side_html = read_text(side)
-            if ENHANCED_MARKER in side_html:
+            if _enhancement_done(side_html):
                 side_html = apply_tagline(side_html)
                 _page_mem[slug] = {"stamp": stamp, "html": side_html}
                 return side_html
@@ -3274,14 +3754,37 @@ async def prepare_served_page(slug, path):
 
 @app.get("/pages/{slug}")
 async def serve_page(slug: str):
-    path = resolve_page_file(slug)
-    if not path:
+    name = slug[:-5] if slug.endswith(".html") else slug
+    if not _SLUG_RE.fullmatch(name):
         return HTMLResponse(
             render_simple("Page not found", "That trip page is not here."),
             status_code=404,
         )
-    name = slug[:-5] if slug.endswith(".html") else slug
-    if not _SLUG_RE.fullmatch(name):
+    disk = os.path.join(PAGES_DIR, name + ".html")
+    if os.path.isfile(disk) and _inside(disk, PAGES_DIR):
+        try:
+            html_out = await prepare_served_page(name, disk)
+        except Exception:
+            log.exception("serve enhance failed for %s", name)
+            try:
+                html_out = apply_tagline(read_text(disk))
+            except OSError:
+                return HTMLResponse(
+                    render_simple("Page not found", "That trip page is not here."),
+                    status_code=404,
+                )
+        return HTMLResponse(html_out, media_type="text/html")
+    curated = load_curated(name)
+    if curated:
+        try:
+            location = str(curated.get("location") or "")
+            records = _clean_records(curated.get("map_places"), location)
+            await attach_images(curated, records, slug=name)
+            return HTMLResponse(build_trip_html(curated, records, name), media_type="text/html")
+        except Exception:
+            log.exception("curated render failed for %s", name)
+    path = resolve_page_file(name)
+    if not path:
         return HTMLResponse(
             render_simple("Page not found", "That trip page is not here."),
             status_code=404,

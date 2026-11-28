@@ -1,0 +1,253 @@
+{
+  "slug": "vienna-city-center-walkable",
+  "title": "Walkable Vienna: the Innere Stadt on foot",
+  "location": "Vienna, Austria",
+  "summary": "Four nights inside the Ring for people who want St. Stephen's, the Hofburg, and the Naschmarkt without turning the trip into a palace marathon. Hotel Sacher is famous and the rooms are small. Kaiserin Elisabeth and Hollmann Beletage are the calmer doors in the same walk.",
+  "who": "A couple or a friend who likes cities on foot and one museum, not three.",
+  "best_time": "April to June, and September to October. August is quieter in the kitchens and some Beisln close. Christmas markets fill the center and slow every walk.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Innere Stadt on foot · $180-500/night",
+  "budget": {
+    "lodging_per_night": "$180-550",
+    "per_day_total": "$270-650"
+  },
+  "constraints": [
+    "Walkable Innere Stadt",
+    "No car",
+    "One museum morning"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Innere Stadt",
+      "why": "The old center inside the Ring. Stephansdom, the Graben, and the Hofburg are a walk from all three hotels."
+    },
+    {
+      "name": "Opera edge",
+      "why": "Hotel Sacher faces the opera. You hear trams. You are still inside the walk, on the noisier side of it."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Hotel Sacher Wien",
+      "area": "Philharmonikerstraße, by the opera",
+      "why": "The famous address. Rooms are small for the rate, and street-side windows hear the Ring. Stay here for the building, not for space. You can eat the cake without sleeping upstairs.",
+      "price_range": "$400-900",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Sacher%20Wien%20Vienna",
+      "url_kind": "map"
+    },
+    {
+      "name": "Hotel Kaiserin Elisabeth",
+      "area": "Weihburggasse, Innere Stadt",
+      "why": "A 19th-century house a few lanes from the cathedral, named for the empress. Old-fashioned in the useful way: central, quieter than the opera corner, and not a design project.",
+      "price_range": "$180-360",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Kaiserin%20Elisabeth%20Vienna",
+      "url_kind": "map"
+    },
+    {
+      "name": "Hollmann Beletage",
+      "area": "Köllnerhofgasse, Innere Stadt",
+      "why": "A courtyard hotel near Stephansdom. Rooms are not huge. Breakfast is the meal people come back for, and the street is calm at night.",
+      "price_range": "$170-320",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hollmann%20Beletage%20Vienna",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Cathedral, then the lanes",
+      "description": "Learn the Innere Stadt before you add a palace.",
+      "morning": "Stephansdom. The roof pattern is the exterior; the interior is dark stone and a tomb you may or may not care about. Do not spend the whole day inside.",
+      "afternoon": "Graben, Kohlmarkt, and the Hofburg courtyards. One courtyard is enough. The Spanish Riding School is a separate ticket and a separate trip.",
+      "evening": "Dinner in a Beisl, not on the cathedral square. Figlmüller is the famous schnitzel and it is crowded. Go at opening or book, or eat the same dish somewhere that does not have a queue down the lane.",
+      "activities": [
+        "Stephansdom. The roof pattern is the exterior; the interior is dark stone and a tomb you may or may not care about. Do not spend the whole day inside.",
+        "Graben, Kohlmarkt, and the Hofburg courtyards. One courtyard is enough. The Spanish Riding School is a separate ticket and a separate trip.",
+        "Dinner in a Beisl, not on the cathedral square. Figlmüller is the famous schnitzel and it is crowded. Go at opening or book, or eat the same dish somewhere that does not have a queue down the lane."
+      ],
+      "tips": "The center is flat. You do not need the tram today.",
+      "wiki_title": "St. Stephen's Cathedral, Vienna"
+    },
+    {
+      "day": 2,
+      "title": "The Ring, one way",
+      "description": "A long walk around part of the ring, with one food market and one building.",
+      "morning": "From the opera along the Ring toward the Stadtpark. The opera house is the exterior unless you already hold tickets.",
+      "afternoon": "Naschmarkt for lunch. Eat standing or at a small stall. The market thins out after 3, and the flea market is Saturday.",
+      "evening": "Karlskirche from the outside if your legs are still willing, then back. One museum only if you care: the Albertina or the Kunsthistorisches, not both.",
+      "activities": [
+        "From the opera along the Ring toward the Stadtpark. The opera house is the exterior unless you already hold tickets.",
+        "Naschmarkt for lunch. Eat standing or at a small stall. The market thins out after 3, and the flea market is Saturday.",
+        "Karlskirche from the outside if your legs are still willing, then back. One museum only if you care: the Albertina or the Kunsthistorisches, not both."
+      ],
+      "tips": "Figlmüller can be this dinner if you did not do it last night. Do not do it twice.",
+      "wiki_title": "Naschmarkt"
+    },
+    {
+      "day": 3,
+      "title": "Belvedere for the Klimt, or Schönbrunn",
+      "description": "Pick one palace. Doing both is how a walking trip becomes a commute.",
+      "morning": "Belvedere if you want Klimt's Kiss and a garden you can walk back from. Schönbrunn if you want the imperial rooms and a park. Schönbrunn is a U4 ride, not a stroll from the cathedral.",
+      "afternoon": "The gardens of whichever you chose. Skip the second palace.",
+      "evening": "Café Sperl or Café Hawelka. Café Central is beautiful and it is a queue. Sperl is the one that still feels like a café.",
+      "activities": [
+        "Belvedere if you want Klimt's Kiss and a garden you can walk back from. Schönbrunn if you want the imperial rooms and a park. Schönbrunn is a U4 ride, not a stroll from the cathedral.",
+        "The gardens of whichever you chose. Skip the second palace.",
+        "Café Sperl or Café Hawelka. Café Central is beautiful and it is a queue. Sperl is the one that still feels like a café."
+      ],
+      "tips": "Book Belvedere timed entry in busy months. The upper palace is the Klimt.",
+      "wiki_title": "Belvedere, Vienna"
+    },
+    {
+      "day": 4,
+      "title": "A last lane and the station",
+      "description": "Leave with a short walk, not a dash through a market you already did.",
+      "morning": "Coffee and one street you liked. Hollmann's courtyard is a fair goodbye if you stayed there. Sacher's café is a fair goodbye if you did not stay there and want the cake once.",
+      "afternoon": "Train or the City Airport Train. The center hotels are a short taxi to Wien Mitte or a walk to a U-Bahn.",
+      "evening": "Eat before the airport. The station version of a schnitzel is not the one to remember.",
+      "activities": [
+        "Coffee and one street you liked. Hollmann's courtyard is a fair goodbye if you stayed there. Sacher's café is a fair goodbye if you did not stay there and want the cake once.",
+        "Train or the City Airport Train. The center hotels are a short taxi to Wien Mitte or a walk to a U-Bahn.",
+        "Eat before the airport. The station version of a schnitzel is not the one to remember."
+      ],
+      "tips": "If your flight is at noon, skip the palace day and keep day 3 as the buffer.",
+      "wiki_title": "Vienna State Opera"
+    }
+  ],
+  "attractions": [
+    {
+      "name": "St. Stephen's Cathedral, Vienna",
+      "why": "The center of the walk. The roof is the picture from the lanes.",
+      "tip": "Go in once. The catacombs are optional and slow.",
+      "wiki_title": "St. Stephen's Cathedral, Vienna"
+    },
+    {
+      "name": "Hofburg",
+      "why": "The imperial rooms and courtyards in the middle of the city. Easy to over-tour.",
+      "tip": "Walk the squares. Buy a ticket only for the one wing you care about.",
+      "wiki_title": "Hofburg"
+    },
+    {
+      "name": "Naschmarkt",
+      "why": "The market for lunch, not a sight with a turnstile.",
+      "tip": "Weekday lunch. Saturday is the flea market and a crowd.",
+      "wiki_title": "Naschmarkt"
+    },
+    {
+      "name": "Belvedere, Vienna",
+      "why": "Upper Belvedere holds the Klimt. The gardens are free and good.",
+      "tip": "The Kiss, then out. Do not add Schönbrunn the same day.",
+      "wiki_title": "Belvedere, Vienna"
+    },
+    {
+      "name": "Schönbrunn Palace",
+      "why": "The yellow palace and the gardens. A U-Bahn ride from the Innere Stadt.",
+      "tip": "Gardens if you are tired of interiors. The palace rooms are a timed ticket.",
+      "wiki_title": "Schönbrunn Palace"
+    },
+    {
+      "name": "Vienna State Opera",
+      "why": "The building on the Ring, across from Sacher.",
+      "tip": "A tour or a ticket only if you want the inside. The walk past it is enough for this trip.",
+      "wiki_title": "Vienna State Opera"
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Innere Stadt lanes",
+      "detail": "Stephansdom, Graben, Kohlmarkt, Hofburg courtyards, back by the opera.",
+      "distance": "About 4 km"
+    },
+    {
+      "name": "Ring to the Stadtpark",
+      "detail": "From the opera along the Ring to the Stadtpark and back on a parallel street. Trams if you fade.",
+      "distance": "About 4 km"
+    },
+    {
+      "name": "U4 to Schönbrunn gardens",
+      "detail": "U4 to Schönbrunn, gardens and Gloriette hill, U4 back. One palace morning.",
+      "distance": "20 minutes each way on the U-Bahn"
+    }
+  ],
+  "transport": "Walk inside the Ring. Tram 1 or 2 if you want the Ring without walking all of it. U4 for Schönbrunn. A car is a handicap in the Innere Stadt. The City Airport Train runs from Wien Mitte; a taxi from these hotels is a short hop to that station or all the way out.",
+  "food": [
+    {
+      "name": "Wiener Schnitzel",
+      "where": "Figlmüller, Bäckerstraße",
+      "note": "The famous schnitzel, and the room is crowded. There is a second dining room nearby. Book or go when they open. A neighborhood Beisl cooks the same dish without the queue. Ask veal or pork if you care: the classic is veal."
+    },
+    {
+      "name": "Sachertorte",
+      "where": "Hotel Sacher or Demel",
+      "note": "One slice, not a meal. Sacher is the hotel's cake and a wait. Demel is the old rival on Kohlmarkt. You do not need to stay at Sacher to eat it."
+    },
+    {
+      "name": "Käsekrainer",
+      "where": "Bitzinger, behind the opera",
+      "note": "A cheese sausage at the stand behind the opera. This is the honest quick meal on the Ring."
+    },
+    {
+      "name": "Market lunch",
+      "where": "Naschmarkt",
+      "note": "Pick a stall that is cooking, not a souvenir row. Urbanek is the cold-cut counter if you want something to carry."
+    }
+  ],
+  "tips": [
+    "Sacher's reputation is the cake and the address. The rooms are small. Read the size before you pay the opera view.",
+    "Figlmüller is worth one meal if you like a scene. It is a bad default every night.",
+    "Café Central is a queue. Café Sperl and Café Hawelka are how you actually sit down.",
+    "August closures are real. If a Beisl is shut, the market and the Würstelstand are not."
+  ],
+  "faqs": [
+    {
+      "question": "Can I walk Schönbrunn from the cathedral?",
+      "answer": "You can, and you should not. It is a long trek. Take the U4 and save the walking for the gardens."
+    },
+    {
+      "question": "Do I need to stay at Sacher to eat the cake?",
+      "answer": "No. The café takes people who are sleeping somewhere else. The hotel is for the address, and the rooms are small."
+    },
+    {
+      "question": "How many palaces in one day?",
+      "answer": "One. Belvedere or Schönbrunn. The Innere Stadt is the rest of the trip."
+    },
+    {
+      "question": "Is the center walkable in the rain?",
+      "answer": "Yes. Distances are short. The arcades and cafés are the point of a wet afternoon."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "St. Stephen's Cathedral",
+      "city": "Vienna",
+      "country": "Austria",
+      "wiki_title": "St. Stephen's Cathedral, Vienna"
+    },
+    {
+      "name": "Naschmarkt",
+      "city": "Vienna",
+      "country": "Austria",
+      "wiki_title": "Naschmarkt"
+    },
+    {
+      "name": "Belvedere",
+      "city": "Vienna",
+      "country": "Austria",
+      "wiki_title": "Belvedere, Vienna"
+    },
+    {
+      "name": "Schönbrunn Palace",
+      "city": "Vienna",
+      "country": "Austria",
+      "wiki_title": "Schönbrunn Palace"
+    },
+    {
+      "name": "Vienna State Opera",
+      "city": "Vienna",
+      "country": "Austria",
+      "wiki_title": "Vienna State Opera"
+    }
+  ],
+  "budget_notes": "Kaiserin Elisabeth and Hollmann often land $180-320. Sacher is a different number and a smaller room than the price suggests. A schnitzel dinner is $25-40. The cake is a separate, smaller bill. Palace tickets are the prepaid piece. Walking the Ring is free."
+}

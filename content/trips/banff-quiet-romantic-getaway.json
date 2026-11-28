@@ -1,0 +1,238 @@
+{
+  "slug": "banff-quiet-romantic-getaway",
+  "title": "A quiet Banff getaway: Lake Louise at dinner, not Banff Avenue at midnight",
+  "location": "Banff, Canada",
+  "summary": "Three nights away from the Saturday-night bar on Banff Avenue. The base is Lake Louise village, at the Post Hotel, with Deer Lodge if you want to be nearer the lake and Juniper if you would rather sit at the edge of Banff town. One big view, a long dinner, and an early morning before the buses arrive.",
+  "who": "A couple who want mountains, a serious dinner, and a hotel that is not on the main street.",
+  "best_time": "Late September, when the larches may be turning and the lake is calmer, or January if you want snow and do not need a long evening outside. July is beautiful and the least quiet.",
+  "nights": 3,
+  "length_label": "3 nights",
+  "hook": "3 nights · Lake Louise, not Banff Avenue · One view, one dinner",
+  "budget": {
+    "lodging_per_night": "$250–600",
+    "per_day_total": "$400–750"
+  },
+  "constraints": [
+    "Not the Banff Avenue bar",
+    "Lake Louise is the base",
+    "Early morning, before the buses"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Lake Louise village",
+      "why": "The Post Hotel is here, in the village, not on the lakeshore. It is about 45 minutes from Banff town and a short hop to the lake if you go before the crowds."
+    },
+    {
+      "name": "The edge of Banff",
+      "why": "Juniper is the alternative if you want a valley view and a bistro without sleeping on the avenue. It is not the Lake Louise trip. Pick one base."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Post Hotel & Spa",
+      "area": "Lake Louise village",
+      "why": "A quiet hotel in the village, about 45 minutes from Banff town, with a serious dining room and a serious wine cellar. You are not on the lakeshore. You are also not on Banff Avenue. This is the base.",
+      "price_range": "$350–700",
+      "url": "https://www.google.com/maps/search/?api=1&query=Post%20Hotel%20%26%20Spa%20Lake%20Louise",
+      "url_kind": "map"
+    },
+    {
+      "name": "Deer Lodge",
+      "area": "Lake Louise",
+      "why": "An older lodge above the lake, quieter and plainer than the Fairmont Chateau, which is a summer crowd and not this trip. You trade polish for being near the water.",
+      "price_range": "$250–500",
+      "url": "https://www.google.com/maps/search/?api=1&query=Deer%20Lodge%20Lake%20Louise",
+      "url_kind": "map"
+    },
+    {
+      "name": "Juniper Hotel & Bistro",
+      "area": "Edge of Banff",
+      "why": "Off the highway at the edge of town, with a valley view and a bistro. Choose it only if you want Banff nearby and still refuse the bar street. The itinerary below assumes Lake Louise.",
+      "price_range": "$220–450",
+      "url": "https://www.google.com/maps/search/?api=1&query=Juniper%20Hotel%20%26%20Bistro%20Banff",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Arrive, and do not go out again",
+      "description": "The getaway starts by stopping.",
+      "morning": "Transfer from Calgary. The drive is an hour and a half to Banff and longer to Lake Louise. Watch the light and do not add a canyon.",
+      "afternoon": "Check in at the Post or Deer Lodge. A short walk in the village or the lodge grounds.",
+      "evening": "The long dinner. At the Post, this is the dining room you booked. Dress like a person who made a reservation, then stay in.",
+      "activities": [
+        "Transfer from Calgary. The drive is an hour and a half to Banff and longer to Lake Louise. Watch the light and do not add a canyon.",
+        "Check in at the Post or Deer Lodge. A short walk in the village or the lodge grounds.",
+        "The long dinner. At the Post, this is the dining room you booked. Dress like a person who made a reservation, then stay in."
+      ],
+      "tips": "If the dining room is full, you waited too long. Book it with the room.",
+      "wiki_title": "Lake Louise, Alberta"
+    },
+    {
+      "day": 2,
+      "title": "The lake before the buses",
+      "description": "One view, early, and then nothing ambitious.",
+      "morning": "Be at Lake Louise as it gets light, or as soon as the shore path is open. Walk until you are cold or content, and leave as the first full parking wave arrives.",
+      "afternoon": "Back to the hotel. Spa, book, nap. A romantic trip that hikes Agnes and then wants a calm dinner has planned two days in one.",
+      "evening": "A second dinner, simpler if last night was the production. Or the same dining room if that is the whole idea.",
+      "activities": [
+        "Be at Lake Louise as it gets light, or as soon as the shore path is open. Walk until you are cold or content, and leave as the first full parking wave arrives.",
+        "Back to the hotel. Spa, book, nap. A romantic trip that hikes Agnes and then wants a calm dinner has planned two days in one.",
+        "A second dinner, simpler if last night was the production. Or the same dining room if that is the whole idea."
+      ],
+      "tips": "Chateau Lake Louise is on the shore and is the building you will see. You do not need to be staying in it to stand there at dawn.",
+      "wiki_title": "Moraine Lake"
+    },
+    {
+      "day": 3,
+      "title": "A slow leave",
+      "description": "One more quiet hour, then Calgary.",
+      "morning": "Coffee and a last look if the morning is clear. Do not start a new trail.",
+      "afternoon": "Drive or bus toward Calgary. If you leave Lake Louise late, you will be in the park after dark in a way that is pretty and tiring.",
+      "evening": "The airport. Eat before you are in the terminal.",
+      "activities": [
+        "Coffee and a last look if the morning is clear. Do not start a new trail.",
+        "Drive or bus toward Calgary. If you leave Lake Louise late, you will be in the park after dark in a way that is pretty and tiring.",
+        "The airport. Eat before you are in the terminal."
+      ],
+      "tips": "Banff Avenue is not a required stop on the way out. Skip it.",
+      "wiki_title": "Bow River"
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Lake Louise, Alberta",
+      "why": "The one big view. Early, almost empty, and then left alone.",
+      "tip": "Dawn or opening. The later you arrive in July, the less this is a getaway.",
+      "wiki_title": "Lake Louise, Alberta"
+    },
+    {
+      "name": "Moraine Lake",
+      "why": "Only if you already hold a shuttle seat and are willing to spend the quiet day there instead of at Louise.",
+      "tip": "It is not an add-on. It replaces the Louise morning.",
+      "wiki_title": "Moraine Lake"
+    },
+    {
+      "name": "Bow River",
+      "why": "What you see on the drive, and the water in the valley.",
+      "tip": "A pullout is enough. Do not invent a third hike.",
+      "wiki_title": "Bow River"
+    },
+    {
+      "name": "Banff National Park",
+      "why": "The park itself is the attraction. The town is a service center you can mostly skip.",
+      "tip": "Stay in the village or at the lake. Use town for a grocery if you must.",
+      "wiki_title": "Banff National Park"
+    },
+    {
+      "name": "Tunnel Mountain",
+      "why": "Not on this itinerary. Named so it stays in town, where the walkable page uses it.",
+      "tip": "If you are at Juniper, a short view walk is the local version. Do not drive to Louise and also up Tunnel in one afternoon.",
+      "wiki_title": "Tunnel Mountain"
+    },
+    {
+      "name": "Banff Springs Hotel",
+      "why": "A castle you may pass and do not need to enter.",
+      "tip": "The quiet trip does not require a tour of someone else's lobby.",
+      "wiki_title": "Banff Springs Hotel"
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Village to the lake at dawn",
+      "detail": "The short trip from the Post Hotel up to the lakeshore before the buses. The whole romantic route.",
+      "distance": "About 10 minutes by car or shuttle, then a walk"
+    },
+    {
+      "name": "Lakeshore and back",
+      "detail": "Along the water until the crowd thickens, then return. Do not continue to the teahouse unless you came to hike.",
+      "distance": "1–3 km"
+    },
+    {
+      "name": "Calgary to Lake Louise",
+      "detail": "The arrival drive through the park. Stop once for the view and then finish the trip. More stops become a tour.",
+      "distance": "About 2 hours"
+    }
+  ],
+  "transport": "A car is the calm way to be at the lake early and to leave Calgary. The Park and Ride and Roam buses work from Banff town and are less romantic at dawn. If you do not want to drive, book a transfer and a hotel that can get you to the shore early. Banff Avenue is easy to avoid: do not go there for dinner.",
+  "food": [
+    {
+      "name": "The long dinner",
+      "where": "Post Hotel dining room",
+      "note": "The meal to reserve with the room. Game, wine, and enough time. This is the night."
+    },
+    {
+      "name": "A simple second dinner",
+      "where": "The hotel again, or a quiet table in the village",
+      "note": "You do not need a new concept. You need to be fed without a bar."
+    },
+    {
+      "name": "Breakfast before the lake",
+      "where": "The hotel, early",
+      "note": "Eat enough. A viewpoint is cold and there is no charming cafe at dawn on the shore."
+    },
+    {
+      "name": "A packed apple and a chocolate bar",
+      "where": "Your bag",
+      "note": "The unglamorous part of a romantic morning. Take them."
+    }
+  ],
+  "tips": [
+    "Saturday night on Banff Avenue is the thing this trip refuses. Do not 'just go in for one drink' and lose the plot.",
+    "Fairmont Chateau Lake Louise is on the lake and is busy. Deer Lodge and the Post are the quieter beds. The shore at dawn is how you still get the view.",
+    "Book the Post dining room. A romantic hotel with a walk-in dinner plan is a gamble.",
+    "Three nights is right. A fourth starts to want activities, and activities are how it stops being quiet."
+  ],
+  "faqs": [
+    {
+      "question": "Is the Post Hotel on the lake?",
+      "answer": "No. It is in Lake Louise village. The lake is a short ride. The hotel is the dinner and the quiet."
+    },
+    {
+      "question": "Can we stay in Banff town and still be quiet?",
+      "answer": "Only at the edge, which is why Juniper is listed. The avenue itself is not the getaway, especially on a weekend."
+    },
+    {
+      "question": "Is Moraine Lake more romantic?",
+      "answer": "At opening, yes, and only with a shuttle reservation. It replaces Lake Louise. It does not join it."
+    },
+    {
+      "question": "Do we have to hike?",
+      "answer": "No. The shore, the dinner, and an early night are the trip. The teahouse is a different holiday."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Lake Louise",
+      "city": "Lake Louise",
+      "country": "Canada",
+      "wiki_title": "Lake Louise, Alberta"
+    },
+    {
+      "name": "Moraine Lake",
+      "city": "Lake Louise",
+      "country": "Canada",
+      "wiki_title": "Moraine Lake"
+    },
+    {
+      "name": "Banff National Park",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Banff National Park"
+    },
+    {
+      "name": "Bow River",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Bow River"
+    },
+    {
+      "name": "Tunnel Mountain",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Tunnel Mountain"
+    }
+  ],
+  "budget_notes": "The Post is the expensive quiet choice and includes the dinner you should actually eat. Deer Lodge is the simpler near-lake room. Juniper is the Banff-edge alternative and a different base. A car or a private transfer from Calgary is the other real cost. Park passes matter. You save by not doing a list of tours."
+}

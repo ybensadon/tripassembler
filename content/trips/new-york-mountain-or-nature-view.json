@@ -1,0 +1,253 @@
+{
+  "slug": "new-york-mountain-or-nature-view",
+  "title": "Nature from New York: the Ramble, then a train to Dia Beacon",
+  "location": "New York, United States",
+  "summary": "Four nights in Manhattan with nature treated as a real plan, not a cabin that does not exist. Central Park and the Ramble are the city half. One day is a Metro-North train to Dia Beacon. Storm King is only if you add a taxi from Beacon, because it is not next door. This is not the Adirondacks, and it is not a fake Catskills loft.",
+  "who": "Travelers who want trees, sculpture, and a river valley without pretending they slept in a mountain lodge.",
+  "best_time": "May to June, and September to October, when the Hudson Valley is green or turning and the park is at its best. Winter is handsome and stark. August in the city is the weak version.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Central Park and a train to Beacon · Not a fake cabin",
+  "budget": {
+    "lodging_per_night": "$250–550",
+    "per_day_total": "$380–650"
+  },
+  "constraints": [
+    "Stay in the city",
+    "Dia Beacon is the train day",
+    "Storm King needs a car or a taxi"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Central Park South and the Upper East Side",
+      "why": "1 Hotel Central Park and The Surrey put the park outside. The Ramble is a walk, not a transfer."
+    },
+    {
+      "name": "Chelsea",
+      "why": "The High Line Hotel is a former seminary with a courtyard, useful if you want quieter streets and do not mind a subway to the park."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "1 Hotel Central Park",
+      "area": "Central Park South",
+      "why": "Across the street from the park, with a nature-minded building rather than a nature fantasy. The view is the park and the city. You are not in the mountains. You are next to them in the only sense Manhattan allows.",
+      "price_range": "$400–800",
+      "url": "https://www.google.com/maps/search/?api=1&query=1%20Hotel%20Central%20Park%20New%20York",
+      "url_kind": "map"
+    },
+    {
+      "name": "The Surrey",
+      "area": "Upper East Side",
+      "why": "A quiet hotel a short walk from the park. The right choice if you want the Ramble before breakfast-time crowds and a calm block at night.",
+      "price_range": "$350–700",
+      "url": "https://www.google.com/maps/search/?api=1&query=The%20Surrey%20New%20York",
+      "url_kind": "map"
+    },
+    {
+      "name": "The High Line Hotel",
+      "area": "Chelsea",
+      "why": "A former seminary with a garden courtyard. Quiet, a little apart from midtown, and an easy walk to the High Line. The nature day still requires a train north.",
+      "price_range": "$250–500",
+      "url": "https://www.google.com/maps/search/?api=1&query=The%20High%20Line%20Hotel%20New%20York",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "The Ramble, slowly",
+      "description": "Use the park as a place, not a backdrop on the way to a museum.",
+      "morning": "Drop bags. Enter the park and walk to the Ramble. Stay on paths. It is a woodland in the middle of the island, and it is enough for the afternoon.",
+      "afternoon": "The Lake, or the reservoir if you want a bigger sky. One loop.",
+      "evening": "Dinner near the hotel. You do not need to go downtown to complete the day.",
+      "activities": [
+        "Drop bags. Enter the park and walk to the Ramble. Stay on paths. It is a woodland in the middle of the island, and it is enough for the afternoon.",
+        "The Lake, or the reservoir if you want a bigger sky. One loop.",
+        "Dinner near the hotel. You do not need to go downtown to complete the day."
+      ],
+      "tips": "The Ramble is confusing on purpose. Note your exit before you wander.",
+      "wiki_title": "Central Park"
+    },
+    {
+      "day": 2,
+      "title": "Metro-North to Dia Beacon",
+      "description": "The nature day that leaves the city by train.",
+      "morning": "Grand Central to Beacon on Metro-North. It is about an hour and a half. Sit on the river side.",
+      "afternoon": "Dia Beacon, the contemporary art museum in a former box factory. Give it the unhurried afternoon it wants.",
+      "evening": "Train back. Dinner late, near the hotel, simple.",
+      "activities": [
+        "Grand Central to Beacon on Metro-North. It is about an hour and a half. Sit on the river side.",
+        "Dia Beacon, the contemporary art museum in a former box factory. Give it the unhurried afternoon it wants.",
+        "Train back. Dinner late, near the hotel, simple."
+      ],
+      "tips": "Storm King Art Center is not in Beacon. It is a taxi or a car away, in Cornwall. Do not promise yourself both unless you have that ride booked.",
+      "wiki_title": "Dia Beacon"
+    },
+    {
+      "day": 3,
+      "title": "The Cloisters, which is a park with a museum",
+      "description": "Fort Tryon is the other nature hour inside the city limits.",
+      "morning": "Subway and bus, or a car, to The Cloisters. The gardens and Fort Tryon Park are half the point.",
+      "afternoon": "A slow visit. Then back. Do not add the Met on the same day.",
+      "evening": "A walk on the High Line only if you are staying in Chelsea and still feel like walking. Otherwise the evening is done.",
+      "activities": [
+        "Subway and bus, or a car, to The Cloisters. The gardens and Fort Tryon Park are half the point.",
+        "A slow visit. Then back. Do not add the Met on the same day.",
+        "A walk on the High Line only if you are staying in Chelsea and still feel like walking. Otherwise the evening is done."
+      ],
+      "tips": "The Cloisters is a half-day. Treat the trip uptown as part of the visit, not a nuisance.",
+      "wiki_title": "The Cloisters"
+    },
+    {
+      "day": 4,
+      "title": "One more morning in the trees",
+      "description": "Leave from the park, not from a store.",
+      "morning": "A last short walk: the Ramble again, or Conservatory Garden if you are on the Upper East Side.",
+      "afternoon": "Airport. A car is reasonable with luggage. The subway is reasonable without it.",
+      "evening": "You did not need a cabin. The park and the river valley were the trip.",
+      "activities": [
+        "A last short walk: the Ramble again, or Conservatory Garden if you are on the Upper East Side.",
+        "Airport. A car is reasonable with luggage. The subway is reasonable without it.",
+        "You did not need a cabin. The park and the river valley were the trip."
+      ],
+      "tips": "If you want Storm King, it replaces Dia or the Cloisters. It does not get added on the flight morning.",
+      "wiki_title": "Storm King Art Center"
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Central Park",
+      "why": "The nature in the city. The Ramble is the part that feels like woods.",
+      "tip": "Weekday morning. Stay on paths and leave with daylight if you do not know the trails.",
+      "wiki_title": "Central Park"
+    },
+    {
+      "name": "Dia Beacon",
+      "why": "The reason to take the train. Art in a vast old factory by the river.",
+      "tip": "Check the closed days. Mondays and some holidays will wreck this plan.",
+      "wiki_title": "Dia Beacon"
+    },
+    {
+      "name": "Storm King Art Center",
+      "why": "Sculpture in a huge meadow, near Beacon and not in it.",
+      "tip": "A taxi from the Beacon station, or a car. Walking from the station is not the plan.",
+      "wiki_title": "Storm King Art Center"
+    },
+    {
+      "name": "The Cloisters",
+      "why": "Medieval rooms and gardens at the top of Manhattan, inside Fort Tryon Park.",
+      "tip": "Combine with the park, not with a second museum.",
+      "wiki_title": "The Cloisters"
+    },
+    {
+      "name": "High Line",
+      "why": "A raised park, best as a short walk from the Chelsea hotel.",
+      "tip": "It is urban planting, not a wilderness. Enjoy it for what it is.",
+      "wiki_title": "High Line"
+    },
+    {
+      "name": "Hudson River",
+      "why": "The river you see from the train window on the way to Beacon.",
+      "tip": "The river side of the carriage is the scenic side going north.",
+      "wiki_title": "Hudson River"
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "The Ramble",
+      "detail": "Enter from the west or east at the 70s and wander the paths around the Lake. Out the way you came if you get turned around.",
+      "distance": "About 2–3 km"
+    },
+    {
+      "name": "Hudson Line to Beacon",
+      "detail": "Grand Central to Beacon. The river appears and stays with you for much of the ride.",
+      "distance": "About 90 minutes"
+    },
+    {
+      "name": "Fort Tryon to The Cloisters",
+      "detail": "From the subway and bus end, through the park to the museum. The approach is part of the visit.",
+      "distance": "A slow half hour on foot at the end"
+    }
+  ],
+  "transport": "Subway in the city, Metro-North for Beacon. Buy the train ticket before you board. A taxi from Beacon to Storm King is a real cost; budget it or do not go. The High Line is a walk. A car in Manhattan is unnecessary. A car service to the airport is the one road transfer worth paying for.",
+  "food": [
+    {
+      "name": "A diner or a cafe near the park",
+      "where": "Upper East Side or Central Park South",
+      "note": "Breakfast before the Ramble. Keep it ordinary."
+    },
+    {
+      "name": "Lunch in Beacon",
+      "where": "A place in the town after Dia, or the museum cafe if you are deep in the building",
+      "note": "You have time. The train back can be the early evening one."
+    },
+    {
+      "name": "Pizza or a simple dinner",
+      "where": "Near the hotel, after the train",
+      "note": "You will be tired. Do not book a fragile reservation for 8:30."
+    },
+    {
+      "name": "A packed snack",
+      "where": "For the train",
+      "note": "Coffee and something portable. The Hudson Line is not a dining car you should count on."
+    }
+  ],
+  "tips": [
+    "Dia Beacon is often closed on Monday. Check before you lock the day.",
+    "Storm King and Dia are a car day, or two separate days. They are not a stroll from one ticket to the other.",
+    "This is not Mohonk and not a Catskills cabin. Those are real trips if you leave the city and stay there. This one stays in New York and uses the train.",
+    "The Ramble after dark is not a romantic idea. Walk it by day."
+  ],
+  "faqs": [
+    {
+      "question": "Is this the Adirondacks?",
+      "answer": "No. The Adirondacks are many hours north. This is Central Park plus the Hudson Valley by train."
+    },
+    {
+      "question": "Can I see mountains from the hotel?",
+      "answer": "You can see the park, and from some west-side points the river and the Palisades. You cannot see a summit range from a Manhattan room in any way that matters."
+    },
+    {
+      "question": "Is Bear Mountain instead of Beacon all right?",
+      "answer": "Yes, as a different day, usually by bus or car. Do not try to add it to Dia. Pick one outing north."
+    },
+    {
+      "question": "What if I wanted a lodge?",
+      "answer": "Mohonk Mountain House, about two hours north, is a real mountain hotel. It is a different trip. This page does not pretend a Chelsea courtyard is that."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Central Park",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Central Park"
+    },
+    {
+      "name": "Dia Beacon",
+      "city": "Beacon",
+      "country": "United States",
+      "wiki_title": "Dia Beacon"
+    },
+    {
+      "name": "Storm King Art Center",
+      "city": "New Windsor",
+      "country": "United States",
+      "wiki_title": "Storm King Art Center"
+    },
+    {
+      "name": "The Cloisters",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "The Cloisters"
+    },
+    {
+      "name": "High Line",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "High Line"
+    }
+  ],
+  "budget_notes": "Hotels near the park at this level are often $250–700. Metro-North is the bargain of the trip. Dia tickets and, if you add it, a taxi to Storm King are the extras. Food can stay moderate because several meals are ordinary. The Cloisters has an entrance fee. You do not need a rental car unless Storm King becomes the point."
+}
