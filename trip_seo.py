@@ -2,7 +2,6 @@
 
 Pure helpers. The FastAPI app supplies URLs and HTML.
 """
-import itertools
 import re
 import unicodedata
 from urllib.parse import unquote
@@ -347,91 +346,125 @@ def _valid_meta(text, low=140, high=155):
     return True
 
 
-def compose_meta_description(assembly):
-    """One complete sentence pair, 140–155 characters, specific to this trip."""
-    title = " ".join(str((assembly or {}).get("title") or "This trip").split()).rstrip(".")
-    location = " ".join(str((assembly or {}).get("location") or "").split())
-    bits = [bit.strip() for bit in location.split(",") if bit.strip()]
-    city = bits[0] if bits else "this place"
-    country = bits[-1] if len(bits) > 1 else ""
-    nights = (assembly or {}).get("nights")
-    try:
-        night = f"{int(nights)}-night"
-    except (TypeError, ValueError):
-        night = "multi-night"
-    areas = []
+def _hotel_names(assembly, limit=2):
+    names = []
+    for hotel in (assembly or {}).get("hotels") or []:
+        if not isinstance(hotel, dict) or not hotel.get("name"):
+            continue
+        name = str(hotel["name"]).split(",")[0].strip()
+        if len(name) > 42:
+            name = name[:42].rsplit(" ", 1)[0]
+        if name and name not in names:
+            names.append(name)
+        if len(names) >= limit:
+            break
+    return names
+
+
+def _areas(assembly, city):
+    names = []
     for area in (assembly or {}).get("neighborhoods") or []:
         if not isinstance(area, dict):
             continue
         cleaned = _clean_area(area.get("name"))
-        if cleaned and cleaned.casefold() not in {item.casefold() for item in areas}:
-            if cleaned.casefold() != city.casefold():
-                areas.append(cleaned)
-    season = _season_phrase((assembly or {}).get("best_time"))
-    places = [city]
-    if country and country.casefold() != city.casefold():
-        places.append(f"{city}, {country}")
-    area_sets = [[]]
-    if areas:
-        area_sets.append(areas[:1])
-    if len(areas) > 1:
-        area_sets.append(areas[:2])
-    middles = []
-    for place in places:
-        for chosen in area_sets:
-            if len(chosen) == 2:
-                where = f"based in {chosen[0]} and {chosen[1]}"
-            elif len(chosen) == 1:
-                where = f"based in {chosen[0]}"
-            else:
-                where = ""
-            if where:
-                middles.append(f"This is a {night} {place} itinerary, {where}.")
-            else:
-                middles.append(f"This is a {night} itinerary in {place}.")
-    seasons = [""]
-    if season:
-        seasons.append(f"Best time: {season}.")
-    extras = [
-        "",
-        "Stays, neighborhoods, and each day are named.",
-        "The page names where to stay and how to spend the days.",
-        "It names hotels, neighborhoods, and a day-by-day plan.",
-        "Hotels and the day-by-day plan match this search.",
-    ]
-    best = ""
-    best_score = None
-    for middle, season_bit, extra in itertools.product(middles, seasons, extras):
-        parts = [f"{title}.", middle]
-        if season_bit:
-            parts.append(season_bit)
-        if extra:
-            parts.append(extra if extra.endswith(".") else extra + ".")
-        text = " ".join(parts)
-        if not _valid_meta(text):
+        if not cleaned or " if you " in f" {cleaned.casefold()} ":
             continue
-        score = (
-            1 if "based in" in text else 0,
-            1 if season_bit else 0,
-            0 if ", United" in text or ", France" in text else 1,
-            -abs(len(text) - 148),
+        if cleaned.casefold() == (city or "").casefold():
+            continue
+        if cleaned not in names:
+            names.append(cleaned)
+    return names[:2]
+
+
+def _night_phrase(assembly):
+    try:
+        nights = int((assembly or {}).get("nights"))
+    except (TypeError, ValueError):
+        return ""
+    if nights == 1:
+        return "1 night"
+    return f"{nights} nights"
+
+
+def compose_meta_description(assembly):
+    """A natural 140–155 character description for a new trip. Not a fixed frame."""
+    assembly = assembly or {}
+    title = " ".join(str(assembly.get("title") or "This trip").split()).rstrip(".")
+    location = " ".join(str(assembly.get("location") or "").split())
+    bits = [bit.strip() for bit in location.split(",") if bit.strip()]
+    city = bits[0] if bits else "this city"
+    areas = _areas(assembly, city)
+    hotels = _hotel_names(assembly)
+    season = _season_phrase(assembly.get("best_time"))
+    if len(season) > 48:
+        season = season.split(",")[0].strip()
+    nights = _night_phrase(assembly)
+    where = ""
+    if len(areas) >= 2:
+        where = f"{areas[0]} and {areas[1]}"
+    elif areas:
+        where = areas[0]
+    elif city:
+        where = city
+    stay = hotels[0] if hotels else ""
+    second = hotels[1] if len(hotels) > 1 else ""
+    summary = _first_sentence(assembly.get("summary"), 120)
+    if summary and summary.casefold().startswith(title.casefold()):
+        summary = ""
+
+    candidates = []
+    if summary and where and season:
+        candidates.append(f"{summary} Stay around {where}. {season} is the easy window.")
+    if stay and where and nights:
+        candidates.append(
+            f"Sleep near {where}, at {stay}. {nights.capitalize()} in {city}"
+            + (f", aimed at {season}." if season else ".")
         )
-        if best_score is None or score > best_score:
-            best_score = score
-            best = text
-    if best:
-        return best
-    # Last resort still has to be a finished sentence inside the window.
-    fallback = f"{title}. This is a {night} itinerary in {city}, with the stays and days for this search."
-    if _valid_meta(fallback):
-        return fallback
-    padded = fallback
-    addon = " Read the neighborhoods before you book."
-    if len(padded) < 140:
-        padded = (padded.rstrip(".") + "." + addon).strip()
-    if _valid_meta(padded):
-        return padded
-    return fallback[:155].rsplit(" ", 1)[0].rstrip(".,;:") + "."
+    if stay and second and season:
+        candidates.append(
+            f"{stay} or {second}. {nights.capitalize() or 'A few nights'} in {city}, best in {season}."
+        )
+    if where and nights and season:
+        candidates.append(
+            f"{nights.capitalize()} around {where}. {city} is easier in {season}, with the hotels and the days spelled out before you book."
+        )
+    if summary and nights:
+        candidates.append(f"{summary} Plan on {nights}" + (f", around {season}." if season else "."))
+    if where and city:
+        candidates.append(
+            f"Pick {where} and walk from there. {nights.capitalize() or 'A short stay'} in {city}"
+            + (f", timed for {season}." if season else ", with the days written out.")
+        )
+
+    banned = ("this is a ", "based in ", "each day are named", "stays, neighborhoods")
+    ranked = []
+    for text in candidates:
+        text = " ".join(str(text).split())
+        if any(phrase in text.casefold() for phrase in banned):
+            continue
+        if text.casefold().startswith(title.casefold()):
+            continue
+        if _valid_meta(text):
+            ranked.append(text)
+    if ranked:
+        # Stable variety: different titles land on different valid sentences.
+        index = sum(ord(ch) for ch in title) % len(ranked)
+        return ranked[index]
+    # Still a finished sentence, built from whatever facts exist.
+    core = summary or f"A practical stay in {city}"
+    tail = ""
+    if where and where.casefold() != city.casefold():
+        tail = f" Start in {where}."
+    elif season:
+        tail = f" Go in {season}."
+    elif nights:
+        tail = f" Allow {nights}."
+    text = (core.rstrip(".") + "." + tail).strip()
+    if len(text) < 140:
+        text = (text.rstrip(".") + ". Read the hotels and the day-by-day plan before you book.").strip()
+    if len(text) > 155:
+        text = text[:155].rsplit(" ", 1)[0].rstrip(".,;:") + "."
+    return " ".join(text.split())
 
 
 def trip_meta_description(assembly):
@@ -550,52 +583,72 @@ def hub_intro(display, country, trips):
     return "\n\n".join(paragraphs)
 
 
+# Hand-written blurbs. Each one names real stays from that city's pages.
+_HUB_METAS = {
+    "amsterdam": "Jordaan walks, a real hotel pool, or a dune day. Three Amsterdam trips that do not invent mountains. Mostly four nights, late spring through September.",
+    "athens": "Koukaki under the Acropolis, or Glyfada on the Saronic Gulf. Two Athens trips: cook in town, or swim and treat the rock as a half day from the coast.",
+    "bali": "Seminyak villas, a Sanur reef swim, or breakfast from a Nusa Dua kitchen. Four Bali trips for the beach. Ubud is a different plan, and the dog stays home.",
+    "banff": "Walk Banff Avenue, take the Bow view at the Fairmont, or hide at the Post Hotel by Lake Louise. Three trips, June crowds or a quieter September.",
+    "barcelona": "Gothic Quarter lanes from Hotel Neri, or an Eixample kitchen near the Sagrada Família. Two ways to do Barcelona on foot, and neither of them is August.",
+    "budapest": "Aria takes the dog. Gresham Palace has a shared pool, and the baths are a day of their own. Two Budapest trips along the basilica and the Danube.",
+    "cancun": "Krystal on a budget, NIZUC for oceanfront luxury, or the Marriott under $300. Three Cancún trips that say when winter and spring break blow the rate.",
+    "cape-town": "The Atlantic is cold. Twelve Apostles faces it. Ellerman House is the quiet Bantry Bay stay. Two Cape Town trips for the long light of November to March.",
+    "dubai": "A Business Bay two-bedroom in summer, a Marina kitchen, or Burj Al Arab on the Gulf. Three Dubai trips that name the water and the season of the rate.",
+    "dubrovnik": "A Celenga penthouse in the walls, or Hotel Lero in Lapad when $200 is the cap. Two Dubrovnik trips that skip July and point you to May and October.",
+    "lisbon": "ibis Saldanha on a budget, Martinhal Chiado for a family kitchen, Memmo Alfama for the roof. Three Lisbon stays, with August and Web Summit called out.",
+    "london": "A winter Premier Inn, a Holborn kitchen, a Marylebone square, or the Thames from the Savoy. Four London trips. The beach, if you need one, is Brighton.",
+    "los-angeles": "Two bedrooms at L.A. LIVE, or kitchen suites a walk from Santa Monica sand. Two Los Angeles trips for the months when summer weekends are not the rate.",
+    "maldives": "Kuda Huraa for children, Bandos at midrange, Soneva Fushi when the pool is private. Four island trips, honest about boats, dogs, and what $400 cannot buy.",
+    "marrakech": "Riad Kniza for two bedrooms, La Mamounia for the palace, Amanjena for a private pool. Three medina trips. If you need the sea, that page is Essaouira.",
+    "maui": "Kihei condos, a quiet bay at Napili Kai, or a Wailea villa with its own pool. Four Maui trips, plus the quarantine paperwork if a dog is coming with you.",
+    "miami": "Everglades from the Grove, Faena on the ocean, South Beach under $300, or the dog at 1 Hotel. Four Miami trips. The city still has no mountains.",
+    "mykonos": "Ano Mera when two bedrooms must fit $400, Philippi under $200 in May, Santa Marina when you want the actual sea. Five Mykonos trips, Chora included.",
+    "new-york": "A kitchen at Hotel Beacon, the dog at Loews Regency, quiet nights at the Greenwich, the Carlyle uptown. Five New York plans, one of them up the Hudson.",
+    "osaka": "Conrad on the bay, a Namba kitchen at MIMARU, and a plain answer on which grand hotel has a pool. Three Osaka trips. The water is the bay, not the Pacific.",
+    "paris": "Walk the Marais, take two bedrooms at Adagio Bercy, or a shared pool at the Crillon. Fontainebleau is the forest. Four Paris trips, none with a fake ocean.",
+    "phuket": "The Kee in Patong when $200 matters, or On On Hotel in the old town, open since 1927, when you want streets. Two Phuket trips, rainy season included.",
+    "prague": "Malá Strana on foot, two bedrooms by the bridge, a shared spa at the Four Seasons. Five Prague trips. The water you get is the Vltava, castle across it.",
+    "rome": "Campo de' Fiori on foot, and a real swim only at Cavalieri in summer. Two Rome trips in a walkable center, with no private pool inside the old walls.",
+    "santorini": "Kavalari on the cliff, a $200 Fira room, two bedrooms in Pyrgos, a written yes for pets at NOŪS. Four Santorini trips. A volcano, not a meadow.",
+    "split": "A kitchen on the palace wall, Bačvice under $300, or Marjan at sunset. Three Split trips aimed at June and September, not the Riva at midnight in August.",
+    "tokyo": "Shinjuku kitchens for a family week, and Hakone when you actually want to see Fuji. Two trips out of Tokyo. A tower window is usually cloud.",
+    "tulum": "Esencia for quiet, Be Tulum when the pool is yours, and a no from Azulik if the dog comes. Three Tulum trips for the winter sea, not the Christmas week.",
+    "vienna": "Sacher inside the Ring, Adagio for two real bedrooms, HiLight Suites on the Stadtpark. Three Vienna trips on foot, away from the Christmas-market rates.",
+}
+
+
 def hub_meta_description(display, country, trips):
-    nights = []
-    for trip in trips:
-        try:
-            nights.append(int(trip.get("nights")))
-        except (TypeError, ValueError):
-            continue
-    if nights and min(nights) == max(nights):
-        length = f"{min(nights)} nights"
-    elif nights:
-        length = f"{min(nights)}–{max(nights)} nights"
+    token = ""
+    for trip in trips or []:
+        token = destination_token(trip.get("slug") or "", trip.get("location") or "")
+        if token in _HUB_METAS:
+            break
+    if not token:
+        token = destination_token("", display)
+    written = _HUB_METAS.get(token)
+    if written and _valid_meta(written):
+        return written
+    # A city we have not hand-written yet still gets a specific sentence, not a template.
+    hotels = []
+    for trip in trips or []:
+        hotels.extend(_hotel_names(trip, limit=1))
+    hotels = hotels[:2]
+    place = display or "This city"
+    if len(hotels) >= 2:
+        text = f"{hotels[0]} and {hotels[1]} are the stays to start with in {place}. Read the nights, the season, and which request does not fit before you book."
+    elif hotels:
+        text = f"Start with {hotels[0]} in {place}. The trips differ by neighborhood, season, and what the city actually offers."
     else:
-        length = "a few nights"
-    titles = [str(trip.get("title") or "").rstrip(".") for trip in trips if trip.get("title")]
-    place = display if not country or country.casefold() == display.casefold() else f"{display}, {country}"
-    candidates = []
-    if len(titles) >= 2:
-        candidates.append(
-            f"{place} itineraries and where to stay: {len(trips)} trips of {length}, "
-            f"including {titles[0]} and {titles[1]}."
-        )
-        candidates.append(
-            f"Where to stay in {display}: {len(trips)} itineraries of {length}, "
-            f"from {titles[0]} to {titles[1]}."
-        )
-    candidates.append(
-        f"{display} itineraries and where to stay. {len(trips)} TripAssembler plans of {length}, "
-        f"with neighborhoods, hotels, and when to go."
-    )
-    candidates.append(
-        f"Plan {display} with {len(trips)} itineraries of {length}. "
-        f"Each page names where to stay, the best time to visit, and the days."
-    )
-    for text in candidates:
-        text = " ".join(text.split())
-        if _valid_meta(text):
-            return text
-    # Shrink the two-title version by dropping the country clause.
-    short = (
-        f"{display} itineraries and where to stay: {len(trips)} trips of {length}, "
-        f"with neighborhoods, hotels, and when to go."
-    )
-    short = " ".join(short.split())
-    if _valid_meta(short):
-        return short
-    return compose_meta_description({"title": f"{display} itineraries and where to stay", "location": place, "nights": nights[0] if nights else 4})
+        text = f"Several ways to stay in {place}, each with its own neighborhood and season. Read the one that matches the trip you mean."
+    text = " ".join(text.split())
+    if _valid_meta(text):
+        return text
+    return compose_meta_description({
+        "title": f"Where to stay in {place}",
+        "location": ", ".join(bit for bit in (place, country) if bit),
+        "hotels": [{"name": name} for name in hotels],
+        "summary": f"Choose the {place} trip that matches how you want to stay.",
+    })
 
 
 def hub_page_title(display):
