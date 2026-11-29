@@ -346,5 +346,62 @@
     "title": "Dubai Mall",
     "page": "https://en.wikipedia.org/wiki/Dubai_Mall"
   },
-  "meta_description": "Under $400 for a real two-bedroom is a summer rate at DAMAC Maison Cour Jardin in Business Bay. November gets tight. June to September if the budget leads."
+  "meta_description": "Under $400 for a real two-bedroom is a summer rate at DAMAC Maison Cour Jardin in Business Bay. November gets tight. June to September if the budget leads.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Use Dubai International unless a fare into Al Maktoum is clearly better. Nonstops from large US and European cities are common. This trip stays in Business Bay."
+    },
+    "best_airports": [
+      {
+        "code": "DXB",
+        "name": "Dubai International",
+        "why": "The airport to choose. Metro or taxi depending on the neighborhood."
+      },
+      {
+        "code": "DWC",
+        "name": "Al Maktoum International",
+        "why": "The secondary airport. A longer ride into Marina or Jumeirah."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Washington, or other large East Coast cities to DXB",
+        "airlines": "Emirates and other long-haul airlines",
+        "travel_time": "about 12 to 14 hours",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop is the normal shape from the biggest US cities. A one-stop can be cheaper and adds a long sit.",
+        "tip": "If your city has no nonstop, one stop in Europe is the backup."
+      },
+      {
+        "routing": "Los Angeles or San Francisco to DXB",
+        "airlines": "Emirates is the typical nonstop when it is scheduled",
+        "travel_time": "about 15 to 16 hours nonstop",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "A one-stop can undercut the nonstop and makes a long flight longer."
+      },
+      {
+        "routing": "London to DXB",
+        "airlines": "Emirates, British Airways, and others",
+        "travel_time": "about 7 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the simple trip. A one-stop is rarely shorter.",
+        "tip": "DWC is the fare to open only when it is meaningfully cheaper. The transfer into town is the cost you do not see."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Taxi or metro",
+      "time": "about 20 to 50 minutes from DXB, depending on the neighborhood",
+      "cost": "The metro is cheaper when the hotel is near a station. A taxi costs more and is the honest ride to a beach hotel in the heat.",
+      "detail": "Continue to Business Bay. Do not walk a summer noon between the metro and a beach resort."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

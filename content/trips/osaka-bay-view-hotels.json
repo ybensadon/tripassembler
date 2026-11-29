@@ -354,5 +354,62 @@
     "title": "Osaka Bay",
     "page": "https://en.wikipedia.org/wiki/Osaka_Bay"
   },
-  "meta_description": "Osaka's water is the bay, not the Pacific. Conrad Osaka and the InterContinental are the waterfront rooms. March to May, and October, when the bay shows."
+  "meta_description": "Osaka's water is the bay, not the Pacific. Conrad Osaka and the InterContinental are the waterfront rooms. March to May, and October, when the bay shows.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Kansai is the international airport. Itami is domestic. Namba and Umeda are different train rides. This trip stays in Nakanoshima and Umeda."
+    },
+    "best_airports": [
+      {
+        "code": "KIX",
+        "name": "Kansai International",
+        "why": "The international airport. Nankai goes to Namba. The Haruka is easier for Umeda and Shin-Osaka."
+      },
+      {
+        "code": "ITM",
+        "name": "Osaka Itami",
+        "why": "Domestic flights. Closer to the city than Kansai."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US West Coast to KIX",
+        "airlines": "JAL, ANA, and partners",
+        "travel_time": "about 12 to 15 hours",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop into Kansai is the simple day. Via Tokyo adds a train.",
+        "tip": "If the cheap fare lands at Haneda, add the Shinkansen or a domestic hop. It is not free time."
+      },
+      {
+        "routing": "US East Coast to KIX",
+        "airlines": "Often one stop in the West or in Tokyo",
+        "travel_time": "about 15 to 19 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal East Coast trip.",
+        "tip": "Prefer a daylight arrival. Osaka train connections are easier when you are awake."
+      },
+      {
+        "routing": "London to KIX",
+        "airlines": "One stop is common. A nonstop exists in some seasons.",
+        "travel_time": "about 12 to 16 hours",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A one-stop can be the cheaper fare and the one that is actually on sale.",
+        "tip": "Check whether you land at Kansai or have to finish in Tokyo."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Nankai, Haruka, or a taxi at the end",
+      "time": "about 40 to 70 minutes from KIX",
+      "cost": "The airport train is the cheaper typical arrival. A taxi from the station costs more.",
+      "detail": "For Namba, the Nankai railway is direct. For Umeda, the Haruka toward Shin-Osaka is simpler. This trip stays in Nakanoshima and Umeda."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

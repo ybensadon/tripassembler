@@ -317,5 +317,57 @@
     "title": "Sanur, Bali",
     "page": "https://en.wikipedia.org/wiki/Sanur,_Bali"
   },
-  "meta_description": "Leave the dog home. Rabies rules and villa bans wreck a pet trip. Tandjung Sari in Sanur is the beach week, best in late April, June, or September."
+  "meta_description": "Leave the dog home. Rabies rules and villa bans wreck a pet trip. Tandjung Sari in Sanur is the beach week, best in late April, June, or September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Ngurah Rai is the airport, and the arrival from North America or the UK is a connection. There is no train. This trip stays in Sanur."
+    },
+    "best_airports": [
+      {
+        "code": "DPS",
+        "name": "Ngurah Rai International",
+        "why": "Denpasar. Close to Sanur and Nusa Dua. Farther to Canggu and Ubud."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US West Coast to DPS",
+        "airlines": "A connection via Singapore, Seoul, Tokyo, Taipei, Doha, or Hong Kong",
+        "travel_time": "about 18 to 26 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the trip. A nonstop from the US mainland is not the pattern.",
+        "tip": "Singapore and the Gulf are the hubs people actually use."
+      },
+      {
+        "routing": "US East Coast to DPS",
+        "airlines": "One long connection, sometimes two",
+        "travel_time": "about 20 to 28 hours",
+        "stops": "1-stop",
+        "tradeoff": "Keep it to one stop if the fare allows.",
+        "tip": "Do not land and drive to Ubud the same hour you wanted a beach swim."
+      },
+      {
+        "routing": "London to DPS",
+        "airlines": "One stop via Singapore, the Gulf, or another Asian hub",
+        "travel_time": "about 16 to 20 hours",
+        "stops": "1-stop",
+        "tradeoff": "A nonstop is not the ordinary London trip. One stop is the plan.",
+        "tip": "A low-cost hop after a long flight is how bags get lost. Prefer one ticket."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Prepaid taxi or hotel car",
+      "time": "about 20 to 40 minutes",
+      "cost": "A prepaid airport taxi is the usual arrival. A private driver costs more and is worth it for Ubud.",
+      "detail": "Go to Sanur. Scooters are a local habit and a common injury. Skip one if you do not ride at home."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

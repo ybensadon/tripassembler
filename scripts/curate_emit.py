@@ -27,6 +27,9 @@ def main():
             json.dump(trip, handle, ensure_ascii=False, indent=2)
             handle.write("\n")
     print(f"wrote {len(trips)} trips")
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import fill_getting_there
+    fill_getting_there.apply(OUT)
     return 0
 
 

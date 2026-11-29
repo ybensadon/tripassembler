@@ -225,3 +225,26 @@ a.btn.header-new {
 .prose h2:first-child { margin-top: 0; }
 .prose p { margin: 0.45em 0; }
 .prose .btn { width: auto; margin-top: 8px; }
+
+/* From → To, flight priority, and the Getting there section. */
+.leg-row { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px 14px; align-items: start; }
+.leg-arrow { padding-top: 34px; color: var(--accent); font-weight: 700; font-size: 1.15rem; line-height: 1; }
+.choice-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px 22px; align-items: start; margin-top: 16px; }
+.choice-label { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.segment { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+.segment .chip { border: 0; border-radius: 0; background: transparent; }
+.segment .chip + .chip { border-left: 1px solid var(--border); }
+.field-error { color: #b91c1c; font-size: 0.85rem; margin: 6px 0 0; }
+#origin, #where { scroll-margin-top: 96px; }
+.flight { padding: 12px 0; border-top: 1px solid var(--border); }
+.flight p { margin: 0.2em 0; }
+.getting-there .flight:first-of-type { border-top: 0; padding-top: 0; }
+.getting-origin { margin: 0 0 4px; }
+.getting-priority { margin: 0 0 8px; color: var(--muted); }
+.rec-flag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: #eff6ff; color: var(--accent); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; vertical-align: 1px; }
+.plan-own { margin: 12px 0 0; }
+@media (max-width: 640px) {
+  .leg-row { grid-template-columns: 1fr; }
+  .leg-arrow { display: none; }
+  .choice-row { grid-template-columns: 1fr; }
+}

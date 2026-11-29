@@ -297,5 +297,62 @@
     "title": "Cape Florida Light",
     "page": "https://en.wikipedia.org/wiki/Cape_Florida_Light"
   },
-  "meta_description": "Book the ocean-view room, not a hope. Faena and The Setai are the smaller luxury stays on Miami Beach. Late November to April is clear, social, and costly."
+  "meta_description": "Book the ocean-view room, not a hope. Faena and The Setai are the smaller luxury stays on Miami Beach. Late November to April is clear, social, and costly.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Miami International is the main airport. Fort Lauderdale is the alternate and often the cheaper ticket, with a longer ride to the beach. This trip stays in Mid-Beach."
+    },
+    "best_airports": [
+      {
+        "code": "MIA",
+        "name": "Miami International",
+        "why": "Closer to Miami Beach and the Grove."
+      },
+      {
+        "code": "FLL",
+        "name": "Fort Lauderdale-Hollywood",
+        "why": "The secondary airport. Low-cost carriers use it. Farther from South Beach."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to MIA",
+        "airlines": "American and other US airlines",
+        "travel_time": "about 2.5 to 3.5 hours from the Northeast",
+        "stops": "nonstop",
+        "tradeoff": "Nonstops are the normal domestic trip. A connection is rarely shorter.",
+        "tip": "Fort Lauderdale can undercut Miami and adds ground time to the beach."
+      },
+      {
+        "routing": "Los Angeles or San Francisco to MIA",
+        "airlines": "American, United, and others",
+        "travel_time": "about 5 to 6 hours",
+        "stops": "nonstop",
+        "tradeoff": "Nonstops exist. A one-stop can be cheaper and takes longer.",
+        "tip": "Check both MIA and FLL. The cheaper airport is not always the cheaper day."
+      },
+      {
+        "routing": "London or another European city to MIA",
+        "airlines": "British Airways and other European airlines that fly into Miami",
+        "travel_time": "about 9 hours from London",
+        "stops": "nonstop",
+        "tradeoff": "Several European cities have nonstops into MIA. If yours does not, one stop in the Northeast or in Madrid is the backup.",
+        "tip": "FLL is less often the European arrival. Do not assume the cheap domestic airport is the international one."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Taxi or rideshare",
+      "time": "about 20 to 40 minutes from MIA to South Beach, longer from FLL",
+      "cost": "A rideshare is the usual arrival. A prebooked car costs more and is the safer plan with a dog.",
+      "detail": "Go to Mid-Beach. South Beach does not need a rental car. The Grove does, once the Everglades are the point."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

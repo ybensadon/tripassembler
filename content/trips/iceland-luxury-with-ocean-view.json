@@ -339,5 +339,57 @@
     "title": "Harpa (concert hall)",
     "page": "https://en.wikipedia.org/wiki/Harpa_(concert_hall)"
   },
-  "meta_description": "The luxury base is the harbor, not lava. The Reykjavik EDITION and Tower Suites face the water. Late May to September makes the south coast a long drive."
+  "meta_description": "The luxury base is the harbor, not lava. The Reykjavik EDITION and Tower Suites face the water. Late May to September makes the south coast a long drive.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Keflavík is the airport, about 45 minutes from the city. East Coast nonstops are common. This trip stays in Reykjavík harbor."
+    },
+    "best_airports": [
+      {
+        "code": "KEF",
+        "name": "Keflavík International",
+        "why": "The airport for Reykjavík. It is not in the city."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Boston, or Washington to KEF",
+        "airlines": "Icelandair and other airlines that commonly fly the East Coast to Iceland",
+        "travel_time": "about 5 to 6 hours",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "This is one of the shorter transatlantic flights. A connection is rarely the point unless the fare is much better."
+      },
+      {
+        "routing": "US West Coast to KEF",
+        "airlines": "Icelandair from some West Coast cities, otherwise one stop",
+        "travel_time": "about 8 to 12 hours",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop is less common than from the East Coast. One stop adds several hours.",
+        "tip": "Seattle and other West Coast nonstops come and go. Check the dates."
+      },
+      {
+        "routing": "London to KEF",
+        "airlines": "Icelandair and British Airways",
+        "travel_time": "about 3 hours",
+        "stops": "nonstop",
+        "tradeoff": "A short nonstop from London. A one-stop is rarely worth it on this city pair.",
+        "tip": "A one-stop is not the usual reason to pick London."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Flybus or a rental car",
+      "time": "about 45 minutes",
+      "cost": "The bus is the cheaper typical ride into town. A car costs more and is the right tool if you are leaving the city the next morning.",
+      "detail": "Come into Reykjavík and continue to Reykjavík harbor. The harbor hotels do not need a car at night."
+    },
+    "booking_tips": [
+      "The drive from the airport is the arrival, not a road trip from another country.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "If you rent a car for the Golden Circle, pick it up at the airport and still sleep in the city."
+    ],
+    "drive_option": null
+  }
 }

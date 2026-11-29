@@ -250,5 +250,62 @@
     }
   ],
   "budget_notes": "Rooms at these hotels are a luxury spend, commonly several hundred dollars a night and well past that in August for a true sea view. Food and transfers match the room. Kiki's is the rare lunch that is famous without being a club. Delos is cheap beside the hotel. Do not add a second hotel on Tourlos unless you have a reason to move.",
-  "meta_description": "This sea view is real. Santa Marina has a private stretch of Ornos Bay. Bill & Coo Coast faces the water at Agios Ioannis. Late May through early October."
+  "meta_description": "This sea view is real. Santa Marina has a private stretch of Ornos Bay. Bill & Coo Coast faces the water at Agios Ioannis. Late May through early October.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Same idea as Santorini: connect in Athens unless a seasonal European nonstop is actually on your dates. This trip stays in Ornos."
+    },
+    "best_airports": [
+      {
+        "code": "JMK",
+        "name": "Mykonos Airport",
+        "why": "A small island airport. Ornos and Tourlos are close. Ano Mera is not a walk."
+      },
+      {
+        "code": "ATH",
+        "name": "Athens International",
+        "why": "The usual connection, or the start of the ferry."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to JMK via ATH",
+        "airlines": "A transatlantic flight into Athens, then a short domestic hop",
+        "travel_time": "about 12 to 16 hours",
+        "stops": "1-stop",
+        "tradeoff": "Via Athens is the plan. A seasonal nonstop from Europe is a bonus, not a promise.",
+        "tip": "Leave a gap in Athens."
+      },
+      {
+        "routing": "US West Coast to JMK",
+        "airlines": "A long one-stop or two-stop trip via Athens",
+        "travel_time": "about 18 to 24 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "Do not book the last island flight against a tight connection."
+      },
+      {
+        "routing": "London to JMK",
+        "airlines": "British Airways and seasonal European flights, or via Athens",
+        "travel_time": "about 4 hours when a nonstop is operating",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A summer nonstop is the short version. The rest of the year, connect in Athens.",
+        "tip": "The ferry from Piraeus is several hours if you are already in Athens and do not want another flight."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Hotel transfer, taxi, or bus",
+      "time": "about 10 to 30 minutes for Ornos or Chora",
+      "cost": "A prebooked transfer is the calmer arrival. The bus is cheaper and a poor bet with a lot of luggage or a dog.",
+      "detail": "Continue to Ornos. The airport is close to Ornos. Ano Mera needs a car or a patient bus, not a walk."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

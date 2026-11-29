@@ -303,5 +303,57 @@
     "title": "Alfama",
     "page": "https://en.wikipedia.org/wiki/Alfama"
   },
-  "meta_description": "A Baixa budget breaks in August, the June festivals, and Web Summit week. ibis Lisboa Centro Saldanha is the practical room. March to early June is easier."
+  "meta_description": "A Baixa budget breaks in August, the June festivals, and Web Summit week. ibis Lisboa Centro Saldanha is the practical room. March to early June is easier.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Lisbon Airport is close to the city. East Coast nonstops are common. The West Coast is usually one stop. This trip stays in Baixa."
+    },
+    "best_airports": [
+      {
+        "code": "LIS",
+        "name": "Humberto Delgado Airport",
+        "why": "The city airport. The metro runs into the center."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Boston, or Washington to LIS",
+        "airlines": "TAP Air Portugal and US airlines that commonly fly the East Coast to Lisbon",
+        "travel_time": "about 7 hours eastbound",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "Nonstops from the large Northeast airports are the common pattern. Confirm the season with the airline before you count on one."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to LIS",
+        "airlines": "TAP and partner airlines",
+        "travel_time": "about 12 to 16 hours with the usual connection",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "A nonstop from California appears in some seasons. Do not count on it."
+      },
+      {
+        "routing": "London to LIS",
+        "airlines": "TAP, British Airways, and low-cost carriers",
+        "travel_time": "about 2.5 to 3 hours",
+        "stops": "nonstop",
+        "tradeoff": "A short nonstop from London. A one-stop is rarely worth it on this city pair.",
+        "tip": "A one-stop via Madrid or Paris is the cheaper pattern some weeks and adds time."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Metro or taxi",
+      "time": "about 20 to 45 minutes",
+      "cost": "The metro is the cheaper typical ride. A taxi is short and costs more.",
+      "detail": "The red metro line runs from the airport toward the center, then a short ride or walk to Baixa. A taxi is the easier option with bags on the hills."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

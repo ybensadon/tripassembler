@@ -170,7 +170,7 @@ MAPS_KEY = os.getenv("GOOGLE_MAPS_API_KEY", "")
 # Maps Embed API allows up to 20 intermediate waypoints plus origin and destination.
 MAX_WAYPOINTS = 20
 MODEL = "gpt-4o-mini"
-MAX_OUTPUT_TOKENS = 4000
+MAX_OUTPUT_TOKENS = 6000
 # Hotel og:image lookups hit the open web. Tests turn this off.
 FETCH_HOTEL_IMAGES = True
 
@@ -211,6 +211,7 @@ _WHEN_RE = re.compile(
 )
 _STRENGTH_TIPS = {
     "where": "Add a destination so we know where to plan.",
+    "origin": "Add where you're flying or driving from.",
     "when": "Add how many nights for a better day-by-day plan.",
     "who": "Say who\u2019s coming so the stays fit your group.",
     "budget": "Add a nightly budget so picks match what you want to spend.",
@@ -222,11 +223,29 @@ _STRENGTH_LABELS = [
     "Fill in a few more details",
     "Good shape",
     "Strong",
+    "Almost ready",
     "Ready to assemble",
 ]
 _STRENGTH_DONE = "This is enough detail for a strong day-by-day plan."
+_STRENGTH_MAX = 6
+ORIGIN_ERROR = "Add where you're flying or driving from."
+_FROM_TO_RE = re.compile(r"(?i)^\s*from\s+(.+?)\s+to\s+(.+?)\s*$")
+_MODE_LABELS = {"fly": "Fly", "drive": "Drive", "either": "Either"}
+_PRIORITY_LABELS = {
+    "fewest_stops": "Fewest stops",
+    "shortest": "Shortest trip",
+    "lowest_price": "Lowest price",
+}
+_PRIORITY_HEADER = {
+    "fewest_stops": "fewest stops",
+    "shortest": "shortest trip",
+    "lowest_price": "lowest price",
+}
 EXAMPLE_FIELDS = {
+    "origin": "New York",
     "where": "Reykjavik, Iceland",
+    "travel_mode": "either",
+    "flight_priority": "fewest_stops",
     "budget": "$150\u2013300/night",
     "who": "Couple",
     "must": "Walkable, Kitchen, Great food scene",
@@ -271,12 +290,58 @@ Schema:
     {"name": "Place", "city": "City", "country": "Country", "wiki_title": "exact English Wikipedia article title, or empty"}
   ],
   "faqs": [{"question": "", "answer": ""}],
+  "getting_there": {
+    "origin": "the traveler origin exactly as given",
+    "mode_recommendation": {"mode": "fly, drive, or train", "reason": "why this mode fits the origin and the trip"},
+    "best_airports": [
+      {"code": "LIS", "name": "Humberto Delgado Airport", "why": "why this airport fits the neighborhood"}
+    ],
+    "flight_options": [
+      {
+        "routing": "SFO-LIS or SFO-EWR-LIS",
+        "airlines": "typical airlines that plausibly serve this routing",
+        "travel_time": "about 11 to 14 hours",
+        "stops": "nonstop or 1-stop",
+        "recommended": true,
+        "tradeoff": "one line, approximate, no exact price",
+        "tip": "best connection hub, or a nonstop that is only seasonal"
+      }
+    ],
+    "drive_option": {
+      "route": "road or rail corridor",
+      "distance": "about N miles or km",
+      "hours": "about N hours",
+      "scenic_stops": "one or two real stops",
+      "notes": "tolls or border notes"
+    },
+    "ground_transfer": {
+      "mode": "train, taxi, or shuttle",
+      "time": "about N minutes",
+      "cost": "typical range in words, not an exact fare",
+      "detail": "from the arrival airport to the neighborhood where they stay"
+    },
+    "booking_tips": ["practical tip"]
+  },
   "transport": "how to get around",
   "budget_notes": "realistic budget guidance"
 }
 
 Rules:
-- Match the requested destination, length, budget, group, and must-haves. If a constraint is a poor fit (no ocean in an inland city, pets rarely allowed), say so and plan the closest honest version.
+- Match the requested destination, origin, travel mode, flight priority, length, budget, group, and must-haves. If a constraint is a poor fit (no ocean in an inland city, pets rarely allowed), say so and plan the closest honest version.
+- getting_there is required. getting_there.origin is the traveler's origin exactly as given.
+- mode_recommendation.mode is fly, drive, or train. Respect Fly, Drive, or Either. If they chose Drive, lead with the drive and keep flights as a backup.
+- best_airports: destination airports that actually serve this trip, with IATA codes and why each one fits the neighborhood they will stay in.
+- flight_options: 2 or 3 routes, ordered by the traveler's flight priority. Set recommended to true on the first, best match only.
+  Fewest stops: prefer a nonstop, then one connection.
+  Shortest trip: prefer the lowest typical total travel time, including a connection that beats a long layover.
+  Lowest price: you may suggest a secondary airport, a budget carrier, a cheaper day or season, or an open-jaw route. Use approximate language. Never invent a price.
+- Each flight option needs routing (for example SFO-JFK-LIS, or a nonstop), typical airlines that plausibly serve it, approximate total travel time, stops written as nonstop or 1-stop, a one-line tradeoff, and a tip such as the best connection hub or a seasonal nonstop.
+  The right kind of tradeoff: "saves about 3 hours but usually costs more", or "usually cheaper on a low-cost carrier into a secondary airport, and it adds a connection".
+- Do not invent flight numbers, exact schedules, or exact prices. Say typical, about, or usually. Use real airports and real airlines.
+- drive_option: route, distance, hours, scenic stops, and toll or border notes when the drive or train is roughly under 8 to 10 hours, or when the traveler chose Drive. Otherwise set drive_option to null.
+- ground_transfer: airport (or station) to the neighborhood where they stay. Mode, typical time, and typical cost in words.
+- booking_tips: 2 or 3.
+- If no origin were given, write a general version instead: major gateways from the US East Coast, the US West Coast, and London or Europe, with no recommended flag. When an origin is in the request, write the origin-specific version.
 - 3 real, currently operating hotels or apartments that fit the theme and budget. Name famous or long-established properties. If unsure a property fits, pick another.
 - Hotel url: the official website only when you know that exact URL. Otherwise use a Google Maps search for the exact name and city: https://www.google.com/maps/search/?api=1&query=Property+Name+City . Never invent a direct URL. Do not use another property's photo or link.
 - 1 or 2 neighborhoods with why they fit.
@@ -284,7 +349,7 @@ Rules:
 - 5 to 8 attractions with a one-line why and a tip. wiki_title is the exact English Wikipedia article title of THAT place, or "" if you are not sure. Never use the city article.
 - 2 or 3 scenic routes or day trips with distance or time.
 - 3 or 4 food highlights, 3 or 4 practical tips, 3 to 5 FAQs.
-- map_places: 4 to 6 on-the-ground stops in visit order, inside the destination only. No home airports or overseas connections.
+- map_places: 4 to 6 on-the-ground stops in visit order, inside the destination only. No home airports or overseas connections. The page adds the traveler's origin to the route map itself.
 - The title is a real search query, about 34 to 44 characters, with no brand name and no poetic wording.
 - Do not include a destination-wide hero image.
 - JSON only.
@@ -369,9 +434,61 @@ def opt_text(value, limit=160):
     return text[:limit].strip()
 
 
-def fields_from(where="", budget="", who="", must="", when="", interests=""):
+def normalize_mode(value):
+    key = " ".join(str(value or "").split()).lower()
+    if key in {"fly", "flying", "flight", "flights"}:
+        return "fly"
+    if key in {"drive", "driving", "car"}:
+        return "drive"
+    if key in {"either", "both", "any"}:
+        return "either"
+    return ""
+
+
+def normalize_priority(value):
+    key = " ".join(str(value or "").split()).lower().replace("-", " ").replace("_", " ")
+    if key in {"fewest stops", "fewest", "stops"}:
+        return "fewest_stops"
+    if key in {"shortest", "shortest trip", "time", "fastest"}:
+        return "shortest"
+    if key in {"lowest price", "lowest", "price", "cheapest"}:
+        return "lowest_price"
+    return ""
+
+
+def split_from_to(where, origin):
+    """If the destination box says 'from X to Y', fill both fields."""
+    where = clean_field(where, 180)
+    origin = clean_field(origin, 120)
+    match = _FROM_TO_RE.match(where)
+    if not match:
+        return where, origin
+    parsed_from = clean_field(match.group(1), 120)
+    parsed_to = clean_field(match.group(2), 180)
+    if parsed_to:
+        where = parsed_to
+    if not origin and parsed_from:
+        origin = parsed_from
+    return where, origin
+
+
+def fields_from(
+    where="",
+    budget="",
+    who="",
+    must="",
+    when="",
+    interests="",
+    origin="",
+    travel_mode="",
+    flight_priority="",
+):
+    where, origin = split_from_to(where, origin)
     return {
-        "where": clean_field(where, 180),
+        "origin": origin,
+        "where": where,
+        "travel_mode": normalize_mode(travel_mode),
+        "flight_priority": normalize_priority(flight_priority),
         "budget": clean_field(budget, 240),
         "who": clean_field(who, 240),
         "must": clean_field(must, 400),
@@ -380,10 +497,36 @@ def fields_from(where="", budget="", who="", must="", when="", interests=""):
     }
 
 
-def compose_request(where="", budget="", who="", must="", when="", interests="", request=""):
+def present_fields(fields):
+    """Fill the mode and priority the form shows when the traveler left them alone."""
+    out = dict(fields or {})
+    if not out.get("travel_mode"):
+        out["travel_mode"] = "either"
+    if not out.get("flight_priority"):
+        out["flight_priority"] = "fewest_stops"
+    return out
+
+
+def compose_request(
+    where="",
+    budget="",
+    who="",
+    must="",
+    when="",
+    interests="",
+    request="",
+    origin="",
+    travel_mode="",
+    flight_priority="",
+):
     """Turn the home form into one structured planner request."""
+    mode = _MODE_LABELS.get(normalize_mode(travel_mode), "")
+    priority = _PRIORITY_LABELS.get(normalize_priority(flight_priority), "")
     labeled = [
         ("Where", where),
+        ("Flying or driving from", origin),
+        ("Travel mode", mode),
+        ("Flight priority", priority),
         ("Budget", budget),
         ("Who's coming and space needed", who),
         ("Must-haves and vibe", must),
@@ -406,16 +549,17 @@ def compose_request(where="", budget="", who="", must="", when="", interests="",
     return "\n".join(lines)
 
 
-def trip_strength(where="", budget="", who="", must="", when="", interests=""):
+def trip_strength(where="", budget="", who="", must="", when="", interests="", origin=""):
     """Score the details that change plan quality. Order is the next tip to show."""
     have = {
         "where": len((where or "").strip()) > 1,
+        "origin": len((origin or "").strip()) > 1,
         "when": bool(_WHEN_RE.search(when or "")),
         "who": bool((who or "").strip()),
         "budget": bool((budget or "").strip()),
         "must": bool((must or "").strip() or (interests or "").strip()),
     }
-    order = ["where", "when", "who", "budget", "must"]
+    order = ["where", "origin", "when", "who", "budget", "must"]
     score = sum(1 for key in order if have[key])
     tip = _STRENGTH_DONE
     for key in order:
@@ -427,7 +571,17 @@ def trip_strength(where="", budget="", who="", must="", when="", interests=""):
 
 def retry_query(fields):
     pairs = []
-    for key in ("where", "budget", "who", "must", "when", "interests"):
+    for key in (
+        "origin",
+        "where",
+        "travel_mode",
+        "flight_priority",
+        "budget",
+        "who",
+        "must",
+        "when",
+        "interests",
+    ):
         value = str((fields or {}).get(key) or "").strip()
         if value:
             pairs.append((key, value[:300]))
@@ -624,6 +778,24 @@ def normalize_places(raw_places, location=""):
     return [record["label"] for record in _clean_records(raw_places, location)]
 
 
+def _direction_urls(origin, destination, waypoints):
+    open_url = (
+        f"https://www.google.com/maps/dir/?api=1"
+        f"&origin={encode_place(origin)}&destination={encode_place(destination)}"
+    )
+    if waypoints:
+        open_url += f"&waypoints={waypoints}"
+    if MAPS_KEY:
+        embed = (
+            f"https://www.google.com/maps/embed/v1/directions?key={MAPS_KEY}"
+            f"&origin={encode_place(origin)}&destination={encode_place(destination)}"
+        )
+        if waypoints:
+            embed += f"&waypoints={waypoints}"
+        return embed, open_url
+    return "", open_url
+
+
 def encode_place(place):
     # Docs use unescaped commas and '+' for spaces (e.g. City+Hall,New+York,NY).
     # Still encode '|', '&', '#' and other reserved characters.
@@ -632,29 +804,23 @@ def encode_place(place):
     return quote(place.replace(" ", "+"), safe=",+")
 
 
-def build_map_urls(places, location=""):
+def build_map_urls(places, location="", origin=""):
     """Return (embed_url, open_in_maps_url). embed_url is empty when no API key."""
     context = (location or "").strip() or "travel"
+    origin = " ".join(str(origin or "").split())
+    if origin:
+        destination = places[-1] if places else context
+        if destination.strip().casefold() == origin.casefold():
+            destination = context
+        return _direction_urls(origin, destination, "")
+
     open_url = f"https://www.google.com/maps/search/?api=1&query={encode_place(places[0] if places else context)}"
 
     if len(places) >= 2:
-        origin = encode_place(places[0])
-        destination = encode_place(places[-1])
+        origin_place = places[0]
+        destination = places[-1]
         waypoints = "|".join(encode_place(p) for p in places[1:-1])
-        open_url = (
-            f"https://www.google.com/maps/dir/?api=1"
-            f"&origin={origin}&destination={destination}"
-        )
-        if waypoints:
-            open_url += f"&waypoints={waypoints}"
-        if MAPS_KEY:
-            embed = (
-                f"https://www.google.com/maps/embed/v1/directions?key={MAPS_KEY}"
-                f"&origin={origin}&destination={destination}"
-            )
-            if waypoints:
-                embed += f"&waypoints={waypoints}"
-            return embed, open_url
+        return _direction_urls(origin_place, destination, waypoints)
 
     query = encode_place(places[0] if places else context)
     if MAPS_KEY:
@@ -2020,7 +2186,7 @@ def stop_li_html(label, image=None):
     )
 
 
-def map_block_html(records, location, map_url, open_url):
+def map_block_html(records, location, map_url, open_url, route=False):
     items = []
     for record in records:
         if isinstance(record, dict):
@@ -2043,7 +2209,7 @@ def map_block_html(records, location, map_url, open_url):
         )
     links = []
     if open_url:
-        label = "Open route in Google Maps" if len(records) >= 2 else "Open in Google Maps"
+        label = "Open route in Google Maps" if route or len(records) >= 2 else "Open in Google Maps"
         links.append(
             f'<a href="{html.escape(open_url, quote=True)}" target="_blank" rel="noopener noreferrer">{label}</a>'
         )
@@ -2140,6 +2306,239 @@ def facts_to_html(assembly):
         ("Suggested length", length),
         ("Budget", money),
     ))
+
+
+def _stops_label(value):
+    text = " ".join(str(value or "").split())
+    low = text.lower()
+    if low == "nonstop":
+        return "Nonstop"
+    if low in {"1-stop", "1 stop", "one stop", "one-stop"}:
+        return "1-stop"
+    if low == "train":
+        return "Train"
+    return text
+
+
+def traveler_origin(assembly):
+    if not isinstance(assembly, dict):
+        return ""
+    block = assembly.get("getting_there")
+    if isinstance(block, dict):
+        origin = clean_field(block.get("origin"), 120)
+        if len(origin) > 1:
+            return origin
+    origin = clean_field(assembly.get("origin"), 120)
+    return origin if len(origin) > 1 else ""
+
+
+def plan_from_link(location):
+    """Prefill the destination and focus From. The traveler still types an origin."""
+    location = " ".join(str(location or "").split())
+    if not location:
+        return ""
+    href = "/?" + urlencode({"where": location}) + "#origin"
+    return (
+        '<p class="plan-own"><a href="'
+        + html.escape(href, quote=True)
+        + '">Planning from a specific city? Build your own trip</a></p>'
+    )
+
+
+def getting_there_to_html(assembly):
+    """Origin-specific when a traveler origin is stored. Curated pages stay general."""
+    block = assembly.get("getting_there") if isinstance(assembly, dict) else None
+    if not isinstance(block, dict):
+        return ""
+    origin = traveler_origin(assembly)
+    mode = normalize_mode(block.get("travel_mode") or assembly.get("travel_mode"))
+    priority = normalize_priority(block.get("flight_priority") or assembly.get("flight_priority"))
+    has_airports = any(
+        isinstance(item, dict) and (item.get("code") or item.get("name"))
+        for item in (block.get("best_airports") or [])
+    )
+    has_flights = any(isinstance(item, dict) and item.get("routing") for item in (block.get("flight_options") or []))
+    drive = block.get("drive_option") if isinstance(block.get("drive_option"), dict) else None
+    transfer = block.get("ground_transfer") if isinstance(block.get("ground_transfer"), dict) else None
+    tips = [item for item in (block.get("booking_tips") or []) if str(item or "").strip()]
+    recommendation = block.get("mode_recommendation")
+    has_reason = isinstance(recommendation, dict) and (
+        recommendation.get("reason") or recommendation.get("mode")
+    )
+    if not any((origin, has_airports, has_flights, drive, transfer, tips, has_reason, priority)):
+        return ""
+
+    attrs = ""
+    if origin:
+        attrs += f' data-origin="{esc(origin)}"'
+    if priority:
+        attrs += f' data-flight-priority="{esc(priority)}"'
+    parts = [f'<div class="card getting-there"{attrs}>', "<h2>Getting there</h2>"]
+    if origin:
+        parts.append(f'<p class="getting-origin"><strong>From</strong> {esc(origin)}</p>')
+    if priority and mode != "drive":
+        parts.append(
+            f'<p class="getting-priority">Optimized for: {esc(_PRIORITY_HEADER[priority])}</p>'
+        )
+    elif mode == "drive":
+        parts.append('<p class="getting-priority">Planned as a drive</p>')
+    if origin:
+        parts.append(
+            f'<p class="hint">The route map on this page starts at {esc(origin)}.</p>'
+        )
+
+    if isinstance(recommendation, dict):
+        reason = " ".join(str(recommendation.get("reason") or "").split())
+        rec_mode = " ".join(str(recommendation.get("mode") or "").split())
+        if reason or rec_mode:
+            parts.append("<h3>Recommendation</h3>")
+            if rec_mode and reason:
+                label = rec_mode[:1].upper() + rec_mode[1:]
+                parts.append(f"<p><strong>{esc(label)}.</strong> {esc(reason)}</p>")
+            else:
+                parts.append(f"<p>{esc(reason or rec_mode)}</p>")
+
+    airports = []
+    for item in block.get("best_airports") or []:
+        if not isinstance(item, dict):
+            continue
+        code = " ".join(str(item.get("code") or "").split())
+        name = " ".join(str(item.get("name") or "").split())
+        why = " ".join(str(item.get("why") or "").split())
+        if not (code or name or why):
+            continue
+        label = " ".join(bit for bit in (code, name) if bit)
+        line = f"<strong>{esc(label)}</strong>"
+        if why:
+            line += f". {esc(why)}"
+        airports.append(f"<li>{line}</li>")
+    if airports:
+        parts.append("<h3>Airports</h3><ul>" + "".join(airports) + "</ul>")
+
+    flights = []
+    for item in block.get("flight_options") or []:
+        if not isinstance(item, dict):
+            continue
+        routing = " ".join(str(item.get("routing") or "").split())
+        if not routing:
+            continue
+        flag = ' <span class="rec-flag">Recommended</span>' if item.get("recommended") else ""
+        meta_bits = [
+            _stops_label(item.get("stops")),
+            " ".join(str(item.get("travel_time") or "").split()),
+            " ".join(str(item.get("airlines") or "").split()),
+        ]
+        meta = " · ".join(bit for bit in meta_bits if bit)
+        meta_html = f'<p class="route-meta">{esc(meta)}</p>' if meta else ""
+        tradeoff = " ".join(str(item.get("tradeoff") or "").split())
+        trade_html = f"<p>{esc(tradeoff)}</p>" if tradeoff else ""
+        tip = " ".join(str(item.get("tip") or "").split())
+        tip_html = f'<p class="tip"><em>{esc(tip)}</em></p>' if tip else ""
+        flights.append(
+            '<article class="flight">'
+            f"<p><strong>{esc(routing)}</strong>{flag}</p>"
+            f"{meta_html}{trade_html}{tip_html}</article>"
+        )
+    if flights:
+        train_too = any(
+            _stops_label(item.get("stops")).lower() == "train"
+            for item in (block.get("flight_options") or [])
+            if isinstance(item, dict)
+        )
+        parts.append("<h3>" + ("Flights and trains" if train_too else "Flights") + "</h3>" + "".join(flights))
+
+    if drive and (drive.get("route") or drive.get("hours") or drive.get("notes")):
+        route = " ".join(str(drive.get("route") or "").split())
+        distance = " ".join(str(drive.get("distance") or "").split())
+        hours = " ".join(str(drive.get("hours") or "").split())
+        scenic = " ".join(str(drive.get("scenic_stops") or "").split())
+        notes = " ".join(str(drive.get("notes") or "").split())
+        bits = " ".join(bit for bit in (distance, hours) if bit)
+        parts.append("<h3>Driving</h3>")
+        if route and bits:
+            parts.append(f"<p><strong>{esc(route)}.</strong> {esc(bits)}</p>")
+        elif route or bits:
+            parts.append(f"<p>{esc(route or bits)}</p>")
+        if scenic:
+            parts.append(f"<p>{esc(scenic)}</p>")
+        if notes:
+            parts.append(f"<p>{esc(notes)}</p>")
+
+    if transfer and any(str(transfer.get(key) or "").strip() for key in ("mode", "detail", "time", "cost")):
+        mode_name = " ".join(str(transfer.get("mode") or "").split())
+        detail = " ".join(str(transfer.get("detail") or "").split())
+        time = " ".join(str(transfer.get("time") or "").split())
+        cost = " ".join(str(transfer.get("cost") or "").split())
+        extra = " · ".join(bit for bit in (time, cost) if bit)
+        parts.append("<h3>To where you stay</h3>")
+        if mode_name and detail:
+            lead = f"<p><strong>{esc(mode_name)}.</strong> {esc(detail)}</p>"
+        else:
+            lead = f"<p>{esc(mode_name or detail)}</p>"
+        parts.append(lead)
+        if extra:
+            parts.append(f"<p>{esc(extra)}</p>")
+
+    tip_items = []
+    for item in tips:
+        text = item if isinstance(item, str) else ""
+        if isinstance(item, dict):
+            text = item.get("text") or item.get("tip") or ""
+        text = " ".join(str(text or "").split())
+        if text:
+            tip_items.append(f"<li>{esc(text)}</li>")
+    if tip_items:
+        parts.append("<h3>Booking tips</h3><ul>" + "".join(tip_items) + "</ul>")
+
+    parts.append(plan_from_link(assembly.get("location")))
+    parts.append("</div>")
+    return "".join(parts)
+
+
+def apply_traveler(assembly, fields):
+    """Keep the submitted origin, mode, and flight priority on the generated trip."""
+    if not isinstance(assembly, dict):
+        return assembly
+    fields = fields or {}
+    origin = clean_field(fields.get("origin"), 120)
+    mode = normalize_mode(fields.get("travel_mode")) or "either"
+    priority = normalize_priority(fields.get("flight_priority")) or "fewest_stops"
+    block = assembly.get("getting_there")
+    if not isinstance(block, dict):
+        block = {}
+    if origin:
+        block["origin"] = origin
+    block["travel_mode"] = mode
+    block["flight_priority"] = priority
+    flights = block.get("flight_options")
+    if not isinstance(flights, list):
+        flights = []
+        block["flight_options"] = flights
+    if flights and not any(isinstance(item, dict) and item.get("recommended") for item in flights):
+        if isinstance(flights[0], dict):
+            flights[0]["recommended"] = True
+    if origin and not isinstance(block.get("mode_recommendation"), dict):
+        if mode == "drive":
+            block["mode_recommendation"] = {
+                "mode": "drive",
+                "reason": (
+                    f"You asked to drive from {origin}. Use the drive when it is a reasonable day, "
+                    "and treat flights as a backup."
+                ),
+            }
+        else:
+            block["mode_recommendation"] = {
+                "mode": "fly",
+                "reason": (
+                    f"This plan starts in {origin}. Compare the routes below before you book. "
+                    "Times and fares move with the season."
+                ),
+            }
+    assembly["getting_there"] = block
+    assembly["origin"] = origin
+    assembly["travel_mode"] = mode
+    assembly["flight_priority"] = priority
+    return assembly
 
 
 def neighborhoods_to_html(items):
@@ -2403,7 +2802,10 @@ def meta_description(summary, max_len=155):
 
 
 def render_home(error="", values=None):
-    values = values or {}
+    values = present_fields(values or {})
+    origin = values.get("origin", "")
+    mode = values.get("travel_mode") or "either"
+    priority = values.get("flight_priority") or "fewest_stops"
     strength = trip_strength(
         values.get("where", ""),
         values.get("budget", ""),
@@ -2411,24 +2813,38 @@ def render_home(error="", values=None):
         values.get("must", ""),
         values.get("when", ""),
         values.get("interests", ""),
+        origin=origin,
     )
     with open(HOME_TEMPLATE, encoding="utf-8") as handle:
         doc = handle.read()
     error_html = f'<div class="card error-card"><p>{esc(error)}</p></div>' if error else ""
-    label = f"{strength['label']} \u00b7 {strength['score']}/5"
+    origin_bad = bool(error) and error == ORIGIN_ERROR
+    label = f"{strength['label']} \u00b7 {strength['score']}/{_STRENGTH_MAX}"
     return fill_template(doc, {
         "%%ERROR%%": error_html,
         "%%HEADER%%": site_header_html(home=True),
         "%%BASE_URL%%": html.escape(BASE_URL, quote=True),
         "%%STYLES%%": html.escape(STYLES_HREF, quote=True),
+        "%%ORIGIN%%": html.escape(origin, quote=True),
         "%%WHERE%%": html.escape(values.get("where", ""), quote=True),
+        "%%TRAVEL_MODE%%": html.escape(mode, quote=True),
+        "%%FLIGHT_PRIORITY%%": html.escape(priority, quote=True),
+        "%%MODE_FLY%%": "true" if mode == "fly" else "false",
+        "%%MODE_DRIVE%%": "true" if mode == "drive" else "false",
+        "%%MODE_EITHER%%": "true" if mode == "either" else "false",
+        "%%PRI_STOPS%%": "true" if priority == "fewest_stops" else "false",
+        "%%PRI_SHORT%%": "true" if priority == "shortest" else "false",
+        "%%PRI_PRICE%%": "true" if priority == "lowest_price" else "false",
+        "%%ORIGIN_INVALID%%": "true" if origin_bad else "false",
+        "%%ORIGIN_ERROR_HIDDEN%%": "" if origin_bad else " hidden",
+        "%%PRIORITY_HIDDEN%%": " hidden" if mode == "drive" else "",
         "%%BUDGET%%": html.escape(values.get("budget", ""), quote=True),
         "%%WHO%%": html.escape(values.get("who", ""), quote=True),
         "%%MUST%%": html.escape(values.get("must", "")),
         "%%WHEN%%": html.escape(values.get("when", ""), quote=True),
         "%%INTERESTS%%": html.escape(values.get("interests", ""), quote=True),
         "%%SCORE%%": str(strength["score"]),
-        "%%SCORE_PCT%%": str(strength["score"] * 20),
+        "%%SCORE_PCT%%": str(round(strength["score"] * 100 / _STRENGTH_MAX)),
         "%%STRENGTH_LABEL%%": esc(label),
         "%%STRENGTH_TIP%%": esc(strength["tip"]),
         "%%JSON_LD%%": home_json_ld(),
@@ -2667,7 +3083,10 @@ def render_simple(title, message):
 
 def recap_html(fields):
     rows = [
+        ("From", "origin"),
         ("Where", "where"),
+        ("Travel", "travel_mode"),
+        ("Flight priority", "flight_priority"),
         ("Budget", "budget"),
         ("Who", "who"),
         ("Must-haves", "must"),
@@ -2675,8 +3094,15 @@ def recap_html(fields):
         ("Interests", "interests"),
     ]
     parts = []
+    mode = normalize_mode((fields or {}).get("travel_mode"))
     for label, key in rows:
+        if key == "flight_priority" and mode == "drive":
+            continue
         value = str((fields or {}).get(key) or "").strip()
+        if key == "travel_mode":
+            value = _MODE_LABELS.get(mode, "")
+        elif key == "flight_priority":
+            value = _PRIORITY_LABELS.get(normalize_priority(value), "")
         if not value:
             continue
         parts.append("<dt>" + esc(label) + "</dt><dd>" + esc(value) + "</dd>")
@@ -2776,6 +3202,7 @@ PAGE_TEMPLATE = """
     <p>{summary}</p>
     {facts_html}
   </div>
+  {getting_there_html}
   {neighborhoods_html}
   <div class="card">
     {map_html}
@@ -2994,8 +3421,9 @@ def build_trip_html(assembly, records, slug):
     title = str(assembly.get("title") or "").strip() or "Your trip assembly"
     location = str(assembly.get("location") or "").strip()
     labels = [record["label"] for record in records]
-    map_url, open_url = build_map_urls(labels, location)
-    map_html = map_block_html(records, location, map_url, open_url)
+    origin = traveler_origin(assembly)
+    map_url, open_url = build_map_urls(labels, location, origin=origin)
+    map_html = map_block_html(records, location, map_url, open_url, route=bool(origin))
     hotels = assembly.get("hotels") if isinstance(assembly.get("hotels"), list) else []
     itinerary = assembly.get("itinerary") if isinstance(assembly.get("itinerary"), list) else []
     faqs = assembly.get("faqs") if isinstance(assembly.get("faqs"), list) else []
@@ -3045,6 +3473,7 @@ def build_trip_html(assembly, records, slug):
         constraints=esc(constraints),
         summary=esc(summary),
         facts_html=facts_to_html(assembly),
+        getting_there_html=getting_there_to_html(assembly),
         neighborhoods_html=neighborhoods_to_html(assembly.get("neighborhoods")),
         map_html=map_html,
         hotels_html=hotels_html,
@@ -3111,6 +3540,7 @@ async def run_job(job_id, request_text):
     await asyncio.sleep(0)
     try:
         assembly = await generate_assembly(request_text)
+        apply_traveler(assembly, job.get("fields") or {})
         records = _clean_records(assembly.get("map_places"), assembly.get("location") or "")
         title = str(assembly.get("title") or "").strip() or "Your trip assembly"
         created_at = datetime.now(timezone.utc)
@@ -3361,13 +3791,19 @@ async def healthz():
 async def home(
     example: str = "",
     where: str = "",
+    origin: str = "",
     budget: str = "",
     who: str = "",
     must: str = "",
     when: str = "",
     interests: str = "",
+    travel_mode: str = "",
+    flight_priority: str = "",
 ):
-    fields = fields_from(where, budget, who, must, when, interests)
+    fields = fields_from(
+        where, budget, who, must, when, interests,
+        origin=origin, travel_mode=travel_mode, flight_priority=flight_priority,
+    )
     if example == "1" and not any(fields.values()):
         fields = dict(EXAMPLE_FIELDS)
     return render_home(values=fields)
@@ -3376,22 +3812,30 @@ async def home(
 @app.post("/assemble")
 async def assemble(
     where: str = Form(""),
+    origin: str = Form(""),
     budget: str = Form(""),
     who: str = Form(""),
     must: str = Form(""),
     when: str = Form(""),
     interests: str = Form(""),
+    travel_mode: str = Form(""),
+    flight_priority: str = Form(""),
     captcha: str = Form(""),
     request: str = Form(""),
 ):
-    fields = fields_from(where, budget, who, must, when, interests)
+    fields = present_fields(fields_from(
+        where, budget, who, must, when, interests,
+        origin=origin, travel_mode=travel_mode, flight_priority=flight_priority,
+    ))
     if str(captcha or "").strip() != "7":
         return HTMLResponse(render_home("Please answer correctly.", fields), status_code=400)
-    if not fields["where"]:
+    if not fields["where"] or len(fields["where"]) < 2:
         return HTMLResponse(
             render_home("Add a destination so we know where to plan.", fields),
             status_code=400,
         )
+    if not fields["origin"] or len(fields["origin"]) < 2:
+        return HTMLResponse(render_home(ORIGIN_ERROR, fields), status_code=400)
     prune_jobs()
     job_id = secrets.token_hex(8)
     JOBS[job_id] = {
@@ -3409,6 +3853,9 @@ async def assemble(
         must=fields["must"],
         when=fields["when"],
         interests=fields["interests"],
+        origin=fields["origin"],
+        travel_mode=fields["travel_mode"],
+        flight_priority=fields["flight_priority"],
         request=clean_field(request, 400),
     )
     spawn(run_job(job_id, request_text))
@@ -3554,6 +4001,20 @@ def render_destinations_index():
     return page_shell(title, body, head)
 
 
+def _city_access_html(token, display, country):
+    text = trip_seo.city_access(token)
+    if not text:
+        return ""
+    place = f"{display}, {country}" if country else display
+    return (
+        f"<h2>Getting to {esc(display)}</h2>"
+        '<div class="card">'
+        f"<p>{esc(text)}</p>"
+        + plan_from_link(place)
+        + "</div>"
+    )
+
+
 def render_destination_hub(token):
     groups = destination_groups()
     bucket = groups.get(token or "")
@@ -3618,6 +4079,7 @@ def render_destination_hub(token):
         + crumbs
         + f'<h1 class="trip-title">{esc(heading)}</h1>'
         + '<div class="card prose">' + _paragraphs(intro) + "</div>"
+        + _city_access_html(token, display, country)
         + "<h2>Itineraries</h2>"
         + _trip_cards(trips)
         + nearby_html
@@ -3639,8 +4101,9 @@ def render_about():
         '<div class="card prose">'
         "<h2>What this site does</h2>"
         "<p>TripAssembler turns a few real constraints into a day-by-day trip. "
-        "You say where you want to go, how many nights, who is coming, what you want to spend, "
-        "and one must-have. The result is neighborhoods, a few places to stay, and a plan for the days.</p>"
+        "You say where you are coming from, where you want to go, how many nights, who is coming, "
+        "what you want to spend, and one must-have. The result is how to get there, neighborhoods, "
+        "a few places to stay, and a plan for the days.</p>"
         "<h2>How curated trips are made</h2>"
         "<p>The published trip pages are written one at a time from those same constraints. "
         "A page names the neighborhoods that fit, hotels that are real and still operating, and what to do each day. "
@@ -3671,14 +4134,17 @@ def render_privacy():
         "<p>TripAssembler does not have accounts and does not ask you to sign in. "
         "There is no profile, no saved traveler, and no password.</p>"
         "<h2>What the form is used for</h2>"
-        "<p>The home form collects the destination, budget, who is traveling, must-haves, timing, "
-        "optional interests, and the answer to a short spam check. That text is used only to assemble the trip. "
+        "<p>The home form collects where you are flying or driving from, the destination, "
+        "whether you want to fly, drive, or either, a flight priority, the budget, who is traveling, "
+        "must-haves, timing, optional interests, and the answer to a short spam check. "
+        "That text is used only to assemble the trip. "
         "It is sent to OpenAI (the gpt-4o-mini model) so the plan can be written. "
         "Do not put passwords, payment card numbers, or other secrets in the form. We do not ask for them.</p>"
         "<p>A finished trip page is stored so the link keeps working. We do not sell the form text.</p>"
         "<h2>Analytics</h2>"
         "<p>If the site is configured with a GA4 measurement ID, pages load Google's gtag.js and send page views. "
-        "Two events are recorded when that tag is present: generate_trip when the form is submitted, "
+        "Two events are recorded when that tag is present: generate_trip when the form is submitted "
+        "(with whether an origin was provided and the flight priority), "
         "and trip_ready when a finished trip page loads. If the ID is not set, those scripts are not added.</p>"
         "<h2>Links that leave this site</h2>"
         "<p>Hotel and map links go to Google Maps, a hotel's own site, or another booking page. "

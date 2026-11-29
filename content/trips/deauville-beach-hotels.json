@@ -275,5 +275,68 @@
     "title": "Honfleur",
     "page": "https://en.wikipedia.org/wiki/Honfleur"
   },
-  "meta_description": "Paris is inland. The beach train from Saint-Lazare takes about two hours to Deauville. Sleep at the Mercure or the ibis. June and September beat August."
+  "meta_description": "Paris is inland. The beach train from Saint-Lazare takes about two hours to Deauville. Sleep at the Mercure or the ibis. June and September beat August.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "train",
+      "reason": "Fly into Paris, then take the train from Saint-Lazare. Deauville is not a long-haul airport. This trip stays in Deauville center."
+    },
+    "best_airports": [
+      {
+        "code": "CDG",
+        "name": "Paris Charles de Gaulle",
+        "why": "The long-haul airport, then a train across Paris to Saint-Lazare."
+      },
+      {
+        "code": "ORY",
+        "name": "Paris Orly",
+        "why": "The other Paris airport. You still end at Saint-Lazare."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to CDG, then the train",
+        "airlines": "Air France, Delta, and the other Paris airlines",
+        "travel_time": "about 7 to 8 hours, plus the train",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop into Paris is the simple flight. The train is the second half.",
+        "tip": "Do not schedule a Deauville dinner against a late CDG landing and a Saint-Lazare connection."
+      },
+      {
+        "routing": "US West Coast to CDG, then the train",
+        "airlines": "Air France and United when the nonstop exists, otherwise one stop",
+        "travel_time": "about 11 hours or more, plus the train",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "One stop can be cheaper. You still cross Paris to the station."
+      },
+      {
+        "routing": "London to Paris by train, then Saint-Lazare",
+        "airlines": "Eurostar, then a French train",
+        "travel_time": "most of a day, not a single hour",
+        "stops": "train",
+        "tradeoff": "From London this is two trains, and it is still calmer than three airports.",
+        "tip": "A flight into a small Normandy field is not the plan."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Train from Paris Saint-Lazare to Trouville-Deauville",
+      "time": "about two hours, then a short walk",
+      "cost": "The train is the arrival. A taxi from Paris would cost more and is not the point.",
+      "detail": "The station is about a 10-minute walk from the center hotels in Deauville center. Trouville is the bridge."
+    },
+    "booking_tips": [
+      "August weekends and the film festival sell the cheaper rooms first. Book the train when you book the hotel.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Honfleur is a bus of about half an hour once you are there. It is not the way you arrive from overseas."
+    ],
+    "drive_option": {
+      "route": "Paris to Deauville on the A13",
+      "distance": "about 200 km",
+      "hours": "about 2 to 2.5 hours without heavy traffic",
+      "scenic_stops": "Honfleur is a short detour at the end, not a second city.",
+      "notes": "The autoroute is tolled. The train is the simpler arrival with luggage. There is no border."
+    }
+  }
 }

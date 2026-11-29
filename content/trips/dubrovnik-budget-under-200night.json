@@ -276,5 +276,63 @@
     "title": "Lokrum",
     "page": "https://en.wikipedia.org/wiki/Lokrum"
   },
-  "meta_description": "Old Town in July is not a $200 room. May and October work in Lapad. Hotel Lero is the dependable one. Kompas is larger. Book the quieter month."
+  "meta_description": "Old Town in July is not a $200 room. May and October work in Lapad. Hotel Lero is the dependable one. Kompas is larger. Book the quieter month.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "The airport is small and more of the nonstops are summer flights from Europe. From North America, connect. This trip stays in Lapad."
+    },
+    "best_airports": [
+      {
+        "code": "DBV",
+        "name": "Dubrovnik Airport",
+        "why": "The local airport. The road into town is slow."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to DBV",
+        "airlines": "A connection via a European hub",
+        "travel_time": "about 12 to 18 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the trip. A second stop is how these fares get painful.",
+        "tip": "London, Frankfurt, Munich, and Istanbul are typical connection cities. The nonstop from the US is not the pattern."
+      },
+      {
+        "routing": "US West Coast to DBV",
+        "airlines": "Usually two flights, sometimes with a long European layover",
+        "travel_time": "about 16 to 22 hours",
+        "stops": "1-stop",
+        "tradeoff": "This is a long day from California. One stop is the version to prefer.",
+        "tip": "Do not add a tight connection. The last flight into Dubrovnik is often early."
+      },
+      {
+        "routing": "London to DBV",
+        "airlines": "British Airways and low-cost carriers, mostly in the warmer months",
+        "travel_time": "about 2.5 to 3 hours when a nonstop is operating",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A summer nonstop is the simple trip. Out of season, a connection is normal and can be cheaper.",
+        "tip": "If the nonstop is not on your dates, connect once. Do not assume winter looks like August."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Taxi or shuttle",
+      "time": "about 30 to 50 minutes, longer in traffic",
+      "cost": "A shuttle is the cheaper typical ride. A taxi costs more.",
+      "detail": "The road into Pile or Lapad is slow. Name Lapad when you book the car, and leave a margin on the way back to the airport."
+    },
+    "booking_tips": [
+      "If you are already in Split, the coastal drive is a few hours. It is a long day, not a quick transfer.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Summer flights fill. Book the arrival earlier than you would for a big-city airport."
+    ],
+    "drive_option": {
+      "route": "Split to Dubrovnik along the coast",
+      "distance": "about 230 km",
+      "hours": "a few hours",
+      "scenic_stops": "A stop in Ston is the classic one, and it turns the drive into most of a day.",
+      "notes": "Only if you are already on the Croatian coast. Flying into DBV is the plan from overseas."
+    }
+  }
 }

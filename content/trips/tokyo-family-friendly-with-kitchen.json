@@ -332,5 +332,62 @@
     "title": "Meiji Shrine",
     "page": "https://en.wikipedia.org/wiki/Meiji_Shrine"
   },
-  "meta_description": "Convenience-store breakfast, dinner at home when you want. MIMARU Shinjuku West and Citadines Shinjuku have kitchens. Late March to May for blossom."
+  "meta_description": "Convenience-store breakfast, dinner at home when you want. MIMARU Shinjuku West and Citadines Shinjuku have kitchens. Late March to May for blossom.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Haneda is the better arrival for the city. Narita is the other long-haul airport and a longer train. This trip stays in Nishi-Shinjuku."
+    },
+    "best_airports": [
+      {
+        "code": "HND",
+        "name": "Tokyo Haneda",
+        "why": "Closer to the city. Trains and taxis are both reasonable."
+      },
+      {
+        "code": "NRT",
+        "name": "Narita",
+        "why": "The other long-haul airport. Narita Express or the Skyliner, then a connection."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US West Coast to HND or NRT",
+        "airlines": "JAL, ANA, and United are typical",
+        "travel_time": "about 11 to 12 hours",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop from California is the normal trip. Haneda usually wins on the ground.",
+        "tip": "If both airports are on sale, prefer Haneda unless Narita is clearly cheaper."
+      },
+      {
+        "routing": "US East Coast to HND or NRT",
+        "airlines": "The same airlines, nonstop from several Northeast cities",
+        "travel_time": "about 14 hours",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "A one-stop via the West Coast or another hub can be cheaper and adds time."
+      },
+      {
+        "routing": "London to HND",
+        "airlines": "JAL, ANA, and British Airways",
+        "travel_time": "about 11 to 12 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the simple trip from London.",
+        "tip": "A one-stop via the Gulf or Europe's other hubs is the cheaper-and-longer backup."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Train or taxi",
+      "time": "about 30 to 50 minutes from Haneda, about 60 to 90 from Narita",
+      "cost": "The train is the cheaper typical arrival. A taxi from Haneda is plausible with bags. A taxi from Narita is a long expensive ride.",
+      "detail": "Buy an IC card at the airport if you will ride trains, then continue to Nishi-Shinjuku."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

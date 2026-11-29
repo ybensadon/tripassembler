@@ -281,5 +281,57 @@
     "title": "Wat Chalong",
     "page": "https://en.wikipedia.org/wiki/Wat_Chalong"
   },
-  "meta_description": "A west-coast hotel under $200 is easy outside Christmas. The Kee is in Patong. Orchidacea is quieter, toward Kata. May to October is cheaper, and wetter."
+  "meta_description": "A west-coast hotel under $200 is easy outside Christmas. The Kee is in Patong. Orchidacea is quieter, toward Kata. May to October is cheaper, and wetter.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Phuket is a connection, often with a short last hop from Bangkok. The airport is in the north of the island. This trip stays in Patong."
+    },
+    "best_airports": [
+      {
+        "code": "HKT",
+        "name": "Phuket International",
+        "why": "The island airport. Patong and Kata are a taxi across the island."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US cities to HKT",
+        "airlines": "A connection in Bangkok, Singapore, or the Middle East, sometimes plus a domestic hop",
+        "travel_time": "about 20 to 28 hours",
+        "stops": "1-stop",
+        "tradeoff": "A nonstop from North America is not the pattern. One connection plus the short last flight is the shape to aim for.",
+        "tip": "A separate Bangkok-Phuket ticket is how people miss the last flight. Prefer one booking."
+      },
+      {
+        "routing": "London to HKT",
+        "airlines": "One stop, or a seasonal nonstop or charter when it is actually scheduled",
+        "travel_time": "about 12 to 16 hours",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A seasonal nonstop saves the connection. The rest of the year, one stop is normal.",
+        "tip": "Do not trust a blog that says the nonstop runs all year."
+      },
+      {
+        "routing": "Bangkok to HKT as the last hop",
+        "airlines": "Thai Airways, Bangkok Airways, and low-cost domestic carriers",
+        "travel_time": "about 1.5 hours",
+        "stops": "nonstop",
+        "tradeoff": "This is the cheap-looking last leg and the one that strands you if it is a separate ticket.",
+        "tip": "If you connect in Bangkok, leave more than a sprint between flights."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Prebooked taxi",
+      "time": "about 45 to 90 minutes",
+      "cost": "A hotel shuttle can be the cheaper shared ride. A private taxi costs more and is the one to book for a late landing.",
+      "detail": "The airport is in the north. Patong is not next door. Old Town is a bit closer than the west-coast beaches. Patong to Kata is a further hop, not an airport fact."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

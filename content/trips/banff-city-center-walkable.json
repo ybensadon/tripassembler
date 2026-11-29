@@ -360,5 +360,63 @@
     "title": "Tunnel Mountain",
     "page": "https://en.wikipedia.org/wiki/Tunnel_Mountain"
   },
-  "meta_description": "Banff town is small enough to walk. Moose Hotel and the Fox sit on the street grid. Visit the Fairmont; don't sleep there. June through September."
+  "meta_description": "Banff town is small enough to walk. Moose Hotel and the Fox sit on the street grid. Visit the Fairmont; don't sleep there. June through September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "drive",
+      "reason": "Banff has no airport. Fly to Calgary and drive. This trip stays in Banff Avenue."
+    },
+    "best_airports": [
+      {
+        "code": "YYC",
+        "name": "Calgary International",
+        "why": "The airport for Banff. The drive is part of arriving, not an optional excursion."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US cities to YYC",
+        "airlines": "Air Canada, WestJet, and US airlines, nonstop from some cities and one stop from many",
+        "travel_time": "about 4 hours from the Northeast when nonstop, otherwise longer",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop into Calgary is the simple day. A connection is normal from smaller cities.",
+        "tip": "Do not fly to Edmonton and call it the same drive."
+      },
+      {
+        "routing": "London or Europe to YYC",
+        "airlines": "One stop is the normal pattern. A seasonal nonstop shows up in some summers.",
+        "travel_time": "about 12 to 16 hours with one stop",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the plan. A summer nonstop from London is a bonus when it is on sale.",
+        "tip": "You still have a 90-minute drive after you land."
+      },
+      {
+        "routing": "A cheaper connection via Toronto or Vancouver",
+        "airlines": "Air Canada and partners",
+        "travel_time": "longer than a nonstop into Calgary",
+        "stops": "1-stop",
+        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
+        "tip": "A WestJet or Air Canada connection can be the fare that exists. Leave time to pick up the car in daylight if you can."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Rental car on the Trans-Canada Highway",
+      "time": "about 90 minutes to two hours",
+      "cost": "The car is the arrival. A shuttle exists and is the worse version with luggage and a dawn plan.",
+      "detail": "Drive to Banff Avenue. You need a Parks Canada pass. Roam buses help once you are in town. They are a poor airport strategy."
+    },
+    "booking_tips": [
+      "Winter tires are not a suggestion in winter.",
+      "There is no useful passenger train from the airport to the hotel.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote."
+    ],
+    "drive_option": {
+      "route": "Calgary to Banff on the Trans-Canada Highway",
+      "distance": "about 130 km",
+      "hours": "about 90 minutes to two hours",
+      "scenic_stops": "The mountains start before the town. Save Lake Louise for a day when you are not also landing.",
+      "notes": "No border if you landed in Calgary. The park pass is checked. The drive from the US border is a different, longer day."
+    }
+  }
 }

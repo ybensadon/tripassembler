@@ -346,5 +346,68 @@
     "title": "Essaouira",
     "page": "https://en.wikipedia.org/wiki/Essaouira"
   },
-  "meta_description": "Marrakech is inland. Essaouira is the Atlantic stay, where Ryad Watier or Villa Maroc can sit under $300 outside August. May to October, afternoon wind."
+  "meta_description": "Marrakech is inland. Essaouira is the Atlantic stay, where Ryad Watier or Villa Maroc can sit under $300 outside August. May to October, afternoon wind.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Mogador has limited flights. The reliable arrival is Marrakech, then a transfer of about three hours. This trip stays in Essaouira medina."
+    },
+    "best_airports": [
+      {
+        "code": "RAK",
+        "name": "Marrakech Menara",
+        "why": "The practical long-haul airport for this trip."
+      },
+      {
+        "code": "ESU",
+        "name": "Essaouira Mogador",
+        "why": "A small airport with limited European flights. Do not build the trip on it unless the flight is actually on sale."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to RAK, then the road to Essaouira",
+        "airlines": "A European connection into Marrakech",
+        "travel_time": "about 12 to 16 hours, plus about three hours on the road",
+        "stops": "1-stop",
+        "tradeoff": "Flying into Marrakech and driving is the plan that works in every season.",
+        "tip": "Do not book a tight arrival and a same-evening dinner in Essaouira."
+      },
+      {
+        "routing": "London or Paris to RAK, then the road",
+        "airlines": "The same nonstops as Marrakech",
+        "travel_time": "about 3 to 4 hours in the air, plus about three hours by car",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop into Marrakech plus a private transfer is the simple version.",
+        "tip": "A flight into ESU is a bonus when it exists, not the backbone."
+      },
+      {
+        "routing": "A seasonal flight into ESU",
+        "airlines": "Limited European service",
+        "travel_time": "shorter door to door only when the flight is real",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "It can save the Marrakech drive. It is the wrong bet if the flight is only rumored.",
+        "tip": "If ESU is not on your dates, ignore it."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Private transfer or bus from Marrakech",
+      "time": "about three hours",
+      "cost": "A shared bus or grand-taxi seat costs less. A private car costs more and is the comfortable version with bags.",
+      "detail": "Go to Essaouira medina. Inside Essaouira you walk. The medina is small."
+    },
+    "booking_tips": [
+      "The road from Marrakech is the spine of this trip. Do not schedule it as a quick hop.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "If a direct flight into Essaouira is on sale for your week, it is worth a look. If it is not, use Marrakech."
+    ],
+    "drive_option": {
+      "route": "Marrakech to Essaouira on the coast road",
+      "distance": "about 180 km",
+      "hours": "about 2.5 to 3.5 hours",
+      "scenic_stops": "A short stop where the argan country starts is enough. The point is the town, not a second destination.",
+      "notes": "The road is the normal way in. There is no border to cross."
+    }
+  }
 }

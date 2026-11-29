@@ -235,5 +235,62 @@
     }
   ],
   "budget_notes": "Shoulder-season Fira rooms can sit under $200 if they do not face the caldera. July and August often do not, which is why Narkissos in Kamari is on the list. Food is the other leak: one rim dinner can cost as much as the room you were proud of saving on. Buses are the cheap part. Add the airport taxi.",
-  "meta_description": "$200 will not buy an Oia plunge pool. In May and October it buys a plain room east of the Fira rim, at Golden Star or Daedalus. The caldera is a walk."
+  "meta_description": "$200 will not buy an Oia plunge pool. In May and October it buys a plain room east of the Fira rim, at Golden Star or Daedalus. The caldera is a walk.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "From North America you connect, usually in Athens. The island airport is JTR. A ferry from Piraeus is the option if you are already in Athens. This trip stays in Fira, east of the rim."
+    },
+    "best_airports": [
+      {
+        "code": "JTR",
+        "name": "Santorini Airport",
+        "why": "The island airport. Fira is a short ride. Oia is longer."
+      },
+      {
+        "code": "ATH",
+        "name": "Athens International",
+        "why": "The usual place to change planes, or to start the ferry."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to JTR via ATH",
+        "airlines": "A transatlantic airline into Athens, then a short Aegean or Sky Express hop",
+        "travel_time": "about 12 to 16 hours including the connection",
+        "stops": "1-stop",
+        "tradeoff": "Via Athens is the reliable shape. A single ticket is calmer than two separate bookings on a tight connection.",
+        "tip": "Leave room in Athens. A missed island flight is the whole afternoon."
+      },
+      {
+        "routing": "US West Coast to JTR",
+        "airlines": "Usually two stops, West Coast to a hub and then Athens and the island",
+        "travel_time": "about 18 to 24 hours",
+        "stops": "1-stop",
+        "tradeoff": "This is a long journey. A one-stop into Athens plus the short island flight is the version to aim for.",
+        "tip": "Do not book the last island flight of the day if the Athens connection is tight."
+      },
+      {
+        "routing": "London or another European city to JTR",
+        "airlines": "British Airways, easyJet, Aegean, and seasonal charters",
+        "travel_time": "about 4 hours from London when a nonstop is operating",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A summer nonstop from London or northern Europe saves the Athens stop. Out of season, fly via Athens.",
+        "tip": "Seasonal nonstops end. Check the month before you treat a nonstop as the plan."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Prebooked transfer or bus",
+      "time": "about 15 to 40 minutes, depending on the village",
+      "cost": "A shared bus is the cheaper typical ride into Fira. A private transfer costs more and is the sane choice for Oia or a cliff hotel with bags.",
+      "detail": "The airport is on the island. Continue to Fira, east of the rim. Sunset buses jam. A rental car helps a Pyrgos stay and is a burden in Fira."
+    },
+    "booking_tips": [
+      "The ferry from Piraeus takes several hours and is the no-flight option only if you are already in Athens.",
+      "Book the Athens connection with spare time. Island flights are short and not frequent.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote."
+    ],
+    "drive_option": null
+  }
 }

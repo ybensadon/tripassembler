@@ -250,5 +250,63 @@
     }
   ],
   "budget_notes": "These hotels run roughly $200-700 at Papaya and Habitas and more at Azulik, before food. Eating on the beach road is the expensive habit; one town meal a day cuts it. There is no pet fee in the budget because the correct cost is a sitter at home. A car from Cancún is the other unavoidable line. Do not add a 'pet cleaning deposit' you have not seen in writing.",
-  "meta_description": "Azulik and Habitas will refuse a dog. A border that allows pets is not a beach-road room. Leave the dog home and swim from December to April."
+  "meta_description": "Azulik and Habitas will refuse a dog. A border that allows pets is not a beach-road room. Leave the dog home and swim from December to April.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "There is no Tulum airport to rely on. Fly to Cancún and go south. This trip stays in Tulum beach road."
+    },
+    "best_airports": [
+      {
+        "code": "CUN",
+        "name": "Cancún International",
+        "why": "The airport for this trip. The Hotel Zone is not where you are sleeping."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "A US city to CUN, then the road south",
+        "airlines": "The same airlines as Cancún",
+        "travel_time": "the flight, plus about 90 minutes to two hours of driving",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop into Cancún is the simple arrival. The drive is the second half.",
+        "tip": "A late landing plus the beach road is a long night. Land earlier than you would for a Hotel Zone stay."
+      },
+      {
+        "routing": "London or Europe to CUN, then the road",
+        "airlines": "A nonstop in some seasons, otherwise one stop",
+        "travel_time": "about 10 hours from London when nonstop, plus the drive",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "Connect if your city has no nonstop. Do not add Tulum as if it were the Cancún curb.",
+        "tip": "The toll highway is the faster road."
+      },
+      {
+        "routing": "A cheaper day into CUN",
+        "airlines": "US and low-cost airlines",
+        "travel_time": "the same air time",
+        "stops": "nonstop",
+        "tradeoff": "Tuesday and shoulder season are the cheaper pattern. The drive does not get cheaper.",
+        "tip": "Compare Fort Lauderdale only if you are willing to reposition. It is not the Tulum airport."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Prebooked car or bus to town plus a taxi",
+      "time": "about 90 minutes to two hours from CUN",
+      "cost": "The ADO bus to Tulum town costs less. A private car costs more and is the right door-to-door ride for a beach-road hotel.",
+      "detail": "This trip stays in Tulum beach road. The bus stops in town. The beach road still needs a car or a taxi from there."
+    },
+    "booking_tips": [
+      "Do not rent a scooter to solve the beach road unless you already ride rough tracks.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Build the drive into arrival day. It is not a 20-minute Hotel Zone taxi."
+    ],
+    "drive_option": {
+      "route": "Cancún to Tulum on the toll road",
+      "distance": "about 130 km",
+      "hours": "about 90 minutes to two hours",
+      "scenic_stops": "A cenote stop turns it into half a day. On arrival day, skip it.",
+      "notes": "The cuota is tolled and faster. The free road is slower. There is no border."
+    }
+  }
 }

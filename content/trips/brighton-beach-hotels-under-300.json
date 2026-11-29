@@ -324,5 +324,68 @@
     "title": "Brighton Palace Pier",
     "page": "https://en.wikipedia.org/wiki/Brighton_Palace_Pier"
   },
-  "meta_description": "London has no swimming beach. The Grand Brighton and Hotel du Vin are an hour away, and in May, June, or September a seafront room can stay under $300."
+  "meta_description": "London has no swimming beach. The Grand Brighton and Hotel du Vin are an hour away, and in May, June, or September a seafront room can stay under $300.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "train",
+      "reason": "Brighton is a train from London, about an hour. Gatwick is the nearest major airport. This trip stays in King's Road seafront."
+    },
+    "best_airports": [
+      {
+        "code": "LGW",
+        "name": "London Gatwick",
+        "why": "The closest major airport. About half an hour by train to Brighton."
+      },
+      {
+        "code": "LHR",
+        "name": "London Heathrow",
+        "why": "A long-haul arrival, then London, then the Brighton train."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to LHR, then the train",
+        "airlines": "The usual London airlines",
+        "travel_time": "about 7 to 8 hours, plus the train",
+        "stops": "nonstop",
+        "tradeoff": "Heathrow is the simple long-haul landing. Brighton is still a train after London.",
+        "tip": "Gatwick can be the shorter ground trip if the flight actually lands there."
+      },
+      {
+        "routing": "US West Coast to LHR or LGW",
+        "airlines": "British Airways, United, and others into London",
+        "travel_time": "about 10 to 11 hours, plus the train",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "A Gatwick long-haul fare skips one London transfer. Check it."
+      },
+      {
+        "routing": "A European city to LGW, then the Brighton train",
+        "airlines": "Low-cost and short-haul airlines",
+        "travel_time": "a short flight plus about half an hour on the train",
+        "stops": "nonstop",
+        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
+        "tip": "Gatwick is the airport that makes Brighton feel close. Stansted does not."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Train from London or from Gatwick",
+      "time": "about an hour from London Victoria or London Bridge, about half an hour from Gatwick",
+      "cost": "The train is the arrival. A taxi from London is the expensive version of the same hour.",
+      "detail": "Walk from Brighton station to King's Road seafront. The seafront hotels are in the center."
+    },
+    "booking_tips": [
+      "Do not rent a car at Heathrow for a seafront hotel you can walk to.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "The London-Brighton train is the trip. Gatwick is the shortcut when the flight cooperates."
+    ],
+    "drive_option": {
+      "route": "London to Brighton on the M23 and A23",
+      "distance": "about 50 to 55 miles",
+      "hours": "about 1.5 to 2.5 hours, depending on traffic",
+      "scenic_stops": "The point is the beach, not a stop on the motorway.",
+      "notes": "No border. London traffic is the delay. The train is the calmer arrival."
+    }
+  }
 }

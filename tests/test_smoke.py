@@ -71,6 +71,45 @@ ASSEMBLY = {
     "faqs": [{"question": "How many nights?", "answer": "Three nights is enough for a first visit."}],
     "transport": "Walk the center.",
     "budget_notes": "Meals are the flexible part.",
+    "getting_there": {
+        "origin": "Boston",
+        "mode_recommendation": {
+            "mode": "fly",
+            "reason": "Reykjavik is a flight from Boston, not a drive.",
+        },
+        "best_airports": [{
+            "code": "KEF",
+            "name": "Keflavik International Airport",
+            "why": "The airport for Reykjavik, about 45 minutes from the harbor.",
+        }],
+        "flight_options": [
+            {
+                "routing": "BOS-KEF",
+                "airlines": "Icelandair and other carriers that typically fly this city pair",
+                "travel_time": "about 5 to 6 hours",
+                "stops": "nonstop",
+                "recommended": True,
+                "tradeoff": "Fewest stops. A connection can be cheaper and takes longer.",
+                "tip": "A nonstop from Boston is the usual pattern. Confirm the day's flights with the airline.",
+            },
+            {
+                "routing": "BOS-EWR-KEF",
+                "airlines": "A connection on a major US airline plus a transatlantic carrier",
+                "travel_time": "about 8 to 11 hours",
+                "stops": "1-stop",
+                "recommended": False,
+                "tradeoff": "Usually cheaper, and it adds a connection.",
+                "tip": "Newark is a common East Coast connection when the nonstop does not fit.",
+            },
+        ],
+        "ground_transfer": {
+            "mode": "Flybus or rental car",
+            "time": "about 45 minutes",
+            "cost": "the bus is the cheaper typical choice",
+            "detail": "Keflavik to the Reykjavik harbor, where this trip stays.",
+        },
+        "booking_tips": ["Compare a nonstop with a one-stop before you pay extra for the shorter trip."],
+    },
 }
 
 
@@ -239,7 +278,11 @@ class SmokeTests(unittest.TestCase):
         response = self.client.get("/")
         self.assertEqual(response.status_code, 200)
         text = response.text
+        self.assertIn('name="origin"', text)
+        self.assertIn('id="origin"', text)
         self.assertIn('name="where"', text)
+        self.assertIn('name="travel_mode"', text)
+        self.assertIn('name="flight_priority"', text)
         self.assertIn('name="budget"', text)
         self.assertIn('name="who"', text)
         self.assertIn('name="must"', text)
@@ -253,6 +296,14 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("This weekend", text)
         self.assertIn("Relaxed pace", text)
         self.assertIn("Try an example", text)
+        self.assertIn("Fewest stops", text)
+        self.assertIn("Shortest trip", text)
+        self.assertIn("Lowest price", text)
+        self.assertIn(">Fly<", text)
+        self.assertIn(">Drive<", text)
+        self.assertIn(">Either<", text)
+        self.assertIn("origin_provided", text)
+        self.assertIn("flight_priority", text)
         self.assertIn('type="button"', text)
         self.assertIn('action="/assemble"', text)
         self.assertIn("role=\"meter\"", text)
@@ -266,17 +317,22 @@ class SmokeTests(unittest.TestCase):
 
     def test_example_and_strength_tip(self):
         example = self.client.get("/", params={"example": "1"})
+        self.assertIn('value="New York"', example.text)
         self.assertIn('value="Reykjavik, Iceland"', example.text)
+        self.assertIn('value="fewest_stops"', example.text)
         self.assertIn("Ready to assemble", example.text)
-        self.assertIn('aria-valuenow="5"', example.text)
+        self.assertIn('aria-valuenow="6"', example.text)
         partial = self.client.get("/", params={
+            "origin": "New York",
             "where": "Lisbon, Portugal",
             "who": "Couple",
             "budget": "Under $150/night",
             "must": "Walkable",
         })
         self.assertIn("Add how many nights for a better day-by-day plan.", partial.text)
-        self.assertIn('aria-valuenow="4"', partial.text)
+        self.assertIn('aria-valuenow="5"', partial.text)
+        needs_origin = self.client.get("/", params={"where": "Lisbon, Portugal"})
+        self.assertIn("Add where you're flying or driving from.", needs_origin.text)
 
     def test_home_escapes_query(self):
         response = self.client.get("/", params={"where": '<script>alert(1)</script>'})
@@ -295,6 +351,16 @@ class SmokeTests(unittest.TestCase):
         self.assertTrue(text.startswith("Plan a trip with these constraints:"))
         self.assertIn("Where: Lisbon, Portugal", text)
         self.assertIn("Pace and interests: Food, Museums", text)
+        with_origin = app.compose_request(
+            where="Lisbon, Portugal",
+            origin="SFO",
+            travel_mode="either",
+            flight_priority="fewest_stops",
+        )
+        self.assertIn("Flying or driving from: SFO", with_origin)
+        self.assertIn("Flight priority: Fewest stops", with_origin)
+        self.assertIn("getting_there", app.PROMPT)
+        self.assertIn("Do not invent flight numbers", app.PROMPT)
         places = app.normalize_places("Hallgrímskirkja, Reykjavik, Iceland", "Reykjavik, Iceland")
         self.assertEqual(len(places), 1)
         self.assertIn("Hallgrímskirkja", places[0])
@@ -318,6 +384,130 @@ class SmokeTests(unittest.TestCase):
         missing = self.client.post("/assemble", data={"captcha": "7"})
         self.assertEqual(missing.status_code, 400)
         self.assertIn("destination", missing.text.lower())
+        self.assertNotEqual(missing.status_code, 500)
+        no_origin = self.client.post("/assemble", data={
+            "where": "Lisbon, Portugal",
+            "captcha": "7",
+        })
+        self.assertEqual(no_origin.status_code, 400)
+        self.assertIn("flying or driving from", no_origin.text.lower())
+        self.assertIn("Lisbon, Portugal", no_origin.text)
+        self.assertEqual(app.JOBS, {})
+
+    def test_origin_parse_drive_priority_and_getting_there(self):
+        parsed = self.client.get("/", params={"where": "from SFO to Lisbon, Portugal"})
+        self.assertEqual(parsed.status_code, 200)
+        self.assertIn('value="SFO"', parsed.text)
+        self.assertIn('value="Lisbon, Portugal"', parsed.text)
+        driven = self.client.get("/", params={
+            "origin": "Boston",
+            "where": "Portland, Maine",
+            "travel_mode": "drive",
+        })
+        self.assertIn('id="priorityChips" hidden', driven.text)
+        drive_trip = {
+            "title": "Maine coast",
+            "location": "Portland, Maine",
+            "summary": "A short drive up the coast.",
+            "getting_there": {"origin": "Boston"},
+        }
+        app.apply_traveler(drive_trip, {
+            "origin": "Boston",
+            "travel_mode": "drive",
+            "flight_priority": "fewest_stops",
+        })
+        drive_html = app.build_trip_html(
+            drive_trip,
+            [{"label": "Portland, Maine"}],
+            "boston-portland",
+        )
+        self.assertIn("Planned as a drive", drive_html)
+        self.assertNotIn("Optimized for:", drive_html)
+        self.assertIn("origin=Boston", drive_html)
+
+        async def succeed(**kwargs):
+            return _Resp(json.dumps({"title": "Lisbon walk", "location": "Lisbon, Portugal", "summary": "Walk."}))
+
+        app.client = FakeClient(succeed)
+        started = self.client.post("/assemble", data={
+            "where": "from Boston to Lisbon, Portugal",
+            "flight_priority": "shortest",
+            "captcha": "7",
+        }, follow_redirects=False)
+        self.assertEqual(started.status_code, 303)
+        self.assertNotEqual(started.status_code, 500)
+        job_id = started.headers["location"].rsplit("/", 1)[-1]
+        deadline = time.time() + 3
+        body = {}
+        while time.time() < deadline:
+            body = self.client.get(f"/api/jobs/{job_id}").json()
+            if body["status"] in {"done", "error"}:
+                break
+            time.sleep(0.05)
+        self.assertEqual(body["status"], "done", body)
+        prompt = app.client.calls[0]["messages"][0]["content"]
+        self.assertIn("Flying or driving from: Boston", prompt)
+        self.assertIn("Where: Lisbon, Portugal", prompt)
+        self.assertIn("Flight priority: Shortest trip", prompt)
+        page = self.client.get(body["redirect"])
+        self.assertIn("<h2>Getting there</h2>", page.text)
+        self.assertIn("Boston", page.text)
+        self.assertIn("Optimized for: shortest trip", page.text)
+        self.assertIn("origin=Boston", page.text)
+
+        general = {
+            "title": "Walkable Lisbon",
+            "location": "Lisbon, Portugal",
+            "summary": "Four nights on foot.",
+            "constraints": ["Walkable"],
+            "getting_there": {
+                "origin": "",
+                "mode_recommendation": {"mode": "fly", "reason": "Lisbon is a flight from North America."},
+                "best_airports": [{"code": "LIS", "name": "Humberto Delgado Airport", "why": "The city airport."}],
+                "flight_options": [{
+                    "routing": "East Coast hubs to LIS",
+                    "airlines": "TAP Air Portugal",
+                    "travel_time": "about 7 hours",
+                    "stops": "nonstop",
+                    "tradeoff": "Usually the simplest East Coast trip.",
+                    "tip": "A one-stop can cost less.",
+                }],
+                "ground_transfer": {
+                    "mode": "Metro or taxi",
+                    "detail": "The metro runs toward Baixa.",
+                },
+                "booking_tips": ["Compare a nonstop with a one-stop."],
+            },
+        }
+        rendered = app.build_trip_html(
+            general,
+            [{"label": "Belem Tower, Lisbon, Portugal"}],
+            "general-lisbon",
+        )
+        self.assertIn("<h2>Getting there</h2>", rendered)
+        self.assertIn("LIS", rendered)
+        self.assertNotIn("Optimized for:", rendered)
+        self.assertNotIn("origin=Boston", rendered)
+        self.assert_heading_order(rendered, "general")
+
+        paris = self.client.get("/pages/paris-city-center-walkable.html")
+        self.assertIn("CDG", paris.text)
+        self.assertIn("RER B", paris.text)
+        self.assertIn("Planning from a specific city? Build your own trip", paris.text)
+        deauville = self.client.get("/pages/deauville-beach-hotels.html")
+        self.assertIn("Saint-Lazare", deauville.text)
+        brighton = self.client.get("/pages/brighton-beach-hotels-under-300.html")
+        self.assertIn("Gatwick", brighton.text)
+        banff = self.client.get("/pages/banff-city-center-walkable.html")
+        self.assertIn("YYC", banff.text)
+        everglades = self.client.get("/pages/miami-everglades-day-trips.html")
+        self.assertIn("Everglades", everglades.text)
+        for slug in app.curated_slugs():
+            trip = app.load_curated(slug)
+            block = trip.get("getting_there") or {}
+            self.assertTrue(block.get("best_airports"), slug)
+            self.assertGreaterEqual(len(block.get("flight_options") or []), 2, slug)
+            self.assertFalse(block.get("origin"), slug)
 
     def test_assemble_job_images_and_page(self):
         async def succeed(**kwargs):
@@ -327,7 +517,10 @@ class SmokeTests(unittest.TestCase):
         app.client = FakeClient(succeed)
         started = time.perf_counter()
         response = self.client.post("/assemble", data={
+            "origin": "Boston",
             "where": "Reykjavik, Iceland",
+            "travel_mode": "fly",
+            "flight_priority": "lowest_price",
             "budget": "$150-300/night",
             "who": "Couple",
             "must": "Walkable, Kitchen",
@@ -364,13 +557,17 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(body["status"], "done", body)
         self.assertTrue(body["redirect"].startswith("/pages/"))
         self.assertEqual(app.client.calls[0]["model"], "gpt-4o-mini")
-        self.assertEqual(app.client.calls[0]["max_tokens"], 4000)
+        self.assertEqual(app.client.calls[0]["max_tokens"], 6000)
         prompt = app.client.calls[0]["messages"][0]["content"]
         self.assertIn("wiki_title", prompt)
         self.assertIn("attractions", prompt)
         self.assertIn("scenic_routes", prompt)
         self.assertIn("neighborhoods", prompt)
         self.assertIn("google.com/maps/search", prompt)
+        self.assertIn("getting_there", prompt)
+        self.assertIn("Do not invent flight numbers", prompt)
+        self.assertIn("Flying or driving from: Boston", prompt)
+        self.assertIn("Flight priority: Lowest price", prompt)
         self.assertIn("Reykjavik, Iceland", prompt)
         self.assertIn("Pace and interests: Food, Nature", prompt)
 
@@ -392,6 +589,12 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("maps/embed", page.text)
         self.assertIn('class="stops"', page.text)
         self.assertIn("Open route in Google Maps", page.text)
+        self.assertIn("<h2>Getting there</h2>", page.text)
+        self.assertIn("Optimized for: lowest price", page.text)
+        self.assertIn("BOS-KEF", page.text)
+        self.assertIn("Recommended", page.text)
+        self.assertIn("origin=Boston", page.text)
+        self.assert_heading_order(page.text, "generated")
         self.assertIn("TouristTrip", page.text)
         self.assertIn("FAQPage", page.text)
         self.assertIn("Assemble the perfect Trip", page.text)
@@ -417,6 +620,7 @@ class SmokeTests(unittest.TestCase):
 
         app.client = FakeClient(explode)
         response = self.client.post("/assemble", data={
+            "origin": "Chicago",
             "where": "Lisbon, Portugal",
             "budget": "Luxury",
             "captcha": "7",
@@ -1024,7 +1228,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn('id="plan"', home.text)
         self.assertIn('action="/assemble"', home.text)
         self.assertIn("scrollIntoView", home.text)
-        self.assertIn('gtag("event", "generate_trip")', home.text)
+        self.assertIn('gtag("event", "generate_trip"', home.text)
         self.assertNotIn("googletagmanager.com/gtag/js", home.text)
         self.assertNotIn("trip_ready", home.text)
 
@@ -1118,7 +1322,9 @@ class SmokeTests(unittest.TestCase):
                     path,
                 )
                 self.assert_new_trip_header(response.text)
-            self.assertIn('gtag("event", "generate_trip")', pages["/"].text)
+            self.assertIn('gtag("event", "generate_trip"', pages["/"].text)
+            self.assertIn("origin_provided", pages["/"].text)
+            self.assertIn("flight_priority", pages["/"].text)
             self.assertIn("trip_ready", pages["/pages/amsterdam-city-center-walkable.html"].text)
             self.assertNotIn("trip_ready", pages["/"].text)
             self.assertNotIn("trip_ready", pages["/this-page-does-not-exist"].text)
@@ -1172,6 +1378,8 @@ class SmokeTests(unittest.TestCase):
             self.assertEqual(html.unescape(og.group(1)), description, slug)
             self.assertGreaterEqual(len(description), 140, description)
             self.assertLessEqual(len(description), 160, description)
+            self.assertIn("<h2>Getting there</h2>", page.text, slug)
+            self.assertNotIn('class="getting-priority"', page.text, slug)
             self.assertLessEqual(len(description), 155, description)
             self.assertIn(description[-1], ".!?")
             self.assertNotIn("…", description)
@@ -1233,6 +1441,9 @@ class SmokeTests(unittest.TestCase):
             self.assertIn('href="/destinations"', page.text)
             self.assert_new_trip_header(page.text)
             self.assert_heading_order(page.text, token)
+            self.assertIn(f"Getting to {display}", page.text, token)
+            self.assertIn("Planning from a specific city? Build your own trip", page.text, token)
+            self.assertIn("#origin", page.text, token)
             intro = re.search(r'<div class="card prose">(.*?)</div>', page.text, re.S)
             self.assertIsNotNone(intro, token)
             words = re.sub(r"<[^>]+>", " ", intro.group(1)).split()

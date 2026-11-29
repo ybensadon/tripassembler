@@ -360,5 +360,68 @@
     "title": "Palace of Fontainebleau",
     "page": "https://en.wikipedia.org/wiki/Palace_of_Fontainebleau"
   },
-  "meta_description": "Paris has no mountains. The green day is Fontainebleau forest, at Hôtel Aigle Noir, with the Bois de Vincennes back in the city. May, June, and September."
+  "meta_description": "Paris has no mountains. The green day is Fontainebleau forest, at Hôtel Aigle Noir, with the Bois de Vincennes back in the city. May, June, and September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "train",
+      "reason": "Fly into Paris, then take the train from Gare de Lyon. Fontainebleau is under an hour from the station, not a long-haul airport. This trip stays in Fontainebleau town."
+    },
+    "best_airports": [
+      {
+        "code": "CDG",
+        "name": "Paris Charles de Gaulle",
+        "why": "The main long-haul airport. RER B runs toward the center."
+      },
+      {
+        "code": "ORY",
+        "name": "Paris Orly",
+        "why": "Closer in for some neighborhoods, and more of a European airport than a long-haul one."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Boston, or Washington to CDG",
+        "airlines": "Air France, Delta, and other transatlantic airlines that commonly fly these city pairs",
+        "travel_time": "about 7 to 8 hours eastbound",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "Nonstops from the large Northeast airports are the common pattern. Confirm the season with the airline before you count on one."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to CDG",
+        "airlines": "Air France and United are typical when a West Coast nonstop is scheduled",
+        "travel_time": "about 11 hours nonstop, longer with a connection",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "If the nonstop is not on your dates, one connection via the East Coast, London, or Amsterdam is the ordinary backup."
+      },
+      {
+        "routing": "London to Paris by Eurostar",
+        "airlines": "Eurostar",
+        "travel_time": "a bit over two hours, city center to city center",
+        "stops": "train",
+        "tradeoff": "The train usually beats a flight once you count the airports. A short-haul flight into CDG or ORY is the alternative.",
+        "tip": "St Pancras to Gare du Nord, then the metro toward the neighborhood."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Train from Gare de Lyon to Fontainebleau-Avon, then bus or taxi",
+      "time": "under an hour on the train, plus a short local ride",
+      "cost": "The train is the cheaper arrival. A taxi from Paris costs more.",
+      "detail": "Paris airports first, then the train. In town, continue to Fontainebleau town. You can do the château without a car."
+    },
+    "booking_tips": [
+      "Do not rent a car at CDG for a château you can reach by train.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "A taxi to a trailhead is the optional morning, not the way you arrive from overseas."
+    ],
+    "drive_option": {
+      "route": "Paris to Fontainebleau on the A6",
+      "distance": "about 65 km",
+      "hours": "under an hour and a half without heavy traffic",
+      "scenic_stops": "Barbizon is the short stop if you want one. The forest itself is the day.",
+      "notes": "The autoroute is tolled. The train is the simpler arrival. There is no border."
+    }
+  }
 }

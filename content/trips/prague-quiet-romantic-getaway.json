@@ -317,5 +317,57 @@
     "title": "Petřín",
     "page": "https://en.wikipedia.org/wiki/Pet%C5%99%C3%ADn"
   },
-  "meta_description": "Malá Strana after the coaches leave: Kampa at dusk, Petřín as the gardens empty. Mandarin Oriental and Aria are the quiet rooms. May, June, and September."
+  "meta_description": "Malá Strana after the coaches leave: Kampa at dusk, Petřín as the gardens empty. Mandarin Oriental and Aria are the quiet rooms. May, June, and September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Treat a US nonstop as a bonus. One stop in Europe is the plan that keeps working. This trip stays in Malá Strana."
+    },
+    "best_airports": [
+      {
+        "code": "PRG",
+        "name": "Václav Havel Airport",
+        "why": "Prague's airport. The center is a taxi, Bolt, or bus-and-metro away."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to PRG",
+        "airlines": "A connection on a European airline, sometimes a seasonal nonstop",
+        "travel_time": "about 12 to 16 hours with one stop",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the trip to book. A seasonal nonstop saves time and usually costs more when it exists.",
+        "tip": "Do not build the week around a nonstop until you see it on your dates."
+      },
+      {
+        "routing": "US West Coast to PRG",
+        "airlines": "A connection, sometimes two, via the East or Europe",
+        "travel_time": "about 15 to 20 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "Prefer a single connection over a two-stop fare that only looks cheaper."
+      },
+      {
+        "routing": "London to PRG",
+        "airlines": "British Airways, easyJet, and other short-haul airlines",
+        "travel_time": "about 2 hours",
+        "stops": "nonstop",
+        "tradeoff": "A short nonstop from London. A one-stop is rarely worth it on this city pair.",
+        "tip": "From Vienna or Berlin the train is a few hours and worth comparing with a flight."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Taxi, Bolt, or bus plus metro",
+      "time": "about 30 to 50 minutes",
+      "cost": "A rideshare or the bus is the cheaper typical arrival. A prebooked car costs more and helps with bags in Malá Strana lanes.",
+      "detail": "Go directly toward Malá Strana. The airport bus is fine if you can handle stairs with luggage."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

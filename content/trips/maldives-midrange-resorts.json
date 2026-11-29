@@ -291,5 +291,57 @@
     "title": "Malé",
     "page": "https://en.wikipedia.org/wiki/Mal%C3%A9"
   },
-  "meta_description": "An overwater two-bedroom under $400 is not a Maldives rate. Bandos and Kandima are a short boat from Malé. May to July is cheaper, and wetter."
+  "meta_description": "An overwater two-bedroom under $400 is not a Maldives rate. Bandos and Kandima are a short boat from Malé. May to July is cheaper, and wetter.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "You land at Malé and leave the airport on the resort's boat or seaplane. From North America that is at least one stop. This trip continues to North Malé Atoll, Bandos."
+    },
+    "best_airports": [
+      {
+        "code": "MLE",
+        "name": "Velana International",
+        "why": "The airport on Malé. There is no road to the resort islands."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "London to MLE",
+        "airlines": "British Airways and other airlines that have flown the nonstop",
+        "travel_time": "about 10 to 11 hours",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop from London is the simple trip when it is on sale. A one-stop via the Gulf can be cheaper.",
+        "tip": "Confirm the nonstop for your month. It is not a rumor, and it is not every airline."
+      },
+      {
+        "routing": "US East Coast to MLE",
+        "airlines": "One stop, often in the Gulf or in Europe",
+        "travel_time": "about 16 to 22 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the plan. A nonstop from the US is not the pattern.",
+        "tip": "Doha, Dubai, Abu Dhabi, and London are typical places to change."
+      },
+      {
+        "routing": "US West Coast to MLE",
+        "airlines": "One stop via the Gulf or Asia, sometimes two",
+        "travel_time": "about 20 to 28 hours",
+        "stops": "1-stop",
+        "tradeoff": "Keep it to one stop. You still have a boat or a seaplane after you land.",
+        "tip": "Do not land at dusk and expect a seaplane. Those flights are daylight."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Resort speedboat or seaplane",
+      "time": "often under 45 minutes by boat in North Malé Atoll. A seaplane to an outer atoll is a short flight and a daylight operation.",
+      "cost": "The resort quotes the transfer with the room. It is a real part of the cost, and it is not a city taxi fare.",
+      "detail": "This trip continues to North Malé Atoll, Bandos. Book the boat or seaplane with the hotel. There is no inter-island dinner plan."
+    },
+    "booking_tips": [
+      "Speedboats can run after dark. Seaplanes generally do not. A late landing means a boat island or a night in Malé.",
+      "Do not buy a separate seaplane ticket you cannot change if the long flight is late.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote."
+    ],
+    "drive_option": null
+  }
 }
