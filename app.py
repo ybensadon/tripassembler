@@ -1,4 +1,4 @@
-from fastapi import FastAPI, Form
+from fastapi import FastAPI, Form, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response
 from starlette.middleware.gzip import GZipMiddleware
 from openai import AsyncOpenAI
@@ -32,7 +32,17 @@ HOME_TEMPLATE = os.path.join(STATIC_DIR, "home.html")
 
 PAGES_DIR = os.getenv("PAGES_DIR", "/opt/render/project/src/pages")
 INDEX_FILE = os.getenv("INDEX_FILE", "/opt/render/project/src/index.json")
-BASE_URL = os.getenv("BASE_URL", "https://tripassembler.onrender.com")
+def _public_base():
+    """Canonical origin. Apex, www, and the old Render host all publish as www."""
+    raw = os.getenv("BASE_URL", "https://www.tripassembler.com").rstrip("/")
+    host = (urlparse(raw).hostname or "").lower()
+    if host in {"tripassembler.com", "www.tripassembler.com", "tripassembler.onrender.com"}:
+        return "https://www.tripassembler.com"
+    return raw
+
+
+BASE_URL = _public_base()
+CANONICAL_HOST = (urlparse(BASE_URL).hostname or "").lower()
 os.makedirs(PAGES_DIR, exist_ok=True)
 
 # Async client: the request loop stays free while a trip is generated.
@@ -110,7 +120,7 @@ PROMPT = """You are an expert travel planner. Return ONLY JSON for the trip requ
 
 Schema:
 {
-  "title": "appealing title",
+  "title": "search query of about 40 characters, such as Best Walkable Hotels in Amsterdam",
   "location": "City or region, Country",
   "summary": "2-3 sentence overview a traveler would bookmark",
   "who": "who this trip is for",
@@ -157,6 +167,7 @@ Rules:
 - 2 or 3 scenic routes or day trips with distance or time.
 - 3 or 4 food highlights, 3 or 4 practical tips, 3 to 5 FAQs.
 - map_places: 4 to 6 on-the-ground stops in visit order, inside the destination only. No home airports or overseas connections.
+- The title is a real search query, about 34 to 44 characters, with no brand name and no poetic wording.
 - Do not include a destination-wide hero image.
 - JSON only.
 
@@ -2160,6 +2171,18 @@ def faqs_to_html(faqs):
     return "<h2>Planning FAQs</h2>" + "".join(parts)
 
 
+def document_title(heading):
+    """Search heading plus the brand suffix when the pair still fits 60 characters."""
+    heading = " ".join(str(heading or "Trip").split())
+    suffix = " | TripAssembler"
+    if len(heading) + len(suffix) <= 60:
+        return heading + suffix
+    if len(heading) <= 60:
+        return heading
+    cut = heading[:60].rsplit(" ", 1)[0].rstrip(".,;:-")
+    return cut or heading[:60]
+
+
 def meta_description(summary, max_len=155):
     text = " ".join(str(summary or "").split())
     if len(text) <= max_len:
@@ -2425,15 +2448,15 @@ PAGE_TEMPLATE = """
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{title} | TripAssembler</title>
+<title>{title_tag}</title>
 <meta name="description" content="{meta_desc}">
 <link rel="canonical" href="{page_url}">
-<meta property="og:title" content="{title}">
+<meta property="og:title" content="{title_tag}">
 <meta property="og:description" content="{meta_desc}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{page_url}">
 <meta property="og:site_name" content="TripAssembler">
-<meta name="twitter:title" content="{title}">
+<meta name="twitter:title" content="{title_tag}">
 <meta name="twitter:description" content="{meta_desc}">
 {social_extra}
 <style>body{{margin:0;background:#f8fafc;color:#0f172a;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}}</style>
@@ -2451,13 +2474,13 @@ PAGE_TEMPLATE = """
   <path d="M8 22 L18 10 L28 22" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="18" cy="24" r="2" fill="white"/>
 </svg>
-    <span class="brand-lockup"><h1>TripAssembler</h1><p class="brand-tag">Assemble the perfect Trip</p></span>
+    <span class="brand-lockup"><span class="brand-name">TripAssembler</span><p class="brand-tag">Assemble the perfect Trip</p></span>
   </a>
 </header>
 <div class="container">
   {hero_html}
   {icon_html}
-  <h2 style="margin:0 0 8px;">{title}</h2>
+  <h1 class="trip-title">{title}</h1>
   <p style="color:var(--muted); margin-top:0;"><strong>Location:</strong> {location}</p>
   <div class="card">
     <h3 style="margin-top:0;">Key constraints</h3>
@@ -2667,6 +2690,7 @@ def build_trip_html(assembly, records, slug):
     constraints = ", ".join(str(item) for item in raw_constraints if str(item).strip())
     return PAGE_TEMPLATE.format(
         title=esc(title),
+        title_tag=esc(document_title(title)),
         meta_desc=esc(desc),
         page_url=esc(page_url),
         json_ld=json_ld,
@@ -2777,6 +2801,167 @@ def refresh_job(job):
         job["error"] = "This one took too long and was stopped. Your details are still here — try again."
 
 
+_redirects_cache = None
+_PAGE_PREFIXES = ("/pages/", "/page/", "/trip/", "/trips/")
+
+
+def redirects():
+    global _redirects_cache
+    if _redirects_cache is not None:
+        return _redirects_cache
+    path = os.path.join(ROOT_DIR, "content", "redirects.json")
+    try:
+        with open(path, encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        data = {}
+    clean = {}
+    if isinstance(data, dict):
+        for key, value in data.items():
+            old, new = str(key), str(value)
+            if _SLUG_RE.fullmatch(old) and _SLUG_RE.fullmatch(new):
+                clean[old] = new
+    _redirects_cache = clean
+    return clean
+
+
+def follow_redirect(slug):
+    seen = set()
+    while slug in redirects() and slug not in seen:
+        seen.add(slug)
+        slug = redirects()[slug]
+    return slug
+
+
+def disk_page(slug):
+    path = os.path.join(PAGES_DIR, slug + ".html")
+    return os.path.isfile(path) and _inside(path, PAGES_DIR)
+
+
+def legacy_page(slug):
+    path = os.path.join(LEGACY_DIR, slug + ".html")
+    return os.path.isfile(path) and _inside(path, LEGACY_DIR)
+
+
+def curated_or_disk(slug):
+    return disk_page(slug) or (bool(slug) and os.path.isfile(curated_path(slug)) and _inside(curated_path(slug), CONTENT_DIR))
+
+
+def live_page(slug):
+    """A slug that should return 200. Redirect sources stay live only as HTML fallback."""
+    if not _SLUG_RE.fullmatch(slug or ""):
+        return False
+    if curated_or_disk(slug):
+        return True
+    if slug in redirects() and curated_or_disk(follow_redirect(slug)):
+        return False
+    return legacy_page(slug)
+
+
+def closest_slug(name):
+    """Best current trip when a URL names a city we publish but not an exact page."""
+    text = name.replace("-", " ")
+    city = ""
+    for key in _PLACE_KEYS:
+        if key in text:
+            city = key
+            break
+    if not city:
+        return None
+    token = city.replace(" ", "-")
+    tokens = set(name.split("-"))
+    candidates = []
+    for slug in curated_slugs():
+        if slug == token or slug.startswith(token + "-") or f"-{token}-" in f"-{slug}-":
+            candidates.append(slug)
+    if not candidates:
+        return None
+    candidates.sort(key=lambda slug: (-len(set(slug.split("-")) & tokens), slug))
+    return candidates[0]
+
+
+def resolve_page_slug(name):
+    """Return the slug to show. None when nothing we publish matches."""
+    if not _SLUG_RE.fullmatch(name or ""):
+        return None
+    if name in redirects():
+        target = follow_redirect(name)
+        if curated_or_disk(target):
+            return target
+    if curated_or_disk(name) or legacy_page(name):
+        return name
+    fuzzy = closest_slug(name)
+    if fuzzy and (curated_or_disk(fuzzy) or legacy_page(fuzzy)):
+        return fuzzy
+    return None
+
+
+def desired_path(path):
+    """Canonical path for a GET, or None when the path should be handled as-is."""
+    original = path or "/"
+    cleaned = original
+    if cleaned != "/" and cleaned.endswith("/"):
+        cleaned = cleaned.rstrip("/") or "/"
+    while "//" in cleaned:
+        cleaned = cleaned.replace("//", "/")
+    folded = cleaned.lower()
+    if folded in {"/index.html", "/home", "/index"}:
+        cleaned = "/"
+    elif folded == "/sitemap":
+        cleaned = "/sitemap.xml"
+    elif folded == "/robots":
+        cleaned = "/robots.txt"
+    elif folded in {"/pages", "/page", "/trip", "/trips"}:
+        cleaned = "/"
+    else:
+        for prefix in _PAGE_PREFIXES:
+            if folded.startswith(prefix):
+                rest = cleaned[len(prefix):]
+                if rest.lower().endswith(".html"):
+                    rest = rest[:-5]
+                rest = rest.lower()
+                if not _SLUG_RE.fullmatch(rest):
+                    return None
+                target = resolve_page_slug(rest)
+                if not target:
+                    canon = f"/pages/{rest}.html"
+                    return canon if canon != original else None
+                canon = f"/pages/{target}.html"
+                return canon if canon != original else None
+    return cleaned if cleaned != original else None
+
+
+def render_not_found():
+    """404 with links to real trips. Unknown URLs only; old URLs redirect instead."""
+    links = []
+    try:
+        text = read_text(HOME_TEMPLATE)
+    except OSError:
+        text = ""
+    seen = set()
+    for slug in re.findall(r"""href=['\"]/pages/([A-Za-z0-9][A-Za-z0-9_-]{0,180})""", text):
+        slug = slug[:-5] if slug.endswith(".html") else slug
+        slug = follow_redirect(slug.lower())
+        if slug in seen or not live_page(slug):
+            continue
+        seen.add(slug)
+        trip = load_curated(slug) or {}
+        label = trip.get("title") or slug.replace("-", " ")
+        links.append(
+            f'<a class="example" href="/pages/{esc(slug)}.html"><strong>{esc(label)}</strong></a>'
+        )
+        if len(links) >= 6:
+            break
+    grid = f'<div class="examples">{"".join(links)}</div>' if links else ""
+    body = (
+        '<div class="container"><div class="hero"><h1 class="trip-title">That page is not here</h1>'
+        "<p>The link does not match a trip we publish. These are current ones.</p></div>"
+        + grid
+        + '<p class="cta"><a class="btn" href="/">Assemble a trip</a></p></div>'
+    )
+    return page_shell("Page not found | TripAssembler", body)
+
+
 @app.middleware("http")
 async def cache_headers(request, call_next):
     response = await call_next(request)
@@ -2793,6 +2978,25 @@ async def cache_headers(request, call_next):
     elif path == "/":
         response.headers.setdefault("Cache-Control", "public, max-age=60")
     return response
+
+
+@app.middleware("http")
+async def canonical_requests(request, call_next):
+    """301 apex to www, and old or messy trip URLs to the one canonical path."""
+    if request.method not in {"GET", "HEAD"}:
+        return await call_next(request)
+    host = (request.headers.get("host") or "").split(":")[0].lower()
+    path = request.url.path or "/"
+    query = ("?" + request.url.query) if request.url.query else ""
+    if host == "tripassembler.com":
+        return RedirectResponse(
+            f"https://www.tripassembler.com{path}{query}",
+            status_code=301,
+        )
+    target = desired_path(path)
+    if target:
+        return RedirectResponse(target + query, status_code=301)
+    return await call_next(request)
 
 
 @app.get("/healthz")
@@ -2915,19 +3119,19 @@ async def sitemap():
 
     urls = [{"loc": f"{BASE_URL}/", "lastmod": None}]
     seen = set()
-    curated = set(curated_slugs())
-    legacy = set(legacy_slugs())
-    public = list(dict.fromkeys(legacy_slugs() + curated_slugs()))
-    for slug in public:
+    # Curated pages, then legacy HTML that is still the page (not a redirect source).
+    for slug in list(curated_slugs()) + list(legacy_slugs()):
+        if slug in seen or not live_page(slug):
+            continue
         seen.add(slug)
-        lastmod = CONTENT_LASTMOD if slug in curated or slug in legacy else generated_lastmod.get(slug)
         urls.append({
             "loc": f"{BASE_URL}/pages/{slug}.html",
-            "lastmod": lastmod,
+            "lastmod": CONTENT_LASTMOD if os.path.isfile(curated_path(slug)) else None,
         })
     for slug in generated_order:
-        if slug in seen:
+        if slug in seen or slug in redirects() or not disk_page(slug):
             continue
+        seen.add(slug)
         urls.append({
             "loc": f"{BASE_URL}/pages/{slug}.html",
             "lastmod": generated_lastmod.get(slug),
@@ -3752,16 +3956,27 @@ async def prepare_served_page(slug, path):
         return updated
 
 
+@app.exception_handler(404)
+async def not_found(request, exc):
+    return HTMLResponse(render_not_found(), status_code=404)
+
+
 @app.get("/pages/{slug}")
-async def serve_page(slug: str):
-    name = slug[:-5] if slug.endswith(".html") else slug
-    if not _SLUG_RE.fullmatch(name):
-        return HTMLResponse(
-            render_simple("Page not found", "That trip page is not here."),
-            status_code=404,
-        )
+async def serve_page(slug: str, request: Request):
+    raw_path = request.url.path or ""
+    target = desired_path(raw_path)
+    if target:
+        return RedirectResponse(target, status_code=301)
+    name = slug[:-5] if slug.lower().endswith(".html") else slug
+    name = name.lower()
+    resolved = resolve_page_slug(name) if _SLUG_RE.fullmatch(name) else None
+    if not resolved:
+        return HTMLResponse(render_not_found(), status_code=404)
+    if resolved != name:
+        return RedirectResponse(f"/pages/{resolved}.html", status_code=301)
+    name = resolved
     disk = os.path.join(PAGES_DIR, name + ".html")
-    if os.path.isfile(disk) and _inside(disk, PAGES_DIR):
+    if disk_page(name):
         try:
             html_out = await prepare_served_page(name, disk)
         except Exception:
@@ -3769,10 +3984,7 @@ async def serve_page(slug: str):
             try:
                 html_out = apply_tagline(read_text(disk))
             except OSError:
-                return HTMLResponse(
-                    render_simple("Page not found", "That trip page is not here."),
-                    status_code=404,
-                )
+                return HTMLResponse(render_not_found(), status_code=404)
         return HTMLResponse(html_out, media_type="text/html")
     curated = load_curated(name)
     if curated:
@@ -3785,10 +3997,7 @@ async def serve_page(slug: str):
             log.exception("curated render failed for %s", name)
     path = resolve_page_file(name)
     if not path:
-        return HTMLResponse(
-            render_simple("Page not found", "That trip page is not here."),
-            status_code=404,
-        )
+        return HTMLResponse(render_not_found(), status_code=404)
     try:
         html_out = await prepare_served_page(name, path)
     except Exception:
@@ -3796,8 +4005,5 @@ async def serve_page(slug: str):
         try:
             html_out = apply_tagline(read_text(path))
         except OSError:
-            return HTMLResponse(
-                render_simple("Page not found", "That trip page is not here."),
-                status_code=404,
-            )
+            return HTMLResponse(render_not_found(), status_code=404)
     return HTMLResponse(html_out, media_type="text/html")

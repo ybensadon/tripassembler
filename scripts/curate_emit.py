@@ -11,6 +11,7 @@ PARTS = os.path.join(ROOT, "scripts", "curated_parts")
 
 
 def main():
+    print("content/trips JSON is canonical. Re-run scripts/apply_seo.py after a fresh emit.")
     sys.path.insert(0, PARTS)
     names = sorted(
         name[:-3] for name in os.listdir(PARTS)

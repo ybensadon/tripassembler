@@ -258,7 +258,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Assemble the perfect Trip", text)
         self.assertNotIn("perfect stay", text.lower())
         self.assertIn(f"/styles.css?v={app.STYLES_VERSION}", text)
-        self.assertIn("Best pet-friendly in Bangkok", text)
+        self.assertIn("Best Pet-Friendly Hotels in Bangkok", text)
         self.assertIn("logo-svg", text)
         self.assertIn("required", text)
 
@@ -938,6 +938,70 @@ class SmokeTests(unittest.TestCase):
             app._catalog["items"] = []
             shutil.rmtree(legacy_dir, ignore_errors=True)
             shutil.rmtree(content_dir, ignore_errors=True)
+
+
+    def test_titles_redirects_and_no_public_404s(self):
+        page = self.client.get("/pages/amsterdam-city-center-walkable.html", follow_redirects=False)
+        self.assertEqual(page.status_code, 200)
+        self.assertIn("<title>Walkable Hotels in Amsterdam Center | TripAssembler</title>", page.text)
+        self.assertIn('<h1 class="trip-title">Walkable Hotels in Amsterdam Center</h1>', page.text)
+        self.assertIn('"name": "Walkable Hotels in Amsterdam Center"', page.text)
+        self.assertIn("https://www.tripassembler.com/pages/amsterdam-city-center-walkable.html", page.text)
+        self.assertNotIn("hero-photo", page.text)
+
+        bare = self.client.get("/pages/amsterdam-city-center-walkable", follow_redirects=False)
+        self.assertEqual(bare.status_code, 301)
+        self.assertEqual(bare.headers["location"], "/pages/amsterdam-city-center-walkable.html")
+        old = self.client.get("/pages/prague-luxury-with-ocean-view.html", follow_redirects=False)
+        self.assertEqual(old.status_code, 301)
+        self.assertEqual(old.headers["location"], "/pages/prague-river-view-hotels.html")
+        followed = self.client.get("/pages/prague-luxury-with-ocean-view", follow_redirects=True)
+        self.assertEqual(followed.status_code, 200)
+        self.assertIn("Prague Hotels with Vltava River Views", followed.text)
+        legacy_path = self.client.get("/trip/kyoto-luxury-with-ocean-view.html", follow_redirects=False)
+        self.assertEqual(legacy_path.status_code, 301)
+        self.assertEqual(legacy_path.headers["location"], "/pages/kyoto-luxury-garden-hotels.html")
+        upper = self.client.get("/pages/Amsterdam-City-Center-Walkable.html", follow_redirects=False)
+        self.assertEqual(upper.status_code, 301)
+        self.assertEqual(upper.headers["location"], "/pages/amsterdam-city-center-walkable.html")
+        apex = self.client.get(
+            "/pages/amsterdam-city-center-walkable.html",
+            headers={"host": "tripassembler.com"},
+            follow_redirects=False,
+        )
+        self.assertEqual(apex.status_code, 301)
+        self.assertTrue(apex.headers["location"].startswith("https://www.tripassembler.com/pages/"))
+
+        missing = self.client.get("/pages/not-a-real-trip-zzz.html", follow_redirects=False)
+        self.assertEqual(missing.status_code, 404)
+        self.assertIn("That page is not here", missing.text)
+        self.assertIn("/pages/", missing.text)
+        self.assertNotIn("hero-photo", missing.text)
+
+        sitemap = self.client.get("/sitemap.xml")
+        locs = re.findall(r"<loc>([^<]+)</loc>", sitemap.text)
+        self.assertGreaterEqual(len(locs), 101)
+        self.assertNotIn("prague-luxury-with-ocean-view", sitemap.text)
+        self.assertIn("prague-river-view-hotels", sitemap.text)
+        hrefs = set()
+        for loc in locs:
+            self.assertTrue(loc.startswith("https://www.tripassembler.com"), loc)
+            path = loc.split("https://www.tripassembler.com", 1)[1]
+            response = self.client.get(path, follow_redirects=False)
+            self.assertEqual(response.status_code, 200, path)
+            if path == "/" or path.startswith("/pages/"):
+                hrefs.update(re.findall(r'href="([^"]+)"', response.text))
+        checked = 0
+        for href in hrefs:
+            if href.startswith(("http://", "https://", "mailto:", "#", "javascript:")):
+                continue
+            path = href.split("?", 1)[0] or "/"
+            if not path.startswith("/"):
+                continue
+            response = self.client.get(path, follow_redirects=True)
+            self.assertEqual(response.status_code, 200, href)
+            checked += 1
+        self.assertGreater(checked, 20)
 
 
 if __name__ == "__main__":
