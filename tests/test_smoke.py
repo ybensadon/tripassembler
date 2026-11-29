@@ -1008,6 +1008,102 @@ class SmokeTests(unittest.TestCase):
             checked += 1
         self.assertGreater(checked, 20)
 
+    def test_https_host_hsts_and_tracking(self):
+        https_host = {"host": "www.tripassembler.com", "x-forwarded-proto": "https"}
+        http_www = {"host": "www.tripassembler.com", "x-forwarded-proto": "http"}
+        http_apex = {"host": "tripassembler.com", "x-forwarded-proto": "http"}
+
+        plain = self.client.get(
+            "/about",
+            params={"utm_source": "newsletter", "ref": "twitter", "ok": "1"},
+            headers=http_www,
+            follow_redirects=False,
+        )
+        self.assertEqual(plain.status_code, 301)
+        self.assertEqual(plain.headers["location"], "https://www.tripassembler.com/about?ok=1")
+        self.assertNotIn("strict-transport-security", plain.headers)
+
+        apex = self.client.head("/x", headers=http_apex, follow_redirects=False)
+        self.assertEqual(apex.status_code, 301)
+        self.assertEqual(apex.headers["location"], "https://www.tripassembler.com/x")
+
+        one_hop = self.client.get(
+            "/pages/amsterdam-city-center-walkable",
+            params={"utm_medium": "cpc", "fbclid": "abc", "gclid": "def"},
+            headers=http_apex,
+            follow_redirects=False,
+        )
+        self.assertEqual(one_hop.status_code, 301)
+        self.assertEqual(
+            one_hop.headers["location"],
+            "https://www.tripassembler.com/pages/amsterdam-city-center-walkable.html",
+        )
+
+        onrender = self.client.get(
+            "/privacy",
+            headers={"host": "tripassembler.onrender.com", "x-forwarded-proto": "http"},
+            follow_redirects=False,
+        )
+        self.assertEqual(onrender.status_code, 301)
+        self.assertEqual(onrender.headers["location"], "https://www.tripassembler.com/privacy")
+
+        secure = self.client.get("/about", headers=https_host, follow_redirects=False)
+        self.assertEqual(secure.status_code, 200)
+        self.assertEqual(
+            secure.headers["strict-transport-security"],
+            "max-age=31536000; includeSubDomains",
+        )
+        self.assertIn('rel="canonical" href="https://www.tripassembler.com/about"', secure.text)
+        self.assertIn('property="og:url" content="https://www.tripassembler.com/about"', secure.text)
+        self.assertNotIn("http://www.tripassembler.com", secure.text)
+        self.assertNotIn("http://tripassembler.com", secure.text)
+
+        local = self.client.get("/about", follow_redirects=False)
+        self.assertEqual(local.status_code, 200)
+        self.assertNotIn("strict-transport-security", local.headers)
+        dev_https = self.client.get(
+            "/about",
+            headers={"x-forwarded-proto": "https"},
+            follow_redirects=False,
+        )
+        self.assertEqual(dev_https.status_code, 200)
+        self.assertNotIn("strict-transport-security", dev_https.headers)
+
+        missing_proto = self.client.get(
+            "/about",
+            headers={"host": "www.tripassembler.com"},
+            follow_redirects=False,
+        )
+        self.assertEqual(missing_proto.status_code, 301)
+        self.assertEqual(missing_proto.headers["location"], "https://www.tripassembler.com/about")
+
+        health = self.client.get("/healthz", headers=http_apex, follow_redirects=False)
+        self.assertEqual(health.status_code, 200)
+        self.assertEqual(health.text, "ok")
+
+        posted = self.client.post("/about", headers=http_apex, follow_redirects=False)
+        self.assertNotEqual(posted.status_code, 301)
+
+        paged = self.client.get("/", params={"page": "2"}, follow_redirects=False)
+        self.assertEqual(paged.status_code, 200)
+        self.assertEqual(paged.headers["x-robots-tag"], "noindex")
+        self.assertIn('<meta name="robots" content="noindex">', paged.text)
+        canonical = re.search(r'rel="canonical" href="([^"]+)"', paged.text)
+        self.assertIsNotNone(canonical)
+        self.assertEqual(canonical.group(1), "https://www.tripassembler.com/")
+        og = re.search(r'property="og:url" content="([^"]+)"', paged.text)
+        self.assertEqual(og.group(1), "https://www.tripassembler.com/")
+        self.assertIn('"url": "https://www.tripassembler.com/"', paged.text)
+        self.assertNotIn("https://www.tripassembler.com/?page=", paged.text)
+
+        kept = self.client.get(
+            "/",
+            params={"where": "Lisbon", "utm_source": "google"},
+            follow_redirects=False,
+        )
+        self.assertEqual(kept.status_code, 301)
+        self.assertEqual(kept.headers["location"], "/?where=Lisbon")
+
     def assert_new_trip_header(self, text):
         self.assertIn('class="btn header-new" href="/#plan"', text)
         self.assertIn("+ New Trip", text)
