@@ -16,6 +16,8 @@ import tempfile
 import time
 from datetime import datetime, timezone
 
+import trip_seo
+
 app = FastAPI()
 
 # GA4 measurement IDs look like G-PSW1MY7HB4. Anything else is treated as unset.
@@ -489,6 +491,50 @@ def load_curated(slug):
         return None
     data["slug"] = slug
     return data
+
+
+_dest_cache = {"stamp": None, "groups": None}
+
+
+def destination_groups():
+    """Curated trips grouped by city. Cached until those files change."""
+    stamp = []
+    for slug in curated_slugs():
+        path = curated_path(slug)
+        try:
+            stat = os.stat(path)
+        except OSError:
+            continue
+        stamp.append((slug, stat.st_mtime_ns, stat.st_size))
+    key = (CONTENT_DIR, tuple(stamp))
+    if _dest_cache["stamp"] == key and _dest_cache["groups"] is not None:
+        return _dest_cache["groups"]
+    trips = []
+    for slug in curated_slugs():
+        data = load_curated(slug)
+        if data:
+            trips.append(data)
+    groups = trip_seo.group_destinations(trips)
+    _dest_cache["stamp"] = key
+    _dest_cache["groups"] = groups
+    return groups
+
+
+def _with_slug(assembly, slug):
+    if isinstance(assembly, dict) and assembly.get("slug"):
+        return assembly
+    probe = dict(assembly or {})
+    probe["slug"] = slug or ""
+    return probe
+
+
+def relevant_image(image, assembly, slug=""):
+    if not isinstance(image, dict) or not image.get("src"):
+        return None
+    probe = _with_slug(assembly, slug)
+    if not trip_seo.image_is_relevant(image, probe):
+        return None
+    return image
 
 
 def resolve_page_file(raw):
@@ -1830,12 +1876,24 @@ def _exact_image(image, wiki_title):
 
 
 async def attach_images(assembly, records, slug=""):
-    """Photos of named sights only. No destination-wide hero."""
+    """Photos of named sights only. No destination-wide hero, and no other city's photo."""
     specs = []
     assembly.pop("hero_image", None)
+    probe = _with_slug(assembly, slug)
+
+    def wiki_ok(wiki):
+        if not wiki:
+            return False
+        return trip_seo.image_is_relevant(
+            {"title": wiki, "src": "https://example.invalid/photo.jpg"},
+            probe,
+        )
+
     for index, record in enumerate(records[:8]):
-        wiki = opt_text(record.get("wiki_title"), 120)
-        if wiki and not _exact_image(record.get("image"), wiki):
+        wiki = opt_text(record.get("wiki_title"), 120) if isinstance(record, dict) else ""
+        if wiki and not wiki_ok(wiki):
+            record.pop("image", None)
+        elif wiki and not _exact_image(record.get("image"), wiki):
             specs.append((f"stop:{index}", wiki, wiki))
         elif isinstance(record, dict) and not wiki:
             record.pop("image", None)
@@ -1844,7 +1902,9 @@ async def attach_images(assembly, records, slug=""):
         if not isinstance(day, dict):
             continue
         wiki = opt_text(day.get("wiki_title"), 120)
-        if wiki and not _exact_image(day.get("image"), wiki):
+        if wiki and not wiki_ok(wiki):
+            day.pop("image", None)
+        elif wiki and not _exact_image(day.get("image"), wiki):
             specs.append((f"day:{index}", wiki, wiki))
         elif not wiki:
             day.pop("image", None)
@@ -1853,7 +1913,9 @@ async def attach_images(assembly, records, slug=""):
         if not isinstance(attraction, dict):
             continue
         wiki = opt_text(attraction.get("wiki_title"), 120)
-        if wiki and not _exact_image(attraction.get("image"), wiki):
+        if wiki and not wiki_ok(wiki):
+            attraction.pop("image", None)
+        elif wiki and not _exact_image(attraction.get("image"), wiki):
             specs.append((f"attraction:{index}", wiki, wiki))
         elif not wiki:
             attraction.pop("image", None)
@@ -1864,7 +1926,10 @@ async def attach_images(assembly, records, slug=""):
         found = {}
 
     def take(image, wiki):
-        return _exact_image(image, wiki)
+        image = _exact_image(image, wiki)
+        if image and not relevant_image(image, probe, slug):
+            return None
+        return image
 
     for index, record in enumerate(records[:8]):
         wiki = record.get("wiki_title") if isinstance(record, dict) else ""
@@ -2224,7 +2289,7 @@ def related_to_html(index, slug, location, limit=RELATED_LIMIT, title=""):
     return related_section_html(slug, title, location, limit=limit)
 
 
-def build_json_ld(page_url, title, summary, location, itinerary, faqs, image_url=""):
+def build_json_ld(page_url, title, summary, location, itinerary, faqs, image_url="", slug=""):
     elements = []
     for i, d in enumerate(itinerary or [], start=1):
         if not isinstance(d, dict):
@@ -2250,15 +2315,45 @@ def build_json_ld(page_url, title, summary, location, itinerary, faqs, image_url
     }
     if image_url:
         trip["image"] = image_url
+    token = trip_seo.destination_token(slug, location)
+    profile = trip_seo.city_profile(token) if token else {}
+    city_name = profile.get("display") or ""
+    groups = destination_groups()
+    city_url = ""
+    if token and (groups.get(token) or {}).get("hub"):
+        city_url = f"{BASE_URL}/destinations/{token}"
+    crumbs = [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Destinations", "item": BASE_URL + "/destinations"},
+    ]
+    position = 3
+    if city_name:
+        city_crumb = {"@type": "ListItem", "position": position, "name": city_name}
+        if city_url:
+            city_crumb["item"] = city_url
+        crumbs.append(city_crumb)
+        position += 1
+    crumbs.append({"@type": "ListItem", "position": position, "name": title, "item": page_url})
+    article = {
+        "@type": "Article",
+        "headline": title,
+        "description": summary,
+        "url": page_url,
+        "mainEntityOfPage": page_url,
+        "author": {"@type": "Organization", "name": "TripAssembler", "url": BASE_URL + "/"},
+        "publisher": {
+            "@type": "Organization",
+            "name": "TripAssembler",
+            "url": BASE_URL + "/",
+            "logo": {"@type": "ImageObject", "url": BASE_URL + "/og-share.png"},
+        },
+    }
+    if image_url:
+        article["image"] = image_url
     graph = [
         trip,
-        {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "TripAssembler", "item": BASE_URL + "/"},
-                {"@type": "ListItem", "position": 2, "name": title, "item": page_url},
-            ],
-        },
+        {"@type": "BreadcrumbList", "itemListElement": crumbs},
+        article,
     ]
     if location:
         graph[0]["touristDestination"] = {"@type": "Place", "name": location}
@@ -2300,11 +2395,11 @@ def document_title(heading):
 
 
 def meta_description(summary, max_len=155):
+    """A finished meta description. Never an ellipsis cut off mid-sentence."""
     text = " ".join(str(summary or "").split())
-    if len(text) <= max_len:
+    if trip_seo._valid_meta(text, high=max_len) and len(text) >= 140:
         return text
-    cut = text[: max_len - 1].rsplit(" ", 1)[0]
-    return cut.rstrip(".,;:") + "…"
+    return trip_seo.compose_meta_description({"title": text or "Trip", "summary": text, "location": ""})
 
 
 def render_home(error="", values=None):
@@ -2336,7 +2431,38 @@ def render_home(error="", values=None):
         "%%SCORE_PCT%%": str(strength["score"] * 20),
         "%%STRENGTH_LABEL%%": esc(label),
         "%%STRENGTH_TIP%%": esc(strength["tip"]),
+        "%%JSON_LD%%": home_json_ld(),
     })
+
+
+def home_json_ld():
+    description = (
+        "Tell us your real constraints. We assemble a fresh custom comparison of the best options."
+    )
+    payload = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "name": "TripAssembler",
+                "url": BASE_URL + "/",
+                "description": description,
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": BASE_URL + "/?where={search_term_string}",
+                    "query-input": "required name=search_term_string",
+                },
+            },
+            {
+                "@type": "Organization",
+                "name": "TripAssembler",
+                "url": BASE_URL + "/",
+                "description": "Day-by-day trip plans assembled from your constraints.",
+                "logo": BASE_URL + "/og-share.png",
+            },
+        ],
+    }
+    return json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
 
 
 BRAND_SVG = (
@@ -2496,11 +2622,22 @@ PROGRESS_SCRIPT = """
 """
 
 
+def site_footer_html():
+    return (
+        '<footer>TripAssembler · Custom assemblies for real travel constraints · '
+        '<a href="/destinations">Destinations</a> · '
+        '<a href="/about">About</a> · '
+        '<a href="/privacy">Privacy</a> · '
+        '<a href="/sitemap.xml">Sitemap</a></footer>'
+    )
+
+
 def page_shell(title, body_html, head_extra="", script=""):
     return (
         "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n"
         '<meta charset="UTF-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
+        '<link rel="icon" href="/favicon.ico" type="image/x-icon">\n'
         "<title>" + esc(title) + "</title>\n"
         + CRITICAL_CSS
         + '\n<link rel="stylesheet" href="' + html.escape(STYLES_HREF, quote=True) + '">\n'
@@ -2509,8 +2646,9 @@ def page_shell(title, body_html, head_extra="", script=""):
         + site_header_html()
         + "\n"
         + body_html
-        + '\n<footer>TripAssembler · Custom assemblies for real travel constraints · '
-        + '<a href="/sitemap.xml">Sitemap</a></footer>\n'
+        + "\n"
+        + site_footer_html()
+        + "\n"
         + (script or "")
         + "\n</body>\n</html>"
     )
@@ -2605,6 +2743,7 @@ PAGE_TEMPLATE = """
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
 <title>{title_tag}</title>
 <meta name="description" content="{meta_desc}">
 <link rel="canonical" href="{page_url}">
@@ -2626,12 +2765,13 @@ PAGE_TEMPLATE = """
 <body>
 {header}
 <div class="container">
+  {crumbs_html}
   {hero_html}
   {icon_html}
   <h1 class="trip-title">{title}</h1>
   <p style="color:var(--muted); margin-top:0;"><strong>Location:</strong> {location}</p>
   <div class="card">
-    <h3 style="margin-top:0;">Key constraints</h3>
+    <h2 style="margin-top:0;">Key constraints</h2>
     <p>{constraints}</p>
     <p>{summary}</p>
     {facts_html}
@@ -2661,6 +2801,7 @@ PAGE_TEMPLATE = """
     <p>{budget_notes}</p>
   </div>
   {faqs_html}
+  {more_city_html}
   {related_html}
   <div class="actions">
     <button type="button" onclick="window.print()">Print / Save PDF</button>
@@ -2670,36 +2811,55 @@ PAGE_TEMPLATE = """
     <a class='btn' href='/' style='width:auto;'>Assemble another trip</a>
   </div>
 </div>
-<footer>TripAssembler · Custom assemblies for real travel constraints · <a href="/sitemap.xml">Sitemap</a></footer>
+{footer}
 <!-- ta-enhanced v3 -->
 </body>
 </html>
 """
 
 
+def hosted_og_url(slug):
+    """A self-hosted share image for this trip, when one was saved under static/photos."""
+    if not _SLUG_RE.fullmatch(slug or ""):
+        return ""
+    directory = os.path.join(STATIC_DIR, "photos")
+    path = os.path.join(directory, slug + ".jpg")
+    if os.path.isfile(path) and _inside(path, directory):
+        return f"{BASE_URL}/photos/{slug}.jpg"
+    return ""
+
+
 def content_image_url(assembly, records):
-    """A photo of a named sight or the hotel's own preview. Never a city hero."""
+    """A photo of a named sight on this page. Wrong-place images are skipped."""
     candidates = []
-    for item in assembly.get("attractions") or []:
+    card = assembly.get("card_image") if isinstance(assembly, dict) else None
+    if isinstance(card, dict):
+        candidates.append(card)
+    for item in (assembly or {}).get("attractions") or []:
         if isinstance(item, dict):
             candidates.append(item.get("image"))
     for record in records or []:
         if isinstance(record, dict):
             candidates.append(record.get("image"))
-    for day in assembly.get("itinerary") or []:
+    for day in (assembly or {}).get("itinerary") or []:
         if isinstance(day, dict):
             candidates.append(day.get("image"))
-    for hotel in assembly.get("hotels") or []:
+    for hotel in (assembly or {}).get("hotels") or []:
         if isinstance(hotel, dict):
             candidates.append(hotel.get("image"))
             if hotel.get("image_url"):
-                candidates.append({"src": hotel.get("image_url")})
+                candidates.append({"src": hotel.get("image_url"), "title": hotel.get("name") or ""})
     for image in candidates:
         if not isinstance(image, dict):
             continue
         src = str(image.get("src") or "")
-        if src.startswith("https://"):
-            return src
+        if not (src.startswith("https://") or src.startswith("/")):
+            continue
+        if not trip_seo.image_is_relevant(image, assembly or {}):
+            continue
+        if src.startswith("https://") and not is_real_photo(src, image.get("title") or ""):
+            continue
+        return src
     return ""
 
 
@@ -2796,6 +2956,39 @@ async def attach_hotel_images(hotels, timeout=6.0):
         log.info("hotel image lookup failed", exc_info=True)
 
 
+def breadcrumb_parts(slug, title, location):
+    token = trip_seo.destination_token(slug, location)
+    profile = trip_seo.city_profile(token) if token else {}
+    city = profile.get("display") or ""
+    groups = destination_groups()
+    hub = bool(token and (groups.get(token) or {}).get("hub"))
+    city_href = f"/destinations/{token}" if hub else "/destinations"
+    return token, city, city_href, hub
+
+
+def breadcrumb_nav(slug, title, location):
+    _token, city, city_href, _hub = breadcrumb_parts(slug, title, location)
+    bits = [
+        '<a href="/">Home</a>',
+        '<a href="/destinations">Destinations</a>',
+    ]
+    if city:
+        bits.append(f'<a href="{html.escape(city_href, quote=True)}">{esc(city)}</a>')
+    bits.append(f'<span aria-current="page">{esc(title)}</span>')
+    sep = ' <span aria-hidden="true">/</span> '
+    return '<nav class="crumbs" aria-label="Breadcrumb">' + sep.join(bits) + "</nav>"
+
+
+def more_city_html(slug, location):
+    _token, city, city_href, hub = breadcrumb_parts(slug, title="", location=location)
+    if not hub or not city:
+        return ""
+    return (
+        f'<p class="more-city"><a href="{html.escape(city_href, quote=True)}">'
+        f"More {esc(city)} trips</a></p>"
+    )
+
+
 def build_trip_html(assembly, records, slug):
     """The shared trip page. Generated trips and curated legacy trips both use it."""
     title = str(assembly.get("title") or "").strip() or "Your trip assembly"
@@ -2816,11 +3009,13 @@ def build_trip_html(assembly, records, slug):
     summary = assembly.get("summary", "")
     if not isinstance(summary, str):
         summary = str(summary or "")
-    desc = meta_description(summary)
-    image_url = content_image_url(assembly, records)
+    desc = trip_seo.trip_meta_description(assembly)
+    image_url = hosted_og_url(slug) or content_image_url(_with_slug(assembly, slug), records)
     json_ld = build_json_ld(
-        page_url, title, summary, location, itinerary, faqs, image_url=image_url
+        page_url, title, desc, location, itinerary, faqs, image_url=image_url, slug=slug
     )
+    crumbs_html = breadcrumb_nav(slug, title, location)
+    more_city = more_city_html(slug, location)
     if image_url:
         escaped = safe_url(image_url)
         social_extra = (
@@ -2861,8 +3056,11 @@ def build_trip_html(assembly, records, slug):
         tips_html=tips_to_html(assembly.get("tips")),
         budget_notes=esc(assembly.get("budget_notes", "")),
         faqs_html=faqs_html,
+        more_city_html=more_city,
         related_html=related_html,
+        crumbs_html=crumbs_html,
         header=site_header_html(),
+        footer=site_footer_html(),
     )
 
 
@@ -3060,7 +3258,11 @@ def desired_path(path):
         cleaned = "/sitemap.xml"
     elif folded == "/robots":
         cleaned = "/robots.txt"
-    elif folded in {"/pages", "/page", "/trip", "/trips"}:
+    elif folded in {"/blog", "/blog.html"}:
+        cleaned = "/destinations"
+    elif folded == "/pages":
+        cleaned = "/destinations"
+    elif folded in {"/page", "/trip", "/trips"}:
         cleaned = "/"
     else:
         for prefix in _PAGE_PREFIXES:
@@ -3104,7 +3306,8 @@ def render_not_found():
     grid = f'<div class="examples">{"".join(links)}</div>' if links else ""
     body = (
         '<div class="container"><div class="hero"><h1 class="trip-title">That page is not here</h1>'
-        "<p>The link does not match a trip we publish. These are current ones.</p></div>"
+        "<p>The link does not match a trip we publish. Browse destinations, or open one of these current trips.</p></div>"
+        + '<p class="cta"><a href="/destinations">All destinations</a> · <a href="/about">About</a></p>'
         + grid
         + '<p class="cta"><a class="btn" href="/">Assemble a trip</a></p></div>'
     )
@@ -3254,6 +3457,299 @@ async def job_status(job_id: str):
     )
 
 
+def _share_head(title, description, url, image_path="/og-share.png"):
+    image = BASE_URL + image_path
+    return (
+        f'<meta name="description" content="{esc(description)}">\n'
+        f'<link rel="canonical" href="{esc(url)}">\n'
+        f'<meta property="og:title" content="{esc(title)}">\n'
+        f'<meta property="og:description" content="{esc(description)}">\n'
+        f'<meta property="og:type" content="website">\n'
+        f'<meta property="og:url" content="{esc(url)}">\n'
+        f'<meta property="og:site_name" content="TripAssembler">\n'
+        f'<meta property="og:image" content="{esc(image)}">\n'
+        f'<meta property="og:image:width" content="1200">\n'
+        f'<meta property="og:image:height" content="630">\n'
+        f'<meta property="og:image:alt" content="TripAssembler">\n'
+        f'<meta name="twitter:card" content="summary_large_image">\n'
+        f'<meta name="twitter:title" content="{esc(title)}">\n'
+        f'<meta name="twitter:description" content="{esc(description)}">\n'
+        f'<meta name="twitter:image" content="{esc(image)}">\n'
+    )
+
+
+def _paragraphs(text):
+    parts = []
+    for block in str(text or "").split("\n\n"):
+        block = " ".join(block.split())
+        if block:
+            parts.append(f"<p>{esc(block)}</p>")
+    return "".join(parts)
+
+
+def _trip_cards(trips):
+    cards = []
+    for trip in trips:
+        slug = trip.get("slug") or ""
+        if not slug:
+            continue
+        title = trip.get("title") or slug.replace("-", " ")
+        hook = str(trip.get("hook") or trip.get("length_label") or "").strip()
+        small = f"<small>{esc(hook)}</small>" if hook else ""
+        cards.append(
+            f'<a class="example" href="/pages/{esc(slug)}.html"><strong>{esc(title)}</strong>{small}</a>'
+        )
+    return '<div class="examples">' + "".join(cards) + "</div>"
+
+
+def render_destinations_index():
+    groups = destination_groups()
+    ordered = sorted(groups.values(), key=lambda item: item.get("display") or "")
+    blocks = []
+    for bucket in ordered:
+        display = bucket.get("display") or "Destination"
+        trips = bucket.get("trips") or []
+        if bucket.get("hub"):
+            heading = f'<h2><a href="/destinations/{esc(bucket["token"])}">{esc(display)}</a></h2>'
+        else:
+            heading = f"<h2>{esc(display)}</h2>"
+        count = f'<p class="hint">{len(trips)} itinerar{"y" if len(trips) == 1 else "ies"}</p>'
+        blocks.append(heading + count + _trip_cards(trips))
+    description = trip_seo.destinations_meta(
+        sum(len(bucket.get("trips") or []) for bucket in ordered),
+        sum(1 for bucket in ordered if bucket.get("hub")),
+    )
+    title = "Destinations | TripAssembler"
+    url = BASE_URL + "/destinations"
+    payload = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "name": "Destinations",
+                "url": url,
+                "description": description,
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL + "/"},
+                    {"@type": "ListItem", "position": 2, "name": "Destinations", "item": url},
+                ],
+            },
+        ],
+    }
+    ld = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
+    body = (
+        '<div class="container">'
+        '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>'
+        ' <span aria-hidden="true">/</span> <span aria-current="page">Destinations</span></nav>'
+        '<h1 class="trip-title">Destinations</h1>'
+        '<p class="lede">Every published itinerary, grouped by city. '
+        'A city with more than one trip has its own guide.</p>'
+        + "".join(blocks)
+        + "</div>"
+    )
+    head = _share_head(title, description, url) + f'<script type="application/ld+json">{ld}</script>\n'
+    return page_shell(title, body, head)
+
+
+def render_destination_hub(token):
+    groups = destination_groups()
+    bucket = groups.get(token or "")
+    if not bucket or not bucket.get("hub"):
+        return None
+    display = bucket["display"]
+    country = bucket.get("country") or ""
+    trips = bucket.get("trips") or []
+    heading = f"{display} Itineraries & Where to Stay"
+    title = trip_seo.hub_page_title(display)
+    description = trip_seo.hub_meta_description(display, country, trips)
+    intro = trip_seo.hub_intro(display, country, trips)
+    url = f"{BASE_URL}/destinations/{token}"
+    nearby = []
+    for other in trip_seo.nearby_tokens(token, groups):
+        other_bucket = groups.get(other) or {}
+        nearby.append(
+            f'<a class="example" href="/destinations/{esc(other)}">'
+            f'<strong>{esc(other_bucket.get("display") or other)}</strong>'
+            f'<small>{len(other_bucket.get("trips") or [])} itineraries</small></a>'
+        )
+    nearby_html = ""
+    if nearby:
+        nearby_html = '<h2>Nearby</h2><div class="examples">' + "".join(nearby) + "</div>"
+    else:
+        nearby_html = '<h2>Nearby</h2><p><a href="/destinations">All destinations</a></p>'
+    items = []
+    for index, trip in enumerate(trips, start=1):
+        items.append({
+            "@type": "ListItem",
+            "position": index,
+            "name": trip.get("title") or trip.get("slug"),
+            "url": f"{BASE_URL}/pages/{trip.get('slug')}.html",
+        })
+    payload = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL + "/"},
+                    {"@type": "ListItem", "position": 2, "name": "Destinations", "item": BASE_URL + "/destinations"},
+                    {"@type": "ListItem", "position": 3, "name": display, "item": url},
+                ],
+            },
+            {
+                "@type": "ItemList",
+                "name": f"{display} itineraries",
+                "itemListElement": items,
+            },
+        ],
+    }
+    ld = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
+    crumbs = (
+        '<nav class="crumbs" aria-label="Breadcrumb">'
+        '<a href="/">Home</a> <span aria-hidden="true">/</span> '
+        '<a href="/destinations">Destinations</a> <span aria-hidden="true">/</span> '
+        f'<span aria-current="page">{esc(display)}</span></nav>'
+    )
+    body = (
+        '<div class="container">'
+        + crumbs
+        + f'<h1 class="trip-title">{esc(heading)}</h1>'
+        + '<div class="card prose">' + _paragraphs(intro) + "</div>"
+        + "<h2>Itineraries</h2>"
+        + _trip_cards(trips)
+        + nearby_html
+        + "</div>"
+    )
+    head = _share_head(title, description, url) + f'<script type="application/ld+json">{ld}</script>\n'
+    return page_shell(title, body, head)
+
+
+def render_about():
+    title = "About TripAssembler"
+    description = trip_seo.about_meta()
+    url = BASE_URL + "/about"
+    body = (
+        '<div class="container">'
+        '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>'
+        ' <span aria-hidden="true">/</span> <span aria-current="page">About</span></nav>'
+        '<h1 class="trip-title">About TripAssembler</h1>'
+        '<div class="card prose">'
+        "<h2>What this site does</h2>"
+        "<p>TripAssembler turns a few real constraints into a day-by-day trip. "
+        "You say where you want to go, how many nights, who is coming, what you want to spend, "
+        "and one must-have. The result is neighborhoods, a few places to stay, and a plan for the days.</p>"
+        "<h2>How curated trips are made</h2>"
+        "<p>The published trip pages are written one at a time from those same constraints. "
+        "A page names the neighborhoods that fit, hotels that are real and still operating, and what to do each day. "
+        "If the request does not fit the place — an ocean view in an inland city, a private pool in a canal house — "
+        "the page says so and describes the trip that actually exists. Pages are updated when the premise was wrong, "
+        "and the old URL redirects to the corrected one.</p>"
+        "<h2>How to build your own</h2>"
+        "<p>Use the form on the home page. Your answers are sent as a trip request and come back as a new page "
+        "with stays, a route, and a day-by-day plan. Treat it as a starting point and check current prices before you book. "
+        "There is no account to create.</p>"
+        '<p><a class="btn" href="/#plan">Assemble a trip</a></p>'
+        "</div></div>"
+    )
+    return page_shell(title + " | TripAssembler", body, _share_head(title + " | TripAssembler", description, url))
+
+
+def render_privacy():
+    title = "Privacy"
+    description = trip_seo.privacy_meta()
+    url = BASE_URL + "/privacy"
+    body = (
+        '<div class="container">'
+        '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>'
+        ' <span aria-hidden="true">/</span> <span aria-current="page">Privacy</span></nav>'
+        '<h1 class="trip-title">Privacy</h1>'
+        '<div class="card prose">'
+        "<h2>No accounts</h2>"
+        "<p>TripAssembler does not have accounts and does not ask you to sign in. "
+        "There is no profile, no saved traveler, and no password.</p>"
+        "<h2>What the form is used for</h2>"
+        "<p>The home form collects the destination, budget, who is traveling, must-haves, timing, "
+        "optional interests, and the answer to a short spam check. That text is used only to assemble the trip. "
+        "It is sent to OpenAI (the gpt-4o-mini model) so the plan can be written. "
+        "Do not put passwords, payment card numbers, or other secrets in the form. We do not ask for them.</p>"
+        "<p>A finished trip page is stored so the link keeps working. We do not sell the form text.</p>"
+        "<h2>Analytics</h2>"
+        "<p>If the site is configured with a GA4 measurement ID, pages load Google's gtag.js and send page views. "
+        "Two events are recorded when that tag is present: generate_trip when the form is submitted, "
+        "and trip_ready when a finished trip page loads. If the ID is not set, those scripts are not added.</p>"
+        "<h2>Links that leave this site</h2>"
+        "<p>Hotel and map links go to Google Maps, a hotel's own site, or another booking page. "
+        "Those sites have their own policies. Some trip photos are loaded from Wikimedia. "
+        "Share images we keep on this site are credited, with the source page, at "
+        '<a href="/photo-credits.txt">photo-credits.txt</a>.</p>'
+        "</div></div>"
+    )
+    return page_shell(title + " | TripAssembler", body, _share_head(title + " | TripAssembler", description, url))
+
+
+@app.get("/destinations")
+async def destinations_index():
+    return HTMLResponse(render_destinations_index())
+
+
+@app.get("/destinations/{token}")
+async def destination_hub(token: str):
+    if not re.fullmatch(r"[a-z0-9-]{2,40}", token or ""):
+        return HTMLResponse(render_not_found(), status_code=404)
+    page = render_destination_hub(token)
+    if page is None:
+        return HTMLResponse(render_not_found(), status_code=404)
+    return HTMLResponse(page)
+
+
+@app.get("/about")
+async def about_page():
+    return HTMLResponse(render_about())
+
+
+@app.get("/privacy")
+async def privacy_page():
+    return HTMLResponse(render_privacy())
+
+
+@app.get("/photo-credits.txt")
+async def photo_credits():
+    path = os.path.join(STATIC_DIR, "photo-credits.txt")
+    if not os.path.isfile(path):
+        return HTMLResponse(render_not_found(), status_code=404)
+    return FileResponse(path, media_type="text/plain; charset=utf-8", headers={"Cache-Control": "public, max-age=86400"})
+
+
+@app.get("/favicon.ico")
+async def favicon():
+    path = os.path.join(STATIC_DIR, "favicon.ico")
+    if not os.path.isfile(path):
+        return HTMLResponse(render_not_found(), status_code=404)
+    return FileResponse(path, media_type="image/x-icon", headers={"Cache-Control": "public, max-age=86400"})
+
+
+@app.get("/og-share.png")
+async def og_share_png():
+    path = os.path.join(STATIC_DIR, "og-share.png")
+    if not os.path.isfile(path):
+        return HTMLResponse(render_not_found(), status_code=404)
+    return FileResponse(path, media_type="image/png", headers={"Cache-Control": "public, max-age=86400"})
+
+
+@app.get("/photos/{name}")
+async def hosted_photo(name: str):
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,180}\.jpg", name or ""):
+        return HTMLResponse(render_not_found(), status_code=404)
+    directory = os.path.join(STATIC_DIR, "photos")
+    path = os.path.join(directory, name)
+    if not os.path.isfile(path) or not _inside(path, directory):
+        return HTMLResponse(render_not_found(), status_code=404)
+    return FileResponse(path, media_type="image/jpeg", headers={"Cache-Control": "public, max-age=86400"})
+
+
 @app.get("/sitemap.xml")
 async def sitemap():
     index = load_index()
@@ -3267,6 +3763,11 @@ async def sitemap():
         generated_order.append(slug)
 
     urls = [{"loc": f"{BASE_URL}/", "lastmod": None}]
+    urls.append({"loc": f"{BASE_URL}/destinations", "lastmod": CONTENT_LASTMOD})
+    urls.append({"loc": f"{BASE_URL}/about", "lastmod": CONTENT_LASTMOD})
+    urls.append({"loc": f"{BASE_URL}/privacy", "lastmod": CONTENT_LASTMOD})
+    for token in trip_seo.hub_tokens(destination_groups()):
+        urls.append({"loc": f"{BASE_URL}/destinations/{token}", "lastmod": CONTENT_LASTMOD})
     seen = set()
     # Curated pages, then legacy HTML that is still the page (not a redirect source).
     for slug in list(curated_slugs()) + list(legacy_slugs()):
@@ -3426,13 +3927,92 @@ def apply_tagline(document):
 
 
 def page_title_from_html(document):
-    match = re.search(r"<h2\b[^>]*>(.*?)</h2>", document or "", re.S | re.I)
+    patterns = (
+        r'<h1\b[^>]*class="[^"]*trip-title[^"]*"[^>]*>(.*?)</h1>',
+        r"<h2\b[^>]*>(.*?)</h2>",
+        r"<title>(.*?)</title>",
+    )
+    skip = {"tripassembler", "key constraints", "recommended options", "related trips", "route map"}
+    for pattern in patterns:
+        match = re.search(pattern, document or "", re.S | re.I)
+        if not match:
+            continue
+        text = plain_text(match.group(1))
+        text = re.sub(r"\s*\|\s*TripAssembler\s*$", "", text).strip()
+        if text and text.casefold() not in skip:
+            return text
+    return ""
+
+
+def normalize_trip_headings(document):
+    """H1, then H2, then H3. Promote a lone title and a section that skipped H2."""
+    if not document:
+        return document
+    header_end = 0
+    match = re.search(r"</header>", document, re.I)
+    if match:
+        header_end = match.end()
+    head, rest = document[:header_end], document[header_end:]
+    if not re.search(r"<h1\b", rest, re.I):
+        updated, count = re.subn(
+            r"<h2\b([^>]*)>",
+            r'<h1 class="trip-title"\1>',
+            rest,
+            count=1,
+            flags=re.I,
+        )
+        if count:
+            rest = re.sub(r"</h2>", "</h1>", updated, count=1, flags=re.I)
+    headings = list(re.finditer(r"<h([1-3])\b", rest, re.I))
+    if len(headings) >= 2 and headings[0].group(1) == "1" and headings[1].group(1) == "3":
+        start = headings[1].start()
+        rest = rest[:start] + re.sub(r"<h3\b", "<h2", rest[start:], count=1, flags=re.I)
+        close = rest.lower().find("</h3>", start)
+        if close != -1:
+            rest = rest[:close] + "</h2>" + rest[close + 5:]
+    return head + rest
+
+
+_FOOTER_RE = re.compile(r"<footer\b[^>]*>.*?</footer>", re.I | re.S)
+
+
+def ensure_footer(document):
+    footer = site_footer_html()
+    match = _FOOTER_RE.search(document or "")
     if not match:
-        match = re.search(r"<title>(.*?)</title>", document or "", re.S | re.I)
-    if not match:
-        return ""
-    text = plain_text(match.group(1))
-    return re.sub(r"\s*\|\s*TripAssembler\s*$", "", text).strip()
+        if "</body>" in (document or ""):
+            return document.replace("</body>", footer + "\n</body>", 1)
+        return (document or "") + footer
+    current = match.group(0)
+    if 'href="/about"' in current and 'href="/privacy"' in current and 'href="/destinations"' in current:
+        return document
+    return document[:match.start()] + footer + document[match.end():]
+
+
+def ensure_breadcrumb(document, slug):
+    if 'class="crumbs"' in (document or ""):
+        return document
+    title = page_title_from_html(document) or str(slug or "").replace("-", " ")
+    location = location_from_html(document)
+    nav = breadcrumb_nav(slug, title, location)
+    more = more_city_html(slug, location)
+    if more and 'class="more-city"' not in document and 'id="related-trips"' in document:
+        document = document.replace(
+            '<section class="related-trips"',
+            more + '\n<section class="related-trips"',
+            1,
+        )
+    needle = '<div class="container">'
+    if needle in document:
+        return document.replace(needle, needle + "\n  " + nav, 1)
+    return document
+
+
+def finish_served_page(slug, document):
+    document = apply_tagline(document)
+    document = ensure_breadcrumb(document, slug)
+    document = normalize_trip_headings(document)
+    return ensure_footer(document)
 
 
 def location_from_html(document):
@@ -3572,6 +4152,12 @@ def trip_catalog():
         return _catalog["items"]
     items = {}
     for slug in legacy_slugs():
+        # Old URLs that 301 to a page we still publish should not be linked.
+        # A same-named file in a test directory, with no target on disk, stays.
+        if slug in redirects():
+            target = follow_redirect(slug)
+            if target != slug and (curated_or_disk(target) or legacy_page(target)):
+                continue
         path = os.path.join(LEGACY_DIR, slug + ".html")
         try:
             title = page_title_from_html(read_text(path))
@@ -3693,7 +4279,7 @@ def content_thumb(item):
     return image
 
 
-def related_card_html(item, avoid_files=None):
+def related_card_html(item, avoid_files=None, page_city=""):
     href = html.escape(f"/pages/{item['slug']}.html", quote=True)
     title = esc(item.get("title") or "Trip")
     meta = item.get("city") or item.get("location") or ""
@@ -3703,11 +4289,20 @@ def related_card_html(item, avoid_files=None):
     media = ""
     attr = ""
     image = content_thumb(item)
+    item_city = str(item.get("city") or "")
+    # A thumbnail has to belong to this card's city and to the page it is shown on.
+    if image and page_city and item_city and item_city.casefold() != page_city.casefold():
+        image = None
     if image:
         src = safe_url(image.get("src"))
         alt = esc(image.get("title") or item.get("title") or "Trip photo")
+        try:
+            width = int(image.get("width") or 640)
+            height = int(image.get("height") or 480)
+        except (TypeError, ValueError):
+            width, height = 640, 480
         media = (
-            f'<img class="related-thumb" src="{src}" alt="{alt}" '
+            f'<img class="related-thumb" src="{src}" width="{width}" height="{height}" alt="{alt}" '
             f'loading="lazy" decoding="async">'
         )
         page = safe_url(image.get("page"))
@@ -3740,7 +4335,8 @@ def related_section_html(slug, title, location, limit=RELATED_LIMIT):
     picks = rank_related(described, pool, limit=limit)
     if not picks:
         return ""
-    cards = "".join(related_card_html(item) for item in picks)
+    page_city = described.get("city") or ""
+    cards = "".join(related_card_html(item, page_city=page_city) for item in picks)
     section = (
         '<section class="related-trips" id="related-trips">'
         "<h2>Related trips</h2>"
@@ -4027,7 +4623,7 @@ def _enhancement_done(document):
 async def enhance_document(slug, document):
     """Strip generic city heroes and refresh related trips. Leave the written plan alone."""
     if _enhancement_done(document):
-        return apply_tagline(document)
+        return finish_served_page(slug, document)
     document = strip_enhanced_media(document)
     document = apply_tagline(document)
     info = context_for(slug, document)
@@ -4043,7 +4639,7 @@ async def enhance_document(slug, document):
             document = document.replace("</body>", ENHANCED_MARKER + "\n</body>", 1)
         else:
             document += "\n" + ENHANCED_MARKER + "\n"
-    return document
+    return finish_served_page(slug, document)
 
 
 async def prepare_served_page(slug, path):
@@ -4059,7 +4655,7 @@ async def prepare_served_page(slug, path):
             return cached["html"]
         document = read_text(path)
         if _enhancement_done(document):
-            document = apply_tagline(document)
+            document = finish_served_page(slug, document)
             _page_mem[slug] = {"stamp": stamp, "html": document}
             return document
         side = sidecar_path(slug)
@@ -4071,7 +4667,7 @@ async def prepare_served_page(slug, path):
         ):
             side_html = read_text(side)
             if _enhancement_done(side_html):
-                side_html = apply_tagline(side_html)
+                side_html = finish_served_page(slug, side_html)
                 _page_mem[slug] = {"stamp": stamp, "html": side_html}
                 return side_html
         try:

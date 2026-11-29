@@ -1,4 +1,5 @@
 """Smoke tests with OpenAI and Wikipedia mocked. No network."""
+import html
 import json
 import os
 import re
@@ -1095,6 +1096,10 @@ class SmokeTests(unittest.TestCase):
                 "/pages/amsterdam-city-center-walkable.html": self.client.get(
                     "/pages/amsterdam-city-center-walkable.html"
                 ),
+                "/destinations": self.client.get("/destinations"),
+                "/destinations/paris": self.client.get("/destinations/paris"),
+                "/about": self.client.get("/about"),
+                "/privacy": self.client.get("/privacy"),
                 "/this-page-does-not-exist": self.client.get("/this-page-does-not-exist"),
                 f"/assembling/{job_id}": self.client.get(f"/assembling/{job_id}"),
             }
@@ -1120,6 +1125,230 @@ class SmokeTests(unittest.TestCase):
             self.assertNotIn("trip_ready", pages[f"/assembling/{job_id}"].text)
         finally:
             os.environ.pop("GA_MEASUREMENT_ID", None)
+
+
+    def _heading_levels(self, html_text):
+        # The home page's h1 is the site name in the header. Other pages put the h1 in the body.
+        header, _, rest = html_text.partition("</header>")
+        scope = html_text if re.search(r"<h1\b", header or "", flags=re.I) else rest
+        scope = scope.split("<footer", 1)[0]
+        return [int(level) for level in re.findall(r"<h([1-3])\b", scope, flags=re.I)]
+
+    def assert_heading_order(self, html_text, path=""):
+        levels = self._heading_levels(html_text)
+        self.assertTrue(levels, path)
+        self.assertEqual(levels[0], 1, path)
+        previous = levels[0]
+        for level in levels[1:]:
+            self.assertLessEqual(level, previous + 1, f"{path} headings {levels}")
+            previous = level
+
+    def _meta_content(self, html_text, name):
+        match = re.search(
+            rf'<meta[^>]+name="{name}"[^>]+content="([^"]*)"',
+            html_text,
+            flags=re.I,
+        )
+        if not match:
+            match = re.search(
+                rf'<meta[^>]+content="([^"]*)"[^>]+name="{name}"',
+                html_text,
+                flags=re.I,
+            )
+        self.assertIsNotNone(match, name)
+        return html.unescape(match.group(1))
+
+    def test_meta_descriptions_are_unique_and_complete(self):
+        import trip_seo
+        descriptions = []
+        slugs = app.curated_slugs()
+        self.assertGreaterEqual(len(slugs), 100)
+        for slug in slugs:
+            page = self.client.get(f"/pages/{slug}.html")
+            self.assertEqual(page.status_code, 200, slug)
+            description = self._meta_content(page.text, "description")
+            og = re.search(r'property="og:description" content="([^"]*)"', page.text)
+            self.assertIsNotNone(og, slug)
+            self.assertEqual(html.unescape(og.group(1)), description, slug)
+            self.assertGreaterEqual(len(description), 140, description)
+            self.assertLessEqual(len(description), 160, description)
+            self.assertLessEqual(len(description), 155, description)
+            self.assertIn(description[-1], ".!?")
+            self.assertNotIn("…", description)
+            self.assertNotIn("...", description)
+            descriptions.append(description)
+        self.assertEqual(len(descriptions), len(set(descriptions)))
+        fresh = trip_seo.compose_meta_description({
+            "title": "Walkable Hotels in Lisbon",
+            "location": "Lisbon, Portugal",
+            "nights": 4,
+            "neighborhoods": [{"name": "Baixa"}, {"name": "Chiado"}],
+            "best_time": "April to June, and September.",
+            "summary": "Four nights on foot in the center.",
+        })
+        self.assertTrue(trip_seo._valid_meta(fresh))
+        self.assertNotIn("…", fresh)
+
+    def test_home_share_tags_and_json_ld(self):
+        home = self.client.get("/")
+        self.assertEqual(home.status_code, 200)
+        self.assertIn('property="og:image"', home.text)
+        self.assertIn("/og-share.png", home.text)
+        self.assertIn('name="twitter:card" content="summary_large_image"', home.text)
+        self.assertIn('name="twitter:image"', home.text)
+        self.assertIn('property="og:title"', home.text)
+        self.assertIn('property="og:description"', home.text)
+        self.assertIn('"@type": "WebSite"', home.text)
+        self.assertIn("SearchAction", home.text)
+        self.assertIn('"@type": "Organization"', home.text)
+        self.assert_heading_order(home.text, "/")
+        image = self.client.get("/og-share.png")
+        self.assertEqual(image.status_code, 200)
+        self.assertEqual(image.headers["content-type"], "image/png")
+        self.assertTrue(image.content.startswith(b"\x89PNG"))
+        # 1200x630 PNG: IHDR width and height are the first two big-endian ints after the header.
+        self.assertGreater(len(image.content), 24)
+        width = int.from_bytes(image.content[16:20], "big")
+        height = int.from_bytes(image.content[20:24], "big")
+        self.assertEqual((width, height), (1200, 630))
+
+    def test_destination_hubs_about_privacy_and_redirects(self):
+        index = self.client.get("/destinations")
+        self.assertEqual(index.status_code, 200)
+        self.assertIn("<h1", index.text)
+        self.assertIn("Paris", index.text)
+        self.assertIn('href="/destinations/paris"', index.text)
+        self.assert_new_trip_header(index.text)
+        self.assert_heading_order(index.text, "/destinations")
+        groups = app.destination_groups()
+        hubs = [token for token, bucket in groups.items() if bucket.get("hub")]
+        self.assertGreaterEqual(len(hubs), 20)
+        for token in hubs:
+            page = self.client.get(f"/destinations/{token}")
+            self.assertEqual(page.status_code, 200, token)
+            display = groups[token]["display"]
+            self.assertIn(f"{display} Itineraries &amp; Where to Stay", page.text)
+            self.assertIn("BreadcrumbList", page.text)
+            self.assertIn("ItemList", page.text)
+            self.assertIn('href="/destinations"', page.text)
+            self.assert_new_trip_header(page.text)
+            self.assert_heading_order(page.text, token)
+            intro = re.search(r'<div class="card prose">(.*?)</div>', page.text, re.S)
+            self.assertIsNotNone(intro, token)
+            words = re.sub(r"<[^>]+>", " ", intro.group(1)).split()
+            self.assertGreaterEqual(len(words), 150, token)
+            self.assertLessEqual(len(words), 300, token)
+            description = self._meta_content(page.text, "description")
+            self.assertLessEqual(len(description), 160, description)
+            self.assertGreaterEqual(len(description), 140, description)
+        sitemap = self.client.get("/sitemap.xml")
+        for token in hubs:
+            self.assertIn(f"/destinations/{token}", sitemap.text)
+        self.assertIn("https://www.tripassembler.com/destinations<", sitemap.text)
+        self.assertIn("/about", sitemap.text)
+        self.assertIn("/privacy", sitemap.text)
+        self.assertNotIn("/blog", sitemap.text)
+
+        about = self.client.get("/about")
+        self.assertEqual(about.status_code, 200)
+        self.assertIn("How curated trips are made", about.text)
+        self.assertIn('href="/#plan"', about.text)
+        self.assert_new_trip_header(about.text)
+        self.assertIn('href="/privacy"', about.text)
+        privacy = self.client.get("/privacy")
+        self.assertEqual(privacy.status_code, 200)
+        self.assertIn("OpenAI", privacy.text)
+        self.assertIn("GA4", privacy.text)
+        self.assertIn("No accounts", privacy.text)
+        self.assert_new_trip_header(privacy.text)
+        credits = self.client.get("/photo-credits.txt")
+        self.assertEqual(credits.status_code, 200)
+        self.assertIn("og-share.png", credits.text)
+
+        blog = self.client.get("/blog", follow_redirects=False)
+        self.assertEqual(blog.status_code, 301)
+        self.assertEqual(blog.headers["location"], "/destinations")
+        blog_slash = self.client.get("/blog/", follow_redirects=False)
+        self.assertEqual(blog_slash.status_code, 301)
+        self.assertEqual(blog_slash.headers["location"], "/destinations")
+        pages = self.client.get("/pages", follow_redirects=False)
+        self.assertEqual(pages.status_code, 301)
+        self.assertEqual(pages.headers["location"], "/destinations")
+        pages_slash = self.client.get("/pages/", follow_redirects=False)
+        self.assertEqual(pages_slash.status_code, 301)
+        self.assertEqual(pages_slash.headers["location"], "/destinations")
+
+        missing = self.client.get("/this-page-does-not-exist")
+        self.assertEqual(missing.status_code, 404)
+        self.assertIn('href="/destinations"', missing.text)
+        self.assertIn('href="/about"', missing.text)
+        self.assert_heading_order(missing.text, "404")
+
+    def test_trip_structured_data_images_and_canonical_links(self):
+        paris = self.client.get("/pages/paris-city-center-walkable.html")
+        self.assertEqual(paris.status_code, 200)
+        self.assertIn('"@type": "Article"', paris.text)
+        self.assertIn("BreadcrumbList", paris.text)
+        self.assertIn(">Home<", paris.text)
+        self.assertIn('href="/destinations"', paris.text)
+        self.assertIn('href="/destinations/paris"', paris.text)
+        self.assertIn("More Paris trips", paris.text)
+        self.assertIn("<h2", paris.text)
+        self.assertIn("Key constraints", paris.text)
+        self.assertNotIn("<h3 style=\"margin-top:0;\">Key constraints</h3>", paris.text)
+        self.assert_heading_order(paris.text, "paris")
+        self.assert_new_trip_header(paris.text)
+        if 'property="og:image"' in paris.text:
+            match = re.search(r'property="og:image" content="([^"]+)"', paris.text)
+            self.assertIsNotNone(match)
+            image_url = html.unescape(match.group(1))
+            self.assertTrue(image_url.startswith("https://www.tripassembler.com/photos/"))
+            photo = self.client.get("/photos/paris-city-center-walkable.jpg")
+            self.assertEqual(photo.status_code, 200)
+            self.assertTrue(photo.content.startswith(b"\xff\xd8"))
+
+        santorini = self.client.get("/pages/santorini-caldera-view-hotels.html")
+        self.assertEqual(santorini.status_code, 200)
+        self.assertNotIn("Acropolis", santorini.text)
+        self.assertNotIn("wiki/Acropolis", santorini.text)
+        for slug in (
+            "tulum-pet-friendly",
+            "tulum-quiet-romantic-getaway",
+            "tulum-with-private-pool",
+        ):
+            page = self.client.get(f"/pages/{slug}.html")
+            self.assertEqual(page.status_code, 200, slug)
+            self.assertNotIn("PlayadelCarmen", page.text, slug)
+            self.assertNotIn("wiki/Playa_del_Carmen", page.text, slug)
+            self.assertNotIn('alt="Playa del Carmen"', page.text, slug)
+        bali = self.client.get("/pages/bali-family-friendly-with-kitchen.html")
+        self.assertEqual(bali.status_code, 200)
+        self.assertNotIn("wiki/Ubud", bali.text)
+        self.assertNotIn('alt="Ubud"', bali.text)
+        self.assertIn("Nusa Dua", bali.text)
+
+        sitemap = self.client.get("/sitemap.xml")
+        locs = re.findall(r"<loc>([^<]+)</loc>", sitemap.text)
+        hrefs = set()
+        for loc in locs:
+            path = loc.split("https://www.tripassembler.com", 1)[1]
+            response = self.client.get(path, follow_redirects=False)
+            self.assertEqual(response.status_code, 200, path)
+            if "html" not in response.headers.get("content-type", ""):
+                continue
+            hrefs.update(re.findall(r'href="([^"]+)"', response.text))
+        checked = 0
+        for href in sorted(hrefs):
+            if href.startswith(("http://", "https://", "mailto:", "#", "javascript:")):
+                continue
+            path = href.split("?", 1)[0] or "/"
+            if not path.startswith("/"):
+                continue
+            response = self.client.get(path, follow_redirects=False)
+            self.assertNotEqual(response.status_code, 301, href)
+            self.assertEqual(response.status_code, 200, href)
+            checked += 1
+        self.assertGreater(checked, 20)
 
 
 if __name__ == "__main__":
