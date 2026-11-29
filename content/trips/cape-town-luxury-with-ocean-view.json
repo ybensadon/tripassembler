@@ -1,0 +1,363 @@
+{
+  "slug": "cape-town-luxury-with-ocean-view",
+  "title": "Atlantic View Luxury Hotels, Cape Town",
+  "location": "Cape Town, South Africa",
+  "summary": "Four nights with the water named correctly. Twelve Apostles and Pod Camps Bay face the Atlantic, which is cold. Cape Grace is on a quay in the V&A, looking at the marina and the working harbor, with Table Mountain behind it. That harbor view is beautiful and it is not an ocean horizon. Book the room that faces the water you mean.",
+  "who": "Travelers who want a real water view and will choose between the Atlantic seaboard and the harbor on purpose.",
+  "best_time": "November to March for long evenings and a chance of swimming, though the Atlantic stays cold. April and May are softer. June to August is winter: dramatic, windy, and green, with short days.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Atlantic or the V&A harbor · Named separately",
+  "budget": {
+    "lodging_per_night": "$350–900",
+    "per_day_total": "$500–1,100"
+  },
+  "constraints": [
+    "Say which water",
+    "Atlantic is cold",
+    "The V&A basin is a harbor"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Camps Bay and the Atlantic seaboard",
+      "why": "Twelve Apostles sits under the mountain facing the ocean. Pod is on the Camps Bay beachfront. Both are the Atlantic. The water is the Benguela current and it is cold."
+    },
+    {
+      "name": "V&A Waterfront",
+      "why": "Cape Grace is on a private quay. You look at masts, working boats, and Table Mountain. Stay here for the harbor and the walk to restaurants, not for a beach."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Twelve Apostles Hotel & Spa",
+      "area": "Atlantic seaboard, Camps Bay side",
+      "why": "Faces the Atlantic, with the Twelve Apostles range behind the hotel. Book an ocean-facing room; some rooms face the mountain instead. The swim, if you insist, is cold.",
+      "price_range": "$400–900",
+      "url": "https://www.google.com/maps/search/?api=1&query=Twelve%20Apostles%20Hotel%20%26%20Spa%20Cape%20Town",
+      "url_kind": "map"
+    },
+    {
+      "name": "Pod Camps Bay",
+      "area": "Camps Bay beachfront",
+      "why": "On the sand at Camps Bay, so the Atlantic really is the view. Louder and younger than the Twelve Apostles, with the beach promenade at the door. Still cold water.",
+      "price_range": "$250–550",
+      "url": "https://www.google.com/maps/search/?api=1&query=Pod%20Camps%20Bay%20Cape%20Town",
+      "url_kind": "map"
+    },
+    {
+      "name": "Cape Grace",
+      "area": "V&A Waterfront",
+      "why": "On a quay in the V&A. The view is the marina and the working harbor, with Table Mountain behind. It is one of the city's best luxury hotels and it is not an Atlantic-horizon hotel. Book it for the harbor.",
+      "price_range": "$400–850",
+      "url": "https://www.google.com/maps/search/?api=1&query=Cape%20Grace%20Cape%20Town",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "The water you actually face",
+      "description": "Arrive and settle the difference between a beach and a basin.",
+      "morning": "Transfer. Camps Bay and the Twelve Apostles are a ride from the airport around the mountain. The V&A is more direct.",
+      "afternoon": "If you are on the Atlantic, walk the beach or the hotel terrace and feel the water temperature. If you are at Cape Grace, walk the quay and look at the mountain.",
+      "evening": "Dinner at the hotel the first night. The wind comes up in the evening more often than the brochures suggest.",
+      "activities": [
+        "Transfer. Camps Bay and the Twelve Apostles are a ride from the airport around the mountain. The V&A is more direct.",
+        "If you are on the Atlantic, walk the beach or the hotel terrace and feel the water temperature. If you are at Cape Grace, walk the quay and look at the mountain.",
+        "Dinner at the hotel the first night. The wind comes up in the evening more often than the brochures suggest."
+      ],
+      "tips": "Ocean-facing means ocean-facing. A mountain-facing room at the Twelve Apostles is a different, also beautiful, product.",
+      "wiki_title": "Camps Bay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/View_of_Camps_Bay.jpg/960px-View_of_Camps_Bay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Camps_Bay",
+        "title": "Camps Bay"
+      }
+    },
+    {
+      "day": 2,
+      "title": "Table Mountain, if the cableway is open",
+      "description": "The city's other view, which depends on wind.",
+      "morning": "Check the cableway. If it is running, go in the morning. If it is not, Kirstenbosch is the garden version of the same mountain and does not close for a breeze.",
+      "afternoon": "Down before you are cold. Back to the hotel water.",
+      "evening": "A reserved dinner. Camps Bay has a strip; the better meal may be the hotel. The V&A has too many choices and a few good ones.",
+      "activities": [
+        "Check the cableway. If it is running, go in the morning. If it is not, Kirstenbosch is the garden version of the same mountain and does not close for a breeze.",
+        "Down before you are cold. Back to the hotel water.",
+        "A reserved dinner. Camps Bay has a strip; the better meal may be the hotel. The V&A has too many choices and a few good ones."
+      ],
+      "tips": "Do not hike the mountain in the afternoon wind as a casual idea. Use the cableway or do not go up.",
+      "wiki_title": "Table Mountain",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/960px-Table_Mountain_DanieVDM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 419,
+        "page": "https://en.wikipedia.org/wiki/Table_Mountain",
+        "title": "Table Mountain"
+      }
+    },
+    {
+      "day": 3,
+      "title": "The other water, as a visit",
+      "description": "See the one you did not book.",
+      "morning": "If you slept on the Atlantic, spend a few hours at the V&A and look at the harbor so you know what the other hotels mean. If you slept at Cape Grace, go to Camps Bay for the beach hour and a sunset.",
+      "afternoon": "Back. A spa hour or a do-nothing hour is the luxury.",
+      "evening": "Dinner. One serious meal is enough.",
+      "activities": [
+        "If you slept on the Atlantic, spend a few hours at the V&A and look at the harbor so you know what the other hotels mean. If you slept at Cape Grace, go to Camps Bay for the beach hour and a sunset.",
+        "Back. A spa hour or a do-nothing hour is the luxury.",
+        "Dinner. One serious meal is enough."
+      ],
+      "tips": "Camps Bay sunset is a crowd and a parking problem. A rideshare both ways.",
+      "wiki_title": "V&A Waterfront",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony%2C_Cape_Town.jpg/960px-Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony%2C_Cape_Town.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 384,
+        "page": "https://en.wikipedia.org/wiki/V%26A_Waterfront",
+        "title": "V&A Waterfront"
+      }
+    },
+    {
+      "day": 4,
+      "title": "A last swim or a last look at the mountain",
+      "description": "Leave without a new region.",
+      "morning": "A morning swim if you can stand the Atlantic, or a walk on the Waterfront if you cannot.",
+      "afternoon": "Airport. The Atlantic seaboard needs more time than the V&A. Wind and the hospital bend are not theoretical.",
+      "evening": "You saw the ocean, or you saw the harbor. You know which.",
+      "activities": [
+        "A morning swim if you can stand the Atlantic, or a walk on the Waterfront if you cannot.",
+        "Airport. The Atlantic seaboard needs more time than the V&A. Wind and the hospital bend are not theoretical.",
+        "You saw the ocean, or you saw the harbor. You know which."
+      ],
+      "tips": "Do not add the Cape of Good Hope on a flight day. It is a separate drive.",
+      "wiki_title": "Table Mountain",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/960px-Table_Mountain_DanieVDM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 419,
+        "page": "https://en.wikipedia.org/wiki/Table_Mountain",
+        "title": "Table Mountain"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Camps Bay",
+      "why": "The Atlantic beach and the row of palms. The true ocean of this search.",
+      "tip": "Swim if you like cold water. Walk it if you do not.",
+      "wiki_title": "Camps Bay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/View_of_Camps_Bay.jpg/960px-View_of_Camps_Bay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Camps_Bay",
+        "title": "Camps Bay"
+      }
+    },
+    {
+      "name": "Table Mountain",
+      "why": "The backdrop, from the beach or from the cableway.",
+      "tip": "The cableway closes in wind. Have Kirstenbosch as the other plan.",
+      "wiki_title": "Table Mountain",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/960px-Table_Mountain_DanieVDM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 419,
+        "page": "https://en.wikipedia.org/wiki/Table_Mountain",
+        "title": "Table Mountain"
+      }
+    },
+    {
+      "name": "V&A Waterfront",
+      "why": "The harbor the Cape Grace looks at. Shops, boats, and the mountain.",
+      "tip": "A few hours. It is not a beach.",
+      "wiki_title": "V&A Waterfront",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony%2C_Cape_Town.jpg/960px-Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony%2C_Cape_Town.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 384,
+        "page": "https://en.wikipedia.org/wiki/V%26A_Waterfront",
+        "title": "V&A Waterfront"
+      }
+    },
+    {
+      "name": "Kirstenbosch National Botanical Garden",
+      "why": "The garden on the mountain's eastern side. The windproof outdoor day.",
+      "tip": "Go in the morning. It is large enough to be a half-day and small enough to leave.",
+      "wiki_title": "Kirstenbosch National Botanical Garden",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kirstenbosch_National_Botanical_Garden_2024_7th_batch_09.jpg/960px-Kirstenbosch_National_Botanical_Garden_2024_7th_batch_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Kirstenbosch_National_Botanical_Garden",
+        "title": "Kirstenbosch National Botanical Garden"
+      }
+    },
+    {
+      "name": "Clifton, Cape Town",
+      "why": "The next set of beaches up the coast, colder and more sheltered by giant rocks.",
+      "tip": "A sunset look, not a reason to relocate.",
+      "wiki_title": "Clifton, Cape Town",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Clifton_Beachs.jpg/960px-Clifton_Beachs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Clifton,_Cape_Town",
+        "title": "Clifton, Cape Town"
+      }
+    },
+    {
+      "name": "Robben Island",
+      "why": "A harbor boat and a history tour, not a beach day.",
+      "tip": "Book ahead. It leaves from the Waterfront. It is a sober visit, not a cruise.",
+      "wiki_title": "Robben Island",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg/960px-Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 495,
+        "page": "https://en.wikipedia.org/wiki/Robben_Island",
+        "title": "Robben Island"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Camps Bay front",
+      "detail": "Along the beach with the Twelve Apostles behind you and the Atlantic in front. The ocean walk.",
+      "distance": "About 2 km"
+    },
+    {
+      "name": "Waterfront to the quay",
+      "detail": "A loop of the V&A basin. Harbor water, cranes, and the mountain. Name it correctly while you walk.",
+      "distance": "An hour"
+    },
+    {
+      "name": "To Kirstenbosch",
+      "detail": "A rideshare from either base to the garden and back. The mountain without the cableway gamble.",
+      "distance": "20–40 minutes each way"
+    }
+  ],
+  "transport": "Rideshare or a hotel car. A rental car is useful for the peninsula and annoying at the Waterfront and in Camps Bay parking. The Atlantic seaboard to the V&A is a short, spectacular, traffic-prone drive. The airport is on the other side of the city. Do not walk between Camps Bay and town. At night, use a car, not a long walk on a quiet coastal road.",
+  "food": [
+    {
+      "name": "A reserved dinner",
+      "where": "The hotel, or one Camps Bay room that is not just a view",
+      "note": "Book it. Sunset tables go. The view is not a substitute for the kitchen, so choose a place that can do both or drop the view."
+    },
+    {
+      "name": "Fish and chips or a grill",
+      "where": "A simple lunch, not on the most photographed corner",
+      "note": "The Cape's ordinary fish meal. Eat it once."
+    },
+    {
+      "name": "Breakfast with the water",
+      "where": "Twelve Apostles, Pod, or Cape Grace",
+      "note": "The morning you are paying for. Ocean, or harbor, as booked."
+    },
+    {
+      "name": "A Malay curry",
+      "where": "Bo-Kaap or a serious Cape Malay table, one lunch",
+      "note": "A city meal with a history. Do it on the day you are already on the city side."
+    }
+  ],
+  "tips": [
+    "The Atlantic is cold. A heated pool is the swim for many guests, and that is a reasonable choice, not a failure.",
+    "Cape Grace is a harbor hotel. Twelve Apostles and Pod are ocean hotels. Do not let a booking site call all three the same view.",
+    "The cableway is a wind decision made that morning. Kirstenbosch is the adult backup.",
+    "Use rideshare at night. A walk from a beach bar back along a dark road is not the luxury version."
+  ],
+  "faqs": [
+    {
+      "question": "Is the V&A the ocean?",
+      "answer": "No. It is a harbor basin. You can see the mountain and the boats. The Atlantic is at Camps Bay, Clifton, and the Twelve Apostles."
+    },
+    {
+      "question": "Can I swim at Camps Bay?",
+      "answer": "Yes, if you like cold water and you obey the flags. Many people walk and then swim in the hotel pool."
+    },
+    {
+      "question": "Which room at the Twelve Apostles?",
+      "answer": "The one that says ocean, if the ocean is the search. Mountain-facing rooms look at the range, which is a different luxury."
+    },
+    {
+      "question": "Is Pod as quiet as the Twelve Apostles?",
+      "answer": "No. It is on the beachfront strip. The view is more immediate and the night is louder."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Camps Bay",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "wiki_title": "Camps Bay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/View_of_Camps_Bay.jpg/960px-View_of_Camps_Bay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Camps_Bay",
+        "title": "Camps Bay"
+      }
+    },
+    {
+      "name": "Table Mountain",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "wiki_title": "Table Mountain",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/960px-Table_Mountain_DanieVDM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 419,
+        "page": "https://en.wikipedia.org/wiki/Table_Mountain",
+        "title": "Table Mountain"
+      }
+    },
+    {
+      "name": "V&A Waterfront",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "wiki_title": "V&A Waterfront",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony%2C_Cape_Town.jpg/960px-Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony%2C_Cape_Town.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 384,
+        "page": "https://en.wikipedia.org/wiki/V%26A_Waterfront",
+        "title": "V&A Waterfront"
+      }
+    },
+    {
+      "name": "Kirstenbosch",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "wiki_title": "Kirstenbosch National Botanical Garden",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kirstenbosch_National_Botanical_Garden_2024_7th_batch_09.jpg/960px-Kirstenbosch_National_Botanical_Garden_2024_7th_batch_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Kirstenbosch_National_Botanical_Garden",
+        "title": "Kirstenbosch National Botanical Garden"
+      }
+    },
+    {
+      "name": "Clifton",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "wiki_title": "Clifton, Cape Town",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Clifton_Beachs.jpg/960px-Clifton_Beachs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Clifton,_Cape_Town",
+        "title": "Clifton, Cape Town"
+      }
+    }
+  ],
+  "budget_notes": "Ocean-facing luxury here is often $400–900 at the Twelve Apostles and Cape Grace, sometimes less at Pod and more in December and January. Rideshares add up if you cross the city daily. One serious dinner is the other large line. The cableway and Robben Island are optional tickets. The cold swim is free.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/View_of_Camps_Bay.jpg/960px-View_of_Camps_Bay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Camps Bay",
+    "page": "https://en.wikipedia.org/wiki/Camps_Bay"
+  }
+}

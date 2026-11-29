@@ -51,12 +51,9 @@ def should_skip(document, force):
         app.ENHANCED_MARKER in document
         and 'id="related-trips"' in document
         and 'class="brand-tag"' in document
+        and 'class="hero-photo"' not in document
     )
-    if not done:
-        return False
-    if force and 'class="hero-photo"' not in document:
-        return False
-    return True
+    return done and not force
 
 
 async def warm(queries):
@@ -190,11 +187,10 @@ async def enhance_all(pairs, force):
         if should_skip(document, force):
             skipped += 1
             continue
-        if force and 'class="hero-photo"' not in document:
+        if force:
             document = document.replace(app.ENHANCED_MARKER, "")
         info = app.context_for(slug, document)
         work.append((path, slug, document, info))
-    await warm(item[3].get("query") for item in work)
     wrote = 0
     failed = 0
     for path, slug, document, info in work:
@@ -241,9 +237,8 @@ def main():
         return 0
     report = {"duplicate_locations": {}}
     if args.distinct:
-        skipped, wrote, failed = asyncio.run(enhance_distinct(pairs))
-    else:
-        skipped, wrote, failed = asyncio.run(enhance_all(pairs, args.force))
+        print("City photo pools are retired. Refreshing pages without heroes.")
+    skipped, wrote, failed = asyncio.run(enhance_all(pairs, args.force))
     print(f"done: wrote {wrote}, skipped {skipped}, failed {failed}, seen {len(pairs)}")
     if args.legacy_only or not args.pages_only:
         report = hero_duplicate_report(app.LEGACY_DIR)
@@ -257,7 +252,7 @@ def main():
         )
         for loc, detail in sorted(report["duplicate_locations"].items()):
             print(f"  duplicate {loc}: {detail}")
-    return 1 if failed or (args.distinct and report.get("duplicate_locations")) else 0
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":

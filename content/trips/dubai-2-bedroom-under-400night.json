@@ -1,0 +1,356 @@
+{
+  "slug": "dubai-2-bedroom-under-400night",
+  "title": "Dubai Two-Bedroom Apartments under $400",
+  "location": "Dubai, United Arab Emirates",
+  "summary": "Four nights in a real two-bedroom apartment hotel with a kitchen. Under $400 a night is a normal summer rate at these buildings and a tight one from November through March, and during the big event weeks. The apartments are in Business Bay, Downtown, and Al Jaddaf, not on the Gulf.",
+  "who": "Two couples, or a family, who need two bedrooms and a kitchen and will trade the beach address for the rate.",
+  "best_time": "June to September if the budget is the point. November to March is better weather and worse rates. Avoid F1 week, New Year, and the major festivals if $400 is a ceiling.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Two bedrooms and a kitchen · Often under $400 in summer",
+  "budget": {
+    "lodging_per_night": "$220–450",
+    "per_day_total": "$320–520"
+  },
+  "constraints": [
+    "Two bedrooms",
+    "Kitchen",
+    "Under $400 only in the right months"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Business Bay",
+      "why": "DAMAC Maison Cour Jardin is here. Canal and tower views, a short hop to Downtown, no beach."
+    },
+    {
+      "name": "Al Jaddaf",
+      "why": "The Marriott executive apartments are inland and usually the easiest place to hold the rate. A shuttle covers the mall."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "DAMAC Maison Cour Jardin",
+      "area": "Business Bay",
+      "why": "Hotel-serviced two-bedroom suites with a kitchen, a second bedroom, and a guest bathroom. Business Bay looks at the canal and the skyline, not the Gulf. Summer weeks can sit under $400; winter often does not.",
+      "price_range": "$250–500",
+      "url": "https://www.google.com/maps/search/?api=1&query=DAMAC%20Maison%20Cour%20Jardin%20Dubai",
+      "url_kind": "map"
+    },
+    {
+      "name": "DAMAC Maison Mall Street",
+      "area": "Downtown, Dubai Mall Street",
+      "why": "Two-bedroom suites with kitchens, a short walk from Dubai Mall. Some floors see the fountain. That is a skyline view. Same seasonal rule: $400 is realistic in summer and optimistic at New Year.",
+      "price_range": "$280–550",
+      "url": "https://www.google.com/maps/search/?api=1&query=DAMAC%20Maison%20Mall%20Street%20Dubai",
+      "url_kind": "map"
+    },
+    {
+      "name": "Marriott Executive Apartments Al Jaddaf",
+      "area": "Al Jaddaf",
+      "why": "One-, two-, and three-bedroom apartments with full kitchens and a washer-dryer. This is the practical under-$400 address in more months of the year. The beach is a shuttle or a taxi, not a walk.",
+      "price_range": "$180–400",
+      "url": "https://www.google.com/maps/search/?api=1&query=Marriott%20Executive%20Apartments%20Al%20Jaddaf%20Dubai",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Settle the apartment",
+      "description": "Check in, find the grocery, and cook one meal so the kitchen is real.",
+      "morning": "Drop bags. A Carrefour or Waitrose run is the first errand, not a museum.",
+      "afternoon": "A short walk or taxi to see where you are: the canal if you are in Business Bay, the creek side if you are in Al Jaddaf.",
+      "evening": "Cook dinner. The two-bedroom only pays off if you are not in a restaurant every night.",
+      "activities": [
+        "Drop bags. A Carrefour or Waitrose run is the first errand, not a museum.",
+        "A short walk or taxi to see where you are: the canal if you are in Business Bay, the creek side if you are in Al Jaddaf.",
+        "Cook dinner. The two-bedroom only pays off if you are not in a restaurant every night."
+      ],
+      "tips": "Confirm the booking says two bedrooms. A 'family suite' with a sofa bed is a different room.",
+      "wiki_title": "Dubai Creek",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_view_of_Dubai_Creek.jpg/960px-The_view_of_Dubai_Creek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Creek",
+        "title": "Dubai Creek"
+      }
+    },
+    {
+      "day": 2,
+      "title": "One Downtown evening",
+      "description": "Use the mall as a half-day, not the identity of the trip.",
+      "morning": "Morning at the pool or, in winter, a walk. In summer, stay indoors until late afternoon.",
+      "afternoon": "Dubai Mall. Pick one thing: the aquarium or the fountain, not both plus a theme park.",
+      "evening": "Dinner cooked, or a simple meal on the way home. The apartment is the restaurant.",
+      "activities": [
+        "Morning at the pool or, in winter, a walk. In summer, stay indoors until late afternoon.",
+        "Dubai Mall. Pick one thing: the aquarium or the fountain, not both plus a theme park.",
+        "Dinner cooked, or a simple meal on the way home. The apartment is the restaurant."
+      ],
+      "tips": "The fountain is outside and free. You do not need a mall restaurant reservation to see it.",
+      "wiki_title": "Dubai Mall",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dubai_Mall_10.jpg/960px-Dubai_Mall_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Mall",
+        "title": "Dubai Mall"
+      }
+    },
+    {
+      "day": 3,
+      "title": "A beach that is not your hotel",
+      "description": "The apartment is inland. The Gulf is a planned outing.",
+      "morning": "Taxi to Jumeirah Public Beach or Kite Beach in the morning, before the heat.",
+      "afternoon": "Back by early afternoon. Laundry and a rest is a legitimate use of a two-bedroom.",
+      "evening": "Cook again, or shawarma nearby. Four restaurant dinners will blow the budget the room just saved.",
+      "activities": [
+        "Taxi to Jumeirah Public Beach or Kite Beach in the morning, before the heat.",
+        "Back by early afternoon. Laundry and a rest is a legitimate use of a two-bedroom.",
+        "Cook again, or shawarma nearby. Four restaurant dinners will blow the budget the room just saved."
+      ],
+      "tips": "Public beaches are crowded on Friday. Go another morning if you can.",
+      "wiki_title": "Jumeirah Mosque",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Jumeira_Mosque_Dubai.jpg/960px-Jumeira_Mosque_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Jumeirah_Mosque",
+        "title": "Jumeirah Mosque"
+      }
+    },
+    {
+      "day": 4,
+      "title": "Old Dubai, then the airport",
+      "description": "A last morning with a point, and a flight.",
+      "morning": "Al Fahidi and the Dubai Gold Souk, early. Both are small and better before the heat.",
+      "afternoon": "Back to pack. The apartment kitchen means you can eat leftovers instead of buying an airport lunch.",
+      "evening": "Taxi to DXB. From Al Jaddaf it is close. From Business Bay, leave more time.",
+      "activities": [
+        "Al Fahidi and the Dubai Gold Souk, early. Both are small and better before the heat.",
+        "Back to pack. The apartment kitchen means you can eat leftovers instead of buying an airport lunch.",
+        "Taxi to DXB. From Al Jaddaf it is close. From Business Bay, leave more time."
+      ],
+      "tips": "Tourism dirhams are charged per bedroom per night at many of these buildings. Ask the total, not just the rate.",
+      "wiki_title": "Dubai Gold Souk",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dubai_Gold_Souk_on_31_May_2007_Pict_1.jpg/960px-Dubai_Gold_Souk_on_31_May_2007_Pict_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 392,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Gold_Souk",
+        "title": "Dubai Gold Souk"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Dubai Mall",
+      "why": "The one big indoor attraction that suits an apartment stay.",
+      "tip": "Go once, with a list. The mall expands to fill any afternoon you give it.",
+      "wiki_title": "Dubai Mall",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dubai_Mall_10.jpg/960px-Dubai_Mall_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Mall",
+        "title": "Dubai Mall"
+      }
+    },
+    {
+      "name": "Dubai Fountain",
+      "why": "The skyline show, seen from the mall lake.",
+      "tip": "Night is when it looks like the photographs.",
+      "wiki_title": "Dubai Fountain",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dubai_Fountain.jpg/960px-Dubai_Fountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 424,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Fountain",
+        "title": "Dubai Fountain"
+      }
+    },
+    {
+      "name": "Dubai Creek",
+      "why": "The old waterway. A good morning from an Al Jaddaf base.",
+      "tip": "The abra is the crossing. You do not need a cruise.",
+      "wiki_title": "Dubai Creek",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_view_of_Dubai_Creek.jpg/960px-The_view_of_Dubai_Creek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Creek",
+        "title": "Dubai Creek"
+      }
+    },
+    {
+      "name": "Dubai Gold Souk",
+      "why": "The Deira market, small and specific.",
+      "tip": "Windows are for looking. Agree the making charge before you buy.",
+      "wiki_title": "Dubai Gold Souk",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dubai_Gold_Souk_on_31_May_2007_Pict_1.jpg/960px-Dubai_Gold_Souk_on_31_May_2007_Pict_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 392,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Gold_Souk",
+        "title": "Dubai Gold Souk"
+      }
+    },
+    {
+      "name": "Al Bastakiya",
+      "why": "Wind-tower lanes on the Bur Dubai side of the creek.",
+      "tip": "Pair it with the creek, not with a beach afternoon.",
+      "wiki_title": "Al Bastakiya",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Al_Bastakiya_of_Dubai.jpg/960px-Al_Bastakiya_of_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 959,
+        "page": "https://en.wikipedia.org/wiki/Al_Bastakiya",
+        "title": "Al Bastakiya"
+      }
+    },
+    {
+      "name": "Jumeirah Beach",
+      "why": "The Gulf outing, because the apartment is not on it.",
+      "tip": "Morning only in summer. Take a taxi both ways.",
+      "wiki_title": ""
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Canal edge in Business Bay",
+      "detail": "A flat walk by the Dubai Canal if you are at Cour Jardin. Towers, not surf.",
+      "distance": "2–4 km"
+    },
+    {
+      "name": "Abra and the souks",
+      "detail": "Bur Dubai to Deira and back. Gold souk, spice market, creek.",
+      "distance": "Half a morning"
+    },
+    {
+      "name": "Taxi to Kite Beach",
+      "detail": "The apartment-to-Gulf trip. Go early, swim, leave before the pavement gets hostile.",
+      "distance": "20–35 minutes each way"
+    }
+  ],
+  "transport": "Taxis. The metro helps if you are willing to walk to a station in the heat, which in summer you should not do at noon. A car is useful for a beach morning and a nuisance at the mall. Budget the tourism fee per bedroom on top of the room rate.",
+  "food": [
+    {
+      "name": "Home-cooked rice and grill",
+      "where": "Your kitchen, after a Carrefour shop",
+      "note": "The budget only works if several dinners are cooked. Chicken, rice, salad, done."
+    },
+    {
+      "name": "Shawarma",
+      "where": "A neighborhood counter near Business Bay or Al Jaddaf",
+      "note": "The right not-cooking night. One each, eaten early."
+    },
+    {
+      "name": "Fish and rice",
+      "where": "Bu Qtair if you are already at Jumeirah for the beach morning",
+      "note": "Do it on the beach day so you are not crossing the city for one meal."
+    },
+    {
+      "name": "Luqaimat and karak",
+      "where": "A creek cafe or a mall coffee stop",
+      "note": "Sweet dumplings and strong tea. A snack, not a meal plan."
+    }
+  ],
+  "tips": [
+    "Under $400 is a summer statement. In winter, the same two-bedroom is often $400–600. Move to Al Jaddaf or shorten the stay rather than pretending the rate is year-round.",
+    "Read the room name. 'Two bedroom' means two rooms with doors. A living room with a sofa bed does not.",
+    "Ask about the tourism fee per bedroom. It is small and it is extra.",
+    "The kitchen is the point. If you eat out every night, book a smaller hotel and stop optimizing the apartment."
+  ],
+  "faqs": [
+    {
+      "question": "Can I have a Gulf view and two bedrooms under $400?",
+      "answer": "Sometimes in summer at a JBR apartment, almost never in winter. This page keeps the rate and gives up the beach address."
+    },
+    {
+      "question": "Is Business Bay walkable to Dubai Mall?",
+      "answer": "It is a longer walk than the ads say, and unpleasant in the heat. Use a taxi."
+    },
+    {
+      "question": "Are these residences or hotels?",
+      "answer": "All three are serviced apartment hotels with a front desk, housekeeping, and a kitchen in the two-bedroom."
+    },
+    {
+      "question": "What if my dates are over $400?",
+      "answer": "Al Jaddaf moves first. If even that is over, the honest answer is a one-bedroom or different dates, not a fictional winter sale."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Dubai Mall",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Dubai Mall",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dubai_Mall_10.jpg/960px-Dubai_Mall_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Mall",
+        "title": "Dubai Mall"
+      }
+    },
+    {
+      "name": "Dubai Fountain",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Dubai Fountain",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dubai_Fountain.jpg/960px-Dubai_Fountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 424,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Fountain",
+        "title": "Dubai Fountain"
+      }
+    },
+    {
+      "name": "Dubai Creek",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Dubai Creek",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_view_of_Dubai_Creek.jpg/960px-The_view_of_Dubai_Creek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Creek",
+        "title": "Dubai Creek"
+      }
+    },
+    {
+      "name": "Dubai Gold Souk",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Dubai Gold Souk",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dubai_Gold_Souk_on_31_May_2007_Pict_1.jpg/960px-Dubai_Gold_Souk_on_31_May_2007_Pict_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 392,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Gold_Souk",
+        "title": "Dubai Gold Souk"
+      }
+    },
+    {
+      "name": "Al Bastakiya",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Al Bastakiya",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Al_Bastakiya_of_Dubai.jpg/960px-Al_Bastakiya_of_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 959,
+        "page": "https://en.wikipedia.org/wiki/Al_Bastakiya",
+        "title": "Al Bastakiya"
+      }
+    }
+  ],
+  "budget_notes": "A two-bedroom at Al Jaddaf can land around $200–350 in summer and shoulder weeks. Cour Jardin and Mall Street run higher and clear $400 easily in winter. Food stays reasonable if you cook three nights and eat simply the other. Taxis are the swing factor if you cross to the beach every day. Add the per-bedroom tourism fee.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dubai_Mall_10.jpg/960px-Dubai_Mall_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Dubai Mall",
+    "page": "https://en.wikipedia.org/wiki/Dubai_Mall"
+  }
+}

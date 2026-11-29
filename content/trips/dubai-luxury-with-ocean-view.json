@@ -1,0 +1,361 @@
+{
+  "slug": "dubai-luxury-with-ocean-view",
+  "title": "Best Gulf-View Luxury Hotels in Dubai",
+  "location": "Dubai, United Arab Emirates",
+  "summary": "Four nights on Jumeirah Beach, where the water in front of the hotel is the Arabian Gulf. Burj Al Arab, Jumeirah Beach Hotel, and Four Seasons Resort Dubai at Jumeirah Beach are beach hotels. A Downtown tower looking at the fountain is a skyline view, and this trip does not pretend otherwise.",
+  "who": "A couple or two friends who want a real Gulf view and will take a taxi when they want the skyline.",
+  "best_time": "November to March. June through September is brutally hot; the beach is an early-morning idea, and midday belongs indoors.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Arabian Gulf from Jumeirah · $500–1,800/night",
+  "budget": {
+    "lodging_per_night": "$500–1,800",
+    "per_day_total": "$700–2,200"
+  },
+  "constraints": [
+    "Gulf view, not a fountain view",
+    "Beach hotels in Jumeirah",
+    "Taxi or metro for Downtown"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Jumeirah Beach / Umm Suqeim",
+      "why": "The beach in front of these hotels is the Gulf. Burj Al Arab sits on its own island just offshore. This is not Dubai Marina and not Downtown."
+    },
+    {
+      "name": "Downtown, as an outing",
+      "why": "Dubai Mall and the fountain are worth one evening. Go there by taxi. Do not move the hotel there and then call the fountain an ocean."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Burj Al Arab",
+      "area": "Jumeirah, on its own island",
+      "why": "The sail stands offshore of Jumeirah Beach. Guest rooms look at the Arabian Gulf. It is a landmark hotel, not a subtle one, and it is the clearest 'ocean view' in the city.",
+      "price_range": "$1,200–3,000",
+      "url": "https://www.jumeirah.com/en/stay/dubai/burj-al-arab-jumeirah",
+      "url_kind": "official",
+      "image": {
+        "src": "https://cdn.jumeirah.com/api/public/content/BAA_DRONE_GLOBAL_LISTING_CARD.jpg?v=9097c467",
+        "title": "Burj Al Arab"
+      },
+      "image_url": "https://cdn.jumeirah.com/api/public/content/BAA_DRONE_GLOBAL_LISTING_CARD.jpg?v=9097c467"
+    },
+    {
+      "name": "Jumeirah Beach Hotel",
+      "area": "Umm Suqeim",
+      "why": "The wave-shaped hotel on the sand beside Burj Al Arab. The Gulf is in front of the building. Pools here are shared hotel pools.",
+      "price_range": "$400–900",
+      "url": "https://www.google.com/maps/search/?api=1&query=Jumeirah%20Beach%20Hotel%20Dubai",
+      "url_kind": "map"
+    },
+    {
+      "name": "Four Seasons Resort Dubai at Jumeirah Beach",
+      "area": "Jumeirah Beach",
+      "why": "A low-rise resort on a long stretch of Jumeirah Beach. Book a Gulf-facing room; some rooms look back toward the skyline instead of the water.",
+      "price_range": "$500–1,100",
+      "url": "https://www.google.com/maps/search/?api=1&query=Four%20Seasons%20Resort%20Dubai%20at%20Jumeirah%20Beach%20Dubai",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "The beach you actually booked",
+      "description": "Arrive, stay on the Gulf, and do not start with a mall.",
+      "morning": "Transfer to Jumeirah. Walk the beach toward Burj Al Arab and look at the water you came for.",
+      "afternoon": "Swim or sit. If it is summer, make this the early morning and spend the hot hours at the hotel pool.",
+      "evening": "Dinner at the hotel or a short taxi along Jumeirah Beach Road. Leave Downtown for tomorrow.",
+      "activities": [
+        "Transfer to Jumeirah. Walk the beach toward Burj Al Arab and look at the water you came for.",
+        "Swim or sit. If it is summer, make this the early morning and spend the hot hours at the hotel pool.",
+        "Dinner at the hotel or a short taxi along Jumeirah Beach Road. Leave Downtown for tomorrow."
+      ],
+      "tips": "Ask for a sea-facing room in writing. A 'resort view' can mean the garden.",
+      "wiki_title": "Burj Al Arab",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2a/Burj_Al_Arab%2C_Dubai%2C_by_Joi_Ito_Dec2007.jpg/960px-Burj_Al_Arab%2C_Dubai%2C_by_Joi_Ito_Dec2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 896,
+        "page": "https://en.wikipedia.org/wiki/Burj_Al_Arab",
+        "title": "Burj Al Arab"
+      }
+    },
+    {
+      "day": 2,
+      "title": "Old Dubai, then the skyline",
+      "description": "One day off the beach, split between the creek and Downtown.",
+      "morning": "Al Fahidi and a ride across Dubai Creek on an abra. The gold and spice souks are on the Deira side.",
+      "afternoon": "Back to the hotel to swim. Do not stack the mall onto a morning that was already outdoors.",
+      "evening": "Taxi to Dubai Mall after dark for the fountain. Call it a skyline and a fountain. It is not the Gulf.",
+      "activities": [
+        "Al Fahidi and a ride across Dubai Creek on an abra. The gold and spice souks are on the Deira side.",
+        "Back to the hotel to swim. Do not stack the mall onto a morning that was already outdoors.",
+        "Taxi to Dubai Mall after dark for the fountain. Call it a skyline and a fountain. It is not the Gulf."
+      ],
+      "tips": "The fountain schedule is posted. You do not need a dinner reservation inside the mall to see it.",
+      "wiki_title": "Dubai Creek",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_view_of_Dubai_Creek.jpg/960px-The_view_of_Dubai_Creek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Creek",
+        "title": "Dubai Creek"
+      }
+    },
+    {
+      "day": 3,
+      "title": "The Palm, from the water's edge",
+      "description": "A look at the Palm without moving the suitcase.",
+      "morning": "Taxi to the Palm for the outer crescent view. Atlantis is a photo stop unless you have already bought a water-park ticket.",
+      "afternoon": "Back to Jumeirah for a long afternoon on the beach. This is the point of the hotel.",
+      "evening": "A quiet dinner. Jumeirah Beach Road has restaurants; you do not need a second mall.",
+      "activities": [
+        "Taxi to the Palm for the outer crescent view. Atlantis is a photo stop unless you have already bought a water-park ticket.",
+        "Back to Jumeirah for a long afternoon on the beach. This is the point of the hotel.",
+        "A quiet dinner. Jumeirah Beach Road has restaurants; you do not need a second mall."
+      ],
+      "tips": "Friday late morning is crowded on the public beaches. The hotel beach is calmer.",
+      "wiki_title": "Palm Jumeirah",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg/960px-Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 624,
+        "page": "https://en.wikipedia.org/wiki/Palm_Jumeirah",
+        "title": "Palm Jumeirah"
+      }
+    },
+    {
+      "day": 4,
+      "title": "One more swim",
+      "description": "Leave from the beach, not from a theme park.",
+      "morning": "A last swim. Jumeirah Mosque is the nearby stop if you want a building that is not a hotel; check the visit hours.",
+      "afternoon": "Taxi to DXB. The drive is often 25 to 40 minutes and longer at rush hour.",
+      "evening": "Eat before the airport. Terminal food is a compromise.",
+      "activities": [
+        "A last swim. Jumeirah Mosque is the nearby stop if you want a building that is not a hotel; check the visit hours.",
+        "Taxi to DXB. The drive is often 25 to 40 minutes and longer at rush hour.",
+        "Eat before the airport. Terminal food is a compromise."
+      ],
+      "tips": "Gulf-facing rooms at the Four Seasons are the ones that match this search. Confirm the category.",
+      "wiki_title": "Jumeirah Mosque",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Jumeira_Mosque_Dubai.jpg/960px-Jumeira_Mosque_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Jumeirah_Mosque",
+        "title": "Jumeirah Mosque"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Burj Al Arab",
+      "why": "The Gulf view, from the hotel that sits in it.",
+      "tip": "You do not need afternoon tea to have seen it. The beach walk is enough if you are not staying inside.",
+      "wiki_title": "Burj Al Arab",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2a/Burj_Al_Arab%2C_Dubai%2C_by_Joi_Ito_Dec2007.jpg/960px-Burj_Al_Arab%2C_Dubai%2C_by_Joi_Ito_Dec2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 896,
+        "page": "https://en.wikipedia.org/wiki/Burj_Al_Arab",
+        "title": "Burj Al Arab"
+      }
+    },
+    {
+      "name": "Jumeirah Beach",
+      "why": "The actual Arabian Gulf shoreline these hotels face.",
+      "tip": "Public sections get busy on Fridays. Hotel beaches are the calmer swim.",
+      "wiki_title": ""
+    },
+    {
+      "name": "Dubai Creek",
+      "why": "The old city's water: abras, dhows, and the souks. A creek, not a coast.",
+      "tip": "Cross once by abra and walk Al Fahidi on the Bur Dubai side.",
+      "wiki_title": "Dubai Creek",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_view_of_Dubai_Creek.jpg/960px-The_view_of_Dubai_Creek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Creek",
+        "title": "Dubai Creek"
+      }
+    },
+    {
+      "name": "Al Bastakiya",
+      "why": "The wind-tower neighborhood by the creek. Low, old, and walkable.",
+      "tip": "Go in the morning. Midday in summer is punishing.",
+      "wiki_title": "Al Bastakiya",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Al_Bastakiya_of_Dubai.jpg/960px-Al_Bastakiya_of_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 959,
+        "page": "https://en.wikipedia.org/wiki/Al_Bastakiya",
+        "title": "Al Bastakiya"
+      }
+    },
+    {
+      "name": "Dubai Mall",
+      "why": "The skyline outing: the fountain and the mall, one evening.",
+      "tip": "Do not spend the whole trip here. One visit is the right amount.",
+      "wiki_title": "Dubai Mall",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dubai_Mall_10.jpg/960px-Dubai_Mall_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Mall",
+        "title": "Dubai Mall"
+      }
+    },
+    {
+      "name": "Palm Jumeirah",
+      "why": "The offshore palm, seen as a half-day, not as a reason to change hotels.",
+      "tip": "Traffic on and off the trunk is the tax. Go and come back.",
+      "wiki_title": "Palm Jumeirah",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg/960px-Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 624,
+        "page": "https://en.wikipedia.org/wiki/Palm_Jumeirah",
+        "title": "Palm Jumeirah"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Jumeirah shoreline walk",
+      "detail": "Along the beach from a Jumeirah hotel toward Burj Al Arab. Gulf on one side the whole way.",
+      "distance": "About 3 km, under an hour if you stop to look"
+    },
+    {
+      "name": "Creek crossing",
+      "detail": "Abra from Bur Dubai to Deira, then back. The ride is a few minutes and costs a few dirhams.",
+      "distance": "10 minutes on the water"
+    },
+    {
+      "name": "Taxi to the fountain",
+      "detail": "Jumeirah to Downtown after dark. Skyline and fountain, then the same taxi back to the beach.",
+      "distance": "20–40 minutes each way"
+    }
+  ],
+  "transport": "Taxis and ride-hailing are the honest way between Jumeirah, the creek, and Downtown. The metro is useful if you are near a station; these beach hotels are not on top of one. Do not rent a car for four nights unless you like parking at malls. DXB is a taxi.",
+  "food": [
+    {
+      "name": "Grilled fish",
+      "where": "Bu Qtair, Umm Suqeim",
+      "note": "A casual open-air fish grill near the beach hotels. You point at the fish. It is not a linen-tablecloth restaurant."
+    },
+    {
+      "name": "Shawarma",
+      "where": "Al Mallah on Al Dhiyafah, Satwa",
+      "note": "A late-night Beirut-style shawarma street. A taxi from Jumeirah, and worth it once."
+    },
+    {
+      "name": "Luqaimat",
+      "where": "A creekside cafe or the hotel if you would rather not hunt",
+      "note": "Crisp sweet dumplings with date syrup. Dessert, not dinner."
+    },
+    {
+      "name": "Machboos",
+      "where": "A hotel Arabic restaurant on Jumeirah, or Al Fanar if you want the theatrical version",
+      "note": "Spiced rice and meat or fish. Share one. Portions are large."
+    }
+  ],
+  "tips": [
+    "Book the room category that says Gulf or sea. 'Partial sea view' and 'skyline' are different products.",
+    "June through September: be outside before 9 a.m. and after 4 p.m. The rest of the day is the pool or indoors.",
+    "Downtown is one evening. Sleeping there and calling the fountain an ocean view is how this search goes wrong.",
+    "Friday is the local weekend. Brunch is an event, and the public beach is busier."
+  ],
+  "faqs": [
+    {
+      "question": "Is the fountain an ocean view?",
+      "answer": "No. The fountain is a lake in front of the mall. The Gulf is at Jumeirah, the Marina beach, and the Palm."
+    },
+    {
+      "question": "Can I see the sea from Burj Khalifa?",
+      "answer": "You can see a long way from the top, including toward the coast. That is a viewpoint, not a hotel on the water. This trip does not stay there."
+    },
+    {
+      "question": "Is Atlantis the same beach?",
+      "answer": "Atlantis is on the Palm, with its own beach and a water park. It is a different trip. Do not swap it in and expect a quiet Gulf hotel."
+    },
+    {
+      "question": "What does this cost?",
+      "answer": "A real Gulf-facing room at these hotels is often $500 and up. Burj Al Arab is in another bracket. Summer sales exist; holiday weeks do not."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Burj Al Arab",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Burj Al Arab",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2a/Burj_Al_Arab%2C_Dubai%2C_by_Joi_Ito_Dec2007.jpg/960px-Burj_Al_Arab%2C_Dubai%2C_by_Joi_Ito_Dec2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 896,
+        "page": "https://en.wikipedia.org/wiki/Burj_Al_Arab",
+        "title": "Burj Al Arab"
+      }
+    },
+    {
+      "name": "Jumeirah Mosque",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Jumeirah Mosque",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Jumeira_Mosque_Dubai.jpg/960px-Jumeira_Mosque_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Jumeirah_Mosque",
+        "title": "Jumeirah Mosque"
+      }
+    },
+    {
+      "name": "Dubai Creek",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Dubai Creek",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_view_of_Dubai_Creek.jpg/960px-The_view_of_Dubai_Creek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Creek",
+        "title": "Dubai Creek"
+      }
+    },
+    {
+      "name": "Al Bastakiya",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Al Bastakiya",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Al_Bastakiya_of_Dubai.jpg/960px-Al_Bastakiya_of_Dubai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 959,
+        "page": "https://en.wikipedia.org/wiki/Al_Bastakiya",
+        "title": "Al Bastakiya"
+      }
+    },
+    {
+      "name": "Dubai Mall",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "wiki_title": "Dubai Mall",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Dubai_Mall_10.jpg/960px-Dubai_Mall_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Dubai_Mall",
+        "title": "Dubai Mall"
+      }
+    }
+  ],
+  "budget_notes": "The room is the cost. A Gulf-facing night at Jumeirah Beach Hotel or the Four Seasons is often $400–900, and Burj Al Arab is far above that. Taxis add up if you cross the city twice a day. One mall evening and one good dinner are enough; you do not need a theme-park ticket.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2a/Burj_Al_Arab%2C_Dubai%2C_by_Joi_Ito_Dec2007.jpg/960px-Burj_Al_Arab%2C_Dubai%2C_by_Joi_Ito_Dec2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Burj Al Arab",
+    "page": "https://en.wikipedia.org/wiki/Burj_Al_Arab"
+  }
+}

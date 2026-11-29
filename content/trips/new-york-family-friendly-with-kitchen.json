@@ -1,0 +1,363 @@
+{
+  "slug": "new-york-family-friendly-with-kitchen",
+  "title": "Family Hotels with Kitchens in New York",
+  "location": "New York, United States",
+  "summary": "Four nights in a Manhattan apartment hotel with a kitchen, so dinner is not a restaurant every night and breakfast is not a $40 mistake. The days are a neighborhood, one museum, a park, and a single borough outing in Brooklyn. Four museums is not a family plan. Times Square is not the base.",
+  "who": "Parents who want a real kitchen or a kitchenette suite and a schedule children can survive.",
+  "best_time": "April to June, and September to early November. Summer is hot and crowded. Late December is a different, more expensive city.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Kitchen suite · One museum, one Brooklyn day",
+  "budget": {
+    "lodging_per_night": "$280–550",
+    "per_day_total": "$420–700"
+  },
+  "constraints": [
+    "Kitchen or real kitchenette",
+    "Not four museums",
+    "Not a Times Square base"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Upper West Side",
+      "why": "Hotel Beacon is at 75th and Broadway, a walk to Central Park and one museum if you want it. Groceries are on the avenue."
+    },
+    {
+      "name": "Murray Hill or downtown",
+      "why": "The Marmara is a Park Avenue extended stay. A downtown Residence Inn puts you near the subway to Brooklyn. Either beats a room over Times Square."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Hotel Beacon",
+      "area": "Upper West Side, Broadway at 75th",
+      "why": "Two-room suites with kitchenettes on the Upper West Side. A bedroom and a separate sitting room is the family layout. You can walk to the park. You do not need a second museum to justify the address.",
+      "price_range": "$250–480",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Beacon%20New%20York",
+      "url_kind": "map"
+    },
+    {
+      "name": "The Marmara Park Avenue",
+      "area": "Murray Hill",
+      "why": "Extended-stay apartments with full kitchens. This is the true cook-in option: a stove, not just a microwave. A practical block of Park Avenue, not a view of a billboard.",
+      "price_range": "$300–600",
+      "url": "https://www.google.com/maps/search/?api=1&query=The%20Marmara%20Park%20Avenue%20New%20York",
+      "url_kind": "map"
+    },
+    {
+      "name": "Residence Inn by Marriott New York Downtown Manhattan/World Trade Center Area",
+      "area": "Financial District",
+      "why": "Suites at 170 Broadway with full kitchenettes: a stovetop, a microwave, and a fridge. Downtown is quiet at night and an easy subway to Brooklyn. Book a suite large enough that someone is not sleeping in the kitchen.",
+      "price_range": "$280–520",
+      "url": "https://www.google.com/maps/search/?api=1&query=Residence%20Inn%20by%20Marriott%20New%20York%20Downtown%20Manhattan/World%20Trade%20Center%20Area%20New%20York",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "The apartment works",
+      "description": "Groceries first, skyline second.",
+      "morning": "Check in and find the nearest grocery. Milk, fruit, bread, something for dinner.",
+      "afternoon": "A short walk. From the Beacon, that is a piece of Central Park. From downtown, it is the water at Battery Park and then home.",
+      "evening": "Cook, or a slice of pizza you carry back. The first night is not a tasting menu.",
+      "activities": [
+        "Check in and find the nearest grocery. Milk, fruit, bread, something for dinner.",
+        "A short walk. From the Beacon, that is a piece of Central Park. From downtown, it is the water at Battery Park and then home.",
+        "Cook, or a slice of pizza you carry back. The first night is not a tasting menu."
+      ],
+      "tips": "Ask how the kitchen is equipped. A kitchenette without a pot is a surprise you can fix on hour one.",
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
+    },
+    {
+      "day": 2,
+      "title": "One museum",
+      "description": "A single ticketed morning, then nothing else with a line.",
+      "morning": "American Museum of Natural History if you are on the Upper West Side. If you are downtown, pick that museum and take the subway, or skip it and do the Statue of Liberty ferry only if you already have tickets.",
+      "afternoon": "Playground or the park. Children need the unscheduled part.",
+      "evening": "Dinner in. Pasta is a complete New York evening when you have a kitchen.",
+      "activities": [
+        "American Museum of Natural History if you are on the Upper West Side. If you are downtown, pick that museum and take the subway, or skip it and do the Statue of Liberty ferry only if you already have tickets.",
+        "Playground or the park. Children need the unscheduled part.",
+        "Dinner in. Pasta is a complete New York evening when you have a kitchen."
+      ],
+      "tips": "Do not add the Met after the Natural History. That is how family trips go sour.",
+      "wiki_title": "American Museum of Natural History",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/USA-NYC-American_Museum_of_Natural_History.JPG/960px-USA-NYC-American_Museum_of_Natural_History.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 365,
+        "page": "https://en.wikipedia.org/wiki/American_Museum_of_Natural_History",
+        "title": "American Museum of Natural History"
+      }
+    },
+    {
+      "day": 3,
+      "title": "One borough: Brooklyn",
+      "description": "Leave Manhattan for a day and come back to the same kitchen.",
+      "morning": "Subway to Brooklyn Heights. Walk the promenade.",
+      "afternoon": "A pizza in Brooklyn, then Prospect Park or a bookstore and home. You do not need DUMBO and Coney Island and a third neighborhood.",
+      "evening": "Cook again, or eat the leftovers. The subway home is the evening.",
+      "activities": [
+        "Subway to Brooklyn Heights. Walk the promenade.",
+        "A pizza in Brooklyn, then Prospect Park or a bookstore and home. You do not need DUMBO and Coney Island and a third neighborhood.",
+        "Cook again, or eat the leftovers. The subway home is the evening."
+      ],
+      "tips": "The promenade is windy. It is still the right Brooklyn hour.",
+      "wiki_title": "Brooklyn Heights",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Brooklyn_Heights_%2855268557434%29.jpg/960px-Brooklyn_Heights_%2855268557434%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Heights",
+        "title": "Brooklyn Heights"
+      }
+    },
+    {
+      "day": 4,
+      "title": "A slow morning and a train",
+      "description": "Leave without a farewell museum.",
+      "morning": "A park hour or a diner breakfast near the apartment. Use up the groceries.",
+      "afternoon": "Subway to the airport or a car if the luggage and the children require it. LaGuardia and JFK are not the same trip.",
+      "evening": "Eat before security from what you already bought.",
+      "activities": [
+        "A park hour or a diner breakfast near the apartment. Use up the groceries.",
+        "Subway to the airport or a car if the luggage and the children require it. LaGuardia and JFK are not the same trip.",
+        "Eat before security from what you already bought."
+      ],
+      "tips": "Sunday subway changes are real. Check the route that morning.",
+      "wiki_title": "Brooklyn Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 213,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+        "title": "Brooklyn Bridge"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Central Park",
+      "why": "The backyard, especially from the Upper West Side.",
+      "tip": "Enter at 72nd or 77th and do not try to see the whole park.",
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
+    },
+    {
+      "name": "American Museum of Natural History",
+      "why": "The one museum. Dinosaurs are enough.",
+      "tip": "Timed tickets. Two hours. Then leave.",
+      "wiki_title": "American Museum of Natural History",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/USA-NYC-American_Museum_of_Natural_History.JPG/960px-USA-NYC-American_Museum_of_Natural_History.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 365,
+        "page": "https://en.wikipedia.org/wiki/American_Museum_of_Natural_History",
+        "title": "American Museum of Natural History"
+      }
+    },
+    {
+      "name": "Brooklyn Heights",
+      "why": "The one borough outing: a promenade and a neighborhood.",
+      "tip": "Walk the height, eat, return. Do not add a checklist.",
+      "wiki_title": "Brooklyn Heights",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Brooklyn_Heights_%2855268557434%29.jpg/960px-Brooklyn_Heights_%2855268557434%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Heights",
+        "title": "Brooklyn Heights"
+      }
+    },
+    {
+      "name": "Brooklyn Bridge",
+      "why": "Best as a view from the promenade, or a walk if the group is fresh on a different day.",
+      "tip": "Midday in summer on the bridge itself is a crowd. The promenade view is the family version.",
+      "wiki_title": "Brooklyn Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 213,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+        "title": "Brooklyn Bridge"
+      }
+    },
+    {
+      "name": "Prospect Park (Brooklyn)",
+      "why": "The optional green hour after pizza, if Brooklyn Heights was not enough.",
+      "tip": "Use the playground near the entrance you came from. Do not cross the whole park out of duty.",
+      "wiki_title": "Prospect Park (Brooklyn)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Prospect_Park_New_York_October_2015_003.jpg/960px-Prospect_Park_New_York_October_2015_003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Prospect_Park_(Brooklyn)",
+        "title": "Prospect Park (Brooklyn)"
+      }
+    },
+    {
+      "name": "Statue of Liberty",
+      "why": "Only with ferry tickets you already hold. Otherwise see the skyline from Battery Park and move on.",
+      "tip": "The crown and the pedestal are separate, timed, and a long half-day.",
+      "wiki_title": "Statue of Liberty",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Front_view_of_Statue_of_Liberty_%28cropped%29.jpg/960px-Front_view_of_Statue_of_Liberty_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 981,
+        "page": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "title": "Statue of Liberty"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Central Park, one loop",
+      "detail": "From the Upper West Side into the park, south toward the lake or north toward the reservoir, and back. One direction.",
+      "distance": "About 3 km"
+    },
+    {
+      "name": "Brooklyn Heights Promenade",
+      "detail": "Subway to the Heights, along the promenade toward the bridge view, pizza, subway home.",
+      "distance": "A walkable afternoon"
+    },
+    {
+      "name": "Downtown to the park",
+      "detail": "If you are at the Residence Inn, the subway up to the museum and the park is the route. Do it once.",
+      "distance": "About 30 minutes on the train"
+    }
+  ],
+  "transport": "Subway, and walking. Buy a MetroCard or use OMNY. A car is for the airport if luggage demands it, not for Manhattan. Taxis with children are a tool when the subway stairs are impossible, not the default. Do not drive to Brooklyn Heights.",
+  "food": [
+    {
+      "name": "Pasta at the apartment",
+      "where": "Your kitchen",
+      "note": "The dinner that makes the hotel category worth it. One pot, early bedtime."
+    },
+    {
+      "name": "Pizza slice",
+      "where": "A neighborhood slice shop, or one sit-down pie in Brooklyn",
+      "note": "One slice each is a snack. A pie is dinner. Do not do both plus a restaurant."
+    },
+    {
+      "name": "Bagels",
+      "where": "A local shop in the morning",
+      "note": "The breakfast that is better than the groceries, one day. Eat it at the apartment if the shop has no seats."
+    },
+    {
+      "name": "Halal cart or a simple chicken dinner",
+      "where": "A cart if you are already out, or roast chicken from a grocery",
+      "note": "The not-cooking backup. Not every night."
+    }
+  ],
+  "tips": [
+    "One museum. The Natural History, or the ferry, or the Met. Not the set.",
+    "A kitchenette with two pans is enough. A room with a mini-fridge is not this search.",
+    "Brooklyn is one day. You still sleep in Manhattan, where the groceries are.",
+    "Times Square is a place you might change trains. It is not a hotel choice for a family that wants to sleep."
+  ],
+  "faqs": [
+    {
+      "question": "Is the Beacon a full kitchen?",
+      "answer": "It is a kitchenette suite: enough to make breakfast and a simple dinner. The Marmara's apartments are the fuller kitchen. Both beat a standard hotel room."
+    },
+    {
+      "question": "Can we do the Statue of Liberty and a museum?",
+      "answer": "Only by deleting the park time. Pick one ticketed thing on this trip."
+    },
+    {
+      "question": "Which airport is easier?",
+      "answer": "From the Upper West Side, neither is pleasant. A car service is reasonable on departure day. The subway is cheaper and harder with suitcases."
+    },
+    {
+      "question": "What does this cost?",
+      "answer": "A family suite with a kitchen in Manhattan is often $300–550. Cooking two dinners and breakfast is how it stays cheaper than four nights of restaurants."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Central Park",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
+    },
+    {
+      "name": "American Museum of Natural History",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "American Museum of Natural History",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/USA-NYC-American_Museum_of_Natural_History.JPG/960px-USA-NYC-American_Museum_of_Natural_History.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 365,
+        "page": "https://en.wikipedia.org/wiki/American_Museum_of_Natural_History",
+        "title": "American Museum of Natural History"
+      }
+    },
+    {
+      "name": "Brooklyn Heights",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Brooklyn Heights",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Brooklyn_Heights_%2855268557434%29.jpg/960px-Brooklyn_Heights_%2855268557434%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Heights",
+        "title": "Brooklyn Heights"
+      }
+    },
+    {
+      "name": "Brooklyn Bridge",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Brooklyn Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 213,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+        "title": "Brooklyn Bridge"
+      }
+    },
+    {
+      "name": "Prospect Park",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Prospect Park (Brooklyn)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Prospect_Park_New_York_October_2015_003.jpg/960px-Prospect_Park_New_York_October_2015_003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Prospect_Park_(Brooklyn)",
+        "title": "Prospect Park (Brooklyn)"
+      }
+    }
+  ],
+  "budget_notes": "The suite is the cost, often $300–550 in ordinary weeks and more in December and school holidays. Groceries for breakfast and two dinners matter more than another attraction. One museum ticket per person is the planned extra. Subway fares are small. A car to the airport is the right place to spend, if you spend on transport at all.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Central Park",
+    "page": "https://en.wikipedia.org/wiki/Central_Park"
+  }
+}

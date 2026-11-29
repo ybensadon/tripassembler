@@ -1,0 +1,364 @@
+{
+  "slug": "hakone-day-trips-from-tokyo",
+  "title": "Hakone and Nature Day Trips from Tokyo",
+  "location": "Tokyo, Japan",
+  "summary": "A Fuji view from a Shinjuku window is rare and usually a cloud. This trip puts the mountain day in Hakone or Kawaguchiko and keeps Meiji Jingu for the city morning.",
+  "who": "Travelers who want trees, water, and a ryokan night, and who will not pay extra for a Fuji view that is not there.",
+  "best_time": "Late October to November for clear air, and late March to April for blossom. Fuji is a winter-morning rumor even then. June is rain. August is humid.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Hakone, not a city window",
+  "budget": {
+    "lodging_per_night": "$300–900",
+    "per_day_total": "$450–1,100"
+  },
+  "constraints": [
+    "Hakone and Nature Day Trips from Tokyo",
+    "No fake Fuji-view Shinjuku room",
+    "One Hakone night",
+    "Clouds are the normal Fuji forecast"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Marunouchi",
+      "why": "Palace Hotel Tokyo faces the palace moat and gardens. That is a real green view in the city, and it is not a mountain."
+    },
+    {
+      "name": "Gora, Hakone",
+      "why": "Gora Kadan is a hillside ryokan a few minutes from Gora Station. You are here for one night, for the bath and the hills, not for a guaranteed volcano."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Gora Kadan",
+      "area": "Gora, Hakone",
+      "why": "A real Hakone ryokan on the former grounds of an imperial villa. Kaiseki, a shared grand bath, and private open-air baths only in select rooms. The view is Hakone's hills. Fuji is not the product. Rates are per person and include meals.",
+      "price_range": "$500–1,200 per person",
+      "url": "https://www.google.com/maps/search/?api=1&query=Gora%20Kadan%20Hakone",
+      "url_kind": "map"
+    },
+    {
+      "name": "Palace Hotel Tokyo",
+      "area": "Marunouchi",
+      "why": "Beside the Imperial Palace moat. Many rooms look at water and pine, which is the honest city version of a nature view. Use it for the Tokyo nights of this split stay.",
+      "price_range": "$400–800",
+      "url": "https://www.google.com/maps/search/?api=1&query=Palace%20Hotel%20Tokyo%20Tokyo",
+      "url_kind": "map"
+    },
+    {
+      "name": "Hotel Chinzanso Tokyo",
+      "area": "Mejiro",
+      "why": "A large historic garden in the city, with the hotel set in it. Choose this instead of Hakone only if you do not want to change hotels. It is a garden, not a Fuji lookout.",
+      "price_range": "$300–700",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Chinzanso%20Tokyo%20Tokyo",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "The city's own forest",
+      "description": "Stay in Tokyo and use the parks, which do not depend on the weather over Fuji.",
+      "morning": "Meiji Shrine in the morning, before the wedding groups fill the path.",
+      "afternoon": "Shinjuku Gyo-en in the afternoon. Two gardens in one day is the right amount of nature without a train to the mountains.",
+      "evening": "Dinner near the hotel. If you are at the Palace Hotel, the lights on the moat are the evening view.",
+      "activities": [
+        "Meiji Shrine in the morning, before the wedding groups fill the path.",
+        "Shinjuku Gyo-en in the afternoon. Two gardens in one day is the right amount of nature without a train to the mountains.",
+        "Dinner near the hotel. If you are at the Palace Hotel, the lights on the moat are the evening view."
+      ],
+      "tips": "Gyo-en has opening hours and a closing time. Do not arrive at 4 p.m. and expect a long wander.",
+      "wiki_title": "Meiji Shrine",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/960px-Meiji_Jingu_2023-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Meiji_Shrine",
+        "title": "Meiji Shrine"
+      }
+    },
+    {
+      "day": 2,
+      "title": "To Hakone, without a Fuji promise",
+      "description": "One smooth train to the hills, and a ryokan night.",
+      "morning": "Odakyu Romancecar from Shinjuku to Hakone-Yumoto, then the mountain railway toward Gora. It takes the morning.",
+      "afternoon": "A lake loop only if the timing is kind: a short look at Lake Ashi, then check in. Do not stack the pirate ship, the ropeway, and a hike before a kaiseki dinner.",
+      "evening": "Dinner and the bath at Gora Kadan. Private outdoor baths are not in every room. Book that category if you need it, or use the shared bath.",
+      "activities": [
+        "Odakyu Romancecar from Shinjuku to Hakone-Yumoto, then the mountain railway toward Gora. It takes the morning.",
+        "A lake loop only if the timing is kind: a short look at Lake Ashi, then check in. Do not stack the pirate ship, the ropeway, and a hike before a kaiseki dinner.",
+        "Dinner and the bath at Gora Kadan. Private outdoor baths are not in every room. Book that category if you need it, or use the shared bath."
+      ],
+      "tips": "Luggage can go ahead with a delivery service if you do not want it on the mountain train. Ask the Tokyo hotel the day before.",
+      "wiki_title": "Hakone",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/960px-View_of_Mount_Fuji_from_Lake_Ashi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Hakone",
+        "title": "Hakone"
+      }
+    },
+    {
+      "day": 3,
+      "title": "Hakone morning, Tokyo evening",
+      "description": "Leave the ryokan after breakfast and be back in the city for the night.",
+      "morning": "A short walk near Gora or the Hakone Open-Air Museum if the weather is decent. Skip it if you would be rushing the bath you paid for.",
+      "afternoon": "Train back to Tokyo. Check into Palace Hotel or Chinzanso.",
+      "evening": "A simple dinner. You ate a large ryokan meal last night. Noodles are the right correction.",
+      "activities": [
+        "A short walk near Gora or the Hakone Open-Air Museum if the weather is decent. Skip it if you would be rushing the bath you paid for.",
+        "Train back to Tokyo. Check into Palace Hotel or Chinzanso.",
+        "A simple dinner. You ate a large ryokan meal last night. Noodles are the right correction."
+      ],
+      "tips": "Cloud on the ropeway is common. If you cannot see across the valley, you still had the ryokan. Do not wait all day for Fuji.",
+      "wiki_title": "Lake Ashi",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/260505_Moto-Hakone_Hakone_Japan01s3.jpg/960px-260505_Moto-Hakone_Hakone_Japan01s3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Lake_Ashi",
+        "title": "Lake Ashi"
+      }
+    },
+    {
+      "day": 4,
+      "title": "Palace garden, or the Chinzanso trees",
+      "description": "A last nature morning that is in Tokyo on purpose.",
+      "morning": "If you are at the Palace Hotel, walk the outer gardens of the Imperial Palace. If you are at Chinzanso, use the hotel garden and do not add a crossing of the city.",
+      "afternoon": "A konbini or hotel lunch and the airport train.",
+      "evening": "Haneda is the easier airport from central Tokyo. Narita needs more margin.",
+      "activities": [
+        "If you are at the Palace Hotel, walk the outer gardens of the Imperial Palace. If you are at Chinzanso, use the hotel garden and do not add a crossing of the city.",
+        "A konbini or hotel lunch and the airport train.",
+        "Haneda is the easier airport from central Tokyo. Narita needs more margin."
+      ],
+      "tips": "There is no Fuji stop on the way to the airport that is worth missing a flight for.",
+      "wiki_title": "Tokyo Imperial Palace",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Seimon_Ishibashi.JPG/960px-Seimon_Ishibashi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Tokyo_Imperial_Palace",
+        "title": "Tokyo Imperial Palace"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Meiji Shrine",
+      "why": "The city forest. It does not require a clear view of anything distant.",
+      "tip": "Early morning. The iris garden is seasonal and separate.",
+      "wiki_title": "Meiji Shrine",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/960px-Meiji_Jingu_2023-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Meiji_Shrine",
+        "title": "Meiji Shrine"
+      }
+    },
+    {
+      "name": "Shinjuku Gyo-en",
+      "why": "Lawn, greenhouse, and a planned landscape. The city's best easy nature after the shrine.",
+      "tip": "A ticket and a closing time. Go after the shrine, not after dark.",
+      "wiki_title": "Shinjuku Gyo-en",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG/960px-Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 417,
+        "page": "https://en.wikipedia.org/wiki/Shinjuku_Gyo-en",
+        "title": "Shinjuku Gyo-en"
+      }
+    },
+    {
+      "name": "Hakone",
+      "why": "The mountain night. Hills, baths, and a lake if you have the hours.",
+      "tip": "One night is the shape of this trip. A day trip from Tokyo is the backup.",
+      "wiki_title": "Hakone",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/960px-View_of_Mount_Fuji_from_Lake_Ashi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Hakone",
+        "title": "Hakone"
+      }
+    },
+    {
+      "name": "Lake Ashi",
+      "why": "The lake in Hakone, with a chance of Fuji and a better chance of cloud.",
+      "tip": "If the peak is hidden, look at the lake and leave. Do not reorganize the trip around a rumor.",
+      "wiki_title": "Lake Ashi",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/260505_Moto-Hakone_Hakone_Japan01s3.jpg/960px-260505_Moto-Hakone_Hakone_Japan01s3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Lake_Ashi",
+        "title": "Lake Ashi"
+      }
+    },
+    {
+      "name": "Tokyo Imperial Palace outer gardens",
+      "why": "Moat, pine, and a flat walk beside the Palace Hotel.",
+      "tip": "You are walking the public edge, not touring the private palace.",
+      "wiki_title": "Tokyo Imperial Palace",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Seimon_Ishibashi.JPG/960px-Seimon_Ishibashi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Tokyo_Imperial_Palace",
+        "title": "Tokyo Imperial Palace"
+      }
+    },
+    {
+      "name": "Mount Fuji",
+      "why": "The mountain you may not see. Named here so the trip can be honest about it.",
+      "tip": "Clear winter mornings are the best odds. Most days, something is in the way.",
+      "wiki_title": "Mount Fuji",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 313,
+        "page": "https://en.wikipedia.org/wiki/Mount_Fuji",
+        "title": "Mount Fuji"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Romancecar to Hakone",
+      "detail": "Shinjuku to Hakone-Yumoto, then the Tozan line up to Gora. The scenic part is the climb after Yumoto.",
+      "distance": "About 2 hours to Gora"
+    },
+    {
+      "name": "Meiji to the station",
+      "detail": "A walk out of the shrine grounds toward Harajuku or Sendagaya. Trees, then the city again.",
+      "distance": "20–30 minutes"
+    },
+    {
+      "name": "Palace moat loop",
+      "detail": "A flat walk along the Imperial Palace's east gardens and moat. The nature view from the Tokyo hotel, at ground level.",
+      "distance": "About 3 km"
+    }
+  ],
+  "transport": "Trains. The Romancecar needs a limited-express ticket plus the fare; buy it in the Odakyu app or at Shinjuku. A Hakone Freepass can be worth it if you will ride the mountain line, a bus, and a boat. A car is unnecessary and parking in both places is a chore. Luggage forwarding between the Tokyo hotel and the ryokan is the calm way to do the split night.",
+  "food": [
+    {
+      "name": "Kaiseki",
+      "where": "Gora Kadan, in the room or a private dining room",
+      "note": "This is the Hakone dinner, included in the ryokan rate. Show up hungry and do not book a second dinner."
+    },
+    {
+      "name": "Ryokan breakfast",
+      "where": "Gora Kadan",
+      "note": "Fish, rice, pickles. It is a meal. Eat it before the train back."
+    },
+    {
+      "name": "Noodles in Tokyo",
+      "where": "A soba or ramen shop near Tokyo Station or Mejiro",
+      "note": "The night you return from Hakone. Small, quick, and not another banquet."
+    },
+    {
+      "name": "Konbini breakfast",
+      "where": "The Tokyo mornings",
+      "note": "On the days you are not at the ryokan, rice balls and coffee are enough before a garden."
+    }
+  ],
+  "tips": [
+    "Do not buy a Shinjuku 'Fuji view' room unless the hotel will put the direction in writing. Even then, cloud hides the mountain most days, and summer haze hides it more.",
+    "Gora Kadan's private open-air bath is a room category, not a promise on every door. The shared bath is still the ryokan.",
+    "Ryokan rates are per person and include dinner and breakfast. Compare them with a hotel room plus two meals, not with a bare room rate.",
+    "One Hakone night is enough inside four nights. Two nights is a Hakone trip. Zero nights is a Tokyo park trip, which is the Chinzanso version."
+  ],
+  "faqs": [
+    {
+      "question": "Will I see Mount Fuji?",
+      "answer": "Maybe, from the Hakone side, on a clear day. Plan as if you will not. The ryokan and the Tokyo gardens still work in cloud."
+    },
+    {
+      "question": "Can I do Kawaguchiko instead?",
+      "answer": "Yes, as a different long day from Tokyo, about two hours each way. This itinerary chooses Hakone because the ryokan night fits. Doing both is too much."
+    },
+    {
+      "question": "Is Hakone Kowakien the same idea?",
+      "answer": "No. Kowakien is the large onsen and theme-park side of Hakone. Gora Kadan is the quiet ryokan."
+    },
+    {
+      "question": "What if I do not want to change hotels?",
+      "answer": "Stay at Chinzanso or the Palace Hotel all four nights, keep Meiji and Gyo-en, and treat Hakone as a day trip. You will have less of the bath and none of the rush."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Meiji Shrine",
+      "city": "Tokyo",
+      "country": "Japan",
+      "wiki_title": "Meiji Shrine",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/960px-Meiji_Jingu_2023-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Meiji_Shrine",
+        "title": "Meiji Shrine"
+      }
+    },
+    {
+      "name": "Shinjuku Gyo-en",
+      "city": "Tokyo",
+      "country": "Japan",
+      "wiki_title": "Shinjuku Gyo-en",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG/960px-Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 417,
+        "page": "https://en.wikipedia.org/wiki/Shinjuku_Gyo-en",
+        "title": "Shinjuku Gyo-en"
+      }
+    },
+    {
+      "name": "Hakone",
+      "city": "Hakone",
+      "country": "Japan",
+      "wiki_title": "Hakone",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/960px-View_of_Mount_Fuji_from_Lake_Ashi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Hakone",
+        "title": "Hakone"
+      }
+    },
+    {
+      "name": "Lake Ashi",
+      "city": "Hakone",
+      "country": "Japan",
+      "wiki_title": "Lake Ashi",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/260505_Moto-Hakone_Hakone_Japan01s3.jpg/960px-260505_Moto-Hakone_Hakone_Japan01s3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Lake_Ashi",
+        "title": "Lake Ashi"
+      }
+    },
+    {
+      "name": "Tokyo Imperial Palace",
+      "city": "Tokyo",
+      "country": "Japan",
+      "wiki_title": "Tokyo Imperial Palace",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Seimon_Ishibashi.JPG/960px-Seimon_Ishibashi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Tokyo_Imperial_Palace",
+        "title": "Tokyo Imperial Palace"
+      }
+    }
+  ],
+  "budget_notes": "The Hakone night is the expensive one, often priced per person with two meals, so a couple can spend as much as a serious Tokyo hotel or more. Palace Hotel and Chinzanso are luxury city rates. Trains are cheap. The Hakone Freepass and a kaiseki that is already in the rate are the budget. Do not add a Fuji sightseeing ticket on top and expect the mountain to cooperate.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/960px-Meiji_Jingu_2023-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Meiji Shrine",
+    "page": "https://en.wikipedia.org/wiki/Meiji_Shrine"
+  }
+}

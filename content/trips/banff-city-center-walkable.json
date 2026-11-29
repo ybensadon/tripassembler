@@ -1,0 +1,363 @@
+{
+  "slug": "banff-city-center-walkable",
+  "title": "Best Walkable Hotels in Banff Town",
+  "location": "Banff, Canada",
+  "summary": "Four nights in the town of Banff, which is small enough to walk. Moose Hotel, the Fox, and the Banff Inn are on the street grid. Fairmont Banff Springs is the famous castle up the hill, a shuttle or a long walk, so it is not the hotel for this page. One day goes to Lake Louise by bus, because the parking lot is not a plan.",
+  "who": "Travelers who want to step out to dinner and do not want a car sitting in a parkade.",
+  "best_time": "June to September for the lakes and the long days, with the crowds that implies. Late September is calmer. Winter is a ski trip and a different walk, icy and early-dark.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · In town on foot · Lake Louise by bus",
+  "budget": {
+    "lodging_per_night": "$180–400",
+    "per_day_total": "$280–460"
+  },
+  "constraints": [
+    "Sleep in town",
+    "No car required",
+    "Lake Louise parking is not the plan"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Banff Avenue",
+      "why": "The whole walkable town: restaurants, the river, and the shops. Moose, Fox, and Banff Inn are here. You can be at dinner in five or fifteen minutes."
+    },
+    {
+      "name": "The hill, which this page does not sleep on",
+      "why": "Banff Springs sits above the Bow. Go up for a look if you want. Sleeping there means a Roam bus back to dinner or a walk you will do once."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Moose Hotel & Suites",
+      "area": "Banff Avenue",
+      "why": "At the edge of downtown, so the town is a walk. Rooftop hot pools look at the mountains and are shared. Suites exist if you need more than a room. This is the walkable luxury pick.",
+      "price_range": "$250–450",
+      "url": "https://www.google.com/maps/search/?api=1&query=Moose%20Hotel%20%26%20Suites%20Banff",
+      "url_kind": "map"
+    },
+    {
+      "name": "Fox Hotel & Suites",
+      "area": "Banff Avenue",
+      "why": "On the main street, with a grotto-style pool that is shared. You can do the whole trip from the door without a car.",
+      "price_range": "$200–400",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fox%20Hotel%20%26%20Suites%20Banff",
+      "url_kind": "map"
+    },
+    {
+      "name": "Banff Inn",
+      "area": "Banff Avenue",
+      "why": "A simpler in-town hotel. Less famous than the castle, and much more walkable than the castle. The right room if the other two are priced like a weekend and you still want the street.",
+      "price_range": "$140–280",
+      "url": "https://www.google.com/maps/search/?api=1&query=Banff%20Inn%20Banff",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Learn a town you can cross",
+      "description": "Arrive and walk until the map is in your feet.",
+      "morning": "Check in. Walk Banff Avenue to the Bow River and back by a side street.",
+      "afternoon": "Tunnel Mountain if you still have daylight and energy. The summit trail is short and steep, and the view is the town in its hole.",
+      "evening": "Dinner on the avenue. You can walk home. That is the product.",
+      "activities": [
+        "Check in. Walk Banff Avenue to the Bow River and back by a side street.",
+        "Tunnel Mountain if you still have daylight and energy. The summit trail is short and steep, and the view is the town in its hole.",
+        "Dinner on the avenue. You can walk home. That is the product."
+      ],
+      "tips": "The Tunnel Mountain trail is a workout, not a stroll in sandals.",
+      "wiki_title": "Tunnel Mountain",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Banff_from_Sulphur_Mtn_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 431,
+        "height": 295,
+        "page": "https://en.wikipedia.org/wiki/Tunnel_Mountain",
+        "title": "Tunnel Mountain"
+      }
+    },
+    {
+      "day": 2,
+      "title": "Lake Louise, by bus",
+      "description": "The famous lake, without the fantasy of an empty parking lot.",
+      "morning": "Roam transit, or the Parks Canada shuttle in peak season, from Banff to Lake Louise. Go early.",
+      "afternoon": "Walk the lakeshore. Do not start the big hike unless you meant to. The rockpile view is the short version.",
+      "evening": "Bus back in time for a normal dinner in town. The lake after 5 p.m. is lovely and the bus schedule is the constraint.",
+      "activities": [
+        "Roam transit, or the Parks Canada shuttle in peak season, from Banff to Lake Louise. Go early.",
+        "Walk the lakeshore. Do not start the big hike unless you meant to. The rockpile view is the short version.",
+        "Bus back in time for a normal dinner in town. The lake after 5 p.m. is lovely and the bus schedule is the constraint."
+      ],
+      "tips": "In summer the Lake Louise lot reserves and then fills. A car does not solve a full lot. The bus is the honest ticket.",
+      "wiki_title": "Lake Louise, Alberta",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Lake_Louise_17092005_%28cropped%29.jpg/960px-Lake_Louise_17092005_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 435,
+        "page": "https://en.wikipedia.org/wiki/Lake_Louise,_Alberta",
+        "title": "Lake Louise, Alberta"
+      }
+    },
+    {
+      "day": 3,
+      "title": "A canyon, early",
+      "description": "Johnston Canyon before the tour buses, then a quiet afternoon.",
+      "morning": "Early Roam or a short taxi to Johnston Canyon. Walk the lower falls. The upper falls are farther and worth it if the catwalk is not already jammed.",
+      "afternoon": "Back to town for a late lunch and a free afternoon. The hot pools at the hotel, a nap, a bookshop.",
+      "evening": "Dinner somewhere you have already walked past and liked. No itinerary for the evening.",
+      "activities": [
+        "Early Roam or a short taxi to Johnston Canyon. Walk the lower falls. The upper falls are farther and worth it if the catwalk is not already jammed.",
+        "Back to town for a late lunch and a free afternoon. The hot pools at the hotel, a nap, a bookshop.",
+        "Dinner somewhere you have already walked past and liked. No itinerary for the evening."
+      ],
+      "tips": "The canyon is ice in winter and a crowd in July. Early is the only fix you control.",
+      "wiki_title": "Johnston Creek (Alberta)",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/JohnstonCanyonUpperFalls.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 533,
+        "height": 800,
+        "page": "https://en.wikipedia.org/wiki/Johnston_Creek_(Alberta)",
+        "title": "Johnston Creek (Alberta)"
+      }
+    },
+    {
+      "day": 4,
+      "title": "The river, then the castle as a visit",
+      "description": "Leave from town. Look at the famous hotel without sleeping in it.",
+      "morning": "A morning walk on the Bow River trail.",
+      "afternoon": "If you want the castle, take the Roam bus up to Fairmont Banff Springs, walk the public view, and come back down. Then the airport or the train city.",
+      "evening": "Calgary is about an hour and a half by the Banff Airporter or a similar bus. Do not miss it because you were still on Tunnel Mountain.",
+      "activities": [
+        "A morning walk on the Bow River trail.",
+        "If you want the castle, take the Roam bus up to Fairmont Banff Springs, walk the public view, and come back down. Then the airport or the train city.",
+        "Calgary is about an hour and a half by the Banff Airporter or a similar bus. Do not miss it because you were still on Tunnel Mountain."
+      ],
+      "tips": "The walk from town up to the castle is longer and steeper than it looks on a postcard.",
+      "wiki_title": "Banff Springs Hotel",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+        "title": "Banff Springs Hotel"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Tunnel Mountain",
+      "why": "The short steep walk above town. The view is Banff itself.",
+      "tip": "Go up in the morning. Come down the same way.",
+      "wiki_title": "Tunnel Mountain",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Banff_from_Sulphur_Mtn_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 431,
+        "height": 295,
+        "page": "https://en.wikipedia.org/wiki/Tunnel_Mountain",
+        "title": "Tunnel Mountain"
+      }
+    },
+    {
+      "name": "Lake Louise, Alberta",
+      "why": "The turquoise lake. The day trip, not the bedroom.",
+      "tip": "Bus or shuttle. The lakeshore path is the visit. Agnes is a hike you opt into.",
+      "wiki_title": "Lake Louise, Alberta",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Lake_Louise_17092005_%28cropped%29.jpg/960px-Lake_Louise_17092005_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 435,
+        "page": "https://en.wikipedia.org/wiki/Lake_Louise,_Alberta",
+        "title": "Lake Louise, Alberta"
+      }
+    },
+    {
+      "name": "Johnston Creek (Alberta)",
+      "why": "The canyon with the catwalk and the falls.",
+      "tip": "Early. The lower falls are enough if the upper trail is a queue.",
+      "wiki_title": "Johnston Creek (Alberta)",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/JohnstonCanyonUpperFalls.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 533,
+        "height": 800,
+        "page": "https://en.wikipedia.org/wiki/Johnston_Creek_(Alberta)",
+        "title": "Johnston Creek (Alberta)"
+      }
+    },
+    {
+      "name": "Bow River",
+      "why": "The river at the bottom of town. The easiest beautiful walk.",
+      "tip": "Evening light is kind. You can be back at dinner in minutes.",
+      "wiki_title": "Bow River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bow_River_1.jpg/960px-Bow_River_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Bow_River",
+        "title": "Bow River"
+      }
+    },
+    {
+      "name": "Banff Springs Hotel",
+      "why": "The castle, visited by bus from a hotel that is actually in town.",
+      "tip": "See the view. Do not move your luggage up the hill for one photo.",
+      "wiki_title": "Banff Springs Hotel",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+        "title": "Banff Springs Hotel"
+      }
+    },
+    {
+      "name": "Banff Upper Hot Springs",
+      "why": "A public soak on Sulphur Mountain, if you want a bath that is not your hotel pool.",
+      "tip": "It is a bus or a taxi. The water is a soak, not a swim.",
+      "wiki_title": "Banff Upper Hot Springs",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Upper_Springs_Bathhouse_from_SE.jpg/960px-Upper_Springs_Bathhouse_from_SE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 400,
+        "page": "https://en.wikipedia.org/wiki/Banff_Upper_Hot_Springs",
+        "title": "Banff Upper Hot Springs"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Bow River trail",
+      "detail": "From downtown along the river toward the falls or just out and back. Flat, and the reason a car is unnecessary.",
+      "distance": "2–6 km"
+    },
+    {
+      "name": "Tunnel Mountain Summit",
+      "detail": "The switchback trail above the east end of town. Short, steep, and the local view.",
+      "distance": "About 4 km round trip"
+    },
+    {
+      "name": "Roam to Lake Louise",
+      "detail": "The bus from Banff town to the lake and back. The scenic part starts when the road climbs out of the valley.",
+      "distance": "About an hour each way, plus waiting"
+    }
+  ],
+  "transport": "Walk in town. Roam transit for Lake Louise, the canyon, the cave-and-basin side, and the castle. The Parks Canada shuttle is the peak-season tool for Lake Louise and, separately, for Moraine Lake, which this page does not promise. A car is optional and often worse because of parking. Calgary Airport is a booked bus, about ninety minutes.",
+  "food": [
+    {
+      "name": "A proper dinner on Banff Avenue",
+      "where": "A restaurant you can walk to",
+      "note": "Alberta beef or a simple pasta. Book the popular rooms. Walk home."
+    },
+    {
+      "name": "Bakery breakfast",
+      "where": "A bakery in town, early",
+      "note": "Coffee and something substantial before the Louise bus. Hotel breakfast is the backup."
+    },
+    {
+      "name": "A packed lunch",
+      "where": "For Lake Louise",
+      "note": "The lakeside kiosks are limited and priced like a viewpoint. Carry a sandwich."
+    },
+    {
+      "name": "A casual second dinner",
+      "where": "Anywhere you liked the look of, on the canyon day",
+      "note": "You do not need a tasting menu after a morning on a catwalk."
+    }
+  ],
+  "tips": [
+    "Fairmont Banff Springs is a sight on this trip, not the bed. The walk up from town is a hike in disguise.",
+    "Lake Louise in summer is a reservation problem. Use the bus. Arriving in a rental car at 11 a.m. is how people miss the lake.",
+    "This page does not schedule Moraine Lake. The road is closed to private cars and the shuttle books out. Do not add it the night before.",
+    "Town is walkable and dinner is close. That is true. It is still a mountain town: a jacket, even in July, belongs in the bag."
+  ],
+  "faqs": [
+    {
+      "question": "Can I walk to the Banff Springs Hotel?",
+      "answer": "You can, and it is uphill the whole way back. The Roam bus is the intended version. Sleep in town instead."
+    },
+    {
+      "question": "Do I need a car?",
+      "answer": "No. Roam and your feet cover this itinerary. A car helps only if you are leaving the town-and-Louise pattern."
+    },
+    {
+      "question": "Is Moraine Lake on the way to Louise?",
+      "answer": "It is a separate road, and you cannot just drive up it. It is not part of this four-night walk."
+    },
+    {
+      "question": "Are the hotel pools private?",
+      "answer": "No. Moose's rooftop pools and the Fox's grotto pool are shared. They are still a good end to a cold walk."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Tunnel Mountain",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Tunnel Mountain",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Banff_from_Sulphur_Mtn_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 431,
+        "height": 295,
+        "page": "https://en.wikipedia.org/wiki/Tunnel_Mountain",
+        "title": "Tunnel Mountain"
+      }
+    },
+    {
+      "name": "Lake Louise",
+      "city": "Lake Louise",
+      "country": "Canada",
+      "wiki_title": "Lake Louise, Alberta",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Lake_Louise_17092005_%28cropped%29.jpg/960px-Lake_Louise_17092005_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 435,
+        "page": "https://en.wikipedia.org/wiki/Lake_Louise,_Alberta",
+        "title": "Lake Louise, Alberta"
+      }
+    },
+    {
+      "name": "Johnston Canyon",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Johnston Creek (Alberta)",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/JohnstonCanyonUpperFalls.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 533,
+        "height": 800,
+        "page": "https://en.wikipedia.org/wiki/Johnston_Creek_(Alberta)",
+        "title": "Johnston Creek (Alberta)"
+      }
+    },
+    {
+      "name": "Bow River",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Bow River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bow_River_1.jpg/960px-Bow_River_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Bow_River",
+        "title": "Bow River"
+      }
+    },
+    {
+      "name": "Banff Springs Hotel",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Banff Springs Hotel",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+        "title": "Banff Springs Hotel"
+      }
+    }
+  ],
+  "budget_notes": "An in-town room is often $180–400, more on July and August weekends. The bus is cheap next to a rental car and a parkade. Lake Louise itself is a park pass plus the transit. Dinners on the avenue add up; one booked meal and one casual meal is the sane split. The castle is free to look at from the public side.",
+  "card_image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Banff_from_Sulphur_Mtn_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "title": "Tunnel Mountain",
+    "page": "https://en.wikipedia.org/wiki/Tunnel_Mountain"
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "slug": "new-york-pet-friendly",
+  "title": "Best Pet-Friendly Hotels in New York",
+  "location": "New York, United States",
+  "summary": "Four nights at hotels that publish a dog policy, in a city where many apartment buildings do not allow dogs at all. Loews Regency takes two pets for a flat stay fee. The Pierre takes small dogs and charges by the night. Archer takes one small dog and a cleaning deposit. The walks are park edges and dog runs, not a march up Fifth Avenue.",
+  "who": "People bringing a dog who need a hotel that will say yes in writing, and a plan that does not depend on restaurant patios.",
+  "best_time": "April to June, and September to October, when the pavement is not brutal and the parks are pleasant. July heat and January salt are both hard on paws.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Hotels that allow dogs · Dog runs, not building bans",
+  "budget": {
+    "lodging_per_night": "$300–800",
+    "per_day_total": "$450–950"
+  },
+  "constraints": [
+    "Published pet policy",
+    "Weight and fee confirmed",
+    "Many buildings say no; these hotels do not"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Upper East Side at 61st",
+      "why": "Loews Regency and The Pierre are next to Central Park. This is the easiest serious walk in the city."
+    },
+    {
+      "name": "West 38th Street",
+      "why": "Archer is in the Garment District, which is not romantic and is practical. The Madison Square dog run is about a mile south."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Loews Regency New York",
+      "area": "Park Avenue at 61st",
+      "why": "A famous pet hotel. Up to two pets, a one-time fee of $150 per stay, and no weight limit on the hotel's own policy page. Bowls and a pet menu. You are across from Central Park.",
+      "price_range": "$400–800",
+      "url": "https://www.google.com/maps/search/?api=1&query=Loews%20Regency%20New%20York%20New%20York",
+      "url_kind": "map"
+    },
+    {
+      "name": "The Pierre",
+      "area": "Fifth Avenue at 61st",
+      "why": "Dogs only, up to 15 pounds, no more than two, at $75 per dog per night. Not in the restaurants or the fitness center. Dogs cannot be left alone in the room. You sign a waiver. Central Park is the walk.",
+      "price_range": "$500–1,000",
+      "url": "https://www.google.com/maps/search/?api=1&query=The%20Pierre%20New%20York",
+      "url_kind": "map"
+    },
+    {
+      "name": "Archer Hotel New York",
+      "area": "45 West 38th Street",
+      "why": "One dog up to 15 pounds and a $250 nonrefundable cleaning deposit per stay. The house policy allows an emotional-support dog up to 50 pounds and another page says 15. Confirm which limit they will honor. Service animals are not charged.",
+      "price_range": "$250–500",
+      "url": "https://www.google.com/maps/search/?api=1&query=Archer%20Hotel%20New%20York%20New%20York",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "A short walk and the rules",
+      "description": "Confirm the fee, the weight, and where the dog can go, then keep the first walk easy.",
+      "morning": "Check in. Ask which elevator and which door. At the Pierre, remember the dog cannot be left alone.",
+      "afternoon": "A first walk on the park edge if you are at 61st, or a short block loop if you are at Archer. Do not aim for a skyline.",
+      "evening": "Dinner. Most of these dining rooms do not allow dogs. One person stays, or you use room service, or you eat at an outdoor table that has said yes.",
+      "activities": [
+        "Check in. Ask which elevator and which door. At the Pierre, remember the dog cannot be left alone.",
+        "A first walk on the park edge if you are at 61st, or a short block loop if you are at Archer. Do not aim for a skyline.",
+        "Dinner. Most of these dining rooms do not allow dogs. One person stays, or you use room service, or you eat at an outdoor table that has said yes."
+      ],
+      "tips": "Pavement in summer: test it with your hand. Paw burns are the stupid injury.",
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
+    },
+    {
+      "day": 2,
+      "title": "The park, properly",
+      "description": "The best walk in the city is Central Park, on a leash, with water.",
+      "morning": "Enter near 61st or subway up from 38th Street. Walk the drive or a path along the south end. The Ramble is tangled and not the best first dog walk.",
+      "afternoon": "A rest in the room during the hottest or coldest part of the day. Dogs need the off-hours too.",
+      "evening": "Madison Square's dog run if you want an off-leash hour and your dog is a dog-run dog. Otherwise repeat a calmer park edge.",
+      "activities": [
+        "Enter near 61st or subway up from 38th Street. Walk the drive or a path along the south end. The Ramble is tangled and not the best first dog walk.",
+        "A rest in the room during the hottest or coldest part of the day. Dogs need the off-hours too.",
+        "Madison Square's dog run if you want an off-leash hour and your dog is a dog-run dog. Otherwise repeat a calmer park edge."
+      ],
+      "tips": "Dog runs have their own rules and busy times. A leash walk is the default.",
+      "wiki_title": "Madison Square and Madison Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Madison_Square_Park_from_Above_at_Night_New_York_City.jpg/960px-Madison_Square_Park_from_Above_at_Night_New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 441,
+        "page": "https://en.wikipedia.org/wiki/Madison_Square_and_Madison_Square_Park",
+        "title": "Madison Square and Madison Square Park"
+      }
+    },
+    {
+      "day": 3,
+      "title": "Downtown, with an exit",
+      "description": "A neighborhood walk that includes a plan for when the dog has had enough.",
+      "morning": "Tompkins Square Park has a historic dog run. Go if a downtown hour sounds good, by subway only if the dog is subway-calm. Many dogs should take a car.",
+      "afternoon": "Leave before it becomes an endurance event. A bookstore or a coffee for the human, then home.",
+      "evening": "Night walk near the hotel only. New York at night is fine on a known block and pointless as a tour with a tired dog.",
+      "activities": [
+        "Tompkins Square Park has a historic dog run. Go if a downtown hour sounds good, by subway only if the dog is subway-calm. Many dogs should take a car.",
+        "Leave before it becomes an endurance event. A bookstore or a coffee for the human, then home.",
+        "Night walk near the hotel only. New York at night is fine on a known block and pointless as a tour with a tired dog."
+      ],
+      "tips": "Not every taxi will take a dog cheerfully. A car service you have already told is kinder.",
+      "wiki_title": "Tompkins Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tompkins_Square_Park.JPG/960px-Tompkins_Square_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Tompkins_Square_Park",
+        "title": "Tompkins Square Park"
+      }
+    },
+    {
+      "day": 4,
+      "title": "One last park edge",
+      "description": "Departure is a car, not a subway with a crate and a suitcase.",
+      "morning": "A morning walk. If you are flying, this walk is short.",
+      "afternoon": "Car to the airport. Tell them there is a dog when you book it.",
+      "evening": "Papers, water, and a towel. Eat.",
+      "activities": [
+        "A morning walk. If you are flying, this walk is short.",
+        "Car to the airport. Tell them there is a dog when you book it.",
+        "Papers, water, and a towel. Eat."
+      ],
+      "tips": "Do not plan the Statue of Liberty. The ferry is not a dog plan.",
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Central Park",
+      "why": "The walk. South end from 61st is enough; the whole park is not the assignment.",
+      "tip": "Leash laws apply. Carry water and bags.",
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
+    },
+    {
+      "name": "Madison Square and Madison Square Park",
+      "why": "A smaller park, and a dog run nearby, useful from Archer.",
+      "tip": "The run is for dogs that already like dog runs.",
+      "wiki_title": "Madison Square and Madison Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Madison_Square_Park_from_Above_at_Night_New_York_City.jpg/960px-Madison_Square_Park_from_Above_at_Night_New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 441,
+        "page": "https://en.wikipedia.org/wiki/Madison_Square_and_Madison_Square_Park",
+        "title": "Madison Square and Madison Square Park"
+      }
+    },
+    {
+      "name": "Tompkins Square Park",
+      "why": "The downtown dog-run outing.",
+      "tip": "Go and leave. The East Village is a lot of stimulation for one hour.",
+      "wiki_title": "Tompkins Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tompkins_Square_Park.JPG/960px-Tompkins_Square_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Tompkins_Square_Park",
+        "title": "Tompkins Square Park"
+      }
+    },
+    {
+      "name": "Hudson River",
+      "why": "The west-side path, a calmer alternative walk if the park is packed.",
+      "tip": "Enter at the nearest access and do an out-and-back, not a pilgrimage to the tip of the island.",
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
+    },
+    {
+      "name": "Brooklyn Bridge",
+      "why": "A human view you can skip with a dog. The crowds and the stairs are a poor match.",
+      "tip": "See it from a distance or on a different, dogless trip.",
+      "wiki_title": "Brooklyn Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 213,
+        "page": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+        "title": "Brooklyn Bridge"
+      }
+    },
+    {
+      "name": "The High Line",
+      "why": "Not a reliable dog plan. Skip it rather than discover the rule at the entrance.",
+      "tip": "Use the park and the runs instead.",
+      "wiki_title": "High Line",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/High_Line_Park%2C_Section_1a.jpg/960px-High_Line_Park%2C_Section_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 443,
+        "page": "https://en.wikipedia.org/wiki/High_Line",
+        "title": "High Line"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "61st into Central Park",
+      "detail": "From the Regency or the Pierre, across Fifth or up Park, into the south end of the park and back.",
+      "distance": "1–3 km"
+    },
+    {
+      "name": "Archer to Madison Square",
+      "detail": "Down toward 23rd for the dog run, then straight back to 38th. A mile is enough.",
+      "distance": "About 2 km each way"
+    },
+    {
+      "name": "Hudson River out-and-back",
+      "detail": "A car or a crosstown walk to the river path, a short north or south, and home.",
+      "distance": "An hour"
+    }
+  ],
+  "transport": "Walk the walks. Use a car service for the airport, for Tompkins if the dog hates the subway, and for anywhere with a lot of stairs. The subway can be fine for a calm dog at off-peak and miserable otherwise. Do not plan on taxis as a system; some drivers dislike dogs. Tell the car company in advance.",
+  "food": [
+    {
+      "name": "Room service or takeout",
+      "where": "The hotel, or a place that will pack the meal",
+      "note": "The Pierre's restaurants are not dog dining rooms. Plan the meal as if the dog is eating in the room, because the dog is."
+    },
+    {
+      "name": "A slice, carried out",
+      "where": "A pizza counter on the walk home",
+      "note": "Eat it in the room. A crowded slice shop is not a dog cafe."
+    },
+    {
+      "name": "Bagel breakfast",
+      "where": "A shop, then the room",
+      "note": "One person can run down for bagels. This is the easy morning."
+    },
+    {
+      "name": "A reserved dinner for the humans",
+      "where": "A restaurant, only with a dog plan",
+      "note": "Either a sitter, a person who stays, or an outdoor table that confirmed the dog. Do not improvise this at 8 p.m."
+    }
+  ],
+  "tips": [
+    "Get the policy in writing: weight, number of pets, fee, and whether the dog can be left in the room. The Pierre says no. Loews is built for the opposite.",
+    "Archer's two official pages do not match on emotional-support weight. Confirm before you fly a 40-pound dog into a 15-pound rule.",
+    "Many residential buildings ban dogs. That is why this is a hotel trip. Do not switch to a random walk-up because the photos were nice.",
+    "Summer pavement and winter salt both hurt paws. Walk early, wipe feet, carry water."
+  ],
+  "faqs": [
+    {
+      "question": "Can I leave the dog in the room?",
+      "answer": "At the Pierre, no. At the others, ask and assume you need a walker if you will be gone long. Housekeeping and a dog alone is the conflict."
+    },
+    {
+      "question": "Are restaurants an option?",
+      "answer": "Usually not inside. Outdoor seating is a case-by-case yes. Room service is the dependable dinner."
+    },
+    {
+      "question": "Is Central Park off-leash?",
+      "answer": "Only in specific hours and places, and those rules change. A leash is the plan. Dog runs are the off-leash option."
+    },
+    {
+      "question": "What does the fee add?",
+      "answer": "About $150 per stay at the Regency, $75 per dog per night at the Pierre, and a $250 deposit at Archer. Small next to the room, and mandatory."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Central Park",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
+    },
+    {
+      "name": "Madison Square Park",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Madison Square and Madison Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Madison_Square_Park_from_Above_at_Night_New_York_City.jpg/960px-Madison_Square_Park_from_Above_at_Night_New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 441,
+        "page": "https://en.wikipedia.org/wiki/Madison_Square_and_Madison_Square_Park",
+        "title": "Madison Square and Madison Square Park"
+      }
+    },
+    {
+      "name": "Tompkins Square Park",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Tompkins Square Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tompkins_Square_Park.JPG/960px-Tompkins_Square_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Tompkins_Square_Park",
+        "title": "Tompkins Square Park"
+      }
+    },
+    {
+      "name": "Hudson River",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
+    },
+    {
+      "name": "High Line",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "High Line",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/High_Line_Park%2C_Section_1a.jpg/960px-High_Line_Park%2C_Section_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 443,
+        "page": "https://en.wikipedia.org/wiki/High_Line",
+        "title": "High Line"
+      }
+    }
+  ],
+  "budget_notes": "These are expensive Manhattan hotels, often $300–800, plus a pet fee that is annoying and not the main cost. A dog walker is the extra if you want a museum or a real dinner. Budget for a car to the airport. Meals can be takeout. Do not add a boarding kennel unless you actually want one; the point was to bring the dog.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Central Park",
+    "page": "https://en.wikipedia.org/wiki/Central_Park"
+  }
+}

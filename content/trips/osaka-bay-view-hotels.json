@@ -1,0 +1,357 @@
+{
+  "slug": "osaka-bay-view-hotels",
+  "title": "Osaka Bay Waterfront Luxury Hotels",
+  "location": "Osaka, Japan",
+  "summary": "Osaka's water is the bay, not the open Pacific. These are the luxury hotels with a real bay or waterfront view, and the ones whose view is the city instead.",
+  "who": "Travelers who want a luxury Osaka stay and a true description of the water they will see.",
+  "best_time": "March to May, and October to November, when the air is clearer and a distant bay is actually visible. Summer haze makes every 'bay view' into a city view.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Bay, not open ocean",
+  "budget": {
+    "lodging_per_night": "$350–900",
+    "per_day_total": "$500–1,050"
+  },
+  "constraints": [
+    "Osaka Bay Waterfront Luxury Hotels",
+    "No Pacific claim",
+    "Name the water correctly",
+    "Nanko is not Namba"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Nakanoshima and Umeda",
+      "why": "Conrad is on the river island of Nakanoshima. InterContinental is in Grand Front by Osaka Station. Both are city hotels. The bay is a direction, not a beach at the door."
+    },
+    {
+      "name": "Nanko, on Osaka Bay",
+      "why": "Grand Prince Hotel Osaka Bay is in Suminoe, on the bay, with harbor and skyline views. Downtown is a shuttle or a train."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Conrad Osaka",
+      "area": "Nakanoshima",
+      "why": "A high tower on Nakanoshima Festival Tower West. Upper floors look across the city and south toward the bay. The water below the building is the river. There is a shared indoor pool on the 38th floor. This is not a beach resort.",
+      "price_range": "$450–900",
+      "url": "https://www.google.com/maps/search/?api=1&query=Conrad%20Osaka%20Osaka",
+      "url_kind": "map"
+    },
+    {
+      "name": "InterContinental Osaka",
+      "area": "Umeda, Grand Front",
+      "why": "Next to Osaka Station. High floors look over the city, and on a clear day the bay is in the distance. The lap pool is shared and indoors. You are in Kita, not on a Pacific headland.",
+      "price_range": "$400–800",
+      "url": "https://www.google.com/maps/search/?api=1&query=InterContinental%20Osaka%20Osaka",
+      "url_kind": "map"
+    },
+    {
+      "name": "Grand Prince Hotel Osaka Bay",
+      "area": "Nanko, Suminoe",
+      "why": "The hotel that is actually on Osaka Bay, with harbor and skyline views. The water is a bay of the inland sea, not the open Pacific. You will use a shuttle or the New Tram to reach Umeda or Namba.",
+      "price_range": "$250–550",
+      "url": "https://www.google.com/maps/search/?api=1&query=Grand%20Prince%20Hotel%20Osaka%20Bay%20Osaka",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "See which water you got",
+      "description": "Check the view against the booking before you build a fantasy around it.",
+      "morning": "Arrive and go up. At Conrad, the river and the city are the foreground. At the Grand Prince, the bay is the foreground. At InterContinental, it is skyline first.",
+      "afternoon": "A walk on Nakanoshima if you are central, or the harbor edge if you are in Nanko.",
+      "evening": "Dinner in the hotel or a short ride to a single good restaurant. You do not need Dotonbori tonight.",
+      "activities": [
+        "Arrive and go up. At Conrad, the river and the city are the foreground. At the Grand Prince, the bay is the foreground. At InterContinental, it is skyline first.",
+        "A walk on Nakanoshima if you are central, or the harbor edge if you are in Nanko.",
+        "Dinner in the hotel or a short ride to a single good restaurant. You do not need Dotonbori tonight."
+      ],
+      "tips": "If the haze is thick, the 'bay view' from Umeda becomes a city view. That is normal.",
+      "wiki_title": "Osaka Bay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wfm_kansai_overview.jpg/960px-Wfm_kansai_overview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 559,
+        "page": "https://en.wikipedia.org/wiki/Osaka_Bay",
+        "title": "Osaka Bay"
+      }
+    },
+    {
+      "day": 2,
+      "title": "The bay, on purpose",
+      "description": "Go to the water even if your hotel is already there, and name it correctly.",
+      "morning": "Osaka Aquarium Kaiyukan and the Tempozan area. This is the waterfront people mean, on the bay.",
+      "afternoon": "If you are staying in Nanko, you are already on this side of the city. If you are in Umeda, it is a subway and a tram, not a stroll.",
+      "evening": "Back before you are tired of trains. One waterfront day is enough.",
+      "activities": [
+        "Osaka Aquarium Kaiyukan and the Tempozan area. This is the waterfront people mean, on the bay.",
+        "If you are staying in Nanko, you are already on this side of the city. If you are in Umeda, it is a subway and a tram, not a stroll.",
+        "Back before you are tired of trains. One waterfront day is enough."
+      ],
+      "tips": "The aquarium is a full morning with children and a long visit without them. Do not add Universal.",
+      "wiki_title": "Osaka Aquarium Kaiyukan",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kaiy%C5%ABkan.jpg/960px-Kaiy%C5%ABkan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Osaka_Aquarium_Kaiyukan",
+        "title": "Osaka Aquarium Kaiyukan"
+      }
+    },
+    {
+      "day": 3,
+      "title": "The city that is not a view",
+      "description": "A day in Osaka proper, because a bay hotel is still a city trip.",
+      "morning": "Osaka Castle park in the morning.",
+      "afternoon": "Umeda or Namba for one meal and one walk. If you are at the Grand Prince, this is the day the shuttle earns its place.",
+      "evening": "A reserved dinner. Conrad and InterContinental are in the restaurant belt. From Nanko, eat at the hotel or accept the ride.",
+      "activities": [
+        "Osaka Castle park in the morning.",
+        "Umeda or Namba for one meal and one walk. If you are at the Grand Prince, this is the day the shuttle earns its place.",
+        "A reserved dinner. Conrad and InterContinental are in the restaurant belt. From Nanko, eat at the hotel or accept the ride."
+      ],
+      "tips": "Do not describe the castle moat as the ocean either. It is a moat.",
+      "wiki_title": "Osaka Castle",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/960px-Osaka_Castle_03bs3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Osaka_Castle",
+        "title": "Osaka Castle"
+      }
+    },
+    {
+      "day": 4,
+      "title": "A clear morning, then the airport",
+      "description": "Look once more, then leave.",
+      "morning": "If the air is clear, the bay view is at its best in the morning. If it is not, you have already had the trip.",
+      "afternoon": "Train to Kansai Airport. From Nanko the New Tram and a connection take longer than the Umeda hotels' direct options. Leave the extra time.",
+      "evening": "Eat before the platform. Airport food is the backup.",
+      "activities": [
+        "If the air is clear, the bay view is at its best in the morning. If it is not, you have already had the trip.",
+        "Train to Kansai Airport. From Nanko the New Tram and a connection take longer than the Umeda hotels' direct options. Leave the extra time.",
+        "Eat before the platform. Airport food is the backup."
+      ],
+      "tips": "Haze, again, is not a failed holiday. The bay is still where the map says it is.",
+      "wiki_title": "Ōsaka Station",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/JR_Osaka_Station_2026.jpg/960px-JR_Osaka_Station_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/%C5%8Csaka_Station",
+        "title": "Ōsaka Station"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Osaka Bay",
+      "why": "The body of water this search can honestly claim. An inland-sea bay, with a port, not a Pacific beach.",
+      "tip": "You see it properly from Nanko and Tempozan. From Umeda you see toward it.",
+      "wiki_title": "Osaka Bay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wfm_kansai_overview.jpg/960px-Wfm_kansai_overview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 559,
+        "page": "https://en.wikipedia.org/wiki/Osaka_Bay",
+        "title": "Osaka Bay"
+      }
+    },
+    {
+      "name": "Osaka Aquarium Kaiyukan",
+      "why": "The serious waterfront attraction, next to the harbor.",
+      "tip": "Buy a time. It is popular, and it is enough for a morning.",
+      "wiki_title": "Osaka Aquarium Kaiyukan",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kaiy%C5%ABkan.jpg/960px-Kaiy%C5%ABkan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Osaka_Aquarium_Kaiyukan",
+        "title": "Osaka Aquarium Kaiyukan"
+      }
+    },
+    {
+      "name": "Osaka Castle",
+      "why": "The city landmark, inland, with a park.",
+      "tip": "The grounds first. The tower if you like museums.",
+      "wiki_title": "Osaka Castle",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/960px-Osaka_Castle_03bs3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Osaka_Castle",
+        "title": "Osaka Castle"
+      }
+    },
+    {
+      "name": "Nakanoshima",
+      "why": "The river island under Conrad. A real walk, and a river.",
+      "tip": "Evening is pleasant. It is not a beach.",
+      "wiki_title": ""
+    },
+    {
+      "name": "Umeda",
+      "why": "The north station city: InterContinental, department stores, and the skyline view.",
+      "tip": "One evening. The restaurants are the point.",
+      "wiki_title": "Umeda",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Osaka_Umeda_Sky_Building_Panoramablick_05.jpg/960px-Osaka_Umeda_Sky_Building_Panoramablick_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 390,
+        "page": "https://en.wikipedia.org/wiki/Umeda",
+        "title": "Umeda"
+      }
+    },
+    {
+      "name": "Dōtonbori",
+      "why": "Optional, one night, if you want the noisy version of Osaka.",
+      "tip": "It is a canal in Minami, not a bay.",
+      "wiki_title": "Dōtonbori",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Osaka_Dotonbori_Ebisu_Bridge.jpg/960px-Osaka_Dotonbori_Ebisu_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 426,
+        "page": "https://en.wikipedia.org/wiki/D%C5%8Dtonbori",
+        "title": "Dōtonbori"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Nakanoshima river walk",
+      "detail": "Along the island under the Conrad. Bridges, office lights, and the river. The accurate water for that hotel.",
+      "distance": "2–4 km"
+    },
+    {
+      "name": "Tempozan harbor edge",
+      "detail": "Aquarium to the waterfront promenade. This is the bay, with cranes and a ferris wheel, not a tropical beach.",
+      "distance": "An hour"
+    },
+    {
+      "name": "Umeda to Nanko",
+      "detail": "Subway and New Tram, or the hotel shuttle, from a Kita hotel to the bay. Do it once so the view category is not theoretical.",
+      "distance": "About 40 minutes"
+    }
+  ],
+  "transport": "Trains for the city, the hotel shuttle if you are at the Grand Prince, and a taxi at night when the connection is annoying. Kansai Airport is the Nankai or JR Haruka depending on your station. A car does not improve this trip. From Kita you cannot walk to the Pacific because the Pacific is not there.",
+  "food": [
+    {
+      "name": "Hotel breakfast with the real view",
+      "where": "Conrad, InterContinental, or the Grand Prince",
+      "note": "Eat it by the window once. City, river, or bay: you will know which you bought."
+    },
+    {
+      "name": "Okonomiyaki",
+      "where": "A serious counter in Umeda or Fukushima, not a novelty show",
+      "note": "One Osaka meal that is not room service."
+    },
+    {
+      "name": "Sushi or grilled fish",
+      "where": "A reserved dinner near the hotel",
+      "note": "You are in a port city. Order the fish and skip the skyline restaurant with a weak kitchen."
+    },
+    {
+      "name": "Kushikatsu",
+      "where": "A simple counter, one lunch",
+      "note": "Skewers and a beer or tea. The opposite of the hotel, on purpose."
+    }
+  ],
+  "tips": [
+    "From Kita, a bay view means a high floor looking south on a clear day. It does not mean waves.",
+    "Grand Prince Hotel Osaka Bay is the waterfront hotel. It is in Nanko, and the trade is the shuttle.",
+    "Conrad's pool is a shared indoor pool on the 38th floor. It looks at the city. It is not a private ocean pool.",
+    "Summer haze and winter smog both flatten the distant view. Book the Nanko hotel if seeing water up close matters more than being in Umeda."
+  ],
+  "faqs": [
+    {
+      "question": "Is Osaka on the Pacific?",
+      "answer": "No. Osaka Bay connects to the Seto Inland Sea. The open Pacific is on the other side of the Kii Peninsula and is not what these windows face."
+    },
+    {
+      "question": "Which hotel is actually on the water?",
+      "answer": "Grand Prince Hotel Osaka Bay, in Nanko. Conrad is on the river in Nakanoshima. InterContinental is in Umeda."
+    },
+    {
+      "question": "Can I see the sea from the castle?",
+      "answer": "You see the city. Do not go to the castle for a maritime view."
+    },
+    {
+      "question": "Is the aquarium worth it?",
+      "answer": "Yes, once, as the bay day. It is a large aquarium beside the harbor, not a substitute for a beach."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Osaka Bay",
+      "city": "Osaka",
+      "country": "Japan",
+      "wiki_title": "Osaka Bay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wfm_kansai_overview.jpg/960px-Wfm_kansai_overview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 559,
+        "page": "https://en.wikipedia.org/wiki/Osaka_Bay",
+        "title": "Osaka Bay"
+      }
+    },
+    {
+      "name": "Osaka Aquarium Kaiyukan",
+      "city": "Osaka",
+      "country": "Japan",
+      "wiki_title": "Osaka Aquarium Kaiyukan",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kaiy%C5%ABkan.jpg/960px-Kaiy%C5%ABkan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Osaka_Aquarium_Kaiyukan",
+        "title": "Osaka Aquarium Kaiyukan"
+      }
+    },
+    {
+      "name": "Osaka Castle",
+      "city": "Osaka",
+      "country": "Japan",
+      "wiki_title": "Osaka Castle",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/960px-Osaka_Castle_03bs3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Osaka_Castle",
+        "title": "Osaka Castle"
+      }
+    },
+    {
+      "name": "Umeda",
+      "city": "Osaka",
+      "country": "Japan",
+      "wiki_title": "Umeda",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Osaka_Umeda_Sky_Building_Panoramablick_05.jpg/960px-Osaka_Umeda_Sky_Building_Panoramablick_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 390,
+        "page": "https://en.wikipedia.org/wiki/Umeda",
+        "title": "Umeda"
+      }
+    },
+    {
+      "name": "Ōsaka Station",
+      "city": "Osaka",
+      "country": "Japan",
+      "wiki_title": "Ōsaka Station",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/JR_Osaka_Station_2026.jpg/960px-JR_Osaka_Station_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/%C5%8Csaka_Station",
+        "title": "Ōsaka Station"
+      }
+    }
+  ],
+  "budget_notes": "Conrad and InterContinental are the expensive city towers. The Grand Prince is often less and spends its money on the bay location instead of a Kita address. Meals in-house push the daily cost up; one serious dinner and one local lunch is the saner split. The aquarium ticket is the planned extra. Shuttles are free and taxis from Nanko are not.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wfm_kansai_overview.jpg/960px-Wfm_kansai_overview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Osaka Bay",
+    "page": "https://en.wikipedia.org/wiki/Osaka_Bay"
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "slug": "banff-mountain-or-nature-view",
+  "title": "Best Mountain-View Hotels in Banff",
+  "location": "Banff, Canada",
+  "summary": "Four nights where the view is the reason to book. Fairmont Banff Springs looks over the Bow and Mount Rundle. Rimrock Banff sits on Sulphur Mountain above town. Buffalo Mountain Lodge is in the trees on Tunnel Mountain. Moraine Lake is included only as a shuttle you reserve. You cannot drive up whenever you feel like it.",
+  "who": "Travelers who want a mountain outside the window and will take a bus or a shuttle to dinner if that is the trade.",
+  "best_time": "June to September for the lakes. The view hotels are also the point in winter, when the town is quieter and the days are short. Smoke in late summer can flatten every view; it is a real risk.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · A real mountain view · Moraine only by shuttle",
+  "budget": {
+    "lodging_per_night": "$280–700",
+    "per_day_total": "$400–850"
+  },
+  "constraints": [
+    "The room faces the valley or the trees",
+    "Town is a ride, not a step",
+    "No drive-up promise for Moraine"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Above the Bow",
+      "why": "Banff Springs is the castle on the hill. The view is the river and the mass of Rundle. Dinner in town is a Roam bus or a taxi back up."
+    },
+    {
+      "name": "Sulphur Mountain and Tunnel Mountain",
+      "why": "Rimrock is on the gondola road. Buffalo Mountain Lodge is on Tunnel Mountain Road, about five minutes by car from the avenue and not a walk to it."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Fairmont Banff Springs",
+      "area": "Above the Bow River",
+      "why": "The castle view: the river, the valley, and Mount Rundle. It is not in town. A Roam bus or a long walk connects you to dinner. Book a valley-facing room if the view is why you came.",
+      "price_range": "$400–900",
+      "url": "https://www.fairmont.com/banff-springs/",
+      "url_kind": "official"
+    },
+    {
+      "name": "Rimrock Banff, Emblems Collection",
+      "area": "Sulphur Mountain Road",
+      "why": "Above town, near the gondola and the Upper Hot Springs, with the valley in front of the windows. After a renovation it trades as Rimrock Banff, Emblems Collection. You are up the hill on purpose.",
+      "price_range": "$300–650",
+      "url": "https://www.google.com/maps/search/?api=1&query=Rimrock%20Banff%2C%20Emblems%20Collection%20Banff",
+      "url_kind": "map"
+    },
+    {
+      "name": "Buffalo Mountain Lodge",
+      "area": "Tunnel Mountain",
+      "why": "In the forest on Tunnel Mountain Road, with a real outlook and fireplaces in many rooms. About five minutes by car to town. A view lodge, not a Banff Avenue address.",
+      "price_range": "$250–500",
+      "url": "https://www.google.com/maps/search/?api=1&query=Buffalo%20Mountain%20Lodge%20Banff",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Look at the thing you paid for",
+      "description": "Arrive, find the view, and do not immediately go downtown.",
+      "morning": "Check in and spend the first hour on the side of the building that faces the valley or the trees.",
+      "afternoon": "A short walk from the hotel: the Bow if you are at the Springs, the Sulphur road if you are at the Rimrock, the lodge grounds if you are on Tunnel Mountain.",
+      "evening": "Dinner at the hotel the first night. You did not book a view in order to leave it at 6 p.m.",
+      "activities": [
+        "Check in and spend the first hour on the side of the building that faces the valley or the trees.",
+        "A short walk from the hotel: the Bow if you are at the Springs, the Sulphur road if you are at the Rimrock, the lodge grounds if you are on Tunnel Mountain.",
+        "Dinner at the hotel the first night. You did not book a view in order to leave it at 6 p.m."
+      ],
+      "tips": "Valley-facing and forest-facing are different. Confirm the category.",
+      "wiki_title": "Banff Springs Hotel",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+        "title": "Banff Springs Hotel"
+      }
+    },
+    {
+      "day": 2,
+      "title": "Sulphur Mountain, from above town",
+      "description": "The gondola, which is easiest if you are already on this side of the river.",
+      "morning": "Banff Gondola. On a clear day the summit boardwalk is the view of views. On a smoky day it is an expensive cloud. Check before you buy.",
+      "afternoon": "Upper Hot Springs if you want to soak, then back.",
+      "evening": "Hotel dinner or a taxi down to town and back up. Do not pretend the walk down is casual after a full day.",
+      "activities": [
+        "Banff Gondola. On a clear day the summit boardwalk is the view of views. On a smoky day it is an expensive cloud. Check before you buy.",
+        "Upper Hot Springs if you want to soak, then back.",
+        "Hotel dinner or a taxi down to town and back up. Do not pretend the walk down is casual after a full day."
+      ],
+      "tips": "The gondola and the Rimrock are neighbors. From Banff Springs or Tunnel Mountain you still need a ride.",
+      "wiki_title": "Sulphur Mountain (Alberta)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Day267jsulphurmountain.JPG/960px-Day267jsulphurmountain.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Sulphur_Mountain_(Alberta)",
+        "title": "Sulphur Mountain (Alberta)"
+      }
+    },
+    {
+      "day": 3,
+      "title": "A lake you planned for",
+      "description": "Either Lake Louise or Moraine, not both unless a reserved shuttle says so.",
+      "morning": "If you hold a Moraine Lake shuttle reservation, use it and do not also promise yourself Louise. If you do not, take the bus to Lake Louise and walk the shore.",
+      "afternoon": "Back before you are stranded at a trailhead. The shuttle is the schedule.",
+      "evening": "A quiet dinner. The view at dusk from the hotel is the second half of the day.",
+      "activities": [
+        "If you hold a Moraine Lake shuttle reservation, use it and do not also promise yourself Louise. If you do not, take the bus to Lake Louise and walk the shore.",
+        "Back before you are stranded at a trailhead. The shuttle is the schedule.",
+        "A quiet dinner. The view at dusk from the hotel is the second half of the day."
+      ],
+      "tips": "Moraine Lake Road is closed to private cars. A reservation or a tour seat is the only way up. 'We will just drive' is the plan that fails.",
+      "wiki_title": "Moraine Lake",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Moraine_Lake_17092005.jpg/960px-Moraine_Lake_17092005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Moraine_Lake",
+        "title": "Moraine Lake"
+      }
+    },
+    {
+      "day": 4,
+      "title": "One canyon or one river, then Calgary",
+      "description": "A last outdoor hour that does not depend on a new reservation.",
+      "morning": "Johnston Canyon early, if you can face the catwalk, or a Bow River walk if you would rather stay near the hotel.",
+      "afternoon": "Down to town only if you need to, then the bus to Calgary.",
+      "evening": "Leave the mountains in daylight if you can. The park is the memory, not the airport mall.",
+      "activities": [
+        "Johnston Canyon early, if you can face the catwalk, or a Bow River walk if you would rather stay near the hotel.",
+        "Down to town only if you need to, then the bus to Calgary.",
+        "Leave the mountains in daylight if you can. The park is the memory, not the airport mall."
+      ],
+      "tips": "Smoke, snow, and a full shuttle are all ordinary. The hotel view still counts.",
+      "wiki_title": "Bow River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bow_River_1.jpg/960px-Bow_River_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Bow_River",
+        "title": "Bow River"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Banff Springs Hotel",
+      "why": "The view hotel and, if you are staying elsewhere, the castle to look at.",
+      "tip": "A valley-facing room is the point. A parking-lot room is a waste of the rate.",
+      "wiki_title": "Banff Springs Hotel",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+        "title": "Banff Springs Hotel"
+      }
+    },
+    {
+      "name": "Sulphur Mountain (Alberta)",
+      "why": "The gondola summit. Peaks in every direction when the air is clear.",
+      "tip": "Buy the ticket when you can see the top. Cloud and smoke make it a short, pricey ride.",
+      "wiki_title": "Sulphur Mountain (Alberta)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Day267jsulphurmountain.JPG/960px-Day267jsulphurmountain.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Sulphur_Mountain_(Alberta)",
+        "title": "Sulphur Mountain (Alberta)"
+      }
+    },
+    {
+      "name": "Moraine Lake",
+      "why": "The other famous turquoise, and the one you cannot casually drive to.",
+      "tip": "Shuttle reservation, or do not go. The lakeshore is the visit.",
+      "wiki_title": "Moraine Lake",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Moraine_Lake_17092005.jpg/960px-Moraine_Lake_17092005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Moraine_Lake",
+        "title": "Moraine Lake"
+      }
+    },
+    {
+      "name": "Lake Louise, Alberta",
+      "why": "The backup famous lake, served by a bus from town.",
+      "tip": "Go early. The shore path, not necessarily the teahouse hike.",
+      "wiki_title": "Lake Louise, Alberta",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Lake_Louise_17092005_%28cropped%29.jpg/960px-Lake_Louise_17092005_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 435,
+        "page": "https://en.wikipedia.org/wiki/Lake_Louise,_Alberta",
+        "title": "Lake Louise, Alberta"
+      }
+    },
+    {
+      "name": "Johnston Creek (Alberta)",
+      "why": "The canyon walk, a good last morning.",
+      "tip": "Lower falls if you are short on time. The catwalk is slick when it is cold.",
+      "wiki_title": "Johnston Creek (Alberta)",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/JohnstonCanyonUpperFalls.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 533,
+        "height": 800,
+        "page": "https://en.wikipedia.org/wiki/Johnston_Creek_(Alberta)",
+        "title": "Johnston Creek (Alberta)"
+      }
+    },
+    {
+      "name": "Bow River",
+      "why": "The water in the valley the castle looks at.",
+      "tip": "A flat walk, useful when the shuttle days are done.",
+      "wiki_title": "Bow River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bow_River_1.jpg/960px-Bow_River_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Bow_River",
+        "title": "Bow River"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "From the room",
+      "detail": "The view you booked: Rundle and the Bow from the Springs, the valley from the Rimrock, the trees and the town below from Tunnel Mountain. Start here.",
+      "distance": "Stay"
+    },
+    {
+      "name": "Gondola and the boardwalk",
+      "detail": "Sulphur Mountain summit boardwalk. Short, high, and pointless in a whiteout.",
+      "distance": "A couple of hours including the ride"
+    },
+    {
+      "name": "Reserved Moraine shuttle",
+      "detail": "The only dependable way onto Moraine Lake Road in season. The scenic part is the last stretch of that road, and you are a passenger.",
+      "distance": "A booked seat, not a whim"
+    }
+  ],
+  "transport": "You want a car or a taxi more than the walkable-town page does, because these hotels are up a hill. Roam still helps for Louise and for getting down to dinner. Moraine is a Parks Canada or hotel shuttle with a reservation, not your rental car. Calgary is a bus or a very expensive taxi. In winter, add ice and an early sunset to every plan.",
+  "food": [
+    {
+      "name": "Dinner at the hotel",
+      "where": "Banff Springs, the Rimrock, or Buffalo Mountain Lodge",
+      "note": "One night, at least, eat where you are staying. The view is the table."
+    },
+    {
+      "name": "A town dinner",
+      "where": "Banff Avenue, by bus or taxi",
+      "note": "The night you want a different room. Book, and book the return ride if you are on the hill."
+    },
+    {
+      "name": "A packed lunch",
+      "where": "For the lake day",
+      "note": "Carry it. The shoreline is not a restaurant row."
+    },
+    {
+      "name": "Coffee before the shuttle",
+      "where": "The hotel, early",
+      "note": "Moraine and Louise days start before a leisurely brunch. Eat first."
+    }
+  ],
+  "tips": [
+    "Say the view category out loud when you book: valley, not courtyard, not the parking side.",
+    "Moraine Lake is a shuttle system. If the reservation is gone, go to Louise or stay on Sulphur. Do not drive the closed road.",
+    "Wildfire smoke in August can erase the view you paid for. It is not the hotel's fault, and it is not rare.",
+    "Getting to dinner in town is a ride. Factor that in, or eat at the hotel and enjoy the reason you are up there."
+  ],
+  "faqs": [
+    {
+      "question": "Can I drive to Moraine Lake?",
+      "answer": "Not in the season when you want to see it. The road is closed to private vehicles. A shuttle reservation is the visit."
+    },
+    {
+      "question": "Is the Rimrock open?",
+      "answer": "It reopened after a renovation as Rimrock Banff, Emblems Collection. It is the Sulphur Mountain view hotel, above town."
+    },
+    {
+      "question": "Is Banff Springs walkable to town?",
+      "answer": "Down, eventually. Back up, it feels like a trail. Use the bus if you are sleeping there and eating on the avenue."
+    },
+    {
+      "question": "Which hotel is actually in the trees?",
+      "answer": "Buffalo Mountain Lodge, on Tunnel Mountain. The Springs is a castle over the valley. The Rimrock is on the Sulphur road."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Banff Springs Hotel",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Banff Springs Hotel",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+        "title": "Banff Springs Hotel"
+      }
+    },
+    {
+      "name": "Sulphur Mountain",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Sulphur Mountain (Alberta)",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Day267jsulphurmountain.JPG/960px-Day267jsulphurmountain.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Sulphur_Mountain_(Alberta)",
+        "title": "Sulphur Mountain (Alberta)"
+      }
+    },
+    {
+      "name": "Moraine Lake",
+      "city": "Lake Louise",
+      "country": "Canada",
+      "wiki_title": "Moraine Lake",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Moraine_Lake_17092005.jpg/960px-Moraine_Lake_17092005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Moraine_Lake",
+        "title": "Moraine Lake"
+      }
+    },
+    {
+      "name": "Lake Louise",
+      "city": "Lake Louise",
+      "country": "Canada",
+      "wiki_title": "Lake Louise, Alberta",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Lake_Louise_17092005_%28cropped%29.jpg/960px-Lake_Louise_17092005_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 435,
+        "page": "https://en.wikipedia.org/wiki/Lake_Louise,_Alberta",
+        "title": "Lake Louise, Alberta"
+      }
+    },
+    {
+      "name": "Bow River",
+      "city": "Banff",
+      "country": "Canada",
+      "wiki_title": "Bow River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bow_River_1.jpg/960px-Bow_River_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Bow_River",
+        "title": "Bow River"
+      }
+    }
+  ],
+  "budget_notes": "A view room at the Springs is often $400–900. The Rimrock and Buffalo Mountain Lodge can be less and still face the right direction. Shuttles are modest until a private taxi up and down the hill every night becomes the plan. One hotel dinner is worth it. A missed Moraine reservation is free to replace with Louise. Do not buy a tour on top of a shuttle you already hold.",
+  "card_image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Banff_Spring_Hotel_Alberta_Kim_Payant_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "title": "Banff Springs Hotel",
+    "page": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel"
+  }
+}

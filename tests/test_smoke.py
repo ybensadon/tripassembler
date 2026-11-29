@@ -231,6 +231,7 @@ class SmokeTests(unittest.TestCase):
         if os.path.exists(index):
             os.remove(index)
         app.wiki_client = fake_wiki_client
+        app.FETCH_HOTEL_IMAGES = False
 
     def test_home_guided_form(self):
         response = self.client.get("/")
@@ -257,7 +258,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Assemble the perfect Trip", text)
         self.assertNotIn("perfect stay", text.lower())
         self.assertIn(f"/styles.css?v={app.STYLES_VERSION}", text)
-        self.assertIn("Best pet-friendly in Bangkok", text)
+        self.assertIn("Best Pet-Friendly Hotels in Bangkok", text)
         self.assertIn("logo-svg", text)
         self.assertIn("required", text)
 
@@ -361,15 +362,20 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(body["status"], "done", body)
         self.assertTrue(body["redirect"].startswith("/pages/"))
         self.assertEqual(app.client.calls[0]["model"], "gpt-4o-mini")
-        self.assertEqual(app.client.calls[0]["max_tokens"], 2400)
+        self.assertEqual(app.client.calls[0]["max_tokens"], 4000)
         prompt = app.client.calls[0]["messages"][0]["content"]
         self.assertIn("wiki_title", prompt)
+        self.assertIn("attractions", prompt)
+        self.assertIn("scenic_routes", prompt)
+        self.assertIn("neighborhoods", prompt)
+        self.assertIn("google.com/maps/search", prompt)
         self.assertIn("Reykjavik, Iceland", prompt)
         self.assertIn("Pace and interests: Food, Nature", prompt)
 
         page = self.client.get(body["redirect"])
         self.assertEqual(page.status_code, 200)
-        self.assertEqual(page.text.count('class="hero-photo"'), 1)
+        self.assertEqual(page.text.count('class="hero-photo"'), 0)
+        self.assertNotIn("hero-photo", page.text)
         self.assertEqual(page.text.count('class="stop-thumb"'), 2)
         self.assertEqual(page.text.count('class="day-photo"'), 1)
         self.assertIn("loading=\"lazy\"", page.text)
@@ -445,8 +451,20 @@ class SmokeTests(unittest.TestCase):
         legacy = self.client.get("/pages/amsterdam-city-center-walkable")
         self.assertEqual(legacy.status_code, 200)
         self.assertIn("Amsterdam", legacy.text)
-        self.assertIn("Assemble a new trip", legacy.text)
-        self.assert_enhanced_page(legacy.text, require_stops=False)
+        self.assertIn("Assemble another trip", legacy.text)
+        self.assertNotIn('class="hero-photo"', legacy.text)
+        self.assertIn("Suggested Itinerary", legacy.text)
+        self.assertIn("Recommended Stays", legacy.text)
+        self.assertIn("Top attractions", legacy.text)
+        self.assertIn("Scenic routes", legacy.text)
+        self.assertIn("FAQPage", legacy.text)
+        self.assertIn("Planning FAQs", legacy.text)
+        self.assertIn('class="stops"', legacy.text)
+        self.assertGreaterEqual(legacy.text.count('class="stay"'), 3)
+        self.assertGreaterEqual(legacy.text.count("View on map") + legacy.text.count("Official site"), 3)
+        self.assertIn('id="related-trips"', legacy.text)
+        self.assertIn('rel="canonical"', legacy.text)
+        self.assertIn("Amsterdam", legacy.text)
         calls_after_first = len(WIKI_CALLS)
         again = self.client.get("/pages/amsterdam-city-center-walkable")
         self.assertEqual(again.status_code, 200)
@@ -470,14 +488,7 @@ class SmokeTests(unittest.TestCase):
         self.assertTrue(any(getattr(m, "cls", None) is GZipMiddleware for m in app.app.user_middleware))
 
     def assert_enhanced_page(self, text, require_stops=False, slug=""):
-        self.assertIn('class="hero-photo"', text)
-        self.assertIn('loading="lazy"', text)
-        self.assertIn('decoding="async"', text)
-        self.assertRegex(text, r'width="\d+"')
-        self.assertRegex(text, r'height="\d+"')
-        self.assertRegex(text, r'alt="[^"]+"')
-        self.assertIn("Wikipedia", text)
-        self.assertIn("wikipedia.org", text)
+        self.assertNotIn('class="hero-photo"', text)
         self.assertIn("Assemble the perfect Trip", text)
         self.assertNotIn("perfect stay", text.lower())
         self.assertEqual(text.count('id="related-trips"'), 1)
@@ -486,14 +497,12 @@ class SmokeTests(unittest.TestCase):
         links = re.findall(r'href="(/pages/[^"]+\.html)"', section)
         self.assertGreaterEqual(len(links), 3)
         self.assertTrue(all(link.startswith("/pages/") for link in links))
+        self.assertIn("related-hook", section)
         if slug:
             self.assertNotIn(f"/pages/{slug}.html", links)
         if require_stops:
-            self.assertIn('class="stop-thumb"', text)
-        # Photos that failed to resolve must not leave an empty image.
+            self.assertIn("Belem Tower, Lisbon, Portugal", text)
         self.assertNotIn('src=""', text)
-        if "<h2" in text and 'class="hero-photo"' in text:
-            self.assertLess(text.find("</h2>"), text.find('class="hero-photo"'))
 
     def _write_legacy(self, directory, slug, title, summary, stops=None):
         stop_html = ""
@@ -522,8 +531,11 @@ class SmokeTests(unittest.TestCase):
 
     def test_serve_time_images_related_and_cache(self):
         legacy_dir = tempfile.mkdtemp(prefix="tripassembler-legacy-")
+        content_dir = tempfile.mkdtemp(prefix="tripassembler-content-")
         original_legacy = app.LEGACY_DIR
+        original_content = app.CONTENT_DIR
         app.LEGACY_DIR = legacy_dir
+        app.CONTENT_DIR = content_dir
         app._catalog["key"] = None
         try:
             self._write_legacy(
@@ -598,8 +610,10 @@ class SmokeTests(unittest.TestCase):
             disk_response = self.client.get("/pages/old-lisbon-weekend")
             self.assertEqual(disk_response.status_code, 200)
             self.assert_enhanced_page(disk_response.text, require_stops=True, slug="old-lisbon-weekend")
-            self.assertIn('class="day-photo"', disk_response.text)
+            self.assertNotIn('class="day-photo"', disk_response.text)
+            self.assertNotIn('class="hero-photo"', disk_response.text)
             self.assertIn("Walk the waterfront.", disk_response.text)
+            self.assertIn("Belem Tower and the river", disk_response.text)
             block = re.search(
                 r'<script type="application/ld\+json">(.*?)</script>',
                 disk_response.text,
@@ -608,14 +622,14 @@ class SmokeTests(unittest.TestCase):
             self.assertIsNotNone(block)
             data = json.loads(block.group(1).replace("<\\/", "</"))
             self.assertEqual(data["@graph"][0]["@type"], "TouristTrip")
-            self.assertTrue(str(data["@graph"][0].get("image", "")).startswith("https://"))
+            self.assertNotIn("image", data["@graph"][0])
             with open(disk, encoding="utf-8") as handle:
                 saved = handle.read()
             self.assertIn(app.ENHANCED_MARKER, saved)
-            self.assertIn('class="hero-photo"', saved)
+            self.assertNotIn('class="hero-photo"', saved)
 
             calls_after = len(WIKI_CALLS)
-            self.assertGreater(calls_after, 0)
+            self.assertEqual(calls_after, 0)
             app._page_mem.clear()
             repeat_legacy = self.client.get("/pages/lisbon-pet-friendly")
             repeat_disk = self.client.get("/pages/old-lisbon-weekend.html")
@@ -637,9 +651,11 @@ class SmokeTests(unittest.TestCase):
             self.assertEqual(health.text, "ok")
         finally:
             app.LEGACY_DIR = original_legacy
+            app.CONTENT_DIR = original_content
             app._catalog["key"] = None
             app._catalog["items"] = []
             shutil.rmtree(legacy_dir, ignore_errors=True)
+            shutil.rmtree(content_dir, ignore_errors=True)
 
     def test_image_lookup_failure_serves_original(self):
         disk = os.path.join(os.environ["PAGES_DIR"], "old-porto-notes.html")
@@ -662,12 +678,16 @@ class SmokeTests(unittest.TestCase):
         async def explode(*args, **kwargs):
             raise RuntimeError("wiki down")
 
-        original_assign = app.assign_hero_image
-        app.assign_hero_image = explode
+        original_related = app.related_section_html
+
+        def explode_related(*args, **kwargs):
+            raise RuntimeError("wiki down")
+
+        app.related_section_html = explode_related
         try:
             response = self.client.get("/pages/old-porto-notes")
         finally:
-            app.assign_hero_image = original_assign
+            app.related_section_html = original_related
         self.assertEqual(response.status_code, 200)
         self.assertIn("Old Porto notes", response.text)
         self.assertIn("The cellars are still in this page.", response.text)
@@ -855,9 +875,12 @@ class SmokeTests(unittest.TestCase):
             return httpx.Response(200, json={"query": {"pages": pages}})
 
         legacy_dir = tempfile.mkdtemp(prefix="tripassembler-distinct-")
+        content_dir = tempfile.mkdtemp(prefix="tripassembler-distinct-content-")
         original_legacy = app.LEGACY_DIR
+        original_content = app.CONTENT_DIR
         original_client = app.wiki_client
         app.LEGACY_DIR = legacy_dir
+        app.CONTENT_DIR = content_dir
         app._catalog["key"] = None
         app.wiki_client = lambda *args, **kwargs: httpx.AsyncClient(
             transport=httpx.MockTransport(rich_handler), timeout=3.0,
@@ -887,45 +910,98 @@ class SmokeTests(unittest.TestCase):
             second = self.client.get("/pages/amsterdam-with-private-pool")
             self.assertEqual(first.status_code, 200)
             self.assertEqual(second.status_code, 200)
-            hero_one = re.search(r'<figure class="hero-photo"><img src="([^"]+)"', first.text)
-            hero_two = re.search(r'<figure class="hero-photo"><img src="([^"]+)"', second.text)
-            self.assertIsNotNone(hero_one)
-            self.assertIsNotNone(hero_two)
-            self.assertNotEqual(hero_one.group(1), hero_two.group(1))
-            self.assertNotIn("Map_of_Amsterdam", hero_one.group(1))
-            self.assertNotIn("Flag_of_Amsterdam", hero_one.group(1))
-            self.assertNotIn(".svg", hero_one.group(1).lower())
-            self.assertIn("wikipedia.org", first.text.lower() + "wikimedia.org")
-            self.assertRegex(first.text, r'class="hero-photo">.*href="https://[^"]+"', re.S)
-            # The stop names the same park the pool may also contain. It must not repeat the hero.
-            if 'class="stop-thumb"' in first.text:
-                stop_src = re.search(r'class="stop-thumb" src="([^"]+)"', first.text).group(1)
-                self.assertNotEqual(stop_src, hero_one.group(1))
-            store = app.load_assignments()
-            assigned = store["amsterdam|netherlands"]["assigned"]
-            self.assertNotEqual(
-                assigned["amsterdam-pet-friendly"]["file"],
-                assigned["amsterdam-with-private-pool"]["file"],
-            )
+            self.assertNotIn("hero-photo", first.text)
+            self.assertNotIn("hero-photo", second.text)
+            self.assertNotIn("Map_of_Amsterdam", first.text)
+            self.assertNotIn("Flag_of_Amsterdam", first.text)
+            self.assertIn("related-hook", first.text)
+            self.assertNotIn("related-thumb", first.text)
             section = app.related_section_html(
                 "amsterdam-pet-friendly",
                 "Best pet-friendly in Amsterdam",
                 "",
             )
-            self.assertIn(hero_two.group(1), section)
-            self.assertNotIn(hero_one.group(1), section)
+            self.assertIn("Best with private pool in Amsterdam", section)
+            self.assertNotIn("upload.wikimedia.org", section)
             calls_after = len(WIKI_CALLS)
             app._page_mem.clear()
             repeat = self.client.get("/pages/amsterdam-pet-friendly")
             self.assertEqual(repeat.status_code, 200)
             self.assertEqual(len(WIKI_CALLS), calls_after)
-            self.assertIn(hero_one.group(1), repeat.text)
+            self.assertNotIn("hero-photo", repeat.text)
+            self.assertIn("Assembled for pet-friendly in Amsterdam.", repeat.text)
         finally:
             app.wiki_client = original_client
             app.LEGACY_DIR = original_legacy
+            app.CONTENT_DIR = original_content
             app._catalog["key"] = None
             app._catalog["items"] = []
             shutil.rmtree(legacy_dir, ignore_errors=True)
+            shutil.rmtree(content_dir, ignore_errors=True)
+
+
+    def test_titles_redirects_and_no_public_404s(self):
+        page = self.client.get("/pages/amsterdam-city-center-walkable.html", follow_redirects=False)
+        self.assertEqual(page.status_code, 200)
+        self.assertIn("<title>Walkable Hotels in Amsterdam Center | TripAssembler</title>", page.text)
+        self.assertIn('<h1 class="trip-title">Walkable Hotels in Amsterdam Center</h1>', page.text)
+        self.assertIn('"name": "Walkable Hotels in Amsterdam Center"', page.text)
+        self.assertIn("https://www.tripassembler.com/pages/amsterdam-city-center-walkable.html", page.text)
+        self.assertNotIn("hero-photo", page.text)
+
+        bare = self.client.get("/pages/amsterdam-city-center-walkable", follow_redirects=False)
+        self.assertEqual(bare.status_code, 301)
+        self.assertEqual(bare.headers["location"], "/pages/amsterdam-city-center-walkable.html")
+        old = self.client.get("/pages/prague-luxury-with-ocean-view.html", follow_redirects=False)
+        self.assertEqual(old.status_code, 301)
+        self.assertEqual(old.headers["location"], "/pages/prague-river-view-hotels.html")
+        followed = self.client.get("/pages/prague-luxury-with-ocean-view", follow_redirects=True)
+        self.assertEqual(followed.status_code, 200)
+        self.assertIn("Prague Hotels with Vltava River Views", followed.text)
+        legacy_path = self.client.get("/trip/kyoto-luxury-with-ocean-view.html", follow_redirects=False)
+        self.assertEqual(legacy_path.status_code, 301)
+        self.assertEqual(legacy_path.headers["location"], "/pages/kyoto-luxury-garden-hotels.html")
+        upper = self.client.get("/pages/Amsterdam-City-Center-Walkable.html", follow_redirects=False)
+        self.assertEqual(upper.status_code, 301)
+        self.assertEqual(upper.headers["location"], "/pages/amsterdam-city-center-walkable.html")
+        apex = self.client.get(
+            "/pages/amsterdam-city-center-walkable.html",
+            headers={"host": "tripassembler.com"},
+            follow_redirects=False,
+        )
+        self.assertEqual(apex.status_code, 301)
+        self.assertTrue(apex.headers["location"].startswith("https://www.tripassembler.com/pages/"))
+
+        missing = self.client.get("/pages/not-a-real-trip-zzz.html", follow_redirects=False)
+        self.assertEqual(missing.status_code, 404)
+        self.assertIn("That page is not here", missing.text)
+        self.assertIn("/pages/", missing.text)
+        self.assertNotIn("hero-photo", missing.text)
+
+        sitemap = self.client.get("/sitemap.xml")
+        locs = re.findall(r"<loc>([^<]+)</loc>", sitemap.text)
+        self.assertGreaterEqual(len(locs), 101)
+        self.assertNotIn("prague-luxury-with-ocean-view", sitemap.text)
+        self.assertIn("prague-river-view-hotels", sitemap.text)
+        hrefs = set()
+        for loc in locs:
+            self.assertTrue(loc.startswith("https://www.tripassembler.com"), loc)
+            path = loc.split("https://www.tripassembler.com", 1)[1]
+            response = self.client.get(path, follow_redirects=False)
+            self.assertEqual(response.status_code, 200, path)
+            if path == "/" or path.startswith("/pages/"):
+                hrefs.update(re.findall(r'href="([^"]+)"', response.text))
+        checked = 0
+        for href in hrefs:
+            if href.startswith(("http://", "https://", "mailto:", "#", "javascript:")):
+                continue
+            path = href.split("?", 1)[0] or "/"
+            if not path.startswith("/"):
+                continue
+            response = self.client.get(path, follow_redirects=True)
+            self.assertEqual(response.status_code, 200, href)
+            checked += 1
+        self.assertGreater(checked, 20)
 
 
 if __name__ == "__main__":
