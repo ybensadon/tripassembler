@@ -216,3 +216,12 @@ a.btn.header-new {
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+/* Destination guides, about, and privacy. Same cards and type as the rest of the site. */
+.crumbs { font-size: 0.85rem; color: var(--muted); margin: 0 0 14px; }
+.crumbs a { color: var(--accent); text-decoration: underline; }
+.more-city { margin: 8px 0 0; }
+.prose h2 { margin: 1.1em 0 0.35em; font-size: 1.15rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose p { margin: 0.45em 0; }
+.prose .btn { width: auto; margin-top: 8px; }
