@@ -2,7 +2,7 @@ from fastapi import FastAPI, Form, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response
 from starlette.middleware.gzip import GZipMiddleware
 from openai import AsyncOpenAI
-from urllib.parse import quote, unquote, urlencode, urlparse
+from urllib.parse import parse_qsl, quote, unquote, urlencode, urlparse
 import asyncio
 import hashlib
 import html
@@ -59,6 +59,18 @@ def ga_head_html():
         f"  gtag('config', '{safe}');\n"
         "</script>\n"
     )
+
+
+_ROBOTS_META_RE = re.compile(r"<meta\s+[^>]*name=[\"']robots[\"'][^>]*>", re.I)
+
+
+def _html_noindex(text):
+    """Add a robots noindex meta. Pages that already say noindex are left alone."""
+    if any("noindex" in tag.lower() for tag in _ROBOTS_META_RE.findall(text or "")):
+        return text
+    if "</head>" not in (text or ""):
+        return text
+    return text.replace("</head>", '<meta name="robots" content="noindex">\n</head>', 1)
 
 
 def _html_media_type(response):
@@ -123,6 +135,8 @@ async def _html_with_analytics(request, response):
         and "</body>" in updated
     ):
         updated = updated.replace("</body>", _TRIP_READY_SNIPPET + "\n</body>", 1)
+    if _has_page_param(request):
+        updated = _html_noindex(updated)
     if updated == text and not streamed:
         return response
     return _rebuild_html(response, updated.encode("utf-8"))
@@ -150,12 +164,23 @@ HOME_TEMPLATE = os.path.join(STATIC_DIR, "home.html")
 
 PAGES_DIR = os.getenv("PAGES_DIR", "/opt/render/project/src/pages")
 INDEX_FILE = os.getenv("INDEX_FILE", "/opt/render/project/src/index.json")
+# Hosts that publish as one origin. Plain http on any of them is a duplicate of this URL.
+_PRODUCTION_HOSTS = frozenset({
+    "tripassembler.com",
+    "www.tripassembler.com",
+    "tripassembler.onrender.com",
+})
+_CANONICAL_ORIGIN = "https://www.tripassembler.com"
+_HSTS_VALUE = "max-age=31536000; includeSubDomains"
+_TRACKING_PARAMS = frozenset({"ref", "fbclid", "gclid"})
+
+
 def _public_base():
     """Canonical origin. Apex, www, and the old Render host all publish as www."""
-    raw = os.getenv("BASE_URL", "https://www.tripassembler.com").rstrip("/")
+    raw = os.getenv("BASE_URL", _CANONICAL_ORIGIN).rstrip("/")
     host = (urlparse(raw).hostname or "").lower()
-    if host in {"tripassembler.com", "www.tripassembler.com", "tripassembler.onrender.com"}:
-        return "https://www.tripassembler.com"
+    if host in _PRODUCTION_HOSTS:
+        return _CANONICAL_ORIGIN
     return raw
 
 
@@ -3332,23 +3357,90 @@ async def cache_headers(request, call_next):
     return response
 
 
+def _request_host(request):
+    return (request.headers.get("host") or "").split(":")[0].lower()
+
+
+def _forwarded_proto(request):
+    """Client scheme from the proxy. Empty when the header is absent (local dev)."""
+    raw = request.headers.get("x-forwarded-proto") or ""
+    return raw.split(",")[0].strip().lower()
+
+
+def _is_https_request(request):
+    proto = _forwarded_proto(request)
+    if proto:
+        return proto == "https"
+    return (request.url.scheme or "").lower() == "https"
+
+
+def _is_tracking_param(name):
+    key = (name or "").lower()
+    return key.startswith("utm_") or key in _TRACKING_PARAMS
+
+
+def _query_without_tracking(query):
+    """Return (query including '?', changed). Untouched queries stay byte-for-byte."""
+    if not query:
+        return "", False
+    pairs = parse_qsl(query, keep_blank_values=True)
+    kept = [(key, value) for key, value in pairs if not _is_tracking_param(key)]
+    if len(kept) == len(pairs):
+        return "?" + query, False
+    if not kept:
+        return "", True
+    return "?" + urlencode(kept, doseq=True), True
+
+
+def _has_page_param(request):
+    return any((key or "").lower() == "page" for key in request.query_params.keys())
+
+
+def _canonical_redirect(request):
+    """Location for a 301, or None when this request should be served.
+
+    http://tripassembler.com/x becomes https://www.tripassembler.com/x in one hop.
+    /healthz is never redirected. A missing X-Forwarded-Proto stays put, except
+    on a production host, which still has to publish as https://www.
+    """
+    if request.method not in {"GET", "HEAD"}:
+        return None
+    path = request.url.path or "/"
+    if path == "/healthz":
+        return None
+    host = _request_host(request)
+    proto = _forwarded_proto(request)
+    insecure = proto == "http" or (not proto and host in _PRODUCTION_HOSTS)
+    off_host = host in _PRODUCTION_HOSTS and host != "www.tripassembler.com"
+    target = desired_path(path) or path
+    query, query_changed = _query_without_tracking(request.url.query)
+    if not (insecure or off_host or target != path or query_changed):
+        return None
+    if insecure or host in _PRODUCTION_HOSTS:
+        return f"{_CANONICAL_ORIGIN}{target}{query}"
+    return f"{target}{query}"
+
+
+def _transport_headers(request, response):
+    """HSTS on https responses for production hosts. ?page= copies are noindex."""
+    if _is_https_request(request) and _request_host(request) in _PRODUCTION_HOSTS:
+        response.headers["Strict-Transport-Security"] = _HSTS_VALUE
+    if _has_page_param(request):
+        # No route is paginated. ?page=N repeats the same document, so a
+        # self-referencing canonical would ask Google to index a duplicate.
+        # The canonical link stays the clean https://www URL, without ?page=.
+        response.headers.setdefault("X-Robots-Tag", "noindex")
+    return response
+
+
 @app.middleware("http")
 async def canonical_requests(request, call_next):
-    """301 apex to www, and old or messy trip URLs to the one canonical path."""
-    if request.method not in {"GET", "HEAD"}:
-        return await call_next(request)
-    host = (request.headers.get("host") or "").split(":")[0].lower()
-    path = request.url.path or "/"
-    query = ("?" + request.url.query) if request.url.query else ""
-    if host == "tripassembler.com":
-        return RedirectResponse(
-            f"https://www.tripassembler.com{path}{query}",
-            status_code=301,
-        )
-    target = desired_path(path)
-    if target:
-        return RedirectResponse(target + query, status_code=301)
-    return await call_next(request)
+    """301 apex to www, plain http to https, and old or messy trip URLs to one path."""
+    location = _canonical_redirect(request)
+    if location:
+        return _transport_headers(request, RedirectResponse(location, status_code=301))
+    response = await call_next(request)
+    return _transport_headers(request, response)
 
 
 @app.get("/healthz")
