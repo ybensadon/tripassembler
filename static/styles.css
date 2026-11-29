@@ -190,3 +190,29 @@ a.btn-ghost:hover, .btn-ghost:hover { background: #eff6ff; color: var(--accent);
 @media print {
   .hero-photo img, .day-photo img, .stop-thumb { max-height: 180px; }
 }
+
+/* New Trip sits in the existing sticky header, using the same button as the form. */
+header { gap: 12px; }
+.brand { min-width: 0; flex: 1 1 auto; }
+.logo-svg { flex: none; }
+.brand-lockup { overflow: hidden; }
+header h1, header .brand-name, .brand-tag { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+a.btn.header-new {
+  margin-left: auto;
+  width: auto;
+  flex: 0 0 auto;
+  padding: 8px 14px;
+  font-size: 0.92rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+#plan { scroll-margin-top: 84px; }
+@media (max-width: 640px) {
+  header { gap: 8px; }
+  a.btn.header-new { padding: 8px 12px; font-size: 0.85rem; }
+  header h1, header .brand-name { font-size: 1.05rem; }
+  .brand-tag { font-size: 0.65rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
