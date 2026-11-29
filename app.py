@@ -17,6 +17,122 @@ import time
 from datetime import datetime, timezone
 
 app = FastAPI()
+
+# GA4 measurement IDs look like G-PSW1MY7HB4. Anything else is treated as unset.
+_GA_ID_RE = re.compile(r"^G-[A-Z0-9]+$")
+_TRIP_READY_SNIPPET = """<script>
+(function () {
+  function send() {
+    if (typeof gtag === "function") gtag("event", "trip_ready");
+  }
+  if (document.readyState === "complete") send();
+  else window.addEventListener("load", send);
+})();
+</script>
+"""
+
+
+def ga_measurement_id():
+    """GA4 id from the environment, or "" when analytics should stay off."""
+    value = (os.getenv("GA_MEASUREMENT_ID") or "").strip()
+    if _GA_ID_RE.fullmatch(value):
+        return value
+    return ""
+
+
+def ga_head_html():
+    """Standard gtag.js block, or "" when GA_MEASUREMENT_ID is unset."""
+    measurement_id = ga_measurement_id()
+    if not measurement_id:
+        return ""
+    safe = html.escape(measurement_id, quote=True)
+    return (
+        "<!-- Google tag (gtag.js) -->\n"
+        f'<script async src="https://www.googletagmanager.com/gtag/js?id={safe}"></script>\n'
+        "<script>\n"
+        "  window.dataLayer = window.dataLayer || [];\n"
+        "  function gtag(){dataLayer.push(arguments);}\n"
+        "  gtag('js', new Date());\n"
+        "\n"
+        f"  gtag('config', '{safe}');\n"
+        "</script>\n"
+    )
+
+
+def _html_media_type(response):
+    media = response.media_type or ""
+    if not media:
+        media = (response.headers.get("content-type") or "").split(";", 1)[0].strip()
+    return media
+
+
+async def _response_body(response):
+    """Raw bytes. BaseHTTPMiddleware hands back a stream, not response.body."""
+    raw = getattr(response, "body", None)
+    if raw:
+        return raw
+    iterator = getattr(response, "body_iterator", None)
+    if iterator is None:
+        return b""
+    chunks = []
+    async for chunk in iterator:
+        chunks.append(chunk if isinstance(chunk, bytes) else str(chunk).encode("utf-8"))
+    return b"".join(chunks)
+
+
+def _rebuild_html(response, body):
+    headers = {}
+    for key, value in response.headers.items():
+        if key.lower() in {"content-length", "content-type"}:
+            continue
+        headers[key] = value
+    return Response(
+        content=body,
+        status_code=response.status_code,
+        headers=headers,
+        media_type=_html_media_type(response) or "text/html",
+        background=getattr(response, "background", None),
+    )
+
+
+async def _html_with_analytics(request, response):
+    """Insert gtag into every HTML page, and trip_ready on a finished trip page."""
+    if response.headers.get("content-encoding"):
+        return response
+    if "html" not in _html_media_type(response).lower():
+        return response
+    raw = await _response_body(response)
+    streamed = not getattr(response, "body", None)
+    if not raw:
+        return _rebuild_html(response, b"") if streamed else response
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return _rebuild_html(response, raw)
+    updated = text
+    snippet = ga_head_html()
+    if snippet and "</head>" in updated and "googletagmanager.com/gtag/js" not in updated:
+        updated = updated.replace("</head>", snippet + "</head>", 1)
+    path = request.url.path or ""
+    if (
+        response.status_code == 200
+        and path.startswith("/pages/")
+        and "trip_ready" not in updated
+        and "</body>" in updated
+    ):
+        updated = updated.replace("</body>", _TRIP_READY_SNIPPET + "\n</body>", 1)
+    if updated == text and not streamed:
+        return response
+    return _rebuild_html(response, updated.encode("utf-8"))
+
+
+@app.middleware("http")
+async def inject_google_analytics(request, call_next):
+    """Add GA4 before gzip runs, so the snippet is inserted into plain HTML."""
+    response = await call_next(request)
+    return await _html_with_analytics(request, response)
+
+
 app.add_middleware(GZipMiddleware, minimum_size=500)
 
 log = logging.getLogger("tripassembler")
@@ -2207,6 +2323,7 @@ def render_home(error="", values=None):
     label = f"{strength['label']} \u00b7 {strength['score']}/5"
     return fill_template(doc, {
         "%%ERROR%%": error_html,
+        "%%HEADER%%": site_header_html(home=True),
         "%%BASE_URL%%": html.escape(BASE_URL, quote=True),
         "%%STYLES%%": html.escape(STYLES_HREF, quote=True),
         "%%WHERE%%": html.escape(values.get("where", ""), quote=True),
@@ -2230,6 +2347,47 @@ BRAND_SVG = (
     '<circle cx="18" cy="24" r="2" fill="white"/>'
     "</svg>"
 )
+# Home form anchor. Every New Trip link uses this, including on the home page.
+PLAN_HREF = "/#plan"
+_HEADER_RE = re.compile(r"<header\b[^>]*>.*?</header>", re.I | re.S)
+_BODY_OPEN_RE = re.compile(r"<body\b[^>]*>", re.I)
+
+
+def site_header_html(home=False):
+    """One header for the home page, trip pages, progress, and errors.
+
+    The home page keeps the site name as the h1. Every other page uses the
+    same lockup with a span, so the trip title can be the h1.
+    """
+    if home:
+        name = "<h1>TripAssembler</h1>"
+    else:
+        name = '<span class="brand-name">TripAssembler</span>'
+    return (
+        "<header>\n"
+        '  <a class="brand" href="/">'
+        + BRAND_SVG
+        + '<span class="brand-lockup">'
+        + name
+        + f'<p class="brand-tag">{TAGLINE}</p></span></a>\n'
+        f'  <a class="btn header-new" href="{PLAN_HREF}">+ New Trip</a>\n'
+        "</header>"
+    )
+
+
+def ensure_site_header(document):
+    """Give a stored trip page the shared header. Already-current headers stay."""
+    header = site_header_html()
+    match = _HEADER_RE.search(document or "")
+    if match:
+        current = match.group(0)
+        if 'class="btn header-new"' in current and f'href="{PLAN_HREF}"' in current:
+            return document
+        return document[:match.start()] + header + document[match.end():]
+    opened = _BODY_OPEN_RE.search(document or "")
+    if opened:
+        return document[:opened.end()] + "\n" + header + document[opened.end():]
+    return document
 CRITICAL_CSS = (
     '<style>body{margin:0;background:#f8fafc;color:#0f172a;'
     'font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}</style>'
@@ -2347,10 +2505,9 @@ def page_shell(title, body_html, head_extra="", script=""):
         + CRITICAL_CSS
         + '\n<link rel="stylesheet" href="' + html.escape(STYLES_HREF, quote=True) + '">\n'
         + (head_extra or "")
-        + "</head>\n<body>\n<header><a class=\"brand\" href=\"/\">"
-        + BRAND_SVG
-        + '<span class="brand-lockup"><h1>TripAssembler</h1>'
-        + f'<p class="brand-tag">{TAGLINE}</p></span></a></header>\n'
+        + "</head>\n<body>\n"
+        + site_header_html()
+        + "\n"
         + body_html
         + '\n<footer>TripAssembler · Custom assemblies for real travel constraints · '
         + '<a href="/sitemap.xml">Sitemap</a></footer>\n'
@@ -2467,16 +2624,7 @@ PAGE_TEMPLATE = """
 <script type="application/ld+json">{json_ld}</script>
 </head>
 <body>
-<header>
-  <a class='brand' href='/'>
-    <svg class="logo-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
-  <rect width="36" height="36" rx="8" fill="#1e40af"/>
-  <path d="M8 22 L18 10 L28 22" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="18" cy="24" r="2" fill="white"/>
-</svg>
-    <span class="brand-lockup"><span class="brand-name">TripAssembler</span><p class="brand-tag">Assemble the perfect Trip</p></span>
-  </a>
-</header>
+{header}
 <div class="container">
   {hero_html}
   {icon_html}
@@ -2714,6 +2862,7 @@ def build_trip_html(assembly, records, slug):
         budget_notes=esc(assembly.get("budget_notes", "")),
         faqs_html=faqs_html,
         related_html=related_html,
+        header=site_header_html(),
     )
 
 
@@ -3239,12 +3388,6 @@ _OLD_RELATED_RE = re.compile(
     r"\s*(?:<div class=\"card\">\s*)?<h2>\s*More trip assemblies\s*</h2>\s*<ul>.*?</ul>\s*(?:</div>)?",
     re.I | re.S,
 )
-_BRAND_LOCKUP = (
-    '<span class="brand-lockup"><h1>TripAssembler</h1>'
-    f'<p class="brand-tag">{TAGLINE}</p></span>'
-)
-
-
 def plain_text(fragment):
     text = re.sub(r"<[^>]+>", " ", fragment or "")
     return " ".join(html.unescape(text).split())
@@ -3277,13 +3420,9 @@ def sidecar_path(slug):
 
 
 def apply_tagline(document):
-    """Swap the old site tagline, and add it to a header that does not show one."""
+    """Swap the old site tagline, and use the shared header on stored pages."""
     document = _OLD_TAGLINE_RE.sub(TAGLINE, document)
-    if 'class="brand-tag"' in document:
-        return document
-    if "<h1>TripAssembler</h1>" in document:
-        return document.replace("<h1>TripAssembler</h1>", _BRAND_LOCKUP, 1)
-    return document
+    return ensure_site_header(document)
 
 
 def page_title_from_html(document):

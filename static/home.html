@@ -15,16 +15,7 @@
 <link rel="stylesheet" href="%%STYLES%%">
 </head>
 <body>
-<header>
-  <a class='brand' href='/'>
-    <svg class="logo-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
-  <rect width="36" height="36" rx="8" fill="#1e40af"/>
-  <path d="M8 22 L18 10 L28 22" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="18" cy="24" r="2" fill="white"/>
-</svg>
-    <span class="brand-lockup"><h1>TripAssembler</h1><p class="brand-tag">Assemble the perfect Trip</p></span>
-  </a>
-</header>
+%%HEADER%%
 <div class="container">
   <div class="hero">
     <h2>Assemble the perfect Trip</h2>
@@ -32,7 +23,7 @@
     <p class="lede">A destination, how many nights, who’s coming, a budget, and one must-have are enough for a strong day-by-day plan.</p>
   </div>
   %%ERROR%%
-  <form id="assembleForm" action="/assemble" method="post">
+  <form id="plan" action="/assemble" method="post">
     <div class="card">
       <label for="where"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Where do you want to go?</label>
       <input id="where" type="text" name="where" value="%%WHERE%%" placeholder="City and country, e.g. Lisbon, Portugal" required>
@@ -138,7 +129,7 @@
 <footer>TripAssembler · Custom assemblies for real travel constraints · <a href="/sitemap.xml">Sitemap</a></footer>
 <script>
 (function () {
-  var form = document.getElementById("assembleForm");
+  var form = document.getElementById("plan");
   if (!form) return;
   var fields = ["where", "budget", "who", "must", "when", "interests"];
   var draftKey = "tripassembler-draft";
@@ -277,15 +268,30 @@
     }
     saveDraft();
     var btn = form.querySelector("button[type='submit']");
-    if (!btn) return;
-    if (btn.dataset.submitted === "1") {
+    if (btn && btn.dataset.submitted === "1") {
       e.preventDefault();
       return;
     }
+    if (typeof gtag === "function") gtag("event", "generate_trip");
+    if (!btn) return;
     btn.dataset.submitted = "1";
     btn.textContent = "Starting your assembly…";
     setTimeout(function () { btn.disabled = true; }, 0);
   });
+
+  var newTrip = document.querySelector("header a.header-new");
+  if (newTrip) {
+    newTrip.addEventListener("click", function (e) {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      form.scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "start"});
+      var next = window.location.pathname + window.location.search + "#plan";
+      if (history.pushState) history.pushState(null, "", next);
+      var field = document.getElementById("where");
+      if (field && field.focus) field.focus({preventScroll: true});
+    });
+  }
 
   restoreDraft();
   syncChips();

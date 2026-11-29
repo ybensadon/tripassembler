@@ -232,6 +232,7 @@ class SmokeTests(unittest.TestCase):
             os.remove(index)
         app.wiki_client = fake_wiki_client
         app.FETCH_HOTEL_IMAGES = False
+        os.environ.pop("GA_MEASUREMENT_ID", None)
 
     def test_home_guided_form(self):
         response = self.client.get("/")
@@ -399,6 +400,9 @@ class SmokeTests(unittest.TestCase):
         related_links = re.findall(r'href="(/pages/[^"]+)"', related)
         self.assertGreaterEqual(len(related_links), 3)
         self.assertIn(f"/styles.css?v={app.STYLES_VERSION}", page.text)
+        self.assertIn('class="btn header-new" href="/#plan"', page.text)
+        self.assertIn("trip_ready", page.text)
+        self.assertNotIn("googletagmanager.com/gtag/js", page.text)
         self.assertNotIn("MissingPlace", page.text.split("Nowhere Special")[1][:400])
 
         sitemap = self.client.get("/sitemap.xml")
@@ -1002,6 +1006,120 @@ class SmokeTests(unittest.TestCase):
             self.assertEqual(response.status_code, 200, href)
             checked += 1
         self.assertGreater(checked, 20)
+
+    def assert_new_trip_header(self, text):
+        self.assertIn('class="btn header-new" href="/#plan"', text)
+        self.assertIn("+ New Trip", text)
+        self.assertIn("logo-svg", text)
+        self.assertIn("Assemble the perfect Trip", text)
+        header = text.split("</header>", 1)[0]
+        self.assertIn('class="btn header-new"', header)
+
+    def test_new_trip_header_and_analytics(self):
+        home = self.client.get("/")
+        self.assertEqual(home.status_code, 200)
+        self.assert_new_trip_header(home.text)
+        self.assertIn('<h1>TripAssembler</h1>', home.text)
+        self.assertIn('id="plan"', home.text)
+        self.assertIn('action="/assemble"', home.text)
+        self.assertIn("scrollIntoView", home.text)
+        self.assertIn('gtag("event", "generate_trip")', home.text)
+        self.assertNotIn("googletagmanager.com/gtag/js", home.text)
+        self.assertNotIn("trip_ready", home.text)
+
+        trip = self.client.get("/pages/amsterdam-city-center-walkable.html")
+        self.assertEqual(trip.status_code, 200)
+        self.assert_new_trip_header(trip.text)
+        self.assertIn('<span class="brand-name">TripAssembler</span>', trip.text)
+        self.assertIn("trip_ready", trip.text)
+        self.assertIn('typeof gtag === "function"', trip.text)
+        self.assertNotIn("googletagmanager.com/gtag/js", trip.text)
+
+        missing = self.client.get("/this-page-does-not-exist")
+        self.assertEqual(missing.status_code, 404)
+        self.assert_new_trip_header(missing.text)
+        self.assertIn("That page is not here", missing.text)
+        self.assertNotIn("trip_ready", missing.text)
+        self.assertNotIn("googletagmanager.com/gtag/js", missing.text)
+
+        job_id = "ab" * 8
+        app.JOBS[job_id] = {
+            "status": "working",
+            "redirect": "",
+            "error": "",
+            "retry": "/",
+            "fields": {"where": "Lisbon, Portugal"},
+            "created": time.time(),
+        }
+        progress = self.client.get(f"/assembling/{job_id}")
+        self.assertEqual(progress.status_code, 200)
+        self.assert_new_trip_header(progress.text)
+        self.assertIn("Reading your constraints", progress.text)
+        self.assertIn("no-store", progress.headers["cache-control"])
+        self.assertNotIn("trip_ready", progress.text)
+        self.assertNotIn("googletagmanager.com/gtag/js", progress.text)
+
+        expired = self.client.get("/assembling/not-a-job")
+        self.assertEqual(expired.status_code, 404)
+        self.assert_new_trip_header(expired.text)
+
+        disk = os.path.join(os.environ["PAGES_DIR"], "zz-header-check.html")
+        with open(disk, "w", encoding="utf-8") as handle:
+            handle.write(
+                "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"UTF-8\">"
+                "<title>Header check | TripAssembler</title></head><body>"
+                "<header><a class=\"brand\" href=\"/\"><h1>TripAssembler</h1></a>"
+                "<span id=\"old-header-marker\">old</span></header>"
+                "<div class=\"container\"><h2>Header check</h2><p>Body copy stays.</p></div>"
+                "</body></html>"
+            )
+        legacy = self.client.get("/pages/zz-header-check.html")
+        self.assertEqual(legacy.status_code, 200)
+        self.assert_new_trip_header(legacy.text)
+        self.assertIn("Body copy stays.", legacy.text)
+        self.assertNotIn("old-header-marker", legacy.text)
+        self.assertIn("trip_ready", legacy.text)
+
+        styles = self.client.get("/styles.css", params={"v": app.STYLES_VERSION})
+        self.assertIn("a.btn.header-new", styles.text)
+        self.assertIn("scroll-margin-top", styles.text)
+        self.assertIn(f"/styles.css?v={app.STYLES_VERSION}", home.text)
+
+        os.environ["GA_MEASUREMENT_ID"] = "not-a-measurement-id"
+        try:
+            plain = self.client.get("/")
+            self.assertNotIn("googletagmanager.com/gtag/js", plain.text)
+            os.environ["GA_MEASUREMENT_ID"] = "G-TEST12345"
+            pages = {
+                "/": self.client.get("/"),
+                "/pages/amsterdam-city-center-walkable.html": self.client.get(
+                    "/pages/amsterdam-city-center-walkable.html"
+                ),
+                "/this-page-does-not-exist": self.client.get("/this-page-does-not-exist"),
+                f"/assembling/{job_id}": self.client.get(f"/assembling/{job_id}"),
+            }
+            self.assertEqual(pages["/this-page-does-not-exist"].status_code, 404)
+            for path, response in pages.items():
+                head = response.text.split("</head>", 1)[0]
+                self.assertIn(
+                    "https://www.googletagmanager.com/gtag/js?id=G-TEST12345",
+                    head,
+                    path,
+                )
+                self.assertIn("gtag('config', 'G-TEST12345')", head, path)
+                self.assertNotIn(
+                    "googletagmanager.com/gtag/js",
+                    response.text.split("</head>", 1)[1],
+                    path,
+                )
+                self.assert_new_trip_header(response.text)
+            self.assertIn('gtag("event", "generate_trip")', pages["/"].text)
+            self.assertIn("trip_ready", pages["/pages/amsterdam-city-center-walkable.html"].text)
+            self.assertNotIn("trip_ready", pages["/"].text)
+            self.assertNotIn("trip_ready", pages["/this-page-does-not-exist"].text)
+            self.assertNotIn("trip_ready", pages[f"/assembling/{job_id}"].text)
+        finally:
+            os.environ.pop("GA_MEASUREMENT_ID", None)
 
 
 if __name__ == "__main__":
