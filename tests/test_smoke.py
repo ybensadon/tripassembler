@@ -1569,7 +1569,7 @@ class SmokeTests(unittest.TestCase):
             self.assertIsNotNone(intro, token)
             words = re.sub(r"<[^>]+>", " ", intro.group(1)).split()
             self.assertGreaterEqual(len(words), 150, token)
-            self.assertLessEqual(len(words), 300, token)
+            self.assertLessEqual(len(words), 250, token)
             description = self._meta_content(page.text, "description")
             self.assertLessEqual(len(description), 160, description)
             self.assertGreaterEqual(len(description), 140, description)
@@ -1629,7 +1629,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn(">Home<", paris.text)
         self.assertIn('href="/destinations"', paris.text)
         self.assertIn('href="/destinations/paris"', paris.text)
-        self.assertIn("More Paris trips", paris.text)
+        self.assertIn("More trips in Paris", paris.text)
         self.assertIn("<h2", paris.text)
         self.assertIn("Key constraints", paris.text)
         self.assertNotIn("<h3 style=\"margin-top:0;\">Key constraints</h3>", paris.text)
@@ -1915,6 +1915,205 @@ class SmokeTests(unittest.TestCase):
         finally:
             os.environ.pop("SOCIAL_PROOF_MIN", None)
             os.environ.pop("FB_APP_ID", None)
+
+
+    def _ld_blocks(self, html_text):
+        blocks = []
+        for raw in re.findall(
+            r'<script type="application/ld\+json">(.*?)</script>',
+            html_text,
+            re.S | re.I,
+        ):
+            blocks.append(json.loads(raw.replace("<\\/", "</")))
+        return blocks
+
+    def _walk_nodes(self, node, visit):
+        if isinstance(node, dict):
+            visit(node)
+            for value in node.values():
+                self._walk_nodes(value, visit)
+        elif isinstance(node, list):
+            for value in node:
+                self._walk_nodes(value, visit)
+
+    def assert_breadcrumb_jsonld(self, html_text, path=""):
+        """Parse every JSON-LD block and require a named, positioned breadcrumb trail."""
+        import trip_seo
+
+        blocks = self._ld_blocks(html_text)
+        lists = []
+        list_items = []
+
+        def visit(node):
+            kind = node.get("@type")
+            if kind == "BreadcrumbList":
+                lists.append(node)
+            if kind in ("BreadcrumbList", "ItemList"):
+                for item in node.get("itemListElement") or []:
+                    if isinstance(item, dict) and item.get("@type") == "ListItem":
+                        list_items.append(item)
+
+        for block in blocks:
+            self._walk_nodes(block, visit)
+            for node in block.get("@graph") or []:
+                if isinstance(node, dict):
+                    self.assertNotEqual(node.get("@type"), "BreadcrumbList", path)
+        self.assertEqual(len(lists), 1, path)
+        self.assertTrue(any(block.get("@type") == "BreadcrumbList" for block in blocks), path)
+        problems = trip_seo.breadcrumb_problems(lists[0], origin="https://www.tripassembler.com")
+        self.assertEqual(problems, [], f"{path}: {problems}")
+        self.assertGreaterEqual(len(list_items), 2, path)
+        for item in list_items:
+            self.assertTrue(str(item.get("name") or "").strip(), path)
+            self.assertIsInstance(item.get("position"), int, path)
+            self.assertGreaterEqual(item["position"], 1, path)
+        names = [item["name"] for item in lists[0]["itemListElement"]]
+        positions = [item["position"] for item in lists[0]["itemListElement"]]
+        self.assertEqual(positions, list(range(1, len(names) + 1)), path)
+        nav = re.search(r'<nav class="crumbs"[\s\S]*?</nav>', html_text)
+        self.assertIsNotNone(nav, path)
+        visible = html.unescape(re.sub(r"<[^>]+>", " ", nav.group(0)))
+        visible = re.sub(r"\s+", " ", visible).strip()
+        cursor = 0
+        for name in names:
+            found = visible.find(name, cursor)
+            self.assertGreaterEqual(found, 0, f"{path} missing {name!r} in {visible}")
+            cursor = found + len(name)
+        last = lists[0]["itemListElement"][-1]
+        self.assertNotIn("item", last, path)
+        return names
+
+    def test_breadcrumb_names_and_hub_discovery_links(self):
+        import trip_seo
+
+        broken = {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "item": "https://www.tripassembler.com/"},
+                {"@type": "ListItem", "position": 2, "name": "", "item": "/destinations"},
+            ],
+        }
+        self.assertTrue(trip_seo.breadcrumb_problems(broken))
+
+        index = self.client.get("/destinations")
+        self.assertEqual(index.status_code, 200)
+        self.assertEqual(self.assert_breadcrumb_jsonld(index.text, "/destinations"), ["Home", "Destinations"])
+        groups = app.destination_groups()
+        hubs = [token for token, bucket in groups.items() if bucket.get("hub")]
+        self.assertEqual(len(hubs), 29)
+        chip_nav = re.search(
+            r'<nav class="chips" aria-label="City guides">(.*?)</nav>',
+            index.text,
+            re.S,
+        )
+        self.assertIsNotNone(chip_nav)
+        chip_hrefs = re.findall(r'<a class="chip" href="(/destinations/[a-z0-9-]+)">', chip_nav.group(1))
+        self.assertEqual(sorted(chip_hrefs), sorted(f"/destinations/{token}" for token in hubs))
+        for token in hubs:
+            self.assertIn(f'<h2><a href="/destinations/{token}">', index.text)
+            page = self.client.get(f"/destinations/{token}")
+            self.assertEqual(page.status_code, 200, token)
+            display = groups[token]["display"]
+            self.assertEqual(
+                self.assert_breadcrumb_jsonld(page.text, token),
+                ["Home", "Destinations", display],
+            )
+            related = re.search(
+                r'<h2>Related destinations</h2><div class="examples">(.*?)</div>',
+                page.text,
+                re.S,
+            )
+            self.assertIsNotNone(related, token)
+            related_tokens = re.findall(r'href="/destinations/([a-z0-9-]+)"', related.group(1))
+            self.assertGreaterEqual(len(related_tokens), 3, token)
+            self.assertLessEqual(len(related_tokens), 5, token)
+            self.assertNotIn(token, related_tokens, token)
+            self.assertEqual(len(related_tokens), len(set(related_tokens)), token)
+            intro = re.search(r'<div class="card prose">(.*?)</div>', page.text, re.S)
+            plain = re.sub(r"<[^>]+>", " ", intro.group(1))
+            self.assertNotIn("$", plain, token)
+            self.assertNotIn("€", plain, token)
+            self.assertNotIn("itineraries on TripAssembler", plain, token)
+            words = plain.split()
+            self.assertGreaterEqual(len(words), 150, token)
+            self.assertLessEqual(len(words), 250, token)
+
+        home = self.client.get("/")
+        self.assertEqual(home.status_code, 200)
+        popular = home.text.split('id="popular-destinations"', 1)[1].split("</div>", 1)[0]
+        for token in trip_seo.POPULAR_HUBS:
+            self.assertIn(f'<a class="example" href="/destinations/{token}">', popular)
+        self.assertEqual(popular.count("<a "), len(trip_seo.POPULAR_HUBS))
+
+        paris = self.client.get("/pages/paris-city-center-walkable.html")
+        self.assertEqual(paris.status_code, 200)
+        paris_names = self.assert_breadcrumb_jsonld(paris.text, "paris trip")
+        self.assertEqual(paris_names[:3], ["Home", "Destinations", "Paris"])
+        self.assertGreaterEqual(len(paris_names), 4)
+        self.assertIn('href="/destinations/paris"', paris.text)
+        self.assertIn("More trips in Paris", paris.text)
+
+        tokyo = self.client.get("/pages/tokyo-family-friendly-with-kitchen.html")
+        self.assertEqual(tokyo.status_code, 200)
+        self.assertEqual(
+            self.assert_breadcrumb_jsonld(tokyo.text, "tokyo trip")[:3],
+            ["Home", "Destinations", "Tokyo"],
+        )
+        self.assertIn("More trips in Tokyo", tokyo.text)
+
+        bangkok = self.client.get("/pages/bangkok-pet-friendly.html")
+        self.assertEqual(bangkok.status_code, 200)
+        bangkok_names = self.assert_breadcrumb_jsonld(bangkok.text, "bangkok")
+        self.assertEqual(bangkok_names[:2], ["Home", "Destinations"])
+        self.assertNotIn("Bangkok", bangkok_names)
+        self.assertNotIn("More trips in Bangkok", bangkok.text)
+        self.assertNotIn('href="/destinations/bangkok"', bangkok.text)
+
+        slug = "zz-generated-tokyo"
+        disk = os.path.join(os.environ["PAGES_DIR"], slug + ".html")
+        unnamed = {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "TouristTrip",
+                    "name": "A week in Tokyo",
+                    "url": "https://www.tripassembler.com/pages/zz-generated-tokyo.html",
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "item": "https://www.tripassembler.com/"},
+                        {"@type": "ListItem", "position": 2, "item": "https://www.tripassembler.com/destinations"},
+                    ],
+                },
+            ],
+        }
+        with open(disk, "w", encoding="utf-8") as handle:
+            handle.write(
+                "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"UTF-8\">"
+                "<title>A week in Tokyo | TripAssembler</title>"
+                f'<script type="application/ld+json">{json.dumps(unnamed)}</script>'
+                "</head><body><header><h1>TripAssembler</h1></header>"
+                '<div class="container"><h1 class="trip-title">A week in Tokyo</h1>'
+                "<p><strong>Location:</strong> Tokyo, Japan</p>"
+                "<p>The sushi plan stays.</p></div></body></html>"
+            )
+        generated = self.client.get(f"/pages/{slug}.html")
+        self.assertEqual(generated.status_code, 200)
+        self.assertIn("The sushi plan stays.", generated.text)
+        self.assertEqual(
+            self.assert_breadcrumb_jsonld(generated.text, slug),
+            ["Home", "Destinations", "Tokyo", "A week in Tokyo"],
+        )
+        self.assertIn('href="/destinations/tokyo"', generated.text)
+        self.assertIn("More trips in Tokyo", generated.text)
+        blocks = self._ld_blocks(generated.text)
+        trips = [
+            node for block in blocks for node in (block.get("@graph") or [])
+            if node.get("@type") == "TouristTrip"
+        ]
+        self.assertEqual(len(trips), 1)
+        self.assertEqual(trips[0]["name"], "A week in Tokyo")
 
 
 if __name__ == "__main__":

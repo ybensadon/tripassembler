@@ -6,6 +6,8 @@ import re
 import unicodedata
 from urllib.parse import unquote
 
+import hub_copy
+
 
 # token, display name, country, cluster id used for "nearby hubs"
 CITIES = (
@@ -145,21 +147,131 @@ def group_destinations(trips):
     return groups
 
 
+def breadcrumb_problems(node, origin="https://www.tripassembler.com"):
+    """Problems that make a BreadcrumbList read as unnamed or incomplete.
+
+    Every ListItem needs @type, a 1-based position, and a name. Every item
+    except the last needs an absolute URL on this origin. The last item may
+    omit item; if it has one, that URL must be absolute too.
+    """
+    problems = []
+    if not isinstance(node, dict) or node.get("@type") != "BreadcrumbList":
+        return ["not a BreadcrumbList"]
+    items = node.get("itemListElement")
+    if not isinstance(items, list) or len(items) < 2:
+        return ["itemListElement needs at least two ListItems"]
+    origin = str(origin or "").rstrip("/")
+    prefix = origin + "/"
+    for index, item in enumerate(items, start=1):
+        where = f"ListItem {index}"
+        if not isinstance(item, dict) or item.get("@type") != "ListItem":
+            problems.append(f"{where} is missing @type ListItem")
+            continue
+        if item.get("position") != index:
+            problems.append(f"{where} position is {item.get('position')!r}")
+        name = item.get("name")
+        if not isinstance(name, str) or not name.strip():
+            problems.append(f"{where} is missing a name")
+        url = item.get("item", None)
+        if index < len(items):
+            if not isinstance(url, str) or not url.startswith(prefix):
+                problems.append(f"{where} item is not an absolute {origin} URL")
+        elif url is not None and (not isinstance(url, str) or not url.startswith(prefix)):
+            problems.append(f"{where} item is not an absolute {origin} URL")
+    return problems
+
+
 def hub_tokens(groups):
     return tuple(token for token, bucket in sorted(groups.items()) if bucket.get("hub"))
 
 
-def nearby_tokens(token, groups):
-    """Other hub cities in the same cluster, nearest names first."""
+# Hubs Google had not discovered, or had crawled without indexing.
+POPULAR_HUBS = (
+    "amsterdam",
+    "athens",
+    "barcelona",
+    "lisbon",
+    "london",
+    "marrakech",
+    "maui",
+    "new-york",
+    "osaka",
+    "phuket",
+    "rome",
+    "split",
+    "tokyo",
+)
+
+
+# After the same cluster, pull hubs from these clusters, closest first.
+_CLUSTER_NEXT = {
+    "northwest-europe": ("france", "iberia", "central-europe", "nordic", "italy"),
+    "france": ("northwest-europe", "iberia", "italy", "central-europe"),
+    "iberia": ("france", "northwest-europe", "morocco", "italy", "adriatic"),
+    "central-europe": ("northwest-europe", "adriatic", "italy", "france"),
+    "nordic": ("northwest-europe", "central-europe", "france"),
+    "italy": ("adriatic", "greece", "iberia", "central-europe", "france"),
+    "adriatic": ("italy", "greece", "central-europe", "iberia"),
+    "greece": ("adriatic", "italy", "iberia", "central-europe"),
+    "japan": ("thailand", "southeast-asia", "singapore"),
+    "thailand": ("southeast-asia", "japan", "singapore"),
+    "southeast-asia": ("thailand", "singapore", "japan"),
+    "singapore": ("southeast-asia", "thailand", "japan"),
+    "us-east": ("us-west", "mexico", "canada", "hawaii"),
+    "us-west": ("us-east", "hawaii", "mexico", "canada"),
+    "canada": ("us-west", "us-east", "mexico"),
+    "mexico": ("us-east", "us-west", "hawaii"),
+    "hawaii": ("us-west", "us-east", "mexico"),
+    "africa": ("morocco", "gulf", "iberia"),
+    "morocco": ("iberia", "africa", "gulf"),
+    "gulf": ("morocco", "africa", "indian-ocean"),
+    "indian-ocean": ("southeast-asia", "gulf", "thailand"),
+    "oceania": ("southeast-asia", "japan", "singapore"),
+}
+
+
+def nearby_tokens(token, groups, minimum=3, maximum=5):
+    """Three to five related hubs: same cluster, then the next clusters over."""
     profile = groups.get(token) or city_profile(token)
     cluster = profile.get("cluster") or ""
-    found = []
-    for other, bucket in sorted(groups.items(), key=lambda item: item[1].get("display") or item[0]):
+    by_cluster = {}
+    for other, bucket in groups.items():
         if other == token or not bucket.get("hub"):
             continue
-        if cluster and bucket.get("cluster") == cluster:
-            found.append(other)
-    return found
+        by_cluster.setdefault(bucket.get("cluster") or "", []).append(other)
+
+    def display_of(item):
+        return (groups.get(item) or {}).get("display") or item
+
+    for key in by_cluster:
+        by_cluster[key].sort(key=lambda item: display_of(item).casefold())
+
+    picked = []
+    seen = set()
+
+    def take(candidates, stop_at):
+        for item in candidates:
+            if len(picked) >= stop_at:
+                return
+            if item in seen:
+                continue
+            picked.append(item)
+            seen.add(item)
+
+    take(by_cluster.get(cluster, []), maximum)
+    if len(picked) >= minimum:
+        return picked[:maximum]
+    for friend in _CLUSTER_NEXT.get(cluster, ()):
+        take(by_cluster.get(friend, []), maximum)
+        if len(picked) >= minimum:
+            return picked[:maximum]
+    rest = [
+        other for other, bucket in groups.items()
+        if other not in seen and other != token and bucket.get("hub")
+    ]
+    rest.sort(key=lambda item: display_of(item).casefold())
+    take(rest, minimum)
+    return picked[:maximum]
 
 
 _ASIDE = re.compile(
@@ -485,7 +597,19 @@ def _first_sentence(text, limit=240):
 
 
 def hub_intro(display, country, trips):
-    """150–300 words from the city's existing trip pages."""
+    """150–250 words. Hand-written city copy when we have it."""
+    token = ""
+    for trip in trips or []:
+        token = destination_token(trip.get("slug") or "", trip.get("location") or "")
+        if token in hub_copy.INTROS:
+            break
+    if token not in hub_copy.INTROS:
+        guessed = destination_token("", f"{display}, {country}" if country else display)
+        if guessed in hub_copy.INTROS:
+            token = guessed
+    written = hub_copy.intro(token)
+    if written:
+        return written
     nights = []
     for trip in trips:
         try:
