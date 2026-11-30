@@ -361,5 +361,73 @@
     "title": "Central Park",
     "page": "https://en.wikipedia.org/wiki/Central_Park"
   },
-  "meta_description": "New York is not a mountain town. Walk the Ramble from 1 Hotel Central Park, then train to Dia Beacon. May, June, and October, when the valley pays off."
+  "meta_description": "New York is not a mountain town. Walk the Ramble from 1 Hotel Central Park, then train to Dia Beacon. May, June, and October, when the valley pays off.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "train",
+      "reason": "Fly into New York, then Metro-North. The Hudson Valley is not its own long-haul airport. This trip uses Central Park South and the Upper East Side."
+    },
+    "best_airports": [
+      {
+        "code": "JFK",
+        "name": "John F. Kennedy International",
+        "why": "The main long-haul airport in Queens. AirTrain connects to the subway and the LIRR."
+      },
+      {
+        "code": "EWR",
+        "name": "Newark Liberty",
+        "why": "The other long-haul airport. AirTrain to a New Jersey train, or a car into Manhattan."
+      },
+      {
+        "code": "LGA",
+        "name": "LaGuardia",
+        "why": "Shorter domestic flights. Not the airport for a Europe nonstop."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "London or another European city to JFK or EWR",
+        "airlines": "British Airways, Virgin Atlantic, American, Delta, United, and the European airlines",
+        "travel_time": "about 7 to 8 hours westbound from London",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop into JFK or Newark is the normal trip from Western Europe.",
+        "tip": "LaGuardia is the wrong airport for this routing."
+      },
+      {
+        "routing": "Los Angeles or San Francisco to JFK, EWR, or LGA",
+        "airlines": "JetBlue, Delta, United, and American",
+        "travel_time": "about 5 to 6 hours",
+        "stops": "nonstop",
+        "tradeoff": "Nonstops are plentiful. Newark or JFK versus LaGuardia is a ground-time choice, not a missing flight.",
+        "tip": "A one-stop is rarely shorter. It can be cheaper."
+      },
+      {
+        "routing": "A cheaper day into EWR or LGA instead of JFK",
+        "airlines": "The same US airlines, plus some international flights into Newark",
+        "travel_time": "similar air time",
+        "stops": "nonstop",
+        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
+        "tip": "An open-jaw, into one airport and home from another, is a normal New York trick. Compare it."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "AirTrain into the city, then Metro-North from Grand Central",
+      "time": "about an hour and a half from Grand Central to Beacon",
+      "cost": "The train is the cheaper typical ride up the river. A taxi from Beacon to Storm King is a separate cost.",
+      "detail": "JFK or Newark first, then the city. Buy the Metro-North ticket before you board. Central Park South and the Upper East Side is the Manhattan base. Beacon is the day, not a second hotel."
+    },
+    "booking_tips": [
+      "Midweek is usually cheaper than Friday. That is a pattern, not a fare.",
+      "JFK, Newark, and LaGuardia are three different rides. Pick the airport for the neighborhood, not only the headline price.",
+      "A car service is the luxury version of leaving. The subway is the normal one."
+    ],
+    "drive_option": {
+      "route": "Manhattan up the Hudson toward Beacon",
+      "distance": "about 60 to 70 miles",
+      "hours": "about 1.5 to 2.5 hours, longer on a Friday",
+      "scenic_stops": "The river road is the view. Storm King is the stop, and it needs a taxi if you came by train.",
+      "notes": "No border. Weekend traffic is the delay. The train is the calmer arrival if you are not carrying art-sized luggage."
+    }
+  }
 }

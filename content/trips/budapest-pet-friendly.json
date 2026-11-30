@@ -346,5 +346,57 @@
     "title": "Margaret Island",
     "page": "https://en.wikipedia.org/wiki/Margaret_Island"
   },
-  "meta_description": "Aria Hotel Budapest is the sure yes: a pet bed, bowls, and a cleared room if you write ahead. Stay by the basilica. April to June suits a city dog."
+  "meta_description": "Aria Hotel Budapest is the sure yes: a pet bed, bowls, and a cleared room if you write ahead. Stay by the basilica. April to June suits a city dog.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Same pattern as Prague: one European connection from North America, a short nonstop from London. This trip stays in District V, around the basilica."
+    },
+    "best_airports": [
+      {
+        "code": "BUD",
+        "name": "Budapest Airport",
+        "why": "The city airport. The 100E bus and taxis both reach the center."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to BUD",
+        "airlines": "A connection on a European airline. A nonstop is occasional, not the plan.",
+        "travel_time": "about 12 to 16 hours with one stop",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the reliable routing. A rare nonstop saves time and usually costs more.",
+        "tip": "Connect in a Western European hub unless your dates show a direct flight."
+      },
+      {
+        "routing": "US West Coast to BUD",
+        "airlines": "One connection, sometimes two",
+        "travel_time": "about 16 to 21 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "Keep it to one stop if you can."
+      },
+      {
+        "routing": "London to BUD",
+        "airlines": "British Airways, Wizz Air, Ryanair, and others",
+        "travel_time": "about 2.5 hours",
+        "stops": "nonstop",
+        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
+        "tip": "A low-cost fare is often the cheap London trip. Check which terminal and how early the return leaves."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "100E bus or taxi",
+      "time": "about 30 to 50 minutes to central Pest",
+      "cost": "The bus is the cheaper typical ride. A taxi costs more.",
+      "detail": "Come into the center, then walk or take a short taxi to District V, around the basilica. Say so if you are traveling with a dog, and book a car that has agreed."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

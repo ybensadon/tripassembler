@@ -319,5 +319,57 @@
     "title": "East Coast Park",
     "page": "https://en.wikipedia.org/wiki/East_Coast_Park"
   },
-  "meta_description": "Marina Bay is not a beach. Siloso and Palawan on Sentosa are. Rasa Sentosa can sit under $300 on weekdays outside school holidays and Formula 1."
+  "meta_description": "Marina Bay is not a beach. Siloso and Palawan on Sentosa are. Rasa Sentosa can sit under $300 on weekdays outside school holidays and Formula 1.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Changi is the airport. Nonstops exist from London and from a few US cities. Sentosa is an extra train after you reach the center. This trip stays in Sentosa."
+    },
+    "best_airports": [
+      {
+        "code": "SIN",
+        "name": "Singapore Changi",
+        "why": "The airport. The MRT runs toward town."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "San Francisco, Los Angeles, or Seattle to SIN",
+        "airlines": "Singapore Airlines and United, when a nonstop is scheduled",
+        "travel_time": "about 15 to 17 hours",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "If your dates have no nonstop, one stop in East Asia is the backup."
+      },
+      {
+        "routing": "New York or another East Coast city to SIN",
+        "airlines": "Singapore Airlines has flown very long nonstops from the Northeast. Otherwise one stop.",
+        "travel_time": "about 18 to 19 hours nonstop, longer with a stop",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "The nonstop saves a connection and is a very long flight. A one-stop can be easier to sleep through and sometimes cheaper.",
+        "tip": "Do not assume every East Coast city has the nonstop."
+      },
+      {
+        "routing": "London to SIN",
+        "airlines": "Singapore Airlines and British Airways",
+        "travel_time": "about 13 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the simple trip. A one-stop via the Gulf can be cheaper.",
+        "tip": "Changi is built for a long-haul arrival. You do not need a complicated transfer."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "MRT or taxi",
+      "time": "about 30 to 50 minutes to the center",
+      "cost": "The MRT is the cheaper typical ride. A taxi costs more.",
+      "detail": "This trip stays in Sentosa. From Changi, take the MRT toward HarbourFront, then the Sentosa Express or the cable car. A taxi is the one-seat version and costs more."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

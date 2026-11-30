@@ -360,5 +360,57 @@
     "title": "Sydney Opera House",
     "page": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
   },
-  "meta_description": "A kitchen in The Rocks, so you are not out every night. The Sebel Quay West and Adina Darling Harbour. October, November, March, or April, plus a ferry."
+  "meta_description": "A kitchen in The Rocks, so you are not out every night. The Sebel Quay West and Adina Darling Harbour. October, November, March, or April, plus a ferry.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "The airport train is the sane arrival for the center. California has nonstops. The East Coast and London usually connect. This trip stays in The Rocks and Circular Quay."
+    },
+    "best_airports": [
+      {
+        "code": "SYD",
+        "name": "Sydney Airport",
+        "why": "The city airport. The train reaches Circular Quay."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "Los Angeles or San Francisco to SYD",
+        "airlines": "Qantas, United, Delta, and American have flown this market",
+        "travel_time": "about 15 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the normal West Coast trip and a long day. A one-stop is rarely shorter.",
+        "tip": "Prefer a daylight landing if you can. The train is easier when you are awake."
+      },
+      {
+        "routing": "US East Coast to SYD",
+        "airlines": "One stop on the West Coast or in Asia",
+        "travel_time": "about 22 to 26 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the East Coast trip. Two stops is how the fare gets worse.",
+        "tip": "A stop in California or in Asia is the usual shape."
+      },
+      {
+        "routing": "London to SYD",
+        "airlines": "One stop via Asia, the Gulf, or the US",
+        "travel_time": "about 22 to 26 hours",
+        "stops": "1-stop",
+        "tradeoff": "A nonstop from London is not the ordinary ticket. One stop is the plan.",
+        "tip": "Qantas has flown very long one-stop routings via Perth. Treat that as a specific fare, not the default."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Airport train",
+      "time": "about 15 to 25 minutes to Circular Quay",
+      "cost": "The train is the cheaper typical arrival. A taxi costs more and matters with sleeping children and a lot of bags.",
+      "detail": "The train fits The Rocks and Circular Quay when you are at The Rocks or Circular Quay. Darling Harbour is a short walk or a connection after that. A car is a parking problem."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

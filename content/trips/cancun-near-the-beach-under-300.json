@@ -304,5 +304,57 @@
     "title": "Isla Mujeres",
     "page": "https://en.wikipedia.org/wiki/Isla_Mujeres"
   },
-  "meta_description": "Beachfront in the Hotel Zone under $300 most of the year. InterContinental Presidente and the Marriott hold that outside Christmas and spring break."
+  "meta_description": "Beachfront in the Hotel Zone under $300 most of the year. InterContinental Presidente and the Marriott hold that outside Christmas and spring break.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Cancún has nonstops from a large number of US cities. Europe is a mix of nonstops and connections. The Hotel Zone is a taxi. This trip stays in Hotel Zone, mid-strip."
+    },
+    "best_airports": [
+      {
+        "code": "CUN",
+        "name": "Cancún International",
+        "why": "The airport for the Hotel Zone and for the drive south to Tulum."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "A US city to CUN",
+        "airlines": "American, United, Delta, JetBlue, Southwest, and others",
+        "travel_time": "about 2.5 to 5 hours depending on the coast",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop is the normal US trip, including from many cities that are not hubs.",
+        "tip": "A connection is the cheaper week sometimes and the worse day."
+      },
+      {
+        "routing": "London or another European city to CUN",
+        "airlines": "Some nonstops exist, including from London in season. Otherwise one stop.",
+        "travel_time": "about 10 hours from London when nonstop",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop is the simple summer trip from a few European cities. A connection via the US or Madrid is the backup.",
+        "tip": "Do not treat a winter nonstop as guaranteed just because August had one."
+      },
+      {
+        "routing": "A cheaper US departure on a Tuesday into CUN",
+        "airlines": "The same airlines",
+        "travel_time": "the same air time",
+        "stops": "nonstop",
+        "tradeoff": "The cheaper pattern here is the day and the season, not a secret airport.",
+        "tip": "Spring break and Christmas are the expensive weeks. That is a pattern, not a quote."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Taxi or hotel shuttle",
+      "time": "about 20 to 40 minutes to the Hotel Zone",
+      "cost": "A shuttle can be cheaper. A taxi is the direct ride.",
+      "detail": "Go to Hotel Zone, mid-strip. A rental car is useless beside an all-inclusive and necessary only if you are leaving the zone."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

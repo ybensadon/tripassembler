@@ -365,5 +365,67 @@
     "title": "Kiyomizu-dera",
     "page": "https://en.wikipedia.org/wiki/Kiyomizu-dera"
   },
-  "meta_description": "Kyoto is inland. Book a Higashiyama garden at the Four Seasons, or Aman Kyoto in the northern hills. Late March for blossom. November for the color."
+  "meta_description": "Kyoto is inland. Book a Higashiyama garden at the Four Seasons, or Aman Kyoto in the northern hills. Late March for blossom. November for the color.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "train",
+      "reason": "Kyoto has no major international airport. Land at Kansai, or in Tokyo and take the Shinkansen. This trip stays in Southern Higashiyama."
+    },
+    "best_airports": [
+      {
+        "code": "KIX",
+        "name": "Kansai International",
+        "why": "The best airport for Kyoto. The Haruka train runs to Kyoto Station."
+      },
+      {
+        "code": "ITM",
+        "name": "Osaka Itami",
+        "why": "Domestic flights. A train into Osaka, then onward to Kyoto."
+      },
+      {
+        "code": "HND",
+        "name": "Tokyo Haneda",
+        "why": "Only if the long-haul fare is much better. You still need the Shinkansen."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US West Coast to KIX",
+        "airlines": "JAL, ANA, and partners, sometimes via Tokyo",
+        "travel_time": "about 12 to 16 hours",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop into Kansai saves the Tokyo train. A Haneda fare can be cheaper and adds the Shinkansen.",
+        "tip": "Prefer KIX when the fares are close."
+      },
+      {
+        "routing": "US East Coast to KIX or HND",
+        "airlines": "The same airlines",
+        "travel_time": "about 14 to 18 hours plus the train if you land in Tokyo",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "Landing in Tokyo is common and turns arrival day into a train day.",
+        "tip": "If you connect in Haneda, do not also plan a temple that evening."
+      },
+      {
+        "routing": "London to KIX",
+        "airlines": "Often one stop, sometimes a nonstop when it is scheduled",
+        "travel_time": "about 12 to 16 hours",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "One stop is a normal London routing. A Tokyo landing plus the Shinkansen is the other shape.",
+        "tip": "The Haruka is the calm last stretch once you are at Kansai."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Haruka train to Kyoto Station, then taxi",
+      "time": "about 75 to 90 minutes from KIX to Kyoto Station",
+      "cost": "The train is the cheaper typical arrival. A taxi from the station to a southern Higashiyama ryokan is a short extra.",
+      "detail": "This trip stays in Southern Higashiyama. Aman and the northern hills are a car from the station. A central stay can be a taxi of a few minutes."
+    },
+    "booking_tips": [
+      "Do not fly into a Tokyo airport and pretend Kyoto is a short ride.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "The Haruka is the arrival to book with the flight, not a puzzle to solve at the curb."
+    ],
+    "drive_option": null
+  }
 }

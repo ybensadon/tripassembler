@@ -353,5 +353,57 @@
     "title": "Acropolis of Athens",
     "page": "https://en.wikipedia.org/wiki/Acropolis_of_Athens"
   },
-  "meta_description": "Cook near the Acropolis and stay under $400. Athens Studios and Marble House in Koukaki work into early June. August is when the rate jumps."
+  "meta_description": "Cook near the Acropolis and stay under $400. Athens Studios and Marble House in Koukaki work into early June. August is when the rate jumps.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "The metro from the airport fits a center stay. Glyfada and the coast are a taxi. This trip stays in Koukaki and Makrigianni."
+    },
+    "best_airports": [
+      {
+        "code": "ATH",
+        "name": "Athens International",
+        "why": "The airport for the city. One metro line runs toward Syntagma."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Boston, or Washington to ATH",
+        "airlines": "Delta, American, United, and European airlines that commonly fly the East Coast to Athens",
+        "travel_time": "about 9 to 10 hours eastbound",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "Nonstops from the large Northeast airports are the common pattern. Confirm the season with the airline before you count on one."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to ATH",
+        "airlines": "A connection in the East, in London, or in another European hub",
+        "travel_time": "about 15 to 20 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "Two stops is a bad day. Prefer a single connection."
+      },
+      {
+        "routing": "London to ATH",
+        "airlines": "British Airways, Aegean, and low-cost carriers",
+        "travel_time": "about 3.5 hours",
+        "stops": "nonstop",
+        "tradeoff": "A short nonstop from London. A one-stop is rarely worth it on this city pair.",
+        "tip": "A one-stop can be cheaper and is rarely shorter."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Airport metro or taxi",
+      "time": "about 40 to 60 minutes to the center",
+      "cost": "The metro is the cheaper typical ride into town. A taxi costs more and is the practical arrival for the southern coast.",
+      "detail": "For a center base in Koukaki and Makrigianni, take the metro toward Syntagma and finish by metro or taxi. For Glyfada or Vouliagmeni, take a taxi from the airport."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

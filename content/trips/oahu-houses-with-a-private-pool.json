@@ -301,5 +301,57 @@
     "title": "Diamond Head, Hawaii",
     "page": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii"
   },
-  "meta_description": "Waikiki pools are shared. A private pool on Oahu is a Kailua or North Shore house, not a tower. Halekulani if you drop the pool. April to June."
+  "meta_description": "Waikiki pools are shared. A private pool on Oahu is a Kailua or North Shore house, not a tower. Halekulani if you drop the pool. April to June.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Honolulu is the airport. West Coast nonstops are the usual US trip. There is no drive from the mainland. This trip stays in Waikiki."
+    },
+    "best_airports": [
+      {
+        "code": "HNL",
+        "name": "Daniel K. Inouye International",
+        "why": "The airport for Waikiki. A taxi or shuttle is about half an hour."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US West Coast to HNL",
+        "airlines": "Hawaiian, United, Alaska, Delta, and others",
+        "travel_time": "about 5 to 6 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the normal trip from California.",
+        "tip": "A one-stop is rarely shorter."
+      },
+      {
+        "routing": "US East Coast to HNL",
+        "airlines": "One stop, often on the West Coast",
+        "travel_time": "about 11 to 14 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the East Coast plan. A nonstop is not the pattern.",
+        "tip": "The West Coast connection is the usual shape."
+      },
+      {
+        "routing": "London or Europe to HNL",
+        "airlines": "At least one stop, often two, via the US or Asia",
+        "travel_time": "about 18 to 24 hours",
+        "stops": "1-stop",
+        "tradeoff": "This is a long journey. One stop is the version to prefer, and two is common.",
+        "tip": "Do not plan a North Shore drive the hour you land."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Taxi or shuttle",
+      "time": "about 25 to 40 minutes to Waikiki",
+      "cost": "A shuttle can be cheaper. A taxi is direct.",
+      "detail": "Go to Waikiki. Waikiki does not need a car. Rent one on the day you want Kailua or the North Shore."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

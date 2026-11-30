@@ -360,5 +360,67 @@
     "title": "Central Park",
     "page": "https://en.wikipedia.org/wiki/Central_Park"
   },
-  "meta_description": "Many buildings ban dogs. Loews Regency takes two pets for a flat stay. The Pierre publishes its own rule. April to June, before the sidewalk gets brutal."
+  "meta_description": "Many buildings ban dogs. Loews Regency takes two pets for a flat stay. The Pierre publishes its own rule. April to June, before the sidewalk gets brutal.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "JFK and Newark take the long flights. LaGuardia is for shorter domestic trips. This trip stays in Upper East Side at 61st."
+    },
+    "best_airports": [
+      {
+        "code": "JFK",
+        "name": "John F. Kennedy International",
+        "why": "The main long-haul airport in Queens. AirTrain connects to the subway and the LIRR."
+      },
+      {
+        "code": "EWR",
+        "name": "Newark Liberty",
+        "why": "The other long-haul airport. AirTrain to a New Jersey train, or a car into Manhattan."
+      },
+      {
+        "code": "LGA",
+        "name": "LaGuardia",
+        "why": "Shorter domestic flights. Not the airport for a Europe nonstop."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "London or another European city to JFK or EWR",
+        "airlines": "British Airways, Virgin Atlantic, American, Delta, United, and the European airlines",
+        "travel_time": "about 7 to 8 hours westbound from London",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop into JFK or Newark is the normal trip from Western Europe.",
+        "tip": "LaGuardia is the wrong airport for this routing."
+      },
+      {
+        "routing": "Los Angeles or San Francisco to JFK, EWR, or LGA",
+        "airlines": "JetBlue, Delta, United, and American",
+        "travel_time": "about 5 to 6 hours",
+        "stops": "nonstop",
+        "tradeoff": "Nonstops are plentiful. Newark or JFK versus LaGuardia is a ground-time choice, not a missing flight.",
+        "tip": "A one-stop is rarely shorter. It can be cheaper."
+      },
+      {
+        "routing": "A cheaper day into EWR or LGA instead of JFK",
+        "airlines": "The same US airlines, plus some international flights into Newark",
+        "travel_time": "similar air time",
+        "stops": "nonstop",
+        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
+        "tip": "An open-jaw, into one airport and home from another, is a normal New York trick. Compare it."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "AirTrain plus subway, or a car service",
+      "time": "about 45 to 80 minutes",
+      "cost": "AirTrain and the subway are the cheaper typical arrival. A car service costs more and is the easier version with bags or a dog.",
+      "detail": "Come into Manhattan and continue to Upper East Side at 61st. Do not rent a car for the city itself."
+    },
+    "booking_tips": [
+      "Midweek is usually cheaper than Friday. That is a pattern, not a fare.",
+      "JFK, Newark, and LaGuardia are three different rides. Pick the airport for the neighborhood, not only the headline price.",
+      "A car service is the luxury version of leaving. The subway is the normal one."
+    ],
+    "drive_option": null
+  }
 }

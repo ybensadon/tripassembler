@@ -353,5 +353,57 @@
     "title": "Gothic Quarter, Barcelona",
     "page": "https://en.wikipedia.org/wiki/Gothic_Quarter,_Barcelona"
   },
-  "meta_description": "Gothic Quarter and El Born on foot, one Gaudí morning, then stop. Hotel Neri and Ohla put you in the lanes. April to June, or late September."
+  "meta_description": "Gothic Quarter and El Born on foot, one Gaudí morning, then stop. Hotel Neri and Ohla put you in the lanes. April to June, or late September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "El Prat is the airport. The Aerobús and the metro both reach the center. This trip stays in Gothic Quarter."
+    },
+    "best_airports": [
+      {
+        "code": "BCN",
+        "name": "Barcelona El Prat",
+        "why": "The city airport. Aerobús goes to Plaça Catalunya."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York or another East Coast hub to BCN",
+        "airlines": "Iberia, Level, Delta, and United have flown parts of this market",
+        "travel_time": "about 8 hours eastbound when a nonstop is scheduled",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "An East Coast nonstop is common in the warmer months and less certain in winter. A connection in Madrid or another hub is the backup."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to BCN",
+        "airlines": "A connection via the East Coast, Madrid, or another European hub",
+        "travel_time": "about 14 to 18 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "Do not count on a West Coast nonstop."
+      },
+      {
+        "routing": "London to BCN",
+        "airlines": "British Airways, Vueling, and other short-haul airlines",
+        "travel_time": "about 2 hours",
+        "stops": "nonstop",
+        "tradeoff": "A short nonstop from London. A one-stop is rarely worth it on this city pair.",
+        "tip": "A fare into Girona or Reus is a different airport and a long bus. Skip it unless the savings are obvious."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Aerobús, metro, or taxi",
+      "time": "about 30 to 50 minutes",
+      "cost": "The Aerobús or metro is the cheaper typical arrival. A taxi costs more and helps late with bags.",
+      "detail": "Come into the center, then continue to Gothic Quarter. A car is a liability in these neighborhoods."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

@@ -319,5 +319,57 @@
     "title": "Vondelpark",
     "page": "https://en.wikipedia.org/wiki/Vondelpark"
   },
-  "meta_description": "Amsterdam has no mountains. Walk Vondelpark from Hotel Vondel, then one dune day on the North Sea. May, June, and September are the easy months."
+  "meta_description": "Amsterdam has no mountains. Walk Vondelpark from Hotel Vondel, then one dune day on the North Sea. May, June, and September are the easy months.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Schiphol is the airport, and the train to Centraal is the normal arrival. From London, Paris, or Brussels the train can beat a short flight. This trip stays in Vondelpark edge."
+    },
+    "best_airports": [
+      {
+        "code": "AMS",
+        "name": "Amsterdam Schiphol",
+        "why": "One airport for the city. The station is under the terminal."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Boston, or Washington to AMS",
+        "airlines": "KLM, Delta, and United commonly fly these pairs",
+        "travel_time": "about 7 to 8 hours eastbound",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "Nonstops from the large Northeast airports are the common pattern. Confirm the season with the airline before you count on one."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to AMS",
+        "airlines": "KLM and United are typical when the nonstop is scheduled",
+        "travel_time": "about 10 to 11 hours nonstop",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "A single connection on the East Coast or in another European hub is the backup."
+      },
+      {
+        "routing": "London to Amsterdam",
+        "airlines": "KLM, British Airways, and the Eurostar",
+        "travel_time": "about an hour in the air, or a bit under four hours on the train",
+        "stops": "nonstop",
+        "tradeoff": "The train from London avoids both airports and is often the calmer arrival.",
+        "tip": "The flight looks shorter and still needs Schiphol plus the train."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Train to Centraal, then tram, walk, or taxi",
+      "time": "about 15 to 20 minutes to Centraal",
+      "cost": "The train is the cheaper typical choice. A taxi from Schiphol costs more.",
+      "detail": "Take the train to Centraal, then continue to Vondelpark edge. Bikes and trams cover the last stretch. Do not plan on a car in the center."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

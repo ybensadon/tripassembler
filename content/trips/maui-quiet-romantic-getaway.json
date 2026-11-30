@@ -277,5 +277,57 @@
     "title": "Haleakalā National Park",
     "page": "https://en.wikipedia.org/wiki/Haleakal%C4%81_National_Park"
   },
-  "meta_description": "Stay quiet on purpose. Napili Kai is a low-rise on Napili Bay, open since the 1960s. Hotel Wailea is adults-only on the hill. May, June, and September."
+  "meta_description": "Stay quiet on purpose. Napili Kai is a low-rise on Napili Bay, open since the 1960s. Hotel Wailea is adults-only on the hill. May, June, and September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Kahului is the airport. West Coast nonstops are common. East Coast trips connect. You want a car. This trip stays in Napili."
+    },
+    "best_airports": [
+      {
+        "code": "OGG",
+        "name": "Kahului Airport",
+        "why": "Maui's main airport. It is not next to Wailea or Napili."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US West Coast to OGG",
+        "airlines": "Hawaiian, United, Alaska, Delta, and others",
+        "travel_time": "about 5 to 6 hours",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop to Kahului is the normal California trip.",
+        "tip": "A connection in Honolulu is the backup and adds an island change."
+      },
+      {
+        "routing": "US East Coast to OGG",
+        "airlines": "One stop on the West Coast or in Honolulu",
+        "travel_time": "about 11 to 15 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the East Coast plan.",
+        "tip": "Do not book the last connection of the day if you still have to drive to Napili."
+      },
+      {
+        "routing": "London or Europe to OGG",
+        "airlines": "At least two flights, usually via the US West Coast or Honolulu",
+        "travel_time": "a very long day",
+        "stops": "1-stop",
+        "tradeoff": "Expect two flights. A single transatlantic nonstop onto Maui is not the pattern.",
+        "tip": "Sleep before you drive the Hana road. That road is not the arrival."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Rental car",
+      "time": "about 45 to 70 minutes",
+      "cost": "The car is the arrival. A shuttle may exist and may refuse a tight schedule.",
+      "detail": "Pick up the car at Kahului and drive to Napili. Napili is the longer airport ride, about 45 to 70 minutes. Wailea would have been shorter."
+    },
+    "booking_tips": [
+      "Kahului is not Honolulu. A fare that lands on Oahu still needs another flight.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Wailea is the shorter drive. Napili and Kapalua are the longer one. Read the hotel, not the island."
+    ],
+    "drive_option": null
+  }
 }

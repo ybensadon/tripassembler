@@ -379,5 +379,67 @@
     "title": "British Museum",
     "page": "https://en.wikipedia.org/wiki/British_Museum"
   },
-  "meta_description": "Two bedrooms with doors, and a kitchen you will use. SACO Holborn and Citadines Trafalgar Square. Late May or September, before the school-holiday rates."
+  "meta_description": "Two bedrooms with doors, and a kitchen you will use. SACO Holborn and Citadines Trafalgar Square. Late May or September, before the school-holiday rates.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Heathrow is the long-haul arrival. A low-cost ticket into Gatwick, Stansted, or Luton can be cheaper and means a longer train. This trip stays in Bloomsbury."
+    },
+    "best_airports": [
+      {
+        "code": "LHR",
+        "name": "London Heathrow",
+        "why": "The main long-haul airport. The Elizabeth line reaches the center."
+      },
+      {
+        "code": "LGW",
+        "name": "London Gatwick",
+        "why": "A common long-haul and leisure airport. The train into London is longer than Heathrow's."
+      },
+      {
+        "code": "LCY",
+        "name": "London City",
+        "why": "Short European flights only. Useful if the fare and the neighborhood both fit."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Boston, or Washington to LHR",
+        "airlines": "British Airways, Virgin Atlantic, American, Delta, and United commonly cover these pairs",
+        "travel_time": "about 7 to 8 hours eastbound",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "Nonstops from the large Northeast airports are the common pattern. Confirm the season with the airline before you count on one."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to LHR",
+        "airlines": "British Airways and United are typical on the nonstop",
+        "travel_time": "about 10 to 11 hours",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "A one-stop via the East Coast or another European hub is the cheaper-and-longer backup."
+      },
+      {
+        "routing": "A low-cost arrival into LGW, STN, or LTN",
+        "airlines": "European low-cost carriers, plus some long-haul flights into Gatwick",
+        "travel_time": "similar air time, plus a longer train",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
+        "tip": "Stansted and Luton are the airports to check when the Heathrow fare looks high. Budget the train into the center."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Elizabeth line, Heathrow Express, or a taxi",
+      "time": "about 30 to 60 minutes from Heathrow",
+      "cost": "Contactless rail is the cheaper typical arrival. A taxi costs more.",
+      "detail": "From Heathrow, the Elizabeth line is the usual ride toward Bloomsbury. Gatwick uses the Thameslink or Gatwick Express and takes longer."
+    },
+    "booking_tips": [
+      "An open-jaw ticket, into London and home from Paris or Amsterdam, is worth comparing if you will leave by train.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Name the neighborhood to the taxi. Heathrow and Gatwick are not interchangeable once you are tired."
+    ],
+    "drive_option": null
+  }
 }

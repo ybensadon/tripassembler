@@ -346,5 +346,62 @@
     "title": "Grand Palace",
     "page": "https://en.wikipedia.org/wiki/Grand_Palace"
   },
-  "meta_description": "Only hotels with a published pet rule. Kimpton Maa-Lai takes dogs that fit the elevator. Capella takes one small dog, for a fee. November to February."
+  "meta_description": "Only hotels with a published pet rule. Kimpton Maa-Lai takes dogs that fit the elevator. Capella takes one small dog, for a fee. November to February.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Suvarnabhumi is the long-haul airport. Don Mueang is the secondary field many low-cost flights use. From North America, one stop is the pattern. This trip stays in Langsuan and Siam."
+    },
+    "best_airports": [
+      {
+        "code": "BKK",
+        "name": "Suvarnabhumi",
+        "why": "The main long-haul airport. The Airport Rail Link runs toward the city."
+      },
+      {
+        "code": "DMK",
+        "name": "Don Mueang",
+        "why": "Low-cost and some domestic flights. A less convenient ride to the center."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US West Coast to BKK",
+        "airlines": "A connection via Tokyo, Seoul, Taipei, Singapore, or the Gulf",
+        "travel_time": "about 18 to 24 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the trip. A nonstop from the US is not the pattern.",
+        "tip": "The Gulf and East Asia are the usual hubs."
+      },
+      {
+        "routing": "US East Coast to BKK",
+        "airlines": "One stop via Europe, the Gulf, or East Asia",
+        "travel_time": "about 18 to 24 hours",
+        "stops": "1-stop",
+        "tradeoff": "Similar total time to the West Coast, sometimes longer. One stop is still the goal.",
+        "tip": "Do not add a same-night plan that needs the flight to be early."
+      },
+      {
+        "routing": "London to BKK",
+        "airlines": "British Airways, Thai Airways, and others",
+        "travel_time": "about 11 to 12 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the simple trip from London. A one-stop can be cheaper.",
+        "tip": "Don Mueang is the fare to treat carefully. The city transfer is longer."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Airport Rail Link plus BTS or taxi, or a hotel car",
+      "time": "about 45 to 80 minutes",
+      "cost": "The rail link is the cheaper typical arrival. A taxi or hotel car costs more and is the right call with a dog or a lot of bags.",
+      "detail": "Continue to Langsuan and Siam. With a pet, book a hotel car that has agreed. Do not improvise a taxi."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

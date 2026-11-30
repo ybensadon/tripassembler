@@ -297,5 +297,57 @@
     "title": "Marjan, Split",
     "page": "https://en.wikipedia.org/wiki/Marjan,_Split"
   },
-  "meta_description": "Not the Riva at midnight in August. Hotel Vestibul Palace, or Villa Diana under Marjan, then the hill at sunset. Late May, June, and September."
+  "meta_description": "Not the Riva at midnight in August. Hotel Vestibul Palace, or Villa Diana under Marjan, then the hill at sunset. Late May, June, and September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Split's airport follows the same seasonal pattern as Dubrovnik. The center is a bus or taxi from the airport. This trip stays in Inside the palace, at breakfast."
+    },
+    "best_airports": [
+      {
+        "code": "SPU",
+        "name": "Split Airport",
+        "why": "The airport for the city. The port is in town, not at the terminal."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to SPU",
+        "airlines": "A connection via a European hub",
+        "travel_time": "about 12 to 17 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the routing to plan. A nonstop from the US is not the pattern.",
+        "tip": "Connect in London or another European hub."
+      },
+      {
+        "routing": "US West Coast to SPU",
+        "airlines": "One connection if you are lucky with the bank of flights, otherwise a long day",
+        "travel_time": "about 16 to 22 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "Leave a long connection. The last hop into Split is often a smaller aircraft."
+      },
+      {
+        "routing": "London to SPU",
+        "airlines": "British Airways and low-cost carriers, with more nonstops in summer",
+        "travel_time": "about 2.5 to 3 hours when nonstop",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A summer nonstop is the simple version. Out of season, connecting is normal.",
+        "tip": "Check the month. A fare that looks cheap in July may not exist in November."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Airport bus or taxi",
+      "time": "about 30 to 45 minutes to the Riva",
+      "cost": "The bus is the cheaper typical ride. A taxi costs more.",
+      "detail": "Come to the center, then walk to Inside the palace, at breakfast if you are on the palace wall or Bačvice. Žnjan is a further local bus or taxi."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

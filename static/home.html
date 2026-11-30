@@ -30,14 +30,51 @@
   <div class="hero">
     <h2>Assemble the perfect Trip</h2>
     <p>Your constraints. Fresh every time.</p>
-    <p class="lede">A destination, how many nights, who’s coming, a budget, and one must-have are enough for a strong day-by-day plan.</p>
+    <p class="lede">Where you’re coming from, a destination, how many nights, who’s coming, a budget, and one must-have are enough for a strong day-by-day plan.</p>
   </div>
   %%ERROR%%
   <form id="plan" action="/assemble" method="post">
     <div class="card">
-      <label for="where"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Where do you want to go?</label>
-      <input id="where" type="text" name="where" value="%%WHERE%%" placeholder="City and country, e.g. Lisbon, Portugal" required>
-      <div class="hint">City and country work best. Add a neighborhood only if you already know it.</div>
+      <div class="leg-row">
+        <div class="leg">
+          <label for="origin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg> From</label>
+          <input id="origin" type="text" name="origin" value="%%ORIGIN%%" placeholder="City or airport, e.g. San Francisco or SFO" required aria-invalid="%%ORIGIN_INVALID%%" autocomplete="off">
+          <p class="field-error" id="originError"%%ORIGIN_ERROR_HIDDEN%%>Add a city or airport so we can plan how you get there.</p>
+          <div class="chips" role="group" aria-label="Origin suggestions">
+            <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="New York">New York</button>
+            <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="London">London</button>
+            <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="Los Angeles">Los Angeles</button>
+            <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="Chicago">Chicago</button>
+          </div>
+        </div>
+        <div class="leg-arrow" aria-hidden="true">→</div>
+        <div class="leg">
+          <label for="where"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> To</label>
+          <input id="where" type="text" name="where" value="%%WHERE%%" placeholder="City and country, e.g. Lisbon, Portugal" required>
+          <div class="hint">City and country work best. You can also type “from SFO to Lisbon”.</div>
+        </div>
+      </div>
+      <div class="choice-row">
+        <div>
+          <span class="choice-label" id="modeLabel">Fly or drive</span>
+          <div class="segment" role="group" aria-labelledby="modeLabel">
+            <button type="button" class="chip" data-target="travel_mode" data-mode="replace" data-value="fly" aria-pressed="%%MODE_FLY%%">Fly</button>
+            <button type="button" class="chip" data-target="travel_mode" data-mode="replace" data-value="drive" aria-pressed="%%MODE_DRIVE%%">Drive</button>
+            <button type="button" class="chip" data-target="travel_mode" data-mode="replace" data-value="either" aria-pressed="%%MODE_EITHER%%">Either</button>
+          </div>
+          <input type="hidden" id="travel_mode" name="travel_mode" value="%%TRAVEL_MODE%%">
+        </div>
+        <div id="priorityChips"%%PRIORITY_HIDDEN%%>
+          <span class="choice-label" id="priorityLabel">Flight priority</span>
+          <div class="chips" role="group" aria-labelledby="priorityLabel">
+            <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="fewest_stops" aria-pressed="%%PRI_STOPS%%">Fewest stops</button>
+            <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="shortest" aria-pressed="%%PRI_SHORT%%">Shortest trip</button>
+            <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="lowest_price" aria-pressed="%%PRI_PRICE%%">Lowest price</button>
+          </div>
+          <input type="hidden" id="flight_priority" name="flight_priority" value="%%FLIGHT_PRIORITY%%">
+        </div>
+      </div>
+      <div class="hint">From is required. We use it for the flights, a drive, and the ride from the airport.</div>
     </div>
     <div class="card">
       <label for="budget"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Budget</label>
@@ -103,7 +140,7 @@
         <strong>Trip detail</strong>
         <span id="strengthLabel">%%STRENGTH_LABEL%%</span>
       </div>
-      <div id="strengthMeter" class="meter" role="meter" aria-valuemin="0" aria-valuemax="5" aria-valuenow="%%SCORE%%" aria-labelledby="strengthLabel" aria-describedby="strengthTip">
+      <div id="strengthMeter" class="meter" role="meter" aria-valuemin="0" aria-valuemax="6" aria-valuenow="%%SCORE%%" aria-labelledby="strengthLabel" aria-describedby="strengthTip">
         <span id="strengthBar" style="width:%%SCORE_PCT%%%"></span>
       </div>
       <p class="hint" id="strengthTip">%%STRENGTH_TIP%%</p>
@@ -141,10 +178,11 @@
 (function () {
   var form = document.getElementById("plan");
   if (!form) return;
-  var fields = ["where", "budget", "who", "must", "when", "interests"];
+  var fields = ["origin", "where", "budget", "who", "must", "when", "interests", "travel_mode", "flight_priority"];
   var draftKey = "tripassembler-draft";
   var tips = {
     where: "Add a destination so we know where to plan.",
+    origin: "Add where you're flying or driving from.",
     when: "Add how many nights for a better day-by-day plan.",
     who: "Say who’s coming so the stays fit your group.",
     budget: "Add a nightly budget so picks match what you want to spend.",
@@ -156,6 +194,7 @@
     "Fill in a few more details",
     "Good shape",
     "Strong",
+    "Almost ready",
     "Ready to assemble"
   ];
 
@@ -171,12 +210,13 @@
   function strength() {
     var have = {
       where: val("where").length > 1,
+      origin: val("origin").length > 1,
       when: whenOk(val("when")),
       who: val("who").length > 0,
       budget: val("budget").length > 0,
       must: val("must").length > 0 || val("interests").length > 0
     };
-    var order = ["where", "when", "who", "budget", "must"];
+    var order = ["where", "origin", "when", "who", "budget", "must"];
     var score = 0;
     var tip = "This is enough detail for a strong day-by-day plan.";
     for (var i = 0; i < order.length; i++) {
@@ -192,10 +232,29 @@
     var meter = document.getElementById("strengthMeter");
     var tip = document.getElementById("strengthTip");
     var label = document.getElementById("strengthLabel");
-    if (bar) bar.style.width = (s.score * 20) + "%";
+    if (bar) bar.style.width = Math.round(s.score * 100 / 6) + "%";
     if (meter) meter.setAttribute("aria-valuenow", String(s.score));
     if (tip) tip.textContent = s.tip;
-    if (label) label.textContent = s.label + " · " + s.score + "/5";
+    if (label) label.textContent = s.label + " · " + s.score + "/6";
+  }
+
+  function syncPriority() {
+    var box = document.getElementById("priorityChips");
+    if (!box) return;
+    var drive = val("travel_mode") === "drive";
+    box.hidden = drive;
+  }
+
+  function splitFromTo() {
+    var whereEl = document.getElementById("where");
+    var originEl = document.getElementById("origin");
+    if (!whereEl) return;
+    var match = whereEl.value.match(/^\s*from\s+(.+?)\s+to\s+(.+?)\s*$/i);
+    if (!match) return;
+    var fromCity = match[1].trim();
+    var toCity = match[2].trim();
+    if (toCity) whereEl.value = toCity;
+    if (originEl && !originEl.value.trim() && fromCity) originEl.value = fromCity;
   }
 
   function syncChips() {
@@ -255,6 +314,7 @@
         input.value = cur ? cur + ", " + value : value;
       }
       syncChips();
+      syncPriority();
       renderStrength();
       saveDraft();
     });
@@ -264,9 +324,36 @@
     var field = document.getElementById(fields[f]);
     if (!field) continue;
     field.addEventListener("input", function () {
+      if (this.id === "where") splitFromTo();
       syncChips();
+      syncPriority();
       renderStrength();
       saveDraft();
+    });
+  }
+
+  form.addEventListener("click", function (event) {
+    var button = event.target && event.target.closest ? event.target.closest("button[type='submit']") : null;
+    if (!button || button.form !== form) return;
+    splitFromTo();
+    syncChips();
+    renderStrength();
+    saveDraft();
+  }, true);
+
+  var originInput = document.getElementById("origin");
+  if (originInput) {
+    originInput.addEventListener("invalid", function (event) {
+      event.preventDefault();
+      var err = document.getElementById("originError");
+      if (err) err.hidden = false;
+      originInput.setAttribute("aria-invalid", "true");
+      if (originInput.focus) originInput.focus();
+    });
+    originInput.addEventListener("input", function () {
+      var err = document.getElementById("originError");
+      if (err) err.hidden = true;
+      originInput.setAttribute("aria-invalid", "false");
     });
   }
 
@@ -282,7 +369,14 @@
       e.preventDefault();
       return;
     }
-    if (typeof gtag === "function") gtag("event", "generate_trip");
+    if (typeof gtag === "function") {
+      var fromField = document.getElementById("origin");
+      var priorityField = document.getElementById("flight_priority");
+      gtag("event", "generate_trip", {
+        origin_provided: !!(fromField && fromField.value.trim()),
+        flight_priority: (priorityField && priorityField.value.trim()) || "fewest_stops"
+      });
+    }
     if (!btn) return;
     btn.dataset.submitted = "1";
     btn.textContent = "Starting your assembly…";
@@ -305,7 +399,12 @@
 
   restoreDraft();
   syncChips();
+  syncPriority();
   renderStrength();
+  if ((window.location.hash || "").replace("#", "").toLowerCase() === "origin") {
+    var fromBox = document.getElementById("origin");
+    if (fromBox && fromBox.focus) fromBox.focus({preventScroll: true});
+  }
 })();
 </script>
 </body>

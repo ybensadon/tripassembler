@@ -360,5 +360,57 @@
     "title": "Camps Bay",
     "page": "https://en.wikipedia.org/wiki/Camps_Bay"
   },
-  "meta_description": "The water is the cold Atlantic, not a warm bay. Twelve Apostles and Pod Camps Bay face it. Cape Grace watches the harbor. November to March for long light."
+  "meta_description": "The water is the cold Atlantic, not a warm bay. Twelve Apostles and Pod Camps Bay face it. Cape Grace watches the harbor. November to March for long light.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "From London this is a long nonstop. From North America it is a connection. The Atlantic seaboard is a taxi, not a train. This trip stays in Camps Bay and the Atlantic seaboard."
+    },
+    "best_airports": [
+      {
+        "code": "CPT",
+        "name": "Cape Town International",
+        "why": "The city airport. The Waterfront is closer than Camps Bay or Bantry Bay."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "London to CPT",
+        "airlines": "British Airways and Virgin Atlantic",
+        "travel_time": "about 11 to 12 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the simple trip from London and usually worth it versus a connection.",
+        "tip": "A one-stop via the Gulf or Johannesburg can be cheaper and adds many hours."
+      },
+      {
+        "routing": "US East Coast to CPT",
+        "airlines": "A connection via Europe, the Gulf, or Johannesburg",
+        "travel_time": "about 18 to 24 hours",
+        "stops": "1-stop",
+        "tradeoff": "There is no nonstop from North America to count on. One stop is the shape to book.",
+        "tip": "Leave a real connection. This is a long day."
+      },
+      {
+        "routing": "US West Coast to CPT",
+        "airlines": "One long connection, often via Europe or the Gulf",
+        "travel_time": "about 20 to 28 hours",
+        "stops": "1-stop",
+        "tradeoff": "Even longer than from the East Coast. One stop still beats two.",
+        "tip": "Do not add a same-night plan that depends on the flight being early."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Rideshare or a prebooked car",
+      "time": "about 25 to 50 minutes",
+      "cost": "A rideshare is the cheaper typical arrival. A hotel car costs more.",
+      "detail": "Go to Camps Bay and the Atlantic seaboard. Camps Bay and Bantry Bay are a coastal ride, not the airport train."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

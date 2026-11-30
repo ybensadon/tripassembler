@@ -277,5 +277,63 @@
     "title": "Artis (zoo)",
     "page": "https://en.wikipedia.org/wiki/Artis_(zoo)"
   },
-  "meta_description": "A canal-house private pool is a myth. Hotel Akersloot has an in-room pool; the Conservatorium's is a shared spa. Add Castricum beach from May to September."
+  "meta_description": "A canal-house private pool is a myth. Hotel Akersloot has an in-room pool; the Conservatorium's is a shared spa. Add Castricum beach from May to September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "drive",
+      "reason": "The pool that fits this search is in Akersloot, north of the city, not in a canal house. Schiphol is still the airport. This trip stays in Akersloot."
+    },
+    "best_airports": [
+      {
+        "code": "AMS",
+        "name": "Amsterdam Schiphol",
+        "why": "One airport for the city. The station is under the terminal."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Boston, or Washington to AMS",
+        "airlines": "KLM, Delta, and United commonly fly these pairs",
+        "travel_time": "about 7 to 8 hours eastbound",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "Nonstops from the large Northeast airports are the common pattern. Confirm the season with the airline before you count on one."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to AMS",
+        "airlines": "KLM and United are typical when the nonstop is scheduled",
+        "travel_time": "about 10 to 11 hours nonstop",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "A single connection on the East Coast or in another European hub is the backup."
+      },
+      {
+        "routing": "London to Amsterdam",
+        "airlines": "KLM, British Airways, and the Eurostar",
+        "travel_time": "about an hour in the air, or a bit under four hours on the train",
+        "stops": "nonstop",
+        "tradeoff": "The train from London avoids both airports and is often the calmer arrival.",
+        "tip": "The flight looks shorter and still needs Schiphol plus the train."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Rental car from Schiphol, or a train toward Castricum and a taxi",
+      "time": "about half an hour to 45 minutes by car",
+      "cost": "The car is the honest arrival. A taxi from Castricum station works and makes every Amsterdam day harder.",
+      "detail": "Do not take the Centraal train and pretend Akersloot is the Jordaan. Pick up the car at the airport."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": {
+      "route": "Schiphol to Akersloot",
+      "distance": "a short hop north of Amsterdam",
+      "hours": "about half an hour to 45 minutes",
+      "scenic_stops": "The dunes are the scenery once you are there. They are not on the way from the terminal.",
+      "notes": "No border. A car is the point of this base. The center of Amsterdam is a drive you will do on purpose."
+    }
+  }
 }

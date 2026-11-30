@@ -370,5 +370,62 @@
     "title": "Notre-Dame de Paris",
     "page": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
   },
-  "meta_description": "Stay in the Marais and walk both islands. Hôtel Jeanne d'Arc and Hôtel des Grands Hommes cover the 4th and the Panthéon. April to June, or late September."
+  "meta_description": "Stay in the Marais and walk both islands. Hôtel Jeanne d'Arc and Hôtel des Grands Hommes cover the 4th and the Panthéon. April to June, or late September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "From North America this is a flight into Paris. From London, Brussels, or Amsterdam the train is often the easier arrival. This trip then stays in Le Marais and the islands."
+    },
+    "best_airports": [
+      {
+        "code": "CDG",
+        "name": "Paris Charles de Gaulle",
+        "why": "The main long-haul airport. RER B runs toward the center."
+      },
+      {
+        "code": "ORY",
+        "name": "Paris Orly",
+        "why": "Closer in for some neighborhoods, and more of a European airport than a long-haul one."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Boston, or Washington to CDG",
+        "airlines": "Air France, Delta, and other transatlantic airlines that commonly fly these city pairs",
+        "travel_time": "about 7 to 8 hours eastbound",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "Nonstops from the large Northeast airports are the common pattern. Confirm the season with the airline before you count on one."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to CDG",
+        "airlines": "Air France and United are typical when a West Coast nonstop is scheduled",
+        "travel_time": "about 11 hours nonstop, longer with a connection",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "If the nonstop is not on your dates, one connection via the East Coast, London, or Amsterdam is the ordinary backup."
+      },
+      {
+        "routing": "London to Paris by Eurostar",
+        "airlines": "Eurostar",
+        "travel_time": "a bit over two hours, city center to city center",
+        "stops": "train",
+        "tradeoff": "The train usually beats a flight once you count the airports. A short-haul flight into CDG or ORY is the alternative.",
+        "tip": "St Pancras to Gare du Nord, then the metro toward the neighborhood."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "RER B or a taxi",
+      "time": "about 45 to 70 minutes from CDG",
+      "cost": "The train is the cheaper typical choice. A taxi costs more, especially late.",
+      "detail": "From CDG, RER B toward Châtelet is the usual ride, then a short metro or taxi to Le Marais and the islands. Orly is Orlyval plus RER, or a taxi."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

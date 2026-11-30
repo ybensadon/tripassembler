@@ -360,5 +360,57 @@
     "title": "St. Stephen's Cathedral, Vienna",
     "page": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna"
   },
-  "meta_description": "Inside the Ring, without a palace marathon. Hotel Sacher and Kaiserin Elisabeth put St. Stephen's and the Hofburg on foot. April to June, and September."
+  "meta_description": "Inside the Ring, without a palace marathon. Hotel Sacher and Kaiserin Elisabeth put St. Stephen's and the Hofburg on foot. April to June, and September.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "The City Airport Train is the short arrival. A nonstop from the US exists from only a handful of cities. This trip stays in Innere Stadt."
+    },
+    "best_airports": [
+      {
+        "code": "VIE",
+        "name": "Vienna Airport",
+        "why": "The city airport. The City Airport Train runs to Wien Mitte."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "A US East Coast or Midwest nonstop to VIE, when it is scheduled",
+        "airlines": "Austrian Airlines and partners",
+        "travel_time": "about 8 to 9 hours from the Northeast",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "A nonstop is the simple version and is not on sale from every US city. One stop in Europe is the reliable plan.",
+        "tip": "Check Austrian and its partners. If your city is not on the nonstop list, connect once."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to VIE",
+        "airlines": "A connection via the East Coast or a European hub",
+        "travel_time": "about 14 to 18 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "One stop is the West Coast trip to count on."
+      },
+      {
+        "routing": "London to VIE",
+        "airlines": "Austrian, British Airways, and low-cost carriers",
+        "travel_time": "about 2 to 2.5 hours",
+        "stops": "nonstop",
+        "tradeoff": "A short nonstop from London. A one-stop is rarely worth it on this city pair.",
+        "tip": "From Prague or Budapest the train is a few hours and a real alternative to flying."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "City Airport Train or S-Bahn",
+      "time": "about 15 to 30 minutes to the center",
+      "cost": "The S-Bahn is the cheaper typical ride. The City Airport Train is faster and costs more.",
+      "detail": "Arrive at Wien Mitte or the main station area, then the U-Bahn or a short taxi to Innere Stadt."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

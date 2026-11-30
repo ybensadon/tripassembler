@@ -352,5 +352,68 @@
     "title": "Everglades National Park",
     "page": "https://en.wikipedia.org/wiki/Everglades_National_Park"
   },
-  "meta_description": "Miami has no mountains. The day out is the Everglades and Cape Florida, from Mayfair House in Coconut Grove. December to April is drier, with fewer bugs."
+  "meta_description": "Miami has no mountains. The day out is the Everglades and Cape Florida, from Mayfair House in Coconut Grove. December to April is drier, with fewer bugs.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "drive",
+      "reason": "Fly into Miami, then rent a car. The Everglades is a drive from the Grove, not a taxi you hail at the hotel. This trip stays in Coconut Grove."
+    },
+    "best_airports": [
+      {
+        "code": "MIA",
+        "name": "Miami International",
+        "why": "The closer airport for Coconut Grove."
+      },
+      {
+        "code": "FLL",
+        "name": "Fort Lauderdale-Hollywood",
+        "why": "Often cheaper, and a longer start to a day that already includes a drive."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to MIA",
+        "airlines": "American and other US airlines",
+        "travel_time": "about 2.5 to 3.5 hours from the Northeast",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop into Miami leaves you a car ride from the park, which is the point.",
+        "tip": "FLL can be cheaper and starts you farther from the Grove."
+      },
+      {
+        "routing": "US West Coast to MIA",
+        "airlines": "American, United, and others",
+        "travel_time": "about 5 to 6 hours",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
+        "tip": "A one-stop can be cheaper. You still need the car."
+      },
+      {
+        "routing": "London to MIA",
+        "airlines": "British Airways and other airlines that fly the nonstop",
+        "travel_time": "about 9 hours",
+        "stops": "nonstop",
+        "tradeoff": "A European nonstop into MIA is the simple arrival. You are not driving from London.",
+        "tip": "Pick up the car at the airport or the next morning. The park is a daytime trip."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Rental car",
+      "time": "about 20 to 35 minutes from MIA to Coconut Grove",
+      "cost": "A rideshare covers the airport. The park day needs the car you rented.",
+      "detail": "Sleep in Coconut Grove. Shark Valley and the main park entrances are about an hour from the Grove, depending on the gate."
+    },
+    "booking_tips": [
+      "The park roads are a daytime drive. Do not arrive at dusk and call it a visit.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Alligator Alley, if you cross to the west side, is a toll road. The short Everglades day from the Grove usually is not."
+    ],
+    "drive_option": {
+      "route": "Coconut Grove to the Everglades",
+      "distance": "about 40 to 70 miles, depending on the entrance",
+      "hours": "about an hour to the main entrances",
+      "scenic_stops": "Shark Valley is the short walk on a boardwalk. The east entrance is the longer scenic drive.",
+      "notes": "A rental car is the plan. There is no useful train. Go in daylight."
+    }
+  }
 }

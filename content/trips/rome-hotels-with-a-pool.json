@@ -351,5 +351,62 @@
     "title": "Piazza del Popolo",
     "page": "https://en.wikipedia.org/wiki/Piazza_del_Popolo"
   },
-  "meta_description": "Inside the walls the swim is a shared spa at De Russie. Cavalieri, up on Monte Mario, is the pool you actually use, and only once summer arrives."
+  "meta_description": "Inside the walls the swim is a shared spa at De Russie. Cavalieri, up on Monte Mario, is the pool you actually use, and only once summer arrives.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Fiumicino is the airport to use. Ciampino is the secondary field for some European low-cost flights and a less simple arrival. This trip stays in Via del Babuino."
+    },
+    "best_airports": [
+      {
+        "code": "FCO",
+        "name": "Rome Fiumicino",
+        "why": "The main airport. The Leonardo Express goes to Termini."
+      },
+      {
+        "code": "CIA",
+        "name": "Rome Ciampino",
+        "why": "Some European low-cost flights. Only worth it when the fare is clearly better."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York, Boston, or Washington to FCO",
+        "airlines": "ITA Airways, Delta, United, and American commonly cover parts of this",
+        "travel_time": "about 8 to 9 hours eastbound",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "Nonstops from the large Northeast airports are the common pattern. Confirm the season with the airline before you count on one."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to FCO",
+        "airlines": "A connection on a US airline and a European partner",
+        "travel_time": "about 14 to 18 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "One stop in the East or in another European hub is the ordinary West Coast trip."
+      },
+      {
+        "routing": "London to FCO, or a low-cost flight into CIA",
+        "airlines": "British Airways, ITA, and European low-cost carriers",
+        "travel_time": "about 2.5 hours",
+        "stops": "nonstop",
+        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
+        "tip": "Ciampino can be the cheaper London fare. The bus into the center takes longer than the Fiumicino train."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Leonardo Express or taxi",
+      "time": "about half an hour to Termini by train",
+      "cost": "The train is the cheaper typical choice. Taxis into the center use a fare the airport publishes.",
+      "detail": "From Fiumicino, train to Termini or a taxi onward to Via del Babuino. Skip Ciampino unless the fare is the reason you picked it."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

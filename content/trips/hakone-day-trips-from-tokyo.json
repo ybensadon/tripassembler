@@ -361,5 +361,68 @@
     "title": "Meiji Shrine",
     "page": "https://en.wikipedia.org/wiki/Meiji_Shrine"
   },
-  "meta_description": "A Fuji view from Shinjuku is usually cloud. Sleep at Palace Hotel Tokyo, then take the clear-air day to Gora Kadan in Hakone. Late October and November."
+  "meta_description": "A Fuji view from Shinjuku is usually cloud. Sleep at Palace Hotel Tokyo, then take the clear-air day to Gora Kadan in Hakone. Late October and November.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "train",
+      "reason": "Fly into Tokyo. Hakone is the Odakyu train from Shinjuku, not a separate international airport. This trip uses Marunouchi."
+    },
+    "best_airports": [
+      {
+        "code": "HND",
+        "name": "Tokyo Haneda",
+        "why": "Closer to the city. Trains and taxis are both reasonable."
+      },
+      {
+        "code": "NRT",
+        "name": "Narita",
+        "why": "The other long-haul airport. Narita Express or the Skyliner, then a connection."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US West Coast to HND or NRT",
+        "airlines": "JAL, ANA, and United are typical",
+        "travel_time": "about 11 to 12 hours",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop from California is the normal trip. Haneda usually wins on the ground.",
+        "tip": "If both airports are on sale, prefer Haneda unless Narita is clearly cheaper."
+      },
+      {
+        "routing": "US East Coast to HND or NRT",
+        "airlines": "The same airlines, nonstop from several Northeast cities",
+        "travel_time": "about 14 hours",
+        "stops": "nonstop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "A one-stop via the West Coast or another hub can be cheaper and adds time."
+      },
+      {
+        "routing": "London to HND",
+        "airlines": "JAL, ANA, and British Airways",
+        "travel_time": "about 11 to 12 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the simple trip from London.",
+        "tip": "A one-stop via the Gulf or Europe's other hubs is the cheaper-and-longer backup."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Train from Shinjuku, after the airport train into Tokyo",
+      "time": "about an hour and a half to Hakone-Yumoto, longer to Gora",
+      "cost": "The Romancecar needs a limited-express ticket plus the fare. It is still cheaper than a taxi into the mountains.",
+      "detail": "Haneda is the shorter ride into Tokyo. Narita is longer. For a Marunouchi base, stop in the city. For Gora, stay on the Hakone line. This page uses Marunouchi."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": {
+      "route": "Tokyo to Hakone by train, not by an invented mountain drive",
+      "distance": "about 80 km by road if you insist on a car",
+      "hours": "about an hour and a half to two hours by train",
+      "scenic_stops": "The mountain railway, the lake, and the open air are the stops. They are the day, not the airport.",
+      "notes": "A car from Tokyo is tolls and mountain roads. The train is the plan."
+    }
+  }
 }

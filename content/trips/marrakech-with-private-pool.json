@@ -360,5 +360,57 @@
     "title": "Jemaa el-Fnaa",
     "page": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa"
   },
-  "meta_description": "Name the private pool. Amanjena's maisons heat one in a walled garden outside the medina. Le Farnatchi is inside the walls. March to May, or October."
+  "meta_description": "Name the private pool. Amanjena's maisons heat one in a walled garden outside the medina. Le Farnatchi is inside the walls. March to May, or October.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "Menara is a short ride from the medina gates. London and Paris have nonstops. North America connects in Europe. This trip stays in Palmeraie / Route de Ouarzazate."
+    },
+    "best_airports": [
+      {
+        "code": "RAK",
+        "name": "Marrakech Menara",
+        "why": "The city airport. Riads meet cars at a gate, not deep in the medina."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "US East Coast to RAK",
+        "airlines": "A connection via Europe, often London, Paris, or Madrid",
+        "travel_time": "about 12 to 16 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the trip. A nonstop from the US is not the pattern.",
+        "tip": "Book the connection with enough time. Menara is not a huge airport, and the last hop is short."
+      },
+      {
+        "routing": "US West Coast to RAK",
+        "airlines": "One long connection, or two",
+        "travel_time": "about 16 to 22 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "Prefer one stop in Europe over a fare that changes planes twice."
+      },
+      {
+        "routing": "London or Paris to RAK",
+        "airlines": "British Airways, easyJet, Royal Air Maroc, Transavia, and others",
+        "travel_time": "about 3.5 hours from London, a bit less from Paris",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop from London or Paris is the simple version and often the cheaper one.",
+        "tip": "A low-cost fare can be the bargain. Check the bag rules before you treat it as cheaper."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Prebooked car to a medina gate",
+      "time": "about 15 to 30 minutes",
+      "cost": "A riad car is the calm arrival. A petite taxi costs less if you agree the price first.",
+      "detail": "Have the stay meet you for Palmeraie / Route de Ouarzazate. Do not plan on driving into the medina."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }

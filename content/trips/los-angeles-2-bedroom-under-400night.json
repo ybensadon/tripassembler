@@ -353,5 +353,62 @@
     "title": "Santa Monica Pier",
     "page": "https://en.wikipedia.org/wiki/Santa_Monica_Pier"
   },
-  "meta_description": "A two-bedroom with a kitchen under $400, outside summer weekends. Residence Inn at L.A. LIVE, or Oakwood in Marina del Rey. January to March is believable."
+  "meta_description": "A two-bedroom with a kitchen under $400, outside summer weekends. Residence Inn at L.A. LIVE, or Oakwood in Marina del Rey. January to March is believable.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "LAX is the long-haul airport. Burbank is the closer domestic field for the Valley. Traffic decides the rest. This trip stays in Downtown."
+    },
+    "best_airports": [
+      {
+        "code": "LAX",
+        "name": "Los Angeles International",
+        "why": "The main airport. Santa Monica and downtown are both traffic-dependent rides."
+      },
+      {
+        "code": "BUR",
+        "name": "Hollywood Burbank",
+        "why": "A domestic alternate when the stay is in the Valley."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York or another East Coast city to LAX",
+        "airlines": "JetBlue, Delta, United, and American",
+        "travel_time": "about 5 to 6 hours",
+        "stops": "nonstop",
+        "tradeoff": "Nonstops are the normal trip. A one-stop can be cheaper and is rarely shorter.",
+        "tip": "Burbank is worth a look for a Valley stay. It is the wrong airport for a Santa Monica week if the fare is only a little cheaper."
+      },
+      {
+        "routing": "London to LAX",
+        "airlines": "British Airways, American, United, and Virgin Atlantic",
+        "travel_time": "about 11 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the simple trip from London.",
+        "tip": "Other European cities often connect. One stop is normal if London is not your start."
+      },
+      {
+        "routing": "A cheaper domestic fare into BUR, SNA, or ONT",
+        "airlines": "US airlines and low-cost carriers",
+        "travel_time": "similar air time, different ground time",
+        "stops": "nonstop",
+        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
+        "tip": "Ontario and Santa Ana are real airports and long rides to Santa Monica. Use them only when the savings survive the transfer."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Rideshare or taxi",
+      "time": "about 30 to 70 minutes from LAX, depending on traffic and the neighborhood",
+      "cost": "A rideshare is the usual arrival. A rental car makes sense if you will leave the block every day.",
+      "detail": "Go to Downtown. Santa Monica is a traffic question, not a fixed minute count. Downtown is the same."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
 }
