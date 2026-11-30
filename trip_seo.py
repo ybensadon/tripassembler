@@ -143,7 +143,8 @@ def group_destinations(trips):
         bucket["trips"].append(trip)
     for bucket in groups.values():
         bucket["trips"].sort(key=lambda item: str(item.get("title") or item.get("slug") or ""))
-        bucket["hub"] = len(bucket["trips"]) >= 2
+        # Two trips make a hub. One trip does too when the city has a written guide.
+        bucket["hub"] = len(bucket["trips"]) >= 2 or bool(hub_copy.intro(bucket["token"]))
     return groups
 
 
@@ -713,6 +714,7 @@ _HUB_METAS = {
     "athens": "Koukaki under the Acropolis, or Glyfada on the Saronic Gulf. Two Athens trips: cook in town, or swim and treat the rock as a half day from the coast.",
     "bali": "Seminyak villas, a Sanur reef swim, or breakfast from a Nusa Dua kitchen. Four Bali trips for the beach. Ubud is a different plan, and the dog stays home.",
     "banff": "Walk Banff Avenue, take the Bow view at the Fairmont, or hide at the Post Hotel by Lake Louise. Three trips, June crowds or a quieter September.",
+    "bangkok": "Kimpton Maa-Lai, Capella, and the Siam Kempinski publish a pet rule. One Bangkok guide for the cooler months, with the temples left to people.",
     "barcelona": "Gothic Quarter lanes from Hotel Neri, or an Eixample kitchen near the Sagrada Família. Two ways to do Barcelona on foot, and neither of them is August.",
     "budapest": "Aria takes the dog. Gresham Palace has a shared pool, and the baths are a day of their own. Two Budapest trips along the basilica and the Danube.",
     "cancun": "Krystal on a budget, NIZUC for oceanfront luxury, or the Marriott under $300. Three Cancún trips that say when winter and spring break blow the rate.",
@@ -732,6 +734,7 @@ _HUB_METAS = {
     "paris": "Walk the Marais, take two bedrooms at Adagio Bercy, or a shared pool at the Crillon. Fontainebleau is the forest. Four Paris trips, none with a fake ocean.",
     "phuket": "The Kee in Patong when $200 matters, or On On Hotel in the old town, open since 1927, when you want streets. Two Phuket trips, rainy season included.",
     "prague": "Malá Strana on foot, two bedrooms by the bridge, a shared spa at the Four Seasons. Five Prague trips. The water you get is the Vltava, castle across it.",
+    "reykjavik": "Harbor hotels in Reykjavik, one Golden Circle day, and a south-coast day in summer. Fly into Keflavik. Winter is for the northern lights, not a long drive.",
     "rome": "Campo de' Fiori on foot, and a real swim only at Cavalieri in summer. Two Rome trips in a walkable center, with no private pool inside the old walls.",
     "santorini": "Kavalari on the cliff, a $200 Fira room, two bedrooms in Pyrgos, a written yes for pets at NOŪS. Four Santorini trips. A volcano, not a meadow.",
     "split": "A kitchen on the palace wall, Bačvice under $300, or Marjan at sunset. Three Split trips aimed at June and September, not the Riva at midnight in August.",
@@ -821,6 +824,7 @@ _CITY_ACCESS = {
     "amsterdam": "Most people fly into Schiphol (AMS). The train to Amsterdam Centraal is the usual arrival and typically takes well under half an hour. A taxi is the simpler option with a lot of luggage. From London, Paris, or Brussels, the train is often easier door to door than a short flight.",
     "athens": "Athens International (ATH) is the airport. The metro into the center is direct and usually under an hour. A taxi is reasonable with bags. Beach stays in Glyfada or Vouliagmeni are a taxi from the airport rather than a walk from Syntagma. From North America, East Coast nonstops exist and the West Coast is usually one stop. London is a short nonstop.",
     "bali": "The airport is Ngurah Rai (DPS) in Denpasar. Plan on one stop from North America or the UK, often via Singapore, the Gulf, or East Asia. Sanur and Nusa Dua are a short ride. Seminyak, Canggu, and Ubud take longer, especially in traffic. Use a prepaid car. There is no train.",
+    "bangkok": "Most long-haul flights use Suvarnabhumi (BKK), east of the city. The Airport Rail Link, a taxi, or a booked car reaches the center. Don Mueang (DMK), to the north, is the other airport and a longer ride. These neighborhoods do not need a rental car. The BTS, the MRT, and the river boats do the moving.",
     "banff": "Banff has no airport. Fly into Calgary (YYC), then drive about 90 minutes to two hours on the Trans-Canada Highway. You need a national-park pass. Winter driving needs proper tires. From the US there are flights into Calgary, often connecting. From Europe, one stop is the normal pattern.",
     "barcelona": "Fly into El Prat (BCN). The Aerobús or the metro reaches the center. Taxis are worth it late, with bags. East Coast nonstops exist on some airlines. From the West Coast, one stop is the usual trip. London is a short nonstop.",
     "brighton": "Brighton is a train trip, not a long-haul airport. From London Victoria or London Bridge the ride is about an hour. Gatwick (LGW) is the nearest major airport, about half an hour by train. Heathrow means London first, then the same train.",
@@ -848,6 +852,7 @@ _CITY_ACCESS = {
     "paris": "Most long-haul flights use Charles de Gaulle (CDG). Orly (ORY) handles a lot of European flying and some long-haul. From CDG, RER B is the usual train into the center, typically under an hour, and a taxi is easier with luggage. From London, the Eurostar is often the simpler arrival.",
     "phuket": "Phuket Airport (HKT) is in the north of the island. Do not count on a nonstop from North America. The ordinary route connects in Bangkok, Singapore, or the Middle East, sometimes with a short domestic hop. Patong and Kata are about an hour by taxi, longer in traffic. Old Town is a bit closer.",
     "prague": "Prague Airport (PRG) is the gateway. A taxi or Bolt into Malá Strana or the Old Town is often 30 to 45 minutes. From North America, one stop in a European hub is the plan to rely on. A nonstop from the East Coast shows up in some seasons and should not be assumed. London is a short nonstop.",
+    "reykjavik": "Keflavík International (KEF) is the airport, about 50 kilometers from Reykjavik and roughly 45 minutes by road. Flybus and other coaches meet the flights. A taxi is the door-to-door option. The domestic airport in the city is not this arrival. The harbor and a booked tour do not need a car. The Ring Road and the South Coast do, unless you are on a tour.",
     "rome": "Fiumicino (FCO) is the main airport. Ciampino (CIA) is the secondary field some European low-cost airlines use. The Leonardo Express reaches Termini in about half an hour. Taxis into the center use a fare the airport publishes. East Coast nonstops exist. From the West Coast, one stop is usual.",
     "santorini": "Santorini Airport (JTR) is on the island. From North America, fly via Athens (ATH) or another European hub. Summer adds nonstops from some European cities. The ferry from Piraeus takes several hours and is the option if you are already in Athens. Fira is a short ride from the airport. Oia is longer, and sunset buses jam.",
     "singapore": "Changi (SIN) is the airport. Singapore Airlines and others fly nonstop from a few US cities and from London. If your dates do not show a nonstop, one stop is normal. The MRT or a taxi reaches the center in well under an hour. Sentosa is an extra train or cable car after that.",

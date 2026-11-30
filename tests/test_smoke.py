@@ -2000,7 +2000,7 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(self.assert_breadcrumb_jsonld(index.text, "/destinations"), ["Home", "Destinations"])
         groups = app.destination_groups()
         hubs = [token for token, bucket in groups.items() if bucket.get("hub")]
-        self.assertEqual(len(hubs), 29)
+        self.assertEqual(len(hubs), 31)
         chip_nav = re.search(
             r'<nav class="chips" aria-label="City guides">(.*?)</nav>',
             index.text,
@@ -2064,10 +2064,9 @@ class SmokeTests(unittest.TestCase):
         bangkok = self.client.get("/pages/bangkok-pet-friendly.html")
         self.assertEqual(bangkok.status_code, 200)
         bangkok_names = self.assert_breadcrumb_jsonld(bangkok.text, "bangkok")
-        self.assertEqual(bangkok_names[:2], ["Home", "Destinations"])
-        self.assertNotIn("Bangkok", bangkok_names)
-        self.assertNotIn("More trips in Bangkok", bangkok.text)
-        self.assertNotIn('href="/destinations/bangkok"', bangkok.text)
+        self.assertEqual(bangkok_names[:3], ["Home", "Destinations", "Bangkok"])
+        self.assertIn("More trips in Bangkok", bangkok.text)
+        self.assertIn('href="/destinations/bangkok"', bangkok.text)
 
         slug = "zz-generated-tokyo"
         disk = os.path.join(os.environ["PAGES_DIR"], slug + ".html")
@@ -2114,6 +2113,129 @@ class SmokeTests(unittest.TestCase):
         ]
         self.assertEqual(len(trips), 1)
         self.assertEqual(trips[0]["name"], "A week in Tokyo")
+
+    def _faq_entities(self, html_text):
+        found = []
+        for block in self._ld_blocks(html_text):
+            nodes = list(block.get("@graph") or [])
+            if block.get("@type") == "FAQPage":
+                nodes.append(block)
+            for node in nodes:
+                if isinstance(node, dict) and node.get("@type") == "FAQPage":
+                    found.extend(node.get("mainEntity") or [])
+        return found
+
+    def test_seo_batch_hubs_and_faq_jsonld(self):
+        amsterdam = self.client.get("/pages/amsterdam-hotels-with-a-pool.html")
+        self.assertEqual(amsterdam.status_code, 200)
+        self.assertIn("<title>Amsterdam Hotels with a Private Pool or Swimming Pool</title>", amsterdam.text)
+        self.assertIn('<h1 class="trip-title">Amsterdam Hotels with a Private Pool or Swimming Pool</h1>', amsterdam.text)
+        amsterdam_meta = self._meta_content(amsterdam.text, "description")
+        self.assertIn("private pool", amsterdam_meta.casefold())
+        self.assertIn("swimming pool", amsterdam_meta.casefold())
+        self.assertIn("Akersloot", amsterdam.text)
+        self.assertIn("myth", amsterdam.text.casefold())
+        dutch = "Is there a hotel with a privé zwembad in Amsterdam?"
+        self.assertIn(f"<h3>{dutch}</h3>", amsterdam.text)
+        amsterdam_faqs = {item.get("name"): item for item in self._faq_entities(amsterdam.text)}
+        self.assertIn(dutch, amsterdam_faqs)
+        dutch_answer = amsterdam_faqs[dutch]["acceptedAnswer"]["text"]
+        self.assertIn("myth", dutch_answer.casefold())
+        self.assertIn("Akersloot", dutch_answer)
+        old = self.client.get("/pages/amsterdam-with-private-pool.html", follow_redirects=False)
+        self.assertEqual(old.status_code, 301)
+        self.assertEqual(old.headers["location"], "/pages/amsterdam-hotels-with-a-pool.html")
+
+        tulum = self.client.get("/pages/tulum-pet-friendly.html")
+        self.assertEqual(tulum.status_code, 200)
+        self.assertIn("<title>Pet-Friendly Tulum? Beach Hotels and the Pet Rules</title>", tulum.text)
+        self.assertIn('<h1 class="trip-title">Pet-Friendly Tulum? Beach Hotels and the Pet Rules</h1>', tulum.text)
+        self.assertIn("Almost certainly not", tulum.text)
+
+        hakone = self.client.get("/pages/hakone-day-trips-from-tokyo.html")
+        self.assertEqual(hakone.status_code, 200)
+        hakone_heading = "Hakone Day Trip from Tokyo (or One Night in Gora)"
+        self.assertIn(f"<title>{hakone_heading}</title>", hakone.text)
+        self.assertIn(f'<h1 class="trip-title">{hakone_heading}</h1>', hakone.text)
+        hakone_meta = self._meta_content(hakone.text, "description")
+        self.assertIn("day trip", hakone_meta.casefold())
+        self.assertIn("Gora", hakone_meta)
+        hakone_q = "Can I do Hakone as a day trip from Tokyo?"
+        self.assertIn(f"<h3>{hakone_q}</h3>", hakone.text)
+        hakone_faqs = {item.get("name"): item for item in self._faq_entities(hakone.text)}
+        self.assertIn(hakone_q, hakone_faqs)
+        hakone_answer = hakone_faqs[hakone_q]["acceptedAnswer"]["text"]
+        self.assertIn("rushed", hakone_answer.casefold())
+        self.assertIn("Gora", hakone_answer)
+
+        maui = self.client.get("/pages/maui-pet-friendly.html")
+        self.assertEqual(maui.status_code, 200)
+        maui_h = "Hawaii Animal Quarantine Before Any Pet-Friendly Maui Hotel"
+        self.assertIn(f"<title>{maui_h}</title>", maui.text)
+        self.assertIn(f'<h1 class="trip-title">{maui_h}</h1>', maui.text)
+        maui_meta = self._meta_content(maui.text, "description")
+        self.assertLess(maui_meta.casefold().find("quarantine"), maui_meta.casefold().find("hotel"))
+        maui_q = "Are there pet-friendly hotels on Maui?"
+        self.assertIn(f"<h3>{maui_q}</h3>", maui.text)
+        maui_faqs = {item.get("name"): item for item in self._faq_entities(maui.text)}
+        self.assertIn(maui_q, maui_faqs)
+        maui_answer = maui_faqs[maui_q]["acceptedAnswer"]["text"]
+        self.assertLess(maui_answer.casefold().find("quarantine"), maui_answer.casefold().find("fairmont"))
+        self.assertIn("rabies-free", maui_answer.casefold())
+        self.assertIn("120 days", maui_answer)
+        self.assertNotIn("$", maui_answer)
+
+        bangkok = self.client.get("/pages/bangkok-pet-friendly.html")
+        self.assertEqual(bangkok.status_code, 200)
+        related = bangkok.text.split('id="related-trips"', 1)[1].split("</section>", 1)[0]
+        self.assertIn("/pages/maui-pet-friendly.html", related)
+        self.assertIn("/pages/tulum-pet-friendly.html", related)
+        self.assertLess(related.find("maui-pet-friendly"), related.find("tulum-pet-friendly"))
+        for blocked in ("phuket", "bali", "kyoto", "osaka", "tokyo", "hakone"):
+            self.assertNotIn(f"/pages/{blocked}", related)
+        self.assertIn("More trips in Bangkok", bangkok.text)
+        self.assertEqual(
+            self.assert_breadcrumb_jsonld(bangkok.text, "bangkok page")[:3],
+            ["Home", "Destinations", "Bangkok"],
+        )
+
+        iceland = self.client.get("/pages/iceland-luxury-with-ocean-view.html")
+        self.assertEqual(iceland.status_code, 200)
+        self.assertIn("More trips in Reykjavik", iceland.text)
+        self.assertIn('href="/destinations/reykjavik"', iceland.text)
+        self.assertEqual(
+            self.assert_breadcrumb_jsonld(iceland.text, "iceland page")[:3],
+            ["Home", "Destinations", "Reykjavik"],
+        )
+
+        index = self.client.get("/destinations")
+        sitemap = self.client.get("/sitemap.xml")
+        for token, display, needles in (
+            ("bangkok", "Bangkok", ("Kimpton", "Suvarnabhumi")),
+            ("reykjavik", "Reykjavik", ("Flybus", "50 kilometers", "45 minutes", "F-roads", "midnight sun")),
+        ):
+            self.assertIn(f'href="/destinations/{token}"', index.text)
+            page = self.client.get(f"/destinations/{token}")
+            self.assertEqual(page.status_code, 200, token)
+            self.assertEqual(
+                self.assert_breadcrumb_jsonld(page.text, token),
+                ["Home", "Destinations", display],
+            )
+            self.assertIn(f"/pages/", page.text)
+            intro = re.search(r'<div class="card prose">(.*?)</div>', page.text, re.S)
+            plain = re.sub(r"<[^>]+>", " ", intro.group(1))
+            for needle in needles:
+                self.assertIn(needle, plain, token)
+            self.assertNotIn("$", plain, token)
+            self.assertNotIn("€", plain, token)
+            self.assertIn(f"/destinations/{token}", sitemap.text)
+            blocks = self._ld_blocks(page.text)
+            self.assertTrue(any(
+                node.get("@type") == "BreadcrumbList"
+                for block in blocks
+                for node in [block, *block.get("@graph", [])]
+                if isinstance(node, dict)
+            ), token)
 
 
 if __name__ == "__main__":

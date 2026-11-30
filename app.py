@@ -4779,7 +4779,7 @@ def render_destinations_index():
         + breadcrumb_nav_from(crumbs)
         + '<h1 class="trip-title">Destinations</h1>'
         + '<p class="lede">Every published itinerary, grouped by city. '
-        + 'A city with more than one trip has its own guide.</p>'
+        + 'A city with more than one trip, or a written guide, has its own page.</p>'
         + hub_chip_nav(groups)
         + "".join(blocks)
         + "</div>"
@@ -5647,6 +5647,26 @@ def related_card_html(item, avoid_files=None, page_city=""):
     )
 
 
+def pinned_related(slug, pool, limit):
+    """Slugs a curated page names first. Absent on every other trip."""
+    data = load_curated(slug) if slug else None
+    raw = data.get("related_slugs") if isinstance(data, dict) else None
+    if not isinstance(raw, list):
+        return []
+    by_slug = {item.get("slug"): item for item in pool if item.get("slug")}
+    picked = []
+    seen = set()
+    for name in raw:
+        item = by_slug.get(str(name or ""))
+        if not item or item["slug"] == slug or item["slug"] in seen:
+            continue
+        picked.append(item)
+        seen.add(item["slug"])
+        if len(picked) >= limit:
+            break
+    return picked
+
+
 def related_section_html(slug, title, location, limit=RELATED_LIMIT):
     pool = trip_catalog()
     current = next((item for item in pool if item.get("slug") == slug), None)
@@ -5660,7 +5680,16 @@ def related_section_html(slug, title, location, limit=RELATED_LIMIT):
         described["popular"] = current.get("popular")
         if not title and not location:
             described = current
-    picks = rank_related(described, pool, limit=limit)
+    picks = pinned_related(slug, pool, limit)
+    if len(picks) < limit:
+        seen = {item.get("slug") for item in picks}
+        for item in rank_related(described, pool, limit=limit):
+            if item.get("slug") in seen:
+                continue
+            picks.append(item)
+            seen.add(item.get("slug"))
+            if len(picks) >= limit:
+                break
     if not picks:
         return ""
     page_city = described.get("city") or ""
