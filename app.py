@@ -3454,22 +3454,110 @@ def proof_paragraph(slug):
     return f'<p class="social-proof">{esc(proof_text(count))}</p>'
 
 
-def trip_actions_block(slug):
-    safe = html.escape(slug, quote=True)
+def absolute_public_url(url):
+    url = html.unescape(str(url or "").strip())
+    if url.startswith("https://") or url.startswith("http://"):
+        return url
+    if url.startswith("/"):
+        return BASE_URL + url
+    return ""
+
+
+def trip_share_image(slug, document=""):
+    """Absolute picture for Pinterest. A hosted trip photo wins, then og:image."""
+    hosted = hosted_og_url(slug)
+    if hosted:
+        return hosted
+    match = re.search(r'property="og:image"\s+content="([^"]+)"', document or "", re.I)
+    if not match:
+        match = re.search(r'content="([^"]+)"\s+property="og:image"', document or "", re.I)
+    if match:
+        return absolute_public_url(match.group(1))
+    return ""
+
+
+def _share_glyph(kind, svg):
+    return f'<span class="share-glyph share-glyph-{kind}" aria-hidden="true">{svg}</span>'
+
+
+def _share_item(action, channel, label, glyph, hidden=False):
+    hide = " hidden" if hidden else ""
     return (
-        f'<div class="trip-actions" id="trip-actions" data-slug="{safe}">\n'
-        "<!--ta-proof-->\n"
+        f'<button type="button" role="menuitem" data-action="{action}" data-channel="{channel}"{hide}>'
+        f"{glyph}<span class=\"share-name\">{label}</span></button>"
+    )
+
+
+_ICON_GMAIL = (
+    '<svg viewBox="0 0 48 48" aria-hidden="true">'
+    '<path fill="#4caf50" d="M45 16.2l-5 2.75-5 4.75L35 40h7c1.66 0 3-1.34 3-3V16.2z"/>'
+    '<path fill="#1e88e5" d="M3 16.2l3.61 1.71L13 23.7V40H6c-1.66 0-3-1.34-3-3V16.2z"/>'
+    '<polygon fill="#e53935" points="35,11.2 24,19.45 13,11.2 12,17 13,23.7 24,31.95 35,23.7 36,17"/>'
+    '<path fill="#c62828" d="M3 12.3V16.2l10 7.5V11.2L9.88 8.86C9.13 8.3 8.23 8 7.3 8 4.92 8 3 9.92 3 12.3z"/>'
+    '<path fill="#fbc02d" d="M45 12.3V16.2l-10 7.5V11.2l3.12-2.34C38.87 8.3 39.77 8 40.7 8 43.08 8 45 9.92 45 12.3z"/>'
+    "</svg>"
+)
+_ICON_WHATSAPP = (
+    '<svg viewBox="0 0 24 24" aria-hidden="true">'
+    '<path fill="#fff" d="M12.04 2C6.58 2 2.15 6.43 2.15 11.89c0 1.74.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.89-4.43 9.89-9.89C21.93 6.43 17.5 2 12.04 2zm5.76 14.05c-.24.68-1.4 1.25-1.94 1.33-.5.07-1.13.1-1.82-.11-.41-.13-.94-.31-1.63-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.09.99-2.37.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.82 2 .89 2.14.07.15.12.32.02.51-.09.19-.14.31-.27.48-.14.17-.29.37-.41.5-.14.13-.28.28-.12.55.16.26.7 1.16 1.5 1.88 1.03.92 1.9 1.2 2.17 1.34.27.13.43.12.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.23.61-.14.24.08 1.55.73 1.81.86.27.14.45.2.51.31.07.12.07.67-.17 1.35z"/>'
+    "</svg>"
+)
+_ICON_MESSENGER = (
+    '<svg viewBox="0 0 24 24" aria-hidden="true">'
+    '<path fill="#fff" d="M12 2C6.5 2 2 6.14 2 11.26c0 2.9 1.44 5.5 3.7 7.2V22l3.35-1.84c.93.26 1.92.4 2.95.4 5.5 0 10-4.14 10-9.26S17.5 2 12 2zm1.05 12.45-2.55-2.72-4.98 2.72 5.48-5.82 2.61 2.72 4.92-2.72-5.48 5.82z"/>'
+    "</svg>"
+)
+_ICON_TEXT = (
+    '<svg viewBox="0 0 24 24" aria-hidden="true">'
+    '<path fill="#fff" d="M12 3C6.48 3 2 6.8 2 11.5S6.48 20 12 20c.72 0 1.42-.08 2.08-.22L19.5 22l-.9-3.3C20.7 17.1 22 14.45 22 11.5 22 6.8 17.52 3 12 3z"/>'
+    "</svg>"
+)
+_ICON_PINTEREST = (
+    '<svg viewBox="0 0 24 24" aria-hidden="true">'
+    '<path fill="#fff" d="M12.3 2C7.1 2 4 5.3 4 9.2c0 2.2 1.2 4.1 3.1 4.8.3.1.5 0 .6-.3l.2-1c.1-.2 0-.3-.2-.5-.5-.6-.8-1.4-.8-2.5 0-3.2 2.4-6.1 6.3-6.1 3.4 0 5.3 2.1 5.3 4.9 0 3.7-1.6 6.8-4.1 6.8-1.3 0-2.3-1.1-2-2.4.4-1.6 1.1-3.3 1.1-4.4 0-1-.6-1.9-1.7-1.9-1.4 0-2.5 1.4-2.5 3.3 0 1.2.4 2 0.4 2L8.4 16c-.4 1.6-.1 3.6-.1 3.8 0 .1.1.1.2 0 .8-.1 2.2-2.7 2.5-4.2.2-.6.9-2.4.9-2.4.5.9 1.8 1.7 3.2 1.7 4.2 0 7-3.8 7-8.9C21.9 4.8 18.2 2 12.3 2z"/>'
+    "</svg>"
+)
+_ICON_LINK = (
+    '<svg viewBox="0 0 24 24" aria-hidden="true">'
+    '<path fill="none" stroke="#3c4043" stroke-width="2" stroke-linecap="round" d="M10 13a5 5 0 0 0 7.1.5l2.1-2.1a5 5 0 0 0-7.1-7.1L10.7 5.7"/>'
+    '<path fill="none" stroke="#3c4043" stroke-width="2" stroke-linecap="round" d="M14 11a5 5 0 0 0-7.1-.5l-2.1 2.1a5 5 0 0 0 7.1 7.1l1.4-1.4"/>'
+    "</svg>"
+)
+_ICON_DEVICE = (
+    '<svg viewBox="0 0 24 24" aria-hidden="true">'
+    '<path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 16V4M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>'
+    "</svg>"
+)
+
+
+def trip_actions_block(slug, image=""):
+    safe = html.escape(slug, quote=True)
+    picture = absolute_public_url(image)
+    picture_attr = f' data-image="{html.escape(picture, quote=True)}"' if picture else ""
+    app_id = (os.getenv("FB_APP_ID") or "").strip()
+    app_attr = f' data-fb-app-id="{html.escape(app_id, quote=True)}"' if app_id else ""
+    menu = (
+        '<div id="share-menu" class="share-menu" role="menu" aria-label="Share this trip" hidden>'
+        + _share_item("share", "native", "This device", _share_glyph("native", _ICON_DEVICE), hidden=True)
+        + _share_item("send", "whatsapp", "WhatsApp", _share_glyph("whatsapp", _ICON_WHATSAPP))
+        + _share_item("send", "messenger", "Messenger", _share_glyph("messenger", _ICON_MESSENGER), hidden=True)
+        + _share_item("send", "gmail", "Gmail", _share_glyph("gmail", _ICON_GMAIL))
+        + _share_item("send", "sms", "Text", _share_glyph("text", _ICON_TEXT))
+        + _share_item("send", "pinterest", "Pinterest", _share_glyph("pinterest", _ICON_PINTEREST))
+        + _share_item("share", "copy", "Copy link", _share_glyph("copy", _ICON_LINK))
+        + "</div>"
+    )
+    return (
+        f'<div class="trip-actions" id="trip-actions" data-slug="{safe}"{picture_attr}{app_attr}>\n'
+        '<div class="trip-action-row">'
         '<div class="actions">'
         '<button type="button" data-action="save" data-channel="save" aria-pressed="false">Save</button>'
         '<div class="share-wrap">'
         '<button type="button" data-action="toggle-share" aria-haspopup="menu" aria-expanded="false" aria-controls="share-menu">Share</button>'
-        '<div id="share-menu" class="share-menu" role="menu" aria-label="Share this trip" hidden>'
-        '<button type="button" role="menuitem" data-action="share" data-channel="native" hidden>This device</button>'
-        '<button type="button" role="menuitem" data-action="send" data-channel="email">Email</button>'
-        '<button type="button" role="menuitem" data-action="send" data-channel="whatsapp">WhatsApp</button>'
-        '<button type="button" role="menuitem" data-action="send" data-channel="x">X</button>'
-        '<button type="button" role="menuitem" data-action="share" data-channel="copy">Copy link</button>'
-        "</div></div></div></div>"
+        + menu
+        + "</div></div>\n"
+        "<!--ta-proof-->\n"
+        "</div></div>"
     )
 
 
@@ -3608,7 +3696,10 @@ TRIP_ACTIONS_SCRIPT = """<script id="trip-actions-script">
     var finish = function () {
       track("share", channel);
       ga("share_trip", channel);
-      alert("Link copied");
+      var name = menu && menu.querySelector('[data-channel="copy"] .share-name');
+      if (!name) return;
+      name.textContent = "Copied";
+      setTimeout(function () { if (name.textContent === "Copied") name.textContent = "Copy link"; }, 1600);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(finish).catch(function () {
@@ -3633,20 +3724,40 @@ TRIP_ACTIONS_SCRIPT = """<script id="trip-actions-script">
     copyLink("copy");
   }
 
+  function isHandset() {
+    var ua = navigator.userAgent || "";
+    if (/Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return true;
+    return !!(window.matchMedia && window.matchMedia("(max-width: 820px)").matches);
+  }
+
   function send(channel) {
     var url = shareUrl(channel);
     var title = document.title || "A trip";
+    var text = title + " " + url;
     var href = "";
-    if (channel === "email") {
-      href = "mailto:?subject=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(url);
+    var protocol = false;
+    if (channel === "gmail") {
+      href = "https://mail.google.com/mail/?view=cm&fs=1&su=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(text);
     } else if (channel === "whatsapp") {
-      href = "https://wa.me/?text=" + encodeURIComponent(title + " " + url);
-    } else if (channel === "x") {
-      href = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(title) + "&url=" + encodeURIComponent(url);
+      href = "https://wa.me/?text=" + encodeURIComponent(text);
+    } else if (channel === "sms") {
+      href = "sms:?&body=" + encodeURIComponent(text);
+      protocol = true;
+    } else if (channel === "pinterest") {
+      var hero = root.getAttribute("data-image") || "";
+      href = "https://www.pinterest.com/pin/create/button/?url=" + encodeURIComponent(url) + "&description=" + encodeURIComponent(title);
+      if (hero) href += "&media=" + encodeURIComponent(hero);
+    } else if (channel === "messenger") {
+      if (isHandset()) {
+        href = "fb-messenger://share/?link=" + encodeURIComponent(url);
+        protocol = true;
+      } else if (fbAppId) {
+        href = "https://www.facebook.com/dialog/send?app_id=" + encodeURIComponent(fbAppId) + "&link=" + encodeURIComponent(url) + "&redirect_uri=" + encodeURIComponent(url);
+      }
     }
     if (!href) return;
-    var opened = window.open(href, "_blank", "noopener,noreferrer");
-    if (!opened && channel === "email") window.location.href = href;
+    if (protocol) window.location.href = href;
+    else window.open(href, "_blank", "noopener,noreferrer");
     track("send", channel);
     ga("send_trip", channel);
   }
@@ -3678,9 +3789,14 @@ TRIP_ACTIONS_SCRIPT = """<script id="trip-actions-script">
   var toggle = root.querySelector('[data-action="toggle-share"]');
   var menu = document.getElementById("share-menu");
   var wrap = root.querySelector(".share-wrap");
+  var fbAppId = root.getAttribute("data-fb-app-id") || "";
   if (menu && navigator.share) {
     var nativeItem = menu.querySelector('[data-channel="native"]');
     if (nativeItem) nativeItem.hidden = false;
+  }
+  if (menu) {
+    var messengerItem = menu.querySelector('[data-channel="messenger"]');
+    if (messengerItem && (isHandset() || fbAppId)) messengerItem.hidden = false;
   }
 
   function menuItems() {
@@ -3747,7 +3863,7 @@ TRIP_ACTIONS_SCRIPT = """<script id="trip-actions-script">
       }
       if (menu && menu.contains(button) && (action === "share" || action === "send")) {
         event.preventDefault();
-        closeMenu(true);
+        if (channel !== "copy") closeMenu(true);
         runShare(action, channel);
         return;
       }
@@ -3765,12 +3881,12 @@ TRIP_ACTIONS_SCRIPT = """<script id="trip-actions-script">
       closeMenu(true);
       return;
     }
-    if (event.key === "ArrowDown") {
+    if (event.key === "ArrowDown" || event.key === "ArrowRight") {
       event.preventDefault();
       items[(index + 1) % items.length].focus();
       return;
     }
-    if (event.key === "ArrowUp") {
+    if (event.key === "ArrowUp" || event.key === "ArrowLeft") {
       event.preventDefault();
       items[(index <= 0 ? items.length - 1 : index - 1)].focus();
       return;
@@ -3818,7 +3934,7 @@ def present_trip_page(document, slug):
     document = _LEGACY_FAKE_SHARE_RE.sub("", document, count=1)
     document = _OLD_COPY_RE.sub("", document, count=1)
     if 'id="trip-actions"' not in document:
-        document = _insert_trip_actions(document, trip_actions_block(slug))
+        document = _insert_trip_actions(document, trip_actions_block(slug, trip_share_image(slug, document)))
     if 'id="trip-actions-script"' not in document:
         if "</body>" in document:
             document = document.replace("</body>", TRIP_ACTIONS_SCRIPT + "\n</body>", 1)
@@ -4001,7 +4117,7 @@ def build_trip_html(assembly, records, slug):
         crumbs_html=crumbs_html,
         header=site_header_html(),
         footer=site_footer_html(),
-        trip_actions_html=trip_actions_block(slug),
+        trip_actions_html=trip_actions_block(slug, absolute_public_url(image_url)),
     )
 
 
@@ -4748,8 +4864,9 @@ def render_privacy():
         "<p>TripAssembler does not have accounts and does not ask you to sign in. "
         "There is no profile and no password. A trip you save is kept in this browser only.</p>"
         "<h2>Saved and shared trips</h2>"
-        "<p>On a trip page you can save the trip, share it (the share sheet on your device, or a copied link), "
-        "or send it by email, WhatsApp, or X. The saved list stays in local storage on your device. "
+        "<p>On a trip page you can save the trip or share it. Share can open Gmail, WhatsApp, a text message, "
+        "Messenger, or Pinterest, copy the link, or use the share sheet on your device. "
+        "The saved list stays in local storage on your device. "
         "Saving, sharing, or sending also tells our server that the action happened.</p>"
         "<p>That message includes the trip, the kind of action, and a random anonymous ID. "
         "Your browser creates the ID and keeps it in local storage and a first-party cookie named ta_vid. "

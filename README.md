@@ -22,8 +22,12 @@ On Render, add `GA_MEASUREMENT_ID` to the service environment. Leave it blank lo
 
 Minimum distinct travelers before a trip page shows “Saved or shared by N travelers”, and before a trip appears under Most-saved trips. The default is `50`, defined once as `SOCIAL_PROOF_MIN` in `social_proof.py`. Set this variable to override it. The count is real actions only. Nothing is seeded.
 
-Shared links use `utm_source=share` and `utm_medium` of `whatsapp`, `email`, `x`, `copy`, or `native`. `https://www.tripassembler.com` keeps those parameters so GA4 can read them. `http` and the apex host still redirect to `https://www` in one hop, and the query string comes along. The `rel=canonical` link stays the clean URL.
+Shared links use `utm_source=share` and `utm_medium` of `gmail`, `whatsapp`, `sms`, `messenger`, `pinterest`, `copy`, or `native`. `https://www.tripassembler.com` keeps those parameters so GA4 can read them. `http` and the apex host still redirect to `https://www` in one hop, and the query string comes along. The `rel=canonical` link stays the clean URL.
+
+### `FB_APP_ID`
+
+Facebook app id used only for Messenger on a desktop browser (`facebook.com/dialog/send`). Phones open the Messenger app with `fb-messenger://` and do not need this. When it is unset, Messenger is hidden on desktop and still shown on a phone.
 
 Counts are stored in SQLite next to `INDEX_FILE` (`social_proof.sqlite` on the persistent disk). The anonymous ID is salted and hashed. Raw IP addresses are not stored. Records are deleted after 400 days.
 
-Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, and `INDEX_FILE`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path.
+Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path.

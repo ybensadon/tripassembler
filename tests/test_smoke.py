@@ -275,6 +275,7 @@ class SmokeTests(unittest.TestCase):
         app.FETCH_HOTEL_IMAGES = False
         os.environ.pop("GA_MEASUREMENT_ID", None)
         os.environ.pop("SOCIAL_PROOF_MIN", None)
+        os.environ.pop("FB_APP_ID", None)
         social_proof.RATE_PER_MINUTE = 30
         social_proof.RATE_PER_DAY = 120
         social_proof.reset()
@@ -1723,17 +1724,27 @@ class SmokeTests(unittest.TestCase):
         self.assertIn('id="share-menu"', hidden.text)
         self.assertIn("Escape", hidden.text)
         self.assertIn("ArrowDown", hidden.text)
-        menu = hidden.text.split('id="share-menu"', 1)[1].split("</div>", 1)[0]
-        before = hidden.text.split('id="share-menu"', 1)[0]
-        self.assertIn(">Share<", before)
-        self.assertNotIn(">Email<", before)
-        self.assertNotIn(">WhatsApp<", before)
-        self.assertIn(">Email<", menu)
-        self.assertIn(">WhatsApp<", menu)
-        self.assertIn(">X<", menu)
-        self.assertIn("Copy link", menu)
-        self.assertIn('data-channel="native"', menu)
-        self.assertIn("hidden", menu)
+        labels = re.findall(r'class="share-name">([^<]+)', hidden.text)
+        self.assertEqual(
+            labels,
+            ["This device", "WhatsApp", "Messenger", "Gmail", "Text", "Pinterest", "Copy link"],
+        )
+        self.assertNotIn('data-channel="email"', hidden.text)
+        self.assertNotIn('data-channel="x"', hidden.text)
+        self.assertIn("mail.google.com/mail/?view=cm", hidden.text)
+        self.assertIn("https://wa.me/?text=", hidden.text)
+        self.assertIn("sms:?&body=", hidden.text)
+        self.assertIn("pinterest.com/pin/create/button/", hidden.text)
+        self.assertIn("fb-messenger://share/?link=", hidden.text)
+        self.assertIn("facebook.com/dialog/send", hidden.text)
+        self.assertIn("Copied", hidden.text)
+        self.assertNotIn("alert(\"Link copied\")", hidden.text)
+        self.assertIn('data-channel="messenger" hidden', hidden.text)
+        self.assertIn('data-channel="native" hidden', hidden.text)
+        self.assertIn("isHandset", hidden.text)
+        self.assertIn('class="trip-action-row"', hidden.text)
+        self.assertNotIn('data-fb-app-id="', hidden.text)
+        self.assertIn("data-image=", hidden.text)
         self.assertNotIn("Copy share link", hidden.text)
         self.assertEqual(hidden.text.count('id="share-menu"'), 1)
         self.assertIn('set("utm_source", "share")', hidden.text)
@@ -1785,7 +1796,7 @@ class SmokeTests(unittest.TestCase):
             london,
             None,
             action="send",
-            channel="email",
+            channel="gmail",
             user_agent=browser,
             cookie="cookie-visitor-ZZ-0009",
         )
@@ -1821,7 +1832,7 @@ class SmokeTests(unittest.TestCase):
             limited_slug = "lisbon-budget-under-200night"
             self.assertTrue(self.post_action(limited_slug, "traveler-ZZ-rate-0001", user_agent=browser).json()["counted"])
             self.assertFalse(self.post_action(limited_slug, "traveler-ZZ-rate-0001", action="share", channel="copy", user_agent=browser).json()["counted"])
-            blocked = self.post_action(limited_slug, "traveler-ZZ-rate-0001", action="send", channel="x", user_agent=browser)
+            blocked = self.post_action(limited_slug, "traveler-ZZ-rate-0001", action="send", channel="pinterest", user_agent=browser)
             self.assertEqual(blocked.status_code, 429)
             self.assertFalse(blocked.json()["counted"])
             self.assertEqual(blocked.json()["reason"], "rate_limited")
@@ -1841,6 +1852,8 @@ class SmokeTests(unittest.TestCase):
         shown = self.client.get(f"/pages/{paris}.html")
         self.assertIn('class="social-proof"', shown.text)
         self.assertIn("Saved or shared by 50 travelers", shown.text)
+        row = shown.text.split('class="trip-action-row"', 1)[1]
+        self.assertLess(row.find(">Share<"), row.find('class="social-proof"'))
         self.assertEqual(shown.text.count("Saved or shared by 50 travelers"), 1)
         home = self.client.get("/")
         self.assertIn('id="most-saved"', home.text)
@@ -1875,15 +1888,18 @@ class SmokeTests(unittest.TestCase):
             )
         os.environ["SOCIAL_PROOF_MIN"] = "1"
         try:
-            social_proof.record(disk_slug, "traveler-ZZ-disk-0001", "send", "email")
+            social_proof.record(disk_slug, "traveler-ZZ-disk-0001", "send", "gmail")
             page = self.client.get(f"/pages/{disk_slug}.html")
             self.assertEqual(page.status_code, 200)
             self.assertIn("Body copy stays.", page.text)
             self.assertIn("Saved or shared by 1 traveler", page.text)
             self.assertIn('data-channel="whatsapp"', page.text)
-            self.assertIn('data-channel="x"', page.text)
+            self.assertIn('data-channel="pinterest"', page.text)
             self.assertIn('aria-haspopup="menu"', page.text)
             self.assertEqual(page.text.count(">Share<"), 1)
+            os.environ["FB_APP_ID"] = "1234567890"
+            with_app = self.client.get(f"/pages/{disk_slug}.html")
+            self.assertIn('data-fb-app-id="1234567890"', with_app.text)
             self.assertIn("save_trip", page.text)
             self.assertNotIn("AggregateRating", page.text)
             local = self.client.get(
@@ -1898,6 +1914,7 @@ class SmokeTests(unittest.TestCase):
             )
         finally:
             os.environ.pop("SOCIAL_PROOF_MIN", None)
+            os.environ.pop("FB_APP_ID", None)
 
 
 if __name__ == "__main__":

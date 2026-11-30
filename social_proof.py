@@ -26,7 +26,7 @@ RATE_PER_DAY = 120
 ACTIONS = {
     "save": frozenset({"save"}),
     "share": frozenset({"native", "copy"}),
-    "send": frozenset({"email", "whatsapp", "x"}),
+    "send": frozenset({"gmail", "whatsapp", "sms", "messenger", "pinterest"}),
 }
 
 _ID_RE = re.compile(r"^[A-Za-z0-9_-]{16,80}$")
