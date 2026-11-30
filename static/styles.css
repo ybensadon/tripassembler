@@ -248,3 +248,79 @@ a.btn.header-new {
   .leg-arrow { display: none; }
   .choice-row { grid-template-columns: 1fr; }
 }
+
+/* Save and Share in one row. The traveler count sits on the right of that row. */
+.trip-actions { position: relative; margin: 4px 0 18px; container-type: inline-size; }
+.trip-action-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.social-proof { margin: 0 0 0 auto; color: var(--muted); font-size: 0.95rem; text-align: right; white-space: nowrap; }
+.trip-actions .actions { margin-top: 0; }
+.actions button.is-saved { background: #eff6ff; border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.share-wrap { position: static; }
+.share-menu {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 8px);
+  left: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 2px;
+  max-width: min(92vw, 640px);
+  margin: 0;
+  padding: 12px 8px 10px;
+  overflow-x: auto;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+.share-menu[hidden] { display: none; }
+.share-menu button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 72px;
+  margin: 0;
+  padding: 2px 4px 0;
+  background: transparent;
+  border: 0;
+  border-radius: 12px;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.share-menu button[hidden] { display: none; }
+.share-glyph {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.share-glyph svg { width: 26px; height: 26px; display: block; }
+.share-name { margin-top: 6px; font-size: 0.72rem; font-weight: 700; line-height: 1.15; text-align: center; white-space: nowrap; }
+.share-glyph-gmail { background: #f1f3f4; }
+.share-glyph-whatsapp { background: #25D366; }
+.share-glyph-messenger { background: #0084FF; }
+.share-glyph-text { background: #34C759; }
+.share-glyph-pinterest { background: #E60023; }
+.share-glyph-copy { background: #e8eaed; }
+.share-glyph-native { background: #1e40af; }
+.trip-actions .actions > button:focus-visible,
+.trip-actions .share-wrap > button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.18);
+}
+.share-menu button:focus-visible { outline: none; }
+.share-menu button:focus-visible .share-glyph { box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.35); }
+@container (max-width: 430px) {
+  .social-proof { flex-basis: 100%; margin-left: 0; text-align: left; white-space: normal; }
+}
+@media (max-width: 640px) {
+  .share-glyph { width: 60px; height: 60px; }
+  .share-glyph svg { width: 32px; height: 32px; }
+  .share-menu button { min-width: 76px; }
+}

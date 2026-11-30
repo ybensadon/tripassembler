@@ -25,6 +25,7 @@ from fastapi.testclient import TestClient
 from starlette.middleware.gzip import GZipMiddleware
 
 import app
+import social_proof
 
 ASSEMBLY = {
     "title": "A long weekend in Reykjavik",
@@ -273,6 +274,11 @@ class SmokeTests(unittest.TestCase):
         app.wiki_client = fake_wiki_client
         app.FETCH_HOTEL_IMAGES = False
         os.environ.pop("GA_MEASUREMENT_ID", None)
+        os.environ.pop("SOCIAL_PROOF_MIN", None)
+        os.environ.pop("FB_APP_ID", None)
+        social_proof.RATE_PER_MINUTE = 30
+        social_proof.RATE_PER_DAY = 120
+        social_proof.reset()
 
     def test_home_guided_form(self):
         response = self.client.get("/")
@@ -310,6 +316,8 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Add a destination so we know where to plan.", text)
         self.assertIn("Assemble the perfect Trip", text)
         self.assertNotIn("perfect stay", text.lower())
+        self.assertNotIn("Most-saved trips", text)
+        self.assertNotIn("Saved or shared by", text)
         self.assertIn(f"/styles.css?v={app.STYLES_VERSION}", text)
         self.assertIn("Best Pet-Friendly Hotels in Bangkok", text)
         self.assertIn("logo-svg", text)
@@ -1224,7 +1232,10 @@ class SmokeTests(unittest.TestCase):
             follow_redirects=False,
         )
         self.assertEqual(plain.status_code, 301)
-        self.assertEqual(plain.headers["location"], "https://www.tripassembler.com/about?ok=1")
+        self.assertEqual(
+            plain.headers["location"],
+            "https://www.tripassembler.com/about?utm_source=newsletter&ref=twitter&ok=1",
+        )
         self.assertNotIn("strict-transport-security", plain.headers)
 
         apex = self.client.head("/x", headers=http_apex, follow_redirects=False)
@@ -1240,7 +1251,8 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(one_hop.status_code, 301)
         self.assertEqual(
             one_hop.headers["location"],
-            "https://www.tripassembler.com/pages/amsterdam-city-center-walkable.html",
+            "https://www.tripassembler.com/pages/amsterdam-city-center-walkable.html"
+            "?utm_medium=cpc&fbclid=abc&gclid=def",
         )
 
         onrender = self.client.get(
@@ -1261,6 +1273,17 @@ class SmokeTests(unittest.TestCase):
         self.assertIn('property="og:url" content="https://www.tripassembler.com/about"', secure.text)
         self.assertNotIn("http://www.tripassembler.com", secure.text)
         self.assertNotIn("http://tripassembler.com", secure.text)
+
+        passed = self.client.get(
+            "/about",
+            params={"utm_source": "share", "utm_medium": "whatsapp", "ref": "keep"},
+            headers=https_host,
+            follow_redirects=False,
+        )
+        self.assertEqual(passed.status_code, 200)
+        self.assertNotIn("location", {key.lower() for key in passed.headers})
+        self.assertIn('rel="canonical" href="https://www.tripassembler.com/about"', passed.text)
+        self.assertNotIn("utm_source", passed.text.split("<body>", 1)[0])
 
         local = self.client.get("/about", follow_redirects=False)
         self.assertEqual(local.status_code, 200)
@@ -1305,8 +1328,10 @@ class SmokeTests(unittest.TestCase):
             params={"where": "Lisbon", "utm_source": "google"},
             follow_redirects=False,
         )
-        self.assertEqual(kept.status_code, 301)
-        self.assertEqual(kept.headers["location"], "/?where=Lisbon")
+        self.assertEqual(kept.status_code, 200)
+        self.assertIn('value="Lisbon"', kept.text)
+        self.assertIn('rel="canonical" href="https://www.tripassembler.com/"', kept.text)
+        self.assertNotIn("utm_source", kept.text.split("<body>", 1)[0])
 
     def assert_new_trip_header(self, text):
         self.assertIn('class="btn header-new" href="/#plan"', text)
@@ -1567,6 +1592,11 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("OpenAI", privacy.text)
         self.assertIn("GA4", privacy.text)
         self.assertIn("No accounts", privacy.text)
+        self.assertIn("anonymous ID", privacy.text)
+        self.assertIn("ta_vid", privacy.text)
+        self.assertIn("do not store your IP address", privacy.text)
+        self.assertIn("400 days", privacy.text)
+        self.assertIn("save_trip", privacy.text)
         self.assert_new_trip_header(privacy.text)
         credits = self.client.get("/photo-credits.txt")
         self.assertEqual(credits.status_code, 200)
@@ -1656,6 +1686,235 @@ class SmokeTests(unittest.TestCase):
             self.assertEqual(response.status_code, 200, href)
             checked += 1
         self.assertGreater(checked, 20)
+
+    def post_action(self, slug, anon, action="save", channel="save", user_agent=None, cookie=None):
+        headers = {
+            "User-Agent": user_agent
+            or (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+            )
+        }
+        if cookie:
+            headers["Cookie"] = "ta_vid=" + cookie
+        body = {"action": action, "channel": channel}
+        if anon is not None:
+            body["id"] = anon
+        return self.client.post(f"/api/trips/{slug}/action", json=body, headers=headers)
+
+    def test_social_proof_dedupe_threshold_and_bots(self):
+        paris = "paris-city-center-walkable"
+        london = "london-budget-hotels"
+        tokyo = "tokyo-family-friendly-with-kitchen"
+        browser = (
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+        )
+
+        hidden = self.client.get(f"/pages/{paris}.html")
+        self.assertEqual(hidden.status_code, 200)
+        self.assertEqual(hidden.text.count('id="trip-actions"'), 1)
+        self.assertEqual(hidden.text.count('id="trip-actions-script"'), 1)
+        self.assertIn(">Save<", hidden.text)
+        self.assertIn('aria-haspopup="menu"', hidden.text)
+        self.assertIn('aria-expanded="false"', hidden.text)
+        self.assertIn('aria-controls="share-menu"', hidden.text)
+        self.assertIn('role="menu"', hidden.text)
+        self.assertIn('role="menuitem"', hidden.text)
+        self.assertIn('id="share-menu"', hidden.text)
+        self.assertIn("Escape", hidden.text)
+        self.assertIn("ArrowDown", hidden.text)
+        labels = re.findall(r'class="share-name">([^<]+)', hidden.text)
+        self.assertEqual(
+            labels,
+            ["This device", "WhatsApp", "Messenger", "Gmail", "Text", "Pinterest", "Copy link"],
+        )
+        self.assertNotIn('data-channel="email"', hidden.text)
+        self.assertNotIn('data-channel="x"', hidden.text)
+        self.assertIn("mail.google.com/mail/?view=cm", hidden.text)
+        self.assertIn("https://wa.me/?text=", hidden.text)
+        self.assertIn("sms:?&body=", hidden.text)
+        self.assertIn("pinterest.com/pin/create/button/", hidden.text)
+        self.assertIn("fb-messenger://share/?link=", hidden.text)
+        self.assertIn("facebook.com/dialog/send", hidden.text)
+        self.assertIn("Copied", hidden.text)
+        self.assertNotIn("alert(\"Link copied\")", hidden.text)
+        self.assertIn('data-channel="messenger" hidden', hidden.text)
+        self.assertIn('data-channel="native" hidden', hidden.text)
+        self.assertIn("isHandset", hidden.text)
+        self.assertIn('class="trip-action-row"', hidden.text)
+        self.assertNotIn('data-fb-app-id="', hidden.text)
+        self.assertIn("data-image=", hidden.text)
+        self.assertNotIn("Copy share link", hidden.text)
+        self.assertEqual(hidden.text.count('id="share-menu"'), 1)
+        self.assertIn('set("utm_source", "share")', hidden.text)
+        self.assertIn('set("utm_medium", channel)', hidden.text)
+        self.assertIn("save_trip", hidden.text)
+        self.assertIn("share_trip", hidden.text)
+        self.assertIn("send_trip", hidden.text)
+        self.assertIn('typeof gtag !== "function"', hidden.text)
+        self.assertNotIn('class="social-proof"', hidden.text)
+        self.assertNotIn("Saved or shared by", hidden.text)
+        self.assertNotIn("AggregateRating", hidden.text)
+        self.assertNotIn("ratingValue", hidden.text)
+        self.assertIn(
+            f"max-age={social_proof.SOCIAL_PROOF_CACHE_SECONDS}",
+            hidden.headers["cache-control"],
+        )
+        self.assertEqual(app.proof_text(1), "Saved or shared by 1 traveler")
+        self.assertEqual(app.proof_text(1240), "Saved or shared by 1,240 travelers")
+
+        bot = self.post_action(tokyo, "traveler-ZZ-bot-0001", user_agent="Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)")
+        self.assertEqual(bot.status_code, 200)
+        self.assertFalse(bot.json()["counted"])
+        self.assertEqual(bot.json()["reason"], "bot")
+        tiny = self.post_action(tokyo, "traveler-ZZ-bot-0002", user_agent="short")
+        self.assertFalse(tiny.json()["counted"])
+        self.assertEqual(tiny.json()["reason"], "bot")
+        preview = self.post_action(tokyo, "traveler-ZZ-bot-0003", user_agent="WhatsApp/2.23.20.72 A")
+        self.assertFalse(preview.json()["counted"])
+        self.assertEqual(preview.json()["reason"], "bot")
+        missing = self.post_action(tokyo, None, user_agent=browser)
+        self.assertEqual(missing.status_code, 200)
+        self.assertFalse(missing.json()["counted"])
+        self.assertEqual(missing.json()["reason"], "missing_id")
+        self.assertEqual(social_proof.traveler_count(tokyo), 0)
+        self.assertNotIn('class="social-proof"', self.client.get(f"/pages/{tokyo}.html").text)
+
+        first = self.post_action(london, "traveler-ZZ-london-0001", user_agent=browser)
+        self.assertEqual(first.status_code, 200)
+        self.assertTrue(first.json()["counted"])
+        self.assertEqual(first.json()["travelers"], 1)
+        again = self.post_action(london, "traveler-ZZ-london-0001", action="share", channel="native", user_agent=browser)
+        self.assertFalse(again.json()["counted"])
+        self.assertEqual(again.json()["reason"], "duplicate")
+        self.assertEqual(again.json()["travelers"], 1)
+        second = self.post_action(london, "traveler-ZZ-london-0002", action="send", channel="whatsapp", user_agent=browser)
+        self.assertTrue(second.json()["counted"])
+        self.assertEqual(second.json()["travelers"], 2)
+        cooked = self.post_action(
+            london,
+            None,
+            action="send",
+            channel="gmail",
+            user_agent=browser,
+            cookie="cookie-visitor-ZZ-0009",
+        )
+        self.assertTrue(cooked.json()["counted"])
+        self.assertEqual(cooked.json()["travelers"], 3)
+        self.assertEqual(social_proof.traveler_count(london), 3)
+        self.assertNotIn('class="social-proof"', self.client.get(f"/pages/{london}.html").text)
+
+        day_one = social_proof.record(london, "traveler-ZZ-london-0001", "save", "save", day="2026-01-01")
+        day_two = social_proof.record(london, "traveler-ZZ-london-0001", "share", "copy", day="2026-01-02")
+        self.assertTrue(day_one["counted"])
+        self.assertTrue(day_two["counted"])
+        self.assertEqual(social_proof.traveler_count(london), 3)
+
+        stored = b""
+        folder = os.path.dirname(social_proof.db_path())
+        for name in os.listdir(folder):
+            if not name.startswith("social_proof"):
+                continue
+            with open(os.path.join(folder, name), "rb") as handle:
+                stored += handle.read()
+        self.assertNotIn(b"traveler-ZZ", stored)
+        self.assertNotIn(b"cookie-visitor-ZZ", stored)
+        self.assertNotIn(b"127.0.0.1", stored)
+
+        unknown = self.post_action("not-a-real-trip-zzz", "traveler-ZZ-london-0001", user_agent=browser)
+        self.assertEqual(unknown.status_code, 404)
+        bad = self.post_action(london, "traveler-ZZ-london-0001", action="rate", channel="stars", user_agent=browser)
+        self.assertEqual(bad.status_code, 400)
+
+        social_proof.RATE_PER_MINUTE = 2
+        try:
+            limited_slug = "lisbon-budget-under-200night"
+            self.assertTrue(self.post_action(limited_slug, "traveler-ZZ-rate-0001", user_agent=browser).json()["counted"])
+            self.assertFalse(self.post_action(limited_slug, "traveler-ZZ-rate-0001", action="share", channel="copy", user_agent=browser).json()["counted"])
+            blocked = self.post_action(limited_slug, "traveler-ZZ-rate-0001", action="send", channel="pinterest", user_agent=browser)
+            self.assertEqual(blocked.status_code, 429)
+            self.assertFalse(blocked.json()["counted"])
+            self.assertEqual(blocked.json()["reason"], "rate_limited")
+        finally:
+            social_proof.RATE_PER_MINUTE = 30
+
+        for index in range(49):
+            social_proof.record(paris, f"traveler-ZZ-paris-{index:04d}", "save", "save")
+        self.assertEqual(social_proof.traveler_count(paris), 49)
+        below = self.client.get(f"/pages/{paris}.html")
+        self.assertNotIn('class="social-proof"', below.text)
+        self.assertNotIn("Most-saved trips", self.client.get("/").text)
+        self.assertNotIn('id="most-saved"', self.client.get("/destinations/paris").text)
+
+        social_proof.record(paris, "traveler-ZZ-paris-0049", "share", "native")
+        self.assertEqual(social_proof.traveler_count(paris), 50)
+        shown = self.client.get(f"/pages/{paris}.html")
+        self.assertIn('class="social-proof"', shown.text)
+        self.assertIn("Saved or shared by 50 travelers", shown.text)
+        row = shown.text.split('class="trip-action-row"', 1)[1]
+        self.assertLess(row.find(">Share<"), row.find('class="social-proof"'))
+        self.assertEqual(shown.text.count("Saved or shared by 50 travelers"), 1)
+        home = self.client.get("/")
+        self.assertIn('id="most-saved"', home.text)
+        self.assertNotIn('id="share-menu"', home.text)
+        self.assertIn("Most-saved trips", home.text)
+        self.assertIn(f"/pages/{paris}.html", home.text.split('id="most-saved"', 1)[1])
+        hub = self.client.get("/destinations/paris")
+        self.assertIn('id="most-saved"', hub.text)
+        self.assertNotIn('id="share-menu"', hub.text)
+        self.assertIn("Best Walkable Hotels in Central Paris", hub.text.split('id="most-saved"', 1)[1].split("</section>", 1)[0])
+        other = self.client.get("/destinations/london")
+        self.assertNotIn('id="most-saved"', other.text)
+
+        os.environ["SOCIAL_PROOF_MIN"] = "51"
+        try:
+            raised = self.client.get(f"/pages/{paris}.html")
+            self.assertNotIn('class="social-proof"', raised.text)
+            self.assertNotIn("Most-saved trips", self.client.get("/").text)
+            self.assertNotIn('id="most-saved"', self.client.get("/destinations/paris").text)
+        finally:
+            os.environ.pop("SOCIAL_PROOF_MIN", None)
+
+        disk_slug = "zz-social-proof"
+        disk = os.path.join(os.environ["PAGES_DIR"], disk_slug + ".html")
+        with open(disk, "w", encoding="utf-8") as handle:
+            handle.write(
+                "<!DOCTYPE html><html lang=\"en\"><head><title>Disk trip | TripAssembler</title></head>"
+                "<body><header><h1>TripAssembler</h1></header>"
+                "<div class=\"container\"><h1 class=\"trip-title\">Disk trip</h1>"
+                "<p><strong>Location:</strong> Lisbon</p><p>Body copy stays.</p></div>"
+                "</body></html>"
+            )
+        os.environ["SOCIAL_PROOF_MIN"] = "1"
+        try:
+            social_proof.record(disk_slug, "traveler-ZZ-disk-0001", "send", "gmail")
+            page = self.client.get(f"/pages/{disk_slug}.html")
+            self.assertEqual(page.status_code, 200)
+            self.assertIn("Body copy stays.", page.text)
+            self.assertIn("Saved or shared by 1 traveler", page.text)
+            self.assertIn('data-channel="whatsapp"', page.text)
+            self.assertIn('data-channel="pinterest"', page.text)
+            self.assertIn('aria-haspopup="menu"', page.text)
+            self.assertEqual(page.text.count(">Share<"), 1)
+            os.environ["FB_APP_ID"] = "1234567890"
+            with_app = self.client.get(f"/pages/{disk_slug}.html")
+            self.assertIn('data-fb-app-id="1234567890"', with_app.text)
+            self.assertIn("save_trip", page.text)
+            self.assertNotIn("AggregateRating", page.text)
+            local = self.client.get(
+                "/pages/amsterdam-city-center-walkable",
+                params={"utm_source": "share", "utm_medium": "copy"},
+                follow_redirects=False,
+            )
+            self.assertEqual(local.status_code, 301)
+            self.assertEqual(
+                local.headers["location"],
+                "/pages/amsterdam-city-center-walkable.html?utm_source=share&utm_medium=copy",
+            )
+        finally:
+            os.environ.pop("SOCIAL_PROOF_MIN", None)
+            os.environ.pop("FB_APP_ID", None)
 
 
 if __name__ == "__main__":
