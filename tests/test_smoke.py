@@ -373,13 +373,99 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Do not include the traveler's origin", app.PROMPT)
         self.assertNotIn("adds the traveler's origin", app.PROMPT)
         places = app.normalize_places("Hallgrímskirkja, Reykjavik, Iceland", "Reykjavik, Iceland")
-        self.assertEqual(len(places), 1)
-        self.assertIn("Hallgrímskirkja", places[0])
+        self.assertEqual(places, ["Hallgrímskirkja, Reykjavik, Iceland"])
         records = app._clean_records(
             [{"name": "Hallgrímskirkja", "city": "Reykjavik", "country": "Iceland", "wiki_title": "Hallgrímskirkja"}],
             "Reykjavik, Iceland",
         )
         self.assertEqual(records[0]["wiki_title"], "Hallgrímskirkja")
+        self.assertEqual(records[0]["label"], "Hallgrímskirkja, Reykjavik, Iceland")
+        bare = app.normalize_places("Hallgrímskirkja", "Reykjavik, Iceland")
+        self.assertEqual(bare, ["Hallgrímskirkja, Reykjavik, Iceland"])
+
+    def test_stop_rows_align_and_labels_dedupe(self):
+        supetar = app._clean_records(
+            [{"name": "Supetar", "city": "Supetar", "country": "Croatia", "wiki_title": ""}],
+            "Split, Croatia",
+        )
+        self.assertEqual(supetar[0]["label"], "Supetar, Croatia")
+        named = app._clean_records(
+            [{"name": "Marjan, Split", "city": "Split", "country": "Croatia"}],
+            "Split, Croatia",
+        )
+        self.assertEqual(named[0]["label"], "Marjan, Split, Croatia")
+        palace = app._clean_records(
+            [{"name": "Diocletian's Palace", "city": "Split", "country": "Croatia"}],
+            "Split, Croatia",
+        )
+        self.assertEqual(palace[0]["label"], "Diocletian's Palace, Split, Croatia")
+        station = app._clean_records(
+            [{"name": "Amsterdam Centraal station", "city": "Amsterdam", "country": "Netherlands"}],
+            "Amsterdam, Netherlands",
+        )
+        self.assertEqual(station[0]["label"], "Amsterdam Centraal station, Amsterdam, Netherlands")
+        walls = app._clean_records(
+            [{"name": "Dubrovnik City Walls", "city": "Dubrovnik", "country": "Croatia"}],
+            "Dubrovnik, Croatia",
+        )
+        self.assertEqual(walls[0]["label"], "Dubrovnik City Walls, Dubrovnik, Croatia")
+
+        for slug in app.curated_slugs():
+            trip = app.load_curated(slug)
+            for record in app._clean_records(trip.get("map_places"), trip.get("location") or ""):
+                parts = [part.strip().casefold() for part in record["label"].split(",")]
+                self.assertEqual(len(parts), len(dict.fromkeys(parts)), f"{slug}: {record['label']}")
+
+        image = {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/palace.jpg",
+            "width": 640,
+            "height": 480,
+            "page": "https://en.wikipedia.org/wiki/Diocletian%27s_Palace",
+            "title": "Diocletian's Palace",
+        }
+        with_thumb = app.stop_li_html("Diocletian's Palace, Split, Croatia", image)
+        plain = app.stop_li_html("Split Airport (SPU)")
+        self.assertLess(with_thumb.find('class="stop-body"'), with_thumb.find('class="stop-thumb"'))
+        self.assertLess(with_thumb.find("wiki-attr-line"), with_thumb.find("</div>"))
+        self.assertLess(with_thumb.find("</div>"), with_thumb.find('class="stop-thumb"'))
+        self.assertIn("query=Diocletian%27s+Palace,Split,Croatia", with_thumb)
+        self.assertNotIn("stop-thumb", plain)
+        self.assertIn('class="stop-body"', plain)
+        self.assertIn("query=Split+Airport+%28SPU%29", plain)
+
+        trip = app.load_curated("split-family-friendly-with-kitchen")
+        cleaned = app._clean_records(trip["map_places"], trip["location"])
+        self.assertEqual(cleaned[-1]["label"], "Supetar, Croatia")
+        for record in cleaned:
+            if record["label"].startswith("Diocletian") or record["label"].startswith("Marjan"):
+                record["image"] = dict(image)
+        page = app.build_trip_html(trip, cleaned, "split-family-friendly-with-kitchen")
+        self.assertIn(">Supetar, Croatia<", page)
+        self.assertNotIn("Supetar, Supetar", page)
+        self.assertIn("destination=Supetar,Croatia", page)
+        self.assertNotIn("Supetar,Supetar", page)
+        self.assertIn("query=Supetar,Croatia", page)
+        stops = re.search(r'<ol class="stops">(.*?)</ol>', page, re.S).group(1)
+        items = re.findall(r'<li class="stop">(.*?)</li>', stops, re.S)
+        self.assertGreaterEqual(len(items), 4)
+        self.assertIn("Split Airport (SPU)", items[0])
+        self.assertNotIn("stop-thumb", items[0])
+        self.assertTrue(any("stop-thumb" in item for item in items))
+        self.assertTrue(any("stop-thumb" not in item for item in items[1:]))
+        for item in items:
+            self.assertIn('class="stop-body"', item)
+            if "stop-thumb" in item:
+                self.assertLess(item.find('class="stop-body"'), item.find('class="stop-thumb"'))
+                self.assertLess(item.find("wiki-attr-line"), item.find('class="stop-thumb"'))
+
+        css = self.client.get("/styles.css").text
+        self.assertIn("grid-template-columns: minmax(0, 1fr) 84px", css)
+        self.assertIn("grid-template-columns: 2em minmax(0, 1fr)", css)
+        self.assertIn("grid-column: 2;", css)
+        self.assertIn(".stop-thumb", css)
+        self.assertIn("object-fit: cover", css)
+        self.assertNotIn(".stop { display: flex", css)
+        self.assertNotIn("display: inline-block", css.split(".stop-body::before", 1)[1][:240])
 
     def test_captcha_and_destination_keep_inputs(self):
         bad = self.client.post("/assemble", data={

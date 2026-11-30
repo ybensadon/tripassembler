@@ -44,15 +44,7 @@ footer { text-align: center; padding: 28px; color: var(--muted); font-size: 0.82
 .map-links { margin: 0.2em 0 0.4em; }
 .stops { list-style: none; margin: 0.2em 0 0; padding: 0; counter-reset: stop; }
 .stops li { margin: 0.15em 0; }
-ol.stops > li.stop { counter-increment: stop; align-items: center; }
-ol.stops > li.stop .stop-body::before {
-  content: counter(stop);
-  display: inline-block;
-  min-width: 1.4em;
-  margin-right: 4px;
-  font-weight: 700;
-  color: var(--accent);
-}
+ol.stops > li.stop { counter-increment: stop; margin: 8px 0; }
 .day + .day { border-top: 1px solid var(--border); margin-top: 16px; padding-top: 16px; }
 .day h3 { margin: 0 0 8px; font-size: 1rem; }
 .card > h2 { margin: 0 0 10px; font-size: 1.15rem; }
@@ -122,9 +114,50 @@ a.btn-ghost:hover, .btn-ghost:hover { background: #eff6ff; color: var(--accent);
 .attraction-thumb { width: 96px; height: 96px; }
 .stay-body, .attraction > div { min-width: 0; }
 .stay-link { margin-top: 6px; }
-.stop { display: flex; align-items: flex-start; gap: 12px; }
-.stop-body { flex: 1; min-width: 0; }
-.stop-thumb { width: 84px; height: 64px; object-fit: cover; border-radius: 8px; flex: none; background: var(--border); }
+/* Number | name and caption | optional thumbnail. The thumbnail column stays
+   84px even when a stop has no photo, so the number and the name line up. */
+.stop {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 84px;
+  column-gap: 12px;
+  align-items: center;
+}
+.stop-body {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 2em minmax(0, 1fr);
+  column-gap: 4px;
+  align-items: start;
+}
+ol.stops > li.stop .stop-body::before {
+  content: counter(stop);
+  grid-column: 1;
+  grid-row: 1;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: inherit;
+}
+.stop-body > a,
+.stop-body > .wiki-attr-line {
+  grid-column: 2;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.stop-body > a { grid-row: 1; }
+.stop-body > .wiki-attr-line { grid-row: 2; }
+.stop-thumb {
+  grid-column: 2;
+  grid-row: 1;
+  width: 84px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 8px;
+  justify-self: end;
+  align-self: center;
+  background: var(--border);
+}
 .route-wrap { margin: 0 0 8px; }
 .route-svg { width: 100%; height: auto; display: block; }
 .route-guide { stroke: #e2e8f0; stroke-width: 3; fill: none; stroke-linecap: round; }

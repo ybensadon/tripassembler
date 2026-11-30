@@ -732,18 +732,83 @@ def resolve_page_file(raw):
     return None
 
 
-def place_to_str(place):
-    """Coerce a map_places item (string or dict) to a single label."""
-    if isinstance(place, str):
-        return " ".join(place.split()).strip(" ,")
+def _place_text(value):
+    return " ".join(str(value or "").split()).strip(" ,")
+
+
+def _contains_part(label, part):
+    """True when part equals the label or one of its comma-separated segments.
+
+    A landmark that merely mentions the city, such as Amsterdam Centraal
+    station, still keeps Amsterdam. Only an exact repeated segment is dropped.
+    """
+    label = _place_text(label)
+    part = _place_text(part)
+    if not part or not label:
+        return False
+    key = part.casefold()
+    if key == label.casefold():
+        return True
+    return any(segment.strip().casefold() == key for segment in label.split(","))
+
+
+def _place_bits(*values):
+    """Comma-separated place parts, dropping any part already named."""
+    bits = []
+    for value in values:
+        for piece in str(value or "").split(","):
+            text = _place_text(piece)
+            if text and not _contains_part(", ".join(bits), text):
+                bits.append(text)
+    return bits
+
+
+def _with_location(label, location, place):
+    """Add the trip location only where the stop does not already name a city.
+
+    A stop whose own city is Supetar should read 'Supetar, Croatia', not
+    'Supetar, Supetar, Croatia, Split, Croatia'. A bare landmark still picks
+    up the trip city so the Maps query can find it.
+    """
+    location = _place_text(location)
+    if not location or location.casefold() in {"see request", "travel"}:
+        return label
+    if location.casefold() in label.casefold() or _contains_part(label, location):
+        return label
+    loc_bits = _place_bits(location)
+    own_city = ""
+    own_country = ""
     if isinstance(place, dict):
-        parts = [
-            place.get("name") or place.get("place") or place.get("title"),
-            place.get("city") or place.get("area") or place.get("region"),
-            place.get("country"),
-        ]
-        return ", ".join(str(p).strip() for p in parts if p and str(p).strip())
-    return str(place or "").strip()
+        own_city = _place_text(place.get("city") or place.get("area") or place.get("region"))
+        own_country = _place_text(place.get("country"))
+    if own_city and _contains_part(label, own_city):
+        country = own_country or (loc_bits[-1] if len(loc_bits) > 1 else "")
+        if country and not _contains_part(label, country):
+            return ", ".join(_place_bits(label, country))
+        return label
+    missing = [bit for bit in loc_bits if not _contains_part(label, bit)]
+    if not missing:
+        return label
+    label_bits = _place_bits(label)
+    if label_bits and loc_bits and label_bits[-1].casefold() == loc_bits[-1].casefold():
+        return ", ".join(_place_bits(*(label_bits[:-1] + missing + [label_bits[-1]])))
+    return ", ".join(_place_bits(label, *missing))
+
+
+def place_to_str(place):
+    """Coerce a map_places item (string or dict) to a single label.
+
+    City and country are omitted when the place name already contains them,
+    so 'Supetar' in Supetar, Croatia does not become 'Supetar, Supetar, Croatia'.
+    """
+    if isinstance(place, str):
+        return ", ".join(_place_bits(place))
+    if isinstance(place, dict):
+        name = place.get("name") or place.get("place") or place.get("title")
+        city = place.get("city") or place.get("area") or place.get("region")
+        country = place.get("country")
+        return ", ".join(_place_bits(name, city, country))
+    return ", ".join(_place_bits(place))
 
 
 def _raw_items(raw_places):
@@ -782,7 +847,11 @@ def _limit_records(records, max_points):
 
 
 def _clean_records(raw_places, location=""):
-    """Stops as labels plus an optional Wikipedia title. Same de-dupe rules as before."""
+    """Stops as labels plus an optional Wikipedia title.
+
+    Repeated place parts are dropped, and the trip location is appended only
+    when the stop does not already name its own city.
+    """
     location = " ".join(str(location or "").split()).strip()
     if location.lower() in {"see request", "travel"}:
         location = ""
@@ -796,7 +865,7 @@ def _clean_records(raw_places, location=""):
         if not label:
             continue
         if location and location.lower() not in label.lower():
-            label = f"{label}, {location}"
+            label = _with_location(label, location, item)
         key = re.sub(r"\s+", " ", label).casefold()
         if key in seen:
             continue
@@ -2376,10 +2445,12 @@ def stop_li_html(label, image=None):
                     f'rel="noopener noreferrer">{esc(image.get("title") or label)}</a>'
                     f" · Wikipedia</div>"
                 )
+    # Text first, thumbnail last. CSS places the image in the right-hand column
+    # so the number and the name stay aligned when a stop has no photo.
     return (
-        f'<li class="stop">{thumb}<div class="stop-body">'
+        f'<li class="stop"><div class="stop-body">'
         f'<a href="{html.escape(maps, quote=True)}" target="_blank" rel="noopener noreferrer">{esc(label)}</a>'
-        f"{attr}</div></li>"
+        f"{attr}</div>{thumb}</li>"
     )
 
 
