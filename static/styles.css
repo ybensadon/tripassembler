@@ -248,3 +248,9 @@ a.btn.header-new {
   .leg-arrow { display: none; }
   .choice-row { grid-template-columns: 1fr; }
 }
+
+/* Save, share, and send on a trip page. Same buttons as the print and copy row. */
+.trip-actions { margin: 4px 0 18px; }
+.social-proof { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.trip-actions .actions { margin-top: 10px; }
+.actions button.is-saved { background: #eff6ff; border-color: var(--accent); color: var(--accent); font-weight: 600; }

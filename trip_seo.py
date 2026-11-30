@@ -669,7 +669,8 @@ def about_meta():
 def privacy_meta():
     return (
         "TripAssembler uses no accounts. The trip form is sent to OpenAI to build your plan. "
-        "GA4 may record page views and two events. We do not sell data."
+        "Saved and shared trips are counted with a salted hash of an anonymous ID, never a raw IP. "
+        "GA4 may record page views and trip events. We do not sell data."
     )
 
 

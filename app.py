@@ -2,7 +2,7 @@ from fastapi import FastAPI, Form, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response
 from starlette.middleware.gzip import GZipMiddleware
 from openai import AsyncOpenAI
-from urllib.parse import parse_qsl, quote, unquote, urlencode, urlparse
+from urllib.parse import quote, unquote, urlencode, urlparse
 import asyncio
 import hashlib
 import html
@@ -16,6 +16,7 @@ import tempfile
 import time
 from datetime import datetime, timezone
 
+import social_proof
 import trip_seo
 
 app = FastAPI()
@@ -172,7 +173,6 @@ _PRODUCTION_HOSTS = frozenset({
 })
 _CANONICAL_ORIGIN = "https://www.tripassembler.com"
 _HSTS_VALUE = "max-age=31536000; includeSubDomains"
-_TRACKING_PARAMS = frozenset({"ref", "fbclid", "gclid"})
 
 
 def _public_base():
@@ -2873,6 +2873,7 @@ def render_home(error="", values=None):
         "%%STRENGTH_LABEL%%": esc(label),
         "%%STRENGTH_TIP%%": esc(strength["tip"]),
         "%%JSON_LD%%": home_json_ld(),
+        "%%MOST_SAVED%%": most_saved_html(),
     })
 
 
@@ -3221,6 +3222,7 @@ PAGE_TEMPLATE = """
   {icon_html}
   <h1 class="trip-title">{title}</h1>
   <p style="color:var(--muted); margin-top:0;"><strong>Location:</strong> {location}</p>
+  {trip_actions_html}
   <div class="card">
     <h2 style="margin-top:0;">Key constraints</h2>
     <p>{constraints}</p>
@@ -3256,8 +3258,8 @@ PAGE_TEMPLATE = """
   {more_city_html}
   {related_html}
   <div class="actions">
-    <button type="button" onclick="window.print()">Print / Save PDF</button>
-    <button type="button" onclick="navigator.clipboard.writeText(location.href);alert('Link copied')">Copy share link</button>
+    <button type="button" data-action="print">Print / Save PDF</button>
+    <button type="button" data-action="share" data-channel="copy">Copy share link</button>
   </div>
   <div class="cta">
     <a class='btn' href='/' style='width:auto;'>Assemble another trip</a>
@@ -3441,6 +3443,404 @@ def more_city_html(slug, location):
     )
 
 
+def proof_text(count):
+    noun = "traveler" if int(count) == 1 else "travelers"
+    return f"Saved or shared by {int(count):,} {noun}"
+
+
+def proof_paragraph(slug):
+    count = social_proof.traveler_count(slug)
+    if not social_proof.label_visible(count):
+        return ""
+    return f'<p class="social-proof">{esc(proof_text(count))}</p>'
+
+
+def trip_actions_block(slug):
+    safe = html.escape(slug, quote=True)
+    return (
+        f'<div class="trip-actions" id="trip-actions" data-slug="{safe}">\n'
+        "<!--ta-proof-->\n"
+        '<div class="actions" aria-label="Save or share this trip">'
+        '<button type="button" data-action="save" data-channel="save">Save trip</button>'
+        '<button type="button" data-action="share" data-channel="native">Share</button>'
+        '<button type="button" data-action="send" data-channel="email">Email</button>'
+        '<button type="button" data-action="send" data-channel="whatsapp">WhatsApp</button>'
+        '<button type="button" data-action="send" data-channel="x">X</button>'
+        "</div></div>"
+    )
+
+
+_PROOF_P_RE = re.compile(r'\s*<p class="social-proof"[^>]*>.*?</p>', re.S | re.I)
+_LEGACY_FAKE_SAVE_RE = re.compile(
+    r'''\s*<button[^>]*onclick="alert\('Saved'\)"[^>]*>.*?</button>''',
+    re.I | re.S,
+)
+_LEGACY_FAKE_SHARE_RE = re.compile(
+    r'''\s*<button[^>]*onclick="navigator\.share\s*\?[^"]*"[^>]*>.*?</button>''',
+    re.I | re.S,
+)
+_OLD_COPY_RE = re.compile(
+    r'''<button[^>]*onclick="navigator\.clipboard\.writeText\(location\.href\);alert\('Link copied'\)"[^>]*>.*?</button>''',
+    re.I | re.S,
+)
+
+TRIP_ACTIONS_SCRIPT = """<script id="trip-actions-script">
+(function () {
+  var root = document.getElementById("trip-actions");
+  if (!root) return;
+  var slug = root.getAttribute("data-slug") || "";
+  if (!slug) return;
+  var KEY = "ta_vid";
+  var SAVED = "ta_saved";
+
+  function randomId() {
+    var bytes = new Uint8Array(16);
+    if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(bytes);
+    else for (var i = 0; i < bytes.length; i++) bytes[i] = Math.floor(Math.random() * 256);
+    var hex = "";
+    for (var j = 0; j < bytes.length; j++) {
+      var h = bytes[j].toString(16);
+      hex += h.length === 1 ? "0" + h : h;
+    }
+    return hex;
+  }
+
+  function readCookie() {
+    var parts = document.cookie ? document.cookie.split("; ") : [];
+    for (var i = 0; i < parts.length; i++) {
+      if (parts[i].indexOf("ta_vid=") === 0) return decodeURIComponent(parts[i].slice(7));
+    }
+    return "";
+  }
+
+  function valid(id) {
+    return /^[A-Za-z0-9_-]{16,80}$/.test(id || "");
+  }
+
+  function visitorId() {
+    var id = "";
+    try { id = localStorage.getItem(KEY) || ""; } catch (e) {}
+    if (!valid(id)) id = readCookie();
+    if (!valid(id)) id = randomId();
+    try { localStorage.setItem(KEY, id); } catch (e) {}
+    document.cookie = "ta_vid=" + encodeURIComponent(id) + "; Path=/; Max-Age=34560000; SameSite=Lax";
+    return id;
+  }
+
+  function readSaved() {
+    try {
+      var parsed = JSON.parse(localStorage.getItem(SAVED) || "[]");
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function writeSaved(list) {
+    try { localStorage.setItem(SAVED, JSON.stringify(list)); } catch (e) {}
+  }
+
+  function paintSaved() {
+    var list = readSaved();
+    var on = list.indexOf(slug) !== -1;
+    var buttons = document.querySelectorAll('[data-action="save"]');
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].textContent = on ? "Saved" : "Save trip";
+      buttons[i].setAttribute("aria-pressed", on ? "true" : "false");
+      if (buttons[i].classList) buttons[i].classList.toggle("is-saved", on);
+    }
+  }
+
+  function track(action, channel) {
+    var body = JSON.stringify({action: action, channel: channel, id: visitorId()});
+    var url = "/api/trips/" + encodeURIComponent(slug) + "/action";
+    try {
+      if (navigator.sendBeacon) {
+        var blob = new Blob([body], {type: "application/json"});
+        if (navigator.sendBeacon(url, blob)) return;
+      }
+    } catch (e) {}
+    try {
+      fetch(url, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: body,
+        keepalive: true,
+        credentials: "same-origin"
+      }).catch(function () {});
+    } catch (e2) {}
+  }
+
+  function ga(name, channel) {
+    if (typeof gtag !== "function") return;
+    gtag("event", name, {channel: channel, trip_slug: slug});
+  }
+
+  function shareUrl(channel) {
+    var url;
+    try { url = new URL(location.href); }
+    catch (e) { return location.href; }
+    ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "ref", "fbclid", "gclid"].forEach(function (key) {
+      url.searchParams.delete(key);
+    });
+    url.searchParams.set("utm_source", "share");
+    url.searchParams.set("utm_medium", channel);
+    return url.toString();
+  }
+
+  function fallbackCopy(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.left = "-9999px";
+    document.body.appendChild(area);
+    area.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(area);
+  }
+
+  function copyLink(channel) {
+    var url = shareUrl(channel);
+    var finish = function () {
+      track("share", channel);
+      ga("share_trip", channel);
+      alert("Link copied");
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(finish).catch(function () {
+        fallbackCopy(url);
+        finish();
+      });
+      return;
+    }
+    fallbackCopy(url);
+    finish();
+  }
+
+  function nativeShare() {
+    var url = shareUrl("native");
+    if (navigator.share) {
+      navigator.share({title: document.title, url: url}).then(function () {
+        track("share", "native");
+        ga("share_trip", "native");
+      }).catch(function () {});
+      return;
+    }
+    copyLink("copy");
+  }
+
+  function send(channel) {
+    var url = shareUrl(channel);
+    var title = document.title || "A trip";
+    var href = "";
+    if (channel === "email") {
+      href = "mailto:?subject=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(url);
+    } else if (channel === "whatsapp") {
+      href = "https://wa.me/?text=" + encodeURIComponent(title + " " + url);
+    } else if (channel === "x") {
+      href = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(title) + "&url=" + encodeURIComponent(url);
+    }
+    if (!href) return;
+    var opened = window.open(href, "_blank", "noopener,noreferrer");
+    if (!opened && channel === "email") window.location.href = href;
+    track("send", channel);
+    ga("send_trip", channel);
+  }
+
+  function onSave() {
+    var list = readSaved();
+    var index = list.indexOf(slug);
+    if (index === -1) {
+      list.push(slug);
+      writeSaved(list);
+      paintSaved();
+      track("save", "save");
+      ga("save_trip", "save");
+      return;
+    }
+    list.splice(index, 1);
+    writeSaved(list);
+    paintSaved();
+  }
+
+  function actionButton(node) {
+    while (node && node !== document) {
+      if (node.getAttribute && node.getAttribute("data-action")) return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+
+  document.addEventListener("click", function (event) {
+    var button = actionButton(event.target);
+    if (!button) return;
+    var action = button.getAttribute("data-action");
+    var channel = button.getAttribute("data-channel") || "";
+    if (action === "print") {
+      window.print();
+      return;
+    }
+    if (action === "save") {
+      event.preventDefault();
+      onSave();
+      return;
+    }
+    if (action === "share") {
+      event.preventDefault();
+      if (channel === "copy") copyLink("copy");
+      else nativeShare();
+      return;
+    }
+    if (action === "send") {
+      event.preventDefault();
+      send(channel);
+    }
+  });
+
+  paintSaved();
+})();
+</script>
+"""
+
+
+def _insert_trip_actions(document, block):
+    for pattern in (
+        r"(<p\b[^>]*>\s*<strong>\s*Location:\s*</strong>.*?</p>)",
+        r'(<h1\b[^>]*class="[^"]*trip-title[^"]*"[^>]*>.*?</h1>)',
+        r'(<div class="container">)',
+    ):
+        match = re.search(pattern, document, re.S | re.I)
+        if match:
+            return document[:match.end()] + "\n" + block + document[match.end():]
+    if "</header>" in document.lower():
+        match = re.search(r"</header>", document, re.I)
+        if match:
+            return document[:match.end()] + "\n" + block + document[match.end():]
+    return block + document
+
+
+def present_trip_page(document, slug):
+    """Add save, share, and send controls, and the cached traveler count."""
+    if not document or not _SLUG_RE.fullmatch(slug or ""):
+        return document
+    document = _LEGACY_FAKE_SAVE_RE.sub("", document, count=1)
+    document = _LEGACY_FAKE_SHARE_RE.sub("", document, count=1)
+    document = _OLD_COPY_RE.sub(
+        '<button type="button" data-action="share" data-channel="copy">Copy share link</button>',
+        document,
+        count=1,
+    )
+    if 'id="trip-actions"' not in document:
+        document = _insert_trip_actions(document, trip_actions_block(slug))
+    if 'id="trip-actions-script"' not in document:
+        if "</body>" in document:
+            document = document.replace("</body>", TRIP_ACTIONS_SCRIPT + "\n</body>", 1)
+        else:
+            document += "\n" + TRIP_ACTIONS_SCRIPT
+    document = _PROOF_P_RE.sub("", document, count=1)
+    label = proof_paragraph(slug)
+    if "<!--ta-proof-->" in document:
+        document = document.replace("<!--ta-proof-->", label, 1)
+    elif label:
+        document = re.sub(
+            r'(<div class="trip-actions" id="trip-actions"[^>]*>)',
+            lambda match: match.group(1) + "\n" + label,
+            document,
+            count=1,
+        )
+    return document
+
+
+def trip_page_response(document, slug):
+    return HTMLResponse(
+        present_trip_page(document, slug),
+        headers={"Cache-Control": f"public, max-age={social_proof.SOCIAL_PROOF_CACHE_SECONDS}"},
+    )
+
+
+def _catalog_by_slug():
+    found = {}
+    for bucket in destination_groups().values():
+        token = bucket.get("token") or ""
+        for trip in bucket.get("trips") or []:
+            slug = trip.get("slug") or ""
+            if not slug:
+                continue
+            found[slug] = {
+                "title": trip.get("title") or slug.replace("-", " "),
+                "token": token or trip_seo.destination_token(slug, trip.get("location") or ""),
+            }
+    return found
+
+
+def _index_by_slug():
+    found = {}
+    try:
+        items = load_index()
+    except (OSError, ValueError):
+        return found
+    if not isinstance(items, list):
+        return found
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        slug = str(item.get("slug") or "")
+        if not slug:
+            continue
+        location = str(item.get("location") or "")
+        found[slug] = {
+            "title": str(item.get("title") or slug.replace("-", " ")),
+            "token": trip_seo.destination_token(slug, location),
+        }
+    return found
+
+
+def most_saved_entries(city_token=None, limit=6):
+    counts = social_proof.all_counts()
+    catalog = _catalog_by_slug()
+    index_titles = None
+    rows = []
+    for slug, count in counts.items():
+        if not social_proof.label_visible(count):
+            continue
+        if not _SLUG_RE.fullmatch(slug) or not live_page(slug):
+            continue
+        meta = catalog.get(slug)
+        if meta is None:
+            if index_titles is None:
+                index_titles = _index_by_slug()
+            meta = index_titles.get(slug)
+        if meta is None:
+            meta = {
+                "title": slug.replace("-", " "),
+                "token": trip_seo.destination_token(slug, ""),
+            }
+        if city_token and meta.get("token") != city_token:
+            continue
+        rows.append((count, str(meta.get("title") or slug), slug))
+    rows.sort(key=lambda item: (-item[0], item[1].casefold()))
+    return rows[:limit]
+
+
+def most_saved_html(city_token=None, limit=6):
+    rows = most_saved_entries(city_token=city_token, limit=limit)
+    if not rows:
+        return ""
+    cards = []
+    for count, title, slug in rows:
+        cards.append(
+            f'<a class="example" href="/pages/{esc(slug)}.html">'
+            f"<strong>{esc(title)}</strong><small>{esc(proof_text(count))}</small></a>"
+        )
+    return (
+        '<section class="related-trips" id="most-saved">'
+        "<h2>Most-saved trips</h2>"
+        f'<div class="examples">{"".join(cards)}</div>'
+        "</section>"
+    )
+
+
 def build_trip_html(assembly, records, slug):
     """The shared trip page. Generated trips and curated legacy trips both use it."""
     title = str(assembly.get("title") or "").strip() or "Your trip assembly"
@@ -3515,6 +3915,7 @@ def build_trip_html(assembly, records, slug):
         crumbs_html=crumbs_html,
         header=site_header_html(),
         footer=site_footer_html(),
+        trip_actions_html=trip_actions_block(slug),
     )
 
 
@@ -3776,8 +4177,7 @@ async def cache_headers(request, call_next):
         return response
     path = request.url.path
     if path == "/styles.css" or (path.startswith("/pages/") and path not in {"/pages", "/pages/"}):
-        # Slugs include a timestamp, so generated pages are effectively immutable.
-        # Legacy pages and the stylesheet are static assets served the same way.
+        # Trip HTML sets a short max-age itself because the saved/shared count is live.
         # A versioned stylesheet sets a longer Cache-Control itself.
         response.headers.setdefault("Cache-Control", "public, max-age=86400")
     elif path in {"/sitemap.xml", "/robots.txt"}:
@@ -3804,24 +4204,6 @@ def _is_https_request(request):
     return (request.url.scheme or "").lower() == "https"
 
 
-def _is_tracking_param(name):
-    key = (name or "").lower()
-    return key.startswith("utm_") or key in _TRACKING_PARAMS
-
-
-def _query_without_tracking(query):
-    """Return (query including '?', changed). Untouched queries stay byte-for-byte."""
-    if not query:
-        return "", False
-    pairs = parse_qsl(query, keep_blank_values=True)
-    kept = [(key, value) for key, value in pairs if not _is_tracking_param(key)]
-    if len(kept) == len(pairs):
-        return "?" + query, False
-    if not kept:
-        return "", True
-    return "?" + urlencode(kept, doseq=True), True
-
-
 def _has_page_param(request):
     return any((key or "").lower() == "page" for key in request.query_params.keys())
 
@@ -3829,9 +4211,11 @@ def _has_page_param(request):
 def _canonical_redirect(request):
     """Location for a 301, or None when this request should be served.
 
-    http://tripassembler.com/x becomes https://www.tripassembler.com/x in one hop.
-    /healthz is never redirected. A missing X-Forwarded-Proto stays put, except
-    on a production host, which still has to publish as https://www.
+    http://tripassembler.com/x becomes https://www.tripassembler.com/x in one hop,
+    and the query string comes along. The canonical https://www host keeps
+    utm_*, ref, fbclid, and gclid so analytics can read them. rel=canonical
+    is the clean URL. /healthz is never redirected. A missing X-Forwarded-Proto
+    stays put, except on a production host, which still publishes as https://www.
     """
     if request.method not in {"GET", "HEAD"}:
         return None
@@ -3843,12 +4227,13 @@ def _canonical_redirect(request):
     insecure = proto == "http" or (not proto and host in _PRODUCTION_HOSTS)
     off_host = host in _PRODUCTION_HOSTS and host != "www.tripassembler.com"
     target = desired_path(path) or path
-    query, query_changed = _query_without_tracking(request.url.query)
-    if not (insecure or off_host or target != path or query_changed):
+    query = request.url.query
+    suffix = ("?" + query) if query else ""
+    if not (insecure or off_host or target != path):
         return None
     if insecure or host in _PRODUCTION_HOSTS:
-        return f"{_CANONICAL_ORIGIN}{target}{query}"
-    return f"{target}{query}"
+        return f"{_CANONICAL_ORIGIN}{target}{suffix}"
+    return f"{target}{suffix}"
 
 
 def _transport_headers(request, response):
@@ -3865,7 +4250,10 @@ def _transport_headers(request, response):
 
 @app.middleware("http")
 async def canonical_requests(request, call_next):
-    """301 apex to www, plain http to https, and old or messy trip URLs to one path."""
+    """301 apex and plain http to https://www, and old trip URLs to one path.
+
+    Query strings, including utm_*, stay on the URL. The canonical link is clean.
+    """
     location = _canonical_redirect(request)
     if location:
         return _transport_headers(request, RedirectResponse(location, status_code=301))
@@ -3993,6 +4381,53 @@ async def job_status(job_id: str):
             "error": job.get("error") or "",
         },
         headers={"Cache-Control": "no-store"},
+    )
+
+
+def _action_json(body, status_code=200):
+    return JSONResponse(body, status_code=status_code, headers={"Cache-Control": "no-store"})
+
+
+@app.post("/api/trips/{slug}/action")
+async def trip_action(slug: str, request: Request):
+    """Count one real save, share, or send. Bots and repeat visits today are ignored."""
+    name = slug[:-5] if slug.lower().endswith(".html") else slug
+    name = name.lower()
+    if not _SLUG_RE.fullmatch(name) or not live_page(name):
+        return _action_json({"ok": False, "counted": False, "reason": "not_found"}, 404)
+    raw = await request.body()
+    if len(raw) > 2048:
+        return _action_json({"ok": False, "counted": False, "reason": "bad_request"}, 400)
+    try:
+        payload = json.loads(raw.decode("utf-8") or "{}")
+    except (UnicodeDecodeError, ValueError):
+        return _action_json({"ok": False, "counted": False, "reason": "bad_request"}, 400)
+    if not isinstance(payload, dict):
+        return _action_json({"ok": False, "counted": False, "reason": "bad_request"}, 400)
+    action = str(payload.get("action") or "").strip().lower()
+    channel = str(payload.get("channel") or "").strip().lower()
+    anon = str(payload.get("id") or request.cookies.get("ta_vid") or "").strip()
+    user_agent = request.headers.get("user-agent") or ""
+    if social_proof.is_bot(user_agent):
+        return _action_json({"ok": True, "counted": False, "reason": "bot"})
+    if not social_proof.valid_id(anon):
+        return _action_json({"ok": True, "counted": False, "reason": "missing_id"})
+    if action not in social_proof.ACTIONS or channel not in social_proof.ACTIONS[action]:
+        return _action_json({"ok": False, "counted": False, "reason": "bad_request"}, 400)
+    try:
+        result = await asyncio.to_thread(social_proof.record, name, anon, action, channel)
+    except Exception:
+        log.exception("social proof write failed")
+        return _action_json({"ok": False, "counted": False, "reason": "error"}, 500)
+    status = 429 if result.get("reason") == "rate_limited" else 200
+    return _action_json(
+        {
+            "ok": status == 200,
+            "counted": bool(result.get("counted")),
+            "reason": result.get("reason") or "",
+            "travelers": int(result.get("travelers") or 0),
+        },
+        status,
     )
 
 
@@ -4172,6 +4607,7 @@ def render_destination_hub(token):
         + f'<h1 class="trip-title">{esc(heading)}</h1>'
         + '<div class="card prose">' + _paragraphs(intro) + "</div>"
         + _city_access_html(token, display, country)
+        + most_saved_html(city_token=token)
         + "<h2>Itineraries</h2>"
         + _trip_cards(trips)
         + nearby_html
@@ -4224,7 +4660,20 @@ def render_privacy():
         '<div class="card prose">'
         "<h2>No accounts</h2>"
         "<p>TripAssembler does not have accounts and does not ask you to sign in. "
-        "There is no profile, no saved traveler, and no password.</p>"
+        "There is no profile and no password. A trip you save is kept in this browser only.</p>"
+        "<h2>Saved and shared trips</h2>"
+        "<p>On a trip page you can save the trip, share it (the share sheet on your device, or a copied link), "
+        "or send it by email, WhatsApp, or X. The saved list stays in local storage on your device. "
+        "Saving, sharing, or sending also tells our server that the action happened.</p>"
+        "<p>That message includes the trip, the kind of action, and a random anonymous ID. "
+        "Your browser creates the ID and keeps it in local storage and a first-party cookie named ta_vid. "
+        "We salt the ID and store only the hash. We do not store the raw ID, and we do not store your IP address. "
+        "Requests that look like bots, that have no user agent, or that do not include the ID set by the page are not counted.</p>"
+        f"<p>The same anonymous ID is counted at most once for a trip on a given day. "
+        f"The label on a trip page is how many distinct IDs have saved or shared that trip. "
+        f"We show it only after {social_proof.minimum()} travelers, and we do not add to the number ourselves. "
+        f"We keep each action record for {social_proof.SOCIAL_PROOF_RETENTION_DAYS} days and then delete it. "
+        f"When the last record for an ID expires, that traveler drops out of the count.</p>"
         "<h2>What the form is used for</h2>"
         "<p>The home form collects where you are flying or driving from, the destination, "
         "whether you want to fly, drive, or either, a flight priority, the budget, who is traveling, "
@@ -4235,9 +4684,11 @@ def render_privacy():
         "<p>A finished trip page is stored so the link keeps working. We do not sell the form text.</p>"
         "<h2>Analytics</h2>"
         "<p>If the site is configured with a GA4 measurement ID, pages load Google's gtag.js and send page views. "
-        "Two events are recorded when that tag is present: generate_trip when the form is submitted "
+        "Events recorded when that tag is present: generate_trip when the form is submitted "
         "(with whether an origin was provided and the flight priority), "
-        "and trip_ready when a finished trip page loads. If the ID is not set, those scripts are not added.</p>"
+        "trip_ready when a finished trip page loads, and save_trip, share_trip, and send_trip "
+        "when you save, share, or send a trip. If the ID is not set, the Google tag is not added "
+        "and those events are not sent.</p>"
         "<h2>Links that leave this site</h2>"
         "<p>Hotel and map links go to Google Maps, a hotel's own site, or another booking page. "
         "Those sites have their own policies. Some trip photos are loaded from Wikimedia. "
@@ -5258,15 +5709,17 @@ async def not_found(request, exc):
 async def serve_page(slug: str, request: Request):
     raw_path = request.url.path or ""
     target = desired_path(raw_path)
+    query = request.url.query
+    suffix = ("?" + query) if query else ""
     if target:
-        return RedirectResponse(target, status_code=301)
+        return RedirectResponse(f"{target}{suffix}", status_code=301)
     name = slug[:-5] if slug.lower().endswith(".html") else slug
     name = name.lower()
     resolved = resolve_page_slug(name) if _SLUG_RE.fullmatch(name) else None
     if not resolved:
         return HTMLResponse(render_not_found(), status_code=404)
     if resolved != name:
-        return RedirectResponse(f"/pages/{resolved}.html", status_code=301)
+        return RedirectResponse(f"/pages/{resolved}.html{suffix}", status_code=301)
     name = resolved
     disk = os.path.join(PAGES_DIR, name + ".html")
     if disk_page(name):
@@ -5278,14 +5731,14 @@ async def serve_page(slug: str, request: Request):
                 html_out = apply_tagline(read_text(disk))
             except OSError:
                 return HTMLResponse(render_not_found(), status_code=404)
-        return HTMLResponse(html_out, media_type="text/html")
+        return trip_page_response(html_out, name)
     curated = load_curated(name)
     if curated:
         try:
             location = str(curated.get("location") or "")
             records = _clean_records(curated.get("map_places"), location)
             await attach_images(curated, records, slug=name)
-            return HTMLResponse(build_trip_html(curated, records, name), media_type="text/html")
+            return trip_page_response(build_trip_html(curated, records, name), name)
         except Exception:
             log.exception("curated render failed for %s", name)
     path = resolve_page_file(name)
@@ -5299,4 +5752,4 @@ async def serve_page(slug: str, request: Request):
             html_out = apply_tagline(read_text(path))
         except OSError:
             return HTMLResponse(render_not_found(), status_code=404)
-    return HTMLResponse(html_out, media_type="text/html")
+    return trip_page_response(html_out, name)
