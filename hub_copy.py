@@ -42,6 +42,15 @@ You need a car or the regional bus. The town itself is walkable once you are in 
 
 Lodging in town is the more ordinary mountain-town rate. A lake view, the castle hotel, or a Lake Louise room costs more, and it costs the most when the lakes are at their busiest.
 """.strip(),
+    "bangkok": """
+November through February is the kinder season in Bangkok: cooler air, and dry enough to be outside. March through May is dangerous heat, which a dog feels before you do. From about June into October the rain arrives in bursts and shortens every walk.
+
+This guide is the pet trip. Langsuan and Siam are the base for Kimpton Maa-Lai and the Siam Kempinski, near the BTS, so you can get upstairs when the pavement is too hot. Charoen Krung, on the river, is Capella. The hotel grounds are the walk. The sidewalks on the old road are not a route to count on with a dog. The Grand Palace, Wat Pho, and Wat Arun are outings for people. A dog does not go in. The Peninsula's listings say no pets, so it is not a stay here.
+
+Use the BTS and the MRT. Taxis and the river boats cover the rest. A rental car is a burden here. Suvarnabhumi, east of the city, is the long-haul airport, and the Airport Rail Link runs into town. Don Mueang, to the north, is the other airport. With a dog the useful day is small: dawn or after sunset, a patch of grass, and back to the room.
+
+Book the hotel whose own page matches the animal you are bringing. Kimpton Maa-Lai is the clearest published yes. Capella and Siam Kempinski publish a weight limit and rooms the dog may not enter. Get that rule in writing before you fly.
+""".strip(),
     "barcelona": """
 April to June, and late September into October, are the months for walking the old center. August is hot, many smaller kitchens close, and the beach neighborhoods are packed. Winter is mild and quieter, and it is a city trip rather than a swim.
 
@@ -212,6 +221,13 @@ Malá Strana, under the castle, is the romantic base: lanes, the river, and a wa
 Walk. The historic center is small. Trams climb to the castle and run along the river when you do not want the hill. The metro is for longer hops and for the airport bus connection, not for the bridge.
 
 A simple Old Town or Malá Strana room is a fair rate outside the market weeks and August. Two bedrooms cost more and only stay under a careful ceiling off the holidays. A hotel with a real spa pool is the luxury end, and the water you came for is still the river, not a beach.
+""".strip(),
+    "reykjavik": """
+Summer is the long-light season. Around the June solstice the sky over Reykjavik stays bright through the night, the midnight sun people come for, and a Golden Circle day still leaves a harbor evening. Winter is short and dark. Those dark months, roughly September through April, are the northern lights season. A clear sky away from the city lights is a better chance than a downtown window. The harbor hotels here work in both seasons. A south-coast day is a summer drive. Winter suits the lagoon, the harbor, and a booked lights tour.
+
+Keflavík International Airport is about 50 kilometers from Reykjavik, roughly 45 minutes on the main road. Coaches meet the flights. Flybus is the usual one, into the BSÍ terminal and on toward some hotels. You do not need a car to sleep on the harbor, walk to Harpa, and take a bus tour. You do need one for the Ring Road or the South Coast on your own. F-roads, the highland tracks, need a 4x4 and are open only in summer. They are closed the rest of the year.
+
+The stays sit on the working harbor: the Reykjavik EDITION, Tower Suites Reykjavik, and Canopy by Hilton Reykjavik Marina. The Blue Lagoon is a timed stop near the airport. The Retreat, beside that lagoon, is a different trip. Ion Adventure Hotel is moss and steam near Þingvellir, not an ocean view.
 """.strip(),
     "rome": """
 April, May, June, late September, and October are the months for walking the center all day. July and August are hot, and the stone holds the heat into the evening. Winter is mild and quieter, and a number of smaller restaurants take a week off. There is no beach in this itinerary. The sea is a separate day, if you want it at all.

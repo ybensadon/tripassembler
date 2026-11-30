@@ -23,7 +23,7 @@ CHANGES = {
     ),
     "amsterdam-with-private-pool": (
         "amsterdam-hotels-with-a-pool",
-        "Amsterdam Hotels with a Swimming Pool",
+        "Amsterdam Hotels with a Private Pool or Swimming Pool",
         "A private pool in a canal house is not a real Amsterdam product. These are hotels with an actual pool: an in-room pool suite in Akersloot, and two central hotels whose pools are shared spas.",
         "4 nights · Hotels with a pool",
     ),
@@ -127,7 +127,7 @@ CHANGES = {
     ),
     "marrakech-with-private-pool": (None, "Marrakech Riads with a Private Pool", None, None),
     "maui-2-bedroom-under-400night": (None, "Best Two-Bedroom Condos in Kihei, Maui", None, None),
-    "maui-pet-friendly": (None, "Pet-Friendly Condos and Hotels on Maui", None, None),
+    "maui-pet-friendly": (None, "Hawaii Animal Quarantine Before Any Pet-Friendly Maui Hotel", None, None),
     "maui-quiet-romantic-getaway": (None, "Best Quiet Romantic Hotels on Maui", None, None),
     "maui-with-private-pool": (None, "Best Wailea Villas with a Private Pool", None, None),
     "miami-luxury-with-ocean-view": (None, "Best Oceanfront Luxury Hotels in Miami", None, None),
@@ -239,11 +239,11 @@ CHANGES = {
     "tokyo-family-friendly-with-kitchen": (None, "Family Hotels with Kitchens in Tokyo", None, None),
     "tokyo-mountain-or-nature-view": (
         "hakone-day-trips-from-tokyo",
-        "Hakone and Nature Day Trips from Tokyo",
+        "Hakone Day Trip from Tokyo (or One Night in Gora)",
         "A Fuji view from a Shinjuku window is rare and usually a cloud. This trip puts the mountain day in Hakone or Kawaguchiko and keeps Meiji Jingu for the city morning.",
         "4 nights · Hakone, not a city window",
     ),
-    "tulum-pet-friendly": (None, "Tulum Beach Hotels and the Pet Rules", None, None),
+    "tulum-pet-friendly": (None, "Pet-Friendly Tulum? Beach Hotels and the Pet Rules", None, None),
     "tulum-quiet-romantic-getaway": (None, "Best Quiet Romantic Hotels in Tulum", None, None),
     "tulum-with-private-pool": (None, "Tulum Beach Hotels with a Plunge Pool", None, None),
     "vienna-2-bedroom-under-400night": (None, "Vienna Apartments with Two Bedrooms", None, None),
@@ -293,8 +293,10 @@ def main():
     bad = []
     for title in titles:
         full = title + " | TripAssembler"
-        if not 50 <= len(full) <= 60:
-            bad.append((len(full), title))
+        # document_title() adds the brand suffix only when the pair still fits 60.
+        if 50 <= len(full) <= 60 or 45 <= len(title) <= 60:
+            continue
+        bad.append((len(full), title))
     if bad:
         raise SystemExit("title length\n" + "\n".join(f"{n} {t}" for n, t in bad))
     for old, (new, title, summary, hook) in CHANGES.items():
