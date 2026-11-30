@@ -369,6 +369,9 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Flight priority: Fewest stops", with_origin)
         self.assertIn("getting_there", app.PROMPT)
         self.assertIn("Do not invent flight numbers", app.PROMPT)
+        self.assertIn("first point is the arrival airport", app.PROMPT)
+        self.assertIn("Do not include the traveler's origin", app.PROMPT)
+        self.assertNotIn("adds the traveler's origin", app.PROMPT)
         places = app.normalize_places("Hallgrímskirkja, Reykjavik, Iceland", "Reykjavik, Iceland")
         self.assertEqual(len(places), 1)
         self.assertIn("Hallgrímskirkja", places[0])
@@ -432,6 +435,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Planned as a drive", drive_html)
         self.assertNotIn("Optimized for:", drive_html)
         self.assertIn("origin=Boston", drive_html)
+        self.assertIn("The route map on this page starts at Boston", drive_html)
 
         async def succeed(**kwargs):
             return _Resp(json.dumps({"title": "Lisbon walk", "location": "Lisbon, Portugal", "summary": "Walk."}))
@@ -460,8 +464,10 @@ class SmokeTests(unittest.TestCase):
         page = self.client.get(body["redirect"])
         self.assertIn("<h2>Getting there</h2>", page.text)
         self.assertIn("Boston", page.text)
+        self.assertIn("This plan starts in Boston", page.text)
         self.assertIn("Optimized for: shortest trip", page.text)
-        self.assertIn("origin=Boston", page.text)
+        self.assertNotIn("origin=Boston", page.text)
+        self.assertNotIn("The route map on this page starts at Boston", page.text)
 
         general = {
             "title": "Walkable Lisbon",
@@ -516,6 +522,148 @@ class SmokeTests(unittest.TestCase):
             self.assertTrue(block.get("best_airports"), slug)
             self.assertGreaterEqual(len(block.get("flight_options") or []), 2, slug)
             self.assertFalse(block.get("origin"), slug)
+
+    def _directions(self, html_text):
+        match = re.search(r"https://www.google.com/maps/dir/\?[^\"<\s]+", html_text)
+        self.assertIsNotNone(match, "directions url")
+        url = html.unescape(match.group(0))
+
+        def pick(name):
+            found = re.search(rf"(?:^|[?&]){name}=([^&]+)", url)
+            self.assertIsNotNone(found, name)
+            return unquote(found.group(1).replace("+", " "))
+
+        waypoints = ""
+        found = re.search(r"(?:^|[?&])waypoints=([^&]+)", url)
+        if found:
+            waypoints = unquote(found.group(1).replace("+", " "))
+        return pick("origin"), waypoints, pick("destination")
+
+    def test_map_route_starts_at_arrival_for_fly_and_from_for_drive(self):
+        fly_records = app._clean_records(ASSEMBLY["map_places"], ASSEMBLY["location"])
+        flown = dict(ASSEMBLY)
+        flown["travel_mode"] = "fly"
+        routed = app.route_records(flown, fly_records)
+        self.assertIn("KEF", routed[0]["label"])
+        self.assertNotIn("Boston", routed[0]["label"])
+        self.assertIn("Hallgr", routed[1]["label"])
+
+        with_departure = [
+            {"label": "Boston Logan International Airport, Boston"},
+            {"label": "Hallgrímskirkja, Reykjavik, Iceland"},
+            {"label": "Harpa, Reykjavik, Iceland"},
+        ]
+        stripped = app.route_records(flown, with_departure)
+        self.assertIn("KEF", stripped[0]["label"])
+        self.assertTrue(all("Boston" not in record["label"] for record in stripped))
+        self.assertIn("Hallgr", stripped[1]["label"])
+
+        drive = {
+            "title": "Maine coast",
+            "location": "Portland, Maine",
+            "travel_mode": "drive",
+            "getting_there": {
+                "origin": "Boston",
+                "travel_mode": "drive",
+                "best_airports": [{"code": "PWM", "name": "Portland International Jetport"}],
+            },
+        }
+        drive_stops = [
+            {"label": "Old Port, Portland, Maine"},
+            {"label": "Portland Head Light, Cape Elizabeth, Maine"},
+            {"label": "Crescent Beach, Cape Elizabeth, Maine"},
+        ]
+        drive_html = app.build_trip_html(drive, drive_stops, "boston-to-portland")
+        origin, waypoints, destination = self._directions(drive_html)
+        self.assertEqual(origin, "Boston")
+        self.assertIn("Old Port", waypoints)
+        self.assertIn("Portland Head Light", waypoints)
+        self.assertIn("Crescent Beach", destination)
+        self.assertNotIn("PWM", origin)
+        self.assertNotIn("Jetport", origin)
+        self.assertIn("The route map on this page starts at Boston", drive_html)
+        drive_first = re.search(
+            r'<ol class="stops">\s*<li class="stop">(.*?)</li>', drive_html, re.S
+        ).group(1)
+        self.assertIn(">Boston<", drive_first)
+        self.assertNotIn("Jetport", drive_first)
+
+        legacy_stops = [
+            {"label": "Belem Tower, Lisbon, Portugal"},
+            {"label": "Alfama, Lisbon, Portugal"},
+        ]
+        unknown = {
+            "location": "Lisbon, Portugal",
+            "origin": "Boston",
+            "getting_there": {"origin": "Boston"},
+        }
+        legacy = app.route_records(unknown, legacy_stops)
+        self.assertEqual(legacy[0]["label"], "Belem Tower, Lisbon, Portugal")
+        self.assertNotIn("Boston", legacy[0]["label"])
+
+        unknown["getting_there"]["best_airports"] = [{
+            "code": "LIS",
+            "name": "Humberto Delgado Airport",
+        }]
+        with_airport = app.route_records(unknown, legacy_stops)
+        self.assertIn("LIS", with_airport[0]["label"])
+        self.assertIn("Humberto Delgado", with_airport[0]["label"])
+        self.assertEqual(with_airport[1]["label"], "Belem Tower, Lisbon, Portugal")
+        self.assertTrue(all("Boston" not in record["label"] for record in with_airport))
+
+        either = {
+            "location": "Lisbon, Portugal",
+            "travel_mode": "either",
+            "getting_there": {
+                "origin": "Boston",
+                "travel_mode": "either",
+                "mode_recommendation": {"mode": "fly", "reason": "Lisbon is a flight."},
+                "best_airports": [{"code": "LIS", "name": "Humberto Delgado Airport"}],
+            },
+        }
+        either_route = app.route_records(either, legacy_stops)
+        self.assertIn("LIS", either_route[0]["label"])
+        self.assertNotIn("Boston", either_route[0]["label"])
+
+        paris = self.client.get("/pages/paris-city-center-walkable.html")
+        paris_origin, paris_waypoints, _paris_dest = self._directions(paris.text)
+        self.assertIn("CDG", paris_origin)
+        self.assertIn("Charles de Gaulle", paris_origin)
+        self.assertIn("Notre-Dame", paris_waypoints)
+        paris_first = re.search(
+            r'<ol class="stops">\s*<li class="stop">(.*?)</li>', paris.text, re.S
+        ).group(1)
+        self.assertIn("CDG", paris_first)
+        self.assertNotIn("origin=Boston", paris.text)
+
+        banff = self.client.get("/pages/banff-city-center-walkable.html")
+        banff_origin, _banff_via, _banff_dest = self._directions(banff.text)
+        self.assertIn("Tunnel Mountain", banff_origin)
+        self.assertNotIn("YYC", banff_origin)
+        self.assertNotIn("Calgary", banff_origin)
+
+        for slug in app.curated_slugs():
+            trip = app.load_curated(slug)
+            cleaned = app._clean_records(trip.get("map_places"), trip.get("location") or "")
+            routed_trip = app.route_records(trip, cleaned)
+            self.assertTrue(routed_trip, slug)
+            first = routed_trip[0]["label"]
+            mode = app.trip_route_mode(trip)
+            airport = app.arrival_airport(trip)
+            self.assertIsNotNone(airport, slug)
+            if mode == "drive":
+                self.assertEqual(first, cleaned[0]["label"], slug)
+                self.assertNotIn(airport["code"], first, slug)
+            else:
+                self.assertTrue(
+                    airport["code"] in first or airport["name"] in first,
+                    f"{slug} starts at {first!r}",
+                )
+                if cleaned and not app._is_airport_point(cleaned[0]["label"], airport):
+                    self.assertTrue(
+                        any(item["label"] == cleaned[0]["label"] for item in routed_trip),
+                        slug,
+                    )
 
     def test_assemble_job_images_and_page(self):
         async def succeed(**kwargs):
@@ -601,7 +749,18 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Optimized for: lowest price", page.text)
         self.assertIn("BOS-KEF", page.text)
         self.assertIn("Recommended", page.text)
-        self.assertIn("origin=Boston", page.text)
+        self.assertIn("<strong>From</strong> Boston", page.text)
+        self.assertNotIn("origin=Boston", page.text)
+        self.assertNotIn("The route map on this page starts at Boston", page.text)
+        self.assertIn("origin=Keflavik+International+Airport+%28KEF%29", page.text)
+        self.assertIn("Nowhere+Special", page.text)
+        self.assertIn("destination=Harpa", page.text)
+        fly_stops = re.search(r'<ol class="stops">(.*?)</ol>', page.text, re.S)
+        self.assertIsNotNone(fly_stops)
+        fly_first = re.search(r'<li class="stop">(.*?)</li>', fly_stops.group(1), re.S).group(1)
+        self.assertIn("KEF", fly_first)
+        self.assertIn("Keflavik", fly_first)
+        self.assertNotIn("Boston", fly_first)
         self.assert_heading_order(page.text, "generated")
         self.assertIn("TouristTrip", page.text)
         self.assertIn("FAQPage", page.text)

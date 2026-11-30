@@ -374,7 +374,9 @@ Rules:
 - 5 to 8 attractions with a one-line why and a tip. wiki_title is the exact English Wikipedia article title of THAT place, or "" if you are not sure. Never use the city article.
 - 2 or 3 scenic routes or day trips with distance or time.
 - 3 or 4 food highlights, 3 or 4 practical tips, 3 to 5 FAQs.
-- map_places: 4 to 6 on-the-ground stops in visit order, inside the destination only. No home airports or overseas connections. The page adds the traveler's origin to the route map itself.
+- map_places: 4 to 6 points in visit order. These are the route map.
+  Fly, train, or Either: the first point is the arrival airport where the traveler lands (name and IATA code from best_airports), then the on-the-ground stops. Do not include the traveler's origin city, home airport, departure airport, or any overseas connection.
+  Drive: on-the-ground stops only. Do not put the From city in map_places. The page adds that From location as the first map point, then follows these stops.
 - The title is a real search query, about 34 to 44 characters, with no brand name and no poetic wording.
 - Do not include a destination-wide hero image.
 - JSON only.
@@ -756,6 +758,29 @@ def _raw_items(raw_places):
     return []
 
 
+def _limit_records(records, max_points):
+    """Keep the first and last stop. Thin the middle to the Maps waypoint cap."""
+    if max_points < 1 or len(records) <= max_points:
+        return records
+    if max_points == 1:
+        return [records[0]]
+    middle = records[1:-1]
+    keep = max_points - 2
+    if keep <= 0 or not middle:
+        return [records[0], records[-1]]
+    step = len(middle) / keep
+    sampled = [middle[int(i * step)] for i in range(keep)]
+    out = [records[0]]
+    seen = {records[0]["label"].casefold(), records[-1]["label"].casefold()}
+    for item in sampled:
+        key = item["label"].casefold()
+        if key not in seen:
+            out.append(item)
+            seen.add(key)
+    out.append(records[-1])
+    return out
+
+
 def _clean_records(raw_places, location=""):
     """Stops as labels plus an optional Wikipedia title. Same de-dupe rules as before."""
     location = " ".join(str(location or "").split()).strip()
@@ -778,21 +803,7 @@ def _clean_records(raw_places, location=""):
         seen.add(key)
         records.append({"label": label, "wiki_title": wiki})
 
-    max_points = MAX_WAYPOINTS + 2
-    if len(records) > max_points:
-        middle = records[1:-1]
-        keep = MAX_WAYPOINTS
-        step = len(middle) / keep
-        sampled = [middle[int(i * step)] for i in range(keep)]
-        out = [records[0]]
-        seen_mid = {records[0]["label"].casefold(), records[-1]["label"].casefold()}
-        for item in sampled:
-            if item["label"].casefold() not in seen_mid:
-                out.append(item)
-                seen_mid.add(item["label"].casefold())
-        out.append(records[-1])
-        records = out
-    return records
+    return _limit_records(records, MAX_WAYPOINTS + 2)
 
 
 def normalize_places(raw_places, location=""):
@@ -829,25 +840,186 @@ def encode_place(place):
     return quote(place.replace(" ", "+"), safe=",+")
 
 
+def _norm_place(value):
+    return " ".join(str(value or "").casefold().split())
+
+
+def _place_head(value):
+    return _norm_place(value).split(",")[0].strip()
+
+
+def places_match(left, right):
+    """True when two labels are the same place, ignoring a trailing region."""
+    left_norm = _norm_place(left)
+    right_norm = _norm_place(right)
+    if not left_norm or not right_norm:
+        return False
+    if left_norm == right_norm:
+        return True
+    left_head, right_head = _place_head(left_norm), _place_head(right_norm)
+    return left_head == right_norm or right_head == left_norm or left_head == right_head
+
+
+def _mentions_place(label, place):
+    if places_match(label, place):
+        return True
+    needle = _norm_place(place)
+    if len(needle) < 3:
+        return False
+    text = _norm_place(label)
+    return re.search(rf"(^|[^a-z0-9]){re.escape(needle)}([^a-z0-9]|$)", text) is not None
+
+
+def _has_code(text, code):
+    code = _norm_place(code)
+    if len(code) < 3:
+        return False
+    return re.search(rf"(^|[^a-z0-9]){re.escape(code)}([^a-z0-9]|$)", text) is not None
+
+
+def trip_route_mode(assembly):
+    """'fly', 'drive', or '' when the page should not assume a drive from From.
+
+    An explicit Fly or Drive choice wins. Either, train, or a missing mode
+    follows mode_recommendation when that is fly or drive.
+    """
+    if not isinstance(assembly, dict):
+        return ""
+    block = assembly.get("getting_there") if isinstance(assembly.get("getting_there"), dict) else {}
+    explicit = normalize_mode(block.get("travel_mode") or assembly.get("travel_mode"))
+    if explicit in {"fly", "drive"}:
+        return explicit
+    recommended = ""
+    recommendation = block.get("mode_recommendation")
+    if isinstance(recommendation, dict):
+        recommended = normalize_mode(recommendation.get("mode"))
+    if recommended in {"fly", "drive"}:
+        return recommended
+    return ""
+
+
+def arrival_airport(assembly):
+    """Primary destination airport, or None when the trip does not name one."""
+    if not isinstance(assembly, dict):
+        return None
+    block = assembly.get("getting_there") if isinstance(assembly.get("getting_there"), dict) else {}
+    for item in block.get("best_airports") or []:
+        if not isinstance(item, dict):
+            continue
+        code = " ".join(str(item.get("code") or "").split())
+        name = " ".join(str(item.get("name") or "").split())
+        if not (code or name):
+            continue
+        if code and name and not _has_code(name, code):
+            label = f"{name} ({code})"
+        else:
+            label = name or code
+        return {"code": code, "name": name, "label": label}
+    return None
+
+
+def _is_airport_point(label, airport):
+    if not airport:
+        return False
+    text = _norm_place(label)
+    if not text:
+        return False
+    name = _norm_place(airport.get("name"))
+    head = _place_head(text)
+    if name and (name == text or name == head or (len(name) >= 8 and name in text)):
+        return True
+    return _has_code(text, airport.get("code"))
+
+
+def _without_departure(records, origin):
+    """Drop the traveler's From city, and a leading departure-airport stop."""
+    kept = [record for record in records if not places_match(record.get("label"), origin)]
+    while kept and _mentions_place(kept[0].get("label"), origin):
+        kept.pop(0)
+    return kept
+
+
+def map_starts_from_origin(assembly):
+    return trip_route_mode(assembly) == "drive" and bool(traveler_origin(assembly))
+
+
+def route_records(assembly, records):
+    """Map markers in draw order.
+
+    Drive starts at the traveler's From location, then the stops.
+    Fly starts at the arrival airport, then the stops, and never at From.
+    Unknown or legacy pages with no mode also skip From. They start at the
+    arrival airport when one is known, otherwise at the first itinerary stop.
+    """
+    ordered = []
+    for record in records or []:
+        if isinstance(record, dict):
+            item = dict(record)
+            item["label"] = " ".join(str(item.get("label") or "").split())
+        else:
+            item = {"label": " ".join(str(record or "").split()), "wiki_title": ""}
+        if item["label"]:
+            ordered.append(item)
+
+    mode = trip_route_mode(assembly)
+    origin = traveler_origin(assembly)
+    airport = arrival_airport(assembly)
+    if mode != "drive" and origin:
+        ordered = _without_departure(ordered, origin)
+
+    start = ""
+    if mode == "drive" and origin:
+        start = origin
+        if not ordered:
+            location = ""
+            if isinstance(assembly, dict):
+                location = " ".join(str(assembly.get("location") or "").split())
+            if location and not places_match(location, origin):
+                ordered = [{"label": location, "wiki_title": ""}]
+    elif airport and mode != "drive":
+        start = airport["label"]
+
+    if start:
+        already = False
+        if ordered and airport and start == airport["label"] and _is_airport_point(ordered[0].get("label"), airport):
+            already = True
+        elif ordered and places_match(ordered[0].get("label"), start):
+            already = True
+        if not already:
+            ordered.insert(0, {"label": start, "wiki_title": ""})
+    return _limit_records(ordered, MAX_WAYPOINTS + 2)
+
+
 def build_map_urls(places, location="", origin=""):
-    """Return (embed_url, open_in_maps_url). embed_url is empty when no API key."""
+    """Return (embed_url, open_in_maps_url). embed_url is empty when no API key.
+
+    Places are the route in order. An origin is prepended as the start and
+    the other places stay on the line as waypoints. Trip pages leave origin
+    empty and choose the start in route_records.
+    """
     context = (location or "").strip() or "travel"
+    ordered = []
+    for place in places or []:
+        label = " ".join(str(place or "").split())
+        if label:
+            ordered.append(label)
     origin = " ".join(str(origin or "").split())
-    if origin:
-        destination = places[-1] if places else context
-        if destination.strip().casefold() == origin.casefold():
-            destination = context
-        return _direction_urls(origin, destination, "")
+    if origin and (not ordered or not places_match(ordered[0], origin)):
+        ordered = [origin] + [place for place in ordered if not places_match(place, origin)]
+    if len(ordered) > MAX_WAYPOINTS + 2:
+        ordered = [
+            record["label"]
+            for record in _limit_records([{"label": place} for place in ordered], MAX_WAYPOINTS + 2)
+        ]
+    if not ordered:
+        ordered = [context]
 
-    open_url = f"https://www.google.com/maps/search/?api=1&query={encode_place(places[0] if places else context)}"
+    if len(ordered) >= 2:
+        waypoints = "|".join(encode_place(place) for place in ordered[1:-1])
+        return _direction_urls(ordered[0], ordered[-1], waypoints)
 
-    if len(places) >= 2:
-        origin_place = places[0]
-        destination = places[-1]
-        waypoints = "|".join(encode_place(p) for p in places[1:-1])
-        return _direction_urls(origin_place, destination, waypoints)
-
-    query = encode_place(places[0] if places else context)
+    query = encode_place(ordered[0])
+    open_url = f"https://www.google.com/maps/search/?api=1&query={query}"
     if MAPS_KEY:
         embed = f"https://www.google.com/maps/embed/v1/place?key={MAPS_KEY}&q={query}"
         return embed, open_url
@@ -2407,7 +2579,7 @@ def getting_there_to_html(assembly):
         )
     elif mode == "drive":
         parts.append('<p class="getting-priority">Planned as a drive</p>')
-    if origin:
+    if origin and map_starts_from_origin(assembly):
         parts.append(
             f'<p class="hint">The route map on this page starts at {esc(origin)}.</p>'
         )
@@ -4074,10 +4246,10 @@ def build_trip_html(assembly, records, slug):
     """The shared trip page. Generated trips and curated legacy trips both use it."""
     title = str(assembly.get("title") or "").strip() or "Your trip assembly"
     location = str(assembly.get("location") or "").strip()
+    records = route_records(assembly, records)
     labels = [record["label"] for record in records]
-    origin = traveler_origin(assembly)
-    map_url, open_url = build_map_urls(labels, location, origin=origin)
-    map_html = map_block_html(records, location, map_url, open_url, route=bool(origin))
+    map_url, open_url = build_map_urls(labels, location)
+    map_html = map_block_html(records, location, map_url, open_url, route=len(labels) >= 2)
     hotels = assembly.get("hotels") if isinstance(assembly.get("hotels"), list) else []
     itinerary = assembly.get("itinerary") if isinstance(assembly.get("itinerary"), list) else []
     faqs = assembly.get("faqs") if isinstance(assembly.get("faqs"), list) else []
