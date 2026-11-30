@@ -2739,25 +2739,6 @@ def build_json_ld(page_url, title, summary, location, itinerary, faqs, image_url
     }
     if image_url:
         trip["image"] = image_url
-    token = trip_seo.destination_token(slug, location)
-    profile = trip_seo.city_profile(token) if token else {}
-    city_name = profile.get("display") or ""
-    groups = destination_groups()
-    city_url = ""
-    if token and (groups.get(token) or {}).get("hub"):
-        city_url = f"{BASE_URL}/destinations/{token}"
-    crumbs = [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Destinations", "item": BASE_URL + "/destinations"},
-    ]
-    position = 3
-    if city_name:
-        city_crumb = {"@type": "ListItem", "position": position, "name": city_name}
-        if city_url:
-            city_crumb["item"] = city_url
-        crumbs.append(city_crumb)
-        position += 1
-    crumbs.append({"@type": "ListItem", "position": position, "name": title, "item": page_url})
     article = {
         "@type": "Article",
         "headline": title,
@@ -2776,7 +2757,6 @@ def build_json_ld(page_url, title, summary, location, itinerary, faqs, image_url
         article["image"] = image_url
     graph = [
         trip,
-        {"@type": "BreadcrumbList", "itemListElement": crumbs},
         article,
     ]
     if location:
@@ -2873,6 +2853,7 @@ def render_home(error="", values=None):
         "%%STRENGTH_LABEL%%": esc(label),
         "%%STRENGTH_TIP%%": esc(strength["tip"]),
         "%%JSON_LD%%": home_json_ld(),
+        "%%POPULAR_DESTINATIONS%%": popular_destinations_html(),
         "%%MOST_SAVED%%": most_saved_html(),
     })
 
@@ -3213,6 +3194,7 @@ PAGE_TEMPLATE = """
 <link rel="preconnect" href="https://maps.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin>
 <script type="application/ld+json">{json_ld}</script>
+{breadcrumb_ld}
 </head>
 <body>
 {header}
@@ -3419,17 +3401,62 @@ def breadcrumb_parts(slug, title, location):
     return token, city, city_href, hub
 
 
-def breadcrumb_nav(slug, title, location):
-    _token, city, city_href, _hub = breadcrumb_parts(slug, title, location)
-    bits = [
-        '<a href="/">Home</a>',
-        '<a href="/destinations">Destinations</a>',
-    ]
-    if city:
-        bits.append(f'<a href="{html.escape(city_href, quote=True)}">{esc(city)}</a>')
-    bits.append(f'<span aria-current="page">{esc(title)}</span>')
+def itinerary_crumbs(slug, title, location):
+    """Home, Destinations, the city hub when one exists, then this page."""
+    _token, city, city_href, hub = breadcrumb_parts(slug, title, location)
+    parts = [("Home", "/"), ("Destinations", "/destinations")]
+    if hub and city:
+        parts.append((city, city_href))
+    parts.append((title or "Trip", ""))
+    return parts
+
+
+def _crumb_labels(parts):
+    labels = []
+    for name, path in parts:
+        label = " ".join(str(name or "").split()) or "Trip"
+        labels.append((label, str(path or "")))
+    return labels or [("Home", "/")]
+
+
+def breadcrumb_ld(parts):
+    """Standalone BreadcrumbList. Every step has a name; only the last omits item."""
+    crumbs = _crumb_labels(parts)
+    last = len(crumbs) - 1
+    elements = []
+    for index, (name, path) in enumerate(crumbs):
+        entry = {"@type": "ListItem", "position": index + 1, "name": name}
+        if index != last:
+            entry["item"] = absolute_public_url(path or "/")
+        elements.append(entry)
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": elements,
+    }
+
+
+def breadcrumb_script(parts):
+    payload = json.dumps(breadcrumb_ld(parts), ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{payload}</script>'
+
+
+def breadcrumb_nav_from(parts):
+    crumbs = _crumb_labels(parts)
+    last = len(crumbs) - 1
+    bits = []
+    for index, (name, path) in enumerate(crumbs):
+        if index == last:
+            bits.append(f'<span aria-current="page">{esc(name)}</span>')
+        else:
+            href = path or "/"
+            bits.append(f'<a href="{html.escape(href, quote=True)}">{esc(name)}</a>')
     sep = ' <span aria-hidden="true">/</span> '
     return '<nav class="crumbs" aria-label="Breadcrumb">' + sep.join(bits) + "</nav>"
+
+
+def breadcrumb_nav(slug, title, location):
+    return breadcrumb_nav_from(itinerary_crumbs(slug, title, location))
 
 
 def more_city_html(slug, location):
@@ -3438,7 +3465,7 @@ def more_city_html(slug, location):
         return ""
     return (
         f'<p class="more-city"><a href="{html.escape(city_href, quote=True)}">'
-        f"More {esc(city)} trips</a></p>"
+        f"More trips in {esc(city)}</a></p>"
     )
 
 
@@ -4069,7 +4096,8 @@ def build_trip_html(assembly, records, slug):
     json_ld = build_json_ld(
         page_url, title, desc, location, itinerary, faqs, image_url=image_url, slug=slug
     )
-    crumbs_html = breadcrumb_nav(slug, title, location)
+    crumbs = itinerary_crumbs(slug, title, location)
+    crumbs_html = breadcrumb_nav_from(crumbs)
     more_city = more_city_html(slug, location)
     if image_url:
         escaped = safe_url(image_url)
@@ -4115,6 +4143,7 @@ def build_trip_html(assembly, records, slug):
         more_city_html=more_city,
         related_html=related_html,
         crumbs_html=crumbs_html,
+        breadcrumb_ld=breadcrumb_script(crumbs),
         header=site_header_html(),
         footer=site_footer_html(),
         trip_actions_html=trip_actions_block(slug, absolute_public_url(image_url)),
@@ -4663,6 +4692,41 @@ def _paragraphs(text):
     return "".join(parts)
 
 
+def hub_chip_nav(groups):
+    """Plain links to every city hub, in the same chip style as the home form."""
+    chips = []
+    ordered = sorted(groups.values(), key=lambda item: (item.get("display") or "").casefold())
+    for bucket in ordered:
+        if not bucket.get("hub"):
+            continue
+        chips.append(
+            f'<a class="chip" href="/destinations/{esc(bucket["token"])}">{esc(bucket["display"])}</a>'
+        )
+    if not chips:
+        return ""
+    return '<nav class="chips" aria-label="City guides">' + "".join(chips) + "</nav>"
+
+
+def popular_destinations_html():
+    """Homepage cards for the hubs that still need a crawl path from the home page."""
+    tokens = list(trip_seo.POPULAR_HUBS)
+    tokens.sort(key=lambda token: trip_seo.city_profile(token)["display"].casefold())
+    cards = []
+    for token in tokens:
+        profile = trip_seo.city_profile(token)
+        cards.append(
+            f'<a class="example" href="/destinations/{esc(token)}">'
+            f'<strong>{esc(profile["display"])}</strong>'
+            f'<small>{esc(profile["country"])}</small></a>'
+        )
+    return (
+        '<h2>Popular destinations</h2>'
+        '<div class="examples" id="popular-destinations">'
+        + "".join(cards)
+        + "</div>"
+    )
+
+
 def _trip_cards(trips):
     cards = []
     for trip in trips:
@@ -4697,6 +4761,7 @@ def render_destinations_index():
     )
     title = "Destinations | TripAssembler"
     url = BASE_URL + "/destinations"
+    crumbs = [("Home", "/"), ("Destinations", "")]
     payload = {
         "@context": "https://schema.org",
         "@graph": [
@@ -4706,27 +4771,25 @@ def render_destinations_index():
                 "url": url,
                 "description": description,
             },
-            {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                    {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL + "/"},
-                    {"@type": "ListItem", "position": 2, "name": "Destinations", "item": url},
-                ],
-            },
         ],
     }
     ld = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     body = (
         '<div class="container">'
-        '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>'
-        ' <span aria-hidden="true">/</span> <span aria-current="page">Destinations</span></nav>'
-        '<h1 class="trip-title">Destinations</h1>'
-        '<p class="lede">Every published itinerary, grouped by city. '
-        'A city with more than one trip has its own guide.</p>'
+        + breadcrumb_nav_from(crumbs)
+        + '<h1 class="trip-title">Destinations</h1>'
+        + '<p class="lede">Every published itinerary, grouped by city. '
+        + 'A city with more than one trip has its own guide.</p>'
+        + hub_chip_nav(groups)
         + "".join(blocks)
         + "</div>"
     )
-    head = _share_head(title, description, url) + f'<script type="application/ld+json">{ld}</script>\n'
+    head = (
+        _share_head(title, description, url)
+        + f'<script type="application/ld+json">{ld}</script>\n'
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
     return page_shell(title, body, head)
 
 
@@ -4767,9 +4830,9 @@ def render_destination_hub(token):
         )
     nearby_html = ""
     if nearby:
-        nearby_html = '<h2>Nearby</h2><div class="examples">' + "".join(nearby) + "</div>"
+        nearby_html = '<h2>Related destinations</h2><div class="examples">' + "".join(nearby) + "</div>"
     else:
-        nearby_html = '<h2>Nearby</h2><p><a href="/destinations">All destinations</a></p>'
+        nearby_html = '<h2>Related destinations</h2><p><a href="/destinations">All destinations</a></p>'
     items = []
     for index, trip in enumerate(trips, start=1):
         items.append({
@@ -4778,17 +4841,10 @@ def render_destination_hub(token):
             "name": trip.get("title") or trip.get("slug"),
             "url": f"{BASE_URL}/pages/{trip.get('slug')}.html",
         })
+    crumbs = [("Home", "/"), ("Destinations", "/destinations"), (display, "")]
     payload = {
         "@context": "https://schema.org",
         "@graph": [
-            {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                    {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL + "/"},
-                    {"@type": "ListItem", "position": 2, "name": "Destinations", "item": BASE_URL + "/destinations"},
-                    {"@type": "ListItem", "position": 3, "name": display, "item": url},
-                ],
-            },
             {
                 "@type": "ItemList",
                 "name": f"{display} itineraries",
@@ -4797,15 +4853,9 @@ def render_destination_hub(token):
         ],
     }
     ld = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
-    crumbs = (
-        '<nav class="crumbs" aria-label="Breadcrumb">'
-        '<a href="/">Home</a> <span aria-hidden="true">/</span> '
-        '<a href="/destinations">Destinations</a> <span aria-hidden="true">/</span> '
-        f'<span aria-current="page">{esc(display)}</span></nav>'
-    )
     body = (
         '<div class="container">'
-        + crumbs
+        + breadcrumb_nav_from(crumbs)
         + f'<h1 class="trip-title">{esc(heading)}</h1>'
         + '<div class="card prose">' + _paragraphs(intro) + "</div>"
         + _city_access_html(token, display, country)
@@ -4815,7 +4865,12 @@ def render_destination_hub(token):
         + nearby_html
         + "</div>"
     )
-    head = _share_head(title, description, url) + f'<script type="application/ld+json">{ld}</script>\n'
+    head = (
+        _share_head(title, description, url)
+        + f'<script type="application/ld+json">{ld}</script>\n'
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
     return page_shell(title, body, head)
 
 
@@ -5201,23 +5256,84 @@ def ensure_footer(document):
     return document[:match.start()] + footer + document[match.end():]
 
 
-def ensure_breadcrumb(document, slug):
-    if 'class="crumbs"' in (document or ""):
+_LD_JSON_RE = re.compile(
+    r'<script type="application/ld\+json">(.*?)</script>',
+    re.I | re.S,
+)
+
+
+def _strip_breadcrumb_scripts(document):
+    """Drop BreadcrumbList nodes so a stored page cannot keep an unnamed trail."""
+    def replacer(match):
+        raw = match.group(1)
+        try:
+            data = json.loads(raw.strip().replace("<\\/", "</"))
+        except ValueError:
+            return match.group(0)
+        if isinstance(data, dict) and data.get("@type") == "BreadcrumbList":
+            return ""
+        nodes = data.get("@graph") if isinstance(data, dict) else None
+        if not isinstance(nodes, list):
+            return match.group(0)
+        kept = [
+            node for node in nodes
+            if not (isinstance(node, dict) and node.get("@type") == "BreadcrumbList")
+        ]
+        if len(kept) == len(nodes):
+            return match.group(0)
+        if not kept:
+            return ""
+        data = dict(data)
+        data["@graph"] = kept
+        payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+        return f'<script type="application/ld+json">{payload}</script>'
+
+    return _LD_JSON_RE.sub(replacer, document or "")
+
+
+def ensure_breadcrumb_jsonld(document, parts):
+    document = _strip_breadcrumb_scripts(document)
+    script = breadcrumb_script(parts)
+    if "</head>" in (document or ""):
+        return document.replace("</head>", script + "\n</head>", 1)
+    return script + "\n" + (document or "")
+
+
+def ensure_more_city(document, slug, location):
+    more = more_city_html(slug, location)
+    document = re.sub(r'\s*<p class="more-city">[\s\S]*?</p>', "", document or "", count=1)
+    if not more:
         return document
+    marker = '<section class="related-trips"'
+    if marker in document:
+        return document.replace(marker, more + "\n" + marker, 1)
+    for needle in ('<div class="actions">', "<footer>", "<footer "):
+        if needle in document:
+            return document.replace(needle, more + "\n" + needle, 1)
+    return document + "\n" + more
+
+
+def ensure_breadcrumb(document, slug):
+    document = document or ""
     title = page_title_from_html(document) or str(slug or "").replace("-", " ")
     location = location_from_html(document)
-    nav = breadcrumb_nav(slug, title, location)
-    more = more_city_html(slug, location)
-    if more and 'class="more-city"' not in document and 'id="related-trips"' in document:
-        document = document.replace(
-            '<section class="related-trips"',
-            more + '\n<section class="related-trips"',
-            1,
+    parts = itinerary_crumbs(slug, title, location)
+    nav = breadcrumb_nav_from(parts)
+    if 'class="crumbs"' in document:
+        document = re.sub(
+            r'<nav class="crumbs"[\s\S]*?</nav>',
+            lambda _match: nav,
+            document,
+            count=1,
         )
-    needle = '<div class="container">'
-    if needle in document:
-        return document.replace(needle, needle + "\n  " + nav, 1)
-    return document
+    else:
+        needle = '<div class="container">'
+        if needle in document:
+            document = document.replace(needle, needle + "\n  " + nav, 1)
+        else:
+            document += nav
+    document = ensure_more_city(document, slug, location)
+    return ensure_breadcrumb_jsonld(document, parts)
 
 
 def finish_served_page(slug, document):

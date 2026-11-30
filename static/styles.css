@@ -77,6 +77,7 @@ ol.stops > li.stop .stop-body::before {
   line-height: 1.2;
   cursor: pointer;
 }
+a.chip { text-decoration: none; color: var(--text); display: inline-flex; align-items: center; }
 .chip:hover { border-color: var(--accent-light); }
 .chip:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.18); }
 .chip[aria-pressed="true"] { background: #eff6ff; border-color: var(--accent); color: var(--accent); font-weight: 600; }
