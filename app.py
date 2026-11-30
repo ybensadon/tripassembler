@@ -3259,7 +3259,6 @@ PAGE_TEMPLATE = """
   {related_html}
   <div class="actions">
     <button type="button" data-action="print">Print / Save PDF</button>
-    <button type="button" data-action="share" data-channel="copy">Copy share link</button>
   </div>
   <div class="cta">
     <a class='btn' href='/' style='width:auto;'>Assemble another trip</a>
@@ -3460,13 +3459,17 @@ def trip_actions_block(slug):
     return (
         f'<div class="trip-actions" id="trip-actions" data-slug="{safe}">\n'
         "<!--ta-proof-->\n"
-        '<div class="actions" aria-label="Save or share this trip">'
-        '<button type="button" data-action="save" data-channel="save">Save trip</button>'
-        '<button type="button" data-action="share" data-channel="native">Share</button>'
-        '<button type="button" data-action="send" data-channel="email">Email</button>'
-        '<button type="button" data-action="send" data-channel="whatsapp">WhatsApp</button>'
-        '<button type="button" data-action="send" data-channel="x">X</button>'
-        "</div></div>"
+        '<div class="actions">'
+        '<button type="button" data-action="save" data-channel="save" aria-pressed="false">Save</button>'
+        '<div class="share-wrap">'
+        '<button type="button" data-action="toggle-share" aria-haspopup="menu" aria-expanded="false" aria-controls="share-menu">Share</button>'
+        '<div id="share-menu" class="share-menu" role="menu" aria-label="Share this trip" hidden>'
+        '<button type="button" role="menuitem" data-action="share" data-channel="native" hidden>This device</button>'
+        '<button type="button" role="menuitem" data-action="send" data-channel="email">Email</button>'
+        '<button type="button" role="menuitem" data-action="send" data-channel="whatsapp">WhatsApp</button>'
+        '<button type="button" role="menuitem" data-action="send" data-channel="x">X</button>'
+        '<button type="button" role="menuitem" data-action="share" data-channel="copy">Copy link</button>'
+        "</div></div></div></div>"
     )
 
 
@@ -3480,7 +3483,7 @@ _LEGACY_FAKE_SHARE_RE = re.compile(
     re.I | re.S,
 )
 _OLD_COPY_RE = re.compile(
-    r'''<button[^>]*onclick="navigator\.clipboard\.writeText\(location\.href\);alert\('Link copied'\)"[^>]*>.*?</button>''',
+    r'''\s*<button[^>]*>\s*Copy share link\s*</button>''',
     re.I | re.S,
 )
 
@@ -3543,9 +3546,9 @@ TRIP_ACTIONS_SCRIPT = """<script id="trip-actions-script">
   function paintSaved() {
     var list = readSaved();
     var on = list.indexOf(slug) !== -1;
-    var buttons = document.querySelectorAll('[data-action="save"]');
+    var buttons = root.querySelectorAll('[data-action="save"]');
     for (var i = 0; i < buttons.length; i++) {
-      buttons[i].textContent = on ? "Saved" : "Save trip";
+      buttons[i].textContent = on ? "Saved" : "Save";
       buttons[i].setAttribute("aria-pressed", on ? "true" : "false");
       if (buttons[i].classList) buttons[i].classList.toggle("is-saved", on);
     }
@@ -3672,30 +3675,117 @@ TRIP_ACTIONS_SCRIPT = """<script id="trip-actions-script">
     return null;
   }
 
+  var toggle = root.querySelector('[data-action="toggle-share"]');
+  var menu = document.getElementById("share-menu");
+  var wrap = root.querySelector(".share-wrap");
+  if (menu && navigator.share) {
+    var nativeItem = menu.querySelector('[data-channel="native"]');
+    if (nativeItem) nativeItem.hidden = false;
+  }
+
+  function menuItems() {
+    var found = [];
+    if (!menu) return found;
+    var items = menu.querySelectorAll('[role="menuitem"]');
+    for (var i = 0; i < items.length; i++) {
+      if (!items[i].hidden) found.push(items[i]);
+    }
+    return found;
+  }
+
+  function menuOpen() {
+    return !!(menu && !menu.hidden);
+  }
+
+  function openMenu() {
+    if (!menu || !toggle) return;
+    menu.hidden = false;
+    toggle.setAttribute("aria-expanded", "true");
+    var items = menuItems();
+    if (items.length) items[0].focus();
+  }
+
+  function closeMenu(restore) {
+    if (!menu || !toggle) return;
+    menu.hidden = true;
+    toggle.setAttribute("aria-expanded", "false");
+    if (restore) toggle.focus();
+  }
+
+  function itemIndex(items, node) {
+    for (var i = 0; i < items.length; i++) {
+      if (items[i] === node) return i;
+    }
+    return -1;
+  }
+
+  function runShare(action, channel) {
+    if (action === "share" && channel === "copy") copyLink("copy");
+    else if (action === "share") nativeShare();
+    else if (action === "send") send(channel);
+  }
+
   document.addEventListener("click", function (event) {
     var button = actionButton(event.target);
-    if (!button) return;
-    var action = button.getAttribute("data-action");
-    var channel = button.getAttribute("data-channel") || "";
-    if (action === "print") {
-      window.print();
+    if (button) {
+      var action = button.getAttribute("data-action");
+      var channel = button.getAttribute("data-channel") || "";
+      if (action === "toggle-share") {
+        event.preventDefault();
+        if (menuOpen()) closeMenu(false);
+        else openMenu();
+        return;
+      }
+      if (action === "print") {
+        window.print();
+        return;
+      }
+      if (action === "save") {
+        event.preventDefault();
+        onSave();
+        return;
+      }
+      if (menu && menu.contains(button) && (action === "share" || action === "send")) {
+        event.preventDefault();
+        closeMenu(true);
+        runShare(action, channel);
+        return;
+      }
+    }
+    if (menuOpen() && wrap && !wrap.contains(event.target)) closeMenu(false);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (!menuOpen()) return;
+    var items = menuItems();
+    if (!items.length) return;
+    var index = itemIndex(items, document.activeElement);
+    if (event.key === "Escape") {
+      event.preventDefault();
+      closeMenu(true);
       return;
     }
-    if (action === "save") {
+    if (event.key === "ArrowDown") {
       event.preventDefault();
-      onSave();
+      items[(index + 1) % items.length].focus();
       return;
     }
-    if (action === "share") {
+    if (event.key === "ArrowUp") {
       event.preventDefault();
-      if (channel === "copy") copyLink("copy");
-      else nativeShare();
+      items[(index <= 0 ? items.length - 1 : index - 1)].focus();
       return;
     }
-    if (action === "send") {
+    if (event.key === "Home") {
       event.preventDefault();
-      send(channel);
+      items[0].focus();
+      return;
     }
+    if (event.key === "End") {
+      event.preventDefault();
+      items[items.length - 1].focus();
+      return;
+    }
+    if (event.key === "Tab") closeMenu(false);
   });
 
   paintSaved();
@@ -3726,11 +3816,7 @@ def present_trip_page(document, slug):
         return document
     document = _LEGACY_FAKE_SAVE_RE.sub("", document, count=1)
     document = _LEGACY_FAKE_SHARE_RE.sub("", document, count=1)
-    document = _OLD_COPY_RE.sub(
-        '<button type="button" data-action="share" data-channel="copy">Copy share link</button>',
-        document,
-        count=1,
-    )
+    document = _OLD_COPY_RE.sub("", document, count=1)
     if 'id="trip-actions"' not in document:
         document = _insert_trip_actions(document, trip_actions_block(slug))
     if 'id="trip-actions-script"' not in document:

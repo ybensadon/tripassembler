@@ -249,8 +249,51 @@ a.btn.header-new {
   .choice-row { grid-template-columns: 1fr; }
 }
 
-/* Save, share, and send on a trip page. Same buttons as the print and copy row. */
+/* Save and Share sit in one row. Share opens the same menu on every screen. */
 .trip-actions { margin: 4px 0 18px; }
 .social-proof { margin: 0; color: var(--muted); font-size: 0.95rem; }
 .trip-actions .actions { margin-top: 10px; }
 .actions button.is-saved { background: #eff6ff; border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.share-wrap { position: relative; }
+.share-menu {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 6px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+.share-menu[hidden] { display: none; }
+.share-menu button {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 9px 12px;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  text-align: left;
+  cursor: pointer;
+}
+.trip-actions .actions > button:focus-visible,
+.trip-actions .share-wrap > button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.18);
+}
+.trip-actions .share-menu button:hover,
+.trip-actions .share-menu button:focus-visible {
+  outline: none;
+  background: #eff6ff;
+  color: var(--accent);
+}
