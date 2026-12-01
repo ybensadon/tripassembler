@@ -5,6 +5,7 @@ from openai import AsyncOpenAI
 from urllib.parse import quote, unquote, urlencode, urlparse
 import asyncio
 import hashlib
+import hmac
 import html
 import httpx
 import json
@@ -238,6 +239,31 @@ _page_mem = {}
 _page_locks = {}
 _catalog = {"key": None, "items": []}
 _popular_slugs = None
+
+# Homepage example trips, in order. Titles and photos come from content/trips.
+HOME_TRIP_SLUGS = (
+    "bangkok-pet-friendly",
+    "london-quiet-romantic-getaway",
+    "hakone-day-trips-from-tokyo",
+    "kyoto-luxury-garden-hotels",
+    "new-york-quiet-romantic-getaway",
+    "santorini-caldera-view-hotels",
+    "maui-with-private-pool",
+    "iceland-luxury-with-ocean-view",
+    "marrakech-luxury-riad-hotels",
+    "paris-on-foot-marais-pantheon",
+    "amsterdam-canal-belt-walkable",
+    "fontainebleau-from-paris",
+)
+# Homepage hero rotation: city hubs with a verified curated Unsplash photo.
+# Hotlinked from images.unsplash.com; no Unsplash API call on page view.
+HOME_HERO_CITIES = ("santorini", "marrakech", "reykjavik", "lisbon", "maui", "tokyo")
+
+# Plan form anti-spam: an empty honeypot field plus a signed render time.
+# A human needs a moment to fill the form; a bot posting straight away does not.
+HONEYPOT_FIELD = "website"
+FORM_MIN_SECONDS = float(os.getenv("FORM_MIN_SECONDS", "2.5"))
+FORM_MAX_AGE_SECONDS = 24 * 3600
 _OLD_TAGLINE_RE = re.compile(r"Assemble the perfect stay", re.I)
 
 _TOKEN_RE = re.compile(r"%%[A-Z_]+%%")
@@ -267,6 +293,9 @@ _STRENGTH_LABELS = [
 _STRENGTH_DONE = "This is enough detail for a strong day-by-day plan."
 _STRENGTH_MAX = 6
 ORIGIN_ERROR = "Add where you're flying or driving from."
+SPAM_ERROR = "Something went wrong. Check your details and press Assemble again."
+FAST_ERROR = "That was quick. Check your details and press Assemble again."
+STALE_ERROR = "This form was open a while. Check your details and press Assemble again."
 _FROM_TO_RE = re.compile(r"(?i)^\s*from\s+(.+?)\s+to\s+(.+?)\s*$")
 _MODE_LABELS = {"fly": "Fly", "drive": "Drive", "either": "Either"}
 _PRIORITY_LABELS = {
@@ -650,6 +679,48 @@ def trip_strength(where="", budget="", who="", must="", when="", interests="", o
             tip = _STRENGTH_TIPS[key]
             break
     return {"score": score, "tip": tip, "label": _STRENGTH_LABELS[score]}
+
+
+def strength_text(strength):
+    """'4 of 6 · Strong', as on the meter."""
+    return f"{strength['score']} of {_STRENGTH_MAX} \u00b7 {strength['label']}"
+
+
+def _form_key():
+    """HMAC key for the form timestamp. Stable across restarts when a secret is set."""
+    seed = os.getenv("FORM_TOKEN_SECRET") or os.getenv("OPENAI_API_KEY") or ""
+    if not seed:
+        seed = _FORM_FALLBACK_SEED
+    return hashlib.sha256(("tripassembler-form|" + seed).encode("utf-8")).digest()
+
+
+_FORM_FALLBACK_SEED = secrets.token_hex(32)
+
+
+def issue_form_token(issued_at=None):
+    """'<unix seconds>.<signature>' for the hidden form_ts field."""
+    stamp = int(time.time() if issued_at is None else issued_at)
+    sig = hmac.new(_form_key(), str(stamp).encode("ascii"), hashlib.sha256).hexdigest()[:24]
+    return f"{stamp}.{sig}"
+
+
+def check_form_token(token, now=None):
+    """'' when the form was rendered by us long enough ago, else a reason."""
+    raw = str(token or "").strip()
+    match = re.fullmatch(r"(\d{9,12})\.([0-9a-f]{24})", raw)
+    if not match:
+        return "missing"
+    stamp = int(match.group(1))
+    expected = hmac.new(_form_key(), match.group(1).encode("ascii"), hashlib.sha256).hexdigest()[:24]
+    if not hmac.compare_digest(expected, match.group(2)):
+        return "invalid"
+    now = time.time() if now is None else now
+    age = now - stamp
+    if age < -60 or age > FORM_MAX_AGE_SECONDS:
+        return "expired"
+    if age < FORM_MIN_SECONDS:
+        return "too_fast"
+    return ""
 
 
 def retry_query(fields):
@@ -3112,6 +3183,9 @@ def meta_description(summary, max_len=155):
     return trip_seo.compose_meta_description({"title": text or "Trip", "summary": text, "location": ""})
 
 
+_DETAIL_KEYS = ("budget", "who", "when", "interests")
+
+
 def render_home(error="", values=None):
     values = present_fields(values or {})
     origin = values.get("origin", "")
@@ -3128,12 +3202,15 @@ def render_home(error="", values=None):
     )
     with open(HOME_TEMPLATE, encoding="utf-8") as handle:
         doc = handle.read()
-    error_html = f'<div class="card error-card"><p>{esc(error)}</p></div>' if error else ""
+    error_html = f'<div class="hp-error" role="alert"><p>{esc(error)}</p></div>' if error else ""
     origin_bad = bool(error) and error == ORIGIN_ERROR
-    label = f"{strength['label']} \u00b7 {strength['score']}/{_STRENGTH_MAX}"
+    details_open = any(values.get(key) for key in _DETAIL_KEYS) or mode != "either" or priority != "fewest_stops"
+    segments = "".join(
+        f'<i class="{"is-on" if index < strength["score"] else ""}"></i>' for index in range(_STRENGTH_MAX)
+    )
     return fill_template(doc, {
         "%%ERROR%%": error_html,
-        "%%HEADER%%": site_header_html(home=True),
+        "%%HEADER%%": site_header_html(home=True, overlay=True),
         "%%BASE_URL%%": html.escape(BASE_URL, quote=True),
         "%%STYLES%%": html.escape(STYLES_HREF, quote=True),
         "%%SITE_HEAD%%": site_head_html(),
@@ -3151,17 +3228,23 @@ def render_home(error="", values=None):
         "%%ORIGIN_INVALID%%": "true" if origin_bad else "false",
         "%%ORIGIN_ERROR_HIDDEN%%": "" if origin_bad else " hidden",
         "%%PRIORITY_HIDDEN%%": " hidden" if mode == "drive" else "",
+        "%%DETAILS_OPEN%%": " open" if details_open else "",
         "%%BUDGET%%": html.escape(values.get("budget", ""), quote=True),
         "%%WHO%%": html.escape(values.get("who", ""), quote=True),
-        "%%MUST%%": html.escape(values.get("must", "")),
+        "%%MUST%%": html.escape(values.get("must", ""), quote=True),
         "%%WHEN%%": html.escape(values.get("when", ""), quote=True),
         "%%INTERESTS%%": html.escape(values.get("interests", ""), quote=True),
         "%%SCORE%%": str(strength["score"]),
-        "%%SCORE_PCT%%": str(round(strength["score"] * 100 / _STRENGTH_MAX)),
-        "%%STRENGTH_LABEL%%": esc(label),
+        "%%SCORE_SEGMENTS%%": segments,
+        "%%STRENGTH_LABEL%%": esc(strength_text(strength)),
         "%%STRENGTH_TIP%%": esc(strength["tip"]),
+        "%%FORM_TS%%": html.escape(issue_form_token(), quote=True),
+        "%%HONEYPOT%%": HONEYPOT_FIELD,
         "%%JSON_LD%%": home_json_ld(),
-        "%%POPULAR_DESTINATIONS%%": popular_destinations_html(),
+        "%%HERO_SLIDES%%": home_hero_html(),
+        "%%HOME_TRIPS%%": home_trip_cards_html(),
+        "%%HUB_STRIP%%": home_hub_strip_html(),
+        "%%HUB_LIST%%": home_hub_list_html(),
         "%%MOST_SAVED%%": most_saved_html(),
     })
 
@@ -5495,13 +5578,8 @@ def desired_path(path):
 def render_not_found():
     """404 with links to real trips. Unknown URLs only; old URLs redirect instead."""
     cards = []
-    try:
-        text = read_text(HOME_TEMPLATE)
-    except OSError:
-        text = ""
     seen = set()
-    for slug in re.findall(r"""href=['\"]/pages/([A-Za-z0-9][A-Za-z0-9_-]{0,180})""", text):
-        slug = slug[:-5] if slug.endswith(".html") else slug
+    for slug in HOME_TRIP_SLUGS:
         slug = follow_redirect(slug.lower())
         if slug in seen or not live_page(slug):
             continue
@@ -5667,15 +5745,22 @@ async def assemble(
     interests: str = Form(""),
     travel_mode: str = Form(""),
     flight_priority: str = Form(""),
-    captcha: str = Form(""),
+    form_ts: str = Form(""),
+    website: str = Form(""),
     request: str = Form(""),
 ):
     fields = present_fields(fields_from(
         where, budget, who, must, when, interests,
         origin=origin, travel_mode=travel_mode, flight_priority=flight_priority,
     ))
-    if str(captcha or "").strip() != "7":
-        return HTMLResponse(render_home("Please answer correctly.", fields), status_code=400)
+    if str(website or "").strip():
+        log.info("assemble: honeypot field filled; not starting a job")
+        return HTMLResponse(render_home(SPAM_ERROR, fields), status_code=400)
+    problem = check_form_token(form_ts)
+    if problem:
+        log.info("assemble: form check failed (%s); not starting a job", problem)
+        message = FAST_ERROR if problem == "too_fast" else STALE_ERROR
+        return HTMLResponse(render_home(message, fields), status_code=400)
     if not fields["where"] or len(fields["where"]) < 2:
         return HTMLResponse(
             render_home("Add a destination so we know where to plan.", fields),
@@ -5843,23 +5928,116 @@ def hub_chip_nav(groups):
     return '<nav class="chips" aria-label="City guides">' + "".join(chips) + "</nav>"
 
 
-def popular_destinations_html():
-    """Homepage cards for the hubs that still need a crawl path from the home page."""
-    tokens = list(trip_seo.POPULAR_HUBS)
-    tokens.sort(key=lambda token: trip_seo.city_profile(token)["display"].casefold())
-    cards = []
-    for token in tokens:
-        profile = trip_seo.city_profile(token)
-        cards.append(
-            f'<a class="example" href="/destinations/{esc(token)}">'
-            f'<strong>{esc(profile["display"])}</strong>'
-            f'<small>{esc(profile["country"])}</small></a>'
+def home_hubs():
+    """City hubs that exist, A to Z: [(token, display, country)]."""
+    groups = destination_groups()
+    ordered = sorted(groups.values(), key=lambda item: (item.get("display") or "").casefold())
+    return [
+        (bucket["token"], bucket.get("display") or bucket["token"], bucket.get("country") or "")
+        for bucket in ordered
+        if bucket.get("hub")
+    ]
+
+
+def _hero_srcset(item):
+    return ", ".join(
+        f"{city_guides.photo_src(item, width)} {width}w" for width in (800, 1400, 2000)
+    )
+
+
+def home_hero_html():
+    """Rotating hero slides. Curated, hotlinked Unsplash photos; the first is a real <img>.
+
+    The other slides carry data-src/data-srcset, which the page script swaps in
+    shortly before each one shows. No Unsplash API call happens on a page view.
+    """
+    hubs = {token: (display, country) for token, display, country in home_hubs()}
+    slides = []
+    for token in HOME_HERO_CITIES:
+        item = city_guides.city_photo(token)
+        if not item or token not in hubs:
+            continue
+        display, country = hubs[token]
+        place = f"{display}, {country}" if country and country.casefold() != display.casefold() else display
+        first = not slides
+        src = html.escape(city_guides.photo_src(item, 2000), quote=True)
+        srcset = html.escape(_hero_srcset(item), quote=True)
+        alt = esc(f"{place}: {item.get('alt') or ''}".rstrip(": "))
+        if first:
+            img = (
+                f'<img src="{src}" srcset="{srcset}" sizes="100vw" alt="{alt}" '
+                'fetchpriority="high" decoding="async">'
+            )
+        else:
+            img = f'<img data-src="{src}" data-srcset="{srcset}" sizes="100vw" alt="{alt}" decoding="async">'
+        state = ' class="hp-slide is-on"' if first else ' class="hp-slide" aria-hidden="true"'
+        who = html.escape(city_guides.photographer_url(item), quote=True)
+        site = html.escape(city_guides.unsplash_url(), quote=True)
+        slides.append(
+            f'<figure{state} data-place="{esc(display)}">{img}'
+            '<figcaption class="hp-credit">'
+            f'<a class="hp-credit-place" href="/destinations/{esc(token)}">{esc(display)}</a>'
+            f' · Photo by <a href="{who}" target="_blank" rel="noopener">{esc(item.get("name"))}</a>'
+            f' on <a href="{site}" target="_blank" rel="noopener">Unsplash</a>'
+            "</figcaption></figure>"
         )
+    return "".join(slides)
+
+
+def _per_day(trip):
+    budget = trip.get("budget") if isinstance(trip.get("budget"), dict) else {}
+    text = " ".join(str(budget.get("per_day_total") or "").split())
+    if "$" not in text or not re.search(r"\d", text):
+        return ""
+    return f"{text} / day"
+
+
+def home_trip_cards_html():
+    """Photo cards for the homepage example trips. Real <a href> on every title."""
+    cards = []
+    seen = set()
+    for slug in HOME_TRIP_SLUGS:
+        slug = follow_redirect(slug)
+        if slug in seen or not live_page(slug):
+            continue
+        seen.add(slug)
+        trip = load_curated(slug) or {"slug": slug, "title": slug.replace("-", " ")}
+        trip["slug"] = slug
+        token = trip_seo.destination_token(slug, trip.get("location") or "")
+        cards.append(trip_card_html(
+            trip, token, photo=city_guides.trip_photo(slug, token), extra_tags=0, price=_per_day(trip),
+        ))
+    return "".join(cards)
+
+
+def home_hub_strip_html():
+    """Round photo chips, one per city hub, scrolling sideways."""
+    chips = []
+    for token, display, _country in home_hubs():
+        item = city_guides.city_card_photo(token)
+        img = photo_img_html(item, 160, 160, "") if item else '<span class="hp-hub-blank" aria-hidden="true"></span>'
+        chips.append(
+            f'<li><a class="hp-hub" href="/destinations/{esc(token)}">{img}<span>{esc(display)}</span></a></li>'
+        )
+    if not chips:
+        return ""
+    return '<ul class="hp-hub-strip" id="hub-strip">' + "".join(chips) + "</ul>"
+
+
+def home_hub_list_html():
+    """Plain-text list of every city guide, above the footer."""
+    items = [
+        f'<li><a href="/destinations/{esc(token)}">{esc(display)}</a></li>'
+        for token, display, _country in home_hubs()
+    ]
+    if not items:
+        return ""
     return (
-        '<h2>Popular destinations</h2>'
-        '<div class="examples" id="popular-destinations">'
-        + "".join(cards)
-        + "</div>"
+        '<nav class="hp-hub-list" id="all-city-guides" aria-labelledby="all-city-guides-title"><div class="wrap">'
+        '<h2 id="all-city-guides-title">All city guides</h2>'
+        f'<ul>{"".join(items)}</ul>'
+        '<p><a href="/destinations">Every destination and itinerary →</a></p>'
+        "</div></nav>"
     )
 
 
@@ -5951,7 +6129,7 @@ def trip_place(trip, token=""):
 
 
 def trip_card_html(trip, token="", photo=None, wiki_image=None, show_place=True,
-                   extra_tags=2, open_link=False, tools=""):
+                   extra_tags=2, open_link=False, tools="", price=""):
     """Photo card for one trip. The title is the link; credits stay clickable."""
     slug = str(trip.get("slug") or "")
     href = html.escape(f"/pages/{slug}.html", quote=True)
@@ -5973,6 +6151,8 @@ def trip_card_html(trip, token="", photo=None, wiki_image=None, show_place=True,
         tags.append(f'<span class="pill">🌙 {esc(nights)}</span>')
     for part in rest[:extra_tags]:
         tags.append(f'<span class="pill">{esc(part)}</span>')
+    if price:
+        tags.append(f'<span class="pill pill-price">{esc(price)}</span>')
     tags_html = f'<div class="trip-card-tags">{"".join(tags)}</div>' if tags else ""
     open_html = '<div class="trip-card-open" aria-hidden="true">Open itinerary →</div>' if open_link else ""
     return (
@@ -7380,11 +7560,7 @@ def city_from_title_or_slug(title, slug):
 def popular_slugs():
     global _popular_slugs
     if _popular_slugs is None:
-        try:
-            text = read_text(HOME_TEMPLATE)
-        except OSError:
-            text = ""
-        _popular_slugs = set(re.findall(r"""href=['\"]/pages/([A-Za-z0-9][A-Za-z0-9_-]{0,180})""", text))
+        _popular_slugs = set(HOME_TRIP_SLUGS)
     return _popular_slugs
 
 

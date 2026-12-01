@@ -21,42 +21,107 @@
 <meta name="twitter:description" content="Tell us your real constraints. We assemble a fresh custom comparison of the best options.">
 <meta name="twitter:image" content="%%BASE_URL%%/og-share.png">
 <script type="application/ld+json">%%JSON_LD%%</script>
-<style>body{margin:0;background:#f8fafc;color:#0f172a;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}</style>
+<style>body{margin:0;background:#FBF8F3;color:#1C1A17;font-family:Inter,system-ui,-apple-system,sans-serif}</style>
 <link rel="stylesheet" href="%%STYLES%%">
 %%SITE_HEAD%%
+<link rel="preconnect" href="https://images.unsplash.com">
 </head>
-<body>
+<body class="site-page home-page">
 %%HEADER%%
-<div class="container">
-  <div class="hero home-hero">
-    <h2>Assemble the perfect Trip</h2>
-    <p>Your constraints. Fresh every time.</p>
-    <p class="lede">Where you’re coming from, a destination, how many nights, who’s coming, a budget, and one must-have are enough for a strong day-by-day plan.</p>
+<section class="hp-hero" aria-labelledby="hp-title">
+  <div class="hp-slides" id="heroSlides">%%HERO_SLIDES%%</div>
+  <div class="hp-hero-copy">
+    <p class="hp-kicker"><span aria-hidden="true"></span>Fresh every time · day-by-day</p>
+    <h2 class="hp-title" id="hp-title">Assemble the <em>perfect</em> trip.</h2>
+    <p class="hp-lede">Your constraints, not a wish list. Where you’re coming from, a destination, how many nights, who’s coming, a budget, and one must-have are enough for a strong day-by-day plan.</p>
   </div>
-  %%ERROR%%
-  <form id="plan" action="/assemble" method="post">
-    <div class="card">
-      <div class="leg-row">
-        <div class="leg">
-          <label for="origin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg> From</label>
-          <input id="origin" type="text" name="origin" value="%%ORIGIN%%" placeholder="City or airport, e.g. San Francisco or SFO" required aria-invalid="%%ORIGIN_INVALID%%" autocomplete="off">
-          <p class="field-error" id="originError"%%ORIGIN_ERROR_HIDDEN%%>Add a city or airport so we can plan how you get there.</p>
-          <div class="chips" role="group" aria-label="Origin suggestions">
-            <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="New York">New York</button>
-            <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="London">London</button>
-            <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="Los Angeles">Los Angeles</button>
-            <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="Chicago">Chicago</button>
-          </div>
-        </div>
-        <div class="leg-arrow" aria-hidden="true">→</div>
-        <div class="leg">
-          <label for="where"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> To</label>
-          <input id="where" type="text" name="where" value="%%WHERE%%" placeholder="City and country, e.g. Lisbon, Portugal" required>
-          <div class="hint">City and country work best. You can also type “from SFO to Lisbon”.</div>
+  <button type="button" class="hp-pause" id="heroPause" aria-pressed="false" aria-controls="heroSlides" hidden>Pause photos</button>
+</section>
+
+<div class="hp-plan-wrap">
+  <form id="plan" class="hp-plan" action="/assemble" method="post">
+    %%ERROR%%
+    <div class="hp-front">
+      <div class="hp-field">
+        <label for="origin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg> From</label>
+        <input id="origin" type="text" name="origin" value="%%ORIGIN%%" placeholder="City or airport, e.g. SFO" required aria-invalid="%%ORIGIN_INVALID%%" autocomplete="off">
+        <p class="field-error" id="originError"%%ORIGIN_ERROR_HIDDEN%%>Add a city or airport so we can plan how you get there.</p>
+        <div class="chips" role="group" aria-label="Origin suggestions">
+          <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="New York">New York</button>
+          <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="London">London</button>
+          <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="Los Angeles">Los Angeles</button>
+          <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="Chicago">Chicago</button>
         </div>
       </div>
-      <div class="choice-row">
-        <div>
+      <div class="hp-field">
+        <label for="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> To</label>
+        <input id="where" type="text" name="where" value="%%WHERE%%" placeholder="City and country, e.g. Kyoto, Japan" required>
+        <div class="hint">City and country work best. You can also type “from SFO to Lisbon”.</div>
+      </div>
+      <div class="hp-field">
+        <label for="must"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> One must-have</label>
+        <input id="must" type="text" name="must" value="%%MUST%%" placeholder="e.g. no car, private pool, quiet at night, pet policy in writing" autocomplete="off">
+        <div class="hint">A deal-breaker, not a wish list.</div>
+      </div>
+    </div>
+    <div class="chips hp-must-chips" role="group" aria-label="Must-have suggestions">
+      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Walkable">Walkable</button>
+      <button type="button" class="chip" data-target="must" data-mode="append" data-value="No car">No car</button>
+      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Private pool">Private pool</button>
+      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Quiet">Quiet</button>
+      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Near beach">Near beach</button>
+      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Pet-friendly">Pet-friendly</button>
+      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Great food scene">Great food scene</button>
+    </div>
+
+    <details class="hp-more" id="moreDetails"%%DETAILS_OPEN%%>
+      <summary><span class="hp-more-title">More details</span> <span class="hp-more-sub">Budget, who’s coming, timing, pace</span></summary>
+      <div class="hp-more-grid">
+        <div class="hp-field">
+          <label for="budget"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Budget</label>
+          <input id="budget" type="text" name="budget" value="%%BUDGET%%" placeholder="Nightly budget, e.g. under $200/night">
+          <div class="chips" role="group" aria-label="Budget suggestions">
+            <button type="button" class="chip" data-target="budget" data-mode="replace" data-value="Under $150/night">Under $150/night</button>
+            <button type="button" class="chip" data-target="budget" data-mode="replace" data-value="$150–300/night">$150–300/night</button>
+            <button type="button" class="chip" data-target="budget" data-mode="replace" data-value="Luxury">Luxury</button>
+          </div>
+          <div class="hint">A nightly range beats “cheap” or “nice”.</div>
+        </div>
+        <div class="hp-field">
+          <label for="who"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> Who’s coming and space needed</label>
+          <input id="who" type="text" name="who" value="%%WHO%%" placeholder="e.g. 2 adults and 1 child, 2 bedrooms">
+          <div class="chips" role="group" aria-label="Travel party suggestions">
+            <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Solo">Solo</button>
+            <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Couple">Couple</button>
+            <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Family with kids">Family with kids</button>
+            <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Group of friends">Group of friends</button>
+          </div>
+          <div class="hint">Plus bedrooms or pets if they change the stay.</div>
+        </div>
+        <div class="hp-field">
+          <label for="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Timing and other notes</label>
+          <input id="when" type="text" name="when" value="%%WHEN%%" placeholder="e.g. 4 nights in early December">
+          <div class="chips" role="group" aria-label="Timing suggestions">
+            <button type="button" class="chip" data-target="when" data-mode="append" data-value="This weekend">This weekend</button>
+            <button type="button" class="chip" data-target="when" data-mode="append" data-value="Next month">Next month</button>
+            <button type="button" class="chip" data-target="when" data-mode="append" data-value="1 week">1 week</button>
+            <button type="button" class="chip" data-target="when" data-mode="append" data-value="Flexible dates">Flexible dates</button>
+          </div>
+          <div class="hint">Nights plus a month or dates. Length is what makes the day-by-day plan.</div>
+        </div>
+        <div class="hp-field">
+          <label for="interests"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg> Pace and interests <span class="optional">optional</span></label>
+          <input id="interests" type="text" name="interests" value="%%INTERESTS%%" placeholder="e.g. relaxed pace, food, museums">
+          <div class="chips" role="group" aria-label="Pace and interest suggestions">
+            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Relaxed pace">Relaxed pace</button>
+            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Packed itinerary">Packed itinerary</button>
+            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Food">Food</button>
+            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Nature">Nature</button>
+            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Museums">Museums</button>
+            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Nightlife">Nightlife</button>
+          </div>
+        </div>
+        <div class="hp-field hp-travel">
           <span class="choice-label" id="modeLabel">Fly or drive</span>
           <div class="segment" role="group" aria-labelledby="modeLabel">
             <button type="button" class="chip" data-target="travel_mode" data-mode="replace" data-value="fly" aria-pressed="%%MODE_FLY%%">Fly</button>
@@ -64,118 +129,63 @@
             <button type="button" class="chip" data-target="travel_mode" data-mode="replace" data-value="either" aria-pressed="%%MODE_EITHER%%">Either</button>
           </div>
           <input type="hidden" id="travel_mode" name="travel_mode" value="%%TRAVEL_MODE%%">
-        </div>
-        <div id="priorityChips"%%PRIORITY_HIDDEN%%>
-          <span class="choice-label" id="priorityLabel">Flight priority</span>
-          <div class="chips" role="group" aria-labelledby="priorityLabel">
-            <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="fewest_stops" aria-pressed="%%PRI_STOPS%%">Fewest stops</button>
-            <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="shortest" aria-pressed="%%PRI_SHORT%%">Shortest trip</button>
-            <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="lowest_price" aria-pressed="%%PRI_PRICE%%">Lowest price</button>
+          <div id="priorityChips"%%PRIORITY_HIDDEN%%>
+            <span class="choice-label" id="priorityLabel">Flight priority</span>
+            <div class="chips" role="group" aria-labelledby="priorityLabel">
+              <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="fewest_stops" aria-pressed="%%PRI_STOPS%%">Fewest stops</button>
+              <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="shortest" aria-pressed="%%PRI_SHORT%%">Shortest trip</button>
+              <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="lowest_price" aria-pressed="%%PRI_PRICE%%">Lowest price</button>
+            </div>
+            <input type="hidden" id="flight_priority" name="flight_priority" value="%%FLIGHT_PRIORITY%%">
           </div>
-          <input type="hidden" id="flight_priority" name="flight_priority" value="%%FLIGHT_PRIORITY%%">
+          <div class="hint">We use From for the flights, a drive, and the ride from the airport.</div>
         </div>
       </div>
-      <div class="hint">From is required. We use it for the flights, a drive, and the ride from the airport.</div>
+    </details>
+
+    <div class="hp-summary" id="planSummary" aria-label="Your plan so far"></div>
+
+    <div class="hp-hp" aria-hidden="true">
+      <label for="%%HONEYPOT%%">Leave this field empty</label>
+      <input id="%%HONEYPOT%%" type="text" name="%%HONEYPOT%%" value="" tabindex="-1" autocomplete="off">
     </div>
-    <div class="card">
-      <label for="budget"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Budget</label>
-      <input id="budget" type="text" name="budget" value="%%BUDGET%%" placeholder="Nightly budget, e.g. under $200/night">
-      <div class="chips" role="group" aria-label="Budget suggestions">
-        <button type="button" class="chip" data-target="budget" data-mode="replace" data-value="Under $150/night">Under $150/night</button>
-        <button type="button" class="chip" data-target="budget" data-mode="replace" data-value="$150–300/night">$150–300/night</button>
-        <button type="button" class="chip" data-target="budget" data-mode="replace" data-value="Luxury">Luxury</button>
+    <input type="hidden" name="form_ts" value="%%FORM_TS%%">
+
+    <div class="hp-plan-foot">
+      <div class="hp-strength">
+        <div id="strengthMeter" class="hp-meter" role="meter" aria-valuemin="0" aria-valuemax="6" aria-valuenow="%%SCORE%%" aria-labelledby="strengthLabel" aria-describedby="strengthTip">%%SCORE_SEGMENTS%%</div>
+        <div class="hp-strength-text"><strong id="strengthLabel">%%STRENGTH_LABEL%%</strong> <span class="hint" id="strengthTip">%%STRENGTH_TIP%%</span></div>
       </div>
-      <div class="hint">A nightly range beats “cheap” or “nice”. Pick one, or type your own.</div>
-    </div>
-    <div class="card">
-      <label for="who"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> Who’s coming and space needed</label>
-      <input id="who" type="text" name="who" value="%%WHO%%" placeholder="e.g. 2 adults and 1 child, 2 bedrooms">
-      <div class="chips" role="group" aria-label="Travel party suggestions">
-        <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Solo">Solo</button>
-        <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Couple">Couple</button>
-        <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Family with kids">Family with kids</button>
-        <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Group of friends">Group of friends</button>
+      <div class="hp-actions">
+        <a class="hp-example" href="/?example=1">Try an example</a>
+        <button type="submit" class="hp-submit">Assemble my trip <span aria-hidden="true">→</span></button>
       </div>
-      <div class="hint">Who’s traveling, plus bedrooms or pets if they change the stay.</div>
-    </div>
-    <div class="card">
-      <label for="must"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Must-haves and vibe</label>
-      <textarea id="must" name="must" rows="2" placeholder="e.g. no car, private pool, quiet at night, pet policy in writing">%%MUST%%</textarea>
-      <div class="chips" role="group" aria-label="Must-have suggestions">
-        <button type="button" class="chip" data-target="must" data-mode="append" data-value="Walkable">Walkable</button>
-        <button type="button" class="chip" data-target="must" data-mode="append" data-value="No car">No car</button>
-        <button type="button" class="chip" data-target="must" data-mode="append" data-value="Private pool">Private pool</button>
-        <button type="button" class="chip" data-target="must" data-mode="append" data-value="Quiet">Quiet</button>
-        <button type="button" class="chip" data-target="must" data-mode="append" data-value="Near beach">Near beach</button>
-        <button type="button" class="chip" data-target="must" data-mode="append" data-value="Pet-friendly">Pet-friendly</button>
-        <button type="button" class="chip" data-target="must" data-mode="append" data-value="Great food scene">Great food scene</button>
-      </div>
-      <div class="hint">Tap any that matter. These are deal-breakers, not a wish list of everything.</div>
-    </div>
-    <div class="card">
-      <label for="when"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Timing and other notes</label>
-      <input id="when" type="text" name="when" value="%%WHEN%%" placeholder="e.g. 5 nights in late September">
-      <div class="chips" role="group" aria-label="Timing suggestions">
-        <button type="button" class="chip" data-target="when" data-mode="append" data-value="This weekend">This weekend</button>
-        <button type="button" class="chip" data-target="when" data-mode="append" data-value="Next month">Next month</button>
-        <button type="button" class="chip" data-target="when" data-mode="append" data-value="1 week">1 week</button>
-        <button type="button" class="chip" data-target="when" data-mode="append" data-value="Flexible dates">Flexible dates</button>
-      </div>
-      <div class="hint">Nights plus a month or dates. Length is what makes the day-by-day plan.</div>
-    </div>
-    <div class="card">
-      <label for="interests"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg> Pace and interests <span class="optional">optional</span></label>
-      <input id="interests" type="text" name="interests" value="%%INTERESTS%%" placeholder="e.g. relaxed pace, food, museums">
-      <div class="chips" role="group" aria-label="Pace and interest suggestions">
-        <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Relaxed pace">Relaxed pace</button>
-        <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Packed itinerary">Packed itinerary</button>
-        <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Food">Food</button>
-        <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Nature">Nature</button>
-        <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Museums">Museums</button>
-        <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Nightlife">Nightlife</button>
-      </div>
-      <div class="hint">Optional. How full the days should be, and what you want more of.</div>
-    </div>
-    <div class="card strength-card">
-      <div class="strength-head">
-        <strong>Trip detail</strong>
-        <span id="strengthLabel">%%STRENGTH_LABEL%%</span>
-      </div>
-      <div id="strengthMeter" class="meter" role="meter" aria-valuemin="0" aria-valuemax="6" aria-valuenow="%%SCORE%%" aria-labelledby="strengthLabel" aria-describedby="strengthTip">
-        <span id="strengthBar" style="width:%%SCORE_PCT%%%"></span>
-      </div>
-      <p class="hint" id="strengthTip">%%STRENGTH_TIP%%</p>
-    </div>
-    <div class="captcha">
-      <label for="captcha">Verification: What is 3 + 4?</label>
-      <input id="captcha" type="text" name="captcha" inputmode="numeric" autocomplete="off" placeholder="Answer" required>
-    </div>
-    <div class="btn-row">
-      <button type="submit" class="btn">Assemble my trip</button>
-      <a class="btn btn-ghost" href="/?example=1">Try an example</a>
     </div>
   </form>
-  <div class="cta">
-    <strong>Looking for inspiration?</strong>
-    Browse popular assemblies below, or see <a href="/destinations">every destination</a>.
-  </div>
-  <div class="examples">
-    <a class='example' href='/pages/bangkok-pet-friendly.html'><strong>Best Pet-Friendly Hotels in Bangkok</strong><small>Bangkok</small></a>
-    <a class='example' href='/pages/london-quiet-romantic-getaway.html'><strong>Quiet Marylebone Hotels, London</strong><small>London</small></a>
-    <a class='example' href='/pages/hakone-day-trips-from-tokyo.html'><strong>Hakone from Tokyo: 4 Nights with One Night in Gora</strong><small>Tokyo</small></a>
-    <a class='example' href='/pages/kyoto-luxury-garden-hotels.html'><strong>Best Luxury Garden Hotels in Kyoto</strong><small>Kyoto</small></a>
-    <a class='example' href='/pages/new-york-quiet-romantic-getaway.html'><strong>Best Quiet Romantic Hotels in New York</strong><small>New York</small></a>
-    <a class='example' href='/pages/santorini-caldera-view-hotels.html'><strong>Best Santorini Caldera View Hotels</strong><small>Santorini</small></a>
-    <a class='example' href='/pages/maui-with-private-pool.html'><strong>Best Wailea Villas with a Private Pool</strong><small>Maui</small></a>
-    <a class='example' href='/pages/iceland-luxury-with-ocean-view.html'><strong>Best Harbor Luxury Hotels in Reykjavik</strong><small>Reykjavik</small></a>
-    <a class='example' href='/pages/marrakech-luxury-riad-hotels.html'><strong>Luxury Riads in the Marrakech Medina</strong><small>Marrakech</small></a>
-    <a class='example' href='/pages/paris-on-foot-marais-pantheon.html'><strong>Paris on Foot: Marais, Sentier, Panthéon</strong><small>Paris</small></a>
-    <a class='example' href='/pages/amsterdam-canal-belt-walkable.html'><strong>Canal Belt Hotels, Amsterdam on Foot</strong><small>Amsterdam</small></a>
-    <a class='example' href='/pages/fontainebleau-from-paris.html'><strong>Fontainebleau Forest Trip from Paris</strong><small>Paris</small></a>
-  </div>
-  %%POPULAR_DESTINATIONS%%
-  %%MOST_SAVED%%
 </div>
+
+<main class="hp-main">
+  <section class="hp-section" aria-labelledby="hp-trips-title">
+    <div class="wrap">
+      <div class="section-head hp-section-head">
+        <div><p class="eyebrow">Popular assemblies</p><h2 class="section-title" id="hp-trips-title">Start from a real trip</h2></div>
+        <a class="hp-all" href="/destinations">All destinations →</a>
+      </div>
+      <div class="trip-cards hp-trips">%%HOME_TRIPS%%</div>
+    </div>
+  </section>
+  <section class="hp-section hp-hubs" aria-labelledby="hp-hubs-title">
+    <div class="wrap">
+      <div class="section-head hp-section-head">
+        <div><p class="eyebrow">City guides</p><h2 class="section-title" id="hp-hubs-title">Where to next</h2></div>
+        <a class="hp-all" href="/destinations">See every city →</a>
+      </div>
+    </div>
+    <div class="hp-strip-wrap">%%HUB_STRIP%%</div>
+  </section>
+  <div class="wrap">%%MOST_SAVED%%</div>
+</main>
+%%HUB_LIST%%
 %%FOOTER%%
 <script>
 (function () {
@@ -231,14 +241,85 @@
 
   function renderStrength() {
     var s = strength();
-    var bar = document.getElementById("strengthBar");
     var meter = document.getElementById("strengthMeter");
     var tip = document.getElementById("strengthTip");
     var label = document.getElementById("strengthLabel");
-    if (bar) bar.style.width = Math.round(s.score * 100 / 6) + "%";
-    if (meter) meter.setAttribute("aria-valuenow", String(s.score));
+    if (meter) {
+      meter.setAttribute("aria-valuenow", String(s.score));
+      var segs = meter.querySelectorAll("i");
+      for (var i = 0; i < segs.length; i++) segs[i].className = i < s.score ? "is-on" : "";
+    }
     if (tip) tip.textContent = s.tip;
-    if (label) label.textContent = s.label + " · " + s.score + "/6";
+    if (label) label.textContent = s.score + " of 6 · " + s.label;
+    renderSummary();
+  }
+
+  function nightsText(text) {
+    var m = text.match(/(\d+)\s*(night|day|week)/i);
+    if (!m) return text.length > 18 ? text.slice(0, 18) + "…" : text;
+    var n = parseInt(m[1], 10);
+    var unit = m[2].toLowerCase();
+    return n + " " + unit + (n === 1 ? "" : "s");
+  }
+
+  function shortText(text, max) {
+    text = text.replace(/\s+/g, " ").trim();
+    return text.length > max ? text.slice(0, max - 1) + "…" : text;
+  }
+
+  function renderSummary() {
+    var box = document.getElementById("planSummary");
+    if (!box) return;
+    var items = [
+      ["origin", "✈︎", "From", 18],
+      ["where", "📍", "To", 24],
+      ["when", "🌙", "Nights", 18],
+      ["who", "👥", "Who", 18],
+      ["budget", "$", "Budget", 18],
+      ["must", "★", "Must-have", 22]
+    ];
+    box.textContent = "";
+    for (var i = 0; i < items.length; i++) {
+      var key = items[i][0];
+      var value = val(key);
+      if (!value && (key === "origin" || key === "where" || key === "must")) continue;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.setAttribute("data-focus", key);
+      if (value) {
+        btn.className = "hp-sum is-set";
+        var icon = document.createElement("span");
+        icon.setAttribute("aria-hidden", "true");
+        icon.textContent = items[i][1] + " ";
+        btn.appendChild(icon);
+        btn.appendChild(document.createTextNode(key === "when" ? nightsText(value) : shortText(value, items[i][3])));
+        btn.setAttribute("aria-label", items[i][2] + ": " + value + ". Edit");
+      } else {
+        btn.className = "hp-sum";
+        btn.textContent = "+ " + items[i][2];
+      }
+      box.appendChild(btn);
+    }
+  }
+
+  function openDetailsIfFilled() {
+    var more = document.getElementById("moreDetails");
+    if (!more || more.open) return;
+    var keys = ["budget", "who", "when", "interests"];
+    for (var i = 0; i < keys.length; i++) if (val(keys[i])) { more.open = true; return; }
+  }
+
+  var summaryBox = document.getElementById("planSummary");
+  if (summaryBox) {
+    summaryBox.addEventListener("click", function (event) {
+      var btn = event.target && event.target.closest ? event.target.closest("[data-focus]") : null;
+      if (!btn) return;
+      var key = btn.getAttribute("data-focus");
+      var more = document.getElementById("moreDetails");
+      var el = document.getElementById(key);
+      if (more && el && more.contains(el)) more.open = true;
+      if (el && el.focus) el.focus();
+    });
   }
 
   function syncPriority() {
@@ -361,11 +442,6 @@
   }
 
   form.addEventListener("submit", function (e) {
-    if (form.captcha && form.captcha.value.trim() !== "7") {
-      alert("Please answer correctly.");
-      e.preventDefault();
-      return;
-    }
     saveDraft();
     var btn = form.querySelector("button[type='submit']");
     if (btn && btn.dataset.submitted === "1") {
@@ -401,12 +477,77 @@
   }
 
   restoreDraft();
+  openDetailsIfFilled();
   syncChips();
   syncPriority();
   renderStrength();
   if ((window.location.hash || "").replace("#", "").toLowerCase() === "origin") {
     var fromBox = document.getElementById("origin");
     if (fromBox && fromBox.focus) fromBox.focus({preventScroll: true});
+  }
+})();
+</script>
+<script>
+(function () {
+  var box = document.getElementById("heroSlides");
+  if (!box) return;
+  var slides = box.querySelectorAll(".hp-slide");
+  if (slides.length < 2) return;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce) return;
+  var pause = document.getElementById("heroPause");
+  var index = 0;
+  var timer = null;
+  var paused = false;
+  var HOLD = 6000;
+
+  function load(slide) {
+    var img = slide && slide.querySelector("img[data-src]");
+    if (!img) return;
+    if (img.getAttribute("data-srcset")) img.srcset = img.getAttribute("data-srcset");
+    img.src = img.getAttribute("data-src");
+    img.removeAttribute("data-src");
+    img.removeAttribute("data-srcset");
+  }
+
+  function ready(slide) {
+    var img = slide.querySelector("img");
+    return !img || (img.complete && img.naturalWidth > 0 && !img.hasAttribute("data-src"));
+  }
+
+  function show(next) {
+    var target = slides[next];
+    if (!ready(target)) {
+      load(target);
+      return;
+    }
+    slides[index].classList.remove("is-on");
+    slides[index].setAttribute("aria-hidden", "true");
+    target.classList.add("is-on");
+    target.removeAttribute("aria-hidden");
+    index = next;
+    load(slides[(index + 1) % slides.length]);
+  }
+
+  function tick() {
+    if (paused || document.hidden) return;
+    show((index + 1) % slides.length);
+  }
+
+  function start() {
+    if (timer) clearInterval(timer);
+    timer = setInterval(tick, HOLD);
+  }
+
+  window.addEventListener("load", function () { load(slides[1]); });
+  start();
+  if (pause) {
+    pause.hidden = false;
+    pause.addEventListener("click", function () {
+      paused = !paused;
+      pause.setAttribute("aria-pressed", paused ? "true" : "false");
+      pause.textContent = paused ? "Play photos" : "Pause photos";
+    });
   }
 })();
 </script>
