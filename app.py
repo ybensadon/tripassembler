@@ -3282,36 +3282,295 @@ ICON_HTML = (
     '<circle cx="12" cy="10" r="3"/></svg></div>'
 )
 
-PROGRESS_PANEL = """
-<div class="card stage-card">
-  <div class="route-wrap" aria-hidden="true">
-    <svg class="route-svg" viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A route being drawn between stops">
-      <path class="route-guide" d="M36 146C78 146 96 70 132 74C176 80 168 132 214 126C260 120 258 58 300 62C338 66 348 112 384 108"></path>
-      <path class="route-line" pathLength="100" d="M36 146C78 146 96 70 132 74C176 80 168 132 214 126C260 120 258 58 300 62C338 66 348 112 384 108"></path>
-      <g class="pin pin-1"><circle cx="36" cy="146" r="8"></circle><circle class="pin-core" cx="36" cy="146" r="3"></circle></g>
-      <g class="pin pin-2"><circle cx="132" cy="74" r="8"></circle><circle class="pin-core" cx="132" cy="74" r="3"></circle></g>
-      <g class="pin pin-3"><circle cx="214" cy="126" r="8"></circle><circle class="pin-core" cx="214" cy="126" r="3"></circle></g>
-      <g class="pin pin-4"><circle cx="300" cy="62" r="8"></circle><circle class="pin-core" cx="300" cy="62" r="3"></circle></g>
-      <g class="pin pin-5"><circle cx="384" cy="108" r="8"></circle><circle class="pin-core" cx="384" cy="108" r="3"></circle></g>
-      <circle class="traveler" cx="0" cy="0" r="5"></circle>
-    </svg>
-  </div>
-  <p class="stage-current" id="stageCurrent" aria-live="polite">Reading your constraints…</p>
-  <ol class="stage-list" id="stageList">
-    <li class="is-on">Reading your constraints…</li>
-    <li>Picking the best area to stay…</li>
-    <li>Finding stays that match…</li>
-    <li>Mapping your stops…</li>
-    <li>Writing your day-by-day plan…</li>
-  </ol>
-</div>
-"""
+ASSEMBLY_STAGES = (
+    "Reading your constraints…",
+    "Picking the best area to stay…",
+    "Finding stays that match…",
+    "Mapping your stops…",
+    "Writing your day-by-day plan…",
+)
+
+_NIGHTS_RE = re.compile(r"(\d+)\s*nights?", re.I)
+_DAYS_RE = re.compile(r"(\d+)\s*days?", re.I)
+_WEEKS_RE = re.compile(r"(\d+)\s*weeks?", re.I)
+_ROUTE_DAY_CAP = 8
+
+
+def place_label(value):
+    """Short label for a route pin: 'Lisbon, Portugal' -> 'Lisbon'."""
+    text = " ".join(str(value or "").split())
+    if not text:
+        return ""
+    return text.split(",")[0].strip()
+
+
+def list_items(value):
+    """Split a form field like 'Walkable, Kitchen' into unique items."""
+    text = str(value or "").strip()
+    if not text:
+        return []
+    parts = re.split(r"\s*[,;/]\s*|\s+and\s+", text, flags=re.I)
+    items = []
+    seen = set()
+    for part in parts:
+        part = " ".join(part.split()).strip(" .")
+        if not part:
+            continue
+        key = part.casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        items.append(part)
+    return items
+
+
+def trip_length_days(when):
+    """How many days the day-by-day plan should cover, from the When field.
+
+    Caps at 30 so a typo does not build a huge route. 0 means we could not tell.
+    """
+    text = str(when or "")
+    nights = _NIGHTS_RE.search(text)
+    if nights:
+        return max(1, min(int(nights.group(1)), 30))
+    days = _DAYS_RE.search(text)
+    if days:
+        return max(1, min(int(days.group(1)), 30))
+    weeks = _WEEKS_RE.search(text)
+    if weeks:
+        return max(1, min(int(weeks.group(1)) * 7, 30))
+    if re.search(r"weekend", text, re.I):
+        return 2
+    return 0
+
+
+def _day_numbers(days, cap=_ROUTE_DAY_CAP):
+    days = int(days or 0)
+    if days <= 0:
+        return []
+    if days <= cap:
+        return list(range(1, days + 1))
+    numbers = [1]
+    inner = cap - 2
+    for i in range(1, inner + 1):
+        number = 1 + int(round(i * (days - 1) / (cap - 1)))
+        if number not in numbers and number != days:
+            numbers.append(number)
+    numbers.append(days)
+    return sorted(set(numbers))
+
+
+def assemble_stops(fields, stops=None):
+    """Route pins: From, then given stops or Day 1..N, then To."""
+    fields = fields or {}
+    pins = []
+    origin = place_label(fields.get("origin"))
+    dest = place_label(fields.get("where"))
+    if origin:
+        pins.append({"label": origin, "kind": "from"})
+    given = []
+    if isinstance(stops, list):
+        given = stops
+    elif isinstance((fields or {}).get("stops"), list):
+        given = fields.get("stops")
+    if given:
+        for i, stop in enumerate(given, 1):
+            if isinstance(stop, dict):
+                label = place_label(stop.get("label") or stop.get("name") or stop.get("title") or "")
+            else:
+                label = place_label(stop)
+            if not label:
+                label = f"Day {i}"
+            pins.append({"label": label, "kind": "stop"})
+    else:
+        for number in _day_numbers(trip_length_days(fields.get("when"))):
+            pins.append({"label": f"Day {number}", "kind": "day"})
+    if dest and dest.casefold() != origin.casefold():
+        pins.append({"label": dest, "kind": "to"})
+    elif dest and not pins:
+        pins.append({"label": dest, "kind": "to"})
+    return pins
+
+
+def assemble_subupdates(fields, days=0):
+    """Rotating lines for the long last step, tied to what the traveler asked for."""
+    fields = fields or {}
+    lines = []
+    for item in list_items(fields.get("must"))[:4]:
+        lines.append(f"Checking '{item}'")
+    for item in list_items(fields.get("interests"))[:3]:
+        lines.append(f"Weaving in {item}")
+    days = int(days or 0) or trip_length_days(fields.get("when"))
+    if days:
+        sample = _day_numbers(days, cap=min(days, 6)) or list(range(1, days + 1))
+        for number in sample:
+            lines.append(f"Day {number} of {days}…")
+    who = " ".join(str(fields.get("who") or "").split())
+    if who:
+        lines.append(f"Matching stays for {who}")
+    budget = " ".join(str(fields.get("budget") or "").split())
+    if budget:
+        lines.append(f"Keeping to {budget}")
+    return lines
+
+
+def assemble_hero(where):
+    """Curated destination photo for the ready moment, or None."""
+    token = trip_seo.destination_token("", where or "")
+    item = city_guides.city_photo(token) if token else None
+    if not item:
+        return None
+    alt = item.get("alt") or place_label(where) or "Destination"
+    return {
+        "src": city_guides.photo_src(item, 1600, 900),
+        "alt": alt,
+        "name": item.get("name") or "",
+        "handle": item.get("handle") or "",
+        "item": item,
+    }
+
+
+def assemble_kicker(fields, days=0):
+    fields = fields or {}
+    origin = place_label(fields.get("origin"))
+    dest = place_label(fields.get("where"))
+    bits = []
+    if origin and dest:
+        bits.append(f"{origin} → {dest}")
+    elif dest:
+        bits.append(dest)
+    elif origin:
+        bits.append(f"From {origin}")
+    days = int(days or 0) or trip_length_days(fields.get("when"))
+    if days:
+        bits.append(trip_seo.plural(days, "night"))
+    who = " ".join(str(fields.get("who") or "").split())
+    if who:
+        bits.append(who)
+    return " · ".join(bits)
+
+
+def _smooth_route_path(points):
+    if not points:
+        return ""
+    if len(points) == 1:
+        x, y = points[0]
+        return f"M{x:.1f} {y:.1f}"
+    if len(points) == 2:
+        (x0, y0), (x1, y1) = points
+        cx = (x0 + x1) / 2
+        cy = (y0 + y1) / 2 - 24
+        return f"M{x0:.1f} {y0:.1f} Q{cx:.1f} {cy:.1f} {x1:.1f} {y1:.1f}"
+    parts = [f"M{points[0][0]:.1f} {points[0][1]:.1f}"]
+    for i in range(len(points) - 1):
+        x0, y0 = points[i]
+        x1, y1 = points[i + 1]
+        mid = x0 + (x1 - x0) / 2
+        parts.append(f"C{mid:.1f} {y0:.1f} {mid:.1f} {y1:.1f} {x1:.1f} {y1:.1f}")
+    return " ".join(parts)
+
+
+def assemble_route_svg(pins):
+    """SVG of the traveler's route. Pins and path are unique to this trip."""
+    pins = list(pins or [])
+    width, height = 640, 280
+    pad_x = 72
+    mid_y = 140
+    amp = 46
+    count = len(pins)
+    if count == 0:
+        pins = [{"label": "Your trip", "kind": "to"}]
+        count = 1
+    points = []
+    for i in range(count):
+        t = 0.5 if count == 1 else i / (count - 1)
+        x = pad_x + t * (width - 2 * pad_x)
+        y = mid_y + amp * _route_wave(t, i, count)
+        points.append((x, y))
+    path = _smooth_route_path(points)
+    aria = _route_aria(pins)
+    guide = (
+        f'<path class="route-guide" d="{path}"></path>'
+        f'<path class="route-line" pathLength="100" d="{path}"></path>'
+    )
+    groups = []
+    for i, (pin, (x, y)) in enumerate(zip(pins, points)):
+        kind = pin.get("kind") or "stop"
+        label = pin.get("label") or ""
+        # Put the label on the outside of the curve so neighboring labels do not meet in the middle.
+        above = points[i][1] < mid_y
+        label_y = y - 28 if above else y + 32
+        groups.append(
+            f'<g class="pin pin-{i + 1} pin-{esc(kind)}" data-index="{i}">'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8"></circle>'
+            f'<circle class="pin-core" cx="{x:.1f}" cy="{y:.1f}" r="3"></circle>'
+            f'<text class="pin-label" x="{x:.1f}" y="{label_y:.1f}" text-anchor="middle">'
+            f"{esc(label)}</text></g>"
+        )
+    traveler = (
+        f'<circle class="traveler" cx="0" cy="0" r="5" '
+        f'style="offset-path: path(\'{path}\')"></circle>'
+    )
+    return (
+        '<div class="route-wrap" aria-hidden="true">'
+        f'<svg class="route-svg assemble-route" viewBox="0 0 {width} {height}" '
+        'xmlns="http://www.w3.org/2000/svg" role="img" '
+        f'aria-label="{esc(aria)}">'
+        + guide
+        + "".join(groups)
+        + traveler
+        + "</svg></div>"
+    )
+
+
+def _route_wave(t, i, count):
+    """Gentle unique-looking vertical offset along the route."""
+    if count == 1:
+        return 0
+    # A soft S-curve, slightly lower at the start and end so labels have room.
+    return (0.15 + 0.85 * (1 - abs(2 * t - 1))) * (1 if i % 2 == 0 else -0.72) * (1 if t < 0.5 else 0.9)
+
+
+def _route_aria(pins):
+    labels = [pin.get("label") or "" for pin in pins if pin.get("label")]
+    if not labels:
+        return "A route being drawn between stops"
+    if len(labels) == 1:
+        return f"Route to {labels[0]}"
+    mid = labels[1:-1]
+    if mid:
+        return f"Route from {labels[0]} to {labels[-1]}, with {', '.join(mid)}"
+    return f"Route from {labels[0]} to {labels[-1]}"
+
+
+def assemble_config(job_id, fields, hero=None, days=0, pin_count=0):
+    fields = fields or {}
+    days = int(days or 0) or trip_length_days(fields.get("when"))
+    payload = {
+        "jobId": job_id or "",
+        "stages": list(ASSEMBLY_STAGES),
+        "days": days,
+        "subupdates": assemble_subupdates(fields, days),
+        "fadeMs": 400,
+        "pinCount": int(pin_count or 0),
+        "hero": None,
+    }
+    if hero and hero.get("src"):
+        payload["hero"] = {
+            "src": hero.get("src") or "",
+            "alt": hero.get("alt") or "",
+        }
+    return payload
+
 
 PROGRESS_SCRIPT = """
 <script>
 (function () {
-  var jobId = "__JOB_ID__";
-  var stages = [
+  var node = document.getElementById("assembleConfig");
+  var cfg = {};
+  try { cfg = node ? JSON.parse(node.textContent) : {}; } catch (err) { cfg = {}; }
+  var jobId = cfg.jobId || "";
+  var stages = cfg.stages || [
     "Reading your constraints…",
     "Picking the best area to stay…",
     "Finding stays that match…",
@@ -3321,6 +3580,43 @@ PROGRESS_SCRIPT = """
   var index = 0;
   var list = document.getElementById("stageList");
   var current = document.getElementById("stageCurrent");
+  var note = document.getElementById("stageNote");
+  var sub = document.getElementById("stageSub");
+  var line = document.querySelector(".assemble-page .route-line");
+  var pins = document.querySelectorAll(".assemble-page .pin");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var fadeMs = typeof cfg.fadeMs === "number" ? cfg.fadeMs : 400;
+  var subTimer = null;
+  var finishing = false;
+
+  function setRoute(ratio) {
+    var offset = String(100 - Math.max(0, Math.min(1, ratio)) * 100);
+    if (line) {
+      line.style.strokeDashoffset = reduce ? "0" : offset;
+    }
+    var n = pins.length;
+    for (var i = 0; i < n; i++) {
+      var lit = reduce || n <= 1 || (i / Math.max(1, n - 1)) <= ratio + 0.001;
+      if (!reduce && n > 1 && ratio <= 0 && i === 0) lit = true;
+      pins[i].classList.toggle("is-lit", lit);
+    }
+  }
+
+  function startSubs() {
+    if (note) note.hidden = false;
+    var msgs = cfg.subupdates || [];
+    if (!sub || !msgs.length) return;
+    var s = 0;
+    sub.hidden = false;
+    function tick() {
+      sub.textContent = msgs[s % msgs.length];
+      s += 1;
+    }
+    tick();
+    if (subTimer) clearInterval(subTimer);
+    subTimer = setInterval(tick, reduce ? 8000 : 3200);
+  }
+
   function paint() {
     if (list) {
       var items = list.querySelectorAll("li");
@@ -3329,10 +3625,13 @@ PROGRESS_SCRIPT = """
         items[i].classList.toggle("is-on", i === index);
       }
     }
-    if (current) current.textContent = stages[index];
+    if (current && !finishing) current.textContent = stages[index];
+    var denom = Math.max(1, stages.length - 1);
+    setRoute(index / denom);
+    if (index === stages.length - 1) startSubs();
   }
+
   paint();
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var stepMs = reduce ? 4000 : 2200;
   var timer = setInterval(function () {
     if (index < stages.length - 1) {
@@ -3342,9 +3641,44 @@ PROGRESS_SCRIPT = """
       clearInterval(timer);
     }
   }, stepMs);
+
+  function showReady(redirect) {
+    if (finishing) return;
+    finishing = true;
+    if (timer) clearInterval(timer);
+    if (subTimer) clearInterval(subTimer);
+    if (current) current.textContent = "Your trip is ready";
+    if (note) note.hidden = true;
+    if (sub) sub.hidden = true;
+    setRoute(1);
+    var ready = document.getElementById("assembleReady");
+    function go() {
+      if (typeof redirect === "string" && redirect.indexOf("/pages/") === 0) {
+        window.location.href = redirect;
+      }
+    }
+    if (!ready) {
+      go();
+      return;
+    }
+    ready.hidden = false;
+    if (reduce) {
+      ready.classList.add("is-in");
+      setTimeout(go, 50);
+      return;
+    }
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        ready.classList.add("is-in");
+        setTimeout(go, fadeMs + 200);
+      });
+    });
+  }
+
   if (!jobId) return;
   var fails = 0;
   function poll() {
+    if (finishing) return;
     fetch("/api/jobs/" + jobId, {headers: {Accept: "application/json"}})
       .then(function (res) {
         if (res.status === 404) {
@@ -3358,7 +3692,7 @@ PROGRESS_SCRIPT = """
         if (!data) return;
         fails = 0;
         if (data.status === "done" && typeof data.redirect === "string" && data.redirect.indexOf("/pages/") === 0) {
-          window.location.href = data.redirect;
+          showReady(data.redirect);
           return;
         }
         if (data.status === "error") {
@@ -3377,6 +3711,59 @@ PROGRESS_SCRIPT = """
 })();
 </script>
 """
+
+
+def progress_panel_html(fields, stops=None):
+    pins = assemble_stops(fields, stops)
+    bits = []
+    for i, label in enumerate(ASSEMBLY_STAGES):
+        css = ' class="is-on"' if i == 0 else ""
+        bits.append(f"<li{css}>{esc(label)}</li>")
+    stages = "".join(bits)
+    return (
+        '<div class="card stage-card assemble-card">'
+        + assemble_route_svg(pins)
+        + '<p class="stage-current" id="stageCurrent" aria-live="polite">'
+        + esc(ASSEMBLY_STAGES[0])
+        + "</p>"
+        + '<p class="stage-note" id="stageNote" hidden>Usually under a minute</p>'
+        + '<p class="stage-sub" id="stageSub" aria-live="polite" hidden></p>'
+        + '<ol class="stage-list" id="stageList">'
+        + stages
+        + "</ol></div>"
+    )
+
+
+def ready_overlay_html(hero):
+    photo = ""
+    credit = ""
+    if hero and hero.get("src"):
+        photo = (
+            '<img class="assemble-ready-photo" id="readyHero" '
+            f'src="{html.escape(hero["src"], quote=True)}" '
+            f'alt="{esc(hero.get("alt") or "")}">'
+        )
+        credit = photo_credit_html(hero.get("item"), "credit")
+    return (
+        '<div class="assemble-ready" id="assembleReady" hidden>'
+        + photo
+        + '<div class="assemble-ready-veil"></div>'
+        + '<p class="assemble-ready-msg">Your trip is ready</p>'
+        + credit
+        + "</div>"
+    )
+
+
+def progress_script_html(job_id, fields, hero=None, days=0, pin_count=0):
+    payload = assemble_config(job_id, fields, hero=hero, days=days, pin_count=pin_count)
+    encoded = json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c")
+    return (
+        '<script type="application/json" id="assembleConfig">'
+        + encoded
+        + "</script>\n"
+        + PROGRESS_SCRIPT
+    )
+
 
 
 def site_footer_html():
@@ -3507,11 +3894,13 @@ def render_assembling(job, job_id=""):
         )
         panel = ""
         recap = ""
-        actions = '<p class="btn-row"><a class="btn" href="/">Assemble a trip</a></p>'
+        actions = '<p class="btn-row"><a class="btn-pill btn-accent" href="/">Assemble a trip</a></p>'
         script = ""
-        head_extra = '<meta name="robots" content="noindex">'
+        head_extra = "<noscript></noscript>"
         status = 404
         page_title = heading
+        overlay = ""
+        kicker = ""
     elif job.get("status") == "error":
         heading = "We couldn't finish that trip"
         intro = job.get("error") or (
@@ -3520,35 +3909,60 @@ def render_assembling(job, job_id=""):
         panel = ""
         recap = recap_html(job.get("fields") or {})
         retry = html.escape(job.get("retry") or "/", quote=True)
-        actions = f'<p class="btn-row"><a class="btn" href="{retry}">Try again</a></p>'
+        actions = f'<p class="btn-row"><a class="btn-pill btn-accent" href="{retry}">Try again</a></p>'
         script = ""
-        head_extra = '<meta name="robots" content="noindex">'
+        head_extra = "<noscript></noscript>"
         status = 200
         page_title = heading
+        overlay = ""
+        kicker = assemble_kicker(job.get("fields") or {})
     else:
+        fields = job.get("fields") or {}
+        days = trip_length_days(fields.get("when"))
+        stops = job.get("stops") if isinstance(job.get("stops"), list) else None
+        hero = assemble_hero(fields.get("where"))
         heading = "Assembling your trip"
         intro = "Your page will open as soon as the plan is ready."
-        panel = PROGRESS_PANEL
-        recap = recap_html(job.get("fields") or {})
+        panel = progress_panel_html(fields, stops)
+        recap = recap_html(fields)
         actions = ""
         safe_id = job_id if re.fullmatch(r"[a-f0-9]{16}", job_id or "") else ""
-        script = PROGRESS_SCRIPT.replace("__JOB_ID__", safe_id)
-        head_extra = '<meta name="robots" content="noindex">\n<noscript><meta http-equiv="refresh" content="3"></noscript>'
+        script = progress_script_html(
+            safe_id, fields, hero=hero, days=days, pin_count=len(assemble_stops(fields, stops))
+        )
+        preload = ""
+        if hero and hero.get("src"):
+            preload = (
+                f'<link rel="preload" as="image" href="{html.escape(hero["src"], quote=True)}">\n'
+            )
+        head_extra = preload + "<noscript><meta http-equiv=\"refresh\" content=\"3\"></noscript>"
         status = 200
         page_title = "Assembling your trip"
+        overlay = ready_overlay_html(hero)
+        kicker = assemble_kicker(fields, days)
+    kicker_html = f'<p class="eyebrow assemble-kicker">{esc(kicker)}</p>' if kicker else ""
     body = (
-        '<div class="container assemble"><div class="hero"><h2>'
+        '<div class="assemble-page"><div class="assemble-wrap">'
+        + kicker_html
+        + "<h1>"
         + esc(heading)
-        + "</h2><p>"
+        + "</h1><p class=\"assemble-intro\">"
         + esc(intro)
-        + "</p></div>"
+        + "</p>"
         + panel
         + recap
         + actions
         + "</div>"
+        + overlay
+        + "</div>"
     )
-    return page_shell(page_title + " | TripAssembler", body, head_extra, script), status
-
+    return site_shell(
+        page_title + " | TripAssembler",
+        body,
+        head_extra,
+        script,
+        robots="noindex",
+    ), status
 
 PAGE_TEMPLATE = """
 <!DOCTYPE html>

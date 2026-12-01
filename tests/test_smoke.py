@@ -902,6 +902,138 @@ class SmokeTests(unittest.TestCase):
         self.assertIn('class="site-header', junk.text)
         self.assertNotIn("perfect stay", junk.text.lower())
 
+    def test_trip_length_days_and_route_pins(self):
+        self.assertEqual(app.trip_length_days("5 nights in June"), 5)
+        self.assertEqual(app.trip_length_days("4 night stay"), 4)
+        self.assertEqual(app.trip_length_days("a long weekend in May"), 2)
+        self.assertEqual(app.trip_length_days("1 week in July"), 7)
+        self.assertEqual(app.trip_length_days("12 days"), 12)
+        self.assertEqual(app.trip_length_days("sometime next year"), 0)
+        self.assertEqual(app.place_label("Lisbon, Portugal"), "Lisbon")
+        self.assertEqual(app.list_items("Walkable, Kitchen"), ["Walkable", "Kitchen"])
+        self.assertEqual(app.list_items("quiet at night"), ["quiet at night"])
+
+        pins = app.assemble_stops({
+            "origin": "New York",
+            "where": "Lisbon, Portugal",
+            "when": "4 nights",
+        })
+        self.assertEqual([pin["label"] for pin in pins], ["New York", "Day 1", "Day 2", "Day 3", "Day 4", "Lisbon"])
+        self.assertEqual(pins[0]["kind"], "from")
+        self.assertEqual(pins[-1]["kind"], "to")
+
+        no_length = app.assemble_stops({"origin": "Boston", "where": "Reykjavik, Iceland", "when": "June"})
+        self.assertEqual([pin["label"] for pin in no_length], ["Boston", "Reykjavik"])
+
+        named = app.assemble_stops(
+            {"origin": "New York", "where": "Lisbon, Portugal"},
+            stops=["Alfama", "Belém"],
+        )
+        self.assertEqual([pin["label"] for pin in named], ["New York", "Alfama", "Belém", "Lisbon"])
+
+        lines = app.assemble_subupdates({
+            "must": "quiet at night, walkable",
+            "interests": "Food",
+            "who": "Couple",
+            "budget": "$150-300/night",
+            "when": "4 nights",
+        })
+        self.assertIn("Checking 'quiet at night'", lines)
+        self.assertIn("Checking 'walkable'", lines)
+        self.assertIn("Day 2 of 4…", lines)
+        self.assertIn("Weaving in Food", lines)
+        self.assertIn("Matching stays for Couple", lines)
+        self.assertIn("Keeping to $150-300/night", lines)
+
+        hero = app.assemble_hero("Lisbon, Portugal")
+        self.assertIsNotNone(hero)
+        self.assertIn("images.unsplash.com", hero["src"])
+        self.assertTrue(hero["name"])
+
+    def test_assembling_screen_uses_real_route_and_design_tokens(self):
+        job_id = "cd" * 8
+        app.JOBS[job_id] = {
+            "status": "working",
+            "redirect": "",
+            "error": "",
+            "retry": "/",
+            "fields": {
+                "origin": "New York",
+                "where": "Lisbon, Portugal",
+                "when": "4 nights in May",
+                "who": "Couple",
+                "must": "quiet at night, walkable",
+                "budget": "$150-300/night",
+                "interests": "Food",
+                "travel_mode": "fly",
+            },
+            "created": time.time(),
+        }
+        page = self.client.get(f"/assembling/{job_id}")
+        self.assertEqual(page.status_code, 200)
+        text = page.text
+        self.assertIn("no-store", page.headers["cache-control"])
+        self.assertIn('class="site-page"', text)
+        self.assertIn("/site.css?", text)
+        self.assertIn("fonts.googleapis.com", text)
+        self.assertIn("Fraunces", text)
+        self.assertIn("Inter", text)
+        self.assertIn('name="robots" content="noindex"', text)
+        self.assertIn("<h1>Assembling your trip</h1>", text)
+        self.assert_heading_order(text, "/assembling")
+        self.assert_new_trip_header(text)
+        self.assertIn("route-line", text)
+        self.assertIn("New York", text)
+        self.assertIn("Lisbon", text)
+        self.assertIn(">Day 1</text>", text)
+        self.assertIn(">Day 2</text>", text)
+        self.assertIn(">Day 4</text>", text)
+        self.assertIn("New York → Lisbon", text)
+        self.assertIn("4 nights", text)
+        self.assertIn("Usually under a minute", text)
+        self.assertIn("Your trip is ready", text)
+        self.assertIn("Writing your day-by-day plan…", text)
+        self.assertIn("Checking 'quiet at night'", text)
+        self.assertIn("Day 2 of 4", text)
+        self.assertIn("assemble-ready", text)
+        self.assertIn("prefers-reduced-motion", text)
+        self.assertIn("images.unsplash.com", text)
+        self.assertIn("Aayush Gupta", text)
+        self.assertIn("utm_source=tripassembler", text)
+        self.assertIn("What you asked for", text)
+        self.assertNotIn("trip_ready", text)
+        config = json.loads(text.split('id="assembleConfig">', 1)[1].split("</script>", 1)[0])
+        self.assertEqual(config["jobId"], job_id)
+        self.assertEqual(config["days"], 4)
+        self.assertEqual(config["fadeMs"], 400)
+        self.assertIn("Checking 'quiet at night'", config["subupdates"])
+        self.assertIn("Day 2 of 4…", config["subupdates"])
+
+        css = self.client.get("/site.css")
+        self.assertEqual(css.status_code, 200)
+        self.assertIn("#D2512B", css.text)
+        self.assertIn("#FBF8F3", css.text)
+        self.assertIn("#F3EDE3", css.text)
+        self.assertIn("#1C1A17", css.text)
+        self.assertIn(".assemble-page", css.text)
+        self.assertIn("prefers-reduced-motion", css.text)
+
+    def test_assembling_uses_stops_when_the_job_has_them(self):
+        job_id = "ef" * 8
+        app.JOBS[job_id] = {
+            "status": "working",
+            "redirect": "",
+            "error": "",
+            "retry": "/",
+            "fields": {"origin": "New York", "where": "Lisbon, Portugal", "when": "4 nights"},
+            "stops": ["Alfama", "Belém"],
+            "created": time.time(),
+        }
+        page = self.client.get(f"/assembling/{job_id}")
+        self.assertIn(">Alfama</text>", page.text)
+        self.assertIn(">Belém</text>", page.text)
+        self.assertNotIn(">Day 1</text>", page.text)
+
     def test_legacy_sitemap_health_and_css(self):
         legacy = self.client.get("/pages/amsterdam-city-center-walkable")
         self.assertEqual(legacy.status_code, 200)
