@@ -30,4 +30,10 @@ Facebook app id used only for Messenger on a desktop browser (`facebook.com/dial
 
 Counts are stored in SQLite next to `INDEX_FILE` (`social_proof.sqlite` on the persistent disk). The anonymous ID is salted and hashed. Raw IP addresses are not stored. Records are deleted after 400 days.
 
-Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path.
+### `UNSPLASH_ACCESS_KEY`
+
+Unsplash API access key for city and area photos on trip pages. When it is set, the page hotlinks `images.unsplash.com` URLs from the API (the `ixid` is kept), shows “Photo by the photographer on Unsplash” with `utm_source=tripassembler&utm_medium=referral` on both links, and pings the photo’s `download_location` on the server. Results are cached in SQLite (`unsplash_cache.sqlite` under `PAGES_DIR`, or `UNSPLASH_CACHE`).
+
+When the key is unset, or the API fails, a trip uses a Wikipedia photo that is at least 400 pixels wide, or a sand card with the stop name. No weather is invented. Golden hour is shown only when the trip has a real date and coordinates.
+
+Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path. `COORD_CACHE` overrides the Wikipedia coordinate cache.

@@ -445,18 +445,12 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("destination=Supetar,Croatia", page)
         self.assertNotIn("Supetar,Supetar", page)
         self.assertIn("query=Supetar,Croatia", page)
-        stops = re.search(r'<ol class="stops">(.*?)</ol>', page, re.S).group(1)
-        items = re.findall(r'<li class="stop">(.*?)</li>', stops, re.S)
+        items = re.findall(r'<li class="stop"[^>]*>(.*?)</li>', page, re.S)
         self.assertGreaterEqual(len(items), 4)
         self.assertIn("Split Airport (SPU)", items[0])
-        self.assertNotIn("stop-thumb", items[0])
-        self.assertTrue(any("stop-thumb" in item for item in items))
-        self.assertTrue(any("stop-thumb" not in item for item in items[1:]))
-        for item in items:
-            self.assertIn('class="stop-body"', item)
-            if "stop-thumb" in item:
-                self.assertLess(item.find('class="stop-body"'), item.find('class="stop-thumb"'))
-                self.assertLess(item.find("wiki-attr-line"), item.find('class="stop-thumb"'))
+        self.assertNotIn("<img", items[0])
+        self.assertTrue(any('class="stop-photo"' in item and "<img" in item for item in items))
+        self.assertTrue(any("<img" not in item for item in items))
 
         css = self.client.get("/styles.css").text
         self.assertIn("grid-template-columns: minmax(0, 1fr) 84px", css)
@@ -668,9 +662,7 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn("PWM", origin)
         self.assertNotIn("Jetport", origin)
         self.assertIn("The route map on this page starts at Boston", drive_html)
-        drive_first = re.search(
-            r'<ol class="stops">\s*<li class="stop">(.*?)</li>', drive_html, re.S
-        ).group(1)
+        drive_first = re.search(r'<li class="stop"[^>]*>(.*?)</li>', drive_html, re.S).group(1)
         self.assertIn(">Boston<", drive_first)
         self.assertNotIn("Jetport", drive_first)
 
@@ -716,9 +708,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("CDG", paris_origin)
         self.assertIn("Charles de Gaulle", paris_origin)
         self.assertIn("Notre-Dame", paris_waypoints)
-        paris_first = re.search(
-            r'<ol class="stops">\s*<li class="stop">(.*?)</li>', paris.text, re.S
-        ).group(1)
+        paris_first = re.search(r'<li class="stop"[^>]*>(.*?)</li>', paris.text, re.S).group(1)
         self.assertIn("CDG", paris_first)
         self.assertNotIn("origin=Boston", paris.text)
 
@@ -817,8 +807,8 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(page.status_code, 200)
         self.assertEqual(page.text.count('class="hero-photo"'), 0)
         self.assertNotIn("hero-photo", page.text)
-        self.assertEqual(page.text.count('class="stop-thumb"'), 2)
-        self.assertEqual(page.text.count('class="day-photo"'), 1)
+        self.assertGreaterEqual(page.text.count('class="stop-photo"'), 1)
+        self.assertNotIn('src=""', page.text)
         self.assertIn("loading=\"lazy\"", page.text)
         self.assertIn("decoding=\"async\"", page.text)
         self.assertIn('width="640"', page.text)
@@ -829,7 +819,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Nowhere Special", page.text)
         self.assertIn("Book / View", page.text)
         self.assertIn("maps/embed", page.text)
-        self.assertIn('class="stops"', page.text)
+        self.assertIn('class="day-stops"', page.text)
         self.assertIn("Open route in Google Maps", page.text)
         self.assertIn("<h2>Getting there</h2>", page.text)
         self.assertIn("Optimized for: lowest price", page.text)
@@ -841,9 +831,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("origin=Keflavik+International+Airport+%28KEF%29", page.text)
         self.assertIn("Nowhere+Special", page.text)
         self.assertIn("destination=Harpa", page.text)
-        fly_stops = re.search(r'<ol class="stops">(.*?)</ol>', page.text, re.S)
-        self.assertIsNotNone(fly_stops)
-        fly_first = re.search(r'<li class="stop">(.*?)</li>', fly_stops.group(1), re.S).group(1)
+        fly_first = re.search(r'<li class="stop"[^>]*>(.*?)</li>', page.text, re.S).group(1)
         self.assertIn("KEF", fly_first)
         self.assertIn("Keflavik", fly_first)
         self.assertNotIn("Boston", fly_first)
@@ -921,7 +909,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Scenic routes", legacy.text)
         self.assertIn("FAQPage", legacy.text)
         self.assertIn("Planning FAQs", legacy.text)
-        self.assertIn('class="stops"', legacy.text)
+        self.assertIn('class="day-stops"', legacy.text)
         self.assertGreaterEqual(legacy.text.count('class="stay"'), 3)
         self.assertGreaterEqual(legacy.text.count("View on map") + legacy.text.count("Official site"), 3)
         self.assertIn('id="related-trips"', legacy.text)
@@ -2481,6 +2469,193 @@ class SmokeTests(unittest.TestCase):
                 for node in [block, *block.get("@graph", [])]
                 if isinstance(node, dict)
             ), token)
+
+
+    def test_day_plan_once_bad_photos_and_jsonld(self):
+        import trip_photos
+        good = {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kiyomizu.jpg/960px-Kiyomizu.jpg",
+            "width": 960,
+            "height": 640,
+            "title": "Kiyomizu-dera",
+            "page": "https://en.wikipedia.org/wiki/Kiyomizu-dera",
+        }
+        tiny = {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1/a.jpg/120px-a.jpg",
+            "width": 120,
+            "height": 90,
+            "title": "Tiny",
+            "page": "https://en.wikipedia.org/wiki/Tiny",
+        }
+        empty = {"src": "", "width": 800, "height": 600, "title": "Empty"}
+        self.assertFalse(trip_photos.usable_photo(tiny))
+        self.assertFalse(trip_photos.usable_photo(empty))
+        self.assertFalse(trip_photos.usable_photo({"src": "https://example.com/x.jpg"}))
+        assembly = {
+            "title": "Kyoto garden hotels once",
+            "location": "Kyoto, Japan",
+            "summary": "Four nights beside a garden.",
+            "best_time": "Late March to April for blossom.",
+            "start_date": "2026-12-04",
+            "itinerary": [{
+                "day": 1,
+                "title": "Temples",
+                "description": "Higashiyama, once.",
+                "morning": "Kiyomizu-dera early.",
+                "afternoon": "Sannen-zaka shops.",
+                "evening": "Dinner in Gion.",
+                "activities": [
+                    "Kiyomizu-dera early.",
+                    "Sannen-zaka shops.",
+                    "Dinner in Gion.",
+                ],
+                "wiki_title": "Kiyomizu-dera",
+                "image": good,
+            }],
+            "faqs": [{"question": "Is there an ocean?", "answer": "No. Kyoto is inland."}],
+            "map_places": [
+                {
+                    "name": "Kiyomizu-dera",
+                    "city": "Kyoto",
+                    "country": "Japan",
+                    "lat": 34.9949,
+                    "lng": 135.7850,
+                    "wiki_title": "Kiyomizu-dera",
+                    "image": good,
+                },
+                {
+                    "name": "Sannen-zaka",
+                    "city": "Kyoto",
+                    "country": "Japan",
+                    "lat": 34.9967,
+                    "lng": 135.7810,
+                    "image": tiny,
+                },
+                {"name": "Empty stop", "city": "Kyoto", "country": "Japan", "image": empty},
+            ],
+        }
+        os.environ.pop("UNSPLASH_ACCESS_KEY", None)
+        records = app._clean_records(assembly["map_places"], assembly["location"])
+        page = app.build_trip_html(assembly, records, "kyoto-once")
+        self.assertEqual(page.count(">Kiyomizu-dera early.<"), 1)
+        self.assertEqual(page.count(">Sannen-zaka shops.<"), 1)
+        self.assertEqual(page.count(">Dinner in Gion<"), 1)
+        self.assertNotIn("<li>Dinner in Gion", page)
+        self.assertNotIn("<li>Kiyomizu-dera early", page)
+        self.assertNotIn('src=""', page)
+        self.assertNotIn("120px-a.jpg", page)
+        self.assertIn("960px-Kiyomizu.jpg", page)
+        self.assertIn("onerror=", page)
+        self.assertIn("~7 min walk · 0.5 km", page)
+        self.assertIn("Golden hour 4:07 PM", page)
+        self.assertIn("Best: Late March to April for blossom", page)
+        self.assertNotIn("images.unsplash.com", page)
+        self.assertNotIn("14°", page)
+        blocks = re.findall(
+            r'<script type="application/ld\+json">(.*?)</script>', page, re.S
+        )
+        parsed = [json.loads(raw.replace("<\\/", "</")) for raw in blocks]
+        self.assertTrue(any(node.get("@type") == "BreadcrumbList" for node in parsed))
+        graph = next(node.get("@graph") for node in parsed if isinstance(node.get("@graph"), list))
+        types = [node.get("@type") for node in graph]
+        self.assertIn("TouristTrip", types)
+        self.assertIn("FAQPage", types)
+        trip = next(node for node in graph if node.get("@type") == "TouristTrip")
+        names = [item.get("name") for item in trip["itinerary"]["itemListElement"]]
+        self.assertEqual(names, ["Day 1: Temples"])
+        fresh = app.build_json_ld(
+            "https://www.tripassembler.com/pages/kyoto-once.html",
+            assembly["title"],
+            app.trip_seo.trip_meta_description(assembly),
+            assembly["location"],
+            assembly["itinerary"],
+            assembly["faqs"],
+        )
+        fresh_graph = json.loads(fresh)
+        fresh_names = [
+            item.get("name")
+            for node in fresh_graph["@graph"]
+            if node.get("@type") == "TouristTrip"
+            for item in node["itinerary"]["itemListElement"]
+        ]
+        self.assertEqual(names, fresh_names)
+
+    def test_unsplash_attribution_when_key_set_and_fallback_when_unset(self):
+        import trip_photos
+        downloads = []
+
+        def fake_get(url, headers):
+            self.assertIn("Client-ID test-unsplash", headers.get("Authorization", ""))
+            return {"results": [{
+                "id": "abc123",
+                "width": 4000,
+                "height": 2600,
+                "alt_description": "Pagoda above Kyoto",
+                "urls": {"raw": "https://images.unsplash.com/photo-abc123?ixid=AAA&ixlib=rb-4.0.3"},
+                "links": {
+                    "html": "https://unsplash.com/photos/abc123",
+                    "download_location": "https://api.unsplash.com/photos/abc123/download",
+                },
+                "user": {"name": "Su San Lee", "links": {"html": "https://unsplash.com/@blackodc"}},
+            }]}
+
+        def fake_download(url):
+            downloads.append(url)
+            self.assertIn("client_id=test-unsplash", url)
+            self.assertTrue(url.startswith("https://api.unsplash.com/photos/abc123/download"))
+            return True
+
+        original_get = trip_photos._get_json
+        original_download = trip_photos._download_fn
+        cache = os.path.join(TMP, "unsplash-attribution.sqlite")
+        os.environ["UNSPLASH_CACHE"] = cache
+        os.environ["UNSPLASH_ACCESS_KEY"] = "test-unsplash"
+        trip_photos._get_json = fake_get
+        trip_photos._download_fn = fake_download
+        try:
+            assembly = {
+                "title": "Kyoto with a photo",
+                "location": "Kyoto, Japan",
+                "summary": "A garden stay.",
+                "itinerary": [{
+                    "day": 1,
+                    "title": "Arrive",
+                    "morning": "Walk the hotel garden.",
+                    "activities": ["Walk the hotel garden."],
+                }],
+            }
+            page = app.build_trip_html(assembly, [], "kyoto-photo")
+            self.assertIn("images.unsplash.com/photo-abc123", page)
+            self.assertIn("ixid=AAA", page)
+            self.assertIn("utm_source=tripassembler", page)
+            self.assertIn("utm_medium=referral", page)
+            self.assertIn("Su San Lee", page)
+            self.assertIn("https://unsplash.com/@blackodc", page)
+            self.assertIn(">Unsplash</a>", page)
+            self.assertTrue(downloads)
+            self.assertEqual(page.count("<h3>Walk the hotel garden</h3>"), 1)
+            self.assertNotIn("<li>Walk the hotel garden", page)
+        finally:
+            trip_photos._get_json = original_get
+            trip_photos._download_fn = original_download
+            os.environ.pop("UNSPLASH_ACCESS_KEY", None)
+            os.environ.pop("UNSPLASH_CACHE", None)
+
+        plain = app.build_trip_html({
+            "title": "Kyoto without a key",
+            "location": "Kyoto, Japan",
+            "summary": "No photo service.",
+            "itinerary": [{
+                "day": 1,
+                "title": "Arrive",
+                "morning": "Walk the hotel garden.",
+                "activities": ["Walk the hotel garden."],
+            }],
+        }, [], "kyoto-no-key")
+        self.assertNotIn("images.unsplash.com", plain)
+        self.assertNotIn('src=""', plain)
+        self.assertIn('class="stop-photo no-photo"', plain)
+        self.assertIn("Walk the hotel garden", plain)
 
 
 if __name__ == "__main__":

@@ -17,7 +17,10 @@ import time
 from datetime import datetime, timezone
 
 import social_proof
+import trip_geo
+import trip_photos
 import trip_seo
+import trip_view
 
 app = FastAPI()
 
@@ -397,6 +400,21 @@ def _styles_version():
 
 STYLES_VERSION = _styles_version()
 STYLES_HREF = f"/styles.css?v={STYLES_VERSION}"
+TRIP_CSS_PATH = os.path.join(STATIC_DIR, "trip.css")
+
+
+def _trip_css_version():
+    if not os.path.isfile(TRIP_CSS_PATH):
+        return "0"
+    digest = hashlib.sha256()
+    with open(TRIP_CSS_PATH, "rb") as handle:
+        for chunk in iter(lambda: handle.read(65536), b""):
+            digest.update(chunk)
+    return digest.hexdigest()[:10]
+
+
+TRIP_CSS_VERSION = _trip_css_version()
+TRIP_CSS_HREF = f"/trip.css?v={TRIP_CSS_VERSION}"
 
 
 def _default_wiki_cache():
@@ -870,7 +888,12 @@ def _clean_records(raw_places, location=""):
         if key in seen:
             continue
         seen.add(key)
-        records.append({"label": label, "wiki_title": wiki})
+        entry = {"label": label, "wiki_title": wiki}
+        if isinstance(item, dict):
+            pair = trip_geo.lat_lng(item)
+            if pair:
+                entry["lat"], entry["lng"] = pair
+        records.append(entry)
 
     return _limit_records(records, MAX_WAYPOINTS + 2)
 
@@ -2395,7 +2418,7 @@ async def attach_images(assembly, records, slug=""):
 
 
 def photo_figure(image, alt, css_class):
-    if css_class not in {"hero-photo", "day-photo"} or not isinstance(image, dict):
+    if css_class not in {"hero-photo", "day-photo"} or not trip_photos.usable_photo(image):
         return ""
     src = safe_url(image.get("src"))
     if not src:
@@ -2426,7 +2449,7 @@ def stop_li_html(label, image=None):
     maps = "https://www.google.com/maps/search/?api=1&query=" + encode_place(label)
     thumb = ""
     attr = ""
-    if isinstance(image, dict):
+    if trip_photos.usable_photo(image):
         src = safe_url(image.get("src"))
         if src:
             try:
@@ -2641,7 +2664,7 @@ def getting_there_to_html(assembly):
         attrs += f' data-origin="{esc(origin)}"'
     if priority:
         attrs += f' data-flight-priority="{esc(priority)}"'
-    parts = [f'<div class="card getting-there"{attrs}>', "<h2>Getting there</h2>"]
+    parts = [f'<div class="card getting-there" id="getting-there"{attrs}>', "<h2>Getting there</h2>"]
     if origin:
         parts.append(f'<p class="getting-origin"><strong>From</strong> {esc(origin)}</p>')
     if priority and mode != "drive":
@@ -2828,12 +2851,13 @@ def attractions_to_html(items):
         image = item.get("image") if isinstance(item.get("image"), dict) else None
         media = ""
         attr = ""
-        if image and safe_url(image.get("src")):
+        if trip_photos.usable_photo(image):
             src = safe_url(image.get("src"))
             alt = esc(image.get("title") or item.get("name"))
             media = (
                 f'<img class="attraction-thumb" src="{src}" width="96" height="96" alt="{alt}" '
-                f'loading="lazy" decoding="async">'
+                f'loading="lazy" decoding="async" '
+                f'onerror="this.parentNode.classList.add(\'no-photo\');this.remove()">'
             )
             page = safe_url(image.get("page"))
             if page:
@@ -2941,11 +2965,12 @@ def itinerary_to_html(itinerary):
         tips = d.get("tips") or ""
         tips_html = f"<p><em>{esc(tips)}</em></p>" if tips else ""
         photo = photo_figure(d.get("image"), str(d.get("title") or "Itinerary day"), "day-photo")
+        # Periods and activities repeat the same plan. Show only one.
+        plan_html = periods or f'<ul>{"".join(lis)}</ul>'
         parts.append(
             f'<div class="day">{photo}<h3>Day {esc(d.get("day", "?"))}: {esc(d.get("title", ""))}</h3>'
             f"{desc_html}"
-            f"{periods}"
-            f'<ul>{"".join(lis)}</ul>'
+            f"{plan_html}"
             f"{tips_html}</div>"
         )
     return "".join(parts)
@@ -3431,65 +3456,72 @@ PAGE_TEMPLATE = """
 <meta name="twitter:title" content="{title_tag}">
 <meta name="twitter:description" content="{meta_desc}">
 {social_extra}
-<style>body{{margin:0;background:#f8fafc;color:#0f172a;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>body{{margin:0;background:#FBF8F3;color:#1C1A17;font-family:Inter,system-ui,sans-serif}}</style>
 <link rel="stylesheet" href="{styles_href}">
+<link rel="stylesheet" href="{trip_css_href}">
 <link rel="preconnect" href="https://www.google.com">
 <link rel="preconnect" href="https://maps.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin>
+{map_head}
 <script type="application/ld+json">{json_ld}</script>
 {breadcrumb_ld}
 </head>
-<body>
+<body class="{body_class}">
 {header}
-<div class="container">
-  {crumbs_html}
-  {hero_html}
-  {icon_html}
-  <h1 class="trip-title">{title}</h1>
-  <p style="color:var(--muted); margin-top:0;"><strong>Location:</strong> {location}</p>
-  {trip_actions_html}
-  <div class="card">
-    <h2 style="margin-top:0;">Key constraints</h2>
-    <p>{constraints}</p>
-    <p>{summary}</p>
-    {facts_html}
+{hero_html}
+{nav_html}
+<main class="trip-layout {layout_class}">
+  <div class="trip-main">
+    <div id="overview">
+      {glance_html}
+      <div class="card">
+        <h2>Key constraints</h2>
+        <p>{constraints}</p>
+        <p>{summary}</p>
+        {facts_html}
+      </div>
+    </div>
+    <div class="itinerary-block" id="itinerary">
+      <h2>Suggested Itinerary</h2>
+      {itinerary_html}
+      {open_route_html}
+    </div>
+    {getting_there_html}
+    {neighborhoods_html}
+    <div class="card" id="stays">
+      <h2>Recommended Stays</h2>
+      {hotels_html}
+    </div>
+    {attractions_html}
+    {routes_html}
+    <div class="card">
+      <h2>Getting Around</h2>
+      <p>{transport}</p>
+    </div>
+    {food_html}
+    {tips_html}
+    <div class="card">
+      <h2>Budget Notes</h2>
+      <p>{budget_notes}</p>
+    </div>
+    {faqs_html}
+    {more_city_html}
+    {related_html}
+    <div class="actions">
+      <button type="button" data-action="print">Print / Save PDF</button>
+    </div>
+    <div class="cta">
+      <a class='btn' href='/' style='width:auto;'>Assemble another trip</a>
+    </div>
   </div>
-  {getting_there_html}
-  {neighborhoods_html}
-  <div class="card">
-    {map_html}
-  </div>
-  <div class="card">
-    <h2>Recommended Stays</h2>
-    {hotels_html}
-  </div>
-  <div class="card">
-    <h2>Suggested Itinerary</h2>
-    {itinerary_html}
-  </div>
-  {attractions_html}
-  {routes_html}
-  <div class="card">
-    <h2>Getting Around</h2>
-    <p>{transport}</p>
-  </div>
-  {food_html}
-  {tips_html}
-  <div class="card">
-    <h2>Budget Notes</h2>
-    <p>{budget_notes}</p>
-  </div>
-  {faqs_html}
-  {more_city_html}
-  {related_html}
-  <div class="actions">
-    <button type="button" data-action="print">Print / Save PDF</button>
-  </div>
-  <div class="cta">
-    <a class='btn' href='/' style='width:auto;'>Assemble another trip</a>
-  </div>
-</div>
+  {map_aside}
+</main>
+{map_sheet}
 {footer}
+{map_script}
 <!-- ta-enhanced v3 -->
 </body>
 </html>
@@ -3906,9 +3938,16 @@ TRIP_ACTIONS_SCRIPT = """<script id="trip-actions-script">
     var on = list.indexOf(slug) !== -1;
     var buttons = root.querySelectorAll('[data-action="save"]');
     for (var i = 0; i < buttons.length; i++) {
+      if (buttons[i].getAttribute("data-heart") === "1") continue;
       buttons[i].textContent = on ? "Saved" : "Save";
       buttons[i].setAttribute("aria-pressed", on ? "true" : "false");
       if (buttons[i].classList) buttons[i].classList.toggle("is-saved", on);
+    }
+    var hearts = document.querySelectorAll('[data-heart="1"]');
+    for (var h = 0; h < hearts.length; h++) {
+      hearts[h].textContent = on ? "♥" : "♡";
+      hearts[h].setAttribute("aria-pressed", on ? "true" : "false");
+      if (hearts[h].classList) hearts[h].classList.toggle("is-saved", on);
     }
   }
 
@@ -4313,19 +4352,170 @@ def most_saved_html(city_token=None, limit=6):
     )
 
 
+_coord_cache = {}
+_coord_loaded = False
+
+
+def _coord_cache_path():
+    override = (os.getenv("COORD_CACHE") or "").strip()
+    if override:
+        return override
+    return os.path.join(os.path.dirname(WIKI_CACHE_PATH) or ".", "coord_cache.json")
+
+
+def _load_coord_cache():
+    global _coord_loaded, _coord_cache
+    if _coord_loaded:
+        return
+    _coord_loaded = True
+    _coord_cache = {}
+    try:
+        with open(_coord_cache_path(), encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return
+    if isinstance(data, dict):
+        _coord_cache = data
+
+
+def _save_coord_cache():
+    try:
+        path = _coord_cache_path()
+        directory = os.path.dirname(path)
+        if directory:
+            os.makedirs(directory, exist_ok=True)
+        with open(path, "w", encoding="utf-8") as handle:
+            json.dump(_coord_cache, handle)
+    except OSError:
+        log.warning("could not store coordinate cache", exc_info=True)
+
+
+def _pair_from_page(page):
+    if not isinstance(page, dict) or "missing" in page:
+        return None
+    coords = page.get("coordinates") or []
+    if not isinstance(coords, list) or not coords or not isinstance(coords[0], dict):
+        return None
+    pair = trip_geo.lat_lng({"lat": coords[0].get("lat"), "lng": coords[0].get("lon")})
+    if not pair:
+        return None
+    return {"lat": pair[0], "lng": pair[1]}
+
+
+def _remember_coordinates(data, titles):
+    """Store Wikipedia coordinates for each requested title. Missing stays None."""
+    pages = ((data or {}).get("query") or {}).get("pages") if isinstance(data, dict) else None
+    by_title = {}
+    if isinstance(pages, dict):
+        for page in pages.values():
+            if isinstance(page, dict) and page.get("title"):
+                by_title[_norm_title(page.get("title"))] = _pair_from_page(page)
+    for title in titles:
+        key = _norm_title(title)
+        if key in by_title:
+            _coord_cache[key] = by_title[key]
+            continue
+        match = None
+        for page_key, value in by_title.items():
+            if key and page_key and (key in page_key or page_key in key):
+                match = value
+                break
+        _coord_cache[key] = match
+
+
+def _coord_titles(assembly, records):
+    titles = []
+
+    def add(title):
+        title = opt_text(title, 160)
+        if title and title not in titles:
+            titles.append(title)
+
+    for record in records or []:
+        if not isinstance(record, dict) or trip_geo.lat_lng(record):
+            continue
+        add(record.get("wiki_title"))
+        if not record.get("wiki_title"):
+            head = str(record.get("label") or "").split(",")[0].strip()
+            if head and "." not in head and len(head) <= 80:
+                add(head)
+    if isinstance(assembly, dict):
+        for day in assembly.get("itinerary") or []:
+            if isinstance(day, dict) and not trip_geo.lat_lng(day):
+                add(day.get("wiki_title"))
+        for item in assembly.get("attractions") or []:
+            if isinstance(item, dict) and not trip_geo.lat_lng(item):
+                add(item.get("wiki_title"))
+        add(assembly.get("location"))
+    return titles[:20]
+
+
+async def attach_coordinates(assembly, records):
+    """Copy coordinates already on the trip, or from a Wikipedia article we already know.
+
+    There is no geocoder in this app. A stop with no coordinates is left off the map.
+    """
+    titles = _coord_titles(assembly, records)
+    if not titles:
+        return
+    _load_coord_cache()
+    pending = [title for title in titles if _norm_title(title) not in _coord_cache]
+    if pending:
+        try:
+            async with wiki_client() as http:
+                for start in range(0, len(pending), 16):
+                    chunk = pending[start:start + 16]
+                    data = await _get_json(http, WIKI_API, {
+                        "action": "query",
+                        "titles": "|".join(chunk),
+                        "prop": "coordinates",
+                        "format": "json",
+                        "redirects": "1",
+                    })
+                    _remember_coordinates(data, chunk)
+            _save_coord_cache()
+        except Exception:
+            log.warning("coordinate lookup failed", exc_info=True)
+
+    def apply(obj, title):
+        if not isinstance(obj, dict) or trip_geo.lat_lng(obj):
+            return
+        stored = _coord_cache.get(_norm_title(title))
+        pair = trip_geo.lat_lng(stored) if isinstance(stored, dict) else None
+        if pair:
+            obj["lat"], obj["lng"] = pair
+
+    for record in records or []:
+        if isinstance(record, dict):
+            apply(record, record.get("wiki_title") or str(record.get("label") or "").split(",")[0])
+    if isinstance(assembly, dict):
+        for day in assembly.get("itinerary") or []:
+            if isinstance(day, dict):
+                apply(day, day.get("wiki_title"))
+        for item in assembly.get("attractions") or []:
+            if isinstance(item, dict):
+                apply(item, item.get("wiki_title"))
+        apply(assembly, assembly.get("location"))
+
+
 def build_trip_html(assembly, records, slug):
     """The shared trip page. Generated trips and curated legacy trips both use it."""
     title = str(assembly.get("title") or "").strip() or "Your trip assembly"
     location = str(assembly.get("location") or "").strip()
     records = route_records(assembly, records)
     labels = [record["label"] for record in records]
-    map_url, open_url = build_map_urls(labels, location)
-    map_html = map_block_html(records, location, map_url, open_url, route=len(labels) >= 2)
+    _map_url, open_url = build_map_urls(labels, location)
+    points = trip_view.map_points(records, assembly)
+    route = {
+        "mode": trip_route_mode(assembly),
+        "origin": traveler_origin(assembly),
+        "airport": arrival_airport(assembly) or {},
+    }
     hotels = assembly.get("hotels") if isinstance(assembly.get("hotels"), list) else []
     itinerary = assembly.get("itinerary") if isinstance(assembly.get("itinerary"), list) else []
     faqs = assembly.get("faqs") if isinstance(assembly.get("faqs"), list) else []
     hotels_html = hotels_to_html(hotels)
-    itinerary_html = itinerary_to_html(itinerary)
+    itinerary_html = trip_view.timeline_html(assembly, records, encode_place)
     faqs_html = faqs_to_html(faqs)
     if faqs_html:
         faqs_html = f'<div class="card">{faqs_html}</div>'
@@ -4357,25 +4547,36 @@ def build_trip_html(assembly, records, slug):
     elif not isinstance(raw_constraints, list):
         raw_constraints = []
     constraints = ", ".join(str(item) for item in raw_constraints if str(item).strip())
+    center = list(points)
+    located = trip_geo.lat_lng(assembly)
+    if not center and located:
+        center = [{"lat": located[0], "lng": located[1]}]
+    hero_html = trip_view.hero_html(assembly, records, route, center, crumbs_html)
+    body_class = "trip-page cover-photo" if "trip-hero has-photo" in hero_html else "trip-page"
+    fragments = trip_view.map_fragments(points, open_url, _map_url, route=len(labels) >= 2)
+    actions = trip_actions_block(slug, absolute_public_url(image_url))
     return PAGE_TEMPLATE.format(
-        title=esc(title),
         title_tag=esc(document_title(title)),
         meta_desc=esc(desc),
         page_url=esc(page_url),
         json_ld=json_ld,
         styles_href=html.escape(STYLES_HREF, quote=True),
+        trip_css_href=html.escape(TRIP_CSS_HREF, quote=True),
         social_extra=social_extra,
-        hero_html="",
-        icon_html=ICON_HTML,
-        location=esc(location),
+        map_head=fragments["head"],
+        body_class=body_class,
+        hero_html=hero_html,
+        nav_html=trip_view.nav_html(assembly, actions),
+        layout_class=fragments["layout"],
+        glance_html=trip_view.glance_html(assembly, route),
         constraints=esc(constraints),
         summary=esc(summary),
         facts_html=facts_to_html(assembly),
+        itinerary_html=itinerary_html,
+        open_route_html=fragments["open"],
         getting_there_html=getting_there_to_html(assembly),
         neighborhoods_html=neighborhoods_to_html(assembly.get("neighborhoods")),
-        map_html=map_html,
         hotels_html=hotels_html,
-        itinerary_html=itinerary_html,
         attractions_html=attractions_to_html(assembly.get("attractions")),
         routes_html=routes_to_html(assembly.get("scenic_routes")),
         transport=esc(assembly.get("transport", "")),
@@ -4385,11 +4586,12 @@ def build_trip_html(assembly, records, slug):
         faqs_html=faqs_html,
         more_city_html=more_city,
         related_html=related_html,
-        crumbs_html=crumbs_html,
         breadcrumb_ld=breadcrumb_script(crumbs),
         header=site_header_html(),
         footer=site_footer_html(),
-        trip_actions_html=trip_actions_block(slug, absolute_public_url(image_url)),
+        map_aside=fragments["aside"],
+        map_sheet=fragments["sheet"],
+        map_script=fragments["script"],
     )
 
 
@@ -4441,11 +4643,14 @@ async def run_job(job_id, request_text):
     try:
         assembly = await generate_assembly(request_text)
         apply_traveler(assembly, job.get("fields") or {})
-        records = _clean_records(assembly.get("map_places"), assembly.get("location") or "")
+        records = route_records(
+            assembly, _clean_records(assembly.get("map_places"), assembly.get("location") or "")
+        )
         title = str(assembly.get("title") or "").strip() or "Your trip assembly"
         created_at = datetime.now(timezone.utc)
         slug = f"{slugify(title)}-{created_at.strftime('%Y%m%d%H%M')}-{secrets.token_hex(2)}"
         await attach_images(assembly, records, slug=slug)
+        await attach_coordinates(assembly, records)
         await attach_hotel_images(assembly.get("hotels") or [])
         job["redirect"] = persist_assembly(assembly, records, slug=slug, created_at=created_at)
         job["status"] = "done"
@@ -4650,7 +4855,7 @@ async def cache_headers(request, call_next):
     if response.status_code != 200:
         return response
     path = request.url.path
-    if path == "/styles.css" or (path.startswith("/pages/") and path not in {"/pages", "/pages/"}):
+    if path in {"/styles.css", "/trip.css"} or (path.startswith("/pages/") and path not in {"/pages", "/pages/"}):
         # Trip HTML sets a short max-age itself because the saved/shared count is live.
         # A versioned stylesheet sets a longer Cache-Control itself.
         response.headers.setdefault("Cache-Control", "public, max-age=86400")
@@ -5332,6 +5537,17 @@ async def styles_css(v: str = ""):
     else:
         cache = "public, max-age=86400"
     return FileResponse(STYLES_PATH, media_type="text/css", headers={"Cache-Control": cache})
+
+
+@app.get("/trip.css")
+async def trip_css(v: str = ""):
+    if not os.path.isfile(TRIP_CSS_PATH):
+        return HTMLResponse(render_simple("Page not found", "That file is not here."), status_code=404)
+    if v:
+        cache = "public, max-age=31536000, immutable"
+    else:
+        cache = "public, max-age=86400"
+    return FileResponse(TRIP_CSS_PATH, media_type="text/css", headers={"Cache-Control": cache})
 
 
 # City -> (country, region) for legacy slugs, whose titles name a place but not a country.
@@ -6327,8 +6543,9 @@ async def serve_page(slug: str, request: Request):
     if curated:
         try:
             location = str(curated.get("location") or "")
-            records = _clean_records(curated.get("map_places"), location)
+            records = route_records(curated, _clean_records(curated.get("map_places"), location))
             await attach_images(curated, records, slug=name)
+            await attach_coordinates(curated, records)
             return trip_page_response(build_trip_html(curated, records, name), name)
         except Exception:
             log.exception("curated render failed for %s", name)
