@@ -3039,7 +3039,8 @@ class SmokeTests(unittest.TestCase):
     def test_round2_index_guide_about_privacy_and_404(self):
         index = self.client.get("/destinations")
         self.assertIn("Where to <em>next</em>", index.text)
-        self.assertIn('class="dest-chip" data-tag="family"', index.text)
+        self.assertNotIn('data-tag="family"', index.text)
+        self.assertIn('class="dest-chip" data-tag="pets"', index.text)
         self.assertIn("CollectionPage", index.text)
         self.assertIn("Every itinerary, A to Z by city", index.text)
         self.assertIn("/pages/hakone-day-trips-from-tokyo.html", index.text)
@@ -3111,6 +3112,63 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(css.status_code, 200)
         self.assertIn("text/css", css.headers["content-type"])
         self.assertIn("--ta-accent: #D2512B", css.text)
+
+    def test_content_rewrite_step1_home_chips_and_tags(self):
+        import city_guides
+
+        home = self.client.get("/").text
+        plain = re.sub(r"<[^>]+>", " ", home)
+        self.assertNotRegex(plain, r"(?i)family hotels with kitchens|family[- ]friendly with kitchen")
+        self.assertNotIn('data-value="Kitchen"', home)
+        self.assertIn('data-value="No car"', home)
+        self.assertIn('data-value="Private pool">Private pool<', home)
+        self.assertIn('data-value="Family with kids"', home)
+        self.assertIn("e.g. no car, private pool, quiet at night, pet policy in writing", home)
+        self.assertNotIn("Kitchen", app.EXAMPLE_FIELDS["must"])
+        self.assertIn("No car", app.EXAMPLE_FIELDS["must"])
+        for card in ("london-quiet-romantic-getaway", "new-york-quiet-romantic-getaway",
+                     "santorini-caldera-view-hotels", "iceland-luxury-with-ocean-view",
+                     "marrakech-luxury-riad-hotels", "bangkok-pet-friendly", "maui-with-private-pool"):
+            self.assertIn(card, home, card)
+        self.assertNotIn("london-budget-hotels.html", home)
+        self.assertNotIn("cancun-luxury-with-ocean-view.html", home)
+
+        index = self.client.get("/destinations").text
+        self.assertNotIn("Family &amp; kitchens", index)
+        self.assertNotIn("Family & kitchens", index)
+        self.assertNotIn("family", dict(city_guides.TAGS))
+
+        kitchen_only = {
+            "slug": "zz-apartment-with-kitchen",
+            "who": "Two friends who want to cook breakfast.",
+            "constraints": ["Kitchen in the unit", "Full kitchen, not a kettle"],
+            "hook": "4 nights · Apartment kitchen",
+        }
+        self.assertNotIn("family", city_guides.trip_tags(kitchen_only))
+        for slug in app.curated_slugs():
+            trip = app.load_curated(slug)
+            self.assertNotIn("family", city_guides.trip_tags(trip), slug)
+        for token, line in trip_seo_blurbs():
+            self.assertNotRegex(line, r"(?i)\bfamily (week|kitchen|trip)", token)
+
+
+
+def trip_seo_blurbs():
+    import hub_copy
+    import trip_seo
+
+    rows = []
+    for name in dir(trip_seo):
+        value = getattr(trip_seo, name)
+        if isinstance(value, dict) and value and all(isinstance(v, str) for v in value.values()):
+            rows.extend(value.items())
+    for name in dir(hub_copy):
+        value = getattr(hub_copy, name)
+        if isinstance(value, dict):
+            rows.extend((k, v) for k, v in value.items() if isinstance(v, str))
+        elif isinstance(value, str):
+            rows.append((name, value))
+    return rows
 
 
 if __name__ == "__main__":
