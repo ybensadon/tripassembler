@@ -618,7 +618,7 @@ def hub_intro(display, country, trips):
         except (TypeError, ValueError):
             continue
     if nights and min(nights) == max(nights):
-        length = f"{min(nights)} nights"
+        length = plural(min(nights), "night")
     elif nights:
         length = f"{min(nights)} to {max(nights)} nights"
     else:
@@ -626,7 +626,7 @@ def hub_intro(display, country, trips):
     place = display if not country or country.casefold() == display.casefold() else f"{display}, {country}"
     paragraphs = []
     paragraphs.append(
-        f"{place} has {len(trips)} itineraries on TripAssembler. "
+        f"{place} has {plural(len(trips), 'itinerary')} on TripAssembler. "
         f"Each one is a different constraint, not a copy of the same city guide with the title changed. "
         f"The plans run {length}. They name neighborhoods and hotels, and they say when a popular request "
         f"does not fit this place."
@@ -803,7 +803,8 @@ def privacy_meta():
 
 def destinations_meta(count, hub_count):
     text = (
-        f"Browse {count} TripAssembler itineraries across {hub_count} city guides. "
+        f"Browse {plural(count, 'TripAssembler itinerary', 'TripAssembler itineraries')} "
+        f"across {plural(hub_count, 'city guide')}. "
         f"Each guide covers where to stay, how many nights, and the trips published for that place."
     )
     text = " ".join(text.split())
@@ -867,3 +868,19 @@ _CITY_ACCESS = {
 def city_access(token):
     """One short paragraph on how people actually arrive. Empty if we have not written it."""
     return _CITY_ACCESS.get(token or "", "")
+
+
+def plural(count, singular, many=None):
+    """'1 itinerary', '2 itineraries'. Counts that are not numbers read as many."""
+    try:
+        number = int(count)
+    except (TypeError, ValueError):
+        number = None
+    if many is None:
+        if singular.endswith("y") and singular[-2:-1] not in "aeiou":
+            many = singular[:-1] + "ies"
+        else:
+            many = singular + "s"
+    word = singular if number == 1 else many
+    shown = f"{number:,}" if number is not None else str(count)
+    return f"{shown} {word}"

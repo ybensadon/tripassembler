@@ -239,9 +239,9 @@ CHANGES = {
     "tokyo-family-friendly-with-kitchen": (None, "Family Hotels with Kitchens in Tokyo", None, None),
     "tokyo-mountain-or-nature-view": (
         "hakone-day-trips-from-tokyo",
-        "Hakone Day Trip from Tokyo (or One Night in Gora)",
+        "Hakone from Tokyo: 4 Nights with One Night in Gora",
         "A Fuji view from a Shinjuku window is rare and usually a cloud. This trip puts the mountain day in Hakone or Kawaguchiko and keeps Meiji Jingu for the city morning.",
-        "4 nights · Hakone, not a city window",
+        "4 nights · Three in Tokyo, one in a Gora ryokan",
     ),
     "tulum-pet-friendly": (None, "Pet-Friendly Tulum? Beach Hotels and the Pet Rules", None, None),
     "tulum-quiet-romantic-getaway": (None, "Best Quiet Romantic Hotels in Tulum", None, None),

@@ -317,13 +317,13 @@ class SmokeTests(unittest.TestCase):
         self.assertIn('action="/assemble"', text)
         self.assertIn("role=\"meter\"", text)
         self.assertIn("Add a destination so we know where to plan.", text)
-        self.assertIn("Assemble the perfect Trip", text)
+        self.assertIn('class="site-header', text)
         self.assertNotIn("perfect stay", text.lower())
         self.assertNotIn("Most-saved trips", text)
         self.assertNotIn("Saved or shared by", text)
         self.assertIn(f"/styles.css?v={app.STYLES_VERSION}", text)
         self.assertIn("Best Pet-Friendly Hotels in Bangkok", text)
-        self.assertIn("logo-svg", text)
+        self.assertIn("site-brand-mark", text)
         self.assertIn("required", text)
 
     def test_example_and_strength_tip(self):
@@ -842,7 +842,7 @@ class SmokeTests(unittest.TestCase):
         self.assert_heading_order(page.text, "generated")
         self.assertIn("TouristTrip", page.text)
         self.assertIn("FAQPage", page.text)
-        self.assertIn("Assemble the perfect Trip", page.text)
+        self.assertIn('class="site-header', page.text)
         self.assertNotIn("perfect stay", page.text.lower())
         self.assertEqual(page.text.count('id="related-trips"'), 1)
         related = page.text.split('id="related-trips"', 1)[1].split("</section>", 1)[0]
@@ -898,7 +898,7 @@ class SmokeTests(unittest.TestCase):
         junk = self.client.get("/assembling/not-a-job")
         self.assertEqual(junk.status_code, 404)
         self.assertIn("restarted", junk.text.lower())
-        self.assertIn("Assemble the perfect Trip", junk.text)
+        self.assertIn('class="site-header', junk.text)
         self.assertNotIn("perfect stay", junk.text.lower())
 
     def test_legacy_sitemap_health_and_css(self):
@@ -943,7 +943,7 @@ class SmokeTests(unittest.TestCase):
 
     def assert_enhanced_page(self, text, require_stops=False, slug=""):
         self.assertNotIn('class="hero-photo"', text)
-        self.assertIn("Assemble the perfect Trip", text)
+        self.assertIn('class="site-header', text)
         self.assertNotIn("perfect stay", text.lower())
         self.assertEqual(text.count('id="related-trips"'), 1)
         self.assertNotIn("More trip assemblies", text)
@@ -1091,7 +1091,7 @@ class SmokeTests(unittest.TestCase):
             self.assertEqual(repeat_disk.status_code, 200)
             self.assertEqual(len(WIKI_CALLS), calls_after)
             self.assertEqual(repeat_disk.text.count('id="related-trips"'), 1)
-            self.assertIn("Assemble the perfect Trip", repeat_legacy.text)
+            self.assertIn('class="site-header', repeat_legacy.text)
 
             sitemap = self.client.get("/sitemap.xml")
             self.assertEqual(sitemap.status_code, 200)
@@ -1145,7 +1145,7 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertIn("Old Porto notes", response.text)
         self.assertIn("The cellars are still in this page.", response.text)
-        self.assertIn("Assemble the perfect Trip", response.text)
+        self.assertIn('class="site-header', response.text)
         self.assertNotIn("perfect stay", response.text.lower())
         self.assertNotIn("hero-photo", response.text)
         self.assertNotIn("wiki down", response.text)
@@ -1162,7 +1162,7 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn('class="hero-photo"', missed.text)
         self.assertNotIn('src=""', missed.text)
         self.assertIn('id="related-trips"', missed.text)
-        self.assertIn("Assemble the perfect Trip", missed.text)
+        self.assertIn('class="site-header', missed.text)
         calls_after = len(WIKI_CALLS)
         app._page_mem.clear()
         self.client.get("/pages/old-porto-notes")
@@ -1428,7 +1428,7 @@ class SmokeTests(unittest.TestCase):
 
         missing = self.client.get("/pages/not-a-real-trip-zzz.html", follow_redirects=False)
         self.assertEqual(missing.status_code, 404)
-        self.assertIn("That page is not here", missing.text)
+        self.assertIn("That page is <em>not here</em>", missing.text)
         self.assertIn("/pages/", missing.text)
         self.assertNotIn("hero-photo", missing.text)
 
@@ -1520,7 +1520,7 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(passed.status_code, 200)
         self.assertNotIn("location", {key.lower() for key in passed.headers})
         self.assertIn('rel="canonical" href="https://www.tripassembler.com/about"', passed.text)
-        self.assertNotIn("utm_source", passed.text.split("<body>", 1)[0])
+        self.assertNotIn("utm_source", passed.text.split("<body", 1)[0])
 
         local = self.client.get("/about", follow_redirects=False)
         self.assertEqual(local.status_code, 200)
@@ -1568,13 +1568,23 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(kept.status_code, 200)
         self.assertIn('value="Lisbon"', kept.text)
         self.assertIn('rel="canonical" href="https://www.tripassembler.com/"', kept.text)
-        self.assertNotIn("utm_source", kept.text.split("<body>", 1)[0])
+        self.assertNotIn("utm_source", kept.text.split("<body", 1)[0])
+
+    def _guide_copy(self, text):
+        parts = re.findall(
+            r'<(p|h2)\b[^>]*data-guide-copy="(?:when|stay|around-lead|around|cost)"[^>]*>(.*?)</\1>',
+            text,
+            re.S,
+        )
+        return " ".join(body for _tag, body in parts)
 
     def assert_new_trip_header(self, text):
         self.assertIn('class="btn header-new" href="/#plan"', text)
-        self.assertIn("+ New Trip", text)
-        self.assertIn("logo-svg", text)
-        self.assertIn("Assemble the perfect Trip", text)
+        self.assertIn(">Plan a trip</a>", text)
+        self.assertIn("site-brand-mark", text)
+        for href in ('href="/destinations"', 'href="/saved"', 'href="/about"'):
+            self.assertIn(href, text.split("</header>", 1)[0])
+        self.assertIn('class="site-header', text)
         header = text.split("</header>", 1)[0]
         self.assertIn('class="btn header-new"', header)
 
@@ -1601,7 +1611,7 @@ class SmokeTests(unittest.TestCase):
         missing = self.client.get("/this-page-does-not-exist")
         self.assertEqual(missing.status_code, 404)
         self.assert_new_trip_header(missing.text)
-        self.assertIn("That page is not here", missing.text)
+        self.assertIn("That page is <em>not here</em>", missing.text)
         self.assertNotIn("trip_ready", missing.text)
         self.assertNotIn("googletagmanager.com/gtag/js", missing.text)
 
@@ -1802,9 +1812,9 @@ class SmokeTests(unittest.TestCase):
             self.assertIn(f"Getting to {display}", page.text, token)
             self.assertIn("Planning from a specific city? Build your own trip", page.text, token)
             self.assertIn("#origin", page.text, token)
-            intro = re.search(r'<div class="card prose">(.*?)</div>', page.text, re.S)
-            self.assertIsNotNone(intro, token)
-            words = re.sub(r"<[^>]+>", " ", intro.group(1)).split()
+            intro = self._guide_copy(page.text)
+            self.assertTrue(intro, token)
+            words = re.sub(r"<[^>]+>", " ", intro).split()
             self.assertGreaterEqual(len(words), 150, token)
             self.assertLessEqual(len(words), 250, token)
             description = self._meta_content(page.text, "description")
@@ -2238,16 +2248,12 @@ class SmokeTests(unittest.TestCase):
         groups = app.destination_groups()
         hubs = [token for token, bucket in groups.items() if bucket.get("hub")]
         self.assertEqual(len(hubs), 31)
-        chip_nav = re.search(
-            r'<nav class="chips" aria-label="City guides">(.*?)</nav>',
-            index.text,
-            re.S,
-        )
-        self.assertIsNotNone(chip_nav)
-        chip_hrefs = re.findall(r'<a class="chip" href="(/destinations/[a-z0-9-]+)">', chip_nav.group(1))
-        self.assertEqual(sorted(chip_hrefs), sorted(f"/destinations/{token}" for token in hubs))
+        grid = re.search(r'<div class="dest-grid"[^>]*>(.*?)<section', index.text, re.S)
+        self.assertIsNotNone(grid)
+        tile_hrefs = re.findall(r'<h2><a class="stretch" href="(/destinations/[a-z0-9-]+)">', grid.group(1))
+        self.assertEqual(sorted(tile_hrefs), sorted(f"/destinations/{token}" for token in hubs))
         for token in hubs:
-            self.assertIn(f'<h2><a href="/destinations/{token}">', index.text)
+            self.assertIn(f'href="/destinations/{token}"', index.text)
             page = self.client.get(f"/destinations/{token}")
             self.assertEqual(page.status_code, 200, token)
             display = groups[token]["display"]
@@ -2256,7 +2262,7 @@ class SmokeTests(unittest.TestCase):
                 ["Home", "Destinations", display],
             )
             related = re.search(
-                r'<h2>Related destinations</h2><div class="examples">(.*?)</div>',
+                r'id="related-destinations">(.*?)</section>',
                 page.text,
                 re.S,
             )
@@ -2266,8 +2272,7 @@ class SmokeTests(unittest.TestCase):
             self.assertLessEqual(len(related_tokens), 5, token)
             self.assertNotIn(token, related_tokens, token)
             self.assertEqual(len(related_tokens), len(set(related_tokens)), token)
-            intro = re.search(r'<div class="card prose">(.*?)</div>', page.text, re.S)
-            plain = re.sub(r"<[^>]+>", " ", intro.group(1))
+            plain = re.sub(r"<[^>]+>", " ", self._guide_copy(page.text))
             self.assertNotIn("$", plain, token)
             self.assertNotIn("€", plain, token)
             self.assertNotIn("itineraries on TripAssembler", plain, token)
@@ -2391,7 +2396,7 @@ class SmokeTests(unittest.TestCase):
 
         hakone = self.client.get("/pages/hakone-day-trips-from-tokyo.html")
         self.assertEqual(hakone.status_code, 200)
-        hakone_heading = "Hakone Day Trip from Tokyo (or One Night in Gora)"
+        hakone_heading = "Hakone from Tokyo: 4 Nights with One Night in Gora"
         self.assertIn(f"<title>{hakone_heading}</title>", hakone.text)
         self.assertIn(f'<h1 class="trip-title">{hakone_heading}</h1>', hakone.text)
         hakone_meta = self._meta_content(hakone.text, "description")
@@ -2459,8 +2464,7 @@ class SmokeTests(unittest.TestCase):
                 ["Home", "Destinations", display],
             )
             self.assertIn(f"/pages/", page.text)
-            intro = re.search(r'<div class="card prose">(.*?)</div>', page.text, re.S)
-            plain = re.sub(r"<[^>]+>", " ", intro.group(1))
+            plain = re.sub(r"<[^>]+>", " ", self._guide_copy(page.text))
             for needle in needles:
                 self.assertIn(needle, plain, token)
             self.assertNotIn("$", plain, token)
@@ -2786,7 +2790,7 @@ class SmokeTests(unittest.TestCase):
         css = self.client.get("/trip.css").text
         self.assertIn(".map-pin {\n  width: 30px;", css)
         self.assertIn("background: #D2512B;", css)
-        self.assertIn(".trip-page > header .logo-svg rect { fill: var(--ink); }", css)
+        self.assertIn("The shared header and footer are styled in site.css.", css)
         self.assertIn(".sheet-body { display: none; }", css)
 
     def test_nominatim_caches_misses_and_respects_the_pace(self):
@@ -2833,6 +2837,145 @@ class SmokeTests(unittest.TestCase):
         finally:
             os.environ.pop("GEOCODE_CACHE", None)
             trip_geo.use_geocoder(trip_geo.NullGeocoder())
+
+    def test_round2_saved_page_is_noindex_and_out_of_sitemap(self):
+        saved = self.client.get("/saved")
+        self.assertEqual(saved.status_code, 200)
+        head = saved.text.split("<body", 1)[0]
+        self.assertIn('<meta name="robots" content="noindex, follow">', head)
+        self.assertIn('rel="canonical" href="https://www.tripassembler.com/saved"', head)
+        self.assertIn("ta_saved", saved.text)
+        self.assertIn("/api/trips/cards", saved.text)
+        self.assert_new_trip_header(saved.text)
+        header = saved.text.split("</header>", 1)[0]
+        self.assertIn('href="/saved" aria-current="page"', header)
+        self.assertEqual(self.assert_breadcrumb_jsonld(saved.text, "/saved"), ["Home", "Saved"])
+        sitemap = self.client.get("/sitemap.xml")
+        self.assertNotIn("/saved", sitemap.text)
+        for path in ("/", "/destinations", "/about", "/privacy", "/destinations/tokyo"):
+            page = self.client.get(path)
+            self.assertIn('href="/saved"', page.text.split("</header>", 1)[0], path)
+            self.assertIn('class="site-footer"', page.text, path)
+            self.assertNotIn('name="robots" content="noindex', page.text.split("<body", 1)[0], path)
+
+    def test_round2_trip_cards_api(self):
+        cards = self.client.get(
+            "/api/trips/cards",
+            params={"slugs": "hakone-day-trips-from-tokyo,tokyo-mountain-or-nature-view,not-a-trip-zzz,kyoto-luxury-garden-hotels"},
+        )
+        self.assertEqual(cards.status_code, 200)
+        self.assertIn("no-store", cards.headers.get("cache-control", ""))
+        trips = cards.json()["trips"]
+        self.assertEqual([trip["slug"] for trip in trips], ["hakone-day-trips-from-tokyo", "kyoto-luxury-garden-hotels"])
+        hakone = trips[0]
+        self.assertEqual(hakone["title"], "Hakone from Tokyo: 4 Nights with One Night in Gora")
+        self.assertEqual(hakone["nights"], "4 nights")
+        self.assertEqual(hakone["href"], "/pages/hakone-day-trips-from-tokyo.html")
+        self.assertTrue(hakone["photo"]["src"].startswith("https://images.unsplash.com/"))
+        self.assertIn("utm_source=tripassembler", hakone["photo"]["photographer_url"])
+        empty = self.client.get("/api/trips/cards")
+        self.assertEqual(empty.status_code, 200)
+        self.assertEqual(empty.json()["trips"], [])
+
+    def test_round2_trips_index_redirects_home_but_slugs_work(self):
+        for path in ("/trips", "/trips/"):
+            response = self.client.get(path, follow_redirects=False)
+            self.assertEqual(response.status_code, 301, path)
+            self.assertIn(response.headers["location"], ("/", "https://www.tripassembler.com/"), path)
+        trip = self.client.get("/trips/kyoto-luxury-garden-hotels", follow_redirects=True)
+        self.assertEqual(trip.status_code, 200)
+        self.assertIn("Best Luxury Garden Hotels in Kyoto", trip.text)
+
+    def test_round2_pluralized_counts(self):
+        import trip_seo
+
+        self.assertEqual(trip_seo.plural(1, "night"), "1 night")
+        self.assertEqual(trip_seo.plural(2, "night"), "2 nights")
+        self.assertEqual(trip_seo.plural(0, "itinerary", "itineraries"), "0 itineraries")
+        self.assertEqual(trip_seo.plural(1, "itinerary", "itineraries"), "1 itinerary")
+        self.assertEqual(trip_seo.plural(3, "city", "cities"), "3 cities")
+        index = self.client.get("/destinations")
+        self.assertIn("1 itinerary<", index.text)
+        for page in (index.text, self.client.get("/destinations/bangkok").text):
+            plain = re.sub(r"<[^>]+>", " ", page)
+            self.assertNotRegex(plain, r"\b1 (itineraries|nights|trips|cities)\b")
+            self.assertNotRegex(plain, r"\b([02-9]|\d\d+) (itinerary|night|trip|city)\b(?![-\w]| guide)")
+
+    def test_round2_index_guide_about_privacy_and_404(self):
+        index = self.client.get("/destinations")
+        self.assertIn("Where to <em>next</em>", index.text)
+        self.assertIn('class="dest-chip" data-tag="family"', index.text)
+        self.assertIn("CollectionPage", index.text)
+        self.assertIn("Every itinerary, A to Z by city", index.text)
+        self.assertIn("/pages/hakone-day-trips-from-tokyo.html", index.text)
+
+        tokyo = self.client.get("/destinations/tokyo")
+        self.assertEqual(tokyo.status_code, 200)
+        for anchor in ('id="trips"', 'id="when"', 'id="stay"', 'id="around"', 'id="there"', 'id="related-destinations"'):
+            self.assertIn(anchor, tokyo.text)
+        self.assertIn("Nishi-Shinjuku", self._guide_copy(tokyo.text))
+        self.assertIn("Yanaka or Shimokitazawa", self._guide_copy(tokyo.text))
+        self.assertIn("Hakone from Tokyo: 4 Nights with One Night in Gora", tokyo.text)
+        self.assertIn("images.unsplash.com", tokyo.text)
+        self.assertIn("utm_source=tripassembler&amp;utm_medium=referral", tokyo.text)
+
+        about = self.client.get("/about")
+        self.assertIn('aria-label="On this page"', about.text)
+        for anchor in ("what", "curated", "build"):
+            self.assertIn(f'href="#{anchor}"', about.text)
+            self.assertIn(f'id="{anchor}"', about.text)
+
+        privacy = self.client.get("/privacy")
+        self.assertIn('aria-label="On this page"', privacy.text)
+        plain = re.sub(r"<[^>]+>", " ", privacy.text)
+        for needle in ("Unsplash", "MapLibre", "OpenFreeMap", "Nominatim", "OpenStreetMap"):
+            self.assertIn(needle, plain)
+        self.assertIn("Wikimedia Commons", plain)
+        self.assertIn('href="#maps"', privacy.text)
+
+        missing = self.client.get("/no-such-place-zzz")
+        self.assertEqual(missing.status_code, 404)
+        self.assertIn('<meta name="robots" content="noindex">', missing.text)
+        self.assert_new_trip_header(missing.text)
+        self.assertIn('class="trip-card', missing.text)
+        self.assertIn('href="/destinations"', missing.text)
+
+    def test_round2_hakone_and_tokyo_family_copy_agree(self):
+        with open(os.path.join(os.path.dirname(app.__file__), "content", "trips", "hakone-day-trips-from-tokyo.json"), encoding="utf-8") as handle:
+            hakone = json.load(handle)
+        title = "Hakone from Tokyo: 4 Nights with One Night in Gora"
+        self.assertEqual(hakone["title"], title)
+        self.assertEqual(hakone["nights"], 4)
+        self.assertTrue(hakone["hook"].startswith("4 nights"))
+        self.assertNotIn("day trip from tokyo (or", json.dumps(hakone).casefold())
+        for path in ("/", "/destinations", "/destinations/tokyo", "/no-such-place-zzz"):
+            text = self.client.get(path).text
+            self.assertNotIn("Hakone Day Trip from Tokyo (or One Night in Gora)", text, path)
+        with open(os.path.join(os.path.dirname(app.__file__), "content", "trips", "tokyo-family-friendly-with-kitchen.json"), encoding="utf-8") as handle:
+            family = json.load(handle)
+        self.assertIn("Nishi-Shinjuku", family["hook"])
+        page = self.client.get("/pages/tokyo-family-friendly-with-kitchen.html")
+        self.assertEqual(page.status_code, 200)
+        self.assertIn("Nishi-Shinjuku", page.text)
+
+    def test_round2_city_guide_data(self):
+        import city_guides
+
+        groups = app.destination_groups()
+        hubs = [token for token, bucket in groups.items() if bucket.get("hub")]
+        for token in hubs:
+            guide = city_guides.guide(token)
+            self.assertTrue(guide, token)
+            self.assertEqual(len(city_guides.climate(token)), 12, token)
+            codes = {month[2] for month in city_guides.climate(token)}
+            self.assertTrue(codes <= {code for code, _label in city_guides.CLIMATE_LEGEND}, token)
+            self.assertIn("g", codes, token)
+            self.assertTrue(city_guides.photo_src(city_guides.city_photo(token), 800, 600).startswith("https://images.unsplash.com/photo-"), token)
+        self.assertIn("Mar", city_guides.best_months("tokyo"))
+        css = self.client.get("/site.css")
+        self.assertEqual(css.status_code, 200)
+        self.assertIn("text/css", css.headers["content-type"])
+        self.assertIn("--ta-accent: #D2512B", css.text)
 
 
 if __name__ == "__main__":
