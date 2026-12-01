@@ -253,7 +253,7 @@ _STRENGTH_TIPS = {
     "when": "Add how many nights for a better day-by-day plan.",
     "who": "Say who\u2019s coming so the stays fit your group.",
     "budget": "Add a nightly budget so picks match what you want to spend.",
-    "must": "Add one must-have \u2014 walkable, a kitchen, quiet, the beach.",
+    "must": "Add one must-have \u2014 no car, a private pool, quiet, the beach.",
 }
 _STRENGTH_LABELS = [
     "Add a destination",
@@ -286,7 +286,7 @@ EXAMPLE_FIELDS = {
     "flight_priority": "fewest_stops",
     "budget": "$150\u2013300/night",
     "who": "Couple",
-    "must": "Walkable, Kitchen, Great food scene",
+    "must": "Walkable, No car, Great food scene",
     "when": "5 nights in June",
     "interests": "Relaxed pace, Food, Nature",
 }
@@ -7557,14 +7557,12 @@ def rank_related(current, pool, limit=RELATED_LIMIT):
 _THEME_HOOKS = {
     "walkable": "Walkable",
     "pet-friendly": "Pet-friendly",
-    "family": "Family",
     "budget": "Under $200/night",
     "beach": "Beach",
     "luxury": "Luxury",
     "pool": "Private pool",
     "romantic": "Quiet romantic",
     "nature": "Nature",
-    "kitchen": "Kitchen",
 }
 
 

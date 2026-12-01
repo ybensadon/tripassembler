@@ -54,7 +54,7 @@ Book the hotel whose own page matches the animal you are bringing. Kimpton Maa-L
     "barcelona": """
 April to June, and late September into October, are the months for walking the old center. August is hot, many smaller kitchens close, and the beach neighborhoods are packed. Winter is mild and quieter, and it is a city trip rather than a swim.
 
-The Gothic Quarter and El Born are the walkable bases: lanes, the cathedral side, and dinner on foot. Via Laietana is the edge between them, useful and less romantic. The Eixample streets near the Sagrada Família suit a family stay with a kitchen, a timed morning at the basilica, and the beach as a separate outing rather than as the front door. Gràcia is a village-like grid uphill from the center, good if you want evenings that are not on La Rambla. La Rambla itself is a stroll, not a place to sleep if you want quiet.
+The Gothic Quarter and El Born are the walkable bases: lanes, the cathedral side, and dinner on foot. Via Laietana is the edge between them, useful and less romantic. The Eixample streets near the Sagrada Família suit an apartment stay with a real stove, a timed morning at the basilica, and the beach as a separate outing rather than as the front door. Gràcia is a village-like grid uphill from the center, good if you want evenings that are not on La Rambla. La Rambla itself is a stroll, not a place to sleep if you want quiet.
 
 The metro is the way across town. The old center is walked once you are in it. Buses and the metro both reach the beach; do not assume a Gothic Quarter hotel is a sand-on-your-feet stay. A car is useless in these neighborhoods.
 
@@ -94,7 +94,7 @@ Jumeirah and Umm Suqeim are the beach hotels, including the well-known ones on t
 
 The metro helps when the hotel is actually near a station. Many beach hotels are not. Taxis are the default, and they are inexpensive by the standards of these other cities, which is why a split day (beach, then Downtown) is reasonable. A car is optional. Do not plan to walk from the Marina to Jumeirah.
 
-Summer is the budget season for an otherwise expensive city. Winter is when the same room costs more and still sells. A two-bedroom apartment in Business Bay is often the family answer. A Gulf-view suite is a luxury night, not a clever find.
+Summer is the budget season for an otherwise expensive city. Winter is when the same room costs more and still sells. A two-bedroom apartment in Business Bay is the honest way to get a second room. A Gulf-view suite is a luxury night, not a clever find.
 """.strip(),
     "dubrovnik": """
 May, June, September, and October are the months these trips are aimed at. The sea is warm enough, the walls are walkable, and the cruise ships have not taken the old town for the whole day. July and August are hot, packed, and the expensive weeks. Winter is quiet and many seasonal rooms simply are not open.
@@ -112,7 +112,7 @@ Baixa and Chiado are the walkable center, flat by Lisbon standards, close to the
 
 The metro reaches Baixa-Chiado and the river stations. Walk once you are on flat ground. The old trams are a ride people take once, not a system to depend on with bags. Taxis and rideshares handle the hills. The airport is close, a short taxi or the metro.
 
-A simple room in Baixa is realistic outside August and that busy autumn week. A family apartment with a kitchen in Chiado costs more and is the point of that trip. A roof terrace with a view is a splurge, not the budget page.
+A simple room in Baixa is realistic outside August and that busy autumn week. A two-bedroom kitchen apartment in Chiado costs more and is the point of that trip. A roof terrace with a view is a splurge, not the budget page.
 """.strip(),
     "london": """
 London works in every month, and the trip changes with the weather. Spring and early autumn are the pleasant walking weeks. Summer is the busiest and the most expensive for a central room. Winter is dark by mid-afternoon and perfectly good for museums, theaters, and neighborhoods. This is not a beach city. If the sand is the requirement, that trip is Brighton, a train of about an hour.
@@ -121,7 +121,7 @@ Marylebone and Bloomsbury are the quieter central bases, walked to dinner and to
 
 Use the Underground, the Elizabeth line, and buses. Walk inside each neighborhood and ride between them. Heathrow is the Elizabeth line or the Heathrow Express, not a taxi you should budget as the default. A car in these neighborhoods is a mistake.
 
-A plain central room, including the large budget chains, is the lower end and it still is not cheap in summer. A kitchen apartment for a family sits well above that. A river or park hotel is the luxury night. Eat outside the hotel and the bill stays closer to a normal city day.
+A plain central room, including the large budget chains, is the lower end and it still is not cheap in summer. A Bloomsbury apartment with two closed bedrooms and a kitchen sits well above that. A river or park hotel is the luxury night. Eat outside the hotel and the bill stays closer to a normal city day.
 """.strip(),
     "los-angeles": """
 Spring and autumn are the easy months. Summer weekends at the beach are busy and the rates follow. Winter is mild, sometimes rainy, and a reasonable time to do both the sand and the neighborhoods without the July crowds. The city is too spread out for a single “best week” to fix the traffic.
@@ -157,7 +157,7 @@ Kihei is the condo coast: two bedrooms, kitchens, and a drive to the beach rathe
 
 A rental car is the way off the airport and the way between towns. Wailea is a shorter drive from Kahului than Napili. There is no useful bus for this itinerary.
 
-A Kihei condo outside the holiday weeks is the realistic family rate. Wailea, and anything with a private pool, is a luxury night. Winter holidays are when both ideas get away from you. A dog means quarantine rules before any hotel will matter, and only some Wailea properties accept one after that.
+A Kihei condo outside the holiday weeks is the realistic two-bedroom rate. Wailea, and anything with a private pool, is a luxury night. Winter holidays are when both ideas get away from you. A dog means quarantine rules before any hotel will matter, and only some Wailea properties accept one after that.
 """.strip(),
     "miami": """
 Winter is dry, busy, and expensive, especially weekends and the holidays. Summer is hot, humid, and stormier in the afternoons, and it is when a South Beach room is more likely to fit a normal budget. Spring and late autumn sit between the two. The city does not have a mountain trip hiding inland. The Everglades are a day from the Grove, not a view from the hotel.
@@ -180,20 +180,20 @@ A room in town in August is a luxury price even when the hotel is ordinary. The 
     "new-york": """
 April through June, and September into early November, are the walking months. Summer is hot, and the subway platforms feel it. Winter is a real city trip if you like coats, and the holiday weeks of December are a different, more expensive place. New Year’s Eve is the opposite of a quiet weekend.
 
-The Upper West Side is the family base in this set: a kitchen, the park, and a subway ride to a museum. The West Village and Tribeca are the quiet romantic choice, with dinner on foot and a smaller room. Midtown and Central Park South are the luxury hotel streets, practical and priced like it. The Upper East Side is the other park-side stay. Chelsea and Murray Hill show up as central alternatives, not as destinations in themselves. The Hudson Valley is a day trip up the river, not a neighborhood you commute from.
+The Upper West Side is the kitchen-suite base in this set: Hotel Beacon, the park, and a subway ride to a museum. The West Village and Tribeca are the quiet romantic choice, with dinner on foot and a smaller room. Midtown and Central Park South are the luxury hotel streets, practical and priced like it. The Upper East Side is the other park-side stay. Chelsea and Murray Hill show up as central alternatives, not as destinations in themselves. The Hudson Valley is a day trip up the river, not a neighborhood you commute from.
 
 Use the subway. Walk inside the neighborhood you slept in. Do not rent a car for a Manhattan week. Airports are a train plus a subway, or a car service when the bags are too much. A crosstown trip at rush hour can take as long as a much longer ride on a map.
 
-A basic midtown room is the lower end and it is still a hard rate in peak weeks. A kitchen suite on the Upper West Side costs more and feeds a family. A famous park or uptown hotel is a luxury night.
+A basic midtown room is the lower end and it is still a hard rate in peak weeks. A kitchen suite on the Upper West Side costs more and turns breakfast out into breakfast in. A famous park or uptown hotel is a luxury night.
 """.strip(),
     "osaka": """
 March to May, and October into November, are the clear months. Summer is hot and humid, and a bay view often turns into a white haze. Winter is cold, dry, and a good food trip. New Year closes more small kitchens than a visitor expects; the days around it are a poor time to depend on a casual lunch in the neighborhood.
 
-Namba is the walkable south side: street food, the dotonbori canal, and a kitchen hotel that suits a family. Umeda and the area toward Nakatsu are the north-side base, connected to the trains and less chaotic at night. Nakanoshima, the island between them, is the civic center and an easy walk to either only on a map; in practice you pick a side. Nanko, on the bay, is where a waterfront luxury hotel actually faces Osaka Bay. It is not a base for wandering Namba after dinner. The water is the bay, not the open Pacific.
+Namba is the walkable south side: street food, the dotonbori canal, and apartment hotels with a kitchen, MIMARU and Citadines. Umeda and the area toward Nakatsu are the north-side base, connected to the trains and less chaotic at night. Nakanoshima, the island between them, is the civic center and an easy walk to either only on a map; in practice you pick a side. Nanko, on the bay, is where a waterfront luxury hotel actually faces Osaka Bay. It is not a base for wandering Namba after dinner. The water is the bay, not the open Pacific.
 
 The subway and JR move you between Namba and Umeda. Walk once you are in one of those districts. Kyoto and Kobe are trains, a day each, not a tram at the end of the street. Kansai Airport is the Nankai railway to Namba or the Haruka toward Shin-Osaka and Umeda.
 
-A plain business hotel is the ordinary rate. A kitchen apartment in Namba costs more and earns it if you are feeding children. A bay hotel is the luxury night.
+A plain business hotel is the ordinary rate. A kitchen apartment in Namba costs more and earns it when breakfast is at home. A bay hotel is the luxury night.
 """.strip(),
     "paris": """
 April to June, and late September through October, are the walking months. August is when many small dining rooms close and the city feels emptied out in a way that does not help a food trip. Winter is a museum season. There is no ocean and no mountain. Fontainebleau is a forest day by train, on its own page, not a view from a Marais window.
@@ -259,11 +259,11 @@ A kitchen on the palace wall costs more in August than the trip is worth. The sa
     "tokyo": """
 March to May, and October into November, are the comfortable months. Summer is hot and humid. Winter is clear, cold, and an excellent city season if you are mostly indoors and on trains. A tower window is often cloud. Hakone, not a high floor in Shinjuku, is the trip that actually puts you in front of Fuji when the weather agrees.
 
-Nishi-Shinjuku is where the family trip sleeps: apartment hotels with kitchens, and the rail station that leaves for Hakone. It is not a neighborhood to wander, so that trip spends its walking day in Yanaka or Shimokitazawa, not Shibuya. Roppongi and Tokyo Midtown suit a hotel stay with a park-like complex and a subway to everywhere. Marunouchi, by Tokyo Station, is the Hakone trip's city base: well connected, quiet at night, short on street life. Pick one. Crossing town for dinner is normal; pretending three districts are one walk is not.
+Nishi-Shinjuku is where the apartment-kitchen trip sleeps: MIMARU Shinjuku West and Citadines Shinjuku, and the rail station that leaves for Hakone. It is not a neighborhood to wander, so that trip spends its walking day in Yanaka or Shimokitazawa, not Shibuya. Roppongi and Tokyo Midtown suit a hotel stay with a park-like complex and a subway to everywhere. Marunouchi, by Tokyo Station, is the Hakone trip's city base: well connected, quiet at night, short on street life. Pick one. Crossing town for dinner is normal; pretending three districts are one walk is not.
 
 Trains are the city. An IC card from the airport covers the metro and JR. Shinjuku, Tokyo, and the Roppongi stations are the hubs for these pages. Taxis are for late nights and luggage. Hakone is the Odakyu line from Shinjuku to Hakone-Yumoto, then the mountain line if the hotel is up in Gora. A car in Tokyo is the wrong tool.
 
-A plain business hotel is the ordinary rate. A family room with a kitchen in Shinjuku costs more and is still the sensible family spend. Luxury towers in Roppongi or Marunouchi are a different night.
+A plain business hotel is the ordinary rate. An apartment kitchen in Shinjuku costs more and pays for itself in breakfasts. Luxury towers in Roppongi or Marunouchi are a different night.
 """.strip(),
     "tulum": """
 December through April is the dry season and the busy one. The weeks around Christmas and the New Year are the peak. May into October is hotter, more humid, and more likely to bring storms, and it is when a beach-road room is easier to afford. Seaweed on the sand comes and goes by month and by wind; ask the hotel what the beach is doing when you book, rather than trusting a photo from another season.

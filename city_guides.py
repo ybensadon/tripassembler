@@ -758,7 +758,6 @@ def guide(token):
 # (key, label). Order is the chip order on the index.
 TAGS = (
     ("walkable", "Walkable"),
-    ("family", "Family & kitchens"),
     ("pool", "Pool"),
     ("beach", "Beach"),
     ("luxury", "Luxury"),
@@ -800,7 +799,6 @@ def lodging_range(trip):
 # itinerary (its brief), not a word picked out of the display title.
 _SLUG_TAGS = (
     (r"city-center-walkable", "walkable"),
-    (r"family-friendly-with-kitchen", "family"),
     (r"with-private-pool|with-a-pool|spa-pool|private-pool", "pool"),
     (r"near-the-beach|beach-hotels", "beach"),
     (r"luxury", "luxury"),
@@ -833,8 +831,8 @@ def trip_tags(trip):
 
     if has(r"walkable|on foot|no car"):
         found.add("walkable")
-    if has(r"famil|parents|child|kids", who) or has(r"\bkitchen"):
-        found.add("family")
+    # No "family" tag: a kitchen is not a family signal, and the index no
+    # longer has a Family chip. Who the trip is for stays in its own copy.
     if has(r"\bpools?\b") and not has(r"no (private )?pool"):
         found.add("pool")
     if has(r"beach") and not has(r"no beach|not a beach|beach is not"):

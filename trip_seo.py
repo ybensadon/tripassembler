@@ -721,7 +721,7 @@ _HUB_METAS = {
     "cape-town": "The Atlantic is cold. Twelve Apostles faces it. Ellerman House is the quiet Bantry Bay stay. Two Cape Town trips for the long light of November to March.",
     "dubai": "A Business Bay two-bedroom in summer, a Marina kitchen, or Burj Al Arab on the Gulf. Three Dubai trips that name the water and the season of the rate.",
     "dubrovnik": "A Celenga penthouse in the walls, or Hotel Lero in Lapad when $200 is the cap. Two Dubrovnik trips that skip July and point you to May and October.",
-    "lisbon": "ibis Saldanha on a budget, Martinhal Chiado for a family kitchen, Memmo Alfama for the roof. Three Lisbon stays, with August and Web Summit called out.",
+    "lisbon": "ibis Saldanha on a budget, Martinhal Chiado for a full kitchen, Memmo Alfama for the roof. Three Lisbon stays, with August and Web Summit called out.",
     "london": "A winter Premier Inn, a Holborn kitchen, a Marylebone square, or the Thames from the Savoy. Four London trips. The beach, if you need one, is Brighton.",
     "los-angeles": "Two bedrooms at L.A. LIVE, or kitchen suites a walk from Santa Monica sand. Two Los Angeles trips for the months when summer weekends are not the rate.",
     "maldives": "Kuda Huraa for children, Bandos at midrange, Soneva Fushi when the pool is private. Four island trips, honest about boats, dogs, and what $400 cannot buy.",
@@ -738,7 +738,7 @@ _HUB_METAS = {
     "rome": "Campo de' Fiori on foot, and a real swim only at Cavalieri in summer. Two Rome trips in a walkable center, with no private pool inside the old walls.",
     "santorini": "Kavalari on the cliff, a $200 Fira room, two bedrooms in Pyrgos, a written yes for pets at NOŪS. Four Santorini trips. A volcano, not a meadow.",
     "split": "A kitchen on the palace wall, Bačvice under $300, or Marjan at sunset. Three Split trips aimed at June and September, not the Riva at midnight in August.",
-    "tokyo": "Shinjuku kitchens for a family week, and Hakone when you actually want to see Fuji. Two trips out of Tokyo. A tower window is usually cloud.",
+    "tokyo": "Apartment kitchens in Nishi-Shinjuku for the week, and Hakone when you actually want to see Fuji. Two trips out of Tokyo. A tower window is usually cloud.",
     "tulum": "Esencia for quiet, Be Tulum when the pool is yours, and a no from Azulik if the dog comes. Three Tulum trips for the winter sea, not the Christmas week.",
     "vienna": "Sacher inside the Ring, Adagio for two real bedrooms, HiLight Suites on the Stadtpark. Three Vienna trips on foot, away from the Christmas-market rates.",
 }
