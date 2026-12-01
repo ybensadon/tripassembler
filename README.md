@@ -34,7 +34,7 @@ Counts are stored in SQLite next to `INDEX_FILE` (`social_proof.sqlite` on the p
 
 Unsplash API access key for city and area photos on trip pages. When it is set, the page hotlinks `images.unsplash.com` URLs from the API (the `ixid` is kept), shows “Photo by the photographer on Unsplash” with `utm_source=tripassembler&utm_medium=referral` on both links, and pings the photo’s `download_location` once per photo (recorded in the cache, so page views do not spend the hourly limit). Results are cached in SQLite (`unsplash_cache.sqlite` under `PAGES_DIR`, or `UNSPLASH_CACHE`) for 7 days; a real empty result is cached for 24 hours.
 
-The trip hero prefers the hand-picked city photo in `city_guides.PHOTOS` (also used by the city guides), so a search cannot put Mt Fuji on a Kyoto page. Those are plain `images.unsplash.com/photo-…` hotlinks, shown with or without the key. Unsplash search is used for the hero only when the city has no pick, and for stops only when the stop has coordinates.
+The trip hero prefers the hand-picked city photo in `city_guides.PHOTOS` (also used by the city guides), so a search cannot put Mt Fuji on a Kyoto page. Those are plain `images.unsplash.com/photo-…` hotlinks, shown with or without the key. When the key is set, each pick is looked up once by its Unsplash photo id (`GET /photos/:id`); the `download_location` is cached permanently and pinged once, the same as a search result. Failures are not cached. Unsplash search is used for the hero only when the city has no pick, and for stops only when the stop has coordinates.
 
 A failed API call (non-200, timeout, bad JSON) is not cached. It logs one line, such as `Unsplash search failed (HTTP 403, rate limit remaining 0) …`, never the key, and pauses searches (1 hour after a 401, 15 minutes after a 403/429, 5 minutes otherwise). Each process also logs once whether `UNSPLASH_ACCESS_KEY` is set. A demo Unsplash app allows 50 API requests an hour.
 
@@ -44,7 +44,7 @@ When the key is unset, or the API fails, a trip uses its curated city photo, the
 
 A curated trip page view may spend at most `TRIP_RENDER_BUDGET` seconds (default 3) on uncached Nominatim and Unsplash calls. Past that, they answer from cache only, the page is served, and the skipped lookups finish in a background warm-up so the next view is complete. Blocking lookups run in a worker thread, so a slow page never stalls the rest of the site. A failed Nominatim call is not cached and pauses geocoding for 5 minutes.
 
-Unsplash calls are counted per hour against `UNSPLASH_HOURLY_LIMIT` (default 50, the demo limit; raise it after Production approval) and the `X-Ratelimit-Remaining` header. Stop searches leave 15 calls free for city heroes and download pings. Hand-picked city photos are not API photos and are not pinged.
+Unsplash calls are counted per hour against `UNSPLASH_HOURLY_LIMIT` (default 50, the demo limit; raise it after Production approval) and the `X-Ratelimit-Remaining` header. Stop searches leave 15 calls free for city heroes and download pings. Lookups and pings for hand-picked city photos use that reserve, and if a page view is out of time or out of quota they finish in the background warm-up.
 
 Stops without coordinates are geocoded with OpenStreetMap Nominatim (at most one request a second, cached permanently in `geocode_cache.sqlite` under `PAGES_DIR`, including misses). The map keeps the OpenStreetMap attribution. `GEOCODE_CACHE` overrides that database.
 

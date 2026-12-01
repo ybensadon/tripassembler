@@ -50,7 +50,13 @@ class UnsplashTests(unittest.TestCase):
 
         def fake_get(url, headers):
             self.calls.append(url)
-            result = self.responses.pop(0) if self.responses else api_result()
+            if self.responses:
+                result = self.responses.pop(0)
+            elif "/search/photos" in url:
+                result = api_result()
+            else:
+                photo_id = url.rstrip("/").rsplit("/", 1)[-1].split("?")[0]
+                result = api_result(photo_id)["results"][0]
             if isinstance(result, Exception):
                 raise result
             return result
@@ -161,13 +167,22 @@ class UnsplashTests(unittest.TestCase):
         self.assertIn(kyoto["name"], hero)
         self.assertIn(f"https://unsplash.com/@{kyoto['handle']}?utm_source=tripassembler&amp;utm_medium=referral", hero)
         self.assertIn('https://unsplash.com/?utm_source=tripassembler&amp;utm_medium=referral">Unsplash</a>', hero)
-        self.assertFalse(any("search/photos" in url and "Kyoto" in url for url in self.calls))
-        # Hand-picked hotlinks are not API photos: no download ping to spend quota on.
-        self.assertEqual(self.pings, [])
+        self.assertFalse(any("search/photos" in url for url in self.calls))
+        kyoto_id = trip_photos.photo_id_from_page(kyoto["page"])
+        self.assertEqual(kyoto_id, "E_eWwM29wfU")
+        self.assertEqual(self.calls, [f"https://api.unsplash.com/photos/{kyoto_id}"])
+        self.assertEqual(len(self.pings), 1)
+        self.assertTrue(self.pings[0].startswith(
+            f"https://api.unsplash.com/photos/{kyoto_id}/download?ixid=AAA&client_id="
+        ))
         # A generated Kyoto trip uses the city pick too.
         other = trip_view.hero_html(assembly, [], {}, [], slug="kyoto-two-nights-202612010101-abcd")
         city = city_guides.city_card_photo("kyoto")
         self.assertIn(f"images.unsplash.com/photo-{city['id']}", other)
+        city_id = trip_photos.photo_id_from_page(city["page"])
+        self.assertEqual(len(self.calls), 2)
+        self.assertIn(f"https://api.unsplash.com/photos/{city_id}", self.calls)
+        self.assertEqual(len(self.pings), 2)
 
     def test_curated_hero_works_without_a_key(self):
         os.environ.pop("UNSPLASH_ACCESS_KEY", None)
@@ -256,6 +271,87 @@ class UnsplashTests(unittest.TestCase):
         self.assertIn("HTTP 403", logs.output[0])
         self.assertNotIn(KEY, logs.output[0])
         self.assertTrue(trip_photos.paused())
+
+    def test_curated_download_location_is_cached_forever_and_pinged_once(self):
+        item = city_guides.photo("kyoto")
+        photo_id = trip_photos.photo_id_from_page(item["page"])
+        src = city_guides.photo_src(item, width=1600)
+        first = trip_photos.curated_photo(item, src, city_guides.photographer_url(item), city_guides.unsplash_url())
+        self.assertEqual(first["photo_id"], photo_id)
+        self.assertEqual(
+            first["download_location"],
+            f"https://api.unsplash.com/photos/{photo_id}/download?ixid=AAA",
+        )
+        self.assertEqual(first["src"], src)
+        self.assertEqual(self.calls, [f"https://api.unsplash.com/photos/{photo_id}"])
+        self.assertTrue(trip_photos.trigger_download(first))
+        self.assertFalse(trip_photos.trigger_download(first))
+        # Age the cache row past the 7-day search TTL; the id lookup must stay.
+        conn = sqlite3.connect(self.cache)
+        conn.execute("UPDATE photos SET stored_at = ?", (time.time() - 30 * 24 * 3600,))
+        conn.commit()
+        conn.close()
+        again = trip_photos.curated_photo(item, src, city_guides.photographer_url(item), city_guides.unsplash_url())
+        self.assertEqual(again["download_location"], first["download_location"])
+        self.assertEqual(len(self.calls), 1)
+        trip_photos._state["pinged"] = set()  # new process, same disk cache
+        self.assertFalse(trip_photos.trigger_download(again))
+        self.assertEqual(len(self.pings), 1)
+        self.assertIn("ixid=AAA", self.pings[0])
+        self.assertNotIn(KEY, "".join(self.calls))
+
+    def test_curated_lookup_failure_is_not_cached_and_retries_after_pause(self):
+        item = city_guides.photo("kyoto")
+        src = city_guides.photo_src(item, width=1600)
+        self.responses = [trip_photos.UnsplashError(403, "0")]
+        with self.assertLogs("tripassembler.photos", level=logging.WARNING) as logs:
+            photo = trip_photos.curated_photo(item, src, city_guides.photographer_url(item), city_guides.unsplash_url())
+            again = trip_photos.curated_photo(item, src, city_guides.photographer_url(item), city_guides.unsplash_url())
+        self.assertEqual(photo["download_location"], "")
+        self.assertEqual(again["download_location"], "")
+        self.assertEqual(len(self.calls), 1)
+        self.assertEqual(len(logs.output), 1)
+        self.assertIn("HTTP 403", logs.output[0])
+        self.assertNotIn(KEY, logs.output[0])
+        conn = sqlite3.connect(self.cache)
+        rows = conn.execute("SELECT COUNT(*) FROM photos").fetchone()[0]
+        conn.close()
+        self.assertEqual(rows, 0)
+        trip_photos._state["paused_until"] = 0.0
+        recovered = trip_photos.curated_photo(item, src, city_guides.photographer_url(item), city_guides.unsplash_url())
+        self.assertTrue(recovered["download_location"].startswith("https://api.unsplash.com/"))
+        self.assertEqual(len(self.calls), 2)
+
+    def test_curated_lookup_and_ping_respect_budget_and_hourly_limit(self):
+        import net_budget
+        item = city_guides.photo("kyoto")
+        src = city_guides.photo_src(item, width=1600)
+        with net_budget.window(0) as window:
+            photo = trip_photos.curated_photo(item, src, city_guides.photographer_url(item), city_guides.unsplash_url())
+            self.assertFalse(trip_photos.trigger_download(photo))
+        self.assertEqual(photo["download_location"], "")
+        self.assertEqual(self.calls, [])
+        self.assertEqual(self.pings, [])
+        self.assertIn("unsplash", window.skipped)
+        # No window: lookup and ping run, then both are cached.
+        photo = trip_photos.curated_photo(item, src, city_guides.photographer_url(item), city_guides.unsplash_url())
+        self.assertTrue(photo["download_location"])
+        self.assertTrue(trip_photos.trigger_download(photo))
+        self.assertEqual(len(self.calls), 1)
+        self.assertEqual(len(self.pings), 1)
+        os.environ["UNSPLASH_HOURLY_LIMIT"] = "20"
+        try:
+            trip_photos._state["calls"] = [time.time()] * 20
+            trip_photos._state["pinged"] = set()
+            other = city_guides.photo("paris")
+            other_src = city_guides.photo_src(other, width=1600)
+            stalled = trip_photos.curated_photo(other, other_src, city_guides.photographer_url(other), city_guides.unsplash_url())
+            self.assertEqual(stalled["download_location"], "")
+            self.assertEqual(len(self.calls), 1)
+            self.assertFalse(trip_photos.trigger_download(dict(photo, photo_id="fresh-id-12", download_location=photo["download_location"])))
+            self.assertEqual(len(self.pings), 1)
+        finally:
+            os.environ.pop("UNSPLASH_HOURLY_LIMIT", None)
 
 
 if __name__ == "__main__":

@@ -6,6 +6,11 @@ the first time it is placed on a page.
 
 Curated city photos (city_guides.PHOTOS) are hotlinked images.unsplash.com
 URLs picked by hand. ``curated_photo`` turns one into the same photo dict.
+When the key is set, each pick is looked up once by its 11-character
+Unsplash id (``GET /photos/:id``). The ``download_location`` is cached
+permanently and ``trigger_download`` pings it once. Failures are not
+cached. Both calls respect the hourly limit and the render budget, and
+finish in the background warm-up if a page view skips them.
 
 A search that fails (non-200, timeout, bad JSON) is never cached. It logs
 one warning line, without the key, and pauses searches for a while so a
@@ -208,7 +213,11 @@ def _mark_pinged(photo_key):
         return
 
 
-def _cache_get(query):
+def _cache_get(query, ttl=_CACHE_TTL):
+    """Return (payload, hit). ``ttl`` is None for a payload that never expires.
+
+    Misses still expire after ``_MISS_TTL``. Failures are not stored here.
+    """
     try:
         with _lock:
             conn = _connect()
@@ -225,10 +234,12 @@ def _cache_get(query):
     payload, stored = row
     age = time.time() - float(stored)
     missed = payload == "null"
-    if age > (_MISS_TTL if missed else _CACHE_TTL):
-        return None, False
     if missed:
+        if age > _MISS_TTL:
+            return None, False
         return None, True
+    if ttl is not None and age > ttl:
+        return None, False
     try:
         data = json.loads(payload)
     except ValueError:
@@ -436,20 +447,89 @@ def search_photo(query, reserve=0):
     return photo
 
 
+def photo_id_from_page(page):
+    """The 11-character Unsplash id at the end of a photo page URL, or ""."""
+    text = str(page or "").rstrip("/")
+    if not text.startswith("https://unsplash.com/photos/"):
+        return ""
+    tail = text.rsplit("/", 1)[-1]
+    return tail[-11:] if len(tail) >= 11 and _PHOTO_ID.fullmatch(tail[-11:]) else ""
+
+
+def lookup_download_location(photo_id):
+    """Cached ``download_location`` for a known Unsplash photo id, or "".
+
+    A successful lookup is stored permanently in the versioned cache, so
+    each photo is fetched at most once. Failures are not cached and are
+    retried after the usual pause. Respects the hourly limit, the pause,
+    and ``net_budget``; skipped lookups finish on a later render or in
+    the background warm-up.
+    """
+    photo_id = str(photo_id or "").strip()
+    if not photo_id or not _PHOTO_ID.fullmatch(photo_id):
+        return ""
+    key = access_key()
+    _announce(key)
+    if not key:
+        return ""
+    cache_key = _CACHE_VERSION + "id:" + photo_id
+    cached, hit = _cache_get(cache_key, ttl=None)
+    if hit:
+        if not cached:
+            return ""
+        location = str(cached.get("download_location") or "").strip()
+        return location if location.startswith("https://api.unsplash.com/") else ""
+    if paused():
+        return ""
+    if calls_left() <= 0:
+        net_budget.skip("unsplash-quota")
+        return ""
+    if not net_budget.allowed(0.5):
+        net_budget.skip("unsplash")
+        return ""
+    url = "https://api.unsplash.com/photos/" + photo_id
+    _count_call()
+    try:
+        data = _get_json(url, {
+            "Authorization": f"Client-ID {key}",
+            "Accept-Version": "v1",
+        })
+    except UnsplashError as exc:
+        _fail(f"HTTP {exc.status}", f"photo {photo_id}", exc.status, exc.remaining)
+        return ""
+    except Exception as exc:
+        _fail(type(exc).__name__, f"photo {photo_id}")
+        return ""
+    links = data.get("links") if isinstance(data, dict) else None
+    location = ""
+    if isinstance(links, dict):
+        location = str(links.get("download_location") or "").strip()
+    if location.startswith("https://api.unsplash.com/"):
+        _cache_put(cache_key, {"download_location": location, "photo_id": photo_id})
+        return location
+    if isinstance(data, dict):
+        # The photo existed but had no usable download_location. Remember
+        # the miss for a day; do not pause other Unsplash calls.
+        _cache_put(cache_key, None)
+        return ""
+    _fail("unexpected response", f"photo {photo_id}")
+    return ""
+
+
 def curated_photo(item, src, photographer_url, unsplash_url):
     """Photo dict for a hand-picked city photo from city_guides.PHOTOS.
 
-    ``src`` is the hotlinked images.unsplash.com URL. These were picked by
-    hand, not served by the API, so they carry no download_location.
+    ``src`` is the hotlinked images.unsplash.com URL, kept as-is so the
+    chosen crop stays in place. When the key is set, the 11-character
+    id from ``item['page']`` is looked up so ``trigger_download`` can
+    ping the official ``download_location``.
     """
     if not isinstance(item, dict) or not src:
         return None
     name = " ".join(str(item.get("name") or "").split())
     if not name:
         return None
-    page = str(item.get("page") or "").rstrip("/")
-    tail = page.rsplit("/", 1)[-1] if page.startswith("https://unsplash.com/photos/") else ""
-    photo_id = tail[-11:] if len(tail) >= 11 and _PHOTO_ID.fullmatch(tail[-11:]) else ""
+    photo_id = photo_id_from_page(item.get("page"))
     photo = {
         "provider": "unsplash",
         "curated": True,
@@ -460,9 +540,7 @@ def curated_photo(item, src, photographer_url, unsplash_url):
         "photographer": name,
         "photographer_url": with_utm(photographer_url),
         "unsplash_url": with_utm(unsplash_url or "https://unsplash.com/"),
-        # Hand-picked hotlinks did not come from the API, so there is no
-        # download event to report, and pinging would spend the hourly limit.
-        "download_location": "",
+        "download_location": lookup_download_location(photo_id) if photo_id else "",
         "photo_id": photo_id,
     }
     return photo if usable_photo(photo) else None

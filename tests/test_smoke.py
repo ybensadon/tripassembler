@@ -18,6 +18,7 @@ os.environ["WIKI_CACHE"] = os.path.join(TMP, "wiki.json")
 os.environ["OPENAI_API_KEY"] = "test-key"
 os.environ["GOOGLE_MAPS_API_KEY"] = "test-maps-key"
 os.environ["BASE_URL"] = "https://www.tripassembler.com"
+os.environ.pop("UNSPLASH_ACCESS_KEY", None)
 sys.path.insert(0, ROOT)
 
 import httpx

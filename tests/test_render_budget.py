@@ -13,6 +13,7 @@ os.environ.setdefault("INDEX_FILE", os.path.join(TMP, "index.json"))
 os.environ.setdefault("WIKI_CACHE", os.path.join(TMP, "wiki.json"))
 os.environ.setdefault("OPENAI_API_KEY", "test-key")
 os.environ.setdefault("BASE_URL", "https://www.tripassembler.com")
+os.environ.pop("UNSPLASH_ACCESS_KEY", None)
 sys.path.insert(0, ROOT)
 
 import net_budget  # noqa: E402
