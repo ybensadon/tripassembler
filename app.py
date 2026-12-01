@@ -194,7 +194,11 @@ CANONICAL_HOST = (urlparse(BASE_URL).hostname or "").lower()
 os.makedirs(PAGES_DIR, exist_ok=True)
 
 # Async client: the request loop stays free while a trip is generated.
-client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY") or "missing", timeout=45.0)
+# One retry only: a retried generation starts over from the first token.
+LLM_MAX_RETRIES = 1
+client = AsyncOpenAI(
+    api_key=os.getenv("OPENAI_API_KEY") or "missing", timeout=45.0, max_retries=LLM_MAX_RETRIES
+)
 MAPS_KEY = os.getenv("GOOGLE_MAPS_API_KEY", "")
 
 # Maps Embed API allows up to 20 intermediate waypoints plus origin and destination.
@@ -207,7 +211,11 @@ FETCH_HOTEL_IMAGES = True
 # In-process jobs are enough for a single Render instance. A restart forgets them.
 JOBS = {}
 JOB_TTL_SECONDS = 60 * 60
-JOB_TIMEOUT_SECONDS = 90
+JOB_TIMEOUT_SECONDS = 120
+# The trip is streamed. A stall between chunks fails fast; a long, steady
+# answer is no longer cut off at a fixed timeout and silently regenerated.
+LLM_IDLE_TIMEOUT_SECONDS = 30.0
+LLM_DEADLINE_SECONDS = 100.0
 _background_tasks = set()
 
 WIKI_UA = "TripAssembler/1.0 (https://www.tripassembler.com/; trip page images) httpx"
@@ -304,7 +312,7 @@ Schema:
     {"name": "real property", "why": "why it fits this theme and budget", "price_range": "$ per night", "area": "neighborhood", "url": "https://"}
   ],
   "itinerary": [
-    {"day": 1, "title": "theme", "description": "2 sentences", "morning": "specific place", "afternoon": "specific place", "evening": "food or neighborhood", "activities": ["morning thing", "afternoon thing", "evening thing"], "tips": "practical tip", "activity_urls": [], "wiki_title": "exact English Wikipedia title of the day's main sight, or empty"}
+    {"day": 1, "title": "theme", "description": "2 sentences", "morning": "specific place", "afternoon": "specific place", "evening": "food or neighborhood", "tips": "practical tip", "wiki_title": "exact English Wikipedia title of the day's main sight, or empty"}
   ],
   "attractions": [
     {"name": "specific sight", "why": "one line", "tip": "one practical tip", "wiki_title": "exact English Wikipedia article title, or empty"}
@@ -4783,16 +4791,45 @@ def persist_assembly(assembly, records, slug="", created_at=None):
     return f"/pages/{slug}.html"
 
 
+async def _completion_text(response):
+    """Text of a streamed completion. A plain completion is accepted too."""
+    choices = getattr(response, "choices", None)
+    if choices is not None and not hasattr(response, "__aiter__"):
+        return choices[0].message.content or ""
+    parts = []
+    try:
+        async for chunk in response:
+            for choice in getattr(chunk, "choices", None) or []:
+                delta = getattr(choice, "delta", None)
+                text = getattr(delta, "content", None) if delta is not None else None
+                if text:
+                    parts.append(text)
+    finally:
+        close = getattr(response, "close", None)
+        if close is not None:
+            try:
+                result = close()
+                if asyncio.iscoroutine(result):
+                    await result
+            except Exception:
+                pass
+    return "".join(parts)
+
+
 async def generate_assembly(request_text):
-    response = await client.chat.completions.create(
-        model=MODEL,
-        messages=[{"role": "user", "content": PROMPT + request_text[:2500]}],
-        temperature=0.7,
-        max_tokens=MAX_OUTPUT_TOKENS,
-        response_format={"type": "json_object"},
-        timeout=45,
-    )
-    content = response.choices[0].message.content or ""
+    async def run():
+        response = await client.chat.completions.create(
+            model=MODEL,
+            messages=[{"role": "user", "content": PROMPT + request_text[:2500]}],
+            temperature=0.7,
+            max_tokens=MAX_OUTPUT_TOKENS,
+            response_format={"type": "json_object"},
+            stream=True,
+            timeout=LLM_IDLE_TIMEOUT_SECONDS,
+        )
+        return await _completion_text(response)
+
+    content = await asyncio.wait_for(run(), LLM_DEADLINE_SECONDS)
     assembly = json.loads(content)
     if not isinstance(assembly, dict):
         raise ValueError("model returned unexpected JSON")
@@ -4814,13 +4851,14 @@ async def run_job(job_id, request_text):
         title = str(assembly.get("title") or "").strip() or "Your trip assembly"
         created_at = datetime.now(timezone.utc)
         slug = f"{slugify(title)}-{created_at.strftime('%Y%m%d%H%M')}-{secrets.token_hex(2)}"
-        await attach_images(assembly, records, slug=slug)
-        await attach_coordinates(assembly, records)
-        await attach_hotel_images(assembly.get("hotels") or [])
+        skipped = await enrich_new_trip(assembly, records, slug)
         job["redirect"] = await asyncio.to_thread(
             persist_assembly, assembly, records, slug=slug, created_at=created_at
         )
         job["status"] = "done"
+        if skipped:
+            # The page is up; map pins the geocoder had no time for follow.
+            spawn(finish_new_trip(assembly, records, slug))
     except Exception:
         log.exception("assembly job %s failed", job_id)
         job["error"] = (
@@ -4828,6 +4866,62 @@ async def run_job(job_id, request_text):
             "Your details are still here — try again."
         )
         job["status"] = "error"
+
+
+def job_geocode_budget():
+    """Seconds a new trip may wait on the 1-a-second geocoder before its page goes up.
+
+    The rest of the lookups finish in the background and the page file is
+    rewritten. "none" waits for every lookup, as before.
+    """
+    raw = (os.getenv("TRIP_JOB_GEOCODE_BUDGET") or "").strip().lower()
+    if raw in {"none", "off", "unlimited"}:
+        return None
+    try:
+        return max(0.0, float(raw)) if raw else 4.0
+    except ValueError:
+        return 4.0
+
+
+async def enrich_new_trip(assembly, records, slug):
+    """Photos, coordinates and hotel previews at the same time, not one after another.
+
+    They touch different fields. Returns True when geocoding was cut short
+    by the job budget and should finish in the background.
+    """
+    async def coordinates():
+        with net_budget.window(job_geocode_budget()) as window:
+            await attach_coordinates(assembly, records)
+        return bool(window.skipped)
+
+    results = await asyncio.gather(
+        attach_images(assembly, records, slug=slug),
+        coordinates(),
+        attach_hotel_images(assembly.get("hotels") or []),
+        return_exceptions=True,
+    )
+    for result in results:
+        if isinstance(result, BaseException):
+            log.warning("trip enrichment step failed for %s", slug, exc_info=result)
+    return results[1] is True
+
+
+async def finish_new_trip(assembly, records, slug):
+    """Finish skipped geocoder lookups, then rewrite the trip page with the pins."""
+    try:
+        await attach_coordinates(assembly, records)
+        html_out = await asyncio.to_thread(build_trip_html, assembly, records, slug)
+        lock = _page_locks.get(slug)
+        if lock is None:
+            lock = asyncio.Lock()
+            _page_locks[slug] = lock
+        # Same lock as the first view's enhancement, so neither write is lost.
+        async with lock:
+            await asyncio.to_thread(
+                write_text_atomic, os.path.join(PAGES_DIR, f"{slug}.html"), html_out
+            )
+    except Exception:
+        log.warning("background map fill failed for %s", slug, exc_info=True)
 
 
 def spawn(coro):
