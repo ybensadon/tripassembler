@@ -43,7 +43,7 @@ class UnsplashTests(unittest.TestCase):
         self.original_get = trip_photos._get_json
         self.original_download = trip_photos._download_fn
         self.saved_state = dict(trip_photos._state)
-        trip_photos._state.update({"paused_until": 0.0, "pinged": set(), "announced": True})
+        trip_photos._state.update({"paused_until": 0.0, "pinged": set(), "announced": True, "calls": [], "remaining": None})
         self.calls = []
         self.pings = []
         self.responses = []
@@ -162,9 +162,8 @@ class UnsplashTests(unittest.TestCase):
         self.assertIn(f"https://unsplash.com/@{kyoto['handle']}?utm_source=tripassembler&amp;utm_medium=referral", hero)
         self.assertIn('https://unsplash.com/?utm_source=tripassembler&amp;utm_medium=referral">Unsplash</a>', hero)
         self.assertFalse(any("search/photos" in url and "Kyoto" in url for url in self.calls))
-        page_id = kyoto["page"].rsplit("/", 1)[-1][-11:]
-        self.assertEqual(len(self.pings), 1)
-        self.assertTrue(self.pings[0].startswith(f"https://api.unsplash.com/photos/{page_id}/download?client_id="))
+        # Hand-picked hotlinks are not API photos: no download ping to spend quota on.
+        self.assertEqual(self.pings, [])
         # A generated Kyoto trip uses the city pick too.
         other = trip_view.hero_html(assembly, [], {}, [], slug="kyoto-two-nights-202612010101-abcd")
         city = city_guides.city_card_photo("kyoto")
@@ -217,6 +216,46 @@ class UnsplashTests(unittest.TestCase):
         self.assertIn("HTTP 403", logs.output[0])
         self.assertIn("remaining 0", logs.output[0])
         self.assertNotIn(KEY, "".join(logs.output))
+
+    def test_stop_searches_keep_a_reserve_of_the_hourly_limit(self):
+        os.environ["UNSPLASH_HOURLY_LIMIT"] = "20"
+        try:
+            now = time.time()
+            trip_photos._state["calls"] = [now] * (20 - trip_photos.STOP_RESERVE)
+            self.assertIsNone(trip_photos.search_photo("Some stop, Nara", reserve=trip_photos.STOP_RESERVE))
+            self.assertEqual(self.calls, [])
+            self.assertIsNotNone(trip_photos.search_photo("Nara, Japan"))
+            self.assertEqual(len(self.calls), 1)
+            # Unsplash's own header wins when it is lower than our count.
+            trip_photos._state["calls"] = []
+            trip_photos._state["remaining"] = (0, time.time())
+            self.assertEqual(trip_photos.calls_left(), 0)
+            self.assertIsNone(trip_photos.search_photo("Osaka, Japan"))
+            self.assertEqual(len(self.calls), 1)
+        finally:
+            os.environ.pop("UNSPLASH_HOURLY_LIMIT", None)
+
+    def test_budget_window_skips_searches_and_pings_without_caching(self):
+        import net_budget
+        with net_budget.window(0) as window:
+            self.assertIsNone(trip_photos.search_photo("Nara, Japan"))
+        self.assertEqual(self.calls, [])
+        self.assertIn("unsplash", window.skipped)
+        self.assertIsNotNone(trip_photos.search_photo("Nara, Japan"))
+        self.assertEqual(len(self.calls), 1)
+
+    def test_refused_ping_logs_status_and_pauses(self):
+        photo = trip_photos.search_photo("Nara, Japan")
+
+        def refuse(url):
+            raise trip_photos.UnsplashError(403, "0")
+
+        trip_photos._download_fn = refuse
+        with self.assertLogs("tripassembler.photos", level=logging.WARNING) as logs:
+            self.assertFalse(trip_photos.trigger_download(photo))
+        self.assertIn("HTTP 403", logs.output[0])
+        self.assertNotIn(KEY, logs.output[0])
+        self.assertTrue(trip_photos.paused())
 
 
 if __name__ == "__main__":

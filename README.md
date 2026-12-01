@@ -40,6 +40,12 @@ A failed API call (non-200, timeout, bad JSON) is not cached. It logs one line, 
 
 When the key is unset, or the API fails, a trip uses its curated city photo, then a Wikipedia photo that is at least 400 pixels wide, or a sand card with the stop name. No weather is invented. Golden hour is shown only when the trip has a real date and coordinates.
 
+### `TRIP_RENDER_BUDGET` and `UNSPLASH_HOURLY_LIMIT`
+
+A curated trip page view may spend at most `TRIP_RENDER_BUDGET` seconds (default 3) on uncached Nominatim and Unsplash calls. Past that, they answer from cache only, the page is served, and the skipped lookups finish in a background warm-up so the next view is complete. Blocking lookups run in a worker thread, so a slow page never stalls the rest of the site. A failed Nominatim call is not cached and pauses geocoding for 5 minutes.
+
+Unsplash calls are counted per hour against `UNSPLASH_HOURLY_LIMIT` (default 50, the demo limit; raise it after Production approval) and the `X-Ratelimit-Remaining` header. Stop searches leave 15 calls free for city heroes and download pings. Hand-picked city photos are not API photos and are not pinged.
+
 Stops without coordinates are geocoded with OpenStreetMap Nominatim (at most one request a second, cached permanently in `geocode_cache.sqlite` under `PAGES_DIR`, including misses). The map keeps the OpenStreetMap attribution. `GEOCODE_CACHE` overrides that database.
 
 Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path. `COORD_CACHE` overrides the Wikipedia coordinate cache.
