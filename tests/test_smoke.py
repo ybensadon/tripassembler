@@ -30,6 +30,11 @@ import social_proof
 import trip_geo
 import trip_view
 
+
+def form_token(age=30):
+    """A plan-form timestamp issued `age` seconds ago, as the homepage renders it."""
+    return app.issue_form_token(time.time() - age)
+
 ASSEMBLY = {
     "title": "A long weekend in Reykjavik",
     "location": "Reykjavik, Iceland",
@@ -298,7 +303,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn('name="must"', text)
         self.assertIn('name="when"', text)
         self.assertIn('name="interests"', text)
-        self.assertIn('name="captcha"', text)
+        self.assertIn('name="form_ts"', text)
         self.assertIn("Under $150/night", text)
         self.assertIn("$150–300/night", text)
         self.assertIn("Family with kids", text)
@@ -350,6 +355,101 @@ class SmokeTests(unittest.TestCase):
         response = self.client.get("/", params={"where": '<script>alert(1)</script>'})
         self.assertNotIn("<script>alert", response.text)
         self.assertIn("&lt;script&gt;", response.text)
+
+    def test_home_server_rendered_links(self):
+        """Every hub and example-trip link is a real <a href> in the HTML, before any script."""
+        text = self.client.get("/").text
+        body = text.split("<script>", 1)[0] + text.split("</script>")[-1]
+        hubs = [token for token, _display, _country in app.home_hubs()]
+        self.assertGreater(len(hubs), 10)
+        for token in hubs:
+            self.assertEqual(self.client.get(f"/destinations/{token}").status_code, 200, token)
+        main = body.split('<main class="hp-main">', 1)[1].split("</main>", 1)[0]
+        strip = main.split('id="hub-strip"', 1)[1].split("</ul>", 1)[0]
+        self.assertEqual(re.findall(r'href="/destinations/([a-z0-9-]+)"', strip), hubs)
+        self.assertEqual(strip.count("<img "), len(hubs))
+        trips = main.split('class="trip-cards hp-trips"', 1)[1].split("</section>", 1)[0]
+        slugs = re.findall(r'href="/pages/([a-z0-9-]+)\.html"', trips)
+        self.assertEqual(slugs, list(app.HOME_TRIP_SLUGS))
+        for slug in slugs:
+            trip = app.load_curated(slug)
+            self.assertIn(html.escape(trip["title"]), trips)
+            self.assertEqual(self.client.get(f"/pages/{slug}.html").status_code, 200, slug)
+        self.assertIn("4 nights", trips)
+        self.assertIn("$900–2,400 / day", trips)
+        self.assertNotIn("Family Hotels with Kitchens", text)
+        self.assertEqual(app.popular_slugs(), set(app.HOME_TRIP_SLUGS))
+        # Title, meta, canonical and JSON-LD are unchanged.
+        self.assertIn("<title>TripAssembler — Custom trip assemblies matched to your constraints</title>", text)
+        self.assertIn('<link rel="canonical" href="https://www.tripassembler.com/">', text)
+        self.assertIn('<meta name="description" content="Tell us your real constraints.', text)
+        ld = json.loads(text.split('<script type="application/ld+json">', 1)[1].split("</script>", 1)[0])
+        self.assertEqual([item["@type"] for item in ld["@graph"]], ["WebSite", "Organization"])
+
+    def test_home_hub_list_above_footer(self):
+        text = self.client.get("/").text
+        self.assertIn('id="all-city-guides"', text)
+        listing = text.split('id="all-city-guides"', 1)[1].split("</nav>", 1)[0]
+        self.assertLess(text.index('id="all-city-guides"'), text.index('<footer class="site-footer"'))
+        hubs = app.home_hubs()
+        for token, display, _country in hubs:
+            self.assertIn(f'<li><a href="/destinations/{token}">{html.escape(display)}</a></li>', listing)
+        self.assertEqual(listing.count("<li>"), len(hubs))
+        self.assertNotIn("<img", listing)
+
+    def test_home_hero_credit_and_no_api_calls(self):
+        calls = []
+        real = app.trip_photos._get_json
+        app.trip_photos._get_json = lambda *args, **kwargs: calls.append(args) or {}
+        try:
+            text = self.client.get("/").text
+        finally:
+            app.trip_photos._get_json = real
+        self.assertEqual(calls, [])
+        hero = text.split('id="heroSlides"', 1)[1].split("</section>", 1)[0]
+        slides = re.findall(r"<figure\b.*?</figure>", hero, re.S)
+        self.assertGreaterEqual(len(slides), 3)
+        first = app.city_guides.city_photo(app.HOME_HERO_CITIES[0])
+        self.assertIn('class="hp-slide is-on"', slides[0])
+        self.assertIn(f'src="https://images.unsplash.com/photo-{first["id"]}?', slides[0])
+        self.assertIn('fetchpriority="high"', slides[0])
+        self.assertIn(
+            f'Photo by <a href="https://unsplash.com/@{first["handle"]}?utm_source=tripassembler&amp;utm_medium=referral"',
+            slides[0],
+        )
+        self.assertIn('on <a href="https://unsplash.com/?utm_source=tripassembler&amp;utm_medium=referral"', slides[0])
+        self.assertIn(f">{html.escape(first['name'])}</a>", slides[0])
+        for slide in slides[1:]:
+            self.assertIn('data-src="https://images.unsplash.com/photo-', slide)
+            self.assertNotIn(' src="', slide.split("<figcaption", 1)[0])
+            self.assertIn("Photo by <a href=\"https://unsplash.com/@", slide)
+            self.assertIn("utm_source=tripassembler&amp;utm_medium=referral", slide)
+        places = re.findall(r'data-place="([^"]+)"', hero)
+        for name in ("Santorini", "Marrakech", "Reykjavik"):
+            self.assertIn(name, places)
+        self.assertIn("prefers-reduced-motion: reduce", text)
+        self.assertIn("Assemble the <em>perfect</em> trip.", text)
+
+    def test_home_plan_card_layout(self):
+        text = self.client.get("/").text
+        form = text.split('<form id="plan"', 1)[1].split("</form>", 1)[0]
+        front, rest = form.split('<details class="hp-more"', 1)
+        details = rest.split("</details>", 1)[0]
+        for name in ("origin", "where", "must"):
+            self.assertIn(f'name="{name}"', front)
+        for name in ("budget", "who", "when", "interests", "travel_mode", "flight_priority"):
+            self.assertIn(f'name="{name}"', details)
+            self.assertNotIn(f'name="{name}"', front)
+        for chip in ("No car", "Private pool"):
+            self.assertIn(f'data-value="{chip}"', front)
+        self.assertIn('data-value="Family with kids"', details)
+        self.assertIn("<summary>", details)
+        self.assertNotIn(" open>", text.split('<details class="hp-more"', 1)[1][:40])
+        self.assertIn("0 of 6 · Add a destination", form)
+        filled = self.client.get("/", params={"example": "1"}).text
+        self.assertIn('<details class="hp-more" id="moreDetails" open>', filled)
+        self.assertIn("6 of 6 · Ready to assemble", filled)
+        self.assertEqual(filled.count('<i class="is-on">'), 6)
 
     def test_compose_and_places(self):
         text = app.compose_request(
@@ -466,29 +566,76 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn(".stop { display: flex", css)
         self.assertNotIn("display: inline-block", css.split(".stop-body::before", 1)[1][:240])
 
-    def test_captcha_and_destination_keep_inputs(self):
-        bad = self.client.post("/assemble", data={
+    def test_spam_checks_and_destination_keep_inputs(self):
+        honeypot = self.client.post("/assemble", data={
+            "origin": "Boston",
             "where": "Oslo, Norway",
             "interests": "Food",
-            "captcha": "no",
+            "website": "http://spam.example",
+            "form_ts": form_token(),
         })
-        self.assertEqual(bad.status_code, 400)
-        self.assertIn("Oslo, Norway", bad.text)
-        self.assertIn("Please answer correctly.", bad.text)
-        self.assertIn("Food", bad.text)
+        self.assertEqual(honeypot.status_code, 400)
+        self.assertIn("Oslo, Norway", honeypot.text)
+        self.assertIn("Food", honeypot.text)
         self.assertEqual(app.JOBS, {})
-        missing = self.client.post("/assemble", data={"captcha": "7"})
+        missing_ts = self.client.post("/assemble", data={"origin": "Boston", "where": "Oslo, Norway"})
+        self.assertEqual(missing_ts.status_code, 400)
+        self.assertIn("Oslo, Norway", missing_ts.text)
+        self.assertIn('name="form_ts" value="', missing_ts.text)
+        self.assertEqual(app.JOBS, {})
+        missing = self.client.post("/assemble", data={"form_ts": form_token()})
         self.assertEqual(missing.status_code, 400)
         self.assertIn("destination", missing.text.lower())
         self.assertNotEqual(missing.status_code, 500)
         no_origin = self.client.post("/assemble", data={
             "where": "Lisbon, Portugal",
-            "captcha": "7",
+            "form_ts": form_token(),
         })
         self.assertEqual(no_origin.status_code, 400)
         self.assertIn("flying or driving from", no_origin.text.lower())
         self.assertIn("Lisbon, Portugal", no_origin.text)
         self.assertEqual(app.JOBS, {})
+
+    def test_form_timing_token(self):
+        now = time.time()
+        self.assertEqual(app.check_form_token(app.issue_form_token(now - 10), now=now), "")
+        self.assertEqual(app.check_form_token(app.issue_form_token(now - 0.5), now=now), "too_fast")
+        self.assertEqual(app.check_form_token(app.issue_form_token(now - 2 * 86400), now=now), "expired")
+        self.assertEqual(app.check_form_token(app.issue_form_token(now + 3600), now=now), "expired")
+        self.assertEqual(app.check_form_token("", now=now), "missing")
+        self.assertEqual(app.check_form_token("7", now=now), "missing")
+        stamp, sig = app.issue_form_token(now - 10).split(".")
+        forged = f"{int(stamp) - 100}.{sig}"
+        self.assertEqual(app.check_form_token(forged, now=now), "invalid")
+
+        # The homepage renders a fresh token, a hidden honeypot, and no captcha.
+        home = self.client.get("/")
+        token = re.search(r'name="form_ts" value="([^"]+)"', home.text).group(1)
+        self.assertIn(app.check_form_token(token), {"", "too_fast"})
+        self.assertIn('name="website"', home.text)
+        self.assertIn('tabindex="-1"', home.text)
+        self.assertNotIn('name="captcha"', home.text)
+        self.assertNotIn("3 + 4", home.text)
+
+        # Submitting the page's own token right away is too fast; nothing starts.
+        fast = self.client.post("/assemble", data={
+            "origin": "Boston", "where": "Lisbon, Portugal", "form_ts": token,
+        }, follow_redirects=False)
+        self.assertEqual(fast.status_code, 400)
+        self.assertIn("press Assemble again", fast.text)
+        self.assertIn('value="Lisbon, Portugal"', fast.text)
+        self.assertEqual(app.JOBS, {})
+
+        # A real visitor who took a few seconds gets through.
+        async def succeed(**kwargs):
+            return _Resp(json.dumps({"title": "Lisbon walk", "location": "Lisbon, Portugal", "summary": "Walk."}))
+
+        app.client = FakeClient(succeed)
+        ok = self.client.post("/assemble", data={
+            "origin": "Boston", "where": "Lisbon, Portugal", "website": "", "form_ts": form_token(5),
+        }, follow_redirects=False)
+        self.assertEqual(ok.status_code, 303)
+        self.assertTrue(ok.headers["location"].startswith("/assembling/"))
 
     def test_origin_parse_drive_priority_and_getting_there(self):
         parsed = self.client.get("/", params={"where": "from SFO to Lisbon, Portugal"})
@@ -529,7 +676,7 @@ class SmokeTests(unittest.TestCase):
         started = self.client.post("/assemble", data={
             "where": "from Boston to Lisbon, Portugal",
             "flight_priority": "shortest",
-            "captcha": "7",
+            "form_ts": form_token(),
         }, follow_redirects=False)
         self.assertEqual(started.status_code, 303)
         self.assertNotEqual(started.status_code, 500)
@@ -763,7 +910,7 @@ class SmokeTests(unittest.TestCase):
             "must": "Walkable, Kitchen",
             "when": "5 nights in June",
             "interests": "Food, Nature",
-            "captcha": "7",
+            "form_ts": form_token(),
         }, follow_redirects=False)
         elapsed = time.perf_counter() - started
         self.assertLess(elapsed, 0.45)
@@ -869,7 +1016,7 @@ class SmokeTests(unittest.TestCase):
             "origin": "Chicago",
             "where": "Lisbon, Portugal",
             "budget": "Luxury",
-            "captcha": "7",
+            "form_ts": form_token(),
         }, follow_redirects=False)
         self.assertEqual(response.status_code, 303)
         job_id = response.headers["location"].rsplit("/", 1)[-1]
@@ -2417,10 +2564,9 @@ class SmokeTests(unittest.TestCase):
 
         home = self.client.get("/")
         self.assertEqual(home.status_code, 200)
-        popular = home.text.split('id="popular-destinations"', 1)[1].split("</div>", 1)[0]
+        strip = home.text.split('id="hub-strip"', 1)[1].split("</ul>", 1)[0]
         for token in trip_seo.POPULAR_HUBS:
-            self.assertIn(f'<a class="example" href="/destinations/{token}">', popular)
-        self.assertEqual(popular.count("<a "), len(trip_seo.POPULAR_HUBS))
+            self.assertIn(f'<a class="hp-hub" href="/destinations/{token}">', strip)
 
         paris = self.client.get("/pages/paris-on-foot-marais-pantheon.html")
         self.assertEqual(paris.status_code, 200)
