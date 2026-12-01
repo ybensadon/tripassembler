@@ -6980,6 +6980,11 @@ async def hosted_photo(name: str):
     directory = os.path.join(STATIC_DIR, "photos")
     path = os.path.join(directory, name)
     if not os.path.isfile(path) or not _inside(path, directory):
+        # A renamed trip keeps its old share image URL working (pins, caches).
+        stem = name[:-4].lower()
+        target = follow_redirect(stem)
+        if target != stem and hosted_og_url(target):
+            return RedirectResponse(f"/photos/{target}.jpg", status_code=301)
         return HTMLResponse(render_not_found(), status_code=404)
     return FileResponse(path, media_type="image/jpeg", headers={"Cache-Control": "public, max-age=86400"})
 

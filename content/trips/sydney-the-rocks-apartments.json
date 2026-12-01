@@ -1,0 +1,416 @@
+{
+  "slug": "sydney-the-rocks-apartments",
+  "title": "The Rocks Apartments with a Kitchen, Sydney",
+  "location": "Sydney, Australia",
+  "summary": "Four nights in a real apartment hotel in The Rocks, Darling Harbour, or the CBD, with a kitchen so dinner is not a restaurant every night. A ferry day is the trip's best hour. Bondi is an outing by bus, not the base, because the apartments are in the city where the ferries leave.",
+  "who": "Families who want a kitchen, a washing machine, and the harbor, and who do not need to sleep next to the surf.",
+  "best_time": "October to November, and March to April. December to February is summer, school holidays, and higher rates. June to August is cool and fine for ferries, less so for the beach.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · City apartment kitchen · Ferry day, Bondi as an outing",
+  "budget": {
+    "lodging_per_night": "$220–480",
+    "per_day_total": "$340–560"
+  },
+  "constraints": [
+    "Full kitchen, not a kettle",
+    "City base",
+    "Bondi is not the hotel"
+  ],
+  "neighborhoods": [
+    {
+      "name": "The Rocks and Circular Quay",
+      "why": "Quay West puts the ferry wharves at the bottom of the hill. The Opera House and the bridge are walks, not transfers."
+    },
+    {
+      "name": "Darling Harbour and Kent Street",
+      "why": "Adina is on King Street Wharf. Meriton Kent Street is a 10-minute walk to Darling Harbour. Both are city apartments, not beach houses."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Sebel Quay West Suites Sydney",
+      "area": "The Rocks",
+      "why": "One- and two-bedroom apartments with full kitchens, above Circular Quay. This is the ferry base. Bondi is a bus you take on purpose.",
+      "price_range": "$280–520",
+      "url": "https://www.google.com/maps/search/?api=1&query=The%20Sebel%20Quay%20West%20Suites%20Sydney%20Sydney",
+      "url_kind": "map"
+    },
+    {
+      "name": "Adina Sydney Darling Harbour",
+      "area": "King Street Wharf",
+      "why": "Apartments have full kitchens, with a cooktop and an oven. Studios have a microwave and a fridge, which is not the same. Book the apartment. Darling Harbour is outside.",
+      "price_range": "$240–460",
+      "url": "https://www.google.com/maps/search/?api=1&query=Adina%20Sydney%20Darling%20Harbour%20Sydney",
+      "url_kind": "map"
+    },
+    {
+      "name": "Meriton Suites Kent Street",
+      "area": "CBD, Kent Street",
+      "why": "The local serviced-apartment operator. Suites have full kitchens; studios have kitchenettes. An indoor pool, and a walk to Darling Harbour rather than a walk to the sand.",
+      "price_range": "$200–400",
+      "url": "https://www.google.com/maps/search/?api=1&query=Meriton%20Suites%20Kent%20Street%20Sydney",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Keys, groceries, a harbor look",
+      "description": "Arrive and make the apartment function before you sightsee.",
+      "morning": "Check in and shop at a supermarket. Breakfast for tomorrow, and something easy for dinner.",
+      "afternoon": "Walk to Circular Quay even if you are staying at Kent Street. See the bridge and the Opera House from the promenade and then go home.",
+      "evening": "Cook. The first night is not the night to queue for a view restaurant with tired children.",
+      "activities": [
+        "Check in and shop at a supermarket. Breakfast for tomorrow, and something easy for dinner.",
+        "Walk to Circular Quay even if you are staying at Kent Street. See the bridge and the Opera House from the promenade and then go home.",
+        "Cook. The first night is not the night to queue for a view restaurant with tired children."
+      ],
+      "tips": "The Rocks is hilly. A two-bedroom with a stroller is still a walk, just a slower one.",
+      "wiki_title": "Sydney Opera House",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sydney_Opera_House_2026.jpg/960px-Sydney_Opera_House_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+        "title": "Sydney Opera House"
+      }
+    },
+    {
+      "day": 2,
+      "title": "The ferry is the activity",
+      "description": "A full ferry day beats a list of neighborhoods.",
+      "morning": "Ferry from Circular Quay to Manly. The ride is the view. Swim at Manly only if the flags and the season say yes.",
+      "afternoon": "The return ferry in the afternoon. If energy remains, a short walk in the Royal Botanic Garden.",
+      "evening": "Dinner in the apartment, or fish and chips you carry home. You do not need a third location today.",
+      "activities": [
+        "Ferry from Circular Quay to Manly. The ride is the view. Swim at Manly only if the flags and the season say yes.",
+        "The return ferry in the afternoon. If energy remains, a short walk in the Royal Botanic Garden.",
+        "Dinner in the apartment, or fish and chips you carry home. You do not need a third location today."
+      ],
+      "tips": "Ferries use an Opal card. Get one before you are at the wharf with a group.",
+      "wiki_title": "Manly, New South Wales",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2007-08-04_Manly%2C_New_South_Wales_b_%28cropped%29.jpg/960px-2007-08-04_Manly%2C_New_South_Wales_b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 325,
+        "page": "https://en.wikipedia.org/wiki/Manly,_New_South_Wales",
+        "title": "Manly, New South Wales"
+      }
+    },
+    {
+      "day": 3,
+      "title": "Bondi, as a guest",
+      "description": "One beach trip, then back to the city apartment.",
+      "morning": "Bus to Bondi in the morning. Swim or walk the coastal path for as long as the group enjoys it, not as a forced march to Coogee.",
+      "afternoon": "Back to the apartment by mid-afternoon. Pool, laundry, a rest. This is what the kitchen and the extra room are for.",
+      "evening": "Cook a proper dinner. One night of this, at least, should be pasta or a roast chicken and not a reservation.",
+      "activities": [
+        "Bus to Bondi in the morning. Swim or walk the coastal path for as long as the group enjoys it, not as a forced march to Coogee.",
+        "Back to the apartment by mid-afternoon. Pool, laundry, a rest. This is what the kitchen and the extra room are for.",
+        "Cook a proper dinner. One night of this, at least, should be pasta or a roast chicken and not a reservation."
+      ],
+      "tips": "Bondi in summer school holidays is crowded and the bus is slow. Go early.",
+      "wiki_title": "Bondi Beach",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bondi_from_above.jpg/960px-Bondi_from_above.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Bondi_Beach",
+        "title": "Bondi Beach"
+      }
+    },
+    {
+      "day": 4,
+      "title": "A garden morning, then the airport",
+      "description": "Leave from the harbor, not from a theme park.",
+      "morning": "Royal Botanic Garden, or a last ferry to the Zoo side if you already hold Taronga tickets. Do not invent a zoo morning on a flight day.",
+      "afternoon": "Pack the fridge into a last meal or give the food away. Apartment checkout is easier if you are not also hunting lunch.",
+      "evening": "Airport train or a booked car. The train is the simple version from the city.",
+      "activities": [
+        "Royal Botanic Garden, or a last ferry to the Zoo side if you already hold Taronga tickets. Do not invent a zoo morning on a flight day.",
+        "Pack the fridge into a last meal or give the food away. Apartment checkout is easier if you are not also hunting lunch.",
+        "Airport train or a booked car. The train is the simple version from the city."
+      ],
+      "tips": "Do not add Darling Harbour rides and the beach and the garden on the day you fly.",
+      "wiki_title": "Royal Botanic Garden, Sydney",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg/960px-Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Royal_Botanic_Garden,_Sydney",
+        "title": "Royal Botanic Garden, Sydney"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Sydney Opera House",
+      "why": "The building on the harbor, a walk from The Rocks.",
+      "tip": "See it from the outside for certain. A tour only if you care about the halls.",
+      "wiki_title": "Sydney Opera House",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sydney_Opera_House_2026.jpg/960px-Sydney_Opera_House_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+        "title": "Sydney Opera House"
+      }
+    },
+    {
+      "name": "Sydney Harbour Bridge",
+      "why": "The other half of the same view. Walk across if the group is up for it.",
+      "tip": "The pedestrian path is the southeast side. It is a walk, not the bridge climb, which is a separate paid production.",
+      "wiki_title": "Sydney Harbour Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sydney_Harbour_Bridge-16_October_2025.jpg/960px-Sydney_Harbour_Bridge-16_October_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge",
+        "title": "Sydney Harbour Bridge"
+      }
+    },
+    {
+      "name": "Darling Harbour",
+      "why": "The waterfront next to Adina and near Meriton. Easy with children, and not the harbor's finest view.",
+      "tip": "Use it for a playground hour, then go to Circular Quay for the real prospect.",
+      "wiki_title": "Darling Harbour",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2019-04-10_Sydney_CBD_view_from_Pyrmont_at_sunset.jpg/960px-2019-04-10_Sydney_CBD_view_from_Pyrmont_at_sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 352,
+        "page": "https://en.wikipedia.org/wiki/Darling_Harbour",
+        "title": "Darling Harbour"
+      }
+    },
+    {
+      "name": "Manly, New South Wales",
+      "why": "The ferry destination: a beach at the other end of a beautiful ride.",
+      "tip": "Check the surf flags. The ferry back is the plan, not a bus saga.",
+      "wiki_title": "Manly, New South Wales",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2007-08-04_Manly%2C_New_South_Wales_b_%28cropped%29.jpg/960px-2007-08-04_Manly%2C_New_South_Wales_b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 325,
+        "page": "https://en.wikipedia.org/wiki/Manly,_New_South_Wales",
+        "title": "Manly, New South Wales"
+      }
+    },
+    {
+      "name": "Bondi Beach",
+      "why": "The famous sand, visited and left.",
+      "tip": "Morning. The coastal walk south is optional and can be turned around.",
+      "wiki_title": "Bondi Beach",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bondi_from_above.jpg/960px-Bondi_from_above.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Bondi_Beach",
+        "title": "Bondi Beach"
+      }
+    },
+    {
+      "name": "Royal Botanic Garden, Sydney",
+      "why": "The green edge between the Quay and the Domain.",
+      "tip": "Free, and the right last morning.",
+      "wiki_title": "Royal Botanic Garden, Sydney",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg/960px-Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Royal_Botanic_Garden,_Sydney",
+        "title": "Royal Botanic Garden, Sydney"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Ferry to Manly",
+      "detail": "Circular Quay to Manly Wharf. The Opera House, the heads, and the Pacific at the end of the ride.",
+      "distance": "About 30 minutes each way"
+    },
+    {
+      "name": "Bridge walk",
+      "detail": "From The Rocks, across the Harbour Bridge pedestrian path and back, or on to Milsons Point and a train.",
+      "distance": "About 2 km one way"
+    },
+    {
+      "name": "Bus to Bondi",
+      "detail": "From the city to Bondi Beach. This is the outing that proves the apartment did not need to be on the sand.",
+      "distance": "About 40 minutes, longer in traffic"
+    }
+  ],
+  "transport": "Walk, ferry, bus, and train. An Opal card covers all of them. A car in The Rocks and Darling Harbour is a parking problem. The airport train is the sane arrival and departure if you can handle the luggage. With small children and a lot of bags, a car transfer is the exception.",
+  "food": [
+    {
+      "name": "Apartment breakfast",
+      "where": "Your kitchen",
+      "note": "Eggs, toast, fruit. Buy them the first afternoon. A hotel breakfast buffet is not the reason you booked a kitchen."
+    },
+    {
+      "name": "Fish and chips",
+      "where": "Manly, or Doyle's at Watson's Bay if you ferry there instead one day",
+      "note": "Eat it by the water. One harbor lunch is the ceremonial meal."
+    },
+    {
+      "name": "A roast chicken dinner",
+      "where": "The apartment, from a supermarket rotisserie",
+      "note": "The family night. Salad, bread, done. This is allowed."
+    },
+    {
+      "name": "Meat pie",
+      "where": "A bakery in The Rocks or the CBD",
+      "note": "Lunch on the walk day. One each. It is a snack with a crust, not a restaurant."
+    }
+  ],
+  "tips": [
+    "Book an apartment, not a studio, if you need a real kitchen. Adina and Meriton both draw that line in the room type.",
+    "Bondi is a good morning and a bad base for this search. You would give up the ferry and the kitchen-to-Quay walk.",
+    "The harbor swim and the ocean swim are different. Manly and Bondi have surf and flags. Darling Harbour is not a beach.",
+    "School holidays and New Year change both the rates and the ferries. Book the apartment before you promise the children a date."
+  ],
+  "faqs": [
+    {
+      "question": "Can we stay in Bondi and still have a kitchen?",
+      "answer": "Yes, in a flat, and you will spend the trip on the bus. This page keeps the apartment in the city and sends you to Bondi once."
+    },
+    {
+      "question": "Is the Opera House walkable from Darling Harbour?",
+      "answer": "It is a meaningful walk, fine for adults and a lot for small children. The ferry or a short bus from the Quay side is easier if you are at Kent Street."
+    },
+    {
+      "question": "Do we need a car?",
+      "answer": "No. A car seat is the only good argument, and parking is the rebuttal. Ferries are the point."
+    },
+    {
+      "question": "What does the apartment cost?",
+      "answer": "Often $220–450 a night for a one- or two-bedroom, more in school holidays and December. The kitchen saves breakfast and at least one dinner a day."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Sydney Opera House",
+      "city": "Sydney",
+      "country": "Australia",
+      "wiki_title": "Sydney Opera House",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sydney_Opera_House_2026.jpg/960px-Sydney_Opera_House_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+        "title": "Sydney Opera House"
+      }
+    },
+    {
+      "name": "Sydney Harbour Bridge",
+      "city": "Sydney",
+      "country": "Australia",
+      "wiki_title": "Sydney Harbour Bridge",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sydney_Harbour_Bridge-16_October_2025.jpg/960px-Sydney_Harbour_Bridge-16_October_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge",
+        "title": "Sydney Harbour Bridge"
+      }
+    },
+    {
+      "name": "Darling Harbour",
+      "city": "Sydney",
+      "country": "Australia",
+      "wiki_title": "Darling Harbour",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2019-04-10_Sydney_CBD_view_from_Pyrmont_at_sunset.jpg/960px-2019-04-10_Sydney_CBD_view_from_Pyrmont_at_sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 352,
+        "page": "https://en.wikipedia.org/wiki/Darling_Harbour",
+        "title": "Darling Harbour"
+      }
+    },
+    {
+      "name": "Bondi Beach",
+      "city": "Sydney",
+      "country": "Australia",
+      "wiki_title": "Bondi Beach",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bondi_from_above.jpg/960px-Bondi_from_above.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 360,
+        "page": "https://en.wikipedia.org/wiki/Bondi_Beach",
+        "title": "Bondi Beach"
+      }
+    },
+    {
+      "name": "Manly",
+      "city": "Sydney",
+      "country": "Australia",
+      "wiki_title": "Manly, New South Wales",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2007-08-04_Manly%2C_New_South_Wales_b_%28cropped%29.jpg/960px-2007-08-04_Manly%2C_New_South_Wales_b_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 325,
+        "page": "https://en.wikipedia.org/wiki/Manly,_New_South_Wales",
+        "title": "Manly, New South Wales"
+      }
+    }
+  ],
+  "budget_notes": "A city apartment with a kitchen is often $220–450, higher in December and January. Groceries and one takeaway dinner keep food in a family range. Ferries and the airport train are small next to a week of taxis. The bridge climb and Taronga Zoo are optional tickets, not required for the harbor to work.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sydney_Opera_House_2026.jpg/960px-Sydney_Opera_House_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Sydney Opera House",
+    "page": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+  },
+  "meta_description": "A kitchen in The Rocks, so you are not out every night. The Sebel Quay West and Adina Darling Harbour. October, November, March, or April, plus a ferry.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "The airport train is the sane arrival for the center. California has nonstops. The East Coast and London usually connect. This trip stays in The Rocks and Circular Quay."
+    },
+    "best_airports": [
+      {
+        "code": "SYD",
+        "name": "Sydney Airport",
+        "why": "The city airport. The train reaches Circular Quay."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "Los Angeles or San Francisco to SYD",
+        "airlines": "Qantas, United, Delta, and American have flown this market",
+        "travel_time": "about 15 hours",
+        "stops": "nonstop",
+        "tradeoff": "The nonstop is the normal West Coast trip and a long day. A one-stop is rarely shorter.",
+        "tip": "Prefer a daylight landing if you can. The train is easier when you are awake."
+      },
+      {
+        "routing": "US East Coast to SYD",
+        "airlines": "One stop on the West Coast or in Asia",
+        "travel_time": "about 22 to 26 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the East Coast trip. Two stops is how the fare gets worse.",
+        "tip": "A stop in California or in Asia is the usual shape."
+      },
+      {
+        "routing": "London to SYD",
+        "airlines": "One stop via Asia, the Gulf, or the US",
+        "travel_time": "about 22 to 26 hours",
+        "stops": "1-stop",
+        "tradeoff": "A nonstop from London is not the ordinary ticket. One stop is the plan.",
+        "tip": "Qantas has flown very long one-stop routings via Perth. Treat that as a specific fare, not the default."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Airport train",
+      "time": "about 15 to 25 minutes to Circular Quay",
+      "cost": "The train is the cheaper typical arrival. A taxi costs more and matters with sleeping children and a lot of bags.",
+      "detail": "The train fits The Rocks and Circular Quay when you are at The Rocks or Circular Quay. Darling Harbour is a short walk or a connection after that. A car is a parking problem."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
+}

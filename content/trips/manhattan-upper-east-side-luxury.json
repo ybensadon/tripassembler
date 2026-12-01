@@ -1,0 +1,383 @@
+{
+  "slug": "manhattan-upper-east-side-luxury",
+  "title": "Upper East Side Luxury Hotels, Park or River",
+  "location": "New York, United States",
+  "summary": "Manhattan luxury hotels look at the park or the river, not the ocean. This is that stay: three classic hotels, and no pretend Atlantic view from Midtown.",
+  "who": "Travelers who want a classic New York luxury hotel and will not be sold the Hudson as an ocean.",
+  "best_time": "April to June, and September to November. December is festive and expensive. August is when a beach day is least miserable, and still a separate project from the hotel.",
+  "nights": 3,
+  "length_label": "3 nights",
+  "hook": "4 nights · Park or river views",
+  "budget": {
+    "lodging_per_night": "$600–1,400",
+    "per_day_total": "$800–1,700"
+  },
+  "constraints": [
+    "Upper East Side Luxury Hotels, Park or River",
+    "Park or river, named correctly",
+    "A beach day is optional and long"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Upper East Side",
+      "why": "The Carlyle and The Mark are Madison Avenue hotels. The park is the landscape. The Atlantic is not on this map."
+    },
+    {
+      "name": "Manhattan West",
+      "why": "Pendry is at Hudson Yards. The river to the west is the Hudson. It is wide, and it is a river."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Carlyle",
+      "area": "Upper East Side, Madison Avenue",
+      "why": "The classic. A Madison Avenue address with the park a block away. Rooms look at the street and the block. There is no ocean view to upsell, and the hotel does not need one.",
+      "price_range": "$700–1,500",
+      "url": "https://www.google.com/maps/search/?api=1&query=The%20Carlyle%20New%20York",
+      "url_kind": "map"
+    },
+    {
+      "name": "The Mark",
+      "area": "Upper East Side, Madison Avenue",
+      "why": "A luxury hotel on the same stretch of the Upper East Side. Park, galleries, and a quiet avenue. Book it for the hotel. If a listing says 'view,' ask view of what. It will not be the Atlantic.",
+      "price_range": "$650–1,400",
+      "url": "https://www.google.com/maps/search/?api=1&query=The%20Mark%20New%20York",
+      "url_kind": "map"
+    },
+    {
+      "name": "Pendry Manhattan West",
+      "area": "Hudson Yards",
+      "why": "A newer luxury hotel on the west side. Some rooms look toward the Hudson River and the city. A river view is worth having. It is not an ocean view, and the hotel should not be described as one.",
+      "price_range": "$500–1,100",
+      "url": "https://www.google.com/maps/search/?api=1&query=Pendry%20Manhattan%20West%20New%20York",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "The park, which is the view",
+      "description": "Arrive and use the landscape the hotel actually has.",
+      "morning": "Check in. If you are on the Upper East Side, walk into Central Park at 72nd or 79th. If you are at Pendry, walk to the river and look at it honestly.",
+      "afternoon": "A slow afternoon. One gallery or one shop, not a list.",
+      "evening": "Dinner near the hotel, reserved. The Upper East Side has the restaurants. Hudson Yards has them too, and they are indoors.",
+      "activities": [
+        "Check in. If you are on the Upper East Side, walk into Central Park at 72nd or 79th. If you are at Pendry, walk to the river and look at it honestly.",
+        "A slow afternoon. One gallery or one shop, not a list.",
+        "Dinner near the hotel, reserved. The Upper East Side has the restaurants. Hudson Yards has them too, and they are indoors."
+      ],
+      "tips": "Ask for a park-side or river-side room only if you care about that specific thing. Do not ask for the ocean.",
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
+    },
+    {
+      "day": 2,
+      "title": "A civilized day",
+      "description": "One cultural stop and a long lunch. This is a luxury stay, not a borough survey.",
+      "morning": "The Met, if you want a museum, for two hours. Or the Frick's neighborhood and no museum at all.",
+      "afternoon": "Lunch, then back to the hotel. A nap is a valid use of a good room.",
+      "evening": "A second reservation, or the hotel bar. You do not need to see Times Square to complete New York.",
+      "activities": [
+        "The Met, if you want a museum, for two hours. Or the Frick's neighborhood and no museum at all.",
+        "Lunch, then back to the hotel. A nap is a valid use of a good room.",
+        "A second reservation, or the hotel bar. You do not need to see Times Square to complete New York."
+      ],
+      "tips": "The Met will expand to fill the day if you let it. Leave while you are still enjoying it.",
+      "wiki_title": "Metropolitan Museum of Art",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg/960px-Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 357,
+        "page": "https://en.wikipedia.org/wiki/Metropolitan_Museum_of_Art",
+        "title": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "day": 3,
+      "title": "Leave, or admit the beach is a project",
+      "description": "The ocean is the A train to Rockaway, more than an hour, and it does not fit a flight day.",
+      "morning": "A last walk in the park or along the river. Coffee.",
+      "afternoon": "Car or subway to the airport. If you have a whole extra day and a bathing suit, Rockaway is the honest Atlantic. It is not a cab from The Carlyle.",
+      "evening": "You came for the hotel. The hotel delivered. The ocean was never in the borough in the way the search implied.",
+      "activities": [
+        "A last walk in the park or along the river. Coffee.",
+        "Car or subway to the airport. If you have a whole extra day and a bathing suit, Rockaway is the honest Atlantic. It is not a cab from The Carlyle.",
+        "You came for the hotel. The hotel delivered. The ocean was never in the borough in the way the search implied."
+      ],
+      "tips": "Do not call a Hudson sunset an ocean sunset in the caption. The light is real. The geography is a river.",
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Central Park",
+      "why": "The view that belongs with The Carlyle and The Mark.",
+      "tip": "Enter and wander. The Mall, the lake, the reservoir. You do not need a program.",
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
+    },
+    {
+      "name": "Metropolitan Museum of Art",
+      "why": "The one museum that matches an Upper East Side hotel.",
+      "tip": "Two hours, a single wing, then out. The building will still be there.",
+      "wiki_title": "Metropolitan Museum of Art",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg/960px-Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 357,
+        "page": "https://en.wikipedia.org/wiki/Metropolitan_Museum_of_Art",
+        "title": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "name": "Hudson River",
+      "why": "The water Pendry can see. Wide, tidal, and a river.",
+      "tip": "Walk the riverside path. Do not upgrade the noun.",
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
+    },
+    {
+      "name": "High Line",
+      "why": "A short walk from Hudson Yards, useful if you are at Pendry.",
+      "tip": "Go early or accept the crowd. It is a park on a viaduct, not a coast.",
+      "wiki_title": "High Line",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/High_Line_Park%2C_Section_1a.jpg/960px-High_Line_Park%2C_Section_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 443,
+        "page": "https://en.wikipedia.org/wiki/High_Line",
+        "title": "High Line"
+      }
+    },
+    {
+      "name": "Madison Avenue",
+      "why": "The actual front door of the Upper East Side hotels.",
+      "tip": "A walk from 60th toward the 70s is the neighborhood. You do not need to shop.",
+      "wiki_title": ""
+    },
+    {
+      "name": "Rockaway Beach",
+      "why": "The real Atlantic, if you insist, on a day with no flight.",
+      "tip": "The A train, more than an hour each way. A project, not an amenity.",
+      "wiki_title": "Rockaway Beach"
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "Park from Madison",
+      "detail": "From The Carlyle or The Mark into Central Park and back by a different path. The luxury walk.",
+      "distance": "About 3 km"
+    },
+    {
+      "name": "Hudson from Manhattan West",
+      "detail": "From Pendry to the river path, north or south for half an hour, and back. Look at the river.",
+      "distance": "About 3 km"
+    },
+    {
+      "name": "The A train, if you must",
+      "detail": "Penn Station or a west-side A train to Rockaway. Only on a free day, with a plan to come back sandy and tired.",
+      "distance": "More than an hour each way"
+    }
+  ],
+  "transport": "Taxis and walking on the Upper East Side, walking and the subway from Hudson Yards. A car service to the airport is the luxury version of leaving. Do not rent a car to stare at a river. The beach, if attempted, is the subway, not a limousine fantasy of a nearby shore.",
+  "food": [
+    {
+      "name": "A reserved dinner",
+      "where": "An Upper East Side dining room, or a serious restaurant near Hudson Yards",
+      "note": "Book it. This hotel bracket does not pair well with wandering until you are hungry."
+    },
+    {
+      "name": "Hotel breakfast",
+      "where": "The Carlyle, The Mark, or Pendry",
+      "note": "Eat it at least once. You are paying for the room to be pleasant in the morning."
+    },
+    {
+      "name": "A long lunch",
+      "where": "Near the museum or the park",
+      "note": "The meal that replaces a second attraction. Sit down."
+    },
+    {
+      "name": "A slice, if you want one",
+      "where": "Anywhere that is not trying too hard",
+      "note": "Even this trip can include a slice. Eat it on the way back to the hotel."
+    }
+  ],
+  "tips": [
+    "The Atlantic does not touch Manhattan. The Hudson is a river. The East River is a river. The harbor is a harbor.",
+    "A park view at The Carlyle or The Mark is the luxury view. Ask for it plainly.",
+    "Rockaway is a real beach day and a poor add-on. Give it a full day or skip it without guilt.",
+    "If you wanted a famous ocean hotel, this is the wrong search. The Hamptons are a different trip with a different train."
+  ],
+  "faqs": [
+    {
+      "question": "Which room faces the ocean?",
+      "answer": "None. A west-facing Pendry room can face the Hudson. An Upper East Side room can face the park or Madison Avenue."
+    },
+    {
+      "question": "Is the harbor close enough to count?",
+      "answer": "Battery Park looks at the harbor, and these hotels are not there. You can visit. You should not rebrand the visit as an ocean-view stay."
+    },
+    {
+      "question": "Can we do Rockaway from The Carlyle?",
+      "answer": "Yes, badly. It is a cross-town trip plus a long subway, and then you do it again in reverse. Only if the day is empty."
+    },
+    {
+      "question": "Why these hotels, then?",
+      "answer": "Because they are the right luxury hotels. The search term was wrong about the water, not about the city."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Central Park",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Central Park",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Central_Park",
+        "title": "Central Park"
+      }
+    },
+    {
+      "name": "Metropolitan Museum of Art",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Metropolitan Museum of Art",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg/960px-Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 357,
+        "page": "https://en.wikipedia.org/wiki/Metropolitan_Museum_of_Art",
+        "title": "Metropolitan Museum of Art"
+      }
+    },
+    {
+      "name": "Hudson River",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Hudson River",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hudson_river_from_bear_mountain_bridge.jpg/960px-Hudson_river_from_bear_mountain_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Hudson_River",
+        "title": "Hudson River"
+      }
+    },
+    {
+      "name": "High Line",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "High Line",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/High_Line_Park%2C_Section_1a.jpg/960px-High_Line_Park%2C_Section_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 443,
+        "page": "https://en.wikipedia.org/wiki/High_Line",
+        "title": "High Line"
+      }
+    },
+    {
+      "name": "Rockaway Beach",
+      "city": "New York",
+      "country": "United States",
+      "wiki_title": "Rockaway Beach"
+    }
+  ],
+  "budget_notes": "These rooms are often $600–1,400 a night. Dinner for two at this level is easy to take past $300. Breakfast in the hotel is not cheap and is part of the stay. The park is free. A Rockaway day adds subway fares and a beach dinner, and it is optional. The mistake to avoid is paying a premium for a view that was mislabeled.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Central Park",
+    "page": "https://en.wikipedia.org/wiki/Central_Park"
+  },
+  "meta_description": "Manhattan luxury faces the park or the river, not the ocean. The Carlyle and The Mark are the pair uptown. April to June, and September to November.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "JFK and Newark take the long flights. LaGuardia is for shorter domestic trips. This trip stays in Upper East Side."
+    },
+    "best_airports": [
+      {
+        "code": "JFK",
+        "name": "John F. Kennedy International",
+        "why": "The main long-haul airport in Queens. AirTrain connects to the subway and the LIRR."
+      },
+      {
+        "code": "EWR",
+        "name": "Newark Liberty",
+        "why": "The other long-haul airport. AirTrain to a New Jersey train, or a car into Manhattan."
+      },
+      {
+        "code": "LGA",
+        "name": "LaGuardia",
+        "why": "Shorter domestic flights. Not the airport for a Europe nonstop."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "London or another European city to JFK or EWR",
+        "airlines": "British Airways, Virgin Atlantic, American, Delta, United, and the European airlines",
+        "travel_time": "about 7 to 8 hours westbound from London",
+        "stops": "nonstop",
+        "tradeoff": "A nonstop into JFK or Newark is the normal trip from Western Europe.",
+        "tip": "LaGuardia is the wrong airport for this routing."
+      },
+      {
+        "routing": "Los Angeles or San Francisco to JFK, EWR, or LGA",
+        "airlines": "JetBlue, Delta, United, and American",
+        "travel_time": "about 5 to 6 hours",
+        "stops": "nonstop",
+        "tradeoff": "Nonstops are plentiful. Newark or JFK versus LaGuardia is a ground-time choice, not a missing flight.",
+        "tip": "A one-stop is rarely shorter. It can be cheaper."
+      },
+      {
+        "routing": "A cheaper day into EWR or LGA instead of JFK",
+        "airlines": "The same US airlines, plus some international flights into Newark",
+        "travel_time": "similar air time",
+        "stops": "nonstop",
+        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
+        "tip": "An open-jaw, into one airport and home from another, is a normal New York trick. Compare it."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "AirTrain plus subway, or a car service",
+      "time": "about 45 to 80 minutes",
+      "cost": "AirTrain and the subway are the cheaper typical arrival. A car service costs more and is the easier version with bags or a dog.",
+      "detail": "Come into Manhattan and continue to Upper East Side. Do not rent a car for the city itself."
+    },
+    "booking_tips": [
+      "Midweek is usually cheaper than Friday. That is a pattern, not a fare.",
+      "JFK, Newark, and LaGuardia are three different rides. Pick the airport for the neighborhood, not only the headline price.",
+      "A car service is the luxury version of leaving. The subway is the normal one."
+    ],
+    "drive_option": null
+  }
+}
