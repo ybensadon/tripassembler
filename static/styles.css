@@ -19,6 +19,15 @@ header h1, header .brand-name { margin: 0; font-size: 1.3rem; font-weight: 700; 
 .hero { text-align: center; margin-bottom: 36px; }
 .hero h2 { font-size: 1.9rem; font-weight: 700; margin: 0 0 6px; letter-spacing: -0.4px; }
 .hero p { color: var(--muted); margin: 0; }
+.hero.home-hero h2,
+.hero.home-hero p {
+  max-width: 60ch;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+.hero.home-hero h2 { margin-bottom: 8px; }
 .card { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; margin-bottom: 14px; }
 .card label { display: flex; align-items: center; gap: 8px; font-weight: 600; margin-bottom: 8px; font-size: 0.95rem; }
 .card input, .card textarea { width: 100%; padding: 11px 14px; border: 1px solid var(--border); border-radius: 8px; font-size: 16px; font-family: inherit; }
@@ -54,6 +63,7 @@ ol.stops > li.stop { counter-increment: stop; margin: 8px 0; }
 
 /* Guided form, assembly progress, and trip photos. */
 .lede { max-width: 36rem; margin: 8px auto 0; color: var(--muted); font-size: 0.95rem; }
+.hero.home-hero p.lede { margin-top: 8px; }
 .optional { font-weight: 500; color: var(--muted); font-size: 0.78rem; margin-left: 6px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .chip {
@@ -260,10 +270,61 @@ a.btn.header-new {
 .prose p { margin: 0.45em 0; }
 .prose .btn { width: auto; margin-top: 8px; }
 
-/* From → To, flight priority, and the Getting there section. */
-.leg-row { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px 14px; align-items: start; }
-.leg-arrow { padding-top: 34px; color: var(--accent); font-weight: 700; font-size: 1.15rem; line-height: 1; }
-.choice-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px 22px; align-items: start; margin-top: 16px; }
+/* From → To and flight priority. Shared rows: label, field, helper.
+   The arrow sits on the field row. Choice groups use the same columns. */
+.leg-row,
+.choice-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  column-gap: 14px;
+  align-items: start;
+}
+.leg {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: 1 / span 4;
+  align-items: start;
+  min-width: 0;
+}
+.leg-row > .leg:first-child { grid-column: 1; }
+.leg-row > .leg:last-child { grid-column: 3; }
+.leg label { grid-row: 1; }
+.leg input { grid-row: 2; }
+.leg .field-error { grid-row: 3; }
+.leg .chips,
+.leg .hint { grid-row: 4; margin-top: 10px; }
+.leg-arrow {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: center;
+  justify-self: center;
+  padding: 0;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1;
+}
+.choice-row { margin-top: 16px; }
+.choice-row::before {
+  content: "";
+  width: 1.15rem;
+  grid-column: 2;
+  grid-row: 1;
+}
+.choice-row > div {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: 1 / span 2;
+  align-items: start;
+  min-width: 0;
+}
+.choice-row > div:first-child { grid-column: 1; }
+.choice-row > div:nth-child(2) { grid-column: 3; }
+.choice-row > div[hidden] { display: none; }
+.choice-row .choice-label { grid-row: 1; }
+.choice-row .segment,
+.choice-row .chips { grid-row: 2; margin-top: 0; }
+.choice-row .segment { justify-self: start; width: max-content; max-width: 100%; }
 .choice-label { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
 .segment { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
 .segment .chip { border: 0; border-radius: 0; background: transparent; }
@@ -278,9 +339,16 @@ a.btn.header-new {
 .rec-flag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: #eff6ff; color: var(--accent); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; vertical-align: 1px; }
 .plan-own { margin: 12px 0 0; }
 @media (max-width: 640px) {
-  .leg-row { grid-template-columns: 1fr; }
-  .leg-arrow { display: none; }
-  .choice-row { grid-template-columns: 1fr; }
+  .leg-row,
+  .choice-row { display: flex; flex-direction: column; row-gap: 12px; }
+  .choice-row { margin-top: 16px; row-gap: 14px; }
+  .leg,
+  .choice-row > div { display: block; }
+  .leg-arrow,
+  .choice-row::before { display: none; }
+  .leg .chips,
+  .leg .hint { margin-top: 10px; }
+  .choice-row .chips { margin-top: 0; }
 }
 
 /* Save and Share in one row. The traveler count sits on the right of that row. */
