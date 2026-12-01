@@ -126,14 +126,11 @@ def _match_place(text, places):
     return pool[0][1]
 
 
-def _rest(name, text):
-    """Drop a title that the sentence already starts with, so the card does not say it twice."""
+def _description_copy(name, text):
+    """The original stop sentence. Only the card title is shortened."""
     text = _text(text)
-    name = _text(name)
-    if not text or text.casefold() == name.casefold():
+    if not text or text.casefold() == _text(name).casefold():
         return ""
-    if text.casefold().startswith(name.casefold()):
-        return text[len(name):].lstrip(" .,;:-")
     return text
 
 
@@ -217,7 +214,7 @@ def _stop_html(stop, seq, encode_place):
     name = stop.get("name") or "Stop"
     when = stop.get("when") or ""
     when_html = f'<span class="when-chip">{esc(when)}</span>' if when else ""
-    description = _rest(name, stop.get("text") or "")
+    description = _description_copy(name, stop.get("text") or "")
     desc_html = f'<p>{esc(description)}</p>' if description else ""
     info = _attr(stop.get("info_url"))
     info_html = ""
@@ -267,47 +264,130 @@ def _lookup_geocode(assembly, *names):
     return None
 
 
-def _hotel_coords(assembly):
-    for hotel in (assembly or {}).get("hotels") or []:
-        if not isinstance(hotel, dict):
-            continue
-        pair = trip_geo.lat_lng(hotel) or _lookup_geocode(assembly, hotel.get("name"))
-        if pair:
-            return pair
+_HOTEL_NOISE = {
+    "hotel", "the", "a", "an", "inn", "ryokan", "resort", "and", "at", "by",
+}
+
+
+def _hotel_phrase(hotel, city):
+    """The part of a hotel name a day might actually write, such as 'Aman' or 'Hiiragiya'."""
+    name = _text((hotel or {}).get("name"))
+    noise = set(_HOTEL_NOISE)
+    if city:
+        noise.add(city.casefold())
+    words = [word for word in name.split() if word.casefold() not in noise]
+    return " ".join(words)
+
+
+def _hotel_mentioned(text, hotel, city):
+    name = _text((hotel or {}).get("name"))
+    if name and _mention(text, name):
+        return True
+    phrase = _hotel_phrase(hotel, city)
+    return bool(phrase) and len(phrase) >= 4 and _mention(text, phrase)
+
+
+def _hotel_pair(hotel):
+    """Coordinates only when we trust them.
+
+    A lat/lng that came with the trip is trusted. A geocode of the hotel's
+    own name is trusted only when the caller has already decided this is
+    the one hotel for the day.
+    """
+    pair = trip_geo.lat_lng(hotel)
+    if not pair:
+        return None
+    source = (hotel or {}).get("_coord_source") or "given"
+    return pair, source
+
+
+def _day_home(stops, assembly, city):
+    """The single hotel pin for a day, or None when that would be a guess.
+
+    Vague lines such as 'Back to the hotel' do not choose among several hotels.
+    A geocoded hotel is used only when the day names that one hotel.
+    """
+    hotels = [hotel for hotel in (assembly or {}).get("hotels") or [] if isinstance(hotel, dict)]
+    if not hotels:
+        return None
+    blob = " ".join(_text(stop.get("text")) for stop in stops)
+    named = [hotel for hotel in hotels if _hotel_mentioned(blob, hotel, city)]
+    if len(named) == 1:
+        resolved = _hotel_pair(named[0])
+        return resolved[0] if resolved else None
+    if len(named) > 1:
+        return None
+    if len(hotels) == 1:
+        resolved = _hotel_pair(hotels[0])
+        return resolved[0] if resolved else None
+    primary = _hotel_pair(hotels[0])
+    if primary and primary[1] == "given":
+        return primary[0]
     return None
+
+
+def _finalize_day_hotels(stops, assembly, city):
+    """At most one home pin, and none when the hotel is not clear.
+
+    A stop that already has a sight keeps that sight. 'Back to the hotel'
+    can take the home pin. A sentence that only mentioned a hotel name does not.
+    """
+    pair = _day_home(stops, assembly, city)
+    target = None
+    if pair:
+        for stop in stops:
+            if not trip_geo.is_generic_hotel_stop(stop.get("name"), stop.get("text")):
+                continue
+            if stop.get("coords") and not stop.get("hotel_coords_only"):
+                continue
+            target = stop
+            break
+    for stop in stops:
+        if stop is target:
+            stop["hotel"] = True
+            stop["coords"] = pair
+            continue
+        stop["hotel"] = False
+        if stop.get("hotel_coords_only"):
+            stop["coords"] = None
 
 
 def _build_stop(raw, day, places, city, assembly):
     place = _match_place(raw["text"], places)
     # The card shows the place name. The Maps link keeps the full label.
-    if place:
+    # The description stays the original sentence, edited nowhere.
+    hotel_coords_only = False
+    if place and place.get("kind") != "hotel":
         name = place["name"]
         maps_label = place["label"]
+        coords = place.get("coords")
+    elif place and place.get("kind") == "hotel":
+        name = place["name"]
+        maps_label = place["label"]
+        coords = None
+        hotel_coords_only = True
     else:
         name = _short_clause(raw["text"])
         maps_label = name
-    coords = place["coords"] if place and place.get("coords") else None
-    hotel = bool(place and place.get("kind") == "hotel")
-    if coords is None and isinstance(day, dict):
+        coords = None
+    if coords is None and not hotel_coords_only and isinstance(day, dict):
         title = _text(day.get("wiki_title"))
         if title and _mention(raw["text"], title):
             coords = trip_geo.lat_lng(day)
-    if coords is None:
+    if (
+        coords is None
+        and not hotel_coords_only
+        and not trip_geo.is_generic_hotel_stop(name, raw["text"])
+    ):
         coords = _lookup_geocode(assembly, name, maps_label, f"{name}, {city}" if city else "")
-    generic = trip_geo.is_generic_hotel_stop(name, raw["text"]) and not (
-        place and place.get("kind") != "hotel"
-    )
-    if generic:
-        hotel = True
-        if coords is None:
-            coords = _hotel_coords(assembly)
     stop = {
         "when": raw.get("when") or "",
         "text": raw["text"],
         "name": name,
         "maps_label": maps_label,
         "coords": coords,
-        "hotel": hotel,
+        "hotel": False,
+        "hotel_coords_only": hotel_coords_only,
         "info_url": raw.get("info_url") or "",
     }
     stop["photo"] = _photo_for(stop, day, place, city)
@@ -497,6 +577,7 @@ def timeline_html(assembly, records, encode_place, estimator=None):
             shown.add(_text(stop.get("maps_label")).casefold())
         if not built:
             continue
+        _finalize_day_hotels(built, assembly, city)
         title = _text(day.get("title")) or f"Day {number}"
         section, seq, leg = _render_section(
             number, title, _text(day.get("description")), _text(day.get("tips")),

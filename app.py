@@ -4522,6 +4522,10 @@ def _geocode_names(assembly, records):
     including misses, stay in the geocoder's own cache so a curated page
     does not ask again on the next view.
     """
+    if isinstance(assembly, dict):
+        for hotel in assembly.get("hotels") or []:
+            if isinstance(hotel, dict) and trip_geo.lat_lng(hotel) and hotel.get("_coord_source") != "geocode":
+                hotel["_coord_source"] = "given"
     queries = trip_view.geocode_queries(assembly, records)
     if not queries:
         return
@@ -4550,6 +4554,7 @@ def _geocode_names(assembly, records):
                 name = " ".join(str(hotel.get("name") or "").split())
                 if name and query.casefold().startswith(name.casefold()):
                     hotel["lat"], hotel["lng"] = pair
+                    hotel["_coord_source"] = "geocode"
 
 
 def build_trip_html(assembly, records, slug):

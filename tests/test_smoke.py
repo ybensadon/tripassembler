@@ -2542,6 +2542,8 @@ class SmokeTests(unittest.TestCase):
         records = app._clean_records(assembly["map_places"], assembly["location"])
         page = app.build_trip_html(assembly, records, "kyoto-once")
         self.assertEqual(page.count("<h3>Kiyomizu-dera</h3>"), 1)
+        self.assertIn("<p>Kiyomizu-dera early.</p>", page)
+        self.assertNotIn("<p>early.</p>", page)
         self.assertEqual(page.count("<h3>Sannen-zaka</h3>"), 1)
         self.assertEqual(page.count("<h3>Dinner in Gion</h3>"), 1)
         self.assertNotIn("<li>Dinner in Gion", page)
@@ -2715,6 +2717,72 @@ class SmokeTests(unittest.TestCase):
         hotels = [point for point in points if point.get("day") == 2 and point.get("hotel")]
         self.assertEqual(len(hotels), 1)
         self.assertEqual(hotels[0]["lat"], 35.008)
+        by_day = {}
+        for point in points:
+            if point.get("hotel"):
+                by_day.setdefault(point.get("day"), []).append(point)
+        self.assertTrue(all(len(group) <= 1 for group in by_day.values()))
+
+    def test_description_keeps_its_words_and_a_day_has_one_home_pin(self):
+        morning = (
+            "Kiyomizu-dera early, then the walk down Sannen-zaka. "
+            "Leave before the lane becomes a queue."
+        )
+        afternoon = "Back to the hotel. If you are at Aman, this day is a car in and a car out, and that is fine."
+        evening = "A quiet evening. Gion is a walk from Hiiragiya and a plan from Aman. See it once."
+        assembly = {
+            "title": "Kyoto garden hotels",
+            "location": "Kyoto, Japan",
+            "hotels": [
+                {
+                    "name": "Four Seasons Hotel Kyoto",
+                    "area": "Higashiyama",
+                    "lat": 34.991,
+                    "lng": 135.782,
+                    "_coord_source": "geocode",
+                },
+                {
+                    "name": "Aman Kyoto",
+                    "area": "Northern hills",
+                    "lat": 35.124,
+                    "lng": 135.632,
+                    "_coord_source": "geocode",
+                },
+                {
+                    "name": "Hiiragiya",
+                    "area": "Nakagyo",
+                    "lat": 35.008,
+                    "lng": 135.771,
+                    "_coord_source": "geocode",
+                },
+            ],
+            "itinerary": [{
+                "day": 2,
+                "title": "One temple district",
+                "morning": morning,
+                "afternoon": afternoon,
+                "evening": evening,
+            }],
+            "map_places": [{
+                "name": "Kiyomizu-dera",
+                "city": "Kyoto",
+                "country": "Japan",
+                "lat": 34.995,
+                "lng": 135.785,
+            }],
+        }
+        records = app._clean_records(assembly["map_places"], assembly["location"])
+        page = app.build_trip_html(assembly, records, "kyoto-day-two")
+        self.assertIn("<h3>Kiyomizu-dera</h3>", page)
+        self.assertIn(f"<p>{morning}</p>", page)
+        self.assertNotIn("<p>early, then the walk down Sannen-zaka", page)
+        self.assertIn(f"<p>{afternoon}</p>", page)
+        self.assertIn(f"<p>{evening}</p>", page)
+        payload = re.search(r'id="trip-map-data">(.*?)</script>', page, re.S).group(1)
+        points = json.loads(payload)["points"]
+        self.assertFalse(any(point.get("hotel") for point in points))
+        self.assertFalse(any(abs(point["lat"] - 35.124) < 0.01 for point in points))
+        self.assertEqual([point["n"] for point in points], [1])
         css = self.client.get("/trip.css").text
         self.assertIn(".map-pin {\n  width: 30px;", css)
         self.assertIn("background: #D2512B;", css)
