@@ -40,6 +40,10 @@ A failed API call (non-200, timeout, bad JSON) is not cached. It logs one line, 
 
 When the key is unset, or the API fails, a trip uses its curated city photo, then a Wikipedia photo that is at least 400 pixels wide, or a sand card with the stop name. No weather is invented. Golden hour is shown only when the trip has a real date and coordinates.
 
+### `TRIP_JOB_GEOCODE_BUDGET`
+
+A new trip is streamed from the model, so a long answer is no longer cut off at 45 seconds and silently regenerated; a stall of 30 seconds between chunks, or 100 seconds in total, fails the job. After the model answers, photos, coordinates and hotel previews are fetched at the same time. Nominatim allows one lookup a second, so the job waits on it for at most `TRIP_JOB_GEOCODE_BUDGET` seconds (default 4, `none` to wait for every lookup). The page goes up, and the remaining map pins are looked up in the background and written into the same page file.
+
 ### `TRIP_RENDER_BUDGET` and `UNSPLASH_HOURLY_LIMIT`
 
 A curated trip page view may spend at most `TRIP_RENDER_BUDGET` seconds (default 3) on uncached Nominatim and Unsplash calls. Past that, they answer from cache only, the page is served, and the skipped lookups finish in a background warm-up so the next view is complete. Blocking lookups run in a worker thread, so a slow page never stalls the rest of the site. A failed Nominatim call is not cached and pauses geocoding for 5 minutes.
