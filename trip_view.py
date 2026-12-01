@@ -9,6 +9,7 @@ import html
 import json
 import re
 
+import city_guides
 import trip_geo
 import trip_photos
 import trip_seo
@@ -176,6 +177,11 @@ def _photo_for(stop, day, place, city):
     for image in _candidate_photos(stop, day, place):
         if trip_photos.usable_photo(image):
             return image
+    # Only search for stops we could place on the map. Sentences such as
+    # "Back to the hotel" are not places, and each search spends the
+    # Unsplash hourly limit.
+    if not stop.get("coords"):
+        return None
     query = ", ".join(bit for bit in (stop.get("name"), city) if bit)
     photo = trip_photos.search_photo(query)
     if trip_photos.usable_photo(photo):
@@ -674,7 +680,34 @@ def _golden_chip(assembly, points):
     return f'<span class="hero-chip">{esc(label)}</span>'
 
 
-def _hero_photo(assembly, records):
+def curated_hero(assembly, slug=""):
+    """The hand-picked Unsplash photo for this trip or its city, or None.
+
+    A search for "Kyoto, Japan" can return a Mt Fuji shot, so a verified
+    pick from city_guides wins whenever the city has one.
+    """
+    assembly = assembly or {}
+    slug = _text(slug or assembly.get("slug"))
+    location = _text(assembly.get("location"))
+    if not slug and not location:
+        return None
+    token = trip_seo.destination_token(slug, location)
+    item = city_guides.trip_photo(slug, token) if (slug or token) else None
+    if not item:
+        return None
+    return trip_photos.curated_photo(
+        item,
+        city_guides.photo_src(item, width=1600),
+        city_guides.photographer_url(item),
+        city_guides.unsplash_url(),
+    )
+
+
+def _hero_photo(assembly, records, slug=""):
+    curated = curated_hero(assembly, slug)
+    if curated:
+        trip_photos.trigger_download(curated)
+        return curated
     if trip_photos.access_key():
         photo = trip_photos.search_photo(_text((assembly or {}).get("location")))
         if trip_photos.usable_photo(photo):
@@ -696,7 +729,7 @@ def _hero_photo(assembly, records):
     return None
 
 
-def hero_html(assembly, records, route, points, crumbs=""):
+def hero_html(assembly, records, route, points, crumbs="", slug=""):
     title = _text((assembly or {}).get("title")) or "Your trip"
     summary = _text((assembly or {}).get("summary"))
     location = _text((assembly or {}).get("location"))
@@ -704,7 +737,7 @@ def hero_html(assembly, records, route, points, crumbs=""):
     if not nights and (assembly or {}).get("nights"):
         nights = trip_seo.plural((assembly or {}).get("nights"), "night")
     kicker = " · ".join(bit for bit in (_text(nights), location) if bit)
-    photo = _hero_photo(assembly, records)
+    photo = _hero_photo(assembly, records, slug)
     chips = "".join((
         _weather_chip(assembly),
         _best_chip(assembly),

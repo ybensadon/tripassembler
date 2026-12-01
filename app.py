@@ -4713,7 +4713,7 @@ def build_trip_html(assembly, records, slug):
     located = trip_geo.lat_lng(assembly)
     if not center and located:
         center = [{"lat": located[0], "lng": located[1]}]
-    hero_html = trip_view.hero_html(assembly, records, route, center, crumbs_html)
+    hero_html = trip_view.hero_html(assembly, records, route, center, crumbs_html, slug=slug)
     body_class = "trip-page cover-photo" if "trip-hero has-photo" in hero_html else "trip-page"
     fragments = trip_view.map_fragments(points, open_url, _map_url, route=len(labels) >= 2)
     actions = trip_actions_block(slug, absolute_public_url(image_url))

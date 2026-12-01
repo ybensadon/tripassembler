@@ -1,8 +1,16 @@
 """Photos for a trip page.
 
 Unsplash is used for city and area images when ``UNSPLASH_ACCESS_KEY`` is
-set. Results are cached in SQLite. The download ping fires when a photo is
-actually placed on the page.
+set. Results are cached in SQLite. The download ping fires once per photo,
+the first time it is placed on a page.
+
+Curated city photos (city_guides.PHOTOS) are hotlinked images.unsplash.com
+URLs picked by hand. ``curated_photo`` turns one into the same photo dict.
+
+A search that fails (non-200, timeout, bad JSON) is never cached. It logs
+one warning line, without the key, and pauses searches for a while so a
+rate-limited demo key is not hammered. Only a real empty result is cached
+as a miss, for 24 hours.
 
 ``venue_photo`` is the hook for a later Google Places venue photo. It
 returns None until that provider exists.
@@ -12,6 +20,7 @@ should use a good existing image or a card with no photo.
 """
 
 import json
+import logging
 import os
 import re
 import sqlite3
@@ -25,22 +34,74 @@ import httpx
 MIN_PHOTO_WIDTH = 400
 UTM_QUERY = "utm_source=tripassembler&utm_medium=referral"
 _CACHE_TTL = 7 * 24 * 3600
-_MISS_TTL = 6 * 3600
+_MISS_TTL = 24 * 3600
+# Bump when cached rows written by older code must be ignored. v1 rows
+# include misses that were really failed calls.
+_CACHE_VERSION = "v2:"
+# Pause after a failed call. A 401 means the key is wrong; 403/429 is the
+# hourly rate limit, which resets on the hour.
+_PAUSE_AUTH = 3600
+_PAUSE_RATE = 15 * 60
+_PAUSE_OTHER = 5 * 60
 _lock = threading.Lock()
+_state = {"paused_until": 0.0, "pinged": set(), "announced": False}
+log = logging.getLogger("tripassembler.photos")
+_UA = "TripAssembler/1.0 (+https://www.tripassembler.com)"
+
+
+class UnsplashError(Exception):
+    def __init__(self, status, remaining=""):
+        super().__init__(f"status {status}")
+        self.status = int(status or 0)
+        self.remaining = str(remaining or "")
+
 
 # Tests replace these. Production uses httpx and never logs the key.
 def _get_json(url, headers):
+    headers = dict(headers or {})
+    headers.setdefault("User-Agent", _UA)
     with httpx.Client(timeout=httpx.Timeout(6.0, connect=3.0)) as client:
         response = client.get(url, headers=headers)
         if response.status_code != 200:
-            return None
+            raise UnsplashError(response.status_code, response.headers.get("X-Ratelimit-Remaining"))
         return response.json()
 
 
 def _download_fn(url):
     with httpx.Client(timeout=httpx.Timeout(4.0, connect=2.0)) as client:
-        response = client.get(url)
+        response = client.get(url, headers={"User-Agent": _UA, "Accept-Version": "v1"})
         return response.status_code < 400
+
+
+def _announce(key):
+    """One line per process saying whether Unsplash is on. Never the key."""
+    if _state["announced"]:
+        return
+    _state["announced"] = True
+    if key:
+        log.warning("Unsplash: UNSPLASH_ACCESS_KEY is set; searching for trip photos.")
+    else:
+        log.warning("Unsplash: UNSPLASH_ACCESS_KEY is not set; using curated and existing photos only.")
+
+
+def paused():
+    return time.time() < _state["paused_until"]
+
+
+def _fail(reason, query, status=0, remaining=""):
+    """Log one warning line and pause searches. The key never appears."""
+    if status == 401:
+        pause = _PAUSE_AUTH
+    elif status in (403, 429):
+        pause = _PAUSE_RATE
+    else:
+        pause = _PAUSE_OTHER
+    _state["paused_until"] = time.time() + pause
+    extra = f", rate limit remaining {remaining}" if remaining else ""
+    log.warning(
+        "Unsplash search failed (%s%s) for %r; not cached, pausing searches %d min.",
+        reason, extra, query, pause // 60,
+    )
 
 
 def access_key():
@@ -70,7 +131,45 @@ def _connect():
         "CREATE TABLE IF NOT EXISTS photos ("
         "query TEXT PRIMARY KEY, payload TEXT NOT NULL, stored_at REAL NOT NULL)"
     )
+    conn.execute(
+        "CREATE TABLE IF NOT EXISTS pings ("
+        "photo TEXT PRIMARY KEY, pinged_at REAL NOT NULL)"
+    )
     return conn
+
+
+def _pinged(photo_key):
+    if photo_key in _state["pinged"]:
+        return True
+    try:
+        with _lock:
+            conn = _connect()
+            try:
+                row = conn.execute("SELECT 1 FROM pings WHERE photo = ?", (photo_key,)).fetchone()
+            finally:
+                conn.close()
+    except sqlite3.Error:
+        return False
+    if row:
+        _state["pinged"].add(photo_key)
+    return bool(row)
+
+
+def _mark_pinged(photo_key):
+    _state["pinged"].add(photo_key)
+    try:
+        with _lock:
+            conn = _connect()
+            try:
+                conn.execute(
+                    "INSERT OR REPLACE INTO pings (photo, pinged_at) VALUES (?, ?)",
+                    (photo_key, time.time()),
+                )
+                conn.commit()
+            finally:
+                conn.close()
+    except sqlite3.Error:
+        return
 
 
 def _cache_get(query):
@@ -145,11 +244,17 @@ def declared_width(image):
     return width or hinted
 
 
+_CDN_PATH = re.compile(r"/photo-\d{10,}-[0-9a-f]{6,}")
+_PHOTO_ID = re.compile(r"[A-Za-z0-9_-]{11}")
+
+
 def usable_photo(image):
     """True when this image is safe to put in an img tag.
 
     Empty sources and thumbnails under 400px are rejected. Unsplash hotlinks
-    must come from images.unsplash.com and keep the ixid the API returned.
+    must come from images.unsplash.com and either keep the ixid the API
+    returned or be a plain CDN photo path (/photo-<id>), which is how the
+    hand-picked city photos are hotlinked.
     """
     if not isinstance(image, dict):
         return False
@@ -160,7 +265,7 @@ def usable_photo(image):
         return False
     host = (urlparse(src).hostname or "").lower()
     if host == "images.unsplash.com":
-        if "ixid=" not in src:
+        if "ixid=" not in src and not _CDN_PATH.fullmatch(urlparse(src).path or ""):
             return False
     width = declared_width(image)
     if width and width < MIN_PHOTO_WIDTH:
@@ -243,17 +348,21 @@ def _photo_from_result(item):
 def search_photo(query):
     """One landscape photo for a city or area, or None.
 
-    Cached, including misses, so a page of stops stays inside the demo
-    rate limit. Returns None immediately when the key is unset.
+    Results and real empty results are cached so a page of stops stays
+    inside the demo rate limit. Failed calls are not cached. Returns None
+    immediately when the key is unset or searches are paused.
     """
     key = access_key()
+    _announce(key)
     text = " ".join(str(query or "").split())
     if not key or len(text) < 2:
         return None
-    cache_key = text.casefold()
+    cache_key = _CACHE_VERSION + text.casefold()
     cached, hit = _cache_get(cache_key)
     if hit:
         return cached
+    if paused():
+        return None
     url = "https://api.unsplash.com/search/photos?" + urlencode({
         "query": text,
         "per_page": "1",
@@ -265,32 +374,84 @@ def search_photo(query):
             "Authorization": f"Client-ID {key}",
             "Accept-Version": "v1",
         })
-    except Exception:
-        data = None
+    except UnsplashError as exc:
+        _fail(f"HTTP {exc.status}", text, exc.status, exc.remaining)
+        return None
+    except Exception as exc:
+        _fail(type(exc).__name__, text)
+        return None
+    if not isinstance(data, dict) or not isinstance(data.get("results"), list):
+        _fail("unexpected response", text)
+        return None
     photo = None
-    results = data.get("results") if isinstance(data, dict) else None
-    if isinstance(results, list) and results:
+    results = data["results"]
+    if results:
         photo = _photo_from_result(results[0])
     _cache_put(cache_key, photo)
     return photo
 
 
+def curated_photo(item, src, photographer_url, unsplash_url):
+    """Photo dict for a hand-picked city photo from city_guides.PHOTOS.
+
+    ``src`` is the hotlinked images.unsplash.com URL. The download ping uses
+    the photo id at the end of the Unsplash page URL.
+    """
+    if not isinstance(item, dict) or not src:
+        return None
+    name = " ".join(str(item.get("name") or "").split())
+    if not name:
+        return None
+    page = str(item.get("page") or "").rstrip("/")
+    tail = page.rsplit("/", 1)[-1] if page.startswith("https://unsplash.com/photos/") else ""
+    photo_id = tail[-11:] if len(tail) >= 11 and _PHOTO_ID.fullmatch(tail[-11:]) else ""
+    photo = {
+        "provider": "unsplash",
+        "curated": True,
+        "src": src,
+        "width": 1600,
+        "height": 1067,
+        "alt": " ".join(str(item.get("alt") or "").split()),
+        "photographer": name,
+        "photographer_url": with_utm(photographer_url),
+        "unsplash_url": with_utm(unsplash_url or "https://unsplash.com/"),
+        "download_location": f"https://api.unsplash.com/photos/{photo_id}/download" if photo_id else "",
+        "photo_id": photo_id,
+    }
+    return photo if usable_photo(photo) else None
+
+
 def trigger_download(photo):
-    """Ping Unsplash download_location. Failures do not affect the page."""
+    """Ping Unsplash download_location once per photo.
+
+    The photo is "used" when it is first placed on a page; later views are
+    counted by the hotlink itself. Pinging on every render would spend the
+    hourly API limit. Failures do not affect the page and are retried on a
+    later render.
+    """
     if not isinstance(photo, dict) or photo.get("provider") != "unsplash":
         return False
     location = str(photo.get("download_location") or "").strip()
     key = access_key()
     if not location or not key:
         return False
-    if not location.startswith("https://"):
+    if not location.startswith("https://api.unsplash.com/"):
+        return False
+    photo_key = str(photo.get("photo_id") or "").strip() or location
+    if _pinged(photo_key) or paused():
         return False
     joiner = "&" if "?" in location else "?"
     url = location + joiner + urlencode({"client_id": key})
     try:
-        return bool(_download_fn(url))
-    except Exception:
+        ok = bool(_download_fn(url))
+    except Exception as exc:
+        log.warning("Unsplash download ping failed (%s) for photo %s.", type(exc).__name__, photo_key)
         return False
+    if ok:
+        _mark_pinged(photo_key)
+    else:
+        log.warning("Unsplash download ping was refused for photo %s.", photo_key)
+    return ok
 
 
 def venue_photo(stop):

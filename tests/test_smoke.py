@@ -2560,7 +2560,9 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("~7 min walk · 0.5 km", page)
         self.assertIn("Golden hour 4:07 PM", page)
         self.assertIn("Best: Late March to April for blossom", page)
-        self.assertNotIn("images.unsplash.com", page)
+        # No key: no API photos, but the curated Kyoto pick is the hero.
+        self.assertNotIn("ixid=", page)
+        self.assertIn("images.unsplash.com/photo-1624253321171-1be53e12f5f4", page)
         self.assertNotIn("14°", page)
         blocks = re.findall(
             r'<script type="application/ld\+json">(.*?)</script>', page, re.S
@@ -2625,8 +2627,8 @@ class SmokeTests(unittest.TestCase):
         trip_photos._download_fn = fake_download
         try:
             assembly = {
-                "title": "Kyoto with a photo",
-                "location": "Kyoto, Japan",
+                "title": "Nara with a photo",
+                "location": "Nara, Japan",
                 "summary": "A garden stay.",
                 "itinerary": [{
                     "day": 1,
@@ -2635,7 +2637,7 @@ class SmokeTests(unittest.TestCase):
                     "activities": ["Walk the hotel garden."],
                 }],
             }
-            page = app.build_trip_html(assembly, [], "kyoto-photo")
+            page = app.build_trip_html(assembly, [], "nara-photo")
             self.assertIn("images.unsplash.com/photo-abc123", page)
             self.assertIn("ixid=AAA", page)
             self.assertIn("utm_source=tripassembler", page)
@@ -2653,8 +2655,8 @@ class SmokeTests(unittest.TestCase):
             os.environ.pop("UNSPLASH_CACHE", None)
 
         plain = app.build_trip_html({
-            "title": "Kyoto without a key",
-            "location": "Kyoto, Japan",
+            "title": "Nara without a key",
+            "location": "Nara, Japan",
             "summary": "No photo service.",
             "itinerary": [{
                 "day": 1,
@@ -2662,7 +2664,7 @@ class SmokeTests(unittest.TestCase):
                 "morning": "Walk the hotel garden.",
                 "activities": ["Walk the hotel garden."],
             }],
-        }, [], "kyoto-no-key")
+        }, [], "nara-no-key")
         self.assertNotIn("images.unsplash.com", plain)
         self.assertNotIn('src=""', plain)
         self.assertIn('class="stop-photo no-photo"', plain)
