@@ -24,34 +24,7 @@
   letter-spacing: -0.02em;
 }
 
-.trip-page > header,
-.trip-page.cover-photo > header {
-  position: sticky;
-  top: 0;
-  z-index: 60;
-  background: rgba(251, 248, 243, 0.94);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line);
-  color: var(--ink);
-}
-.trip-page > header .brand,
-.trip-page > header .brand-name,
-.trip-page.cover-photo > header .brand,
-.trip-page.cover-photo > header .brand-name { color: var(--ink); }
-.trip-page > header .brand-tag,
-.trip-page.cover-photo > header .brand-tag { color: var(--ink-soft); }
-.trip-page > header .logo-svg rect { fill: var(--ink); }
-.trip-page > header .logo-svg path { stroke: var(--paper); }
-.trip-page > header .logo-svg circle { fill: var(--paper); }
-.trip-page > header a.btn.header-new,
-.trip-page.cover-photo > header a.btn.header-new {
-  background: var(--ink);
-  color: #fff;
-  border-radius: 999px;
-  width: auto;
-}
-.trip-page > header a.btn.header-new:hover,
-.trip-page.cover-photo > header a.btn.header-new:hover { background: var(--accent-dark); }
+/* The shared header and footer are styled in site.css. */
 
 .trip-hero { position: relative; }
 .trip-hero.has-photo {

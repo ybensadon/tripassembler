@@ -19,6 +19,7 @@ from datetime import datetime, timezone
 import social_proof
 import trip_geo
 import trip_photos
+import city_guides
 import trip_seo
 import trip_view
 
@@ -415,6 +416,34 @@ def _trip_css_version():
 
 TRIP_CSS_VERSION = _trip_css_version()
 TRIP_CSS_HREF = f"/trip.css?v={TRIP_CSS_VERSION}"
+SITE_CSS_PATH = os.path.join(STATIC_DIR, "site.css")
+
+
+def _site_css_version():
+    if not os.path.isfile(SITE_CSS_PATH):
+        return "0"
+    digest = hashlib.sha256()
+    with open(SITE_CSS_PATH, "rb") as handle:
+        for chunk in iter(lambda: handle.read(65536), b""):
+            digest.update(chunk)
+    return digest.hexdigest()[:10]
+
+
+SITE_CSS_VERSION = _site_css_version()
+SITE_CSS_HREF = f"/site.css?v={SITE_CSS_VERSION}"
+FONTS_HTML = (
+    '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+    '<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;'
+    '0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" '
+    'rel="stylesheet">\n'
+)
+
+
+def site_head_html(fonts=True):
+    """Fonts and the shared header/footer stylesheet, for any page's <head>."""
+    link = f'<link rel="stylesheet" href="{html.escape(SITE_CSS_HREF, quote=True)}">\n'
+    return (FONTS_HTML if fonts else "") + link
 
 
 def _default_wiki_cache():
@@ -2589,7 +2618,7 @@ def facts_to_html(assembly):
         ) if bit
     )
     length = assembly.get("length_label") or (
-        f"{assembly.get('nights')} nights" if assembly.get("nights") else ""
+        trip_seo.plural(assembly.get('nights'), "night") if assembly.get("nights") else ""
     )
     return _labeled_bits((
         ("Who it's for", assembly.get("who")),
@@ -3098,6 +3127,8 @@ def render_home(error="", values=None):
         "%%HEADER%%": site_header_html(home=True),
         "%%BASE_URL%%": html.escape(BASE_URL, quote=True),
         "%%STYLES%%": html.escape(STYLES_HREF, quote=True),
+        "%%SITE_HEAD%%": site_head_html(),
+        "%%FOOTER%%": site_footer_html(),
         "%%ORIGIN%%": html.escape(origin, quote=True),
         "%%WHERE%%": html.escape(values.get("where", ""), quote=True),
         "%%TRAVEL_MODE%%": html.escape(mode, quote=True),
@@ -3157,54 +3188,80 @@ def home_json_ld():
 
 
 BRAND_SVG = (
-    '<svg class="logo-svg" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">'
-    '<rect width="36" height="36" rx="8" fill="#1e40af"/>'
-    '<path d="M8 22 L18 10 L28 22" stroke="white" stroke-width="2.5" fill="none" '
-    'stroke-linecap="round" stroke-linejoin="round"/>'
-    '<circle cx="18" cy="24" r="2" fill="white"/>'
-    "</svg>"
+    '<span class="site-brand-mark" aria-hidden="true">'
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">'
+    '<path d="M4 16 12 7l8 9"/><circle cx="12" cy="18" r="1.4" fill="currentColor" stroke="none"/></svg></span>'
 )
-# Home form anchor. Every New Trip link uses this, including on the home page.
+# Home form anchor. Every Plan a trip link uses this, including on the home page.
 PLAN_HREF = "/#plan"
+PLAN_LABEL = "Plan a trip"
+NAV_ITEMS = (
+    ("destinations", "Destinations", "/destinations"),
+    ("saved", "Saved", "/saved"),
+    ("about", "About", "/about"),
+)
+_MENU_ICON = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
+    '<path d="M4 7h16M4 12h16M4 17h16"/></svg>'
+)
 _HEADER_RE = re.compile(r"<header\b[^>]*>.*?</header>", re.I | re.S)
 _BODY_OPEN_RE = re.compile(r"<body\b[^>]*>", re.I)
 
 
-def site_header_html(home=False):
-    """One header for the home page, trip pages, progress, and errors.
+def site_header_html(home=False, active="", overlay=False):
+    """One header for every page: Destinations, Saved, About, and Plan a trip.
 
-    The home page keeps the site name as the h1. Every other page uses the
-    same lockup with a span, so the trip title can be the h1.
+    The home page keeps the site name as the h1. Every other page uses a
+    span, so the page title can be the h1. overlay sits on a hero photo.
     """
     if home:
         name = "<h1>TripAssembler</h1>"
     else:
         name = '<span class="brand-name">TripAssembler</span>'
+    links = []
+    menu = []
+    for key, label, href in NAV_ITEMS:
+        current = ' aria-current="page"' if key == active else ""
+        links.append(f'<a href="{href}"{current}>{label}</a>')
+        menu.append(f'<a href="{href}"{current}>{label}</a>')
+    css = "site-header is-overlay" if overlay else "site-header"
     return (
-        "<header>\n"
-        '  <a class="brand" href="/">'
-        + BRAND_SVG
-        + '<span class="brand-lockup">'
-        + name
-        + f'<p class="brand-tag">{TAGLINE}</p></span></a>\n'
-        f'  <a class="btn header-new" href="{PLAN_HREF}">+ New Trip</a>\n'
+        f'<header class="{css}">\n'
+        '  <div class="site-header-inner">\n'
+        '    <a class="brand site-brand" href="/">' + BRAND_SVG + name + "</a>\n"
+        '    <nav class="site-nav" aria-label="Main">'
+        + "".join(links)
+        + f'<a class="btn header-new" href="{PLAN_HREF}">{PLAN_LABEL}</a></nav>\n'
+        '    <details class="site-menu"><summary aria-label="Menu">' + _MENU_ICON + "</summary>"
+        '<nav class="site-menu-panel" aria-label="Menu">'
+        + "".join(menu)
+        + f'<a class="menu-plan" href="{PLAN_HREF}">{PLAN_LABEL}</a></nav></details>\n'
+        "  </div>\n"
         "</header>"
     )
 
 
+def _ensure_site_css(document):
+    if "/site.css" in (document or "") or "</head>" not in (document or ""):
+        return document
+    return document.replace("</head>", site_head_html(fonts="fonts.googleapis.com" not in document) + "</head>", 1)
+
+
 def ensure_site_header(document):
-    """Give a stored trip page the shared header. Already-current headers stay."""
+    """Give a stored trip page the shared header and its stylesheet."""
     header = site_header_html()
     match = _HEADER_RE.search(document or "")
     if match:
         current = match.group(0)
-        if 'class="btn header-new"' in current and f'href="{PLAN_HREF}"' in current:
-            return document
-        return document[:match.start()] + header + document[match.end():]
+        if 'class="site-header' not in current or f'href="{PLAN_HREF}"' not in current:
+            document = document[:match.start()] + header + document[match.end():]
+        return _ensure_site_css(document)
     opened = _BODY_OPEN_RE.search(document or "")
     if opened:
-        return document[:opened.end()] + "\n" + header + document[opened.end():]
-    return document
+        document = document[:opened.end()] + "\n" + header + document[opened.end():]
+    return _ensure_site_css(document)
+
+
 CRITICAL_CSS = (
     '<style>body{margin:0;background:#f8fafc;color:#0f172a;'
     'font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}</style>'
@@ -3314,12 +3371,24 @@ PROGRESS_SCRIPT = """
 
 
 def site_footer_html():
+    unsplash = html.escape(city_guides.unsplash_url(), quote=True)
     return (
-        '<footer>TripAssembler · Custom assemblies for real travel constraints · '
-        '<a href="/destinations">Destinations</a> · '
-        '<a href="/about">About</a> · '
-        '<a href="/privacy">Privacy</a> · '
-        '<a href="/sitemap.xml">Sitemap</a></footer>'
+        '<footer class="site-footer">'
+        '<div class="site-footer-inner">'
+        '<div><a class="site-brand" href="/">' + BRAND_SVG + '<span class="brand-name">TripAssembler</span></a>'
+        '<p class="site-footer-tag">Custom assemblies for real travel constraints. No account to create.</p></div>'
+        '<div><p class="site-footer-h">Explore</p><ul>'
+        '<li><a href="/destinations">Destinations</a></li>'
+        f'<li><a href="{PLAN_HREF}">{PLAN_LABEL}</a></li>'
+        '<li><a href="/saved">Saved trips</a></li></ul></div>'
+        '<div><p class="site-footer-h">Site</p><ul>'
+        '<li><a href="/about">About</a></li>'
+        '<li><a href="/privacy">Privacy</a></li>'
+        '<li><a href="/sitemap.xml">Sitemap</a></li></ul></div>'
+        "</div>"
+        '<div class="site-footer-base"><span>&copy; TripAssembler</span>'
+        f'<span>Photos from <a href="{unsplash}">Unsplash</a> and Wikimedia Commons, credited on each image</span></div>'
+        "</footer>"
     )
 
 
@@ -3332,9 +3401,43 @@ def page_shell(title, body_html, head_extra="", script=""):
         "<title>" + esc(title) + "</title>\n"
         + CRITICAL_CSS
         + '\n<link rel="stylesheet" href="' + html.escape(STYLES_HREF, quote=True) + '">\n'
+        + site_head_html()
         + (head_extra or "")
         + "</head>\n<body>\n"
         + site_header_html()
+        + "\n"
+        + body_html
+        + "\n"
+        + site_footer_html()
+        + "\n"
+        + (script or "")
+        + "\n</body>\n</html>"
+    )
+
+
+SITE_CRITICAL_CSS = (
+    "<style>body{margin:0;background:#FBF8F3;color:#1C1A17;"
+    "font-family:Inter,system-ui,-apple-system,sans-serif}</style>"
+)
+
+
+def site_shell(title, body_html, head_extra="", script="", active="", overlay=False, robots=""):
+    """The redesigned site pages: paper background, shared header and footer."""
+    robots_tag = f'<meta name="robots" content="{esc(robots)}">\n' if robots else ""
+    return (
+        "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n"
+        '<meta charset="UTF-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
+        '<link rel="icon" href="/favicon.ico" type="image/x-icon">\n'
+        "<title>" + esc(title) + "</title>\n"
+        + robots_tag
+        + SITE_CRITICAL_CSS
+        + '\n<link rel="stylesheet" href="' + html.escape(STYLES_HREF, quote=True) + '">\n'
+        + site_head_html()
+        + '<link rel="preconnect" href="https://images.unsplash.com">\n'
+        + (head_extra or "")
+        + '</head>\n<body class="site-page">\n'
+        + site_header_html(active=active, overlay=overlay)
         + "\n"
         + body_html
         + "\n"
@@ -3461,6 +3564,7 @@ PAGE_TEMPLATE = """
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>body{{margin:0;background:#FBF8F3;color:#1C1A17;font-family:Inter,system-ui,sans-serif}}</style>
 <link rel="stylesheet" href="{styles_href}">
+<link rel="stylesheet" href="{site_css_href}">
 <link rel="stylesheet" href="{trip_css_href}">
 <link rel="preconnect" href="https://www.google.com">
 <link rel="preconnect" href="https://maps.gstatic.com" crossorigin>
@@ -4620,6 +4724,7 @@ def build_trip_html(assembly, records, slug):
         json_ld=json_ld,
         styles_href=html.escape(STYLES_HREF, quote=True),
         trip_css_href=html.escape(TRIP_CSS_HREF, quote=True),
+        site_css_href=html.escape(SITE_CSS_HREF, quote=True),
         social_extra=social_extra,
         map_head=fragments["head"],
         body_class=body_class,
@@ -4877,7 +4982,7 @@ def desired_path(path):
 
 def render_not_found():
     """404 with links to real trips. Unknown URLs only; old URLs redirect instead."""
-    links = []
+    cards = []
     try:
         text = read_text(HOME_TEMPLATE)
     except OSError:
@@ -4889,22 +4994,35 @@ def render_not_found():
         if slug in seen or not live_page(slug):
             continue
         seen.add(slug)
-        trip = load_curated(slug) or {}
-        label = trip.get("title") or slug.replace("-", " ")
-        links.append(
-            f'<a class="example" href="/pages/{esc(slug)}.html"><strong>{esc(label)}</strong></a>'
-        )
-        if len(links) >= 6:
+        trip = load_curated(slug) or {"slug": slug, "title": slug.replace("-", " ")}
+        trip["slug"] = slug
+        token = trip_seo.destination_token(slug, trip.get("location") or "")
+        cards.append(trip_card_html(trip, token, photo=city_guides.trip_photo(slug, token)))
+        if len(cards) >= 6:
             break
-    grid = f'<div class="examples">{"".join(links)}</div>' if links else ""
+    photo = city_guides.photo(city_guides.SITE_PHOTOS["not_found"])
+    grid = ""
+    if cards:
+        grid = (
+            '<section class="nf-trips"><div class="wrap">'
+            '<p class="eyebrow">Current trips</p>'
+            '<h2 class="section-title">Somewhere you meant to go?</h2>'
+            f'<div class="trip-cards">{"".join(cards)}</div></div></section>'
+        )
     body = (
-        '<div class="container"><div class="hero"><h1 class="trip-title">That page is not here</h1>'
-        "<p>The link does not match a trip we publish. Browse destinations, or open one of these current trips.</p></div>"
-        + '<p class="cta"><a href="/destinations">All destinations</a> · <a href="/about">About</a></p>'
+        '<section class="nf-hero">'
+        + (photo_img_html(photo, 2000, 1000, "A world map with pins", eager=True) if photo else "")
+        + photo_credit_html(photo)
+        + '<div class="nf-copy"><p class="eyebrow">Error 404 · Off the map</p>'
+        "<h1>That page is <em>not here</em></h1>"
+        "<p>The link does not match a trip we publish. Browse destinations, or open one of these current trips.</p>"
+        '<div class="nf-actions">'
+        f'<a class="btn-pill btn-accent" href="{PLAN_HREF}">Assemble a trip →</a>'
+        '<a class="btn-pill btn-glass" href="/destinations">All destinations</a>'
+        '<a class="btn-pill btn-glass" href="/about">About</a></div></div></section>'
         + grid
-        + '<p class="cta"><a class="btn" href="/">Assemble a trip</a></p></div>'
     )
-    return page_shell("Page not found | TripAssembler", body)
+    return site_shell("Page not found | TripAssembler", body, overlay=True, robots="noindex")
 
 
 @app.middleware("http")
@@ -4913,7 +5031,7 @@ async def cache_headers(request, call_next):
     if response.status_code != 200:
         return response
     path = request.url.path
-    if path in {"/styles.css", "/trip.css"} or (path.startswith("/pages/") and path not in {"/pages", "/pages/"}):
+    if path in {"/styles.css", "/trip.css", "/site.css"} or (path.startswith("/pages/") and path not in {"/pages", "/pages/"}):
         # Trip HTML sets a short max-age itself because the saved/shared count is live.
         # A versioned stylesheet sets a longer Cache-Control itself.
         response.headers.setdefault("Cache-Control", "public, max-age=86400")
@@ -5248,26 +5366,287 @@ def _trip_cards(trips):
     return '<div class="examples">' + "".join(cards) + "</div>"
 
 
+# ---- Redesigned site pages: shared pieces ----------------------------------
+
+_NUMBER_WORDS = {
+    1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five",
+    6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten",
+}
+
+
+def photo_img_html(item, width, height, alt, eager=False, css=""):
+    """An images.unsplash.com <img> at a fixed crop."""
+    if not item:
+        return ""
+    src = city_guides.photo_src(item, width, height)
+    loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    klass = f' class="{css}"' if css else ""
+    return (
+        f'<img src="{html.escape(src, quote=True)}" alt="{esc(alt or item.get("alt") or "")}" '
+        f'width="{int(width)}" height="{int(height)}" {loading} decoding="async"{klass}>'
+    )
+
+
+def photo_credit_html(item, css="credit"):
+    """Photo by NAME on Unsplash, both links with utm_source=tripassembler."""
+    if not item:
+        return ""
+    who = html.escape(city_guides.photographer_url(item), quote=True)
+    site = html.escape(city_guides.unsplash_url(), quote=True)
+    return (
+        f'<div class="{css}">Photo by <a href="{who}" target="_blank" rel="noopener">'
+        f'{esc(item.get("name"))}</a> on <a href="{site}" target="_blank" rel="noopener">Unsplash</a></div>'
+    )
+
+
+def wiki_credit_html(image, css="credit-pill"):
+    page = safe_url((image or {}).get("page"))
+    if not page:
+        return ""
+    return (
+        f'<div class="{css}">Photo via <a href="{page}" target="_blank" rel="noopener">'
+        "Wikipedia</a></div>"
+    )
+
+
+def trip_nights(trip):
+    """('4 nights', ['Canal belt on foot', ...]) from a trip's hook and nights."""
+    hook = str(trip.get("hook") or "").strip()
+    parts = [part.strip() for part in hook.split("·") if part.strip()]
+    nights = ""
+    if parts and re.fullmatch(r"\d+\s+nights?", parts[0], re.I):
+        number = int(parts[0].split()[0])
+        nights = trip_seo.plural(number, "night")
+        parts = parts[1:]
+    if not nights:
+        try:
+            number = int(trip.get("nights") or 0)
+        except (TypeError, ValueError):
+            number = 0
+        if number:
+            nights = trip_seo.plural(number, "night")
+    return nights, parts
+
+
+def trip_place(trip, token=""):
+    location = " ".join(str(trip.get("location") or "").split())
+    if location and location.casefold() not in {"see request", "travel"}:
+        return location
+    token = token or trip_seo.destination_token(trip.get("slug") or "", location)
+    profile = trip_seo.city_profile(token) if token else {}
+    bits = [profile.get("display") or "", profile.get("country") or ""]
+    return ", ".join(bit for bit in bits if bit)
+
+
+def trip_card_html(trip, token="", photo=None, wiki_image=None, show_place=True,
+                   extra_tags=2, open_link=False, tools=""):
+    """Photo card for one trip. The title is the link; credits stay clickable."""
+    slug = str(trip.get("slug") or "")
+    href = html.escape(f"/pages/{slug}.html", quote=True)
+    title = trip.get("title") or slug.replace("-", " ")
+    nights, rest = trip_nights(trip)
+    place = trip_place(trip, token)
+    media = ""
+    if photo:
+        media = photo_img_html(photo, 800, 600, title) + photo_credit_html(photo, "credit-pill")
+    elif wiki_image and safe_url(wiki_image.get("src")):
+        media = (
+            f'<img src="{safe_url(wiki_image.get("src"))}" alt="{esc(wiki_image.get("title") or title)}" '
+            'width="800" height="600" loading="lazy" decoding="async">'
+            + wiki_credit_html(wiki_image)
+        )
+    place_html = f'<span class="trip-card-place">{esc(place)}</span>' if show_place and place else ""
+    tags = []
+    if nights:
+        tags.append(f'<span class="pill">🌙 {esc(nights)}</span>')
+    for part in rest[:extra_tags]:
+        tags.append(f'<span class="pill">{esc(part)}</span>')
+    tags_html = f'<div class="trip-card-tags">{"".join(tags)}</div>' if tags else ""
+    open_html = '<div class="trip-card-open" aria-hidden="true">Open itinerary →</div>' if open_link else ""
+    return (
+        f'<article class="trip-card" data-slug="{esc(slug)}">'
+        f'<div class="trip-card-media">{media}{place_html}{tools}</div>'
+        f'<div class="trip-card-body"><h3><a class="stretch" href="{href}">{esc(title)}</a></h3>'
+        f"{tags_html}{open_html}</div></article>"
+    )
+
+
+def _json_ld_script(payload):
+    data = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{data}</script>\n'
+
+
+def _site_counts(groups=None):
+    groups = groups if groups is not None else destination_groups()
+    trips = sum(len(bucket.get("trips") or []) for bucket in groups.values())
+    hubs = sum(1 for bucket in groups.values() if bucket.get("hub"))
+    return trips, len(groups), hubs
+
+
+# ---- Destinations index ----------------------------------------------------
+
+_SEARCH_ICON = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
+    '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+)
+
+DESTINATIONS_SCRIPT = """<script>
+(function () {
+  var q = document.getElementById("destQ");
+  var chips = document.querySelectorAll(".dest-chip");
+  var items = document.querySelectorAll("[data-dest]");
+  var empty = document.getElementById("destEmpty");
+  var tag = "";
+  function apply() {
+    var v = ((q && q.value) || "").toLowerCase().trim();
+    var shown = 0;
+    for (var i = 0; i < items.length; i++) {
+      var el = items[i];
+      var ok = (!v || (el.getAttribute("data-search") || "").indexOf(v) !== -1) &&
+        (!tag || (" " + (el.getAttribute("data-tags") || "") + " ").indexOf(" " + tag + " ") !== -1);
+      el.hidden = !ok;
+      if (ok) shown++;
+    }
+    if (empty) empty.style.display = shown ? "none" : "block";
+  }
+  if (q) q.addEventListener("input", apply);
+  for (var c = 0; c < chips.length; c++) {
+    chips[c].addEventListener("click", function () {
+      tag = this.getAttribute("data-tag") || "";
+      for (var k = 0; k < chips.length; k++) chips[k].setAttribute("aria-pressed", chips[k] === this ? "true" : "false");
+      apply();
+    });
+  }
+})();
+</script>"""
+
+
+def _search_blob(*parts):
+    return esc(" ".join(" ".join(str(part or "").split()) for part in parts).casefold())
+
+
+def _city_tags(trips):
+    found = []
+    for trip in trips:
+        for key in city_guides.trip_tags(trip):
+            if key not in found:
+                found.append(key)
+    return found
+
+
+def _dest_tile_html(bucket, feature=False):
+    token = bucket["token"]
+    display = bucket.get("display") or token
+    country = bucket.get("country") or ""
+    trips = bucket.get("trips") or []
+    photo = city_guides.city_photo(token)
+    size = (1100, 1100) if feature else (640, 800)
+    img = photo_img_html(photo, size[0], size[1], f"{display}, {country}" if country else display, eager=feature)
+    links = []
+    for trip in trips[: (3 if feature else 2)]:
+        slug = trip.get("slug") or ""
+        links.append(
+            f'<li><a href="/pages/{esc(slug)}.html">{esc(trip.get("title") or slug)}</a></li>'
+        )
+    css = "dest-tile is-feature" if feature else "dest-tile"
+    return (
+        f'<article class="{css}" data-dest="{esc(token)}" data-tags="{esc(" ".join(_city_tags(trips)))}" '
+        f'data-search="{_search_blob(display, country, *[trip.get("title") for trip in trips])}">'
+        f"{img}"
+        f'<span class="dest-count">{esc(trip_seo.plural(len(trips), "itinerary"))}</span>'
+        '<div class="dest-tile-body">'
+        f'<div class="dest-country">{esc(country)}</div>'
+        f'<h2><a class="stretch" href="/destinations/{esc(token)}">{esc(display)}</a></h2>'
+        f'<ul class="dest-trips">{"".join(links)}</ul>'
+        + photo_credit_html(photo)
+        + "</div></article>"
+    )
+
+
+def _more_card_html(bucket):
+    token = bucket["token"]
+    display = bucket.get("display") or token
+    country = bucket.get("country") or ""
+    trip = (bucket.get("trips") or [{}])[0]
+    slug = trip.get("slug") or ""
+    photo = city_guides.city_photo(token)
+    nights, rest = trip_nights(trip)
+    meta = " · ".join([bit for bit in [nights] + rest[:2] if bit])
+    place = f"{display} · {country}" if country and country.casefold() != display.casefold() else display
+    thumb = photo_img_html(photo, 240, 240, display) if photo else ""
+    credit = ""
+    if photo:
+        credit = photo_credit_html(photo)
+    return (
+        f'<article class="more-card" data-dest="{esc(token)}" '
+        f'data-tags="{esc(" ".join(city_guides.trip_tags(trip)))}" '
+        f'data-search="{_search_blob(display, country, trip.get("title"))}">'
+        f'<div class="more-thumb">{thumb}</div>'
+        f'<div><small>{esc(place)}</small>'
+        f'<h3><a class="stretch" href="/pages/{esc(slug)}.html">{esc(trip.get("title") or slug)}</a></h3>'
+        f'<p>{esc(meta)}</p>{credit}</div></article>'
+    )
+
+
 def render_destinations_index():
     groups = destination_groups()
-    ordered = sorted(groups.values(), key=lambda item: item.get("display") or "")
-    blocks = []
+    ordered = sorted(groups.values(), key=lambda item: (item.get("display") or "").casefold())
+    hubs = [bucket for bucket in ordered if bucket.get("hub")]
+    singles = [bucket for bucket in ordered if not bucket.get("hub")]
+    all_trips = [trip for bucket in ordered for trip in bucket.get("trips") or []]
+    trip_count, city_count, hub_count = _site_counts(groups)
+    description = trip_seo.destinations_meta(trip_count, hub_count)
+    title = "Destinations | TripAssembler"
+    url = BASE_URL + "/destinations"
+    crumbs = [("Home", "/"), ("Destinations", "")]
+    feature = None
+    for bucket in hubs:
+        if feature is None or len(bucket.get("trips") or []) > len(feature.get("trips") or []):
+            feature = bucket
+    tiles = []
+    if feature:
+        tiles.append(_dest_tile_html(feature, feature=True))
+    for bucket in hubs:
+        if bucket is not feature:
+            tiles.append(_dest_tile_html(bucket))
+    counts = city_guides.tag_counts(all_trips)
+    chips = [
+        f'<button type="button" class="dest-chip" data-tag="" aria-pressed="true">All '
+        f"<span>{len(all_trips)}</span></button>"
+    ]
+    for key, label in city_guides.TAGS:
+        if counts.get(key):
+            chips.append(
+                f'<button type="button" class="dest-chip" data-tag="{esc(key)}" aria-pressed="false">'
+                f"{esc(label)} <span>{counts[key]}</span></button>"
+            )
+    more = "".join(_more_card_html(bucket) for bucket in singles)
+    more_html = ""
+    if more:
+        more_html = (
+            '<section class="more-section" aria-labelledby="more-title">'
+            '<p class="eyebrow">One-off trips</p>'
+            '<h2 class="section-title" id="more-title">More places, one itinerary each</h2>'
+            f'<div class="more-grid">{more}</div></section>'
+        )
+    index_blocks = []
     for bucket in ordered:
         display = bucket.get("display") or "Destination"
         trips = bucket.get("trips") or []
         if bucket.get("hub"):
-            heading = f'<h2><a href="/destinations/{esc(bucket["token"])}">{esc(display)}</a></h2>'
+            heading = f'<h3><a href="/destinations/{esc(bucket["token"])}">{esc(display)}</a></h3>'
         else:
-            heading = f"<h2>{esc(display)}</h2>"
-        count = f'<p class="hint">{len(trips)} itinerar{"y" if len(trips) == 1 else "ies"}</p>'
-        blocks.append(heading + count + _trip_cards(trips))
-    description = trip_seo.destinations_meta(
-        sum(len(bucket.get("trips") or []) for bucket in ordered),
-        sum(1 for bucket in ordered if bucket.get("hub")),
+            heading = f"<h3>{esc(display)}</h3>"
+        items = "".join(
+            f'<li><a href="/pages/{esc(trip.get("slug"))}.html">{esc(trip.get("title") or trip.get("slug"))}</a></li>'
+            for trip in trips
+        )
+        index_blocks.append(f'<div class="all-trips-city">{heading}<ul>{items}</ul></div>')
+    every = (
+        '<details class="all-trips"><summary>Every itinerary, A to Z by city '
+        f'({esc(trip_seo.plural(trip_count, "itinerary"))})</summary>'
+        f'<div class="all-trips-grid">{"".join(index_blocks)}</div></details>'
     )
-    title = "Destinations | TripAssembler"
-    url = BASE_URL + "/destinations"
-    crumbs = [("Home", "/"), ("Destinations", "")]
     payload = {
         "@context": "https://schema.org",
         "@graph": [
@@ -5277,40 +5656,202 @@ def render_destinations_index():
                 "url": url,
                 "description": description,
             },
+            {
+                "@type": "ItemList",
+                "name": "City guides",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": index,
+                        "name": bucket.get("display"),
+                        "url": f"{BASE_URL}/destinations/{bucket['token']}",
+                    }
+                    for index, bucket in enumerate(hubs, start=1)
+                ],
+            },
         ],
     }
-    ld = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     body = (
-        '<div class="container">'
+        '<section class="dest-head"><div class="wrap">'
         + breadcrumb_nav_from(crumbs)
-        + '<h1 class="trip-title">Destinations</h1>'
-        + '<p class="lede">Every published itinerary, grouped by city. '
-        + 'A city with more than one trip, or a written guide, has its own page.</p>'
-        + hub_chip_nav(groups)
-        + "".join(blocks)
-        + "</div>"
+        + '<div class="dest-head-grid"><div>'
+        '<h1>Where to <em>next</em></h1>'
+        '<p class="lede">Every published itinerary, grouped by city. '
+        "A city with more than one trip, or a written guide, has its own page.</p></div>"
+        '<div class="stat-row">'
+        f'<div class="stat"><strong>{trip_count}</strong><span>{"itinerary" if trip_count == 1 else "itineraries"}</span></div>'
+        f'<div class="stat"><strong>{city_count}</strong><span>{"city" if city_count == 1 else "cities"}</span></div>'
+        "</div></div></div></section>"
+        '<div class="dest-filter"><div class="wrap">'
+        f'<label class="dest-search">{_SEARCH_ICON}<span class="visually-hidden" hidden>Search</span>'
+        '<input id="destQ" type="search" placeholder="Search a city or a trip" aria-label="Search a city or a trip" autocomplete="off"></label>'
+        f'<div class="dest-chips" role="group" aria-label="Filter by trip type">{"".join(chips)}</div>'
+        "</div></div>"
+        '<main class="dest-main"><div class="wrap">'
+        f'<div class="dest-grid">{"".join(tiles)}</div>'
+        '<p class="dest-empty" id="destEmpty">No city matches that. Try another word, or '
+        '<a href="/#plan">assemble your own trip</a>.</p>'
+        + more_html
+        + every
+        + "</div></main>"
     )
     head = (
         _share_head(title, description, url)
-        + f'<script type="application/ld+json">{ld}</script>\n'
+        + _json_ld_script(payload)
         + breadcrumb_script(crumbs)
         + "\n"
     )
-    return page_shell(title, body, head)
+    return site_shell(title, body, head, DESTINATIONS_SCRIPT, active="destinations")
 
+
+# ---- City guide ------------------------------------------------------------
 
 def _city_access_html(token, display, country):
+    """Getting there: the arrival note, airports, and the plan-your-own link."""
     text = trip_seo.city_access(token)
     if not text:
         return ""
+    data = city_guides.guide(token)
+    airports = data.get("airports") or ()
     place = f"{display}, {country}" if country else display
+    heading = f"Fly into {airports[0][1]}" if airports else f"How to get to {display}"
+    rows = []
+    for code, name, note in airports:
+        rows.append(
+            '<div class="airport">'
+            f'<div class="airport-code">{esc(code)}</div>'
+            f"<div><strong>{esc(name)}</strong><span>{esc(note)}</span></div></div>"
+        )
     return (
-        f"<h2>Getting to {esc(display)}</h2>"
-        '<div class="card">'
-        f"<p>{esc(text)}</p>"
-        + plan_from_link(place)
-        + "</div>"
+        '<section class="guide-section" id="there" aria-labelledby="there-title">'
+        '<div class="there"><div>'
+        f'<p class="eyebrow">Getting to {esc(display)}</p>'
+        f'<h2 id="there-title">{esc(heading)}</h2>'
+        f'<p data-guide-copy="there">{esc(text)}</p></div>'
+        f'<div class="airports">{"".join(rows)}{plan_from_link(place)}</div>'
+        "</div></section>"
     )
+
+
+def _districts_html(token, trips, district_photos):
+    seen = {}
+    order = []
+    for trip in trips:
+        for area in trip.get("neighborhoods") or []:
+            if not isinstance(area, dict):
+                continue
+            name = " ".join(str(area.get("name") or "").split())
+            why = " ".join(str(area.get("why") or "").split())
+            if not name:
+                continue
+            key = name.casefold()
+            if key not in seen:
+                seen[key] = {"name": name, "why": why, "trips": []}
+                order.append(key)
+            seen[key]["trips"].append(trip)
+    cards = []
+    for key in order[:6]:
+        item = seen[key]
+        photo = city_guides.photo(district_photos.get(item["name"]))
+        if photo:
+            media = (
+                '<div class="district-media">'
+                + photo_img_html(photo, 800, 500, item["name"])
+                + photo_credit_html(photo, "credit-pill")
+                + "</div>"
+            )
+        else:
+            media = '<div class="district-icon" aria-hidden="true">📍</div>'
+        pills = []
+        for trip in item["trips"][:2]:
+            pills.append(
+                f'<span class="pill"><a href="/pages/{esc(trip.get("slug"))}.html">'
+                f'{esc(trip.get("title") or trip.get("slug"))}</a></span>'
+            )
+        cards.append(
+            f'<article class="district">{media}<div class="district-body">'
+            f'<div class="trip-card-tags">{"".join(pills)}</div>'
+            f'<h3>{esc(item["name"])}</h3>'
+            + (f"<p>{esc(item['why'])}</p>" if item["why"] else "")
+            + "</div></article>"
+        )
+    if not cards:
+        return ""
+    return f'<div class="districts">{"".join(cards)}</div>'
+
+
+def _guide_trip_cards(token, trips):
+    cards = []
+    used = set()
+    for index, trip in enumerate(trips):
+        slug = trip.get("slug") or ""
+        photo = city_guides.photo(city_guides.TRIP_PHOTOS.get(slug))
+        wiki = None
+        if not photo and index == 0:
+            photo = city_guides.city_card_photo(token)
+        if not photo:
+            card_image = trip.get("card_image") if isinstance(trip.get("card_image"), dict) else None
+            src = safe_url((card_image or {}).get("src"))
+            if card_image and src and src not in used and trip_seo.image_is_relevant(card_image, trip):
+                wiki = card_image
+                used.add(src)
+            else:
+                photo = city_guides.city_card_photo(token)
+        cards.append(trip_card_html(trip, token, photo=photo, wiki_image=wiki, show_place=False, extra_tags=3, open_link=True))
+    css = "trip-cards cols-2" if len(cards) in (1, 2, 4) else "trip-cards"
+    return f'<div class="{css}">{"".join(cards)}</div>'
+
+
+def _climate_html(token, display):
+    months = city_guides.climate(token)
+    if not months:
+        return ""
+    bars = "".join(
+        f'<div class="month" title="{esc(name)}: {esc(label)}"><i class="season-{esc(code)}"></i>'
+        f"<b>{esc(letter)}</b></div>"
+        for name, letter, code, label in months
+    )
+    used = []
+    for _name, _letter, code, _label in months:
+        if code not in used:
+            used.append(code)
+    legend = "".join(
+        f'<span><i class="season-{esc(code)}"></i>{esc(label)}</span>'
+        for code, label in city_guides.CLIMATE_LEGEND
+        if code in used
+    )
+    best = city_guides.best_months(token)
+    note = (
+        f'<p class="best-note"><strong>Best months:</strong> {esc(best)}. '
+        "Read from the guide below; every trip page has its own season notes.</p>"
+        if best else ""
+    )
+    return (
+        '<div class="guide-card">'
+        f'<div class="months" role="img" aria-label="{esc(display)} months by season">{bars}</div>'
+        f'<div class="legend">{legend}</div>{note}</div>'
+    )
+
+
+def _nearby_html(token, groups):
+    tiles = []
+    for other in trip_seo.nearby_tokens(token, groups):
+        bucket = groups.get(other) or {}
+        photo = city_guides.city_photo(other)
+        name = bucket.get("display") or other
+        count = len(bucket.get("trips") or [])
+        tiles.append(
+            f'<article class="nearby-tile">{photo_img_html(photo, 700, 500, name)}'
+            '<div class="nearby-body">'
+            f'<small>{esc(bucket.get("country") or "")}</small>'
+            f'<h3><a class="stretch" href="/destinations/{esc(other)}">{esc(name)}</a></h3>'
+            f'<p>{esc(trip_seo.plural(count, "itinerary"))}</p>'
+            + photo_credit_html(photo)
+            + "</div></article>"
+        )
+    if not tiles:
+        return '<p><a href="/destinations">All destinations</a></p>'
+    return f'<div class="nearby" id="related-destinations">{"".join(tiles)}</div>'
 
 
 def render_destination_hub(token):
@@ -5321,24 +5862,126 @@ def render_destination_hub(token):
     display = bucket["display"]
     country = bucket.get("country") or ""
     trips = bucket.get("trips") or []
-    heading = f"{display} Itineraries & Where to Stay"
     title = trip_seo.hub_page_title(display)
     description = trip_seo.hub_meta_description(display, country, trips)
-    intro = trip_seo.hub_intro(display, country, trips)
     url = f"{BASE_URL}/destinations/{token}"
-    nearby = []
-    for other in trip_seo.nearby_tokens(token, groups):
-        other_bucket = groups.get(other) or {}
-        nearby.append(
-            f'<a class="example" href="/destinations/{esc(other)}">'
-            f'<strong>{esc(other_bucket.get("display") or other)}</strong>'
-            f'<small>{len(other_bucket.get("trips") or [])} itineraries</small></a>'
+    guide = city_guides.guide(token)
+    paragraphs = guide["paragraphs"]
+    if not paragraphs:
+        intro = trip_seo.hub_intro(display, country, trips)
+        paragraphs = {"when": " ".join(intro.split())}
+    place = f"{display}, {country}" if country else display
+    plan_href = "/?" + urlencode({"where": place}) + "#origin"
+    photo = guide["photo"]
+    count = len(trips)
+
+    chips = []
+    if guide["best_months"]:
+        chips.append(f'<span class="pill">☀ Best: {esc(guide["best_months"])}</span>')
+    nights = sorted({int(trip.get("nights")) for trip in trips if str(trip.get("nights") or "").isdigit()})
+    if nights:
+        span = trip_seo.plural(nights[0], "night") if len(nights) == 1 else f"{nights[0]}–{nights[-1]} nights"
+        chips.append(f'<span class="pill">🌙 {esc(span)}</span>')
+    if guide["airports"]:
+        codes = " · ".join(code for code, _name, _note in guide["airports"][:2])
+        chips.append(f'<span class="pill">✈ {esc(codes)}</span>')
+    hero = (
+        '<section class="guide-hero">'
+        + (photo_img_html(photo, 2000, 1100, f"{display}", eager=True) if photo else "")
+        + '<div class="guide-hero-copy">'
+        + breadcrumb_nav_from([("Home", "/"), ("Destinations", "/destinations"), (display, "")])
+        + f'<p class="eyebrow">{esc(country)} · {esc(trip_seo.plural(count, "itinerary"))}</p>'
+        + f'<h1>{esc(display)}<span class="h1-sub"> Itineraries &amp; Where to Stay</span></h1>'
+        + f'<p class="guide-lede">{esc(description)}</p>'
+        + (f'<div class="guide-chips">{"".join(chips)}</div>' if chips else "")
+        + "</div>"
+        + photo_credit_html(photo)
+        + "</section>"
+    )
+    tabs = [("trips", "Itineraries")]
+    if paragraphs.get("when"):
+        tabs.append(("when", "When to go"))
+    if paragraphs.get("stay"):
+        tabs.append(("stay", "Where to stay"))
+    if paragraphs.get("around") or paragraphs.get("cost"):
+        tabs.append(("around", "Getting around"))
+    if trip_seo.city_access(token):
+        tabs.append(("there", "Getting there"))
+    tabs.append(("nearby", "Nearby"))
+    tabs_html = (
+        '<nav class="guide-tabs" aria-label="On this page"><div class="wrap">'
+        + "".join(f'<a href="#{key}">{esc(label)}</a>' for key, label in tabs)
+        + f'<a class="tab-plan" href="{html.escape(plan_href, quote=True)}">Plan a {esc(display)} trip</a>'
+        + "</div></nav>"
+    )
+    word = _NUMBER_WORDS.get(count)
+    trips_heading = (
+        f"{word} {'way' if count == 1 else 'ways'} to do {display}" if word else f"{count} ways to do {display}"
+    )
+    sections = [
+        '<section class="guide-section" id="trips" aria-labelledby="trips-title">'
+        '<p class="eyebrow">Itineraries</p>'
+        f'<h2 class="section-title" id="trips-title">{esc(trips_heading)}</h2>'
+        f'<div style="margin-top:24px">{_guide_trip_cards(token, trips)}</div></section>'
+    ]
+    if paragraphs.get("when"):
+        when_title = guide["when_title"] or f"When to go to {display}"
+        sections.append(
+            '<section class="guide-section" id="when" aria-labelledby="when-title"><div class="guide-split"><div>'
+            '<p class="eyebrow">When to go</p>'
+            f'<h2 class="section-title" id="when-title">{esc(when_title)}</h2>'
+            f'<p class="prose" data-guide-copy="when">{esc(paragraphs["when"])}</p></div>'
+            + _climate_html(token, display)
+            + "</div></section>"
         )
-    nearby_html = ""
-    if nearby:
-        nearby_html = '<h2>Related destinations</h2><div class="examples">' + "".join(nearby) + "</div>"
-    else:
-        nearby_html = '<h2>Related destinations</h2><p><a href="/destinations">All destinations</a></p>'
+    if paragraphs.get("stay"):
+        sections.append(
+            '<section class="guide-section" id="stay" aria-labelledby="stay-title">'
+            '<p class="eyebrow">Where to stay</p>'
+            f'<h2 class="section-title" id="stay-title">Where to stay in {esc(display)}</h2>'
+            f'<p class="prose" data-guide-copy="stay" style="max-width:860px">{esc(paragraphs["stay"])}</p>'
+            + _districts_html(token, trips, guide["district_photos"])
+            + "</section>"
+        )
+    around = paragraphs.get("around") or ""
+    cost = paragraphs.get("cost") or ""
+    if around or cost:
+        cards = []
+        if around:
+            lead, rest = city_guides.first_sentence(around)
+            heading = lead or f"Getting around {display}"
+            body = rest if lead else around
+            lead_attr = ' data-guide-copy="around-lead"' if lead else ""
+            cards.append(
+                '<div class="dark-card"><p class="eyebrow">Getting around</p>'
+                f'<h2 id="around-title"{lead_attr}>{esc(heading)}</h2>'
+                f'<p data-guide-copy="around">{esc(body)}</p></div>'
+            )
+        if cost:
+            cards.append(
+                '<div class="guide-card"><p class="eyebrow">What it costs</p>'
+                f"<h2>What a night costs in {esc(display)}</h2>"
+                f'<p data-guide-copy="cost">{esc(cost)}</p></div>'
+            )
+        css = "guide-split" if len(cards) == 2 else ""
+        sections.append(
+            f'<section class="guide-section" id="around" aria-labelledby="around-title"><div class="{css}">'
+            + "".join(cards)
+            + "</div></section>"
+        )
+    access = _city_access_html(token, display, country)
+    if access:
+        sections.append(access)
+    saved = most_saved_html(city_token=token)
+    if saved:
+        sections.append(f'<section class="guide-section">{saved}</section>')
+    sections.append(
+        '<section class="guide-section" id="nearby" aria-labelledby="nearby-title">'
+        '<p class="eyebrow">Related destinations</p>'
+        '<h2 class="section-title" id="nearby-title">Nearby, in spirit</h2>'
+        + _nearby_html(token, groups)
+        + "</section>"
+    )
     items = []
     for index, trip in enumerate(trips, start=1):
         items.append({
@@ -5358,109 +6001,389 @@ def render_destination_hub(token):
             },
         ],
     }
-    ld = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
-    body = (
-        '<div class="container">'
-        + breadcrumb_nav_from(crumbs)
-        + f'<h1 class="trip-title">{esc(heading)}</h1>'
-        + '<div class="card prose">' + _paragraphs(intro) + "</div>"
-        + _city_access_html(token, display, country)
-        + most_saved_html(city_token=token)
-        + "<h2>Itineraries</h2>"
-        + _trip_cards(trips)
-        + nearby_html
-        + "</div>"
-    )
+    body = hero + tabs_html + '<main class="guide-main"><div class="wrap">' + "".join(sections) + "</div></main>"
+    image_path = "/og-share.png"
     head = (
-        _share_head(title, description, url)
-        + f'<script type="application/ld+json">{ld}</script>\n'
+        _share_head(title, description, url, image_path)
+        + _json_ld_script(payload)
         + breadcrumb_script(crumbs)
         + "\n"
     )
-    return page_shell(title, body, head)
+    return site_shell(title, body, head, active="destinations", overlay=True)
+
+
+# ---- About and Privacy -----------------------------------------------------
+
+TOC_SCRIPT = """<script>
+(function () {
+  var links = document.querySelectorAll(".toc a");
+  if (!links.length || !("IntersectionObserver" in window)) return;
+  var byId = {};
+  for (var i = 0; i < links.length; i++) byId[links[i].getAttribute("href").slice(1)] = links[i];
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      for (var k in byId) byId[k].classList.toggle("is-on", k === entry.target.id);
+    });
+  }, {rootMargin: "-30% 0px -60% 0px"});
+  for (var id in byId) {
+    var el = document.getElementById(id);
+    if (el) io.observe(el);
+  }
+})();
+</script>"""
+
+
+def _toc_html(entries):
+    items = "".join(f'<li><a href="#{key}">{esc(label)}</a></li>' for key, label in entries)
+    return (
+        '<nav class="toc" aria-label="On this page"><p class="toc-title">On this page</p>'
+        f"<ol>{items}</ol></nav>"
+    )
+
+
+def _text_page(title_tag, description, url, crumb, eyebrow, heading, lede, toc, article, aside, active=""):
+    crumbs = [("Home", "/"), (crumb, "")]
+    body = (
+        '<section class="text-hero"><div class="wrap">'
+        + breadcrumb_nav_from(crumbs)
+        + f'<p class="eyebrow">{esc(eyebrow)}</p>'
+        + f"<h1>{esc(heading)}</h1>"
+        + f'<p class="lede">{esc(lede)}</p>'
+        + "</div></section>"
+        + '<div class="text-layout">'
+        + _toc_html(toc)
+        + f'<article class="text-article">{article}</article>'
+        + f'<aside><div class="aside-stack">{aside}</div></aside>'
+        + "</div>"
+    )
+    head = _share_head(title_tag, description, url) + breadcrumb_script(crumbs) + "\n"
+    return site_shell(title_tag, body, head, TOC_SCRIPT, active=active)
 
 
 def render_about():
     title = "About TripAssembler"
     description = trip_seo.about_meta()
     url = BASE_URL + "/about"
-    body = (
-        '<div class="container">'
-        '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>'
-        ' <span aria-hidden="true">/</span> <span aria-current="page">About</span></nav>'
-        '<h1 class="trip-title">About TripAssembler</h1>'
-        '<div class="card prose">'
-        "<h2>What this site does</h2>"
+    trip_count, city_count, hub_count = _site_counts()
+    example = city_guides.photo(city_guides.SITE_PHOTOS["about_example"])
+    example_html = ""
+    if example and live_page("kyoto-luxury-garden-hotels"):
+        example_html = (
+            '<figure class="example-card">'
+            + photo_img_html(example, 1100, 620, "A pagoda above Kyoto at sunset")
+            + "<figcaption><small>Example</small>"
+            '<blockquote><a class="stretch" href="/pages/kyoto-luxury-garden-hotels.html">'
+            "“Kyoto is inland.” The garden-hotel trip says so, then plans the Kamogawa instead.</a></blockquote>"
+            "</figcaption>"
+            + photo_credit_html(example, "credit-pill")
+            + "</figure>"
+        )
+    article = (
+        '<section id="what"><h2>What this site does</h2>'
         "<p>TripAssembler turns a few real constraints into a day-by-day trip. "
         "You say where you are coming from, where you want to go, how many nights, who is coming, "
         "what you want to spend, and one must-have. The result is how to get there, neighborhoods, "
         "a few places to stay, and a plan for the days.</p>"
-        "<h2>How curated trips are made</h2>"
+        '<div class="mini-cards">'
+        '<div class="mini-card"><div class="step">1</div><strong>Your constraints</strong>'
+        "<span>From, to, nights, who, budget, one must-have</span></div>"
+        '<div class="mini-card"><div class="step">2</div><strong>Assembled</strong>'
+        "<span>Getting there, neighborhoods, stays, days</span></div>"
+        '<div class="mini-card"><div class="step">3</div><strong>Your call</strong>'
+        "<span>A starting point. Check prices before you book</span></div>"
+        "</div></section>"
+        '<section id="curated"><h2>How curated trips are made</h2>'
         "<p>The published trip pages are written one at a time from those same constraints. "
-        "A page names the neighborhoods that fit, hotels that are real and still operating, and what to do each day. "
-        "If the request does not fit the place — an ocean view in an inland city, a private pool in a canal house — "
+        "A page names the neighborhoods that fit, hotels that are real and still operating, and what to do each day.</p>"
+        "<p>If the request does not fit the place — an ocean view in an inland city, a private pool in a canal house — "
         "the page says so and describes the trip that actually exists. Pages are updated when the premise was wrong, "
         "and the old URL redirects to the corrected one.</p>"
-        "<h2>How to build your own</h2>"
+        + example_html
+        + "</section>"
+        '<section id="build"><h2>How to build your own</h2>'
         "<p>Use the form on the home page. Your answers are sent as a trip request and come back as a new page "
         "with stays, a route, and a day-by-day plan. Treat it as a starting point and check current prices before you book. "
         "There is no account to create.</p>"
-        '<p><a class="btn" href="/#plan">Assemble a trip</a></p>'
-        "</div></div>"
+        f'<p><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Assemble a trip →</a></p>'
+        '<p>How we handle the form, saved trips, and analytics is on the <a href="/privacy">privacy page</a>.</p>'
+        "</section>"
     )
-    return page_shell(title + " | TripAssembler", body, _share_head(title + " | TripAssembler", description, url))
+    aside = (
+        '<div class="aside-card">'
+        f"<b>{trip_count}</b><p>published {'itinerary' if trip_count == 1 else 'itineraries'}</p>"
+        f"<b>{city_count}</b><p>{'city' if city_count == 1 else 'cities'}, {hub_count} with their own guide</p>"
+        '<a href="/destinations">Browse destinations →</a></div>'
+        '<div class="aside-card is-dark"><small>No account</small>'
+        'Saved trips stay in your browser. <a href="/saved" style="color:#fff">See saved trips →</a></div>'
+    )
+    toc = [("what", "What this site does"), ("curated", "How curated trips are made"), ("build", "How to build your own")]
+    return _text_page(
+        title + " | TripAssembler", description, url, "About TripAssembler", "What this site does",
+        "About TripAssembler",
+        "A few real constraints in, a day-by-day trip out: how to get there, neighborhoods, "
+        "a few places to stay, and a plan for the days.",
+        toc, article, aside, active="about",
+    )
 
 
 def render_privacy():
     title = "Privacy"
     description = trip_seo.privacy_meta()
     url = BASE_URL + "/privacy"
-    body = (
-        '<div class="container">'
-        '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>'
-        ' <span aria-hidden="true">/</span> <span aria-current="page">Privacy</span></nav>'
-        '<h1 class="trip-title">Privacy</h1>'
-        '<div class="card prose">'
-        "<h2>No accounts</h2>"
+    minimum = social_proof.minimum()
+    days = social_proof.SOCIAL_PROOF_RETENTION_DAYS
+    article = (
+        '<section id="accounts"><h2>No accounts</h2>'
         "<p>TripAssembler does not have accounts and does not ask you to sign in. "
-        "There is no profile and no password. A trip you save is kept in this browser only.</p>"
-        "<h2>Saved and shared trips</h2>"
+        "There is no profile and no password. A trip you save is kept in this browser only.</p></section>"
+        '<section id="saved"><h2>Saved and shared trips</h2>'
         "<p>On a trip page you can save the trip or share it. Share can open Gmail, WhatsApp, a text message, "
         "Messenger, or Pinterest, copy the link, or use the share sheet on your device. "
-        "The saved list stays in local storage on your device. "
-        "Saving, sharing, or sending also tells our server that the action happened.</p>"
+        'The saved list stays in local storage on your device, and the <a href="/saved">Saved</a> page reads it '
+        "from there. Saving, sharing, or sending also tells our server that the action happened.</p>"
         "<p>That message includes the trip, the kind of action, and a random anonymous ID. "
-        "Your browser creates the ID and keeps it in local storage and a first-party cookie named ta_vid. "
+        "Your browser creates the ID and keeps it in local storage and a first-party cookie named <code>ta_vid</code>. "
         "We salt the ID and store only the hash. We do not store the raw ID, and we do not store your IP address. "
         "Requests that look like bots, that have no user agent, or that do not include the ID set by the page are not counted.</p>"
         f"<p>The same anonymous ID is counted at most once for a trip on a given day. "
         f"The label on a trip page is how many distinct IDs have saved or shared that trip. "
-        f"We show it only after {social_proof.minimum()} travelers, and we do not add to the number ourselves. "
-        f"We keep each action record for {social_proof.SOCIAL_PROOF_RETENTION_DAYS} days and then delete it. "
+        f"We show it only after {minimum} travelers, and we do not add to the number ourselves. "
+        f"We keep each action record for {days} days and then delete it. "
         f"When the last record for an ID expires, that traveler drops out of the count.</p>"
-        "<h2>What the form is used for</h2>"
+        '<div class="mini-cards">'
+        f'<div class="mini-card"><b>{minimum}</b><span>travelers before a count is shown</span></div>'
+        f'<div class="mini-card"><b>{days} days</b><span>then each action record is deleted</span></div>'
+        '<div class="mini-card"><b>Hash only</b><span>no raw ID, no IP address stored</span></div>'
+        "</div></section>"
+        '<section id="form"><h2>What the form is used for</h2>'
         "<p>The home form collects where you are flying or driving from, the destination, "
         "whether you want to fly, drive, or either, a flight priority, the budget, who is traveling, "
         "must-haves, timing, optional interests, and the answer to a short spam check. "
         "That text is used only to assemble the trip. "
         "It is sent to OpenAI (the gpt-4o-mini model) so the plan can be written. "
         "Do not put passwords, payment card numbers, or other secrets in the form. We do not ask for them.</p>"
-        "<p>A finished trip page is stored so the link keeps working. We do not sell the form text.</p>"
-        "<h2>Analytics</h2>"
+        "<p>A finished trip page is stored so the link keeps working. We do not sell the form text.</p></section>"
+        '<section id="analytics"><h2>Analytics</h2>'
         "<p>If the site is configured with a GA4 measurement ID, pages load Google's gtag.js and send page views. "
-        "Events recorded when that tag is present: generate_trip when the form is submitted "
+        "Events recorded when that tag is present: <code>generate_trip</code> when the form is submitted "
         "(with whether an origin was provided and the flight priority), "
-        "trip_ready when a finished trip page loads, and save_trip, share_trip, and send_trip "
-        "when you save, share, or send a trip. If the ID is not set, the Google tag is not added "
-        "and those events are not sent.</p>"
-        "<h2>Links that leave this site</h2>"
+        "<code>trip_ready</code> when a finished trip page loads, and <code>save_trip</code>, <code>share_trip</code>, "
+        "and <code>send_trip</code> when you save, share, or send a trip. If the ID is not set, the Google tag is not added "
+        "and those events are not sent.</p></section>"
+        '<section id="maps"><h2>Photos, maps, and place lookups</h2>'
+        "<p>Trip photos are loaded from Unsplash and credited to the photographer on each image. "
+        "Your browser loads them from images.unsplash.com. When Unsplash has no good match, a page can use a photo "
+        "from Wikipedia or Wikimedia Commons instead, credited with a link to its source.</p>"
+        "<p>Trip maps are drawn with MapLibre, using map tiles from OpenFreeMap built on OpenStreetMap data. "
+        "When a map is on screen, your browser loads those tiles from OpenFreeMap. "
+        "To put stops on the map, our server looks up place names, never anything about you, with OpenStreetMap's "
+        "Nominatim service, and keeps the answers in a cache. The page fonts are loaded from Google Fonts.</p></section>"
+        '<section id="links"><h2>Links that leave this site</h2>'
         "<p>Hotel and map links go to Google Maps, a hotel's own site, or another booking page. "
-        "Those sites have their own policies. Some trip photos are loaded from Wikimedia. "
-        "Share images we keep on this site are credited, with the source page, at "
-        '<a href="/photo-credits.txt">photo-credits.txt</a>.</p>'
-        "</div></div>"
+        "Those sites have their own policies. Photo credits link to the photographer on Unsplash, or to the "
+        "photo's source page on Wikipedia. Share images we keep on this site are credited, with the source page, at "
+        '<a href="/photo-credits.txt">photo-credits.txt</a>.</p></section>'
     )
-    return page_shell(title + " | TripAssembler", body, _share_head(title + " | TripAssembler", description, url))
+    aside = (
+        '<div class="aside-card"><div class="lock" aria-hidden="true">🔒</div>'
+        "<strong>Nothing to sign up for</strong>"
+        "Your saved list stays on this device. Only an anonymous, hashed count is kept on our side.</div>"
+    )
+    toc = [
+        ("accounts", "No accounts"),
+        ("saved", "Saved and shared trips"),
+        ("form", "What the form is used for"),
+        ("analytics", "Analytics"),
+        ("maps", "Photos, maps, and place lookups"),
+        ("links", "Links that leave this site"),
+    ]
+    return _text_page(
+        title + " | TripAssembler", description, url, "Privacy", "The short version", "Privacy",
+        "No accounts, no sign-in, no profile. A trip you save is kept in this browser only.",
+        toc, article, aside,
+    )
+
+
+# ---- Saved trips -----------------------------------------------------------
+
+SAVED_SCRIPT = """<script>
+(function () {
+  var KEY = "ta_saved";
+  var SLUG = /^[A-Za-z0-9][A-Za-z0-9_-]{0,180}$/;
+  var grid = document.getElementById("savedGrid");
+  var empty = document.getElementById("savedEmpty");
+  var status = document.getElementById("savedStatus");
+  function read() {
+    try {
+      var parsed = JSON.parse(localStorage.getItem(KEY) || "[]");
+      if (!Array.isArray(parsed)) return [];
+      return parsed.filter(function (s) { return typeof s === "string" && SLUG.test(s); });
+    } catch (e) { return []; }
+  }
+  function write(list) {
+    try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {}
+  }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c];
+    });
+  }
+  function credit(p) {
+    if (!p) return "";
+    return '<div class="credit-pill">Photo by <a href="' + esc(p.photographer_url) + '" target="_blank" rel="noopener">' +
+      esc(p.name) + '</a> on <a href="' + esc(p.unsplash_url) + '" target="_blank" rel="noopener">Unsplash</a></div>';
+  }
+  function card(t) {
+    var img = t.photo ? '<img src="' + esc(t.photo.src) + '" alt="' + esc(t.title) + '" width="800" height="600" loading="lazy" decoding="async">' + credit(t.photo) : "";
+    var tags = "";
+    if (t.nights) tags += '<span class="pill">🌙 ' + esc(t.nights) + "</span>";
+    (t.tags || []).slice(0, 2).forEach(function (x) { tags += '<span class="pill">' + esc(x) + "</span>"; });
+    return '<article class="trip-card" data-saved="' + esc(t.saved) + '">' +
+      '<div class="trip-card-media">' + img +
+      (t.place ? '<span class="trip-card-place">' + esc(t.place) + "</span>" : "") +
+      '<div class="trip-card-tools">' +
+      '<button type="button" data-remove="' + esc(t.saved) + '" aria-label="Remove from saved" title="Remove from saved">♥</button>' +
+      '<button type="button" data-share="' + esc(t.href) + '" data-title="' + esc(t.title) + '" aria-label="Share" title="Share">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/></svg></button>' +
+      "</div></div>" +
+      '<div class="trip-card-body"><h3><a class="stretch" href="' + esc(t.href) + '">' + esc(t.title) + "</a></h3>" +
+      (tags ? '<div class="trip-card-tags">' + tags + "</div>" : "") + "</div></article>";
+  }
+  function showEmpty(on) {
+    empty.hidden = !on;
+    if (on) { grid.innerHTML = ""; status.textContent = ""; }
+  }
+  function render() {
+    var list = read();
+    if (!list.length) { showEmpty(true); return; }
+    showEmpty(false);
+    status.textContent = "Loading your saved trips…";
+    var newest = list.slice().reverse().slice(0, 60);
+    fetch("/api/trips/cards?slugs=" + encodeURIComponent(newest.join(",")), {headers: {Accept: "application/json"}})
+      .then(function (res) { if (!res.ok) throw new Error("status"); return res.json(); })
+      .then(function (data) {
+        var trips = (data && data.trips) || [];
+        if (!trips.length) { showEmpty(true); return; }
+        grid.innerHTML = trips.map(card).join("");
+        status.textContent = trips.length === 1 ? "1 saved trip" : trips.length + " saved trips";
+      })
+      .catch(function () { status.textContent = "Saved trips could not load. Try again in a moment."; });
+  }
+  grid.addEventListener("click", function (event) {
+    var remove = event.target.closest("[data-remove]");
+    if (remove) {
+      var slug = remove.getAttribute("data-remove");
+      write(read().filter(function (s) { return s !== slug; }));
+      var cardEl = remove.closest(".trip-card");
+      if (cardEl) cardEl.parentNode.removeChild(cardEl);
+      var left = grid.querySelectorAll(".trip-card").length;
+      if (!left) showEmpty(true);
+      else status.textContent = left === 1 ? "1 saved trip" : left + " saved trips";
+      return;
+    }
+    var share = event.target.closest("[data-share]");
+    if (share) {
+      var url = new URL(share.getAttribute("data-share"), location.href).toString();
+      if (navigator.share) {
+        navigator.share({title: share.getAttribute("data-title") || "TripAssembler", url: url}).catch(function () {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(function () { share.setAttribute("title", "Link copied"); status.textContent = "Link copied"; });
+      }
+    }
+  });
+  render();
+})();
+</script>"""
+
+
+def render_saved():
+    title = "Saved trips | TripAssembler"
+    description = "Trips you saved on TripAssembler, kept in this browser only. No account, no sign-in."
+    url = BASE_URL + "/saved"
+    crumbs = [("Home", "/"), ("Saved", "")]
+    empty_photo = city_guides.photo(city_guides.SITE_PHOTOS["saved_empty"])
+    empty_media = ""
+    if empty_photo:
+        empty_media = (
+            '<div class="saved-empty-media">'
+            + photo_img_html(empty_photo, 900, 600, "A map, a notebook, and a camera")
+            + photo_credit_html(empty_photo, "credit-pill")
+            + "</div>"
+        )
+    body = (
+        '<section class="saved-head"><div class="wrap">'
+        + breadcrumb_nav_from(crumbs)
+        + '<div class="saved-head-grid"><div><h1>Saved trips</h1>'
+        '<p class="lede">A trip you save is kept in this browser only. No account, no sign-in.</p></div>'
+        '<div class="saved-actions"><span class="pill" style="background:#fff;box-shadow:var(--ta-card)">🔒 On this device</span>'
+        f'<a class="btn-pill btn-ink" href="{PLAN_HREF}" style="color:#fff">Plan a new trip</a></div>'
+        "</div></div></section>"
+        '<main class="saved-main"><div class="wrap">'
+        '<p class="saved-status" id="savedStatus" aria-live="polite"></p>'
+        '<div class="trip-cards" id="savedGrid"></div>'
+        '<section class="saved-empty" id="savedEmpty" hidden aria-labelledby="saved-empty-title">'
+        '<div class="saved-empty-copy"><div class="heart" aria-hidden="true">♡</div>'
+        '<h2 id="saved-empty-title">Nothing saved yet</h2>'
+        "<p>Tap <strong>♡ Save</strong> on any trip page and it shows up here, in this browser.</p>"
+        '<div class="nf-actions"><a class="btn-pill btn-accent" href="/destinations" style="color:#fff">Browse destinations</a>'
+        f'<a class="btn-pill btn-ghost-light" href="{PLAN_HREF}">Assemble a trip</a></div></div>'
+        + empty_media
+        + "</section>"
+        '<noscript><p class="saved-note">Saved trips are read from this browser with JavaScript. '
+        'Turn it on to see them, or <a href="/destinations">browse destinations</a>.</p></noscript>'
+        '<p class="saved-note">Saved trips live in this browser’s local storage. Clearing site data, or a '
+        'different browser or device, starts an empty list. <a href="/privacy#saved">How saving works</a>.</p>'
+        "</div></main>"
+    )
+    head = (
+        f'<meta name="description" content="{esc(description)}">\n'
+        f'<link rel="canonical" href="{esc(url)}">\n'
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
+    return site_shell(title, body, head, SAVED_SCRIPT, active="saved", robots="noindex, follow")
+
+
+def saved_card_data(saved, slug):
+    """Card fields for one saved slug, or None when the trip is not published."""
+    data = load_curated(slug) or {}
+    item = _catalog_item(slug) or {}
+    title = data.get("title") or item.get("title") or slug.replace("-", " ").title()
+    location = data.get("location") or item.get("location") or ""
+    token = trip_seo.destination_token(slug, location)
+    trip = dict(data) if data else {"slug": slug, "title": title, "location": location, "nights": item.get("nights")}
+    trip["slug"] = slug
+    if item.get("hook") and not trip.get("hook"):
+        trip["hook"] = item.get("hook")
+    nights, rest = trip_nights(trip)
+    photo = city_guides.trip_photo(slug, token)
+    photo_data = None
+    if photo:
+        photo_data = {
+            "src": city_guides.photo_src(photo, 800, 600),
+            "name": photo.get("name"),
+            "photographer_url": city_guides.photographer_url(photo),
+            "unsplash_url": city_guides.unsplash_url(),
+        }
+    return {
+        "saved": saved,
+        "slug": slug,
+        "href": f"/pages/{slug}.html",
+        "title": title,
+        "place": trip_place(trip, token),
+        "nights": nights,
+        "tags": rest[:2],
+        "photo": photo_data,
+    }
+
+
+def _catalog_item(slug):
+    for item in trip_catalog():
+        if item.get("slug") == slug:
+            return item
+    return None
+
 
 
 @app.get("/destinations")
@@ -5486,6 +6409,32 @@ async def about_page():
 @app.get("/privacy")
 async def privacy_page():
     return HTMLResponse(render_privacy())
+
+
+@app.get("/saved")
+async def saved_page():
+    return HTMLResponse(render_saved(), headers={"Cache-Control": "public, max-age=300"})
+
+
+@app.get("/api/trips/cards")
+async def trip_cards(slugs: str = ""):
+    """Card data for the Saved page. Unknown slugs are left out."""
+    seen = set()
+    targets = set()
+    trips = []
+    for raw in str(slugs or "").split(",")[:60]:
+        name = raw.strip()
+        if not name or name in seen or not _SLUG_RE.fullmatch(name):
+            continue
+        seen.add(name)
+        target = resolve_page_slug(name.lower())
+        if not target or target in targets:
+            continue
+        targets.add(target)
+        card = saved_card_data(name, target)
+        if card:
+            trips.append(card)
+    return JSONResponse({"trips": trips}, headers={"Cache-Control": "no-store"})
 
 
 @app.get("/photo-credits.txt")
@@ -5595,6 +6544,17 @@ async def styles_css(v: str = ""):
     else:
         cache = "public, max-age=86400"
     return FileResponse(STYLES_PATH, media_type="text/css", headers={"Cache-Control": cache})
+
+
+@app.get("/site.css")
+async def site_css(v: str = ""):
+    if not os.path.isfile(SITE_CSS_PATH):
+        return HTMLResponse(render_simple("Page not found", "That file is not here."), status_code=404)
+    if v:
+        cache = "public, max-age=31536000, immutable"
+    else:
+        cache = "public, max-age=86400"
+    return FileResponse(SITE_CSS_PATH, media_type="text/css", headers={"Cache-Control": cache})
 
 
 @app.get("/trip.css")
@@ -5768,7 +6728,7 @@ def ensure_footer(document):
             return document.replace("</body>", footer + "\n</body>", 1)
         return (document or "") + footer
     current = match.group(0)
-    if 'href="/about"' in current and 'href="/privacy"' in current and 'href="/destinations"' in current:
+    if 'class="site-footer"' in current and 'href="/saved"' in current:
         return document
     return document[:match.start()] + footer + document[match.end():]
 
@@ -6106,7 +7066,7 @@ def theme_hook(item):
     except (TypeError, ValueError):
         nights = 0
     if nights:
-        bits.append(f"{nights} nights")
+        bits.append(trip_seo.plural(nights, "night"))
     if item.get("budget_label"):
         bits.append(str(item["budget_label"]))
     for theme in item.get("themes") or []:

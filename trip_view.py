@@ -11,6 +11,7 @@ import re
 
 import trip_geo
 import trip_photos
+import trip_seo
 
 
 _PERIODS = (
@@ -701,7 +702,7 @@ def hero_html(assembly, records, route, points, crumbs=""):
     location = _text((assembly or {}).get("location"))
     nights = (assembly or {}).get("length_label") or ""
     if not nights and (assembly or {}).get("nights"):
-        nights = f'{(assembly or {}).get("nights")} nights'
+        nights = trip_seo.plural((assembly or {}).get("nights"), "night")
     kicker = " · ".join(bit for bit in (_text(nights), location) if bit)
     photo = _hero_photo(assembly, records)
     chips = "".join((
