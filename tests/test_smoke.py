@@ -26,6 +26,8 @@ from starlette.middleware.gzip import GZipMiddleware
 
 import app
 import social_proof
+import trip_geo
+import trip_view
 
 ASSEMBLY = {
     "title": "A long weekend in Reykjavik",
@@ -273,6 +275,7 @@ class SmokeTests(unittest.TestCase):
             os.remove(index)
         app.wiki_client = fake_wiki_client
         app.FETCH_HOTEL_IMAGES = False
+        trip_geo.use_geocoder(trip_geo.NullGeocoder())
         os.environ.pop("GA_MEASUREMENT_ID", None)
         os.environ.pop("SOCIAL_PROOF_MIN", None)
         os.environ.pop("FB_APP_ID", None)
@@ -440,7 +443,8 @@ class SmokeTests(unittest.TestCase):
             if record["label"].startswith("Diocletian") or record["label"].startswith("Marjan"):
                 record["image"] = dict(image)
         page = app.build_trip_html(trip, cleaned, "split-family-friendly-with-kitchen")
-        self.assertIn(">Supetar, Croatia<", page)
+        self.assertIn("<h3>Supetar</h3>", page)
+        self.assertNotIn("<h3>Supetar, Croatia</h3>", page)
         self.assertNotIn("Supetar, Supetar", page)
         self.assertIn("destination=Supetar,Croatia", page)
         self.assertNotIn("Supetar,Supetar", page)
@@ -2537,11 +2541,12 @@ class SmokeTests(unittest.TestCase):
         os.environ.pop("UNSPLASH_ACCESS_KEY", None)
         records = app._clean_records(assembly["map_places"], assembly["location"])
         page = app.build_trip_html(assembly, records, "kyoto-once")
-        self.assertEqual(page.count(">Kiyomizu-dera early.<"), 1)
-        self.assertEqual(page.count(">Sannen-zaka shops.<"), 1)
-        self.assertEqual(page.count(">Dinner in Gion<"), 1)
+        self.assertEqual(page.count("<h3>Kiyomizu-dera</h3>"), 1)
+        self.assertEqual(page.count("<h3>Sannen-zaka</h3>"), 1)
+        self.assertEqual(page.count("<h3>Dinner in Gion</h3>"), 1)
         self.assertNotIn("<li>Dinner in Gion", page)
         self.assertNotIn("<li>Kiyomizu-dera early", page)
+        self.assertNotIn("<h3>Kiyomizu-dera, Kyoto, Japan</h3>", page)
         self.assertNotIn('src=""', page)
         self.assertNotIn("120px-a.jpg", page)
         self.assertIn("960px-Kiyomizu.jpg", page)
@@ -2656,6 +2661,110 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn('src=""', plain)
         self.assertIn('class="stop-photo no-photo"', plain)
         self.assertIn("Walk the hotel garden", plain)
+
+    def test_map_pins_match_timeline_and_titles_stay_short(self):
+        assembly = {
+            "title": "Pins in Kyoto",
+            "location": "Kyoto, Japan",
+            "hotels": [{
+                "name": "Hiiragiya",
+                "why": "By the river.",
+                "area": "Kyoto",
+                "lat": 35.008,
+                "lng": 135.771,
+            }],
+            "itinerary": [
+                {
+                    "day": 1,
+                    "title": "Arrive",
+                    "morning": "Kyoto Station.",
+                    "afternoon": "Back to the hotel.",
+                    "activities": ["Kyoto Station.", "Back to the hotel."],
+                },
+                {
+                    "day": 2,
+                    "title": "One temple district",
+                    "morning": "Kiyomizu-dera early.",
+                    "afternoon": "Back to the hotel.",
+                    "activities": ["Kiyomizu-dera early.", "Back to the hotel."],
+                },
+            ],
+            "map_places": [
+                {"name": "Kyoto Station", "city": "Kyoto", "country": "Japan", "lat": 34.985, "lng": 135.758},
+                {"name": "Kiyomizu-dera", "city": "Kyoto", "country": "Japan", "lat": 34.995, "lng": 135.785},
+            ],
+        }
+        records = app._clean_records(assembly["map_places"], assembly["location"])
+        page = app.build_trip_html(assembly, records, "pins-kyoto")
+        self.assertIn("<h3>Kiyomizu-dera</h3>", page)
+        self.assertNotIn("<h3>Kiyomizu-dera, Kyoto, Japan</h3>", page)
+        self.assertIn("query=Kiyomizu-dera,Kyoto,Japan", page)
+        self.assertIn('id="sheet-label">Map · Day ', page)
+        self.assertNotIn('class="map-sheet is-open"', page)
+        self.assertIn("map-pin", page)
+        self.assertIn('"line-color": "#D2512B"', page)
+        queries = trip_view.geocode_queries(assembly, records)
+        self.assertFalse(any("back to the hotel" in query.casefold() for query in queries))
+        day2 = re.search(r'id="day2".*?</section>', page, re.S).group(0)
+        day_nums = [int(n) for n in re.findall(r'<span class="pin"[^>]*>(\d+)</span>', day2)]
+        self.assertGreaterEqual(len(day_nums), 2)
+        payload = re.search(r'id="trip-map-data">(.*?)</script>', page, re.S).group(1)
+        points = json.loads(payload)["points"]
+        mapped = [point["n"] for point in points if point.get("day") == 2]
+        self.assertEqual(mapped, day_nums)
+        hotels = [point for point in points if point.get("day") == 2 and point.get("hotel")]
+        self.assertEqual(len(hotels), 1)
+        self.assertEqual(hotels[0]["lat"], 35.008)
+        css = self.client.get("/trip.css").text
+        self.assertIn(".map-pin {\n  width: 30px;", css)
+        self.assertIn("background: #D2512B;", css)
+        self.assertIn(".trip-page > header .logo-svg rect { fill: var(--ink); }", css)
+        self.assertIn(".sheet-body { display: none; }", css)
+
+    def test_nominatim_caches_misses_and_respects_the_pace(self):
+        calls = []
+
+        def fetch(params):
+            calls.append(dict(params))
+            if "Nowhere" in params["q"]:
+                return []
+            return [{"lat": "35.0116", "lon": "135.7681"}]
+
+        cache = os.path.join(TMP, "geocode-test.sqlite")
+        if os.path.exists(cache):
+            os.remove(cache)
+        os.environ["GEOCODE_CACHE"] = cache
+        try:
+            geo = trip_geo.NominatimGeocoder(fetch=fetch)
+            geo.min_interval = 0.2
+            bias = {
+                "country": "jp",
+                "location": "Kyoto, Japan",
+                "viewbox": (135.2, 35.4, 136.3, 34.6),
+            }
+            started = time.perf_counter()
+            first = geo.locate_many(
+                ["Kiyomizu-dera, Kyoto, Japan", "Nowhere Special, Kyoto, Japan"],
+                bias,
+            )
+            elapsed = time.perf_counter() - started
+            self.assertGreaterEqual(elapsed, 0.15)
+            self.assertEqual(first["Kiyomizu-dera, Kyoto, Japan"], (35.0116, 135.7681))
+            self.assertIsNone(first["Nowhere Special, Kyoto, Japan"])
+            self.assertEqual(calls[0]["countrycodes"], "jp")
+            self.assertEqual(calls[0]["bounded"], "0")
+            self.assertIn("viewbox", calls[0])
+            self.assertIn("https://www.tripassembler.com", trip_geo.NOMINATIM_UA)
+            again = geo.locate_many(
+                ["Kiyomizu-dera, Kyoto, Japan", "Nowhere Special, Kyoto, Japan"],
+                bias,
+            )
+            self.assertEqual(len(calls), 2)
+            self.assertEqual(again["Kiyomizu-dera, Kyoto, Japan"], (35.0116, 135.7681))
+            self.assertIsNone(again["Nowhere Special, Kyoto, Japan"])
+        finally:
+            os.environ.pop("GEOCODE_CACHE", None)
+            trip_geo.use_geocoder(trip_geo.NullGeocoder())
 
 
 if __name__ == "__main__":

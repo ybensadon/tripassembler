@@ -36,4 +36,6 @@ Unsplash API access key for city and area photos on trip pages. When it is set, 
 
 When the key is unset, or the API fails, a trip uses a Wikipedia photo that is at least 400 pixels wide, or a sand card with the stop name. No weather is invented. Golden hour is shown only when the trip has a real date and coordinates.
 
+Stops without coordinates are geocoded with OpenStreetMap Nominatim (at most one request a second, cached permanently in `geocode_cache.sqlite` under `PAGES_DIR`, including misses). The map keeps the OpenStreetMap attribution. `GEOCODE_CACHE` overrides that database.
+
 Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path. `COORD_CACHE` overrides the Wikipedia coordinate cache.

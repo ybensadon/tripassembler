@@ -254,20 +254,60 @@ def _leg_html(label):
     return f'<li class="leg"><span class="leg-chip">{esc(label)}</span></li>'
 
 
-def _build_stop(raw, day, places, city):
+def _lookup_geocode(assembly, *names):
+    data = (assembly or {}).get("_geocodes") or {}
+    for name in names:
+        key = _text(name).casefold()
+        if not key:
+            continue
+        hit = data.get(key)
+        pair = trip_geo.lat_lng(hit) if isinstance(hit, dict) else None
+        if pair:
+            return pair
+    return None
+
+
+def _hotel_coords(assembly):
+    for hotel in (assembly or {}).get("hotels") or []:
+        if not isinstance(hotel, dict):
+            continue
+        pair = trip_geo.lat_lng(hotel) or _lookup_geocode(assembly, hotel.get("name"))
+        if pair:
+            return pair
+    return None
+
+
+def _build_stop(raw, day, places, city, assembly):
     place = _match_place(raw["text"], places)
-    name = place["label"] if place else _short_clause(raw["text"])
+    # The card shows the place name. The Maps link keeps the full label.
+    if place:
+        name = place["name"]
+        maps_label = place["label"]
+    else:
+        name = _short_clause(raw["text"])
+        maps_label = name
     coords = place["coords"] if place and place.get("coords") else None
+    hotel = bool(place and place.get("kind") == "hotel")
     if coords is None and isinstance(day, dict):
         title = _text(day.get("wiki_title"))
         if title and _mention(raw["text"], title):
             coords = trip_geo.lat_lng(day)
+    if coords is None:
+        coords = _lookup_geocode(assembly, name, maps_label, f"{name}, {city}" if city else "")
+    generic = trip_geo.is_generic_hotel_stop(name, raw["text"]) and not (
+        place and place.get("kind") != "hotel"
+    )
+    if generic:
+        hotel = True
+        if coords is None:
+            coords = _hotel_coords(assembly)
     stop = {
         "when": raw.get("when") or "",
         "text": raw["text"],
         "name": name,
-        "maps_label": place["label"] if place else name,
+        "maps_label": maps_label,
         "coords": coords,
+        "hotel": hotel,
         "info_url": raw.get("info_url") or "",
     }
     stop["photo"] = _photo_for(stop, day, place, city)
@@ -289,18 +329,20 @@ def _route_start(records, assembly_bits):
     return {
         "when": "Start",
         "text": label,
-        "name": label,
+        "name": _place_name(label),
         "maps_label": label,
         "coords": trip_geo.lat_lng(first),
+        "hotel": False,
         "info_url": "",
         "photo": first.get("image") if trip_photos.usable_photo(first.get("image")) else None,
     }
 
 
-def _render_section(number, title, summary, tip, built, seq, estimator, encode_place):
+def _render_section(number, title, summary, tip, built, seq, estimator, encode_place, points):
     items = []
     previous = None
     any_leg = False
+    day_number = number if isinstance(number, int) else None
     for stop in built:
         if previous is not None:
             leg = estimator.measure(previous.get("coords"), stop.get("coords"))
@@ -308,6 +350,18 @@ def _render_section(number, title, summary, tip, built, seq, estimator, encode_p
                 items.append(_leg_html(leg["label"]))
                 any_leg = True
         seq += 1
+        stop["n"] = seq
+        stop["day"] = day_number
+        coords = stop.get("coords")
+        if coords:
+            points.append({
+                "n": seq,
+                "label": stop.get("maps_label") or stop.get("name") or "",
+                "lat": coords[0],
+                "lng": coords[1],
+                "day": day_number,
+                "hotel": bool(stop.get("hotel")),
+            })
         if stop.get("photo") and stop["photo"].get("provider") == "unsplash":
             trip_photos.trigger_download(stop["photo"])
         items.append(_stop_html(stop, seq, encode_place))
@@ -340,21 +394,75 @@ def _record_stop(record):
     return {
         "when": "",
         "text": label,
-        "name": label,
+        "name": _place_name(label) or label,
         "maps_label": label,
         "coords": trip_geo.lat_lng(record),
+        "hotel": False,
         "info_url": "",
         "photo": image,
     }
 
 
-def timeline_html(assembly, records, encode_place, estimator=None):
-    """Day sections. Each plan line appears once. Legs only when both ends have coordinates.
+def geocode_queries(assembly, records):
+    """Names worth sending to a geocoder. Generic hotel lines are left out.
 
-    Route stops that the day text never names are still listed, in route order,
+    Each item is the query string. The destination is appended when the
+    name does not already contain it, so 'Kiyomizu-dera' is asked as
+    'Kiyomizu-dera, Kyoto, Japan'.
+    """
+    location = _text((assembly or {}).get("location"))
+    places = _known_places(assembly, records)
+    city = location.split(",")[0].strip()
+    queries = []
+    seen = set()
+
+    def add(name):
+        name = _text(name)
+        if not name or len(name) > 80 or name.count(" ") > 12:
+            return
+        if trip_geo.is_generic_hotel_stop(name):
+            return
+        query = name
+        if location and location.casefold() not in name.casefold():
+            query = f"{name}, {location}"
+        key = query.casefold()
+        if key in seen:
+            return
+        seen.add(key)
+        queries.append(query)
+
+    for hotel in (assembly or {}).get("hotels") or []:
+        if isinstance(hotel, dict) and not trip_geo.lat_lng(hotel):
+            add(hotel.get("name"))
+    for record in records or []:
+        if isinstance(record, dict) and not trip_geo.lat_lng(record):
+            add(_place_name(record.get("label")) or record.get("label"))
+    days = (assembly or {}).get("itinerary") if isinstance(assembly, dict) else None
+    for day in days or []:
+        if not isinstance(day, dict):
+            continue
+        for raw in day_plan_stops(day):
+            place = _match_place(raw["text"], places)
+            if place and place.get("coords"):
+                continue
+            name = place["name"] if place else _short_clause(raw["text"])
+            if place and place.get("kind") != "hotel" and trip_geo.is_generic_hotel_stop(name, raw["text"]):
+                continue
+            if trip_geo.is_generic_hotel_stop(name, raw["text"]) and not place:
+                continue
+            add(name)
+    return queries[:24]
+
+
+def timeline_html(assembly, records, encode_place, estimator=None):
+    """Day sections plus the map points that use the same stop numbers.
+
+    Each plan line appears once. Legs only when both ends have coordinates.
+    Route stops the day text never names are still listed, in route order,
     so the arrival airport or the From city stays first.
     """
     estimator = estimator or trip_geo.LegEstimator()
+    points = []
     days = assembly.get("itinerary") if isinstance(assembly, dict) else None
     if not isinstance(days, list):
         days = []
@@ -379,10 +487,12 @@ def timeline_html(assembly, records, encode_place, estimator=None):
             blob.append(_text(day.get("title")))
             start = _route_start(records, blob)
             if start:
+                if not start.get("coords"):
+                    start["coords"] = _lookup_geocode(assembly, start.get("name"), start.get("maps_label"))
                 built.append(start)
                 shown.add(start["maps_label"].casefold())
         for raw in raw_stops:
-            stop = _build_stop(raw, day, places, city)
+            stop = _build_stop(raw, day, places, city, assembly)
             built.append(stop)
             shown.add(_text(stop.get("maps_label")).casefold())
         if not built:
@@ -390,7 +500,7 @@ def timeline_html(assembly, records, encode_place, estimator=None):
         title = _text(day.get("title")) or f"Day {number}"
         section, seq, leg = _render_section(
             number, title, _text(day.get("description")), _text(day.get("tips")),
-            built, seq, estimator, encode_place,
+            built, seq, estimator, encode_place, points,
         )
         parts.append(section)
         any_leg = any_leg or leg
@@ -403,17 +513,20 @@ def timeline_html(assembly, records, encode_place, estimator=None):
             continue
         if any(_mention(label, name) or _mention(name, _place_name(label)) for name in shown):
             continue
-        missing.append(_record_stop(record))
+        item = _record_stop(record)
+        if not item.get("coords"):
+            item["coords"] = _lookup_geocode(assembly, item.get("name"), item.get("maps_label"))
+        missing.append(item)
         shown.add(label.casefold())
     if missing:
         if parts:
             # Keep route order on the last day without a second copy of the plan.
             section, seq, leg = _render_section(
-                "route", "Also on the route", "", "", missing, seq, estimator, encode_place,
+                "route", "Also on the route", "", "", missing, seq, estimator, encode_place, points,
             )
         else:
             section, seq, leg = _render_section(
-                1, "Route", "", "", missing, seq, estimator, encode_place,
+                1, "Route", "", "", missing, seq, estimator, encode_place, points,
             )
         parts.append(section)
         any_leg = any_leg or leg
@@ -423,7 +536,7 @@ def timeline_html(assembly, records, encode_place, estimator=None):
             '<p class="leg-note">Walk times are approximate: straight-line distance × 1.3, '
             'at 4.8 km/h. A routing service can replace that estimate.</p>'
         )
-    return "".join(parts) + note
+    return "".join(parts) + note, points
 
 
 def _first_sentence(text, limit=96):
@@ -607,49 +720,6 @@ def nav_html(assembly, actions_html):
     )
 
 
-def map_points(records, assembly):
-    """Route points that already have coordinates, tagged with a day when the text matches."""
-    days = assembly.get("itinerary") if isinstance(assembly, dict) else None
-    if not isinstance(days, list):
-        days = []
-    hotels = []
-    for hotel in (assembly or {}).get("hotels") or []:
-        if isinstance(hotel, dict) and hotel.get("name"):
-            hotels.append(_text(hotel.get("name")).casefold())
-    points = []
-    for record in records or []:
-        if not isinstance(record, dict):
-            continue
-        coords = trip_geo.lat_lng(record)
-        if not coords:
-            continue
-        label = _text(record.get("label"))
-        name = _place_name(label)
-        day_number = 1
-        for index, day in enumerate(days):
-            if not isinstance(day, dict):
-                continue
-            blob = " ".join(_text(day.get(key)) for _label, key in _PERIODS)
-            blob += " " + " ".join(_text(item) for item in (day.get("activities") or []) if isinstance(item, str))
-            blob += " " + _text(day.get("title"))
-            if name and _mention(blob, name):
-                try:
-                    day_number = int(day.get("day") or (index + 1))
-                except (TypeError, ValueError):
-                    day_number = index + 1
-                break
-        hotel = any(hotel_name and hotel_name in label.casefold() for hotel_name in hotels)
-        points.append({
-            "n": len(points) + 1,
-            "label": label,
-            "lat": coords[0],
-            "lng": coords[1],
-            "day": day_number,
-            "hotel": hotel,
-        })
-    return points
-
-
 _MAP_SCRIPT = r"""
 <script id="trip-map-script">
 (function () {
@@ -660,7 +730,7 @@ _MAP_SCRIPT = r"""
   catch (e) { return; }
   var points = (data && data.points) || [];
   if (!points.length) return;
-  var active = points[0].day || 1;
+  var active = (points[0] && points[0].day) || 1;
   var whole = false;
   var maps = [];
 
@@ -695,7 +765,14 @@ _MAP_SCRIPT = r"""
   }
 
   function line(list) {
-    return { type: "Feature", geometry: { type: "LineString", coordinates: list.map(function (point) { return [point.lng, point.lat]; }) } };
+    var coords = list.map(function (point) { return [point.lng, point.lat]; });
+    if (coords.length === 1) coords = [coords[0], coords[0]];
+    if (!coords.length) coords = [[0, 0], [0, 0]];
+    return { type: "Feature", geometry: { type: "LineString", coordinates: coords } };
+  }
+
+  function dayTitle() {
+    return whole ? "Whole trip" : ("Day " + active);
   }
 
   function paint(map) {
@@ -704,13 +781,25 @@ _MAP_SCRIPT = r"""
     var trip = map.getSource("trip");
     if (route) route.setData(line(dayLine));
     if (trip) trip.setData(line(points));
-    var bounds = new maplibregl.LngLatBounds([dayLine[0].lng, dayLine[0].lat], [dayLine[0].lng, dayLine[0].lat]);
-    dayLine.forEach(function (point) { bounds.extend([point.lng, point.lat]); });
-    map.fitBounds(bounds, { padding: 48, duration: 0, maxZoom: 14 });
+    (map._taMarkers || []).forEach(function (marker) { marker.remove(); });
+    map._taMarkers = [];
+    dayLine.forEach(function (point) {
+      var pin = document.createElement("div");
+      pin.className = "map-pin" + (point.hotel ? " hotel" : "");
+      pin.textContent = point.hotel ? "\u2302" : String(point.n);
+      map._taMarkers.push(new maplibregl.Marker({ element: pin, anchor: "center" }).setLngLat([point.lng, point.lat]).addTo(map));
+    });
+    if (dayLine.length) {
+      var bounds = new maplibregl.LngLatBounds([dayLine[0].lng, dayLine[0].lat], [dayLine[0].lng, dayLine[0].lat]);
+      dayLine.forEach(function (point) { bounds.extend([point.lng, point.lat]); });
+      map.fitBounds(bounds, { padding: 56, duration: 0, maxZoom: 15 });
+    }
     var label = document.getElementById("map-day-label");
-    if (label) label.textContent = whole ? "Whole trip" : ("Day " + active);
+    if (label) label.textContent = dayTitle();
     var sub = document.getElementById("map-day-sub");
     if (sub) sub.textContent = dayLine.length + (dayLine.length === 1 ? " stop" : " stops");
+    var sheetLabel = document.getElementById("sheet-label");
+    if (sheetLabel) sheetLabel.textContent = "Map · " + dayTitle();
   }
 
   function makeMap(id) {
@@ -731,12 +820,6 @@ _MAP_SCRIPT = r"""
       map.addLayer({ id: "trip", type: "line", source: "trip", paint: { "line-color": "#1C1A17", "line-opacity": 0.18, "line-width": 2, "line-dasharray": [2, 2] } });
       map.addLayer({ id: "route-halo", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#fff", "line-width": 8 } });
       map.addLayer({ id: "route", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#D2512B", "line-width": 4 } });
-      points.forEach(function (point) {
-        var pin = document.createElement("div");
-        pin.className = "pin" + (point.hotel ? " hotel" : "");
-        pin.textContent = point.hotel ? "⌂" : String(point.n);
-        new maplibregl.Marker({ element: pin }).setLngLat([point.lng, point.lat]).addTo(map);
-      });
       map.resize();
       paint(map);
       map.once("idle", function () { map.resize(); paint(map); });
@@ -781,7 +864,7 @@ _MAP_SCRIPT = r"""
   if (sheet && toggle) {
     toggle.addEventListener("click", function () {
       var open = sheet.classList.toggle("is-open");
-      toggle.textContent = open ? "Collapse" : "Expand";
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
       maps.forEach(function (map) { map.resize(); });
     });
   }
@@ -813,14 +896,14 @@ def map_fragments(points, open_url, embed_url, route):
             '<aside class="trip-map" aria-label="Trip map"><div class="map-frame">'
             f"{controls}<div id=\"trip-map\" class=\"map-canvas\"></div></div>{open_html}</aside>"
         )
+        first_day = next((point.get("day") for point in points if point.get("day")), 1)
         sheet = (
             '<div class="map-sheet" id="map-sheet"><div class="sheet-card">'
-            '<div class="sheet-handle" aria-hidden="true"></div>'
-            '<div class="sheet-row"><div><p class="sheet-title"><span id="sheet-day">Map</span></p>'
-            f'<p class="sheet-sub">Numbered stops for the day in view</p></div>'
-            '<button type="button" id="sheet-toggle">Expand</button></div>'
-            f'<div class="sheet-map"><div id="trip-sheet-map" class="map-canvas"></div></div>{open_html}'
-            "</div></div>"
+            '<button type="button" class="sheet-peek" id="sheet-toggle" aria-expanded="false">'
+            '<span class="sheet-grip" aria-hidden="true"></span>'
+            f'<span id="sheet-label">Map · Day {esc(first_day)}</span></button>'
+            f'<div class="sheet-body"><div class="sheet-map"><div id="trip-sheet-map" class="map-canvas"></div></div>{open_html}'
+            "</div></div></div>"
         )
         script = (
             f'<script type="application/json" id="trip-map-data">{payload}</script>'
@@ -837,13 +920,14 @@ def map_fragments(points, open_url, embed_url, route):
         aside = f'<aside class="trip-map" aria-label="Trip map"><div class="map-frame">{frame}{open_html}</div></aside>'
         sheet = (
             '<div class="map-sheet" id="map-sheet"><div class="sheet-card">'
-            '<div class="sheet-handle" aria-hidden="true"></div>'
-            '<div class="sheet-row"><p class="sheet-title">Map</p>'
-            '<button type="button" id="sheet-toggle">Expand</button></div>'
-            f'<div class="sheet-map">{frame}</div>{open_html}</div></div>'
+            '<button type="button" class="sheet-peek" id="sheet-toggle" aria-expanded="false">'
+            '<span class="sheet-grip" aria-hidden="true"></span>'
+            '<span id="sheet-label">Map</span></button>'
+            f'<div class="sheet-body"><div class="sheet-map">{frame}</div>{open_html}</div></div></div>'
             "<script>document.getElementById('sheet-toggle').addEventListener('click',function(){"
             "var sheet=document.getElementById('map-sheet');"
-            "var open=sheet.classList.toggle('is-open');this.textContent=open?'Collapse':'Expand';});</script>"
+            "var open=sheet.classList.toggle('is-open');"
+            "this.setAttribute('aria-expanded', open ? 'true' : 'false');});</script>"
         )
         return {"head": "", "aside": aside, "sheet": sheet, "script": "", "open": "", "layout": "has-map"}
     return {"head": "", "aside": "", "sheet": "", "script": "", "open": open_html, "layout": "no-map"}

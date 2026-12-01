@@ -4451,12 +4451,14 @@ def _coord_titles(assembly, records):
 
 
 async def attach_coordinates(assembly, records):
-    """Copy coordinates already on the trip, or from a Wikipedia article we already know.
+    """Fill coordinates from the trip, Wikipedia articles, then the geocoder.
 
-    There is no geocoder in this app. A stop with no coordinates is left off the map.
+    The geocoder is cached, so a curated page does not ask again on the next view.
+    A stop that still has no coordinates is left off the map.
     """
     titles = _coord_titles(assembly, records)
     if not titles:
+        _geocode_names(assembly, records)
         return
     _load_coord_cache()
     pending = [title for title in titles if _norm_title(title) not in _coord_cache]
@@ -4496,6 +4498,58 @@ async def attach_coordinates(assembly, records):
             if isinstance(item, dict):
                 apply(item, item.get("wiki_title"))
         apply(assembly, assembly.get("location"))
+    _geocode_names(assembly, records)
+
+
+def _remember_geocode(assembly, query, pair):
+    if not isinstance(assembly, dict) or not pair:
+        return
+    store = assembly.setdefault("_geocodes", {})
+    text = " ".join(str(query or "").split())
+    if not text:
+        return
+    payload = {"lat": pair[0], "lng": pair[1]}
+    store[text.casefold()] = payload
+    short = text.split(",")[0].strip()
+    if short:
+        store.setdefault(short.casefold(), payload)
+
+
+def _geocode_names(assembly, records):
+    """Fill coordinates the Wikipedia articles did not have.
+
+    Generic lines such as 'Back to the hotel' are not queried. Results,
+    including misses, stay in the geocoder's own cache so a curated page
+    does not ask again on the next view.
+    """
+    queries = trip_view.geocode_queries(assembly, records)
+    if not queries:
+        return
+    try:
+        found = trip_geo.active_geocoder().locate_many(queries, trip_geo.bias_for(assembly))
+    except Exception:
+        log.warning("geocoder failed", exc_info=True)
+        return
+    if not isinstance(found, dict):
+        return
+    for query, pair in found.items():
+        if not pair:
+            continue
+        _remember_geocode(assembly, query, pair)
+        for record in records or []:
+            if not isinstance(record, dict) or trip_geo.lat_lng(record):
+                continue
+            label = str(record.get("label") or "")
+            head = label.split(",")[0].strip()
+            if query.casefold().startswith(head.casefold()) and head:
+                record["lat"], record["lng"] = pair
+        if isinstance(assembly, dict):
+            for hotel in assembly.get("hotels") or []:
+                if not isinstance(hotel, dict) or trip_geo.lat_lng(hotel):
+                    continue
+                name = " ".join(str(hotel.get("name") or "").split())
+                if name and query.casefold().startswith(name.casefold()):
+                    hotel["lat"], hotel["lng"] = pair
 
 
 def build_trip_html(assembly, records, slug):
@@ -4505,7 +4559,6 @@ def build_trip_html(assembly, records, slug):
     records = route_records(assembly, records)
     labels = [record["label"] for record in records]
     _map_url, open_url = build_map_urls(labels, location)
-    points = trip_view.map_points(records, assembly)
     route = {
         "mode": trip_route_mode(assembly),
         "origin": traveler_origin(assembly),
@@ -4515,7 +4568,7 @@ def build_trip_html(assembly, records, slug):
     itinerary = assembly.get("itinerary") if isinstance(assembly.get("itinerary"), list) else []
     faqs = assembly.get("faqs") if isinstance(assembly.get("faqs"), list) else []
     hotels_html = hotels_to_html(hotels)
-    itinerary_html = trip_view.timeline_html(assembly, records, encode_place)
+    itinerary_html, points = trip_view.timeline_html(assembly, records, encode_place)
     faqs_html = faqs_to_html(faqs)
     if faqs_html:
         faqs_html = f'<div class="card">{faqs_html}</div>'

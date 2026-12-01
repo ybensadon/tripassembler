@@ -1,16 +1,24 @@
-"""Coordinates, walk estimates, and golden hour for a trip page.
+"""Coordinates, walk estimates, golden hour, and geocoding for a trip page.
 
 Walk times are straight-line haversine distance times 1.3, at 4.8 km/h.
 ``LegEstimator.measure`` is the only place that knows that. A routing
 service can replace the method later; callers only read ``label``.
 
-There is no geocoding client in this module. Coordinates come from the
-trip data, or from whatever the caller already resolved.
+``Geocoder.locate_many`` is the only place that turns a name into
+coordinates. ``NominatimGeocoder`` is the current implementation.
+A paid geocoder can replace it; callers only read ``(lat, lng)`` or None.
 """
 
 import math
+import os
 import re
+import sqlite3
+import threading
+import time
 from datetime import date, datetime
+from urllib.parse import urlencode
+
+import httpx
 
 
 WALK_DETOUR = 1.3
@@ -199,3 +207,259 @@ def trip_date(assembly):
                 return found
         return None
     return parse_date(when)
+
+
+# A stop that is the hotel, not a sight. These are not sent to the geocoder.
+_GENERIC_HOTEL = re.compile(
+    r"(?i)(\bback to( the)? hotel\b|\b(the|your) hotel\b|\bdinner (at|in) the hotel\b|"
+    r"\bhotel again\b|\bin the hotel\b|\bhotel garden\b|^transfer\b|^return\b)"
+)
+
+
+def is_generic_hotel_stop(name, text=""):
+    """True for 'Back to the hotel' and the same kind of line. Not for a named sight."""
+    blob = " ".join(f"{name or ''} {text or ''}".split())
+    if not blob:
+        return False
+    return _GENERIC_HOTEL.search(blob) is not None
+
+
+_COUNTRY_CODES = {
+    "japan": "jp",
+    "portugal": "pt",
+    "france": "fr",
+    "iceland": "is",
+    "italy": "it",
+    "spain": "es",
+    "greece": "gr",
+    "croatia": "hr",
+    "netherlands": "nl",
+    "united kingdom": "gb",
+    "uk": "gb",
+    "england": "gb",
+    "ireland": "ie",
+    "germany": "de",
+    "austria": "at",
+    "switzerland": "ch",
+    "czech republic": "cz",
+    "czechia": "cz",
+    "hungary": "hu",
+    "poland": "pl",
+    "turkey": "tr",
+    "morocco": "ma",
+    "egypt": "eg",
+    "south africa": "za",
+    "thailand": "th",
+    "vietnam": "vn",
+    "indonesia": "id",
+    "singapore": "sg",
+    "malaysia": "my",
+    "maldives": "mv",
+    "india": "in",
+    "united arab emirates": "ae",
+    "uae": "ae",
+    "mexico": "mx",
+    "canada": "ca",
+    "united states": "us",
+    "usa": "us",
+    "australia": "au",
+    "new zealand": "nz",
+    "brazil": "br",
+    "argentina": "ar",
+    "peru": "pe",
+    "chile": "cl",
+    "jordan": "jo",
+    "israel": "il",
+}
+
+
+def country_code(location):
+    """ISO country from 'City, Country', or '' when we do not know the code."""
+    parts = [part.strip() for part in str(location or "").split(",") if part.strip()]
+    if not parts:
+        return ""
+    return _COUNTRY_CODES.get(parts[-1].casefold(), "")
+
+
+def bias_for(assembly):
+    """Country and a loose viewbox so a geocoder prefers this destination."""
+    location = ""
+    pair = None
+    if isinstance(assembly, dict):
+        location = " ".join(str(assembly.get("location") or "").split())
+        pair = lat_lng(assembly)
+    bias = {"location": location, "country": country_code(location)}
+    if pair:
+        lat, lng = pair
+        bias["viewbox"] = (lng - 0.55, lat + 0.4, lng + 0.55, lat - 0.4)
+    return bias
+
+
+class Geocoder:
+    """Turn place names into coordinates.
+
+    ``locate_many`` maps each query to ``(lat, lng)`` or None.
+    Replace the active geocoder to use a paid service. Callers do not
+    care which one ran.
+    """
+
+    source = "none"
+
+    def locate_many(self, queries, bias=None):
+        return {query: None for query in queries or []}
+
+
+class NullGeocoder(Geocoder):
+    """No network. Used by tests and when geocoding is turned off."""
+
+
+NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
+NOMINATIM_UA = "TripAssembler/1.0 (https://www.tripassembler.com; map geocoding)"
+
+
+def geocode_db_path():
+    override = (os.getenv("GEOCODE_CACHE") or "").strip()
+    if override:
+        return override
+    pages = (os.getenv("PAGES_DIR") or "").strip()
+    if pages:
+        return os.path.join(pages, "geocode_cache.sqlite")
+    return os.path.join("/tmp", "tripassembler_geocode.sqlite")
+
+
+def _nominatim_fetch(params):
+    url = NOMINATIM_URL + "?" + urlencode(params)
+    with httpx.Client(timeout=httpx.Timeout(8.0, connect=3.0)) as client:
+        response = client.get(url, headers={
+            "User-Agent": NOMINATIM_UA,
+            "Accept": "application/json",
+        })
+    if response.status_code != 200:
+        return None
+    try:
+        return response.json()
+    except ValueError:
+        return None
+
+
+class NominatimGeocoder(Geocoder):
+    """OpenStreetMap Nominatim. At most one request a second, cached forever.
+
+    Negative lookups are cached too, so a curated page does not ask again
+    on the next view. ``fetch`` is the HTTP call; tests replace it.
+    """
+
+    source = "nominatim"
+    min_interval = 1.0
+
+    def __init__(self, fetch=None):
+        self._fetch = fetch or _nominatim_fetch
+        self._lock = threading.Lock()
+        self._next_at = 0.0
+
+    def _connect(self):
+        path = geocode_db_path()
+        directory = os.path.dirname(path)
+        if directory:
+            os.makedirs(directory, exist_ok=True)
+        conn = sqlite3.connect(path, timeout=10)
+        conn.execute(
+            "CREATE TABLE IF NOT EXISTS geocodes ("
+            "query TEXT PRIMARY KEY, lat REAL, lng REAL, found INTEGER NOT NULL)"
+        )
+        return conn
+
+    def _cached(self, query):
+        try:
+            with self._lock:
+                conn = self._connect()
+                try:
+                    row = conn.execute(
+                        "SELECT lat, lng, found FROM geocodes WHERE query = ?",
+                        (query,),
+                    ).fetchone()
+                finally:
+                    conn.close()
+        except sqlite3.Error:
+            return None, False
+        if row is None:
+            return None, False
+        lat, lng, found = row
+        if not found:
+            return None, True
+        pair = lat_lng({"lat": lat, "lng": lng})
+        return pair, True
+
+    def _store(self, query, pair):
+        try:
+            with self._lock:
+                conn = self._connect()
+                try:
+                    conn.execute(
+                        "INSERT INTO geocodes (query, lat, lng, found) VALUES (?, ?, ?, ?) "
+                        "ON CONFLICT(query) DO UPDATE SET lat = excluded.lat, "
+                        "lng = excluded.lng, found = excluded.found",
+                        (query, pair[0] if pair else None, pair[1] if pair else None, 1 if pair else 0),
+                    )
+                    conn.commit()
+                finally:
+                    conn.close()
+        except sqlite3.Error:
+            return
+
+    def _pace(self):
+        with self._lock:
+            now = time.monotonic()
+            wait = self._next_at - now
+            if wait > 0:
+                time.sleep(wait)
+            self._next_at = time.monotonic() + self.min_interval
+
+    def _search(self, query, bias):
+        params = {"q": query, "format": "jsonv2", "limit": "1"}
+        bias = bias or {}
+        country = bias.get("country") or ""
+        if country:
+            params["countrycodes"] = country
+        viewbox = bias.get("viewbox")
+        if viewbox and len(viewbox) == 4:
+            min_lon, max_lat, max_lon, min_lat = viewbox
+            params["viewbox"] = f"{min_lon},{max_lat},{max_lon},{min_lat}"
+            params["bounded"] = "0"
+        self._pace()
+        try:
+            data = self._fetch(params)
+        except Exception:
+            return None
+        if not isinstance(data, list) or not data or not isinstance(data[0], dict):
+            return None
+        return lat_lng({"lat": data[0].get("lat"), "lng": data[0].get("lon")})
+
+    def locate_many(self, queries, bias=None):
+        found = {}
+        for query in queries or []:
+            text = " ".join(str(query or "").split())
+            if not text:
+                continue
+            key = text.casefold()
+            cached, hit = self._cached(key)
+            if hit:
+                found[text] = cached
+                continue
+            pair = self._search(text, bias)
+            self._store(key, pair)
+            found[text] = pair
+        return found
+
+
+_geocoder = NominatimGeocoder()
+
+
+def active_geocoder():
+    return _geocoder
+
+
+def use_geocoder(geocoder):
+    """Swap the process-wide geocoder. Tests pass a NullGeocoder."""
+    global _geocoder
+    _geocoder = geocoder if geocoder is not None else NullGeocoder()
