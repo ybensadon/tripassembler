@@ -589,7 +589,7 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn("origin=Boston", rendered)
         self.assert_heading_order(rendered, "general")
 
-        paris = self.client.get("/pages/paris-marais-walkable.html")
+        paris = self.client.get("/pages/paris-on-foot-marais-pantheon.html")
         self.assertIn("CDG", paris.text)
         self.assertIn("RER B", paris.text)
         self.assertIn("Planning from a specific city? Build your own trip", paris.text)
@@ -708,7 +708,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("LIS", either_route[0]["label"])
         self.assertNotIn("Boston", either_route[0]["label"])
 
-        paris = self.client.get("/pages/paris-marais-walkable.html")
+        paris = self.client.get("/pages/paris-on-foot-marais-pantheon.html")
         paris_origin, paris_waypoints, _paris_dest = self._directions(paris.text)
         self.assertIn("CDG", paris_origin)
         self.assertIn("Charles de Gaulle", paris_origin)
@@ -2002,7 +2002,7 @@ class SmokeTests(unittest.TestCase):
         self.assert_heading_order(missing.text, "404")
 
     def test_trip_structured_data_images_and_canonical_links(self):
-        paris = self.client.get("/pages/paris-marais-walkable.html")
+        paris = self.client.get("/pages/paris-on-foot-marais-pantheon.html")
         self.assertEqual(paris.status_code, 200)
         self.assertIn('"@type": "Article"', paris.text)
         self.assertIn("BreadcrumbList", paris.text)
@@ -2020,7 +2020,7 @@ class SmokeTests(unittest.TestCase):
             self.assertIsNotNone(match)
             image_url = html.unescape(match.group(1))
             self.assertTrue(image_url.startswith("https://www.tripassembler.com/photos/"))
-            photo = self.client.get("/photos/paris-marais-walkable.jpg")
+            photo = self.client.get("/photos/paris-on-foot-marais-pantheon.jpg")
             self.assertEqual(photo.status_code, 200)
             self.assertTrue(photo.content.startswith(b"\xff\xd8"))
 
@@ -2085,7 +2085,7 @@ class SmokeTests(unittest.TestCase):
         return self.client.post(f"/api/trips/{slug}/action", json=body, headers=headers)
 
     def test_social_proof_dedupe_threshold_and_bots(self):
-        paris = "paris-marais-walkable"
+        paris = "paris-on-foot-marais-pantheon"
         london = "london-central-premier-inns"
         tokyo = "tokyo-nishi-shinjuku-apartments"
         browser = (
@@ -2245,7 +2245,7 @@ class SmokeTests(unittest.TestCase):
         hub = self.client.get("/destinations/paris")
         self.assertIn('id="most-saved"', hub.text)
         self.assertNotIn('id="share-menu"', hub.text)
-        self.assertIn("Marais Hotels, Walk Both Islands", hub.text.split('id="most-saved"', 1)[1].split("</section>", 1)[0])
+        self.assertIn("Paris on Foot: Marais, Sentier, Panthéon", hub.text.split('id="most-saved"', 1)[1].split("</section>", 1)[0])
         other = self.client.get("/destinations/london")
         self.assertNotIn('id="most-saved"', other.text)
 
@@ -2422,7 +2422,7 @@ class SmokeTests(unittest.TestCase):
             self.assertIn(f'<a class="example" href="/destinations/{token}">', popular)
         self.assertEqual(popular.count("<a "), len(trip_seo.POPULAR_HUBS))
 
-        paris = self.client.get("/pages/paris-marais-walkable.html")
+        paris = self.client.get("/pages/paris-on-foot-marais-pantheon.html")
         self.assertEqual(paris.status_code, 200)
         paris_names = self.assert_breadcrumb_jsonld(paris.text, "paris trip")
         self.assertEqual(paris_names[:3], ["Home", "Destinations", "Paris"])
@@ -3170,7 +3170,7 @@ class SmokeTests(unittest.TestCase):
             "manhattan-luxury-hotels": "manhattan-upper-east-side-luxury",
             "new-york-luxury-with-ocean-view": "manhattan-upper-east-side-luxury",
             "paris-with-private-pool": "paris-shared-palace-pools",
-            "paris-city-center-walkable": "paris-marais-walkable",
+            "paris-city-center-walkable": "paris-on-foot-marais-pantheon",
         }
         for old, new in renamed.items():
             self.assertEqual(table.get(old), new, old)
@@ -3179,7 +3179,18 @@ class SmokeTests(unittest.TestCase):
             self.assertEqual(response.headers["location"], f"/pages/{new}.html", old)
         photo = self.client.get("/photos/paris-city-center-walkable.jpg", follow_redirects=False)
         self.assertEqual(photo.status_code, 301)
-        self.assertEqual(photo.headers["location"], "/photos/paris-marais-walkable.jpg")
+        self.assertEqual(photo.headers["location"], "/photos/paris-on-foot-marais-pantheon.jpg")
+        for interim in ("lisbon-alfama-shared-rooftop-pool", "paris-marais-walkable", "london-bloomsbury-kitchen-apartments"):
+            self.assertNotIn(interim, table)
+            self.assertNotIn(interim, table.values())
+        self.assertEqual(table["lisbon-with-private-pool"], "lisbon-shared-hotel-pools")
+        lisbon = self.client.get("/pages/lisbon-shared-hotel-pools.html").text
+        title = "Lisbon Hotels: One Shared Rooftop Pool, No Private Ones"
+        self.assertIn(f'<h1 class="trip-title">{title}</h1>', lisbon)
+        self.assertIn(f'<meta property="og:title" content="{title}">', lisbon)
+        self.assertIn(f'<meta name="twitter:title" content="{title}">', lisbon)
+        self.assertIn(f'"@type": "TouristTrip", "name": "{title}"', lisbon)
+        self.assertEqual(table["london-family-friendly-with-kitchen"], "london-two-bedroom-kitchen-apartments")
         for slug in ("bangkok-pet-friendly", "maui-pet-friendly", "tulum-pet-friendly", "tulum-quiet-romantic-getaway",
                      "amsterdam-hotels-with-a-pool"):
             self.assertNotIn(slug, table, slug)
@@ -3187,8 +3198,8 @@ class SmokeTests(unittest.TestCase):
 
         sitemap = self.client.get("/sitemap.xml").text
         pages = ["/", "/destinations", "/destinations/london", "/destinations/tokyo", "/destinations/new-york",
-                 "/pages/london-bloomsbury-kitchen-apartments.html", "/pages/tokyo-nishi-shinjuku-apartments.html",
-                 "/pages/paris-marais-walkable.html", "/pages/bangkok-pet-friendly.html"]
+                 "/pages/london-two-bedroom-kitchen-apartments.html", "/pages/tokyo-nishi-shinjuku-apartments.html",
+                 "/pages/paris-on-foot-marais-pantheon.html", "/pages/bangkok-pet-friendly.html"]
         texts = {path: self.client.get(path).text for path in pages}
         texts["/sitemap.xml"] = sitemap
         for old in table:
@@ -3206,16 +3217,16 @@ class SmokeTests(unittest.TestCase):
         paths = ["/", "/destinations", "/sitemap.xml"]
         paths += [f"/destinations/{token}" for token in ("bali", "barcelona", "dubai", "lisbon", "london", "los-angeles",
                                                         "new-york", "osaka", "split", "tokyo", "vienna", "maldives")]
-        paths += [f"/pages/{slug}.html" for slug in ("bali-nusa-dua-kitchenette-suites", "london-bloomsbury-kitchen-apartments",
+        paths += [f"/pages/{slug}.html" for slug in ("bali-nusa-dua-kitchenette-suites", "london-two-bedroom-kitchen-apartments",
                                                      "maldives-kids-club-short-boat", "vienna-stadtpark-apartments", "sydney-the-rocks-apartments")]
         for path in paths:
             response = self.client.get(path)
             self.assertEqual(response.status_code, 200, path)
             self.assertNotRegex(response.text, old, path)
-        page = self.client.get("/pages/london-bloomsbury-kitchen-apartments.html").text
-        self.assertIn("<h1 class=\"trip-title\">Bloomsbury Apartments with Two Closed Bedrooms</h1>", page)
-        self.assertIn('"name": "Bloomsbury Apartments with Two Closed Bedrooms"', page)
-        self.assertIn('rel="canonical" href="https://www.tripassembler.com/pages/london-bloomsbury-kitchen-apartments.html"', page)
+        page = self.client.get("/pages/london-two-bedroom-kitchen-apartments.html").text
+        self.assertIn("<h1 class=\"trip-title\">Central London Apartments, Two Closed Bedrooms</h1>", page)
+        self.assertIn('"name": "Central London Apartments, Two Closed Bedrooms"', page)
+        self.assertIn('rel="canonical" href="https://www.tripassembler.com/pages/london-two-bedroom-kitchen-apartments.html"', page)
 
 
 def trip_seo_blurbs():

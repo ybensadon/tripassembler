@@ -186,7 +186,7 @@ class UnsplashTests(unittest.TestCase):
 
     def test_curated_hero_works_without_a_key(self):
         os.environ.pop("UNSPLASH_ACCESS_KEY", None)
-        hero = trip_view.hero_html({"title": "Paris", "location": "Paris, France"}, [], {}, [], slug="paris-marais-walkable")
+        hero = trip_view.hero_html({"title": "Paris", "location": "Paris, France"}, [], {}, [], slug="paris-on-foot-marais-pantheon")
         self.assertIn("images.unsplash.com/photo-", hero)
         self.assertIn("utm_source=tripassembler", hero)
         self.assertEqual(self.calls, [])
