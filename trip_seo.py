@@ -376,7 +376,7 @@ def _known_mismatch(image, assembly):
     slug = str((assembly or {}).get("slug") or "")
     if "playa del carmen" in labels and "tulum" in location:
         return True
-    if "ubud" in labels and slug.startswith("bali-family"):
+    if "ubud" in labels and slug.startswith(("bali-family", "bali-nusa-dua")):
         return True
     if ("acropolis" in labels or _contains_phrase(labels, "athens")) and "athens" not in location:
         # A Santorini or other non-Athens page must not wear the Acropolis.

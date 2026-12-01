@@ -799,13 +799,13 @@ def lodging_range(trip):
 # itinerary (its brief), not a word picked out of the display title.
 _SLUG_TAGS = (
     (r"city-center-walkable", "walkable"),
-    (r"with-private-pool|with-a-pool|spa-pool|private-pool", "pool"),
+    (r"with-private-pool|with-a-pool|spa-pool|private-pool|shared-[a-z-]*pools?$", "pool"),
     (r"near-the-beach|beach-hotels", "beach"),
     (r"luxury", "luxury"),
     (r"budget", "budget"),
     (r"quiet-romantic-getaway", "romantic"),
     (r"(?<!without-)pet-friendly", "pets"),
-    (r"2-bedroom", "two-bedrooms"),
+    (r"2-bedroom|two-bedroom", "two-bedrooms"),
     (r"mountain-or-nature-view|parks-and|day-trips|garden|-from-", "nature"),
 )
 

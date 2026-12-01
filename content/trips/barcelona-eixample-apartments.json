@@ -1,0 +1,388 @@
+{
+  "slug": "barcelona-eixample-apartments",
+  "title": "Eixample Apartments by Sagrada Família",
+  "location": "Barcelona, Spain",
+  "summary": "Four nights in an apartment with a kitchen, aimed at the Eixample rather than a Rambla hotel. Eric Vökel's Sagrada Família and Gràcia buildings have two-bedroom apartments and real stoves. Citadines Ramblas is a one-bedroom apart-hotel on the pickpocket street, useful only if you accept that. Sagrada needs timed tickets. The beach is a morning, and the superblock streets are the playground.",
+  "who": "Parents who will cook breakfast, book the basilica, and leave the beach before the afternoon crush.",
+  "best_time": "May, June, and September for a beach morning that is warm and not August. April and October can still be beach walks. August is hot, crowded, and a harder cap on patience.",
+  "nights": 4,
+  "length_label": "4 nights",
+  "hook": "4 nights · Eixample kitchens · Beach morning and a timed basilica",
+  "budget": {
+    "lodging_per_night": "$160-420",
+    "per_day_total": "$260-520"
+  },
+  "constraints": [
+    "Kitchen",
+    "Eixample, not La Rambla",
+    "Timed Sagrada tickets"
+  ],
+  "neighborhoods": [
+    {
+      "name": "Sagrada Família and Gràcia edge",
+      "why": "Eric Vökel Sagrada Familia Suites on Carrer de la Indústria, and Eric Vökel BCN Suites on Carrer d'en Grassot. Two-bedroom apartments with kitchens, a walk to the basilica, ordinary local shops."
+    },
+    {
+      "name": "La Rambla",
+      "why": "Citadines Ramblas, at number 122. A real kitchen in the studio and the one-bedroom, and the city's least relaxing family street. Book it only if the Eixample apartments are gone."
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Eric Vökel Sagrada Familia Suites",
+      "area": "Carrer de la Indústria, Eixample",
+      "why": "Apartments about 700 meters from the basilica. Book the two-bedroom with a kitchen, not the one-bedroom attic. Washer, dishwasher, a normal stove. This is the family base. You are in a residential grid, not on the beach.",
+      "price_range": "$170-380",
+      "url": "https://www.google.com/maps/search/?api=1&query=Eric%20V%C3%B6kel%20Sagrada%20Familia%20Suites%20Barcelona",
+      "url_kind": "map"
+    },
+    {
+      "name": "Eric Vökel BCN Suites",
+      "area": "Carrer d'en Grassot, Gràcia side",
+      "why": "The sister building between Sagrada Família and Gràcia, also with two-bedroom apartments and full kitchens. Same operator, slightly different walk. Pick it if you want Gràcia squares in the evening.",
+      "price_range": "$170-380",
+      "url": "https://www.google.com/maps/search/?api=1&query=Eric%20V%C3%B6kel%20BCN%20Suites%20Barcelona",
+      "url_kind": "map"
+    },
+    {
+      "name": "Citadines Ramblas Barcelona",
+      "area": "La Rambla 122",
+      "why": "An aparthotel. The studio and the one-bedroom have kitchens; the classic room does not. The largest apartment is one bedroom that sleeps four, not two bedrooms. The Rambla is noisy and it is where bags get opened. Use it as the central backup, not the first choice with children.",
+      "price_range": "$180-360",
+      "url": "https://www.google.com/maps/search/?api=1&query=Citadines%20Ramblas%20Barcelona%20Barcelona",
+      "url_kind": "map"
+    }
+  ],
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Groceries and a superblock",
+      "description": "The kitchen and a place to run, before any ticket.",
+      "morning": "Check in. Mercadona, Bonpreu, or a bakery. Tomatoes, bread, and oil so breakfast is pa amb tomàquet at the table.",
+      "afternoon": "Walk to the Consell de Cent green axis, the pedestrian superblock streets in the Eixample, and let them use the play areas. If you are at the Rambla, go anyway. The apartment is not the park.",
+      "evening": "Cook. Early night. The Rambla, if you are on it, gets worse after dark.",
+      "activities": [
+        "Check in. Mercadona, Bonpreu, or a bakery. Tomatoes, bread, and oil so breakfast is pa amb tomàquet at the table.",
+        "Walk to the Consell de Cent green axis, the pedestrian superblock streets in the Eixample, and let them use the play areas. If you are at the Rambla, go anyway. The apartment is not the park.",
+        "Cook. Early night. The Rambla, if you are on it, gets worse after dark."
+      ],
+      "tips": "Confirm the two-bedroom if you booked Eric Vökel. A sofa is not a second room.",
+      "wiki_title": ""
+    },
+    {
+      "day": 2,
+      "title": "Sagrada Família, timed",
+      "description": "The basilica in the morning. Skip the towers with small children.",
+      "morning": "Your ticket slot. The floor, the columns, the light. The tower stairs are narrow and slow. Do not add them for a six-year-old.",
+      "afternoon": "Back toward the apartment. A playground on the way, or Ciutadella if you want a classic park and can face the metro.",
+      "evening": "Dinner in. You already did the hard ticket.",
+      "activities": [
+        "Your ticket slot. The floor, the columns, the light. The tower stairs are narrow and slow. Do not add them for a six-year-old.",
+        "Back toward the apartment. A playground on the way, or Ciutadella if you want a classic park and can face the metro.",
+        "Dinner in. You already did the hard ticket."
+      ],
+      "tips": "Book the family slot before you book the flights. Same-day entry is how the morning collapses.",
+      "wiki_title": "Sagrada Família",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/960px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 932,
+        "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+        "title": "Sagrada Família"
+      }
+    },
+    {
+      "day": 3,
+      "title": "Beach morning",
+      "description": "Barceloneta early, home for lunch, bags never left alone.",
+      "morning": "Metro or bus to the beach. Go when it opens in spirit, not at 1 p.m. The water is a city Mediterranean, fine for a swim, not a brochure bay.",
+      "afternoon": "One adult watches everything while the others swim. Leave before the afternoon wind and the theft hour. Lunch is in the apartment, which is why you have a kitchen. Beach restaurants are slow and expensive with hungry children.",
+      "evening": "A quiet evening. Gràcia squares if you are at BCN Suites. Do not do Park Güell unless you already hold tickets and everyone voted yes.",
+      "activities": [
+        "Metro or bus to the beach. Go when it opens in spirit, not at 1 p.m. The water is a city Mediterranean, fine for a swim, not a brochure bay.",
+        "One adult watches everything while the others swim. Leave before the afternoon wind and the theft hour. Lunch is in the apartment, which is why you have a kitchen. Beach restaurants are slow and expensive with hungry children.",
+        "A quiet evening. Gràcia squares if you are at BCN Suites. Do not do Park Güell unless you already hold tickets and everyone voted yes."
+      ],
+      "tips": "Sun cream, water, and a bag that stays on a person.",
+      "wiki_title": ""
+    },
+    {
+      "day": 4,
+      "title": "Short Gothic walk or straight to the airport",
+      "description": "One old-city hour if the flight allows.",
+      "morning": "Breakfast in. A short metro to the cathedral quarter if you have the morning. Keep the loop small.",
+      "afternoon": "Checkout and the Aerobús or a taxi. The Rambla with luggage is a bad last walk.",
+      "evening": "Eat before the airport.",
+      "activities": [
+        "Breakfast in. A short metro to the cathedral quarter if you have the morning. Keep the loop small.",
+        "Checkout and the Aerobús or a taxi. The Rambla with luggage is a bad last walk.",
+        "Eat before the airport."
+      ],
+      "tips": "If the flight is early, the Gothic Quarter can wait for another trip.",
+      "wiki_title": "Gothic Quarter, Barcelona",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Barcelona_-_Carrer_del_Bisbe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 794,
+        "height": 1094,
+        "page": "https://en.wikipedia.org/wiki/Gothic_Quarter,_Barcelona",
+        "title": "Gothic Quarter, Barcelona"
+      }
+    }
+  ],
+  "attractions": [
+    {
+      "name": "Sagrada Família",
+      "why": "The one prepaid family sight. It works because the room looks like a forest.",
+      "tip": "Timed tickets. Towers optional and a poor idea for small children.",
+      "wiki_title": "Sagrada Família",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/960px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 932,
+        "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+        "title": "Sagrada Família"
+      }
+    },
+    {
+      "name": "Consell de Cent superblock",
+      "why": "Pedestrian Eixample streets with play space. The local playground, not a theme park.",
+      "tip": "Walk there from the Eric Vökel buildings. Let them stay a while.",
+      "wiki_title": ""
+    },
+    {
+      "name": "Parc de la Ciutadella",
+      "why": "The big park with shade, a lake, and room to run.",
+      "tip": "A metro hop from the apartments. Bring water.",
+      "wiki_title": "Parc de la Ciutadella",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ciutadella_Park_fountain.jpg/960px-Ciutadella_Park_fountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Parc_de_la_Ciutadella",
+        "title": "Parc de la Ciutadella"
+      }
+    },
+    {
+      "name": "Barceloneta beach",
+      "why": "The city beach. A morning, then leave.",
+      "tip": "Never leave a bag on the sand. The water is fine and the promenade is where phones disappear.",
+      "wiki_title": ""
+    },
+    {
+      "name": "Gothic Quarter, Barcelona",
+      "why": "A short last-morning walk if you have the time.",
+      "tip": "One loop. Do not add the Rambla as the route.",
+      "wiki_title": "Gothic Quarter, Barcelona",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Barcelona_-_Carrer_del_Bisbe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 794,
+        "height": 1094,
+        "page": "https://en.wikipedia.org/wiki/Gothic_Quarter,_Barcelona",
+        "title": "Gothic Quarter, Barcelona"
+      }
+    },
+    {
+      "name": "Park Güell",
+      "why": "Only with tickets already in hand and older children who want the hill.",
+      "tip": "It is a half day. It does not fit beside the beach and the basilica.",
+      "wiki_title": "Park Güell",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/960px-Parc_guell_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Park_G%C3%BCell",
+        "title": "Park Güell"
+      }
+    }
+  ],
+  "scenic_routes": [
+    {
+      "name": "To the superblock",
+      "detail": "From the Indústria or Grassot apartments across the Eixample grid to the pedestrian stretch of Consell de Cent.",
+      "distance": "About 20 minutes"
+    },
+    {
+      "name": "Metro to Barceloneta",
+      "detail": "A beach morning and a ride home before lunch in the apartment.",
+      "distance": "About 25-35 minutes each way"
+    },
+    {
+      "name": "Walk to the basilica",
+      "detail": "From either Eric Vökel building to the Sagrada entrance. Do it on the ticket morning so you are not late.",
+      "distance": "About 10 minutes"
+    }
+  ],
+  "transport": "Metro for the beach and for Ciutadella. Walk to Sagrada from these apartments. The Rambla apart-hotel is the one you do not want to stroll from at night. Aerobús for the airport with a stroller; a taxi if the car seat matters. Pickpockets ride the metro at the doors. Hold the bag in front when the doors open.",
+  "food": [
+    {
+      "name": "Pa amb tomàquet",
+      "where": "The apartment",
+      "note": "Bakery bread, ripe tomatoes, oil, salt. Children will eat this every morning. That is the kitchen working."
+    },
+    {
+      "name": "Bombas",
+      "where": "La Cova Fumada, on the beach morning",
+      "note": "Go early, before or after the swim, not at the hungry peak. No reservations. A small, famous room."
+    },
+    {
+      "name": "Roast chicken",
+      "where": "A rostisseria near the apartment",
+      "note": "The night you do not cook from scratch. Better than a beach restaurant with a meltdown."
+    },
+    {
+      "name": "Churros",
+      "where": "Granja Dulcinea, if you do the Gothic morning",
+      "note": "One shared order. Then back. It is not dinner."
+    }
+  ],
+  "tips": [
+    "Book the two-bedroom at Eric Vökel. Citadines tops out at a one-bedroom and sits on La Rambla.",
+    "Sagrada towers are a separate timed climb. Skip them with small children.",
+    "Beach bags stay on a person. One adult does not swim.",
+    "The superblock is the playground you can walk to. You do not need an amusement park."
+  ],
+  "faqs": [
+    {
+      "question": "Do we have to book Sagrada Família?",
+      "answer": "Yes. Timed tickets. The interior is what children can enjoy. The towers are optional and cramped."
+    },
+    {
+      "question": "Is Citadines a two-bedroom?",
+      "answer": "No. One-bedroom apartments sleep four with a sofa, and the classic rooms have no kitchen. The Rambla is the other problem."
+    },
+    {
+      "question": "Can we swim all day?",
+      "answer": "You can, and you will watch the bags and the sun. A morning and lunch at home is the version that works."
+    },
+    {
+      "question": "Where is the playground?",
+      "answer": "On the pedestrian superblock streets, especially Consell de Cent in the Eixample, a walk from the Eric Vökel buildings. Ciutadella is the larger park by metro."
+    }
+  ],
+  "map_places": [
+    {
+      "name": "Sagrada Família",
+      "city": "Barcelona",
+      "country": "Spain",
+      "wiki_title": "Sagrada Família",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/960px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 932,
+        "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+        "title": "Sagrada Família"
+      }
+    },
+    {
+      "name": "Parc de la Ciutadella",
+      "city": "Barcelona",
+      "country": "Spain",
+      "wiki_title": "Parc de la Ciutadella",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ciutadella_Park_fountain.jpg/960px-Ciutadella_Park_fountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 427,
+        "page": "https://en.wikipedia.org/wiki/Parc_de_la_Ciutadella",
+        "title": "Parc de la Ciutadella"
+      }
+    },
+    {
+      "name": "Gothic Quarter",
+      "city": "Barcelona",
+      "country": "Spain",
+      "wiki_title": "Gothic Quarter, Barcelona",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Barcelona_-_Carrer_del_Bisbe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "width": 794,
+        "height": 1094,
+        "page": "https://en.wikipedia.org/wiki/Gothic_Quarter,_Barcelona",
+        "title": "Gothic Quarter, Barcelona"
+      }
+    },
+    {
+      "name": "Park Güell",
+      "city": "Barcelona",
+      "country": "Spain",
+      "wiki_title": "Park Güell",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/960px-Parc_guell_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 480,
+        "page": "https://en.wikipedia.org/wiki/Park_G%C3%BCell",
+        "title": "Park Güell"
+      }
+    },
+    {
+      "name": "La Boqueria",
+      "city": "Barcelona",
+      "country": "Spain",
+      "wiki_title": "La Boqueria",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Barcelona_-_Mercat_de_Sant_Josep_%28la_Boqueria%29_-_Entrance.jpg/960px-Barcelona_-_Mercat_de_Sant_Josep_%28la_Boqueria%29_-_Entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 640,
+        "height": 361,
+        "page": "https://en.wikipedia.org/wiki/La_Boqueria",
+        "title": "La Boqueria"
+      }
+    }
+  ],
+  "budget_notes": "Eric Vökel two-bedrooms often sit in a family range under or around $400 outside peak weeks. Citadines is similar money for less peace. Groceries are the saving. Sagrada tickets for a family are the shock. The beach and the superblock are free, and a careless hour on the sand is how a phone gets expensive.",
+  "card_image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/960px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "title": "Sagrada Família",
+    "page": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+  },
+  "meta_description": "An Eixample apartment with a real stove, not a Rambla room. Eric Vökel's Sagrada Família suites have two bedrooms. May and September beat August.",
+  "getting_there": {
+    "origin": "",
+    "mode_recommendation": {
+      "mode": "fly",
+      "reason": "El Prat is the airport. The Aerobús and the metro both reach the center. This trip stays in Sagrada Família and Gràcia edge."
+    },
+    "best_airports": [
+      {
+        "code": "BCN",
+        "name": "Barcelona El Prat",
+        "why": "The city airport. Aerobús goes to Plaça Catalunya."
+      }
+    ],
+    "flight_options": [
+      {
+        "routing": "New York or another East Coast hub to BCN",
+        "airlines": "Iberia, Level, Delta, and United have flown parts of this market",
+        "travel_time": "about 8 hours eastbound when a nonstop is scheduled",
+        "stops": "nonstop or 1-stop",
+        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
+        "tip": "An East Coast nonstop is common in the warmer months and less certain in winter. A connection in Madrid or another hub is the backup."
+      },
+      {
+        "routing": "San Francisco or Los Angeles to BCN",
+        "airlines": "A connection via the East Coast, Madrid, or another European hub",
+        "travel_time": "about 14 to 18 hours",
+        "stops": "1-stop",
+        "tradeoff": "One stop is the normal pattern from the West Coast. It adds several hours, and it is often the routing that actually exists.",
+        "tip": "Do not count on a West Coast nonstop."
+      },
+      {
+        "routing": "London to BCN",
+        "airlines": "British Airways, Vueling, and other short-haul airlines",
+        "travel_time": "about 2 hours",
+        "stops": "nonstop",
+        "tradeoff": "A short nonstop from London. A one-stop is rarely worth it on this city pair.",
+        "tip": "A fare into Girona or Reus is a different airport and a long bus. Skip it unless the savings are obvious."
+      }
+    ],
+    "ground_transfer": {
+      "mode": "Aerobús, metro, or taxi",
+      "time": "about 30 to 50 minutes",
+      "cost": "The Aerobús or metro is the cheaper typical arrival. A taxi costs more and helps late with bags.",
+      "detail": "Come into the center, then continue to Sagrada Família and Gràcia edge. A car is a liability in these neighborhoods."
+    },
+    "booking_tips": [
+      "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
+      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
+      "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
+    ],
+    "drive_option": null
+  }
+}
