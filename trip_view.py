@@ -183,7 +183,7 @@ def _photo_for(stop, day, place, city):
     if not stop.get("coords"):
         return None
     query = ", ".join(bit for bit in (stop.get("name"), city) if bit)
-    photo = trip_photos.search_photo(query)
+    photo = trip_photos.search_photo(query, reserve=trip_photos.STOP_RESERVE)
     if trip_photos.usable_photo(photo):
         return photo
     return None

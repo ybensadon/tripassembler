@@ -30,6 +30,8 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 import httpx
 
+import net_budget
+
 
 MIN_PHOTO_WIDTH = 400
 UTM_QUERY = "utm_source=tripassembler&utm_medium=referral"
@@ -44,7 +46,31 @@ _PAUSE_AUTH = 3600
 _PAUSE_RATE = 15 * 60
 _PAUSE_OTHER = 5 * 60
 _lock = threading.Lock()
-_state = {"paused_until": 0.0, "pinged": set(), "announced": False}
+_state = {"paused_until": 0.0, "pinged": set(), "announced": False, "calls": [], "remaining": None}
+# Searches for timeline stops keep this many API calls of the hourly limit
+# free, so city heroes and download pings still fit.
+STOP_RESERVE = 15
+
+
+def hourly_limit():
+    raw = (os.getenv("UNSPLASH_HOURLY_LIMIT") or "").strip()
+    return int(raw) if raw.isdigit() and int(raw) > 0 else 50
+
+
+def _count_call():
+    now = time.time()
+    _state["calls"] = [stamp for stamp in _state["calls"] if now - stamp < 3600] + [now]
+
+
+def calls_left():
+    """API calls left this hour: our own count, or Unsplash's header when lower."""
+    now = time.time()
+    used = len([stamp for stamp in _state["calls"] if now - stamp < 3600])
+    left = hourly_limit() - used
+    reported = _state.get("remaining")
+    if reported and now - reported[1] < 3600:
+        left = min(left, reported[0])
+    return left
 log = logging.getLogger("tripassembler.photos")
 _UA = "TripAssembler/1.0 (+https://www.tripassembler.com)"
 
@@ -62,15 +88,25 @@ def _get_json(url, headers):
     headers.setdefault("User-Agent", _UA)
     with httpx.Client(timeout=httpx.Timeout(6.0, connect=3.0)) as client:
         response = client.get(url, headers=headers)
+        _note_remaining(response)
         if response.status_code != 200:
             raise UnsplashError(response.status_code, response.headers.get("X-Ratelimit-Remaining"))
         return response.json()
 
 
+def _note_remaining(response):
+    value = str(response.headers.get("X-Ratelimit-Remaining") or "").strip()
+    if value.isdigit():
+        _state["remaining"] = (int(value), time.time())
+
+
 def _download_fn(url):
     with httpx.Client(timeout=httpx.Timeout(4.0, connect=2.0)) as client:
         response = client.get(url, headers={"User-Agent": _UA, "Accept-Version": "v1"})
-        return response.status_code < 400
+        _note_remaining(response)
+        if response.status_code >= 400:
+            raise UnsplashError(response.status_code, response.headers.get("X-Ratelimit-Remaining"))
+        return True
 
 
 def _announce(key):
@@ -345,12 +381,14 @@ def _photo_from_result(item):
     return photo
 
 
-def search_photo(query):
+def search_photo(query, reserve=0):
     """One landscape photo for a city or area, or None.
 
     Results and real empty results are cached so a page of stops stays
     inside the demo rate limit. Failed calls are not cached. Returns None
-    immediately when the key is unset or searches are paused.
+    immediately when the key is unset, searches are paused, the page's
+    network budget is spent, or fewer than ``reserve`` API calls are left
+    this hour. Skipped searches are retried on a later render.
     """
     key = access_key()
     _announce(key)
@@ -363,12 +401,19 @@ def search_photo(query):
         return cached
     if paused():
         return None
+    if calls_left() <= reserve:
+        net_budget.skip("unsplash-quota")
+        return None
+    if not net_budget.allowed(0.5):
+        net_budget.skip("unsplash")
+        return None
     url = "https://api.unsplash.com/search/photos?" + urlencode({
         "query": text,
         "per_page": "1",
         "orientation": "landscape",
         "content_filter": "high",
     })
+    _count_call()
     try:
         data = _get_json(url, {
             "Authorization": f"Client-ID {key}",
@@ -394,8 +439,8 @@ def search_photo(query):
 def curated_photo(item, src, photographer_url, unsplash_url):
     """Photo dict for a hand-picked city photo from city_guides.PHOTOS.
 
-    ``src`` is the hotlinked images.unsplash.com URL. The download ping uses
-    the photo id at the end of the Unsplash page URL.
+    ``src`` is the hotlinked images.unsplash.com URL. These were picked by
+    hand, not served by the API, so they carry no download_location.
     """
     if not isinstance(item, dict) or not src:
         return None
@@ -415,7 +460,9 @@ def curated_photo(item, src, photographer_url, unsplash_url):
         "photographer": name,
         "photographer_url": with_utm(photographer_url),
         "unsplash_url": with_utm(unsplash_url or "https://unsplash.com/"),
-        "download_location": f"https://api.unsplash.com/photos/{photo_id}/download" if photo_id else "",
+        # Hand-picked hotlinks did not come from the API, so there is no
+        # download event to report, and pinging would spend the hourly limit.
+        "download_location": "",
         "photo_id": photo_id,
     }
     return photo if usable_photo(photo) else None
@@ -438,12 +485,22 @@ def trigger_download(photo):
     if not location.startswith("https://api.unsplash.com/"):
         return False
     photo_key = str(photo.get("photo_id") or "").strip() or location
-    if _pinged(photo_key) or paused():
+    if _pinged(photo_key) or paused() or calls_left() <= 0:
+        return False
+    if not net_budget.allowed(0.5):
+        net_budget.skip("unsplash-ping")
         return False
     joiner = "&" if "?" in location else "?"
     url = location + joiner + urlencode({"client_id": key})
+    _count_call()
     try:
         ok = bool(_download_fn(url))
+    except UnsplashError as exc:
+        if exc.status in (401, 403, 429):
+            _state["paused_until"] = time.time() + (_PAUSE_AUTH if exc.status == 401 else _PAUSE_RATE)
+        extra = f", rate limit remaining {exc.remaining}" if exc.remaining else ""
+        log.warning("Unsplash download ping failed (HTTP %s%s) for photo %s.", exc.status, extra, photo_key)
+        return False
     except Exception as exc:
         log.warning("Unsplash download ping failed (%s) for photo %s.", type(exc).__name__, photo_key)
         return False

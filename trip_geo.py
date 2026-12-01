@@ -9,6 +9,7 @@ coordinates. ``NominatimGeocoder`` is the current implementation.
 A paid geocoder can replace it; callers only read ``(lat, lng)`` or None.
 """
 
+import logging
 import math
 import os
 import re
@@ -19,6 +20,8 @@ from datetime import date, datetime
 from urllib.parse import urlencode
 
 import httpx
+
+import net_budget
 
 
 WALK_DETOUR = 1.3
@@ -329,7 +332,7 @@ def geocode_db_path():
 
 def _nominatim_fetch(params):
     url = NOMINATIM_URL + "?" + urlencode(params)
-    with httpx.Client(timeout=httpx.Timeout(8.0, connect=3.0)) as client:
+    with httpx.Client(timeout=httpx.Timeout(5.0, connect=3.0)) as client:
         response = client.get(url, headers={
             "User-Agent": NOMINATIM_UA,
             "Accept": "application/json",
@@ -342,6 +345,10 @@ def _nominatim_fetch(params):
         return None
 
 
+_FAILED = object()
+_log = logging.getLogger("tripassembler.geo")
+
+
 class NominatimGeocoder(Geocoder):
     """OpenStreetMap Nominatim. At most one request a second, cached forever.
 
@@ -351,11 +358,13 @@ class NominatimGeocoder(Geocoder):
 
     source = "nominatim"
     min_interval = 1.0
+    pause_after_failure = 300.0
 
     def __init__(self, fetch=None):
         self._fetch = fetch or _nominatim_fetch
         self._lock = threading.Lock()
         self._next_at = 0.0
+        self._paused_until = 0.0
 
     def _connect(self):
         path = geocode_db_path()
@@ -407,6 +416,15 @@ class NominatimGeocoder(Geocoder):
         except sqlite3.Error:
             return
 
+    def _failed(self, reason):
+        """Pause lookups for a while and log one line. Nothing is cached."""
+        self._paused_until = time.monotonic() + self.pause_after_failure
+        _log.warning(
+            "Nominatim lookup failed (%s); not cached, pausing geocoding %d min.",
+            reason, int(self.pause_after_failure // 60),
+        )
+        return _FAILED
+
     def _pace(self):
         with self._lock:
             now = time.monotonic()
@@ -426,11 +444,16 @@ class NominatimGeocoder(Geocoder):
             min_lon, max_lat, max_lon, min_lat = viewbox
             params["viewbox"] = f"{min_lon},{max_lat},{max_lon},{min_lat}"
             params["bounded"] = "0"
+        if time.monotonic() < self._paused_until:
+            return _FAILED
         self._pace()
         try:
             data = self._fetch(params)
-        except Exception:
-            return None
+        except Exception as exc:
+            # Timeouts and refusals are not "no such place"; do not cache them.
+            return self._failed(type(exc).__name__)
+        if data is None:
+            return self._failed("refused")
         if not isinstance(data, list) or not data or not isinstance(data[0], dict):
             return None
         return lat_lng({"lat": data[0].get("lat"), "lng": data[0].get("lon")})
@@ -446,7 +469,16 @@ class NominatimGeocoder(Geocoder):
             if hit:
                 found[text] = cached
                 continue
+            # Each lookup waits up to a second for the rate limit. Past the
+            # page's time budget, leave it for the background warm-up.
+            if not net_budget.allowed(self.min_interval):
+                net_budget.skip("geocode")
+                found[text] = None
+                continue
             pair = self._search(text, bias)
+            if pair is _FAILED:
+                found[text] = None
+                continue
             self._store(key, pair)
             found[text] = pair
         return found

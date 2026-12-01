@@ -18,6 +18,7 @@ from datetime import datetime, timezone
 
 import social_proof
 import trip_geo
+import net_budget
 import trip_photos
 import city_guides
 import trip_seo
@@ -4562,7 +4563,7 @@ async def attach_coordinates(assembly, records):
     """
     titles = _coord_titles(assembly, records)
     if not titles:
-        _geocode_names(assembly, records)
+        await asyncio.to_thread(_geocode_names, assembly, records)
         return
     _load_coord_cache()
     pending = [title for title in titles if _norm_title(title) not in _coord_cache]
@@ -4602,7 +4603,8 @@ async def attach_coordinates(assembly, records):
             if isinstance(item, dict):
                 apply(item, item.get("wiki_title"))
         apply(assembly, assembly.get("location"))
-    _geocode_names(assembly, records)
+    # Nominatim and its one-second pace are blocking; keep them off the event loop.
+    await asyncio.to_thread(_geocode_names, assembly, records)
 
 
 def _remember_geocode(assembly, query, pair):
@@ -4815,7 +4817,9 @@ async def run_job(job_id, request_text):
         await attach_images(assembly, records, slug=slug)
         await attach_coordinates(assembly, records)
         await attach_hotel_images(assembly.get("hotels") or [])
-        job["redirect"] = persist_assembly(assembly, records, slug=slug, created_at=created_at)
+        job["redirect"] = await asyncio.to_thread(
+            persist_assembly, assembly, records, slug=slug, created_at=created_at
+        )
         job["status"] = "done"
     except Exception:
         log.exception("assembly job %s failed", job_id)
@@ -7530,6 +7534,56 @@ async def not_found(request, exc):
     return HTMLResponse(render_not_found(), status_code=404)
 
 
+def render_budget():
+    """Seconds a page view may spend on uncached geocoding and Unsplash calls."""
+    raw = (os.getenv("TRIP_RENDER_BUDGET") or "").strip()
+    try:
+        return max(0.0, float(raw)) if raw else 3.0
+    except ValueError:
+        return 3.0
+
+
+async def render_curated(curated, name, budget):
+    """Render a curated trip. Returns (html, skipped lookups).
+
+    Inside ``budget`` seconds the geocoder and Unsplash may call out; after
+    that they answer from cache only. Blocking work runs in a thread so one
+    slow page never stalls the server.
+    """
+    location = str(curated.get("location") or "")
+    with net_budget.window(budget) as window:
+        records = route_records(curated, _clean_records(curated.get("map_places"), location))
+        await attach_images(curated, records, slug=name)
+        await attach_coordinates(curated, records)
+        html_out = await asyncio.to_thread(build_trip_html, curated, records, name)
+    return html_out, list(window.skipped)
+
+
+_warm_tasks = {}
+
+
+def schedule_warm(name):
+    """Finish a page's skipped lookups in the background, once per slug at a time."""
+    task = _warm_tasks.get(name)
+    if task is not None and not task.done():
+        return task
+    task = asyncio.get_running_loop().create_task(_warm_curated(name))
+    _warm_tasks[name] = task
+    task.add_done_callback(lambda done, key=name: _warm_tasks.pop(key, None) if _warm_tasks.get(key) is done else None)
+    return task
+
+
+async def _warm_curated(name):
+    curated = load_curated(name)
+    if not curated:
+        return
+    try:
+        await render_curated(curated, name, None)
+    except Exception:
+        log.warning("background warm-up failed for %s", name, exc_info=True)
+        return
+
+
 @app.get("/pages/{slug}")
 async def serve_page(slug: str, request: Request):
     raw_path = request.url.path or ""
@@ -7560,11 +7614,12 @@ async def serve_page(slug: str, request: Request):
     curated = load_curated(name)
     if curated:
         try:
-            location = str(curated.get("location") or "")
-            records = route_records(curated, _clean_records(curated.get("map_places"), location))
-            await attach_images(curated, records, slug=name)
-            await attach_coordinates(curated, records)
-            return trip_page_response(build_trip_html(curated, records, name), name)
+            html_out, skipped = await render_curated(curated, name, render_budget())
+            # Lookups skipped for the time budget finish in the background.
+            # Ones skipped for the Unsplash hourly limit wait for a later view.
+            if any(item != "unsplash-quota" for item in skipped):
+                schedule_warm(name)
+            return trip_page_response(html_out, name)
         except Exception:
             log.exception("curated render failed for %s", name)
     path = resolve_page_file(name)
