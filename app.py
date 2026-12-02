@@ -3257,7 +3257,7 @@ def build_json_ld(page_url, title, summary, location, itinerary, faqs, image_url
             "@type": "Organization",
             "name": "TripAssembler",
             "url": BASE_URL + "/",
-            "logo": {"@type": "ImageObject", "url": BASE_URL + "/og-share.png"},
+            "logo": {"@type": "ImageObject", "url": BASE_URL + "/logo-512.png"},
         },
     }
     if image_url:
@@ -3406,7 +3406,7 @@ def home_json_ld():
                 "name": "TripAssembler",
                 "url": BASE_URL + "/",
                 "description": "Day-by-day trip plans assembled from your constraints.",
-                "logo": BASE_URL + "/og-share.png",
+                "logo": BASE_URL + "/logo-512.png",
             },
         ],
     }
@@ -4077,13 +4077,21 @@ def site_footer_html():
     )
 
 
+ICON_LINKS = (
+    '<link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="any">\n'
+    '<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n'
+    '<link rel="manifest" href="/site.webmanifest">\n'
+)
+OG_IMAGE_ALT = "TripAssembler: Assemble the perfect trip. Your constraints, not a wish list."
+
+
 def page_shell(title, body_html, head_extra="", script=""):
     return (
         "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n"
         '<meta charset="UTF-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
-        '<link rel="icon" href="/favicon.ico" type="image/x-icon">\n'
-        "<title>" + esc(title) + "</title>\n"
+        + ICON_LINKS
+        + "<title>" + esc(title) + "</title>\n"
         + CRITICAL_CSS
         + '\n<link rel="stylesheet" href="' + html.escape(STYLES_HREF, quote=True) + '">\n'
         + site_head_html()
@@ -4113,8 +4121,8 @@ def site_shell(title, body_html, head_extra="", script="", active="", overlay=Fa
         "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n"
         '<meta charset="UTF-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
-        '<link rel="icon" href="/favicon.ico" type="image/x-icon">\n'
-        "<title>" + esc(title) + "</title>\n"
+        + ICON_LINKS
+        + "<title>" + esc(title) + "</title>\n"
         + robots_tag
         + SITE_CRITICAL_CSS
         + '\n<link rel="stylesheet" href="' + html.escape(STYLES_HREF, quote=True) + '">\n'
@@ -4259,7 +4267,9 @@ PAGE_TEMPLATE = """
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <title>{title_tag}</title>
 <meta name="description" content="{meta_desc}">
 <link rel="canonical" href="{page_url}">
@@ -5412,10 +5422,13 @@ def build_trip_html(assembly, records, slug):
     more_city = more_city_html(slug, location)
     if image_url:
         escaped = safe_url(image_url)
+        alt = esc(title)
         social_extra = (
             f'<meta property="og:image" content="{escaped}">\n'
+            f'<meta property="og:image:alt" content="{alt}">\n'
             f'<meta name="twitter:card" content="summary_large_image">\n'
-            f'<meta name="twitter:image" content="{escaped}">'
+            f'<meta name="twitter:image" content="{escaped}">\n'
+            f'<meta name="twitter:image:alt" content="{alt}">'
         )
     else:
         social_extra = '<meta name="twitter:card" content="summary">'
@@ -6208,11 +6221,12 @@ def _share_head(title, description, url, image_path="/og-share.png"):
         f'<meta property="og:image" content="{esc(image)}">\n'
         f'<meta property="og:image:width" content="1200">\n'
         f'<meta property="og:image:height" content="630">\n'
-        f'<meta property="og:image:alt" content="TripAssembler">\n'
+        f'<meta property="og:image:alt" content="{esc(OG_IMAGE_ALT)}">\n'
         f'<meta name="twitter:card" content="summary_large_image">\n'
         f'<meta name="twitter:title" content="{esc(title)}">\n'
         f'<meta name="twitter:description" content="{esc(description)}">\n'
         f'<meta name="twitter:image" content="{esc(image)}">\n'
+        f'<meta name="twitter:image:alt" content="{esc(OG_IMAGE_ALT)}">\n'
     )
 
 
@@ -7525,20 +7539,58 @@ async def photo_credits():
     return FileResponse(path, media_type="text/plain; charset=utf-8", headers={"Cache-Control": "public, max-age=86400"})
 
 
+_STATIC_CACHE = {"Cache-Control": "public, max-age=86400"}
+_ICON_FILES = {
+    "favicon.ico": "image/x-icon",
+    "apple-touch-icon.png": "image/png",
+    "og-share.png": "image/png",
+    "logo-512.png": "image/png",
+    "icon-192.png": "image/png",
+    "icon-512.png": "image/png",
+    "site.webmanifest": "application/manifest+json",
+}
+
+
+def _static_asset(name, media_type=None):
+    allowed = _ICON_FILES.get(name)
+    if not allowed:
+        return HTMLResponse(render_not_found(), status_code=404)
+    path = os.path.join(STATIC_DIR, name)
+    if not os.path.isfile(path) or not _inside(path, STATIC_DIR):
+        return HTMLResponse(render_not_found(), status_code=404)
+    return FileResponse(path, media_type=media_type or allowed, headers=_STATIC_CACHE)
+
+
 @app.get("/favicon.ico")
 async def favicon():
-    path = os.path.join(STATIC_DIR, "favicon.ico")
-    if not os.path.isfile(path):
-        return HTMLResponse(render_not_found(), status_code=404)
-    return FileResponse(path, media_type="image/x-icon", headers={"Cache-Control": "public, max-age=86400"})
+    return _static_asset("favicon.ico")
+
+
+@app.get("/apple-touch-icon.png")
+async def apple_touch_icon():
+    return _static_asset("apple-touch-icon.png")
 
 
 @app.get("/og-share.png")
 async def og_share_png():
-    path = os.path.join(STATIC_DIR, "og-share.png")
-    if not os.path.isfile(path):
+    return _static_asset("og-share.png")
+
+
+@app.get("/logo-512.png")
+async def logo_512_png():
+    return _static_asset("logo-512.png")
+
+
+@app.get("/site.webmanifest")
+async def site_webmanifest():
+    return _static_asset("site.webmanifest")
+
+
+@app.get("/static/{name}")
+async def static_icon(name: str):
+    if name not in {"icon-192.png", "icon-512.png"}:
         return HTMLResponse(render_not_found(), status_code=404)
-    return FileResponse(path, media_type="image/png", headers={"Cache-Control": "public, max-age=86400"})
+    return _static_asset(name)
 
 
 @app.get("/photos/{name}")

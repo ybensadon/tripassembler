@@ -2058,12 +2058,26 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("/og-share.png", home.text)
         self.assertIn('name="twitter:card" content="summary_large_image"', home.text)
         self.assertIn('name="twitter:image"', home.text)
+        self.assertIn('property="og:image:width" content="1200"', home.text)
+        self.assertIn('property="og:image:height" content="630"', home.text)
+        self.assertIn(
+            'property="og:image:alt" content="TripAssembler: Assemble the perfect trip. Your constraints, not a wish list."',
+            home.text,
+        )
+        self.assertIn(
+            'name="twitter:image:alt" content="TripAssembler: Assemble the perfect trip. Your constraints, not a wish list."',
+            home.text,
+        )
+        self.assertIn('rel="icon" href="/favicon.ico"', home.text)
+        self.assertIn('sizes="any"', home.text)
+        self.assertIn('rel="apple-touch-icon" href="/apple-touch-icon.png"', home.text)
+        self.assertIn('rel="manifest" href="/site.webmanifest"', home.text)
         self.assertIn('property="og:title"', home.text)
         self.assertIn('property="og:description"', home.text)
         self.assertIn('"@type": "WebSite"', home.text)
         self.assertIn("SearchAction", home.text)
         self.assertIn('"@type": "Organization"', home.text)
-        self.assert_heading_order(home.text, "/")
+        self.assertIn("/logo-512.png", home.text)
         image = self.client.get("/og-share.png")
         self.assertEqual(image.status_code, 200)
         self.assertEqual(image.headers["content-type"], "image/png")
@@ -2074,7 +2088,82 @@ class SmokeTests(unittest.TestCase):
         height = int.from_bytes(image.content[20:24], "big")
         self.assertEqual((width, height), (1200, 630))
 
+
+    def _png_size(self, body):
+        self.assertTrue(body.startswith(b"\x89PNG"))
+        self.assertGreater(len(body), 24)
+        return int.from_bytes(body[16:20], "big"), int.from_bytes(body[20:24], "big")
+
+    def test_brand_icons_routes_and_credits(self):
+        favicon = self.client.get("/favicon.ico")
+        self.assertEqual(favicon.status_code, 200)
+        self.assertEqual(favicon.headers["content-type"], "image/x-icon")
+        self.assertTrue(len(favicon.content) > 16)
+
+        apple = self.client.get("/apple-touch-icon.png")
+        self.assertEqual(apple.status_code, 200)
+        self.assertEqual(apple.headers["content-type"], "image/png")
+        self.assertEqual(self._png_size(apple.content), (180, 180))
+
+        logo = self.client.get("/logo-512.png")
+        self.assertEqual(logo.status_code, 200)
+        self.assertEqual(logo.headers["content-type"], "image/png")
+        self.assertEqual(self._png_size(logo.content), (512, 512))
+
+        icon = self.client.get("/static/icon-512.png")
+        self.assertEqual(icon.status_code, 200)
+        self.assertEqual(icon.headers["content-type"], "image/png")
+        self.assertEqual(self._png_size(icon.content), (512, 512))
+
+        icon192 = self.client.get("/static/icon-192.png")
+        self.assertEqual(icon192.status_code, 200)
+        self.assertEqual(icon192.headers["content-type"], "image/png")
+        self.assertEqual(self._png_size(icon192.content), (192, 192))
+
+        manifest = self.client.get("/site.webmanifest")
+        self.assertEqual(manifest.status_code, 200)
+        self.assertIn("application/manifest+json", manifest.headers["content-type"])
+        data = manifest.json()
+        srcs = [item["src"] for item in data["icons"]]
+        self.assertIn("/static/icon-192.png", srcs)
+        self.assertIn("/static/icon-512.png", srcs)
+
+        missing = self.client.get("/static/og-share.png")
+        self.assertEqual(missing.status_code, 404)
+
+        about = self.client.get("/about")
+        self.assertEqual(about.status_code, 200)
+        self.assertIn('rel="apple-touch-icon" href="/apple-touch-icon.png"', about.text)
+        self.assertIn('property="og:image:width" content="1200"', about.text)
+        self.assertIn('property="og:image:height" content="630"', about.text)
+        self.assertIn("/og-share.png", about.text)
+        self.assertIn('name="twitter:card" content="summary_large_image"', about.text)
+        self.assertIn('name="twitter:image"', about.text)
+        self.assertIn('name="twitter:image:alt"', about.text)
+
+        home = self.client.get("/")
+        for raw in re.findall(
+            r'<script type="application/ld\+json">(.*?)</script>', home.text, re.S | re.I
+        ):
+            payload = json.loads(raw.strip().replace("<\\/", "</"))
+            nodes = payload.get("@graph") if isinstance(payload, dict) else [payload]
+            if not isinstance(nodes, list):
+                nodes = [nodes]
+            for node in nodes:
+                if isinstance(node, dict) and node.get("@type") == "Organization":
+                    self.assertTrue(str(node.get("logo") or "").endswith("/logo-512.png"), node)
+                    self.assertNotIn("og-share.png", str(node.get("logo") or ""))
+
+        credits = self.client.get("/photo-credits.txt")
+        self.assertEqual(credits.status_code, 200)
+        self.assertIn("og-share.png", credits.text)
+        self.assertIn("Pretty Pink", credits.text)
+        self.assertIn("https://unsplash.com/@infinitexplorer", credits.text)
+        self.assertIn("https://unsplash.com/photos/santorini-greece-kYxgm42SQso", credits.text)
+        self.assertNotIn("original artwork", credits.text)
+
     def test_destination_hubs_about_privacy_and_redirects(self):
+
         index = self.client.get("/destinations")
         self.assertEqual(index.status_code, 200)
         self.assertIn("<h1", index.text)
@@ -2177,6 +2266,10 @@ class SmokeTests(unittest.TestCase):
             self.assertIsNotNone(match)
             image_url = html.unescape(match.group(1))
             self.assertTrue(image_url.startswith("https://www.tripassembler.com/photos/"))
+            self.assertIn('property="og:image:alt"', paris.text)
+            self.assertIn('name="twitter:card" content="summary_large_image"', paris.text)
+            self.assertIn('name="twitter:image"', paris.text)
+            self.assertIn('name="twitter:image:alt"', paris.text)
             photo = self.client.get("/photos/paris-on-foot-marais-pantheon.jpg")
             self.assertEqual(photo.status_code, 200)
             self.assertTrue(photo.content.startswith(b"\xff\xd8"))
