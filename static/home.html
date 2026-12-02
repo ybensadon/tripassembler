@@ -150,6 +150,7 @@
       <input id="%%HONEYPOT%%" type="text" name="%%HONEYPOT%%" value="" tabindex="-1" autocomplete="off">
     </div>
     <input type="hidden" name="form_ts" value="%%FORM_TS%%">
+    <input type="hidden" name="formEngagedMs" id="formEngagedMs" value="">
 
     <div class="hp-plan-foot">
       <div class="hp-strength">
@@ -440,6 +441,17 @@
       originInput.setAttribute("aria-invalid", "false");
     });
   }
+
+  // How long the visitor worked on the form, for the server's quality check.
+  var engagedFrom = 0;
+  var openedAt = Date.now();
+  function markEngaged() { if (!engagedFrom) engagedFrom = Date.now(); }
+  form.addEventListener("input", markEngaged, true);
+  form.addEventListener("focusin", markEngaged, true);
+  form.addEventListener("submit", function () {
+    var out = document.getElementById("formEngagedMs");
+    if (out) out.value = String(Date.now() - (engagedFrom || openedAt));
+  }, true);
 
   form.addEventListener("submit", function (e) {
     saveDraft();

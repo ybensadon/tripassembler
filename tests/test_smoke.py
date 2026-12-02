@@ -288,6 +288,7 @@ class SmokeTests(unittest.TestCase):
         social_proof.RATE_PER_MINUTE = 30
         social_proof.RATE_PER_DAY = 120
         social_proof.reset()
+        app.LIMITER.reset()
 
     def test_home_guided_form(self):
         response = self.client.get("/")
@@ -670,7 +671,11 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("The route map on this page starts at Boston", drive_html)
 
         async def succeed(**kwargs):
-            return _Resp(json.dumps({"title": "Lisbon walk", "location": "Lisbon, Portugal", "summary": "Walk."}))
+            return _Resp(json.dumps({
+                "title": "Lisbon walk", "location": "Lisbon, Portugal", "summary": "Walk.",
+                "hotels": [{"name": "Casa Alfama", "why": "Old town", "price_range": "$180 per night"}],
+                "itinerary": [{"day": 1, "title": "Alfama", "description": "Walk the old town."}],
+            }))
 
         app.client = FakeClient(succeed)
         started = self.client.post("/assemble", data={
