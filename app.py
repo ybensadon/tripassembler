@@ -14,6 +14,7 @@ import os
 import re
 import secrets
 import tempfile
+import threading
 import time
 from datetime import datetime, timezone
 
@@ -21,6 +22,7 @@ import social_proof
 import trip_geo
 import net_budget
 import trip_photos
+import trip_quality
 import city_guides
 import trip_seo
 import trip_view
@@ -509,6 +511,135 @@ def save_index(data):
         os.makedirs(directory, exist_ok=True)
     with open(INDEX_FILE, "w") as f:
         json.dump(data, f, indent=2)
+
+
+# --- Quality gate: who may be indexed, listed or served -----------------------------
+QUALITY_META_NAME = ".trip-quality.json"
+LIMITER = trip_quality.Limiter()
+_meta_lock = threading.Lock()
+_meta_cache = {"key": None, "data": {}}
+_gone_cache = {"key": None, "slugs": frozenset()}
+
+
+def gone_file_path():
+    return os.getenv("GONE_FILE") or os.path.join(ROOT_DIR, "content", "gone.json")
+
+
+def quality_meta_path():
+    # Next to the pages, so it survives a deploy the same way the pages do.
+    return os.path.join(PAGES_DIR, QUALITY_META_NAME)
+
+
+def load_quality_meta():
+    path = quality_meta_path()
+    try:
+        stat = os.stat(path)
+    except OSError:
+        return {}
+    key = (path, stat.st_mtime_ns, stat.st_size)
+    if _meta_cache["key"] == key:
+        return _meta_cache["data"]
+    try:
+        with open(path, encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        data = {}
+    if not isinstance(data, dict):
+        data = {}
+    _meta_cache["key"] = key
+    _meta_cache["data"] = data
+    return data
+
+
+def save_quality_meta(slug, record):
+    with _meta_lock:
+        data = dict(load_quality_meta())
+        data[slug] = record
+        os.makedirs(PAGES_DIR, exist_ok=True)
+        write_text_atomic(quality_meta_path(), json.dumps(data, indent=1, sort_keys=True))
+        _meta_cache["key"] = None
+
+
+def gone_slugs():
+    """Slugs that answer 410. Curated and legacy slugs in the file are ignored."""
+    path = gone_file_path()
+    try:
+        stat = os.stat(path)
+        key = (path, stat.st_mtime_ns, stat.st_size)
+    except OSError:
+        key = (path, 0, 0)
+    if _gone_cache["key"] != key:
+        protected = set(curated_slugs()) | set(legacy_slugs())
+        _gone_cache["slugs"] = trip_quality.load_gone(path, protected)
+        _gone_cache["key"] = key
+    return _gone_cache["slugs"]
+
+
+def is_gone(slug):
+    """True for a removed page. A reviewed 301 for the same slug wins."""
+    slug = str(slug or "").lower()
+    return slug in gone_slugs() and slug not in redirects()
+
+
+def generated_entries(include_private=False):
+    """Visitor-generated trips, newest first. The index is merged with the record
+    next to the pages, so a lost index.json does not drop quality decisions.
+    Entries from before the gate carry no flag and count as public."""
+    meta = load_quality_meta()
+    try:
+        index = load_index()
+    except (OSError, ValueError):
+        index = []
+    found = []
+    seen = set()
+    for item in index if isinstance(index, list) else []:
+        if not isinstance(item, dict):
+            continue
+        slug = str(item.get("slug") or "")
+        if not slug or slug in seen:
+            continue
+        seen.add(slug)
+        entry = dict(item)
+        record = meta.get(slug)
+        if isinstance(record, dict):
+            entry.update({k: v for k, v in record.items() if v not in (None, "")})
+        found.append(entry)
+    extra = []
+    for slug, record in meta.items():
+        if slug in seen or not isinstance(record, dict) or not record.get("visibility"):
+            continue
+        entry = dict(record)
+        entry["slug"] = slug
+        extra.append(entry)
+    extra.sort(key=lambda item: -(item.get("created_ts") or 0))
+    found = found + extra
+    out = []
+    for entry in found:
+        slug = str(entry.get("slug") or "")
+        if is_gone(slug) or slug in redirects():
+            continue
+        entry["visibility"] = trip_quality.entry_visibility(entry)
+        if include_private or entry["visibility"] == trip_quality.PUBLIC:
+            out.append(entry)
+    return out
+
+
+def disk_page_visibility(slug):
+    """public or private for a page on the persistent disk. A page with no record at
+    all (never in the index, never classified) is private: it was never listed."""
+    if os.path.isfile(curated_path(slug)):
+        return trip_quality.PUBLIC
+    record = load_quality_meta().get(slug)
+    if isinstance(record, dict) and record.get("visibility"):
+        return trip_quality.entry_visibility(record)
+    try:
+        index = load_index()
+    except (OSError, ValueError):
+        index = []
+    for item in index if isinstance(index, list) else []:
+        if isinstance(item, dict) and item.get("slug") == slug:
+            return trip_quality.entry_visibility(item)
+    return trip_quality.PRIVATE
 
 
 def esc(value):
@@ -4948,11 +5079,14 @@ def present_trip_page(document, slug):
     return document
 
 
-def trip_page_response(document, slug):
-    return HTMLResponse(
-        present_trip_page(document, slug),
-        headers={"Cache-Control": f"public, max-age={social_proof.SOCIAL_PROOF_CACHE_SECONDS}"},
-    )
+def trip_page_response(document, slug, private=False):
+    body = present_trip_page(document, slug)
+    headers = {"Cache-Control": f"public, max-age={social_proof.SOCIAL_PROOF_CACHE_SECONDS}"}
+    if private:
+        # Belt and braces: the header and the meta tag both say noindex.
+        body = _html_noindex(body)
+        headers["X-Robots-Tag"] = "noindex, follow"
+    return HTMLResponse(body, headers=headers)
 
 
 def _catalog_by_slug():
@@ -4973,10 +5107,8 @@ def _catalog_by_slug():
 def _index_by_slug():
     found = {}
     try:
-        items = load_index()
+        items = generated_entries()
     except (OSError, ValueError):
-        return found
-    if not isinstance(items, list):
         return found
     for item in items:
         if not isinstance(item, dict):
@@ -5342,7 +5474,10 @@ def build_trip_html(assembly, records, slug):
     )
 
 
-def persist_assembly(assembly, records, slug="", created_at=None):
+def persist_assembly(assembly, records, slug="", created_at=None, quality=None):
+    """Write the page and its index entry. `quality` is the gate's verdict for a
+    visitor trip: a private trip is saved with noindex and kept out of every list.
+    Callers with no verdict (backfills, tests) publish as before."""
     created_at = created_at or datetime.now(timezone.utc)
     title = str(assembly.get("title") or "").strip() or "Your trip assembly"
     location = str(assembly.get("location") or "").strip()
@@ -5350,18 +5485,29 @@ def persist_assembly(assembly, records, slug="", created_at=None):
         stamp = created_at.strftime("%Y%m%d%H%M")
         slug = f"{slugify(title)}-{stamp}-{secrets.token_hex(2)}"
 
+    quality = quality or {}
+    visibility = trip_quality.PRIVATE if quality.get("tier") == trip_quality.PRIVATE else trip_quality.PUBLIC
     html_out = build_trip_html(assembly, records, slug)
+    if visibility == trip_quality.PRIVATE:
+        html_out = _html_noindex(html_out)
     os.makedirs(PAGES_DIR, exist_ok=True)
     with open(os.path.join(PAGES_DIR, f"{slug}.html"), "w", encoding="utf-8") as handle:
         handle.write(html_out)
-    index = load_index()
-    index.insert(0, {
+    entry = {
         "slug": slug,
         "title": title,
         "location": location,
         "created_at": created_at.strftime("%Y-%m-%d"),
-    })
+        "created_ts": int(created_at.timestamp()),
+        "visibility": visibility,
+    }
+    for key in ("reasons", "fingerprint", "ip_hash", "session_hash", "engaged_ms"):
+        if quality.get(key) not in (None, "", []):
+            entry[key] = quality[key]
+    index = load_index()
+    index.insert(0, entry)
     save_index(index)
+    save_quality_meta(slug, entry)
     return f"/pages/{slug}.html"
 
 
@@ -5425,10 +5571,27 @@ async def run_job(job_id, request_text):
         title = str(assembly.get("title") or "").strip() or "Your trip assembly"
         created_at = datetime.now(timezone.utc)
         slug = f"{slugify(title)}-{created_at.strftime('%Y%m%d%H%M')}-{secrets.token_hex(2)}"
+        quality = dict(job.get("quality") or {})
+        verdict = trip_quality.classify_trip(
+            job.get("fields") or {}, assembly,
+            {"tier": quality.get("tier") or trip_quality.PUBLIC, "reasons": quality.get("reasons") or []},
+        )
+        quality.update(tier=verdict["tier"], reasons=verdict["reasons"])
+        if verdict["tier"] == trip_quality.REJECTED:
+            # Nothing is saved and no photo or map lookups are spent on it.
+            log.info("assembly job %s not saved: %s", job_id, ",".join(verdict["reasons"]))
+            job["error"] = (
+                "We couldn't build a usable plan from those details. "
+                "Your details are still here \u2014 try again."
+            )
+            job["status"] = "error"
+            return
         skipped = await enrich_new_trip(assembly, records, slug)
         job["redirect"] = await asyncio.to_thread(
-            persist_assembly, assembly, records, slug=slug, created_at=created_at
+            persist_assembly, assembly, records, slug=slug, created_at=created_at, quality=quality
         )
+        LIMITER.record_saved(quality.get("ip_hash"))
+        log.info("assembly job %s saved as %s: %s", job_id, verdict["tier"], ",".join(verdict["reasons"]) or "-")
         job["status"] = "done"
         if skipped:
             # The page is up; map pins the geocoder had no time for follow.
@@ -5485,6 +5648,8 @@ async def finish_new_trip(assembly, records, slug):
     try:
         await attach_coordinates(assembly, records)
         html_out = await asyncio.to_thread(build_trip_html, assembly, records, slug)
+        if disk_page_visibility(slug) != trip_quality.PUBLIC:
+            html_out = _html_noindex(html_out)
         lock = _page_locks.get(slug)
         if lock is None:
             lock = asyncio.Lock()
@@ -5551,11 +5716,15 @@ def follow_redirect(slug):
 
 
 def disk_page(slug):
+    if is_gone(slug):
+        return False
     path = os.path.join(PAGES_DIR, slug + ".html")
     return os.path.isfile(path) and _inside(path, PAGES_DIR)
 
 
 def legacy_page(slug):
+    if is_gone(slug):
+        return False
     path = os.path.join(LEGACY_DIR, slug + ".html")
     return os.path.isfile(path) and _inside(path, LEGACY_DIR)
 
@@ -5600,6 +5769,8 @@ def closest_slug(name):
 def resolve_page_slug(name):
     """Return the slug to show. None when nothing we publish matches."""
     if not _SLUG_RE.fullmatch(name or ""):
+        return None
+    if is_gone(name):
         return None
     if name in redirects():
         target = follow_redirect(name)
@@ -5811,8 +5982,59 @@ async def home(
     return render_home(values=fields)
 
 
+def screen_submission(http_request, fields, free_text="", engaged=""):
+    """Run the field-level gate for one /assemble post. Returns (verdict, stored).
+
+    `stored` is what the job keeps for later: the tier so far, reasons, a
+    fingerprint and hashed visitor ids. Raw IPs are never kept or logged.
+    """
+    headers = http_request.headers if http_request is not None else {}
+    peer = http_request.client.host if http_request is not None and http_request.client else ""
+    ip = trip_quality.client_ip(headers, peer)
+    cookies = http_request.cookies if http_request is not None else {}
+    key = _quality_key()
+    ip_hash = trip_quality.hash_value(key, "ip", ip)
+    session_hash = trip_quality.hash_value(key, "session", cookies.get("ta_vid") or "")
+    try:
+        engaged_ms = max(0, min(int(float(str(engaged or "").strip())), 6 * 3600 * 1000)) if str(engaged or "").strip() else None
+    except ValueError:
+        engaged_ms = None
+    fp = trip_quality.fingerprint(fields)
+    context = LIMITER.snapshot(ip_hash, fp)
+    public = [item for item in generated_entries() if item.get("fingerprint")]
+    context.update(
+        engaged_ms=engaged_ms,
+        admin_ip=trip_quality.ip_in_cidrs(ip, os.getenv("ADMIN_IP_CIDRS", "")),
+        public_fingerprints={item["fingerprint"] for item in public},
+        public_near={trip_quality.near_fingerprint_of(item["fingerprint"]) for item in public},
+    )
+    probe = dict(fields)
+    probe["request"] = free_text
+    verdict = trip_quality.classify_fields(probe, context, EXAMPLE_FIELDS)
+    stored = {
+        "tier": verdict["tier"],
+        "reasons": verdict["reasons"],
+        "fingerprint": fp,
+        "ip_hash": ip_hash,
+        "session_hash": session_hash,
+    }
+    if engaged_ms is not None:
+        stored["engaged_ms"] = engaged_ms
+    if verdict["tier"] != trip_quality.REJECTED:
+        LIMITER.record_start(ip_hash, fp)
+    return verdict, stored
+
+
+def _quality_key():
+    seed = os.getenv("FORM_TOKEN_SECRET") or os.getenv("OPENAI_API_KEY") or ""
+    if not seed:
+        seed = _FORM_FALLBACK_SEED
+    return hashlib.sha256(("tripassembler-quality|" + seed).encode("utf-8")).digest()
+
+
 @app.post("/assemble")
 async def assemble(
+    http_request: Request,
     where: str = Form(""),
     origin: str = Form(""),
     budget: str = Form(""),
@@ -5825,6 +6047,7 @@ async def assemble(
     form_ts: str = Form(""),
     website: str = Form(""),
     request: str = Form(""),
+    engaged: str = Form("", alias="formEngagedMs"),
 ):
     fields = present_fields(fields_from(
         where, budget, who, must, when, interests,
@@ -5845,6 +6068,17 @@ async def assemble(
         )
     if not fields["origin"] or len(fields["origin"]) < 2:
         return HTMLResponse(render_home(ORIGIN_ERROR, fields), status_code=400)
+    free_text = clean_field(request, 400)
+    screen, quality = screen_submission(http_request, fields, free_text, engaged)
+    if screen["tier"] == trip_quality.REJECTED:
+        reason = (screen["reasons"] or ["not_a_place"])[0]
+        log.info("assemble: not started (%s)", ",".join(screen["reasons"]))
+        limited = reason in trip_quality.RATE_LIMIT_REASONS
+        message = trip_quality.REASON_TEXT.get(reason) or SPAM_ERROR
+        response = HTMLResponse(render_home(message, fields), status_code=429 if limited else 400)
+        if limited:
+            response.headers["Retry-After"] = "600"
+        return response
     prune_jobs()
     job_id = secrets.token_hex(8)
     JOBS[job_id] = {
@@ -5853,6 +6087,7 @@ async def assemble(
         "error": "",
         "retry": retry_query(fields),
         "fields": fields,
+        "quality": quality,
         "created": time.time(),
     }
     request_text = compose_request(
@@ -5865,7 +6100,7 @@ async def assemble(
         origin=fields["origin"],
         travel_mode=fields["travel_mode"],
         flight_priority=fields["flight_priority"],
-        request=clean_field(request, 400),
+        request=free_text,
     )
     spawn(run_job(job_id, request_text))
     return RedirectResponse(f"/assembling/{job_id}", status_code=303)
@@ -7324,10 +7559,10 @@ async def hosted_photo(name: str):
 
 @app.get("/sitemap.xml")
 async def sitemap():
-    index = load_index()
     generated_lastmod = {}
     generated_order = []
-    for item in index:
+    # Public trips only. Private ones are noindex and stay out of the sitemap.
+    for item in generated_entries():
         slug = item.get("slug")
         if not slug or slug in generated_lastmod:
             continue
@@ -7932,7 +8167,14 @@ def _catalog_stamp():
         except OSError:
             continue
         content_key.append((slug, stat.st_mtime_ns, stat.st_size))
-    return (LEGACY_DIR, CONTENT_DIR, index_key, tuple(legacy_key), tuple(content_key))
+    extra_key = []
+    for path in (quality_meta_path(), gone_file_path()):
+        try:
+            stat = os.stat(path)
+            extra_key.append((path, stat.st_mtime_ns, stat.st_size))
+        except OSError:
+            extra_key.append((path, 0, 0))
+    return (LEGACY_DIR, CONTENT_DIR, index_key, tuple(legacy_key), tuple(content_key), tuple(extra_key))
 
 
 def trip_catalog():
@@ -7974,7 +8216,7 @@ def trip_catalog():
             item["thumb"] = thumb
         items[slug] = item
     try:
-        index = load_index()
+        index = generated_entries()
     except (OSError, ValueError):
         index = []
     if isinstance(index, list):
@@ -7993,7 +8235,9 @@ def trip_catalog():
                     title = page_title_from_html(read_text(path)) if path else ""
                 except OSError:
                     title = ""
-            items[slug] = describe_trip(slug, title, location, created_at=created)
+            item = describe_trip(slug, title, location, created_at=created)
+            item["generated"] = True
+            items[slug] = item
     _catalog["key"] = key
     _catalog["items"] = list(items.values())
     return _catalog["items"]
@@ -8025,7 +8269,25 @@ def rank_related(current, pool, limit=RELATED_LIMIT):
             item,
         ))
     ranked.sort(key=lambda row: row[:-1])
-    return [row[-1] for row in ranked[:limit]]
+    # Visitor-generated trips are capped so a burst of new ones cannot flood a rail.
+    picked = []
+    generated = 0
+    per_city = {}
+    for row in ranked:
+        item = row[-1]
+        if item.get("generated"):
+            city_key = (item.get("city") or "").casefold()
+            if (
+                generated >= trip_quality.GENERATED_PER_LIST
+                or per_city.get(city_key, 0) >= trip_quality.GENERATED_PER_CITY
+            ):
+                continue
+            generated += 1
+            per_city[city_key] = per_city.get(city_key, 0) + 1
+        picked.append(item)
+        if len(picked) >= limit:
+            break
+    return picked
 
 
 _THEME_HOOKS = {
@@ -8574,6 +8836,8 @@ async def serve_page(slug: str, request: Request):
         return RedirectResponse(f"{target}{suffix}", status_code=301)
     name = slug[:-5] if slug.lower().endswith(".html") else slug
     name = name.lower()
+    if _SLUG_RE.fullmatch(name) and is_gone(name):
+        return HTMLResponse(render_not_found(), status_code=410, headers={"X-Robots-Tag": "noindex"})
     resolved = resolve_page_slug(name) if _SLUG_RE.fullmatch(name) else None
     if not resolved:
         return HTMLResponse(render_not_found(), status_code=404)
@@ -8590,7 +8854,9 @@ async def serve_page(slug: str, request: Request):
                 html_out = apply_tagline(read_text(disk))
             except OSError:
                 return HTMLResponse(render_not_found(), status_code=404)
-        return trip_page_response(html_out, name)
+        return trip_page_response(
+            html_out, name, private=disk_page_visibility(name) != trip_quality.PUBLIC
+        )
     curated = load_curated(name)
     if curated:
         try:
