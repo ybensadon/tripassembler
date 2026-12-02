@@ -2111,7 +2111,9 @@ class SmokeTests(unittest.TestCase):
 
         about = self.client.get("/about")
         self.assertEqual(about.status_code, 200)
-        self.assertIn("How curated trips are made", about.text)
+        self.assertIn("How trips are assembled", about.text)
+        self.assertNotIn("written by hand", about.text)
+        self.assertNotIn("written one at a time", about.text)
         self.assertIn('href="/#plan"', about.text)
         self.assert_new_trip_header(about.text)
         self.assertIn('href="/privacy"', about.text)
@@ -3395,6 +3397,8 @@ class SmokeTests(unittest.TestCase):
             "manhattan-upper-east-side-luxury": "manhattan-park-or-river-luxury",
             "prague-river-view-hotels": "prague-hotels-with-a-spa-pool",
             "prague-luxury-with-ocean-view": "prague-hotels-with-a-spa-pool",
+            "dubrovnik-lapad-budget-hotels": "dubrovnik-under-200-may-october",
+            "dubrovnik-budget-under-200night": "dubrovnik-under-200-may-october",
         }
         for old, new in renamed.items():
             self.assertEqual(table.get(old), new, old)
@@ -3413,6 +3417,7 @@ class SmokeTests(unittest.TestCase):
             "prague-hotels-with-a-spa-pool": "Prague Hotel Spa Pools: Four Seasons, Mandarin, Alchymist",
             "lisbon-chiado-apartments": "Lisbon Kitchens: Chiado, Bairro Alto, Príncipe Real",
             "reykjavik-harbor-luxury-hotels": "Reykjavík Harbor Hotels: Edition, Tower Suites, Canopy",
+            "dubrovnik-under-200-may-october": "Dubrovnik under $200 in May or October, Not July",
         }
         for slug, title in titles.items():
             page = self.client.get(f"/pages/{slug}.html")

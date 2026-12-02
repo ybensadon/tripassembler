@@ -162,7 +162,7 @@ add(trip(
         "Thirty minutes is the drive. The train version has a taxi at the Akersloot end.",
     ],
     faqs=[
-        faq("Can I have a private pool on a canal?", "Not in any hotel I am willing to name. The canal houses do not have in-room pools. The suite that does is in Akersloot."),
+        faq("Can I have a private pool on a canal?", "Not in any hotel this page will name. The canal houses do not have in-room pools. The suite that does is in Akersloot."),
         faq("Is the Waldorf Astoria pool private?", "No. It is the Guerlain Spa pool, shared by guests. The same is true of the pool at Conservatorium Hotel."),
         faq("Is the Akersloot pool big enough to swim?", "You can swim a few strokes. It is a private indoor pool the size of a small bedroom, not a lap pool and not an infinity edge over the sea."),
         faq("What if I would rather walk to dinner?", "Stay at Conservatorium or the Waldorf, use their shared pool, and drop the word private. The evenings are better. The pool is no longer yours."),
@@ -423,7 +423,7 @@ add(trip(
     daily="$230–340",
     neighborhoods=[
         stay_area("Bačvice", "The city beach east of the Riva. Hotel Park is on the garden above it. Villa Harmony is on the shore path. You can walk to the palace."),
-        stay_area("Žnjan and the Trstenik shore", "Radisson Blu is the big resort on this coast. The beach is longer and the center is a bus or a taxi. Stobreč sits just south, quieter, without a hotel I will name at this price."),
+        stay_area("Žnjan and the Trstenik shore", "Radisson Blu is the big resort on this coast. The beach is longer and the center is a bus or a taxi. Stobreč sits just south, quieter, without a hotel this page will name at this price."),
     ],
     hotels=[
         hotel("Hotel Park Split", "Hatzeov perivoj 3, Bačvice", "A 1920s hotel rebuilt beside Bačvice, with a pool and family rooms. A standard room in June or September often fits under $300. A sea view in August may not. You hear the beach.", "$160–340", "Split"),
@@ -438,7 +438,7 @@ add(trip(
     attractions=[
         sight("Bačvice", "Split's city beach. Shallow water, a promenade, and the hotels that make this budget real.", "Morning swim. In August the bars stay loud after you are ready for bed.", ""),
         sight("Žnjan", "A longer beach east of the center, where the Radisson sits.", "It is a beach, with cafés and not much shade. Bring sandals. The stones and concrete are hot.", ""),
-        sight("Stobreč", "The next bay south, residential and quieter. A swim if you are already on the Žnjan side.", "I am not naming a hotel here. Go for the water, then sleep at one of the three hotels above.", ""),
+        sight("Stobreč", "The next bay south, residential and quieter. A swim if you are already on the Žnjan side.", "This page does not name a hotel here. Go for the water, then sleep at one of the three hotels above.", ""),
         sight("Diocletian's Palace", "The one city walk. Roman cellars and a living old town.", "An hour, not a second itinerary. You came for the beach.", "Diocletian's Palace"),
         sight("The Riva", "The promenade between Bačvice and the palace.", "Walk it once in the evening. Eat closer to the hotel if the Riva tables look like a performance.", ""),
         sight("Marjan", "The hill you climb only if you want shade and a view on a hot afternoon.", "The first viewpoint is enough. The pine paths are the cooler part of the day.", "Marjan, Split"),
@@ -811,14 +811,14 @@ add(trip(
     ],
     itinerary=[
         day(1, "Confirm the dog, then leave the rim alone", "The first job is the hotel's yes, already in your email, and a plan that does not depend on cliff restaurants.", "Arrive by a transfer you have told about the animal. Settle. Walk the dog in the village or the hotel grounds, not on the caldera edge at sunset.", "A short outing to a shop for water, food for the dog, and your own dinner supplies. Many terraces will say no.", "Eat at the hotel if they confirmed the dog can be there, or eat what you bought. Do not march a dog through Fira's sunset crowd hoping for a table.", "Carry water. The ground holds heat. Midday walks in July are a bad idea even if the hotel said yes.", ""),
-        day(2, "A beach only if someone local says yes", "I will not invent a dog beach. Ask the hotel that already accepted the animal.", "Use the morning, when the ground is cooler. If the hotel names a cove or a stretch that allows dogs, go there. If they do not, a shady village walk is the day.", "The archaeological site and the rim path are poor bets with a dog. Skip Akrotiri unless you have written permission, which you probably will not.", "Back before the stones are at their hottest. Dinner as on night one.", "If the answer on the beach is vague, treat it as a no. A confrontation on a beach is how the trip sours.", ""),
+        day(2, "A beach only if someone local says yes", "This page does not invent a dog beach. Ask the hotel that already accepted the animal.", "Use the morning, when the ground is cooler. If the hotel names a cove or a stretch that allows dogs, go there. If they do not, a shady village walk is the day.", "The archaeological site and the rim path are poor bets with a dog. Skip Akrotiri unless you have written permission, which you probably will not.", "Back before the stones are at their hottest. Dinner as on night one.", "If the answer on the beach is vague, treat it as a no. A confrontation on a beach is how the trip sours.", ""),
         day(3, "One caldera look, without a reservation you cannot use", "See the view the way a person without a dog does, briefly, and have a plan for the animal.", "Early walk to a viewpoint if the dog can come, or one person goes to the Fira rim while the other stays in the shade. Do not leave a dog in a hot room or a hot car.", "A drive or a taxi to a quiet inland spot the hotel suggests. Pyrgos is pleasant and not automatically welcoming to dogs in its tavernas.", "Repeat the dinner arrangement you already know works.", "Never assume a church, a cave shop, or a sunset bar is fine with a dog because the street is public.", ""),
         day(4, "The flight rules, then the airport", "The hotel yes does not govern the airline.", "A last cool walk. Pack the papers the airline asked for. Confirm the transfer will take the dog.", "Airport with time. Mesaria is close to the airport, which is a reason NOŪS is the easy base.", "You are done. If any hotel along the way tried to renegotiate the pet, that email thread is why you kept it.", "Read the airline's crate and weight rules before you are at the counter.", ""),
     ],
     attractions=[
         sight("Mesaria", "An inland village that can be a base. NOŪS is the hotel here with a published pet rule.", "You are not on the crater. That is why the stay is possible.", ""),
         sight("Fira, off the rim", "The town, reached on foot from Ethos or Cally, without assuming the famous path wants a dog.", "Go early. Shade and water. Leave before the sunset crush.", ""),
-        sight("A hotel-confirmed cove", "The only beach I will recommend is the one your hotel names, in writing, for a dog.", "If they have no name, do not crowdsource it from a terrace.", ""),
+        sight("A hotel-confirmed cove", "The only beach to plan on is the one your hotel names, in writing, for a dog.", "If they have no name, do not crowdsource it from a terrace.", ""),
         sight("Pyrgos", "A hill village you can visit if the dog is welcome in the car and you do not need a taverna table.", "Lanes are steps. Many dining rooms will refuse you. Look, and leave.", ""),
         sight("The caldera rim", "The view, seen briefly, by one person if the dog cannot come.", "Do not make the dog walk the Fira–Oia path. It is long, hot, and waterless.", ""),
         sight("Santorini airport", "Close to Mesaria. The practical advantage of the inland yes.", "Tell the transfer company about the animal when you book it, not at the curb.", ""),
@@ -843,7 +843,7 @@ add(trip(
     ],
     faqs=[
         faq("Will you confirm the pet policy for me?", "No. You must confirm it in writing with the hotel for your dates. A website line and this page can both go stale."),
-        faq("Can I stay in an Oia cave with a dog?", "Assume no. The hotels on this list are in Mesaria and in Fira off the rim. If an Oia hotel tells you yes in writing, you have something I did not find."),
+        faq("Can I stay in an Oia cave with a dog?", "Assume no. The hotels on this list are in Mesaria and in Fira off the rim. If an Oia hotel tells you yes in writing, you have a yes this page does not list."),
         faq("Is the NOŪS rule the whole policy?", "Marriott's page says one pet, up to 10 kg, and a cleaning charge of about €50. Confirm it still applies to your rate plan."),
         faq("What if the hotel reneges?", "That is why the email matters, and why you should not fly on a filter checkbox. Have a second inland option before you travel."),
     ],
@@ -1164,7 +1164,7 @@ add(trip(
     title="Mykonos with a dog: Ornos publishes a yes, Chora mostly does not",
     location="Mykonos, Greece",
     summary=(
-        "Many boutiques in Mykonos Town say no to pets, and I will not invent a yes for Leto, Matogianni, or Belvedere. "
+        "Many boutiques in Mykonos Town say no to pets, and this page does not invent a yes for Leto, Matogianni, or Belvedere. "
         "Santa Marina on Ornos Bay states on its Marriott page that pets are welcome up to 10 kg. Kivotos and Mykonos "
         "Ammos, also on Ornos, show 'pets on request' on Booking.com, with no fee listed there. An agency flag is not "
         "a letter from the hotel. Confirm the animal, the weight, and the fee in writing before you fly. This is a "
@@ -1214,7 +1214,7 @@ add(trip(
     tips=[
         "Confirm the pet policy in writing: weight, fee, dining, and which beach. A Booking.com flag is not that email.",
         "Santa Marina's published cap is 10 kg. Do not round your dog down.",
-        "I have no yes for the famous Chora hotels. They are not on this list.",
+        "There is no published yes here for the famous Chora hotels. They are not on this list.",
         "Mykonian Breeze, inland, has been described as not accepting pets. Do not use it as a backup without asking.",
     ],
     faqs=[

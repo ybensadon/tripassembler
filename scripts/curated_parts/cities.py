@@ -942,7 +942,7 @@ add(trip(
         "Bathhouses often refuse tattoos. Ask. A hotel spa is the simpler soak.",
     ],
     faqs=[
-        faq("Is there any Osaka hotel with a private pool?", "Not as a normal product. A rare suite might market a soaking tub. A tub is not a pool. I am not going to rename one."),
+        faq("Is there any Osaka hotel with a private pool?", "Not as a normal product. A rare suite might market a soaking tub. A tub is not a pool. This page will not rename one."),
         faq("What about a ryokan with a private bath?", "Those exist in Arima or in Kyoto more honestly than in central Osaka. A private bath is still not a pool, and it is a different booking."),
         faq("Does the Ritz-Carlton have a pool?", "Treat anything watery there as shared, or as absent, until the hotel tells you otherwise in writing. It is not a private-pool hotel."),
         faq("Why stay four nights then?", "Because Osaka is a very good food city and these are very good hotels. The mistake is only the pool part of the search."),
@@ -978,7 +978,7 @@ add(trip(
         stay_area("Charoen Krung", "Capella is on the river. The hotel grounds are the walk. The old-road sidewalks outside are not a reliable dog route."),
     ],
     hotels=[
-        hotel("Kimpton Maa-Lai Bangkok", "Langsuan", "The clearest yes. The hotel's own policy welcomes pets that fit in the elevator, with no nightly stay fee, a leash or a stroller, and diapers encouraged. Pets are not allowed in the bars. A cleaning fee applies if there is an accident.", "$220–450", "Bangkok"),
+        hotel("Kimpton Maa-Lai Bangkok", "Langsuan", "The clearest yes. The hotel's own policy welcomes pets that fit in the elevator, with no nightly stay fee, a THB 500 leash deposit, and pets must wear diapers. Pets are not allowed in the bars. A THB 500 cleaning fee applies per time per area if there is an accident.", "$220–450", "Bangkok"),
         hotel("Capella Bangkok", "Charoen Krung, by the river", "Dogs only, one dog up to 10 kg, and a fee on the order of THB 3,000++ a night. Not at the pool, the spa, or most restaurants. The hotel names Phra Nakhon as the dining exception. Confirm the fee for your dates.", "$500–1,100", "Bangkok"),
         hotel("Siam Kempinski Hotel Bangkok", "Siam", "Up to two pets around 11 kg, only in named Garden Wing room types, for a fee around THB 1,500++ a night. Pets are not permitted in the restaurants, the public areas, or the gardens. This is a room-and-walk policy, not a resort where the dog joins lunch.", "$280–600", "Bangkok"),
     ],
@@ -1017,7 +1017,7 @@ add(trip(
     faqs=[
         faq("Does the Peninsula Bangkok take dogs?", "Current published listings say no. Do not book it for a pet unless you have a written yes for your dates. This trip uses hotels whose own pages say yes."),
         faq("Can my dog come to the Grand Palace?", "No. Plan a person to stay with the dog, or a sitter. Outside the gate is not a solution."),
-        faq("Are the fees per night?", "Capella and Siam Kempinski charge a nightly pet fee. Kimpton Maa-Lai's published policy does not charge a stay fee and does charge for accidents and some supplies. Confirm the number."),
+        faq("Are the fees per night?", "Capella and Siam Kempinski charge a nightly pet fee. Kimpton Maa-Lai's published policy does not charge a stay fee. It charges a THB 500 leash deposit and a THB 500 cleaning fee per time per area if there is an accident, and pets must wear diapers. Confirm the number."),
         faq("Is a big dog possible?", "Kimpton is the one that does not set a kilogram cap, as long as the dog fits in the elevator and follows the rules. Capella is 10 kg. The Kempinski is about 11 kg and only in certain rooms."),
     ],
     map_places=[
@@ -1197,7 +1197,7 @@ add(trip(
         stay_area("West 38th Street", "Archer is in the Garment District, which is not romantic and is practical. The Madison Square dog run is about a mile south."),
     ],
     hotels=[
-        hotel("Loews Regency New York", "Park Avenue at 61st", "A famous pet hotel. Up to two pets, a one-time fee of $150 per stay, and no weight limit on the hotel's own policy page. Bowls and a pet menu. You are across from Central Park.", "$400–800", "New York"),
+        hotel("Loews Regency New York", "Park Avenue at 61st", "A famous pet hotel. Up to two pets, a one-time fee of $150 per stay, and confirm any size limit with the hotel. Bowls and a pet menu. You are across from Central Park.", "$400–800", "New York"),
         hotel("The Pierre", "Fifth Avenue at 61st", "Dogs only, up to 15 pounds, no more than two, at $75 per dog per night. Not in the restaurants or the fitness center. Dogs cannot be left alone in the room. You sign a waiver. Central Park is the walk.", "$500–1,000", "New York"),
         hotel("Archer Hotel New York", "45 West 38th Street", "One dog up to 15 pounds and a $250 nonrefundable cleaning deposit per stay. The house policy allows an emotional-support dog up to 50 pounds and another page says 15. Confirm which limit they will honor. Service animals are not charged.", "$250–500", "New York"),
     ],

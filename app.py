@@ -3869,28 +3869,46 @@ def contact_email():
 
 
 def who_behind_html(heading="h2"):
-    """A short 'Who\'s behind' block. Hidden when name and email are both unset."""
+    """A 'Who\'s behind' block. Hidden when name and email are both unset."""
     name = site_owner_name()
     email = contact_email()
     if not name and not email:
         return ""
-    if name and email:
-        href = html.escape("mailto:" + email, quote=True)
-        body = (
-            f"<p>{esc(name)} builds and runs TripAssembler. "
-            f'The best way to reach us is <a href="{href}">{esc(email)}</a>.</p>'
+    paragraphs = []
+    if name:
+        paragraphs.append(
+            f"<p>TripAssembler is built by {esc(name)}, an avid world traveler. "
+            "The site uses AI tools to turn your constraints into a fresh, custom trip plan: "
+            "how to get there, the neighborhoods that fit, a few named places to stay, "
+            "and a day-by-day itinerary.</p>"
         )
-    elif name:
-        body = f"<p>{esc(name)} builds and runs TripAssembler.</p>"
     else:
+        paragraphs.append(
+            "<p>TripAssembler uses AI tools to turn your constraints into a fresh, custom trip plan: "
+            "how to get there, the neighborhoods that fit, a few named places to stay, "
+            "and a day-by-day itinerary.</p>"
+        )
+    paragraphs.append(
+        "<p>You say where you leave from, where you want to go, how many nights, who is coming, "
+        "a budget, and one must-have such as no car, a private pool, or a published pet policy. "
+        "The planner assembles a trip around those facts. You can also browse published itineraries "
+        "built the same way.</p>"
+    )
+    paragraphs.append(
+        "<p>Hotels on these pages are drawn from public information, such as hotel websites and "
+        "published policies. Nobody associated with TripAssembler visits or tests the hotels. "
+        "Prices, fees, and policies change, so confirm them with the hotel before you book.</p>"
+    )
+    if email:
         href = html.escape("mailto:" + email, quote=True)
-        body = (
-            "<p>The best way to reach TripAssembler is "
-            f'<a href="{href}">{esc(email)}</a>.</p>'
+        paragraphs.append(
+            "<p>If something is wrong or out of date, write to "
+            f'<a href="{href}">{esc(email)}</a>. We correct the page and update its date. '
+            "If the premise was wrong, the old URL redirects to the corrected one.</p>"
         )
     return (
         f'<section id="who"><{heading}>Who&rsquo;s behind TripAssembler</{heading}>'
-        + body
+        + "".join(paragraphs)
         + "</section>"
     )
 
@@ -6855,9 +6873,9 @@ def render_about():
         '<div class="mini-card"><div class="step">3</div><strong>Your call</strong>'
         "<span>A starting point. Check prices before you book</span></div>"
         "</div></section>"
-        '<section id="curated"><h2>How curated trips are made</h2>'
-        "<p>The published trip pages are written one at a time from those same constraints. "
-        "A page names the neighborhoods that fit, hotels that are real and still operating, and what to do each day.</p>"
+        '<section id="curated"><h2>How trips are assembled</h2>'
+        "<p>Published trip pages start from the same constraints and are assembled with the same AI tools. "
+        "A page names the neighborhoods that fit, hotels drawn from public listings, and what to do each day.</p>"
         "<p>If the request does not fit the place — an ocean view in an inland city, a private pool in a canal house — "
         "the page says so and describes the trip that actually exists. Pages are updated when the premise was wrong, "
         "and the old URL redirects to the corrected one.</p>"
@@ -6880,7 +6898,7 @@ def render_about():
         '<div class="aside-card is-dark"><small>No account</small>'
         'Saved trips stay in your browser. <a href="/saved" style="color:#fff">See saved trips →</a></div>'
     )
-    toc = [("what", "What this site does"), ("curated", "How curated trips are made"), ("build", "How to build your own")]
+    toc = [("what", "What this site does"), ("curated", "How trips are assembled"), ("build", "How to build your own")]
     if who_behind_html():
         toc.append(("who", "Who's behind TripAssembler"))
     return _text_page(
@@ -7205,7 +7223,7 @@ def render_contact():
     )
     aside = (
         '<div class="aside-card">'
-        "<b>About</b><p>How curated trips are written, and how to build your own.</p>"
+        "<b>About</b><p>How trips are assembled, and how to build your own.</p>"
         '<a href="/about">Read about the site →</a></div>'
         '<div class="aside-card is-dark"><small>Privacy</small>'
         'How we handle the form, saved trips, and analytics. '

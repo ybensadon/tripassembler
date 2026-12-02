@@ -824,8 +824,8 @@ add(trip(
         stay_area("The Danube and Erzsébet tér", "The InterContinental is on the river by the Chain Bridge. Kempinski faces Erzsébet Square, which is the small central lawn for a first sniff."),
     ],
     hotels=[
-        hotel("Aria Hotel Budapest", "Hercegprímás utca, District V", "The hotel that expects a dog. Book a pet-approved room in advance and buy the VIP package, about €80 for the stay, with a bed, bowls, a treat, and a toy. The Harmony Spa has a pool for people. Leave the dog out of the spa.", "$180-400", "Budapest", "https://www.ariahotelbudapest.com/"),
-        hotel("InterContinental Budapest", "Apáczai Csere János utca, by the Chain Bridge", "The large Danube hotel still listed by IHG as pet-friendly: dogs and cats, about €25 a night, one pet, tell them before you arrive. Fees move. Confirm the number when you book. The river walk starts at the door. The indoor pool is not a dog pool.", "$200-450", "Budapest"),
+        hotel("Aria Hotel Budapest", "Hercegprímás utca, District V", "The hotel that expects a dog. Book a pet-approved room in advance and buy the VIP package, about €80 for the stay, with a bed, bowls, a treat, and a toy. The hotel can only take pets under 8 kg / 17 lb. The Harmony Spa has a pool for people. Leave the dog out of the spa.", "$180-400", "Budapest", "https://www.ariahotelbudapest.com/"),
+        hotel("InterContinental Budapest", "Apáczai Csere János utca, by the Chain Bridge", "The large Danube hotel still listed by IHG as pet-friendly: dogs and cats, about €25 a night plus a €25 damage deposit, one pet, tell them before you arrive. Fees move. Confirm the number when you book. The river walk starts at the door. The indoor pool is not a dog pool.", "$200-450", "Budapest"),
         hotel("Kempinski Hotel Corvinus Budapest", "Erzsébet tér", "A published pet policy: one dog up to 25 kg, about €40 a day, leash in public areas, not allowed in the spa. Erzsébet Square is across the street for the first walk. The concierge can book a sitter if you give them half a day of notice.", "$220-480", "Budapest"),
     ],
     itinerary=[
@@ -873,7 +873,7 @@ add(trip(
         stop("Gellért Hill", "Budapest", "Hungary", "Gellért Hill"),
         stop("Széchenyi Chain Bridge", "Budapest", "Hungary", "Széchenyi Chain Bridge"),
     ],
-    budget_notes="Rooms $180-450, plus the pet fee: about €80 for the stay at Aria, about €25 a night at the InterContinental, about €40 a day at the Kempinski. Confirm those numbers. Food on terraces is normal Budapest pricing. The parks are free. The bath you are not entering would have been the ticket you do not buy.",
+    budget_notes="Rooms $180-450, plus the pet fee: about €80 for the stay at Aria, about €25 a night plus a €25 damage deposit at the InterContinental, about €40 a day at the Kempinski. Confirm those numbers. Food on terraces is normal Budapest pricing. The parks are free. The bath you are not entering would have been the ticket you do not buy.",
 ))
 
 
