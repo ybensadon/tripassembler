@@ -12,6 +12,7 @@ import re
 import city_guides
 import trip_geo
 import trip_photos
+import page_dates
 import trip_seo
 
 
@@ -729,7 +730,7 @@ def _hero_photo(assembly, records, slug=""):
     return None
 
 
-def hero_html(assembly, records, route, points, crumbs="", slug=""):
+def hero_html(assembly, records, route, points, crumbs="", slug="", updated=""):
     title = _text((assembly or {}).get("title")) or "Your trip"
     summary = _text((assembly or {}).get("summary"))
     location = _text((assembly or {}).get("location"))
@@ -750,18 +751,19 @@ def hero_html(assembly, records, route, points, crumbs="", slug=""):
     location_html = ""
     if location:
         location_html = f'<p class="trip-location"><strong>Location:</strong> {esc(location)}</p>'
+    updated_html = page_dates.updated_line(updated, css="hero-updated") if updated else ""
     if photo:
         media = _img(photo, title or location or "Trip", eager=True)
         credit = _credit(photo)
         return (
             f'<section class="trip-hero has-photo">{media}'
             f'<div class="hero-shade"></div><div class="hero-copy">{crumbs}{kicker_html}'
-            f'<h1 class="trip-title">{esc(title)}</h1>{summary_html}{chip_row}{location_html}</div>'
+            f'<h1 class="trip-title">{esc(title)}</h1>{updated_html}{summary_html}{chip_row}{location_html}</div>'
             f'{credit}</section>'
         )
     return (
         f'<section class="trip-hero no-photo"><div class="hero-copy">{crumbs}{kicker_html}'
-        f'<h1 class="trip-title">{esc(title)}</h1>{summary_html}{chip_row}{location_html}</div></section>'
+        f'<h1 class="trip-title">{esc(title)}</h1>{updated_html}{summary_html}{chip_row}{location_html}</div></section>'
     )
 
 
@@ -835,9 +837,74 @@ def nav_html(assembly, actions_html):
     )
 
 
+_MAP_CSS_HREF = "/vendor/maplibre-gl/maplibre-gl.css"
+_MAP_JS_HREF = "/vendor/maplibre-gl/maplibre-gl.js"
+
+_MAP_LOADER = r"""
+<script id="trip-map-loader">
+(function () {
+  var started = false;
+  function ready(fn) {
+    if (window.maplibregl) { fn(); return; }
+    window.__taMapLibreWait = window.__taMapLibreWait || [];
+    window.__taMapLibreWait.push(fn);
+    if (window.__taMapLibreLoading) return;
+    window.__taMapLibreLoading = true;
+    var link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = "/vendor/maplibre-gl/maplibre-gl.css";
+    document.head.appendChild(link);
+    var script = document.createElement("script");
+    script.src = "/vendor/maplibre-gl/maplibre-gl.js";
+    script.async = true;
+    script.onload = function () {
+      var wait = window.__taMapLibreWait || [];
+      window.__taMapLibreWait = [];
+      window.__taMapLibreLoading = false;
+      wait.forEach(function (cb) { try { cb(); } catch (e) {} });
+    };
+    document.head.appendChild(script);
+  }
+  function start() {
+    if (started) return;
+    started = true;
+    ready(function () {
+      if (typeof window.__taInitTripMap === "function") window.__taInitTripMap();
+    });
+  }
+  function watch(el) {
+    if (!el) return;
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        if (entries.some(function (e) { return e.isIntersecting; })) {
+          io.disconnect();
+          start();
+        }
+      }, { rootMargin: "240px" });
+      io.observe(el);
+    }
+  }
+  watch(document.querySelector(".trip-map"));
+  watch(document.getElementById("map-sheet"));
+  var sheet = document.getElementById("map-sheet");
+  var toggle = document.getElementById("sheet-toggle");
+  if (sheet && toggle) {
+    toggle.addEventListener("click", function () {
+      var open = sheet.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      start();
+      if (typeof window.__taResizeTripMaps === "function") window.__taResizeTripMaps();
+    });
+  }
+  if (!("IntersectionObserver" in window)) start();
+})();
+</script>
+"""
+
 _MAP_SCRIPT = r"""
 <script id="trip-map-script">
-(function () {
+window.__taInitTripMap = function () {
+  if (window.__taTripMapStarted) return;
   var dataEl = document.getElementById("trip-map-data");
   if (!dataEl || typeof maplibregl === "undefined") return;
   var data;
@@ -845,6 +912,7 @@ _MAP_SCRIPT = r"""
   catch (e) { return; }
   var points = (data && data.points) || [];
   if (!points.length) return;
+  window.__taTripMapStarted = true;
   var active = (points[0] && points[0].day) || 1;
   var whole = false;
   var maps = [];
@@ -974,16 +1042,12 @@ _MAP_SCRIPT = r"""
     days.forEach(function (day) { watcher.observe(day); });
   }
 
+  window.__taResizeTripMaps = function () {
+    maps.forEach(function (map) { map.resize(); });
+  };
   var sheet = document.getElementById("map-sheet");
-  var toggle = document.getElementById("sheet-toggle");
-  if (sheet && toggle) {
-    toggle.addEventListener("click", function () {
-      var open = sheet.classList.toggle("is-open");
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
-      maps.forEach(function (map) { map.resize(); });
-    });
-  }
-})();
+  if (sheet && sheet.classList.contains("is-open")) window.__taResizeTripMaps();
+};
 </script>
 """
 
@@ -998,7 +1062,7 @@ def map_fragments(points, open_url, embed_url, route):
         )
     if points:
         payload = json.dumps({"points": points}, ensure_ascii=True).replace("<", "\\u003c")
-        head = '<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">'
+        head = ""
         controls = (
             '<div class="map-bar"><p class="map-day"><strong id="map-day-label">This day</strong>'
             ' <span id="map-day-sub"></span></p>'
@@ -1022,8 +1086,8 @@ def map_fragments(points, open_url, embed_url, route):
         )
         script = (
             f'<script type="application/json" id="trip-map-data">{payload}</script>'
-            '<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>'
             + _MAP_SCRIPT
+            + _MAP_LOADER
         )
         return {"head": head, "aside": aside, "sheet": sheet, "script": script, "open": "", "layout": "has-map"}
     if embed_url:

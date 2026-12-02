@@ -18,6 +18,13 @@ Custom events are sent only if `gtag` exists:
 
 On Render, add `GA_MEASUREMENT_ID` to the service environment. Leave it blank locally to keep pages free of the Google tag.
 
+
+### `SITE_OWNER_NAME` and `CONTACT_EMAIL`
+
+Shown on `/contact` and in a short “Who’s behind TripAssembler” section on `/about`. When both are unset, those name and email lines are omitted so a placeholder never goes live. The contact page itself stays up, with a note that there is no public inbox yet.
+
+On Render, set them in the service environment if you want a public name or email.
+
 ### `SOCIAL_PROOF_MIN`
 
 Minimum distinct travelers before a trip page shows “Saved or shared by N travelers”, and before a trip appears under Most-saved trips. The default is `50`, defined once as `SOCIAL_PROOF_MIN` in `social_proof.py`. Set this variable to override it. The count is real actions only. Nothing is seeded.
@@ -52,4 +59,4 @@ Unsplash calls are counted per hour against `UNSPLASH_HOURLY_LIMIT` (default 50,
 
 Stops without coordinates are geocoded with OpenStreetMap Nominatim (at most one request a second, cached permanently in `geocode_cache.sqlite` under `PAGES_DIR`, including misses). The map keeps the OpenStreetMap attribution. `GEOCODE_CACHE` overrides that database.
 
-Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path. `COORD_CACHE` overrides the Wikipedia coordinate cache.
+Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, `SITE_OWNER_NAME`, `CONTACT_EMAIL`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path. `COORD_CACHE` overrides the Wikipedia coordinate cache.
