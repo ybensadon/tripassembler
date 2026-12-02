@@ -11,7 +11,10 @@ PARTS = os.path.join(ROOT, "scripts", "curated_parts")
 
 
 def main():
-    print("content/trips JSON is canonical. Re-run scripts/apply_seo.py after a fresh emit.")
+    raise SystemExit(
+        "scripts/curate_emit.py is retired. content/trips JSON is canonical; "
+        "emitting from curated_parts would overwrite later title and body edits."
+    )
     sys.path.insert(0, PARTS)
     names = sorted(
         name[:-3] for name in os.listdir(PARTS)

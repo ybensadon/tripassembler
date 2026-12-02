@@ -92,7 +92,7 @@ class SeoTests(unittest.TestCase):
         self.assertGreaterEqual(home, "2026-11-30")
         self.assertEqual(home, dest)
         self.assertNotEqual(home, "2026-11-22")
-        self.assertEqual(lisbon, "2026-11-30")
+        self.assertEqual(lisbon, "2026-12-01")
         self.assertEqual(
             sitemap_lastmod(xml, "https://www.tripassembler.com/about"),
             page_dates.for_page("about"),
@@ -123,8 +123,8 @@ class SeoTests(unittest.TestCase):
         latest = page_dates.latest_among(
             trip["slug"] for trip in app.destination_groups()["lisbon"]["trips"]
         )
-        self.assertEqual(latest, "2026-11-30")
-        self.assertIn(f'<time datetime="{latest}">Updated November 30, 2026</time>', page.text)
+        self.assertEqual(latest, "2026-12-01")
+        self.assertIn(f'<time datetime="{latest}">Updated December 1, 2026</time>', page.text)
         self.assertIn('class="guide-updated"', page.text)
 
     def test_contact_and_about_hide_placeholders_by_default(self):

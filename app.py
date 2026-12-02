@@ -248,7 +248,7 @@ HOME_TRIP_SLUGS = (
     "new-york-quiet-romantic-getaway",
     "santorini-caldera-view-hotels",
     "maui-with-private-pool",
-    "iceland-luxury-with-ocean-view",
+    "reykjavik-harbor-luxury-hotels",
     "marrakech-luxury-riad-hotels",
     "paris-on-foot-marais-pantheon",
     "amsterdam-canal-belt-walkable",

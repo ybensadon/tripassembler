@@ -276,6 +276,15 @@ def walk_strings(value, fixes):
 
 
 def main():
+    raise SystemExit(
+        "scripts/apply_seo.py is retired. content/trips JSON is canonical and "
+        "running this would overwrite the Dec 1 2026 titles and destroy redirects.json. "
+        "Edit the trip JSON files directly."
+    )
+    # Unreachable. Left below so the old CHANGES map stays visible as history.
+
+
+def _retired_main():
     files = {name[:-5]: name for name in os.listdir(CONTENT) if name.endswith(".json")}
     missing = [slug for slug in CHANGES if slug not in files]
     extra = [slug for slug in files if slug not in CHANGES]
