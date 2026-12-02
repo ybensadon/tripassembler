@@ -788,8 +788,8 @@ def hub_page_title(display):
 
 def about_meta():
     return (
-        "TripAssembler uses AI to build a fresh, custom trip from your constraints. "
-        "Hotels come from public listings, not stays or tests. You can build your own."
+        "TripAssembler turns your constraints into a day-by-day trip with real neighborhoods and hotels. "
+        "You can build your own."
     )
 
 

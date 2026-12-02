@@ -2111,9 +2111,11 @@ class SmokeTests(unittest.TestCase):
 
         about = self.client.get("/about")
         self.assertEqual(about.status_code, 200)
-        self.assertIn("How trips are assembled", about.text)
+        self.assertIn("How curated trips are made", about.text)
+        self.assertIn("written one at a time from those same constraints", about.text)
+        self.assertIn("named hotels drawn from public listings", about.text)
         self.assertNotIn("written by hand", about.text)
-        self.assertNotIn("written one at a time", about.text)
+        self.assertNotIn("How trips are assembled", about.text)
         self.assertIn('href="/#plan"', about.text)
         self.assert_new_trip_header(about.text)
         self.assertIn('href="/privacy"', about.text)
