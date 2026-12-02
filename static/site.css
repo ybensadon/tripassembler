@@ -194,7 +194,29 @@ footer.site-footer {
   color: var(--ta-ink-mute);
 }
 .site-footer-base span:last-child { margin-left: auto; }
+
 .site-footer-base a { text-decoration: underline; color: inherit; }
+.site-fav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+}
+.site-fav-label {
+  font: 600 11px/1 var(--ta-sans);
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  color: var(--ta-ink-mute);
+}
+.guide-updated,
+.page-updated {
+  margin: 14px 0 0;
+  font-size: 13px;
+  color: var(--ta-ink-mute);
+}
+.guide-updated time,
+.page-updated time { font-style: normal; }
+
 @media (max-width: 767px) {
   .site-footer-inner { grid-template-columns: 1fr 1fr; padding: 32px 20px; }
   .site-footer-inner > div:first-child { grid-column: 1 / -1; }

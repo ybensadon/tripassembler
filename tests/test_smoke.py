@@ -380,7 +380,7 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn("Family Hotels with Kitchens", text)
         self.assertEqual(app.popular_slugs(), set(app.HOME_TRIP_SLUGS))
         # Title, meta, canonical and JSON-LD are unchanged.
-        self.assertIn("<title>TripAssembler — Custom trip assemblies matched to your constraints</title>", text)
+        self.assertIn("<title>TripAssembler — Custom trips matched to your constraints</title>", text)
         self.assertIn('<link rel="canonical" href="https://www.tripassembler.com/">', text)
         self.assertIn('<meta name="description" content="Tell us your real constraints.', text)
         ld = json.loads(text.split('<script type="application/ld+json">', 1)[1].split("</script>", 1)[0])
@@ -3135,7 +3135,7 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(self.assert_breadcrumb_jsonld(saved.text, "/saved"), ["Home", "Saved"])
         sitemap = self.client.get("/sitemap.xml")
         self.assertNotIn("/saved", sitemap.text)
-        for path in ("/", "/destinations", "/about", "/privacy", "/destinations/tokyo"):
+        for path in ("/", "/destinations", "/about", "/contact", "/privacy", "/destinations/tokyo"):
             page = self.client.get(path)
             self.assertIn('href="/saved"', page.text.split("</header>", 1)[0], path)
             self.assertIn('class="site-footer"', page.text, path)

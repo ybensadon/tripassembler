@@ -24,6 +24,7 @@ import trip_photos
 import city_guides
 import trip_seo
 import trip_view
+import page_dates
 
 app = FastAPI()
 
@@ -165,8 +166,6 @@ STATIC_DIR = os.path.join(ROOT_DIR, "static")
 LEGACY_DIR = os.path.join(ROOT_DIR, "legacy_pages")
 CONTENT_DIR = os.path.join(ROOT_DIR, "content", "trips")
 STYLES_PATH = os.path.join(STATIC_DIR, "styles.css")
-# Curated legacy trips changed together; sitemap lastmod uses this date.
-CONTENT_LASTMOD = "2026-11-22"
 HOME_TEMPLATE = os.path.join(STATIC_DIR, "home.html")
 
 PAGES_DIR = os.getenv("PAGES_DIR", "/opt/render/project/src/pages")
@@ -3090,7 +3089,7 @@ def related_to_html(index, slug, location, limit=RELATED_LIMIT, title=""):
     return related_section_html(slug, title, location, limit=limit)
 
 
-def build_json_ld(page_url, title, summary, location, itinerary, faqs, image_url="", slug=""):
+def build_json_ld(page_url, title, summary, location, itinerary, faqs, image_url="", slug="", published="", modified=""):
     elements = []
     for i, d in enumerate(itinerary or [], start=1):
         if not isinstance(d, dict):
@@ -3132,6 +3131,10 @@ def build_json_ld(page_url, title, summary, location, itinerary, faqs, image_url
     }
     if image_url:
         article["image"] = image_url
+    if published:
+        article["datePublished"] = published
+    if modified:
+        article["dateModified"] = modified
     graph = [
         trip,
         article,
@@ -3849,6 +3852,54 @@ def progress_script_html(job_id, fields, hero=None, days=0, pin_count=0):
 
 
 
+def site_owner_name():
+    return " ".join((os.getenv("SITE_OWNER_NAME") or "").split())
+
+
+def contact_email():
+    raw = " ".join((os.getenv("CONTACT_EMAIL") or "").split())
+    if not raw or any(ch in raw for ch in "<>\"'\n\r"):
+        return ""
+    if raw.count("@") != 1:
+        return ""
+    local, _, domain = raw.partition("@")
+    if not local or "." not in domain or domain.startswith(".") or domain.endswith("."):
+        return ""
+    return raw
+
+
+def who_behind_html(heading="h2"):
+    """A short 'Who\'s behind' block. Hidden when name and email are both unset."""
+    name = site_owner_name()
+    email = contact_email()
+    if not name and not email:
+        return ""
+    if name and email:
+        href = html.escape("mailto:" + email, quote=True)
+        body = (
+            f"<p>{esc(name)} builds and runs TripAssembler. "
+            f'The best way to reach us is <a href="{href}">{esc(email)}</a>.</p>'
+        )
+    elif name:
+        body = f"<p>{esc(name)} builds and runs TripAssembler.</p>"
+    else:
+        href = html.escape("mailto:" + email, quote=True)
+        body = (
+            "<p>The best way to reach TripAssembler is "
+            f'<a href="{href}">{esc(email)}</a>.</p>'
+        )
+    return (
+        f'<section id="who"><{heading}>Who&rsquo;s behind TripAssembler</{heading}>'
+        + body
+        + "</section>"
+    )
+
+
+FAVORITES_SCRIPT = (
+    '<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>'
+)
+
+
 def site_footer_html():
     unsplash = html.escape(city_guides.unsplash_url(), quote=True)
     return (
@@ -3862,12 +3913,18 @@ def site_footer_html():
         '<li><a href="/saved">Saved trips</a></li></ul></div>'
         '<div><p class="site-footer-h">Site</p><ul>'
         '<li><a href="/about">About</a></li>'
+        '<li><a href="/contact">Contact</a></li>'
         '<li><a href="/privacy">Privacy</a></li>'
         '<li><a href="/sitemap.xml">Sitemap</a></li></ul></div>'
         "</div>"
         '<div class="site-footer-base"><span>&copy; TripAssembler</span>'
+        '<div class="site-fav">'
+        '<span class="site-fav-label">On Google Search</span>'
+        '<div google-add-preferred-source-btn data-theme="light" data-lang="en"></div>'
+        "</div>"
         f'<span>Photos from <a href="{unsplash}">Unsplash</a> and Wikimedia Commons, credited on each image</span></div>'
-        "</footer>"
+        + FAVORITES_SCRIPT
+        + "</footer>"
     )
 
 
@@ -5195,8 +5252,10 @@ def build_trip_html(assembly, records, slug):
         summary = str(summary or "")
     desc = trip_seo.trip_meta_description(assembly)
     image_url = hosted_og_url(slug) or content_image_url(_with_slug(assembly, slug), records)
+    published, modified = trip_date_pair(slug, assembly)
     json_ld = build_json_ld(
-        page_url, title, desc, location, itinerary, faqs, image_url=image_url, slug=slug
+        page_url, title, desc, location, itinerary, faqs,
+        image_url=image_url, slug=slug, published=published or "", modified=modified or "",
     )
     crumbs = itinerary_crumbs(slug, title, location)
     crumbs_html = breadcrumb_nav_from(crumbs)
@@ -5220,7 +5279,7 @@ def build_trip_html(assembly, records, slug):
     located = trip_geo.lat_lng(assembly)
     if not center and located:
         center = [{"lat": located[0], "lng": located[1]}]
-    hero_html = trip_view.hero_html(assembly, records, route, center, crumbs_html, slug=slug)
+    hero_html = trip_view.hero_html(assembly, records, route, center, crumbs_html, slug=slug, updated=modified or "")
     body_class = "trip-page cover-photo" if "trip-hero has-photo" in hero_html else "trip-page"
     fragments = trip_view.map_fragments(points, open_url, _map_url, route=len(labels) >= 2)
     actions = trip_actions_block(slug, absolute_public_url(image_url))
@@ -5962,7 +6021,16 @@ def home_hero_html():
         first = not slides
         src = html.escape(city_guides.photo_src(item, 2000), quote=True)
         srcset = html.escape(_hero_srcset(item), quote=True)
-        alt = esc(f"{place}: {item.get('alt') or ''}".rstrip(": "))
+        photo_alt = " ".join(str(item.get("alt") or "").split())
+        if not photo_alt:
+            alt_text = place
+        elif photo_alt.casefold() == place.casefold() or photo_alt.casefold().startswith(place.casefold()):
+            alt_text = photo_alt
+        elif place.casefold() in photo_alt.casefold():
+            alt_text = photo_alt
+        else:
+            alt_text = f"{place}: {photo_alt}"
+        alt = esc(alt_text)
         if first:
             img = (
                 f'<img src="{src}" srcset="{srcset}" sizes="100vw" alt="{alt}" '
@@ -6566,6 +6634,7 @@ def render_destination_hub(token):
     plan_href = "/?" + urlencode({"where": place}) + "#origin"
     photo = guide["photo"]
     count = len(trips)
+    hub_updated = page_dates.latest_among(trip.get("slug") for trip in trips if trip.get("slug"))
 
     chips = []
     if guide["best_months"]:
@@ -6585,6 +6654,7 @@ def render_destination_hub(token):
         + f'<p class="eyebrow">{esc(country)} · {esc(trip_seo.plural(count, "itinerary"))}</p>'
         + f'<h1>{esc(display)}<span class="h1-sub"> Itineraries &amp; Where to Stay</span></h1>'
         + f'<p class="guide-lede">{esc(description)}</p>'
+        + page_dates.updated_line(hub_updated, css="guide-updated")
         + (f'<div class="guide-chips">{"".join(chips)}</div>' if chips else "")
         + "</div>"
         + photo_credit_html(photo)
@@ -6800,6 +6870,7 @@ def render_about():
         f'<p><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Assemble a trip →</a></p>'
         '<p>How we handle the form, saved trips, and analytics is on the <a href="/privacy">privacy page</a>.</p>'
         "</section>"
+        + who_behind_html()
     )
     aside = (
         '<div class="aside-card">'
@@ -6810,6 +6881,8 @@ def render_about():
         'Saved trips stay in your browser. <a href="/saved" style="color:#fff">See saved trips →</a></div>'
     )
     toc = [("what", "What this site does"), ("curated", "How curated trips are made"), ("build", "How to build your own")]
+    if who_behind_html():
+        toc.append(("who", "Who's behind TripAssembler"))
     return _text_page(
         title + " | TripAssembler", description, url, "About TripAssembler", "What this site does",
         "About TripAssembler",
@@ -7093,9 +7166,71 @@ async def destination_hub(token: str):
     return HTMLResponse(page)
 
 
+
+def render_contact():
+    """A contact page in the same text-page shell as About.
+
+    Name and email only appear when SITE_OWNER_NAME / CONTACT_EMAIL are set.
+    """
+    title = "Contact TripAssembler"
+    description = (
+        "How to reach TripAssembler, and a short note on what this site is for."
+    )
+    url = BASE_URL + "/contact"
+    who = who_behind_html()
+    if who:
+        reach = (
+            who
+            + "<p>If you spotted a stale hotel or a trip that no longer fits the place, "
+            "that is useful to hear.</p>"
+        )
+        toc_reach = ("who", "Who's behind TripAssembler")
+    else:
+        reach = (
+            '<section id="reach"><h2>How to reach us</h2>'
+            "<p>There is no public inbox on this page yet. "
+            'See the <a href="/about">About</a> page for how the site works, '
+            "and check back here when a contact address is published.</p>"
+            "</section>"
+        )
+        toc_reach = ("reach", "How to reach us")
+    article = (
+        reach
+        + '<section id="about-site"><h2>What this site is</h2>'
+        "<p>TripAssembler turns a few real constraints into a day-by-day trip: "
+        "how to get there, neighborhoods, a few places to stay, and a plan for the days. "
+        "Treat a page as a starting point and check current prices before you book.</p>"
+        f'<p><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Assemble a trip →</a></p>'
+        "</section>"
+    )
+    aside = (
+        '<div class="aside-card">'
+        "<b>About</b><p>How curated trips are written, and how to build your own.</p>"
+        '<a href="/about">Read about the site →</a></div>'
+        '<div class="aside-card is-dark"><small>Privacy</small>'
+        'How we handle the form, saved trips, and analytics. '
+        '<a href="/privacy" style="color:#fff">Privacy →</a></div>'
+    )
+    toc = [toc_reach, ("about-site", "What this site is")]
+    lede = (
+        "A short way to get in touch, when we have an address to publish, "
+        "and a reminder of what TripAssembler is for."
+    )
+    return _text_page(
+        title + " | TripAssembler", description, url, "Contact", "Contact",
+        "Contact TripAssembler",
+        lede, toc, article, aside, active="",
+    )
+
+
 @app.get("/about")
 async def about_page():
     return HTMLResponse(render_about())
+
+
+@app.get("/contact")
+async def contact_page():
+    return HTMLResponse(render_contact())
 
 
 @app.get("/privacy")
@@ -7181,30 +7316,53 @@ async def sitemap():
         generated_lastmod[slug] = item.get("created_at")
         generated_order.append(slug)
 
-    urls = [{"loc": f"{BASE_URL}/", "lastmod": None}]
-    urls.append({"loc": f"{BASE_URL}/destinations", "lastmod": CONTENT_LASTMOD})
-    urls.append({"loc": f"{BASE_URL}/about", "lastmod": CONTENT_LASTMOD})
-    urls.append({"loc": f"{BASE_URL}/privacy", "lastmod": CONTENT_LASTMOD})
-    for token in trip_seo.hub_tokens(destination_groups()):
-        urls.append({"loc": f"{BASE_URL}/destinations/{token}", "lastmod": CONTENT_LASTMOD})
+    dates_by_slug = {}
+    created_lookup = dict(generated_lastmod)
+    urls = []
     seen = set()
     # Curated pages, then legacy HTML that is still the page (not a redirect source).
     for slug in list(curated_slugs()) + list(legacy_slugs()):
         if slug in seen or not live_page(slug):
             continue
         seen.add(slug)
+        published, modified = trip_date_pair(slug)
+        dates_by_slug[slug] = (published, modified)
         urls.append({
             "loc": f"{BASE_URL}/pages/{slug}.html",
-            "lastmod": CONTENT_LASTMOD if os.path.isfile(curated_path(slug)) else None,
+            "lastmod": modified,
         })
     for slug in generated_order:
         if slug in seen or slug in redirects() or not disk_page(slug):
             continue
         seen.add(slug)
+        published, modified = trip_date_pair(slug, created_at=generated_lastmod.get(slug))
+        dates_by_slug[slug] = (published, modified)
         urls.append({
             "loc": f"{BASE_URL}/pages/{slug}.html",
-            "lastmod": generated_lastmod.get(slug),
+            "lastmod": modified,
         })
+    groups = destination_groups()
+    hub_urls = []
+    for token in trip_seo.hub_tokens(groups):
+        trips = (groups.get(token) or {}).get("trips") or []
+        slugs = [item.get("slug") for item in trips if item.get("slug")]
+        hub_urls.append({
+            "loc": f"{BASE_URL}/destinations/{token}",
+            "lastmod": page_dates.latest_among(slugs, dates_by_slug, created_lookup),
+        })
+    all_slugs = list(dates_by_slug)
+    site_lastmod = page_dates.latest_among(all_slugs, dates_by_slug, created_lookup)
+    urls = (
+        [
+            {"loc": f"{BASE_URL}/", "lastmod": site_lastmod},
+            {"loc": f"{BASE_URL}/destinations", "lastmod": site_lastmod},
+            {"loc": f"{BASE_URL}/about", "lastmod": page_dates.for_page("about")},
+            {"loc": f"{BASE_URL}/contact", "lastmod": page_dates.for_page("contact")},
+            {"loc": f"{BASE_URL}/privacy", "lastmod": page_dates.for_page("privacy")},
+        ]
+        + hub_urls
+        + urls
+    )
     parts = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -7263,6 +7421,28 @@ async def trip_css(v: str = ""):
     else:
         cache = "public, max-age=86400"
     return FileResponse(TRIP_CSS_PATH, media_type="text/css", headers={"Cache-Control": cache})
+
+
+MAPLIBRE_DIR = os.path.join(STATIC_DIR, "vendor", "maplibre-gl-4.7.1")
+MAPLIBRE_TYPES = {
+    "maplibre-gl.js": "application/javascript; charset=utf-8",
+    "maplibre-gl.css": "text/css; charset=utf-8",
+}
+
+
+@app.get("/vendor/maplibre-gl/{filename}")
+async def maplibre_asset(filename: str):
+    media = MAPLIBRE_TYPES.get(filename or "")
+    if not media:
+        return HTMLResponse(render_simple("Page not found", "That file is not here."), status_code=404)
+    path = os.path.join(MAPLIBRE_DIR, filename)
+    if not os.path.isfile(path) or not _inside(path, MAPLIBRE_DIR):
+        return HTMLResponse(render_simple("Page not found", "That file is not here."), status_code=404)
+    return FileResponse(
+        path,
+        media_type=media,
+        headers={"Cache-Control": "public, max-age=31536000, immutable"},
+    )
 
 
 # City -> (country, region) for legacy slugs, whose titles name a place but not a country.
@@ -7425,7 +7605,12 @@ def ensure_footer(document):
             return document.replace("</body>", footer + "\n</body>", 1)
         return (document or "") + footer
     current = match.group(0)
-    if 'class="site-footer"' in current and 'href="/saved"' in current:
+    if (
+        'class="site-footer"' in current
+        and 'href="/saved"' in current
+        and 'href="/contact"' in current
+        and "google-add-preferred-source-btn" in current
+    ):
         return document
     return document[:match.start()] + footer + document[match.end():]
 
@@ -7434,6 +7619,93 @@ _LD_JSON_RE = re.compile(
     r'<script type="application/ld\+json">(.*?)</script>',
     re.I | re.S,
 )
+
+
+def trip_date_pair(slug, data=None, created_at=None):
+    """Published and modified dates for a trip page, as YYYY-MM-DD or None."""
+    if data is None:
+        data = load_curated(slug)
+    if created_at is None and not data:
+        try:
+            for entry in load_index() or []:
+                if isinstance(entry, dict) and entry.get("slug") == slug:
+                    created_at = entry.get("created_at")
+                    break
+        except (OSError, ValueError, TypeError):
+            created_at = None
+    return page_dates.for_trip(slug, data=data, created_at=created_at)
+
+
+_MAPLIBRE_LINK_RE = re.compile(r"<link[^>]+maplibre-gl[^>]*>\s*", re.I)
+_MAPLIBRE_SRC_RE = re.compile(
+    r"<script[^>]+src=['\"][^'\"]*maplibre-gl[^'\"]*['\"][^>]*>\s*</script>\s*",
+    re.I,
+)
+
+
+def ensure_lazy_map(document):
+    """Drop blocking MapLibre tags on stored pages and attach the lazy loader."""
+    if not document or 'id="trip-map-data"' not in document:
+        return document
+    document = _MAPLIBRE_LINK_RE.sub("", document)
+    document = _MAPLIBRE_SRC_RE.sub("", document)
+    if 'id="trip-map-loader"' not in document:
+        injection = trip_view._MAP_SCRIPT + trip_view._MAP_LOADER + "\n"
+        if "</body>" in document:
+            document = document.replace("</body>", injection + "</body>", 1)
+        else:
+            document += injection
+    return document
+
+
+def ensure_trip_dates(document, slug):
+    """Add a visible Updated line and Article datePublished / dateModified."""
+    published, modified = trip_date_pair(slug)
+    if not modified:
+        return document
+    if 'class="hero-updated"' not in document and 'class="page-updated"' not in document:
+        line = page_dates.updated_line(modified, css="hero-updated")
+        document, n = re.subn(
+            r'(<h1\b[^>]*class="[^"]*trip-title[^"]*"[^>]*>.*?</h1>)',
+            r"\1" + line,
+            document,
+            count=1,
+            flags=re.I | re.S,
+        )
+        if n == 0:
+            document, _n = re.subn(
+                r"(<h1\b[^>]*>.*?</h1>)",
+                r"\1" + line,
+                document,
+                count=1,
+                flags=re.I | re.S,
+            )
+
+    def replacer(match):
+        raw = match.group(1)
+        try:
+            data = json.loads(raw.strip().replace("<\\/", "</"))
+        except ValueError:
+            return match.group(0)
+        nodes = data.get("@graph") if isinstance(data, dict) else None
+        targets = nodes if isinstance(nodes, list) else ([data] if isinstance(data, dict) else [])
+        changed = False
+        for node in targets:
+            if not (isinstance(node, dict) and node.get("@type") == "Article"):
+                continue
+            if published and node.get("datePublished") != published:
+                node["datePublished"] = published
+                changed = True
+            if modified and node.get("dateModified") != modified:
+                node["dateModified"] = modified
+                changed = True
+        if not changed:
+            return match.group(0)
+        payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+        return f'<script type="application/ld+json">{payload}</script>'
+
+    return _LD_JSON_RE.sub(replacer, document)
+
 
 
 def _strip_breadcrumb_scripts(document):
@@ -7514,6 +7786,8 @@ def finish_served_page(slug, document):
     document = apply_tagline(document)
     document = ensure_breadcrumb(document, slug)
     document = normalize_trip_headings(document)
+    document = ensure_lazy_map(document)
+    document = ensure_trip_dates(document, slug)
     return ensure_footer(document)
 
 
@@ -7666,11 +7940,12 @@ def trip_catalog():
         data = load_curated(slug)
         if not data:
             continue
+        _published, modified = trip_date_pair(slug, data)
         item = describe_trip(
             slug,
             str(data.get("title") or ""),
             str(data.get("location") or ""),
-            created_at=CONTENT_LASTMOD,
+            created_at=modified or "",
         )
         item["hook"] = str(data.get("hook") or "")
         item["nights"] = data.get("nights") or ""
