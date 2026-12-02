@@ -142,7 +142,7 @@ add(trip(
         "Amankila, the Four Seasons, and the Uluwatu cliff hotels are the wrong names for a $400 two-bedroom.",
     ],
     faqs=[
-        faq("Is a two-bedroom private-pool villa really under $400?", "Often, at these three, outside August and Christmas to New Year. In those weeks the same category commonly runs $500 and up. I am not quoting a live rate; check the category before you pay."),
+        faq("Is a two-bedroom private-pool villa really under $400?", "Often, at these three, outside August and Christmas to New Year. In those weeks the same category commonly runs $500 and up. This is not a live rate; check the category before you pay."),
         faq("Which one has a kitchen?", "Peppers Seminyak's villas do, including the two-bedroom. The Elysian's two-bedroom lists tea and coffee, not a kitchen. Lv8's pool suite is a hotel suite; do not assume a stove."),
         faq("Are the pools private?", "Only in the categories named: Peppers villas, The Elysian's two-bedroom villa, and Lv8's two-bedroom suite with private pool. A stay in a cheaper room at Lv8 uses the resort pool."),
         faq("Is Canggu quiet?", "Quieter than Kuta's bar street, livelier than Sanur or Nusa Dua. If the group wants silence, this is the wrong page."),
@@ -255,7 +255,7 @@ add(trip(
     ],
     hotels=[
         hotel("Tandjung Sari", "Sanur beach", "A garden of bungalows on Sanur beach, opened in the 1960s. The family bungalow is two bedrooms with a minibar and tea, not a kitchen, and not a pet room. Treat the hotel as no-pets unless you have an email that names the bungalow and the dates.", "$180-400", "Sanur, Bali", "https://www.tandjungsarihotel.com/"),
-        hotel("The Oberoi Beach Resort, Bali", "Seminyak beach", "A beachfront hotel that has been on this sand since the late 1970s, with lanai rooms and villas. I have no basis to call it pet-friendly. Book it for the garden and the beach, and leave the dog at home.", "$350-700", "Seminyak, Bali"),
+        hotel("The Oberoi Beach Resort, Bali", "Seminyak beach", "A beachfront hotel that has been on this sand since the late 1970s, with lanai rooms and villas. There is no public basis here to call it pet-friendly. Book it for the garden and the beach, and leave the dog at home.", "$350-700", "Seminyak, Bali"),
         hotel("Maya Ubud Resort & Spa", "Ubud, Petulu", "A long-running valley resort above a river, with pools and villas. It is the right hotel if the trip becomes an Ubud stay. It is not a documented dog hotel. Confirm any exception in writing, and expect the answer to be no.", "$200-450", "Ubud, Bali"),
     ],
     itinerary=[
@@ -930,7 +930,7 @@ add(trip(
     ],
     hotels=[
         hotel("Azulik", "Beach road", "Open villas, wildlife, candles, and a clothing-optional beach. It is a poor fit for a dog and should be treated as no-pets. Stay for the building if the dog is at home. Do not claim a private pool; some villas have a plunge or a tub and there is no main pool.", "$600-1,400", "Tulum, Mexico"),
-        hotel("Habitas Tulum", "Beach road", "A well-known beach hotel with a social side. I have no basis to call it pet-friendly, and the safe assumption is no. Book the room for the beach, and ask only if you enjoy collecting a written refusal.", "$300-700", "Tulum, Mexico"),
+        hotel("Habitas Tulum", "Beach road", "A well-known beach hotel with a social side. There is no public basis here to call it pet-friendly, and the safe assumption is no. Book the room for the beach, and ask only if you enjoy collecting a written refusal.", "$300-700", "Tulum, Mexico"),
         hotel("Papaya Playa Project", "Beach road", "A long-running, simpler beach hotel on the same road. Rooms are closer to cabanas than to sealed apartments. Treat it as no-pets. It is the more relaxed, less precious stay if you are coming without an animal.", "$200-500", "Tulum, Mexico"),
     ],
     itinerary=[
@@ -963,12 +963,12 @@ add(trip(
         "Assume Azulik, Habitas, and Papaya Playa Project will say no. Do not arrive to negotiate.",
         "A Mexican import paper is not a hotel permission. They are different yeses, and you need both, and you have neither on this itinerary.",
         "Cenotes, ruins, and thatched beach rooms are each a reason to leave the dog at home.",
-        "If a private house in Aldea Zama ever says yes, get it in writing. This trip does not name that house, because I will not invent one.",
+        "If a private house in Aldea Zama ever says yes, get it in writing. This trip does not name that house, because this page will not invent one.",
     ],
     faqs=[
         faq("Can I bring my dog to a Tulum eco-hotel?", "Almost certainly not. Azulik, Habitas, and Papaya Playa Project should be treated as no-pets. Get any exception in writing before you fly, and expect not to receive one."),
         faq("Does Mexico allow dogs?", "Travelers do enter Mexico with dogs when the paperwork is in order. That is a border question. It does not open a cenote, a ruin, or these hotels."),
-        faq("Is there a pet-friendly villa you recommend?", "No. I am not going to invent one. A listing with a dog photo is not a confirmation. The town side is where a yes would have to come from, in writing, and this itinerary stands without it."),
+        faq("Is there a pet-friendly villa you recommend?", "No. This page will not invent one. A listing with a dog photo is not a confirmation. The town side is where a yes would have to come from, in writing, and this itinerary stands without it."),
         faq("Is the trip good without the dog?", "Yes. Ruins at opening, one cenote, and a morning swim are the whole Tulum week. They work better without a pet in the car."),
     ],
     map_places=[
@@ -1455,14 +1455,14 @@ add(trip(
         stay_area("Kihei condos, only unit by unit", "Some owners allow dogs and some do not. This page does not name a condo as pet-friendly, because the association is not the owner."),
     ],
     hotels=[
-        hotel("Fairmont Kea Lani", "Wailea", "The hotel publishes a pet policy: dogs 20 pounds or under, from Hawaii or from out of state if the quarantine rules are met, about $40 a day, on a leash, not in the pools, crated if alone. A 40-pound dog does not become allowed because the room is a villa. The two-story villas are also the private-plunge category, which is a separate fact.", "$500-2,000", "Wailea, Maui", "https://www.fairmont-kea-lani.com/"),
+        hotel("Fairmont Kea Lani", "Wailea", "The hotel publishes a pet policy: dogs 20 pounds or under, from Hawaii or from out of state if the quarantine rules are met, about $40 a day, waived for service dogs, on a leash, not in the pools, crated if alone. A 40-pound dog does not become allowed because the room is a villa. The two-story villas are also the private-plunge category, which is a separate fact.", "$500-2,000", "Wailea, Maui", "https://www.fairmont-kea-lani.com/"),
         hotel("Grand Wailea", "Wailea", "A large resort with a published policy: pets under 50 pounds, one pet, about $200 per night, on a leash, not in restaurants or pools, and only after you have complied with state quarantine. The fee for four nights is $800 before the room. The pools are shared and elaborate. This is a yes with a real price, not a cozy inn.", "$500-1,200", "Wailea, Maui"),
         hotel("Andaz Maui at Wailea", "Mokapu Beach", "Listed by the hotel's booking channels as pet-friendly on request, with charges that may apply. Get the current weight limit and fee in writing before you fly. Rooms use shared pools. A villa is a different, much higher rate. The dog does not get the beach just because the hotel said yes.", "$700-1,600", "Wailea, Maui"),
     ],
     itinerary=[
         day(1, "A legal arrival, then a short walk", "The day's success is an animal that was allowed off the plane. The beach is secondary.", "Land with the paperwork the state already approved. Kahului is not the place to discover a missing blood test. Most animals clear through the state's process via Honolulu even when Maui is the destination; follow the current instruction, not a blog.", "Hotel check-in, the pet fee, the relief area the hotel names. A short leashed walk in the area the hotel allows. Do not head for the sand because it looks empty.", "Dinner at the hotel or Monkeypod, with the dog in the room only if the policy allows the dog to be unattended in a crate. Read that line twice.", "Heat is a medical problem for a dog in a parked car. The car is not a kennel, not for five minutes."),
         day(2, "Hotel grounds and a morning hour", "The good day is early and shady.", "Walk the dog at dawn in the space the hotel permits. People walk the Wailea path; dogs may not be allowed on it or on the beach. Ask the hotel that morning and follow the sign in front of you.", "The human swim happens in turns, or the dog stays in a crate in the room if the hotel permits that, while one person is on the beach. A dog does not go in the pool.", "A quiet dinner. Grand Wailea's fee is high enough that you should use the room and the grounds you paid for, not spend the day hunting a dog beach that is not there.", "Midday asphalt burns paws. Dawn and after 5:00 are the walking hours."),
-        day(3, "One human outing", "The snorkel or the Wailea path is for people. The dog's day is the room and the relief area.", "One person, or both if a sitter or the crate plan is real, does a morning swim or a short Wailea walk. Do not leave the dog in the car at a trailhead.", "Afternoon in the room with the air conditioning. This is a resort afternoon, not a ridge hike.", "Dinner. If both of you go, the hotel's rule on unattended pets decides whether the dog is crated in the room or you order in.", "I am not sending you to a waterfall with a dog. The car would be hot and the trail is a bad idea.", "Kihei, Hawaii"),
+        day(3, "One human outing", "The snorkel or the Wailea path is for people. The dog's day is the room and the relief area.", "One person, or both if a sitter or the crate plan is real, does a morning swim or a short Wailea walk. Do not leave the dog in the car at a trailhead.", "Afternoon in the room with the air conditioning. This is a resort afternoon, not a ridge hike.", "Dinner. If both of you go, the hotel's rule on unattended pets decides whether the dog is crated in the room or you order in.", "This plan does not send you to a waterfall with a dog. The car would be hot and the trail is a bad idea.", "Kihei, Hawaii"),
         day(4, "Paperwork home, too", "Departure has a health-certificate direction as well. Ask your vet before you are at the airport.", "Dawn walk. Pack. The same heat rules.", "Car to Kahului with time for an animal that cannot sit in a hot parking lot. Follow the airline's crate rules on the way out.", "Eat before the airport. A long security line is worse with a thirsty dog.", "The 20-pound and 50-pound limits are not suggestions. A bigger dog needed a different plan months ago."),
     ],
     attractions=[
@@ -1493,9 +1493,9 @@ add(trip(
     ],
     faqs=[
         faq("Can I bring a dog to Maui on a whim?", "No. Hawaii is rabies-free. The 5-Day-or-Less program requires rabies vaccines, a passing FAVN antibody test, a waiting period after that test that is often 120 days, a health certificate, and approval before arrival. If that process is not finished, leave the dog at home."),
-        faq("Which hotels allow dogs?", "Fairmont Kea Lani, for dogs 20 pounds and under, about $40 a day, including out-of-state dogs that already meet quarantine. Grand Wailea, for dogs under 50 pounds, about $200 a night. Andaz Maui, on request, with a fee you must confirm. All three still require the state rules."),
+        faq("Which hotels allow dogs?", "Fairmont Kea Lani, for dogs 20 pounds and under, about $40 a day, waived for service dogs, including out-of-state dogs that already meet quarantine. Grand Wailea, for dogs under 50 pounds, about $200 a night. Andaz Maui, on request, with a fee you must confirm. All three still require the state rules."),
         faq("Can the dog come to the beach?", "Do not assume so. County beaches commonly prohibit dogs, and these hotels prohibit them in the pools. Ask about the path and the relief area. The morning walk may be the hotel grounds and nothing else."),
-        faq("What about a Kihei condo?", "Some owners allow dogs and the next unit does not. I am not naming a complex as pet-friendly. If you go that way, the yes has to be for that unit, in writing, and the quarantine still applies."),
+        faq("What about a Kihei condo?", "Some owners allow dogs and the next unit does not. This page does not name a complex as pet-friendly. If you go that way, the yes has to be for that unit, in writing, and the quarantine still applies."),
     ],
     map_places=[
         stop("Fairmont Kea Lani", "Wailea", "United States"),
@@ -1515,7 +1515,7 @@ add(trip(
         "Four nights in Waikiki with a plain statement about the water. Halekulani's pool is shared. The "
         "Royal Hawaiian's pool is shared. The Moana Surfrider's pool is shared. None of these towers has "
         "a private plunge in the room. A private pool means a house, usually outside Waikiki, in Kailua, "
-        "Kaneohe, Hawaii Kai, or the hills above Kahala, and the listings change. I am not naming a rental "
+        "Kaneohe, Hawaii Kai, or the hills above Kahala, and the listings change. This page does not name a rental "
         "brand. Four Seasons Resort Oahu at Ko Olina has been sold with a Pacific Suite plunge pool; confirm "
         "that category on the hotel's current sheet before you treat it as private. The rest of that resort "
         "uses shared pools."
@@ -1547,7 +1547,7 @@ add(trip(
         sight("Royal Hawaiian courtyard", "The pink hotel's lawn and shared pool, which is the postcard.", "Walk through even if you are staying next door.", "Waikiki"),
         sight("Moana Surfrider courtyard", "The banyan tree and a shared pool at the old beach hotel.", "An evening drink under the tree is the use of it. The rooms upstairs still have no pools."),
         sight("Diamond Head", "The crater walk above Waikiki. A reservation, a hot path, a view.", "Timed entry. Without it, do not drive up and hope.", "Diamond Head, Hawaii"),
-        sight("Kailua Beach", "The windward beach with pale sand and, on a calm day, a better swim than the postcard suggests.", "A day trip. A house here is how you would actually get a private pool, and I am not naming the house."),
+        sight("Kailua Beach", "The windward beach with pale sand and, on a calm day, a better swim than the postcard suggests.", "A day trip. A house here is how you would actually get a private pool, and this page does not name the house."),
         sight("USS Arizona Memorial", "The Pearl Harbor memorial. A separate morning, and a reservation.", "It does not combine with Diamond Head. Choose.", "USS Arizona Memorial"),
     ],
     scenic_routes=[
@@ -1565,12 +1565,12 @@ add(trip(
     tips=[
         "The three famous pools are shared. Booking a suite does not change that.",
         "A private pool is a house outside Waikiki. Read the listing for a fenced pool that belongs to the rental, and expect to give up the walkable beach.",
-        "If a hotel offers the Four Seasons Ko Olina Pacific Suite as a private plunge, make the hotel put that sentence on the confirmation. I am not treating a roundup article as a guarantee.",
+        "If a hotel offers the Four Seasons Ko Olina Pacific Suite as a private plunge, make the hotel put that sentence on the confirmation. A roundup article is not a guarantee.",
         "Diamond Head and the Arizona Memorial both use reservations. Pick one.",
     ],
     faqs=[
         faq("Does the Royal Hawaiian have private pools?", "No. The pool is shared, in the courtyard. Halekulani and the Moana Surfrider are the same story. A lanai is not a pool."),
-        faq("Where is a real private pool?", "A house in Kailua, Kaneohe, Hawaii Kai, or the Kahala hills, with the pool in that rental. I am not endorsing a management brand because the inventory turns over. Confirm the pool is private, fenced, and heated or unheated on purpose."),
+        faq("Where is a real private pool?", "A house in Kailua, Kaneohe, Hawaii Kai, or the Kahala hills, with the pool in that rental. This page does not endorse a management brand, because the inventory turns over. Confirm the pool is private, fenced, and heated or unheated on purpose."),
         faq("What about Four Seasons at Ko Olina?", "The resort pools and lagoon are shared. A Pacific Suite has been described as having a private plunge. Confirm it on the current rate sheet. It is about 40 minutes from Waikiki and it is a very high rate."),
         faq("Is Waikiki still worth it?", "Yes, for the swim and the walking. Come for the shared pool and the beach. The private-pool search is a different map."),
     ],
@@ -1740,7 +1740,7 @@ add(trip(
     location="Miami, United States",
     summary=(
         "Four nights with a dog at a South Beach hotel that publishes a yes. 1 Hotel South Beach welcomes "
-        "up to two dogs, each under 50 pounds, and does not add a pet fee. The Betsy allows dogs and cats, "
+        "up to two dogs with a combined 50-pound limit per room, and does not add a pet fee. A $250 cleaning fee applies if the room is left dirty. The Betsy allows dogs and cats, "
         "with no fee on a direct booking and a fee on third-party bookings. Kimpton Surfcomber does not "
         "charge a pet fee and does not set a weight limit. The swimming beach is not the dog's. Walk South "
         "Pointe Park in the morning, before the heat, and ask where dogs are actually allowed that week."
@@ -1757,19 +1757,19 @@ add(trip(
         stay_area("South Pointe Park", "The morning walk. Grass, a path, the ship channel. Confirm the current leash and dog rules; they are not the same as the hotel's."),
     ],
     hotels=[
-        hotel("1 Hotel South Beach", "Collins Avenue", "A known dog hotel: up to two dogs, each under 50 pounds, no pet fee on the hotel's published policy, with beds and bowls. Dogs stay leashed, do not sit by the pool, and are not left loose in the room. The hotel itself says pets are not allowed on the beach. Often $400-900.", "$400-900", "Miami Beach", "https://www.1hotels.com/south-beach"),
+        hotel("1 Hotel South Beach", "Collins Avenue", "A known dog hotel: up to two dogs with a combined weight of 50 pounds maximum per room, no pet fee on the hotel's published policy, and a $250 cleaning fee if the room is left dirty, with beds and bowls. Dogs stay leashed, do not sit by the pool, and are not left loose in the room. The hotel itself says pets are not allowed on the beach. Often $400-900.", "$400-900", "Miami Beach", "https://www.1hotels.com/south-beach"),
         hotel("The Betsy", "Ocean Drive", "Dogs and cats are allowed. The hotel's own FAQ says there is no pet fee on a direct booking, and a fee of about $150 on a third-party booking. Book direct if the dog is coming. Ocean Drive is lively. Often $300-700, and higher in winter.", "$300-750", "Miami Beach", "https://www.thebetsyhotel.com/"),
         hotel("Kimpton Surfcomber Hotel", "Collins Avenue", "The Kimpton pet welcome, in the hotel's own words: no pet fee, no weight or breed limit, beds and bowls, a backyard relief area. It is between Collins and the beach. Often $250-550 outside peak weekends. The beach rule is still the city's, not the brand's.", "$250-600", "Miami Beach", "https://www.surfcomber.com/"),
     ],
     itinerary=[
-        day(1, "Check the paws, then the park", "Arrive, drink water, walk before the pavement heats up.", "Hotel first. Collect the bowl and the rules. Walk South Pointe Park if the current rules allow dogs on the path you are on. If a sign says no, use the hotel's relief area and do not argue with the sign.", "The human swim is a handoff: one person on the beach, the dog in the room only if the hotel allows it, and not unattended unless crated. 1 Hotel's rule is strict about unattended pets.", "Dinner you can reach on foot, early. Patio seating is a question to ask, not a right.", "A 50-pound limit at 1 Hotel means 50 pounds. Weigh the dog before you fly.", "South Beach"),
+        day(1, "Check the paws, then the park", "Arrive, drink water, walk before the pavement heats up.", "Hotel first. Collect the bowl and the rules. Walk South Pointe Park if the current rules allow dogs on the path you are on. If a sign says no, use the hotel's relief area and do not argue with the sign.", "The human swim is a handoff: one person on the beach, the dog in the room only if the hotel allows it, and not unattended unless crated. 1 Hotel's rule is strict about unattended pets.", "Dinner you can reach on foot, early. Patio seating is a question to ask, not a right.", "A 50-pound limit at 1 Hotel is combined, for one dog or two. Weigh the dogs before you fly.", "South Beach"),
         day(2, "Dawn walk, hot day indoors", "Miami heat is the constraint that is not in the pet fee.", "Walk at sunrise. Carry water. Paw-test the pavement with your hand.", "Midday in the room with the air on. A human can go to the beach. The dog cannot go to the pool or, under these hotels' guidance and local rules, onto the swimming beach.", "An early dinner. The Betsy's Ocean Drive block is busier; Surfcomber and 1 Hotel are a slightly easier exit.", "Do not leave the dog on a balcony. It is an old-hotel temptation and a bad idea.", "Miami Beach, Florida"),
         day(3, "A people outing with a plan", "The dog needs a legal hour, not a parked-car hour.", "If both of you want Bill Baggs or a museum, use a sitter or a daycare you have booked, or go one at a time. A dog does not wait in the car, and a dog does not enter the lighthouse.", "The other half of the day is the park walk and the room. That is a full dog day. It does not need a second attraction.", "Dinner with a patio if the restaurant confirms dogs, or room service if it does not. Many places will say no.", "South Pointe in the morning is the outing that does not require a strategy. Repeat it."),
         day(4, "One more dawn, then the airport", "The flight home has crate rules and a temperature embargo. Check them.", "Walk. Pack the bowl. Ask the hotel if anything was damaged before you discover it on the folio in the car.", "Rideshare or a car that you know accepts the dog. Not every driver does. The airport is 30 to 50 minutes.", "Eat. Give the dog water. The rest is a terminal.", "A third-party booking at The Betsy may have added the pet fee you thought you had avoided. Direct means direct.", "Miami"),
     ],
     attractions=[
         sight("South Pointe Park", "The grassy south tip of Miami Beach. The morning dog walk if the posted rules allow it.", "Dawn. Water. A leash. Leave if the sign says to."),
-        sight("1 Hotel's dog setup", "Beds, bowls, and a staff that expects dogs. The most deliberate of the three welcomes.", "Under 50 pounds, two dogs maximum, no beach, no pool."),
+        sight("1 Hotel's dog setup", "Beds, bowls, and a staff that expects dogs. The most deliberate of the three welcomes.", "Two dogs, 50 pounds combined, no beach, no pool."),
         sight("The Betsy", "An Ocean Drive hotel that will take the dog, especially if you booked with the hotel.", "Direct booking is how you avoid the pet fee."),
         sight("Surfcomber's backyard relief area", "An actual patch of the hotel for the dog, which solves the 11 p.m. problem.", "Use it. The beach is not the backup."),
         sight("The swimming beach", "For people. The hotels and local rules keep dogs off the sand.", "Take turns. Do not try to be the exception at 8 a.m."),
@@ -1788,15 +1788,15 @@ add(trip(
         dish("Picnic after the dawn walk", "Bought the evening before", "Fruit and a sandwich in the park, if food is allowed where you are sitting. Then go inside."),
     ],
     tips=[
-        "1 Hotel: under 50 pounds, two dogs, no fee, no beach. The Betsy: book direct to avoid the pet fee. Surfcomber: no fee and no weight cap on the hotel's own page.",
+        "1 Hotel: two dogs, 50 pounds combined, no pet fee, a $250 cleaning fee if the room is left dirty, no beach. The Betsy: book direct to avoid the pet fee. Surfcomber: no fee and no weight cap on the hotel's own page.",
         "The swimming beach is not a dog beach. South Pointe's paths are the walk, if signs allow.",
         "Walk at dawn. Midday sidewalks burn paws and the humidity is the other hazard.",
         "A pet fee you were not told about is still cheaper than a ruined trip. Read the booking channel. Third-party rates are where The Betsy's fee appears.",
     ],
     faqs=[
-        faq("Which hotels take dogs?", "1 Hotel South Beach, up to two dogs under 50 pounds each, no pet fee. The Betsy, dogs and cats, no fee if you book direct. Kimpton Surfcomber, no fee and no published weight limit. Policies change; re-read them when you book."),
+        faq("Which hotels take dogs?", "1 Hotel South Beach, up to two dogs with a combined 50-pound limit, no pet fee, and a $250 cleaning fee if the room is left dirty. The Betsy, dogs and cats, no fee if you book direct. Kimpton Surfcomber, no fee and no published weight limit. Policies change; re-read them when you book."),
         faq("Can the dog go on the beach?", "No. 1 Hotel cites the rule against pets on the beach, and the safe plan at all three is to keep the dog off the swimming sand. Use South Pointe Park in the morning if dogs are allowed there, and the hotel relief area if they are not."),
-        faq("Is there a fee?", "Not at 1 Hotel or the Surfcomber on their published policies. At The Betsy, not on a direct booking; about $150 if you booked through a third party. Damage and deep cleaning can still be charged."),
+        faq("Is there a fee?", "No pet fee at 1 Hotel or the Surfcomber on their published policies. 1 Hotel adds a $250 cleaning fee if the room is left dirty. At The Betsy, not on a direct booking; about $150 if you booked through a third party. Damage and deep cleaning can still be charged."),
         faq("What about the heat?", "Walk before it is hot, carry water, and never leave the dog in a car or on a balcony. Summer is an early-morning trip with a long air-conditioned middle."),
     ],
     map_places=[
@@ -1806,7 +1806,7 @@ add(trip(
         stop("South Pointe Park", "Miami Beach", "United States"),
         stop("South Beach", "Miami Beach", "United States", "South Beach"),
     ],
-    budget_notes="Rooms often run $250-800, more at 1 Hotel in winter. The pet fee is $0 at 1 Hotel and the Surfcomber on their current published rules, and $0 at The Betsy only when you book direct. Food is ordinary South Beach pricing plus the occasional room-service night. A dog daycare, if you want a full human day, is the extra line. The beach chair is the one thing you are not buying for the dog.",
+    budget_notes="Rooms often run $250-800, more at 1 Hotel in winter. There is no pet fee at 1 Hotel or the Surfcomber on their current published rules, and none at The Betsy when you book direct. 1 Hotel adds a $250 cleaning fee if the room is left dirty. Food is ordinary South Beach pricing plus the occasional room-service night. A dog daycare, if you want a full human day, is the extra line. The beach chair is the one thing you are not buying for the dog.",
 ))
 
 add(trip(

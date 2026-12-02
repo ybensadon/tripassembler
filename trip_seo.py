@@ -598,7 +598,7 @@ def _first_sentence(text, limit=240):
 
 
 def hub_intro(display, country, trips):
-    """150–250 words. Hand-written city copy when we have it."""
+    """150–250 words. City copy when we have it."""
     token = ""
     for trip in trips or []:
         token = destination_token(trip.get("slug") or "", trip.get("location") or "")
@@ -708,7 +708,7 @@ def hub_intro(display, country, trips):
     return "\n\n".join(paragraphs)
 
 
-# Hand-written blurbs. Each one names real stays from that city's pages.
+# City blurbs. Each one names real stays from that city's pages.
 _HUB_METAS = {
     "amsterdam": "Jordaan walks, a real hotel pool, or a dune day. Three Amsterdam trips that do not invent mountains. Mostly four nights, late spring through September.",
     "athens": "Koukaki under the Acropolis, or Glyfada on the Saronic Gulf. Two Athens trips: cook in town, or swim and treat the rock as a half day from the coast.",
@@ -755,7 +755,7 @@ def hub_meta_description(display, country, trips):
     written = _HUB_METAS.get(token)
     if written and _valid_meta(written):
         return written
-    # A city we have not hand-written yet still gets a specific sentence, not a template.
+    # A city without a written blurb still gets a specific sentence, not a template.
     hotels = []
     for trip in trips or []:
         hotels.extend(_hotel_names(trip, limit=1))
@@ -789,7 +789,7 @@ def hub_page_title(display):
 def about_meta():
     return (
         "TripAssembler turns your constraints into a day-by-day trip with real neighborhoods and hotels. "
-        "Curated pages are written by hand. You can build your own."
+        "You can build your own."
     )
 
 

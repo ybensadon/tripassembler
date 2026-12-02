@@ -328,7 +328,7 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn("Most-saved trips", text)
         self.assertNotIn("Saved or shared by", text)
         self.assertIn(f"/styles.css?v={app.STYLES_VERSION}", text)
-        self.assertIn("Best Pet-Friendly Hotels in Bangkok", text)
+        self.assertIn("Pet-Friendly Hotels in Bangkok: Published Rules", text)
         self.assertIn("site-brand-mark", text)
         self.assertIn("required", text)
 
@@ -742,9 +742,9 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Planning from a specific city? Build your own trip", paris.text)
         deauville = self.client.get("/pages/deauville-beach-hotels.html")
         self.assertIn("Saint-Lazare", deauville.text)
-        brighton = self.client.get("/pages/brighton-beach-hotels-under-300.html")
+        brighton = self.client.get("/pages/brighton-seafront-and-lanes-hotels.html")
         self.assertIn("Gatwick", brighton.text)
-        banff = self.client.get("/pages/banff-city-center-walkable.html")
+        banff = self.client.get("/pages/banff-avenue-walkable.html")
         self.assertIn("YYC", banff.text)
         everglades = self.client.get("/pages/miami-everglades-day-trips.html")
         self.assertIn("Everglades", everglades.text)
@@ -864,7 +864,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("CDG", paris_first)
         self.assertNotIn("origin=Boston", paris.text)
 
-        banff = self.client.get("/pages/banff-city-center-walkable.html")
+        banff = self.client.get("/pages/banff-avenue-walkable.html")
         banff_origin, _banff_via, _banff_dest = self._directions(banff.text)
         self.assertIn("Tunnel Mountain", banff_origin)
         self.assertNotIn("YYC", banff_origin)
@@ -1688,10 +1688,10 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(bare.headers["location"], "/pages/amsterdam-canal-belt-walkable.html")
         old = self.client.get("/pages/prague-luxury-with-ocean-view.html", follow_redirects=False)
         self.assertEqual(old.status_code, 301)
-        self.assertEqual(old.headers["location"], "/pages/prague-river-view-hotels.html")
+        self.assertEqual(old.headers["location"], "/pages/prague-hotels-with-a-spa-pool.html")
         followed = self.client.get("/pages/prague-luxury-with-ocean-view", follow_redirects=True)
         self.assertEqual(followed.status_code, 200)
-        self.assertIn("Prague Hotels with Vltava River Views", followed.text)
+        self.assertIn("Prague Hotel Spa Pools: Four Seasons, Mandarin, Alchymist", followed.text)
         legacy_path = self.client.get("/trip/kyoto-luxury-with-ocean-view.html", follow_redirects=False)
         self.assertEqual(legacy_path.status_code, 301)
         self.assertEqual(legacy_path.headers["location"], "/pages/kyoto-luxury-garden-hotels.html")
@@ -1716,7 +1716,8 @@ class SmokeTests(unittest.TestCase):
         locs = re.findall(r"<loc>([^<]+)</loc>", sitemap.text)
         self.assertGreaterEqual(len(locs), 101)
         self.assertNotIn("prague-luxury-with-ocean-view", sitemap.text)
-        self.assertIn("prague-river-view-hotels", sitemap.text)
+        self.assertNotIn("prague-river-view-hotels", sitemap.text)
+        self.assertIn("prague-hotels-with-a-spa-pool", sitemap.text)
         hrefs = set()
         for loc in locs:
             self.assertTrue(loc.startswith("https://www.tripassembler.com"), loc)
@@ -2016,7 +2017,7 @@ class SmokeTests(unittest.TestCase):
         import trip_seo
         descriptions = []
         slugs = app.curated_slugs()
-        self.assertGreaterEqual(len(slugs), 100)
+        self.assertGreaterEqual(len(slugs), 99)
         for slug in slugs:
             page = self.client.get(f"/pages/{slug}.html")
             self.assertEqual(page.status_code, 200, slug)
@@ -2111,6 +2112,10 @@ class SmokeTests(unittest.TestCase):
         about = self.client.get("/about")
         self.assertEqual(about.status_code, 200)
         self.assertIn("How curated trips are made", about.text)
+        self.assertIn("written one at a time from those same constraints", about.text)
+        self.assertIn("named hotels drawn from public listings", about.text)
+        self.assertNotIn("written by hand", about.text)
+        self.assertNotIn("How trips are assembled", about.text)
         self.assertIn('href="/#plan"', about.text)
         self.assert_new_trip_header(about.text)
         self.assertIn('href="/privacy"', about.text)
@@ -2358,7 +2363,7 @@ class SmokeTests(unittest.TestCase):
 
         social_proof.RATE_PER_MINUTE = 2
         try:
-            limited_slug = "lisbon-budget-under-200night"
+            limited_slug = "lisbon-under-200-baixa-saldanha"
             self.assertTrue(self.post_action(limited_slug, "traveler-ZZ-rate-0001", user_agent=browser).json()["counted"])
             self.assertFalse(self.post_action(limited_slug, "traveler-ZZ-rate-0001", action="share", channel="copy", user_agent=browser).json()["counted"])
             blocked = self.post_action(limited_slug, "traveler-ZZ-rate-0001", action="send", channel="pinterest", user_agent=browser)
@@ -2722,7 +2727,7 @@ class SmokeTests(unittest.TestCase):
             ["Home", "Destinations", "Bangkok"],
         )
 
-        iceland = self.client.get("/pages/iceland-luxury-with-ocean-view.html")
+        iceland = self.client.get("/pages/reykjavik-harbor-luxury-hotels.html")
         self.assertEqual(iceland.status_code, 200)
         self.assertIn("More trips in Reykjavik", iceland.text)
         self.assertIn('href="/destinations/reykjavik"', iceland.text)
@@ -3167,7 +3172,7 @@ class SmokeTests(unittest.TestCase):
             self.assertIn(response.headers["location"], ("/", "https://www.tripassembler.com/"), path)
         trip = self.client.get("/trips/kyoto-luxury-garden-hotels", follow_redirects=True)
         self.assertEqual(trip.status_code, 200)
-        self.assertIn("Best Luxury Garden Hotels in Kyoto", trip.text)
+        self.assertIn("Kyoto Luxury: Four Seasons Garden, Aman Hills, Hiiragiya", trip.text)
 
     def test_round2_pluralized_counts(self):
         import trip_seo
@@ -3237,6 +3242,7 @@ class SmokeTests(unittest.TestCase):
             self.assertNotIn("Hakone Day Trip from Tokyo (or One Night in Gora)", text, path)
         with open(os.path.join(os.path.dirname(app.__file__), "content", "trips", "tokyo-nishi-shinjuku-apartments.json"), encoding="utf-8") as handle:
             family = json.load(handle)
+        self.assertEqual(family["title"], "Tokyo Apartment Kitchens: Nishi-Shinjuku, Shinjuku, Roppongi")
         self.assertIn("Nishi-Shinjuku", family["hook"])
         page = self.client.get("/pages/tokyo-nishi-shinjuku-apartments.html")
         self.assertEqual(page.status_code, 200)
@@ -3275,7 +3281,7 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn("Kitchen", app.EXAMPLE_FIELDS["must"])
         self.assertIn("No car", app.EXAMPLE_FIELDS["must"])
         for card in ("london-quiet-romantic-getaway", "new-york-quiet-romantic-getaway",
-                     "santorini-caldera-view-hotels", "iceland-luxury-with-ocean-view",
+                     "santorini-caldera-view-hotels", "reykjavik-harbor-luxury-hotels",
                      "marrakech-luxury-riad-hotels", "bangkok-pet-friendly", "maui-with-private-pool"):
             self.assertIn(card, home, card)
         self.assertNotIn("london-budget-hotels.html", home)
@@ -3310,11 +3316,11 @@ class SmokeTests(unittest.TestCase):
             self.assertFalse(os.path.isfile(app.curated_path(old)), old)
         renamed = {
             "bali-family-friendly-with-kitchen": "bali-nusa-dua-kitchenette-suites",
-            "maldives-family-friendly-with-kitchen": "maldives-kids-club-short-boat",
+            "maldives-family-friendly-with-kitchen": "maldives-kids-club-islands",
             "london-budget-hotels": "london-central-premier-inns",
             "london-budget-under-200night": "london-central-premier-inns",
-            "manhattan-luxury-hotels": "manhattan-upper-east-side-luxury",
-            "new-york-luxury-with-ocean-view": "manhattan-upper-east-side-luxury",
+            "manhattan-luxury-hotels": "manhattan-park-or-river-luxury",
+            "new-york-luxury-with-ocean-view": "manhattan-park-or-river-luxury",
             "paris-with-private-pool": "paris-shared-palace-pools",
             "paris-city-center-walkable": "paris-on-foot-marais-pantheon",
         }
@@ -3364,7 +3370,7 @@ class SmokeTests(unittest.TestCase):
         paths += [f"/destinations/{token}" for token in ("bali", "barcelona", "dubai", "lisbon", "london", "los-angeles",
                                                         "new-york", "osaka", "split", "tokyo", "vienna", "maldives")]
         paths += [f"/pages/{slug}.html" for slug in ("bali-nusa-dua-kitchenette-suites", "london-two-bedroom-kitchen-apartments",
-                                                     "maldives-kids-club-short-boat", "vienna-stadtpark-apartments", "sydney-the-rocks-apartments")]
+                                                     "maldives-kids-club-islands", "vienna-stadtpark-apartments", "sydney-the-rocks-apartments")]
         for path in paths:
             response = self.client.get(path)
             self.assertEqual(response.status_code, 200, path)
@@ -3373,6 +3379,67 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("<h1 class=\"trip-title\">Central London Apartments, Two Closed Bedrooms</h1>", page)
         self.assertIn('"name": "Central London Apartments, Two Closed Bedrooms"', page)
         self.assertIn('rel="canonical" href="https://www.tripassembler.com/pages/london-two-bedroom-kitchen-apartments.html"', page)
+
+
+    def test_content_rewrite_1201_titles_redirects_and_prague_merge(self):
+        path = os.path.join(os.path.dirname(app.__file__), "content", "redirects.json")
+        with open(path, encoding="utf-8") as handle:
+            table = json.load(handle)
+        renamed = {
+            "banff-city-center-walkable": "banff-avenue-walkable",
+            "brighton-beach-hotels-under-300": "brighton-seafront-and-lanes-hotels",
+            "iceland-luxury-with-ocean-view": "reykjavik-harbor-luxury-hotels",
+            "lisbon-budget-under-200night": "lisbon-under-200-baixa-saldanha",
+            "london-thames-luxury-hotels": "london-river-park-mayfair-luxury",
+            "london-luxury-with-ocean-view": "london-river-park-mayfair-luxury",
+            "maldives-kids-club-short-boat": "maldives-kids-club-islands",
+            "maldives-family-friendly-with-kitchen": "maldives-kids-club-islands",
+            "maldives-short-boat-resorts": "maldives-no-dogs-short-boat-resorts",
+            "maldives-pet-friendly": "maldives-no-dogs-short-boat-resorts",
+            "manhattan-upper-east-side-luxury": "manhattan-park-or-river-luxury",
+            "prague-river-view-hotels": "prague-hotels-with-a-spa-pool",
+            "prague-luxury-with-ocean-view": "prague-hotels-with-a-spa-pool",
+            "dubrovnik-lapad-budget-hotels": "dubrovnik-under-200-may-october",
+            "dubrovnik-budget-under-200night": "dubrovnik-under-200-may-october",
+        }
+        for old, new in renamed.items():
+            self.assertEqual(table.get(old), new, old)
+            response = self.client.get(f"/pages/{old}.html", follow_redirects=False)
+            self.assertEqual(response.status_code, 301, old)
+            self.assertEqual(response.headers["location"], f"/pages/{new}.html", old)
+            followed = self.client.get(f"/pages/{old}.html", follow_redirects=True)
+            self.assertEqual(followed.status_code, 200, old)
+        self.assertNotIn("prague-river-view-hotels", table.values())
+        self.assertFalse(os.path.isfile(app.curated_path("prague-river-view-hotels")))
+
+        titles = {
+            "maldives-kids-club-islands": "Maldives Kids' Club Islands: Kuda Huraa, Meeru, Kuramathi",
+            "maldives-no-dogs-short-boat-resorts": "No Dogs in the Maldives: Kurumba, Baros, Taj Exotica",
+            "maldives-midrange-resorts": "Maldives Two-Bedroom Rates: Bandos, Kandima, Kuramathi",
+            "prague-hotels-with-a-spa-pool": "Prague Hotel Spa Pools: Four Seasons, Mandarin, Alchymist",
+            "lisbon-chiado-apartments": "Lisbon Kitchens: Chiado, Bairro Alto, Príncipe Real",
+            "reykjavik-harbor-luxury-hotels": "Reykjavík Harbor Hotels: Edition, Tower Suites, Canopy",
+            "dubrovnik-under-200-may-october": "Dubrovnik under $200 in May or October, Not July",
+        }
+        for slug, title in titles.items():
+            page = self.client.get(f"/pages/{slug}.html")
+            self.assertEqual(page.status_code, 200, slug)
+            self.assertIn(f'<h1 class="trip-title">{html.escape(title)}</h1>', page.text)
+            self.assertIn(f'"@type": "TouristTrip"', page.text)
+            self.assertIn(f'"name": "{title}"', page.text)
+            self.assertIn(f'rel="canonical" href="https://www.tripassembler.com/pages/{slug}.html"', page.text)
+        prague = self.client.get("/pages/prague-hotels-with-a-spa-pool.html").text
+        self.assertIn("The Four Seasons is the only one of the three with a Vltava view", prague)
+        self.assertNotIn("Hotel Kings Court", prague)
+        midrange = app.load_curated("maldives-midrange-resorts")
+        self.assertNotIn("short boat from Male", midrange["summary"])
+        self.assertNotIn("Speedboat resorts", midrange["hook"])
+        photo = self.client.get("/photos/iceland-luxury-with-ocean-view.jpg", follow_redirects=False)
+        self.assertEqual(photo.status_code, 301)
+        self.assertEqual(photo.headers["location"], "/photos/reykjavik-harbor-luxury-hotels.jpg")
+        river_photo = self.client.get("/photos/prague-river-view-hotels.jpg", follow_redirects=False)
+        self.assertEqual(river_photo.status_code, 301)
+        self.assertEqual(river_photo.headers["location"], "/photos/prague-hotels-with-a-spa-pool.jpg")
 
 
 def trip_seo_blurbs():

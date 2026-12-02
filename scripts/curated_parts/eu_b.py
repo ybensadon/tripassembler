@@ -380,10 +380,10 @@ add(trip(
         "Molitor, by the Bois de Boulogne, is another famous shared pool and it is not a private one either. It sits on the nature page because of the park.",
     ],
     faqs=[
-        faq("Is there a central hotel with a pool in the room?", "Not among established hotels I would book. Treat a suite 'plunge pool' as unverified until you have the current floor plan, and assume it is a bathtub with a view."),
+        faq("Is there a central hotel with a pool in the room?", "Not among established hotels on this list. Treat a suite 'plunge pool' as unverified until you have the current floor plan, and assume it is a bathtub with a view."),
         faq("Can we book the pool just for us?", "Some of these spas hire the water for events. That is a buyout with a price to match. It is not a feature of the room."),
         faq("Which pool is the real swim?", "All three are shared. Crillon is the most central. Peninsula is the one people mean when they say the pool is worth the hotel. Royal Monceau is the design piece next to a quiet park."),
-        faq("What if it has to be private?", "Leave the arrondissements. A rented house in the Île-de-France or on the Normandy coast is the honest next step. I am not naming a villa from a listing photo."),
+        faq("What if it has to be private?", "Leave the arrondissements. A rented house in the Île-de-France or on the Normandy coast is the honest next step. This page does not name a villa from a listing photo."),
     ],
     map_places=[
         stop("Place de la Concorde", "Paris", "France", "Place de la Concorde"),
@@ -906,7 +906,7 @@ add(trip(
     ],
     faqs=[
         faq("Can I swim laps in the centro?", "Not at de Russie. The hydro-pool is a soak. For laps, you want Cavalieri's outdoor pool, in season, as a guest. Day passes exist and they are limited."),
-        faq("Is there a villa with a private pool nearby?", "There are rentals outside the walls, toward the Appia Antica and the countryside. I am not naming one. Ask for a current dated photo of that pool, and assume you will want a car."),
+        faq("Is there a villa with a private pool nearby?", "There are rentals outside the walls, toward the Appia Antica and the countryside. This page does not name one. Ask for a current dated photo of that pool, and assume you will want a car."),
         faq("Is de Russie worth it without a real pool?", "Yes. The garden and the location are the hotel. The hydro-pool is a spa extra, and it is shared."),
         faq("How awkward is the taxi from Cavalieri?", "About 20 minutes to Piazza del Popolo in ordinary traffic, longer at rush hour. Count a taxi each way if you eat in the centro. That fare is part of choosing the swim."),
     ],

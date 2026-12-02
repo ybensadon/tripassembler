@@ -122,7 +122,8 @@ def git_dates(path):
     rel = os.path.relpath(path, ROOT_DIR)
     if rel.startswith(".."):
         return None
-    out = _git("log", "--follow", "--format=%cs", "--", rel)
+    # Author date is kept by git am; committer date is rewritten to "now".
+    out = _git("log", "--follow", "--format=%as", "--", rel)
     if not out:
         return None
     days = [parse_iso(line) for line in out.splitlines()]

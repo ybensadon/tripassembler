@@ -6,10 +6,10 @@ Pure data and helpers. app.py renders the HTML.
 - Photos are verified Unsplash picks (Unsplash License), hotlinked from
   images.unsplash.com with the photographer credited and
   utm_source=tripassembler&utm_medium=referral on both credit links.
-- Climate is one qualitative season per month, read from the hand-written
+- Climate is one qualitative season per month, read from the
   "when to go" copy in hub_copy.py. A month that copy does not describe is
   "n" (not covered). No temperatures or rainfall figures are invented.
-- Guide sections are the hand-written hub_copy paragraphs, split by topic.
+- Guide sections are the hub_copy paragraphs, split by topic.
 - Topic tags come from each trip's own fields (who it is for, its
   constraints, its hook, and its nightly budget), not from the title.
 """

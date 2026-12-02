@@ -1,4 +1,4 @@
-"""Hand-written introductions for destination hubs.
+"""Introductions for destination hubs.
 
 Each entry is original prose for one city: when to go, where to stay,
 how to get around, and what the budget feels like. No prices and no
