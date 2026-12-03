@@ -35,7 +35,7 @@ Shared links use `utm_source=share` and `utm_medium` of `gmail`, `whatsapp`, `sm
 
 Facebook app id used only for Messenger on a desktop browser (`facebook.com/dialog/send`). Phones open the Messenger app with `fb-messenger://` and do not need this. When it is unset, Messenger is hidden on desktop and still shown on a phone.
 
-Counts are stored in SQLite next to `INDEX_FILE` (`social_proof.sqlite` on the persistent disk). The anonymous ID is salted and hashed. Raw IP addresses are not stored. Records are deleted after 400 days.
+Counts are stored in SQLite on the persistent pages disk (`social_proof.sqlite` under `PAGES_DIR`, or `SOCIAL_PROOF_DB`). The anonymous ID is salted and hashed. Raw IP addresses are not stored. Records are deleted after 400 days.
 
 ### `UNSPLASH_ACCESS_KEY`
 
@@ -59,7 +59,7 @@ Unsplash calls are counted per hour against `UNSPLASH_HOURLY_LIMIT` (default 50,
 
 Stops without coordinates are geocoded with OpenStreetMap Nominatim (at most one request a second, cached permanently in `geocode_cache.sqlite` under `PAGES_DIR`, including misses). The map keeps the OpenStreetMap attribution. `GEOCODE_CACHE` overrides that database.
 
-Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, `SITE_OWNER_NAME`, `CONTACT_EMAIL`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path. `COORD_CACHE` overrides the Wikipedia coordinate cache.
+Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, `SITE_OWNER_NAME`, `CONTACT_EMAIL`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path. Wikipedia image and coordinate caches default to `wiki_image_cache.json` and `coord_cache.json` under `PAGES_DIR`. `WIKI_CACHE` and `COORD_CACHE` override those paths.
 
 ## Quality gate for visitor trips
 
@@ -74,7 +74,7 @@ Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, 
 | `QUALITY_EXTRA_DENYLIST` | none | Extra comma-separated words to reject, on top of the short built-in list. |
 | `GONE_FILE` | `content/gone.json` | Slugs that answer 410 Gone (tests and spam removed after review). |
 
-Visitor ids are hashed with a key derived from `FORM_TOKEN_SECRET` (or `OPENAI_API_KEY`); raw IPs are never stored or logged. Decisions are stored in the index and in `pages/.trip-quality.json` next to the pages, so they survive a lost `index.json`. Counters reset on restart.
+Visitor ids are hashed with a key derived from `FORM_TOKEN_SECRET` (or `OPENAI_API_KEY`); raw IPs are never stored or logged. Decisions are stored in `index.json` and in `.trip-quality.json`, both under `PAGES_DIR` on the persistent disk, so a deploy does not wipe them. `INDEX_FILE` overrides the index path. On startup, a leftover `index.json` from the old deploy directory is copied onto the disk if the new file is missing, and generated trip HTML that is not in the index is re-registered. Counters reset on restart.
 
 Review existing trips (read only), then apply a reviewed CSV:
 

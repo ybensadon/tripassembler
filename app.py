@@ -13,9 +13,11 @@ import logging
 import os
 import re
 import secrets
+import shutil
 import tempfile
 import threading
 import time
+from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 
 import social_proof
@@ -170,8 +172,29 @@ CONTENT_DIR = os.path.join(ROOT_DIR, "content", "trips")
 STYLES_PATH = os.path.join(STATIC_DIR, "styles.css")
 HOME_TEMPLATE = os.path.join(STATIC_DIR, "home.html")
 
-PAGES_DIR = os.getenv("PAGES_DIR", "/opt/render/project/src/pages")
-INDEX_FILE = os.getenv("INDEX_FILE", "/opt/render/project/src/index.json")
+DEFAULT_PAGES_DIR = "/opt/render/project/src/pages"
+LEGACY_INDEX_FILE = "/opt/render/project/src/index.json"
+LEGACY_SOCIAL_PROOF_DB = "/opt/render/project/src/social_proof.sqlite"
+LEGACY_WIKI_CACHE = "/opt/render/project/src/wiki_image_cache.json"
+LEGACY_COORD_CACHE = "/opt/render/project/src/coord_cache.json"
+
+
+def pages_dir_from_env(environ=None):
+    env = environ if environ is not None else os.environ
+    return (env.get("PAGES_DIR") or "").strip() or DEFAULT_PAGES_DIR
+
+
+def index_path_from_env(environ=None, pages_dir=None):
+    """INDEX_FILE when set, otherwise index.json on the persistent pages disk."""
+    env = environ if environ is not None else os.environ
+    explicit = (env.get("INDEX_FILE") or "").strip()
+    if explicit:
+        return explicit
+    return os.path.join(pages_dir or pages_dir_from_env(env), "index.json")
+
+
+PAGES_DIR = pages_dir_from_env()
+INDEX_FILE = index_path_from_env()
 # Hosts that publish as one origin. Plain http on any of them is a duplicate of this URL.
 _PRODUCTION_HOSTS = frozenset({
     "tripassembler.com",
@@ -489,9 +512,8 @@ def _default_wiki_cache():
     env = os.getenv("WIKI_CACHE")
     if env:
         return env
-    parent = os.path.dirname(PAGES_DIR)
-    if parent and os.path.isdir(parent) and os.path.realpath(parent) != os.path.realpath(ROOT_DIR):
-        return os.path.join(parent, "wiki_image_cache.json")
+    if PAGES_DIR:
+        return os.path.join(PAGES_DIR, "wiki_image_cache.json")
     return os.path.join(tempfile.gettempdir(), "tripassembler_wiki_cache.json")
 
 
@@ -511,6 +533,22 @@ def save_index(data):
         os.makedirs(directory, exist_ok=True)
     with open(INDEX_FILE, "w") as f:
         json.dump(data, f, indent=2)
+
+
+def copy_if_missing(src, dest):
+    """Copy a legacy state file onto the disk. Never overwrites an existing dest."""
+    if not src or not dest:
+        return False
+    src_abs = os.path.abspath(src)
+    dest_abs = os.path.abspath(dest)
+    if src_abs == dest_abs or not os.path.isfile(src_abs) or os.path.exists(dest_abs):
+        return False
+    directory = os.path.dirname(dest_abs)
+    if directory:
+        os.makedirs(directory, exist_ok=True)
+    shutil.copy2(src_abs, dest_abs)
+    log.info("migrated %s onto the persistent disk", os.path.basename(dest_abs))
+    return True
 
 
 # --- Quality gate: who may be indexed, listed or served -----------------------------
@@ -5834,6 +5872,179 @@ def desired_path(path):
                 canon = f"/pages/{target}.html"
                 return canon if canon != original else None
     return cleaned if cleaned != original else None
+
+
+_GENERATED_SLUG_RE = re.compile(r"^.+-\d{12}-[0-9a-f]{4}$", re.I)
+
+
+def migrate_legacy_state():
+    """Move index, social-proof and wiki caches off the deploy directory if needed."""
+    copied = 0
+    if copy_if_missing(LEGACY_INDEX_FILE, INDEX_FILE):
+        copied += 1
+    dest_db = social_proof.db_path()
+    if copy_if_missing(LEGACY_SOCIAL_PROOF_DB, dest_db):
+        copied += 1
+    if copy_if_missing(LEGACY_SOCIAL_PROOF_DB + ".salt", dest_db + ".salt"):
+        copied += 1
+    if copy_if_missing(LEGACY_WIKI_CACHE, WIKI_CACHE_PATH):
+        copied += 1
+    if copy_if_missing(LEGACY_COORD_CACHE, _coord_cache_path()):
+        copied += 1
+    return copied
+
+
+def _created_from_slug(slug):
+    match = re.search(r"-(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})-[0-9a-f]{4}$", slug or "", re.I)
+    if not match:
+        return "", None
+    year, month, day, hour, minute = match.groups()
+    created_at = f"{year}-{month}-{day}"
+    try:
+        created_ts = int(datetime(
+            int(year), int(month), int(day), int(hour), int(minute), tzinfo=timezone.utc
+        ).timestamp())
+    except ValueError:
+        created_ts = None
+    return created_at, created_ts
+
+
+def _title_from_page(path):
+    import trip_scan
+    facts = trip_scan._page_facts(path)
+    title = re.sub(r"\s*[|\u2013-]\s*TripAssembler\s*$", "", facts.get("title") or "").strip()
+    return title, facts
+
+
+def _recovery_visibility(entry):
+    """Keep a stored quality decision. Pre-gate real trips go public; junk stays private."""
+    if entry.get("visibility"):
+        return trip_quality.entry_visibility(entry)
+    import trip_scan
+    reasons = [item for item in trip_scan.reasons_for(entry) if item not in {"orphan_no_record", "already_private"}]
+    if any(item in trip_scan.HARD or item in {"thin_page", "fallback_title", "near_duplicate", "duplicate_of_curated"} for item in reasons):
+        return trip_quality.PRIVATE
+    return trip_quality.PUBLIC
+
+
+def recover_generated_pages():
+    """Re-register generated HTML on disk that is missing from the index.
+
+    Quality-gate visibility is kept when known. Pre-gate pages with no record
+    become public unless flag_test_trips would flag them as test or thin.
+    """
+    import trip_scan
+    if not os.path.isdir(PAGES_DIR):
+        return 0
+    try:
+        protected = set(curated_slugs()) | set(legacy_slugs())
+    except Exception:
+        protected = set()
+    try:
+        redirect_slugs = set(redirects())
+    except Exception:
+        redirect_slugs = set()
+    try:
+        index = load_index()
+    except (OSError, ValueError):
+        index = []
+    if not isinstance(index, list):
+        index = []
+    seen = set()
+    clean = []
+    for item in index:
+        if not isinstance(item, dict):
+            continue
+        slug = str(item.get("slug") or "")
+        if not slug or slug in seen:
+            continue
+        seen.add(slug)
+        clean.append(item)
+    meta = load_quality_meta()
+    added = 0
+    updated_meta = dict(meta) if isinstance(meta, dict) else {}
+    for name in sorted(os.listdir(PAGES_DIR)):
+        if not name.endswith(".html") or name.startswith("."):
+            continue
+        slug = name[:-5]
+        if slug in seen or slug in protected or slug in redirect_slugs:
+            continue
+        if not _SLUG_RE.fullmatch(slug):
+            continue
+        record = updated_meta.get(slug) if isinstance(updated_meta.get(slug), dict) else {}
+        if not record and not _GENERATED_SLUG_RE.fullmatch(slug):
+            continue
+        if is_gone(slug):
+            continue
+        path = os.path.join(PAGES_DIR, slug + ".html")
+        if not os.path.isfile(path) or not _inside(path, PAGES_DIR):
+            continue
+        title, facts = _title_from_page(path)
+        created_at, created_ts = _created_from_slug(slug)
+        entry = {
+            "slug": slug,
+            "title": str(record.get("title") or title or slug.replace("-", " ")),
+            "location": str(record.get("location") or ""),
+            "created_at": str(record.get("created_at") or created_at or ""),
+            "orphan": not bool(record),
+            "on_disk": True,
+            "facts": facts,
+        }
+        if record.get("created_ts") not in (None, ""):
+            entry["created_ts"] = record["created_ts"]
+        elif created_ts is not None:
+            entry["created_ts"] = created_ts
+        for key in ("reasons", "fingerprint", "ip_hash", "session_hash", "engaged_ms"):
+            if record.get(key) not in (None, "", []):
+                entry[key] = record[key]
+        if record.get("visibility"):
+            entry["visibility"] = trip_quality.entry_visibility(record)
+        visibility = _recovery_visibility(entry)
+        stored = {
+            "slug": slug,
+            "title": entry["title"],
+            "location": entry["location"],
+            "created_at": entry["created_at"],
+            "visibility": visibility,
+        }
+        if entry.get("created_ts") is not None:
+            stored["created_ts"] = entry["created_ts"]
+        for key in ("reasons", "fingerprint", "ip_hash", "session_hash", "engaged_ms"):
+            if entry.get(key) not in (None, "", []):
+                stored[key] = entry[key]
+        if visibility == trip_quality.PRIVATE and "reasons" not in stored:
+            scan_reasons = [item for item in trip_scan.reasons_for(entry) if item not in {"orphan_no_record", "already_private"}]
+            if scan_reasons:
+                stored["reasons"] = scan_reasons
+        clean.append(stored)
+        seen.add(slug)
+        updated_meta[slug] = stored
+        added += 1
+    if added:
+        # Newest first, matching persist_assembly.
+        clean.sort(key=lambda item: -(item.get("created_ts") or 0))
+        save_index(clean)
+        with _meta_lock:
+            write_text_atomic(quality_meta_path(), json.dumps(updated_meta, indent=1, sort_keys=True))
+            _meta_cache["key"] = None
+        log.info("re-registered %s generated trip(s) missing from the index", added)
+    return added
+
+
+def prepare_persistent_state():
+    """Startup: keep durable state on the pages disk and recover orphan trips."""
+    os.makedirs(PAGES_DIR, exist_ok=True)
+    migrate_legacy_state()
+    recover_generated_pages()
+
+
+@asynccontextmanager
+async def _app_lifespan(_application):
+    prepare_persistent_state()
+    yield
+
+
+app.router.lifespan_context = _app_lifespan
 
 
 def render_not_found():
