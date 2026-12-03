@@ -22,6 +22,7 @@ _TAG_RE = re.compile(r"<[^>]+>")
 _SCRIPT_RE = re.compile(r"<(script|style)\b.*?</\1>", re.I | re.S)
 _SLUG_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,180}")
 _TEST_SLUG_RE = re.compile(r"^(trip|test|asdf|xxx|qwerty)-\d{8,12}", re.I)
+_OFF_BRIEF_RE = re.compile(r"(?:^|-)retreat(?:-|$)|\bretreats?\b", re.I)
 
 HARD = {"placeholder_title", "placeholder_location", "unsafe_text", "test_slug"}
 THIN_WORDS = 300
@@ -121,6 +122,8 @@ def reasons_for(entry):
         reasons.append("test_slug")
     if tq.text_flags(title) or tq.text_flags(location):
         reasons.append("unsafe_text")
+    if _OFF_BRIEF_RE.search(stem) or _OFF_BRIEF_RE.search(title):
+        reasons.append("off_brief")
     if entry["on_disk"] and entry["facts"]["words"] < THIN_WORDS:
         reasons.append("thin_page")
     if not entry["on_disk"]:

@@ -557,10 +557,15 @@ LIMITER = trip_quality.Limiter()
 _meta_lock = threading.Lock()
 _meta_cache = {"key": None, "data": {}}
 _gone_cache = {"key": None, "slugs": frozenset()}
+_private_cache = {"key": None, "slugs": frozenset()}
 
 
 def gone_file_path():
     return os.getenv("GONE_FILE") or os.path.join(ROOT_DIR, "content", "gone.json")
+
+
+def private_file_path():
+    return os.getenv("PRIVATE_FILE") or os.path.join(ROOT_DIR, "content", "private.json")
 
 
 def quality_meta_path():
@@ -619,6 +624,29 @@ def is_gone(slug):
     return slug in gone_slugs() and slug not in redirects()
 
 
+def listed_private_slugs():
+    """Slugs kept noindex and out of the sitemap via content/private.json."""
+    path = private_file_path()
+    try:
+        stat = os.stat(path)
+        key = (path, stat.st_mtime_ns, stat.st_size)
+    except OSError:
+        key = (path, 0, 0)
+    if _private_cache["key"] != key:
+        protected = set(curated_slugs()) | set(legacy_slugs())
+        _private_cache["slugs"] = trip_quality.load_private(path, protected)
+        _private_cache["key"] = key
+    return _private_cache["slugs"]
+
+
+def is_listed_private(slug):
+    """True for a repo-listed private page. gone and a reviewed 301 win."""
+    slug = str(slug or "").lower()
+    if not slug or is_gone(slug) or slug in redirects():
+        return False
+    return slug in listed_private_slugs()
+
+
 def generated_entries(include_private=False):
     """Visitor-generated trips, newest first. The index is merged with the record
     next to the pages, so a lost index.json does not drop quality decisions.
@@ -656,7 +684,10 @@ def generated_entries(include_private=False):
         slug = str(entry.get("slug") or "")
         if is_gone(slug) or slug in redirects():
             continue
-        entry["visibility"] = trip_quality.entry_visibility(entry)
+        if is_listed_private(slug):
+            entry["visibility"] = trip_quality.PRIVATE
+        else:
+            entry["visibility"] = trip_quality.entry_visibility(entry)
         if include_private or entry["visibility"] == trip_quality.PUBLIC:
             out.append(entry)
     return out
@@ -667,6 +698,8 @@ def disk_page_visibility(slug):
     all (never in the index, never classified) is private: it was never listed."""
     if os.path.isfile(curated_path(slug)):
         return trip_quality.PUBLIC
+    if is_listed_private(slug):
+        return trip_quality.PRIVATE
     record = load_quality_meta().get(slug)
     if isinstance(record, dict) and record.get("visibility"):
         return trip_quality.entry_visibility(record)
@@ -5917,12 +5950,16 @@ def _title_from_page(path):
 
 
 def _recovery_visibility(entry):
-    """Keep a stored quality decision. Pre-gate real trips go public; junk stays private."""
+    """Keep a stored quality decision unless the repo lists the slug as private.
+    Pre-gate real trips go public; junk, retreat-style, or anything
+    flag_test_trips would recommend private stays private."""
+    if is_listed_private(entry.get("slug")):
+        return trip_quality.PRIVATE
     if entry.get("visibility"):
         return trip_quality.entry_visibility(entry)
     import trip_scan
     reasons = [item for item in trip_scan.reasons_for(entry) if item not in {"orphan_no_record", "already_private"}]
-    if any(item in trip_scan.HARD or item in {"thin_page", "fallback_title", "near_duplicate", "duplicate_of_curated"} for item in reasons):
+    if reasons:
         return trip_quality.PRIVATE
     return trip_quality.PUBLIC
 
@@ -6031,11 +6068,92 @@ def recover_generated_pages():
     return added
 
 
+def apply_listed_private():
+    """Mark repo-listed slugs private in the index and quality record, as review_trips would."""
+    slugs = listed_private_slugs()
+    if not slugs:
+        return 0
+    try:
+        index = load_index()
+    except (OSError, ValueError):
+        index = []
+    if not isinstance(index, list):
+        index = []
+    by_slug = {}
+    clean = []
+    for item in index:
+        if not isinstance(item, dict):
+            continue
+        slug = str(item.get("slug") or "")
+        if not slug or slug in by_slug:
+            continue
+        by_slug[slug] = item
+        clean.append(item)
+    loaded_meta = load_quality_meta()
+    meta = dict(loaded_meta) if isinstance(loaded_meta, dict) else {}
+    changed = 0
+    for slug in sorted(slugs):
+        if is_gone(slug) or slug in redirects():
+            continue
+        record = dict(meta[slug]) if isinstance(meta.get(slug), dict) else {}
+        entry = by_slug.get(slug)
+        already = (
+            record.get("visibility") == trip_quality.PRIVATE
+            and (entry is None or entry.get("visibility") == trip_quality.PRIVATE)
+        )
+        if already and record.get("slug") == slug:
+            continue
+        if not entry and not record and not os.path.isfile(os.path.join(PAGES_DIR, slug + ".html")):
+            continue
+        title = str((entry or {}).get("title") or record.get("title") or slug.replace("-", " "))
+        location = str((entry or {}).get("location") or record.get("location") or "")
+        created_at = str((entry or {}).get("created_at") or record.get("created_at") or "")
+        stored = dict(record)
+        stored.update({
+            "slug": slug,
+            "title": title,
+            "location": location,
+            "visibility": trip_quality.PRIVATE,
+        })
+        if created_at:
+            stored["created_at"] = created_at
+        if (entry or {}).get("created_ts") not in (None, ""):
+            stored["created_ts"] = entry["created_ts"]
+        elif record.get("created_ts") not in (None, ""):
+            stored["created_ts"] = record["created_ts"]
+        reasons = list(stored.get("reasons") or [])
+        if not isinstance(reasons, list):
+            reasons = [reasons]
+        if "listed_private" not in reasons:
+            reasons.append("listed_private")
+        stored["reasons"] = reasons
+        meta[slug] = stored
+        if entry is not None:
+            entry["visibility"] = trip_quality.PRIVATE
+            if "listed_private" not in list(entry.get("reasons") or []):
+                entry_reasons = list(entry.get("reasons") or [])
+                entry_reasons.append("listed_private")
+                entry["reasons"] = entry_reasons
+        else:
+            clean.append(dict(stored))
+            by_slug[slug] = stored
+        changed += 1
+    if changed:
+        clean.sort(key=lambda item: -(item.get("created_ts") or 0))
+        save_index(clean)
+        with _meta_lock:
+            write_text_atomic(quality_meta_path(), json.dumps(meta, indent=1, sort_keys=True))
+            _meta_cache["key"] = None
+        log.info("marked %s listed private trip(s)", changed)
+    return changed
+
+
 def prepare_persistent_state():
     """Startup: keep durable state on the pages disk and recover orphan trips."""
     os.makedirs(PAGES_DIR, exist_ok=True)
     migrate_legacy_state()
     recover_generated_pages()
+    apply_listed_private()
 
 
 @asynccontextmanager
