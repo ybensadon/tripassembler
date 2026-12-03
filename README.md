@@ -73,8 +73,9 @@ Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, 
 | `ASSEMBLE_MAX_SAVED_PER_HOUR` | `10` | Saved trips per visitor per hour before a 429. |
 | `QUALITY_EXTRA_DENYLIST` | none | Extra comma-separated words to reject, on top of the short built-in list. |
 | `GONE_FILE` | `content/gone.json` | Slugs that answer 410 Gone (tests and spam removed after review). |
+| `PRIVATE_FILE` | `content/private.json` | Slugs kept `noindex` and out of the sitemap, but still served at 200 for a direct link. Applied on startup so they stay private after a deploy or re-registration. |
 
-Visitor ids are hashed with a key derived from `FORM_TOKEN_SECRET` (or `OPENAI_API_KEY`); raw IPs are never stored or logged. Decisions are stored in `index.json` and in `.trip-quality.json`, both under `PAGES_DIR` on the persistent disk, so a deploy does not wipe them. `INDEX_FILE` overrides the index path. On startup, a leftover `index.json` from the old deploy directory is copied onto the disk if the new file is missing, and generated trip HTML that is not in the index is re-registered. Counters reset on restart.
+Visitor ids are hashed with a key derived from `FORM_TOKEN_SECRET` (or `OPENAI_API_KEY`); raw IPs are never stored or logged. Decisions are stored in `index.json` and in `.trip-quality.json`, both under `PAGES_DIR` on the persistent disk, so a deploy does not wipe them. `INDEX_FILE` overrides the index path. On startup, a leftover `index.json` from the old deploy directory is copied onto the disk if the new file is missing, generated trip HTML that is not in the index is re-registered (retreat-style or otherwise flaggable pages come back private), and slugs in `content/private.json` are marked private. Counters reset on restart.
 
 Review existing trips (read only), then apply a reviewed CSV:
 

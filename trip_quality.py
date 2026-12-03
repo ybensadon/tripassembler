@@ -540,14 +540,14 @@ def entry_visibility(entry):
     return PRIVATE if value == PRIVATE else PUBLIC
 
 
-def load_gone(path, protected=()):
-    """Slugs that answer 410. Curated slugs in the file are ignored."""
+def load_listed_slugs(path, key, protected=()):
+    """Slugs from a repo JSON list. Curated slugs in the file are ignored."""
     try:
         with open(path, encoding="utf-8") as handle:
             data = json.load(handle)
     except (OSError, ValueError):
         return frozenset()
-    items = data.get("gone") if isinstance(data, dict) else data
+    items = data.get(key) if isinstance(data, dict) else data
     if isinstance(items, dict):
         items = list(items)
     if not isinstance(items, list):
@@ -557,3 +557,13 @@ def load_gone(path, protected=()):
         str(item).strip().lower() for item in items
         if str(item).strip() and str(item).strip().lower() not in protected
     )
+
+
+def load_gone(path, protected=()):
+    """Slugs that answer 410. Curated slugs in the file are ignored."""
+    return load_listed_slugs(path, "gone", protected)
+
+
+def load_private(path, protected=()):
+    """Slugs kept noindex and out of the sitemap, but still served at 200."""
+    return load_listed_slugs(path, "private", protected)

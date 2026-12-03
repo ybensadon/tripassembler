@@ -87,6 +87,33 @@ class PathDefaultTests(unittest.TestCase):
         shutil.rmtree(root)
 
 
+class PrivateListTests(unittest.TestCase):
+    def test_repo_private_json_lists_the_three_retreats(self):
+        import trip_quality
+        path = os.path.join(ROOT, "content", "private.json")
+        slugs = trip_quality.load_private(path)
+        self.assertEqual(slugs, frozenset({
+            "creative-retreat-in-cowell-202611271830-7616",
+            "instagram-growth-retreat-in-hohenkirchen-siegertsbrunn-202611222138-3fb4",
+            "seo-business-retreat-in-thurlaston-202611260515-d6c4",
+        }))
+
+    def test_load_private_skips_protected_and_missing_files(self):
+        import trip_quality
+        root = tempfile.mkdtemp(prefix="ta-private-")
+        try:
+            path = os.path.join(root, "private.json")
+            with open(path, "w", encoding="utf-8") as handle:
+                json.dump({"private": ["keep-me-202611201200-abcd", "lisbon-shared-hotel-pools"]}, handle)
+            self.assertEqual(
+                trip_quality.load_private(path, protected={"lisbon-shared-hotel-pools"}),
+                frozenset({"keep-me-202611201200-abcd"}),
+            )
+            self.assertEqual(trip_quality.load_private(os.path.join(root, "missing.json")), frozenset())
+        finally:
+            shutil.rmtree(root)
+
+
 class RecoverPagesTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -103,6 +130,7 @@ class RecoverPagesTests(unittest.TestCase):
     def setUp(self):
         app = self.app
         app._meta_cache["key"] = None
+        app._private_cache["key"] = None
         app._catalog["key"] = None
         app._catalog["items"] = []
         pages = app.PAGES_DIR
@@ -195,6 +223,120 @@ class RecoverPagesTests(unittest.TestCase):
         self.assertEqual(page.status_code, 200)
         self.assertIn("noindex", page.headers["x-robots-tag"])
         self.assertNotIn(slug, self.sitemap())
+
+    def test_repo_listed_retreat_already_public_is_made_private(self):
+        app = self.app
+        slug = "creative-retreat-in-cowell-202611271830-7616"
+        _write_page(app.PAGES_DIR, slug, "Creative Retreat in Cowell")
+        app.save_index([{
+            "slug": slug,
+            "title": "Creative Retreat in Cowell",
+            "visibility": "public",
+            "created_at": "2026-11-27",
+        }])
+        app.save_quality_meta(slug, {"slug": slug, "title": "Creative Retreat in Cowell", "visibility": "public"})
+        self.assertEqual(app.recover_generated_pages(), 0)
+        self.assertEqual(app.apply_listed_private(), 1)
+        entry = {item["slug"]: item for item in app.load_index()}[slug]
+        self.assertEqual(entry["visibility"], "private")
+        self.assertIn("listed_private", entry["reasons"])
+        self.assertEqual(app.apply_listed_private(), 0)
+        page = self.client.get(f"/pages/{slug}.html")
+        self.assertEqual(page.status_code, 200)
+        self.assertIn("noindex", page.headers["x-robots-tag"])
+        self.assertIn('content="noindex', page.text)
+        self.assertNotIn(slug, self.sitemap())
+
+    def test_listed_retreat_with_public_record_stays_private_on_recover(self):
+        app = self.app
+        slug = "seo-business-retreat-in-thurlaston-202611260515-d6c4"
+        _write_page(app.PAGES_DIR, slug, "SEO Business Retreat in Thurlaston")
+        app.save_quality_meta(slug, {
+            "slug": slug,
+            "title": "SEO Business Retreat in Thurlaston",
+            "visibility": "public",
+        })
+        self.assertEqual(app.recover_generated_pages(), 1)
+        entry = app.load_index()[0]
+        self.assertEqual(entry["visibility"], "private")
+        page = self.client.get(f"/pages/{slug}.html")
+        self.assertEqual(page.status_code, 200)
+        self.assertIn("noindex", page.headers["x-robots-tag"])
+        self.assertNotIn(slug, self.sitemap())
+
+    def test_unlisted_retreat_style_page_recovers_private(self):
+        app = self.app
+        slug = "yoga-retreat-in-bali-202611201200-aaaa"
+        _write_page(app.PAGES_DIR, slug, "Yoga Retreat in Bali")
+        self.assertEqual(app.recover_generated_pages(), 1)
+        entry = app.load_index()[0]
+        self.assertEqual(entry["visibility"], "private")
+        self.assertIn("off_brief", entry["reasons"])
+        self.assertNotIn(slug, self.sitemap())
+        self.assertIn("noindex", self.client.get(f"/pages/{slug}.html").headers["x-robots-tag"])
+        rows = {row["slug"]: row for row in trip_scan.scan(app.PAGES_DIR, app.INDEX_FILE)}
+        self.assertEqual(rows[slug]["recommended"], "private")
+        self.assertIn("off_brief", rows[slug]["reasons"])
+
+    def test_real_trips_still_recover_public(self):
+        app = self.app
+        trips = [
+            ("best-coastal-towns-and-villages-in-croatia-202611292317-28c0", "Best Coastal Towns and Villages in Croatia"),
+            ("family-trip-through-vietnam-202611201200-14e8", "Family Trip Through Vietnam"),
+            ("lisbon-apartments-with-kitchens-202611201200-f57f", "Lisbon Apartments With Kitchens"),
+            ("tokyo-walkable-neighborhoods-202611201200-99cc", "Tokyo Walkable Neighborhoods"),
+            ("best-wheelchair-accessible-hotels-in-chicago-202612022154-3463", "Best Wheelchair Accessible Hotels in Chicago"),
+            ("best-walkable-cities-to-explore-in-japan-202612020501-c5eb", "Best Walkable Cities to Explore in Japan"),
+        ]
+        for slug, title in trips:
+            _write_page(app.PAGES_DIR, slug, title)
+        self.assertEqual(app.recover_generated_pages(), len(trips))
+        by_slug = {item["slug"]: item for item in app.load_index()}
+        sitemap = self.sitemap()
+        for slug, title in trips:
+            self.assertEqual(by_slug[slug]["visibility"], "public", slug)
+            self.assertIn(slug, sitemap)
+            page = self.client.get(f"/pages/{slug}.html")
+            self.assertEqual(page.status_code, 200)
+            self.assertNotIn("noindex", page.text.lower())
+            self.assertNotIn("x-robots-tag", {k.lower() for k in page.headers})
+
+    def test_prepare_applies_listed_private_after_recover(self):
+        app = self.app
+        slug = "instagram-growth-retreat-in-hohenkirchen-siegertsbrunn-202611222138-3fb4"
+        _write_page(app.PAGES_DIR, slug, "Instagram Growth Retreat in Hohenkirchen-Siegertsbrunn")
+        app.save_index([{
+            "slug": slug,
+            "title": "Instagram Growth Retreat in Hohenkirchen-Siegertsbrunn",
+            "visibility": "public",
+            "created_at": "2026-11-22",
+        }])
+        app.prepare_persistent_state()
+        entry = {item["slug"]: item for item in app.load_index()}[slug]
+        self.assertEqual(entry["visibility"], "private")
+        page = self.client.get(f"/pages/{slug}.html")
+        self.assertEqual(page.status_code, 200)
+        self.assertIn("noindex", page.headers["x-robots-tag"])
+        self.assertNotIn(slug, self.sitemap())
+
+    def test_curated_slug_in_private_file_is_ignored(self):
+        app = self.app
+        slug = "lisbon-shared-hotel-pools"
+        previous = os.environ.get("PRIVATE_FILE")
+        listed = os.path.join(app.PAGES_DIR, "private-override.json")
+        with open(listed, "w", encoding="utf-8") as handle:
+            json.dump({"private": [slug]}, handle)
+        os.environ["PRIVATE_FILE"] = listed
+        app._private_cache["key"] = None
+        try:
+            self.assertFalse(app.is_listed_private(slug))
+            self.assertEqual(app.disk_page_visibility(slug), "public")
+        finally:
+            if previous is None:
+                os.environ.pop("PRIVATE_FILE", None)
+            else:
+                os.environ["PRIVATE_FILE"] = previous
+            app._private_cache["key"] = None
 
     def test_migrate_then_recover_on_prepare(self):
         app = self.app
