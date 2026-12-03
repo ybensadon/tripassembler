@@ -26,7 +26,10 @@ import trip_scan  # noqa: E402
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--pages-dir", default=os.getenv("PAGES_DIR", "/opt/render/project/src/pages"))
-    parser.add_argument("--index", default=os.getenv("INDEX_FILE", "/opt/render/project/src/index.json"))
+    parser.add_argument(
+        "--index",
+        default=os.getenv("INDEX_FILE") or os.path.join(os.getenv("PAGES_DIR", "/opt/render/project/src/pages"), "index.json"),
+    )
     parser.add_argument("--out", help="write the CSV here instead of stdout (refuses paths inside the pages dir)")
     args = parser.parse_args(argv)
 

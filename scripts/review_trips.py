@@ -29,7 +29,10 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("csv", help="reviewed CSV")
     parser.add_argument("--pages-dir", default=os.getenv("PAGES_DIR", "/opt/render/project/src/pages"))
-    parser.add_argument("--index", default=os.getenv("INDEX_FILE", "/opt/render/project/src/index.json"))
+    parser.add_argument(
+        "--index",
+        default=os.getenv("INDEX_FILE") or os.path.join(os.getenv("PAGES_DIR", "/opt/render/project/src/pages"), "index.json"),
+    )
     parser.add_argument("--gone", default=os.environ.get("GONE_FILE") or os.path.join(ROOT, "content", "gone.json"))
     parser.add_argument("--redirects", default=os.path.join(ROOT, "content", "redirects.json"))
     parser.add_argument("--apply", action="store_true", help="write the changes (default is a dry run)")

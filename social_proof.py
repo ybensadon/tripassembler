@@ -83,15 +83,18 @@ def label_visible(count):
     return count > 0 and count >= minimum()
 
 
+_DEFAULT_PAGES_DIR = "/opt/render/project/src/pages"
+
+
 def db_path():
+    """SQLite file on the persistent pages disk, unless SOCIAL_PROOF_DB is set."""
     override = (os.getenv("SOCIAL_PROOF_DB") or "").strip()
     if override:
         return override
-    index = os.getenv("INDEX_FILE", "/opt/render/project/src/index.json")
-    parent = os.path.dirname(os.path.abspath(index))
-    if not parent:
-        parent = tempfile.gettempdir()
-    return os.path.join(parent, "social_proof.sqlite")
+    pages = (os.getenv("PAGES_DIR") or "").strip() or _DEFAULT_PAGES_DIR
+    if pages:
+        return os.path.join(pages, "social_proof.sqlite")
+    return os.path.join(tempfile.gettempdir(), "social_proof.sqlite")
 
 
 def _salt_path():

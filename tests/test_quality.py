@@ -363,7 +363,7 @@ class GateTests(unittest.TestCase):
     def test_private_survives_a_lost_index(self):
         body = self.finish(self.post(engaged=2000, **GOOD))
         slug = body["redirect"].rsplit("/", 1)[-1][:-5]
-        os.remove(app.INDEX_FILE)  # index.json lives outside the persistent disk
+        os.remove(app.INDEX_FILE)  # quality meta on the disk still has the decision
         self.assertNotIn(slug, self.sitemap())
         self.assertIn("noindex", self.client.get(body["redirect"]).headers["x-robots-tag"])
 
