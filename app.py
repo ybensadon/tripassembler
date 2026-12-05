@@ -444,6 +444,7 @@ Rules:
   Fly, train, or Either: the first point is the arrival airport where the traveler lands (name and IATA code from best_airports), then the on-the-ground stops. Do not include the traveler's origin city, home airport, departure airport, or any overseas connection.
   Drive: on-the-ground stops only. Do not put the From city in map_places. The page adds that From location as the first map point, then follows these stops.
 - The title is a real search query, about 34 to 44 characters, with no brand name and no poetic wording.
+- State each fact once, in the section where it fits best, and do not repeat it elsewhere. A ticket name or price (an airport train pass), a warning (no luggage storage), a transit tip, or a best-time note goes in one place only: getting_there for arrival, transport for local transit, budget_notes for money, the matching day for a stop, tips for what no other section covers. Other sections may point to it in a few words without restating the detail. Do not write the same sentence into summary, tips, transport, and a day.
 - Do not include a destination-wide hero image.
 - JSON only.
 
@@ -2888,27 +2889,6 @@ def _labeled_bits(pairs):
     return "".join(bits)
 
 
-def facts_to_html(assembly):
-    budget = assembly.get("budget") if isinstance(assembly.get("budget"), dict) else {}
-    lodging = budget.get("lodging_per_night") or assembly.get("budget_lodging") or ""
-    daily = budget.get("per_day_total") or assembly.get("budget_daily") or ""
-    money = " · ".join(
-        bit for bit in (
-            f"{lodging} lodging" if str(lodging).strip() else "",
-            f"{daily} per day" if str(daily).strip() else "",
-        ) if bit
-    )
-    length = assembly.get("length_label") or (
-        trip_seo.plural(assembly.get('nights'), "night") if assembly.get("nights") else ""
-    )
-    return _labeled_bits((
-        ("Who it's for", assembly.get("who")),
-        ("Best time", assembly.get("best_time")),
-        ("Suggested length", length),
-        ("Budget", money),
-    ))
-
-
 def _stops_label(value):
     text = " ".join(str(value or "").split())
     low = text.lower()
@@ -2949,8 +2929,14 @@ def plan_from_link(location):
 def getting_there_to_html(assembly):
     """Origin-specific when a traveler origin is stored. Curated pages stay general."""
     block = assembly.get("getting_there") if isinstance(assembly, dict) else None
+    transport = " ".join(str((assembly or {}).get("transport") or "").split()) if isinstance(assembly, dict) else ""
     if not isinstance(block, dict):
-        return ""
+        if not transport:
+            return ""
+        return (
+            '<div class="card" id="getting-around"><h2>Getting around</h2>'
+            f"<p>{esc(transport)}</p></div>"
+        )
     origin = traveler_origin(assembly)
     mode = normalize_mode(block.get("travel_mode") or assembly.get("travel_mode"))
     priority = normalize_priority(block.get("flight_priority") or assembly.get("flight_priority"))
@@ -2967,14 +2953,20 @@ def getting_there_to_html(assembly):
         recommendation.get("reason") or recommendation.get("mode")
     )
     if not any((origin, has_airports, has_flights, drive, transfer, tips, has_reason, priority)):
-        return ""
+        if not transport:
+            return ""
+        return (
+            '<div class="card" id="getting-there"><h2>Getting around</h2>'
+            f"<p>{esc(transport)}</p></div>"
+        )
 
     attrs = ""
     if origin:
         attrs += f' data-origin="{esc(origin)}"'
     if priority:
         attrs += f' data-flight-priority="{esc(priority)}"'
-    parts = [f'<div class="card getting-there" id="getting-there"{attrs}>', "<h2>Getting there</h2>"]
+    heading = "Getting there &amp; around" if transport else "Getting there"
+    parts = [f'<div class="card getting-there" id="getting-there"{attrs}>', f"<h2>{heading}</h2>"]
     if origin:
         parts.append(f'<p class="getting-origin"><strong>From</strong> {esc(origin)}</p>')
     if priority and mode != "drive":
@@ -3091,6 +3083,8 @@ def getting_there_to_html(assembly):
     if tip_items:
         parts.append("<h3>Booking tips</h3><ul>" + "".join(tip_items) + "</ul>")
 
+    if transport:
+        parts.append(f'<h3 id="getting-around">Getting around</h3><p>{esc(transport)}</p>')
     parts.append(plan_from_link(assembly.get("location")))
     parts.append("</div>")
     return "".join(parts)
@@ -3140,17 +3134,6 @@ def apply_traveler(assembly, fields):
     assembly["travel_mode"] = mode
     assembly["flight_priority"] = priority
     return assembly
-
-
-def neighborhoods_to_html(items):
-    parts = []
-    for item in items or []:
-        if not isinstance(item, dict) or not item.get("name"):
-            continue
-        parts.append(f"<h3>{esc(item.get('name'))}</h3><p>{esc(item.get('why'))}</p>")
-    if not parts:
-        return ""
-    return '<div class="card"><h2>Where to stay</h2>' + "".join(parts) + "</div>"
 
 
 def attractions_to_html(items):
@@ -3226,20 +3209,6 @@ def food_to_html(items):
     if not parts:
         return ""
     return '<div class="card"><h2>Food and drink</h2><ul>' + "".join(parts) + "</ul></div>"
-
-
-def tips_to_html(items):
-    parts = []
-    for item in items or []:
-        text = item if isinstance(item, str) else ""
-        if isinstance(item, dict):
-            text = item.get("text") or item.get("tip") or ""
-        text = " ".join(str(text or "").split())
-        if text:
-            parts.append(f"<li>{esc(text)}</li>")
-    if not parts:
-        return ""
-    return '<div class="card"><h2>Practical tips</h2><ul>' + "".join(parts) + "</ul></div>"
 
 
 def itinerary_to_html(itinerary):
@@ -4372,38 +4341,17 @@ PAGE_TEMPLATE = """
 {nav_html}
 <main class="trip-layout {layout_class}">
   <div class="trip-main">
-    <div id="overview">
-      {glance_html}
-      <div class="card">
-        <h2>Key constraints</h2>
-        <p>{constraints}</p>
-        <p>{summary}</p>
-        {facts_html}
-      </div>
-    </div>
+    {overview_html}
     <div class="itinerary-block" id="itinerary">
-      <h2>Suggested Itinerary</h2>
       {itinerary_html}
       {open_route_html}
     </div>
     {getting_there_html}
-    {neighborhoods_html}
-    <div class="card" id="stays">
-      <h2>Recommended Stays</h2>
-      {hotels_html}
-    </div>
+    {stays_html}
     {attractions_html}
     {routes_html}
-    <div class="card">
-      <h2>Getting Around</h2>
-      <p>{transport}</p>
-    </div>
     {food_html}
     {tips_html}
-    <div class="card">
-      <h2>Budget Notes</h2>
-      <p>{budget_notes}</p>
-    </div>
     {faqs_html}
     {more_city_html}
     {related_html}
@@ -5503,12 +5451,6 @@ def build_trip_html(assembly, records, slug):
         )
     else:
         social_extra = '<meta name="twitter:card" content="summary">'
-    raw_constraints = assembly.get("constraints") or []
-    if isinstance(raw_constraints, str):
-        raw_constraints = [raw_constraints]
-    elif not isinstance(raw_constraints, list):
-        raw_constraints = []
-    constraints = ", ".join(str(item) for item in raw_constraints if str(item).strip())
     center = list(points)
     located = trip_geo.lat_lng(assembly)
     if not center and located:
@@ -5531,21 +5473,15 @@ def build_trip_html(assembly, records, slug):
         hero_html=hero_html,
         nav_html=trip_view.nav_html(assembly, actions),
         layout_class=fragments["layout"],
-        glance_html=trip_view.glance_html(assembly, route),
-        constraints=esc(constraints),
-        summary=esc(summary),
-        facts_html=facts_to_html(assembly),
+        overview_html=trip_view.overview_html(assembly, route),
         itinerary_html=itinerary_html,
         open_route_html=fragments["open"],
         getting_there_html=getting_there_to_html(assembly),
-        neighborhoods_html=neighborhoods_to_html(assembly.get("neighborhoods")),
-        hotels_html=hotels_html,
+        stays_html=trip_view.stays_html(assembly, hotels_html),
         attractions_html=attractions_to_html(assembly.get("attractions")),
         routes_html=routes_to_html(assembly.get("scenic_routes")),
-        transport=esc(assembly.get("transport", "")),
         food_html=food_to_html(assembly.get("food")),
-        tips_html=tips_to_html(assembly.get("tips")),
-        budget_notes=esc(assembly.get("budget_notes", "")),
+        tips_html=trip_view.tips_costs_html(assembly),
         faqs_html=faqs_html,
         more_city_html=more_city,
         related_html=related_html,

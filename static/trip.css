@@ -269,7 +269,7 @@
 .trip-page .btn { background: var(--accent); border-radius: 999px; }
 .trip-page .btn:hover { background: var(--accent-dark); }
 
-.day { position: relative; margin: 0 0 48px; scroll-margin-top: 76px; }
+.day { position: relative; margin: 0 0 20px; scroll-margin-top: 76px; }
 .day-kicker {
   margin: 0;
   color: var(--accent);
@@ -279,7 +279,60 @@
   text-transform: uppercase;
 }
 .day-head h2 { margin: 4px 0 0; font-size: 34px; line-height: 1.15; }
-.day-sub { margin: 6px 0 0; color: var(--ink-soft); }
+.day-sub { display: block; margin: 6px 0 0; color: var(--ink-soft); }
+
+/* Fold-out days: every word stays in the HTML, only the display folds. */
+.day-fold > summary {
+  list-style: none;
+  display: block;
+  position: relative;
+  cursor: pointer;
+  padding: 4px 52px 12px 0;
+  border-radius: 12px;
+}
+.day-fold > summary::-webkit-details-marker { display: none; }
+.day-fold > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.day-kicker { display: block; }
+.day-chevron {
+  position: absolute;
+  right: 4px;
+  top: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: var(--sand);
+}
+.day-chevron::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 11px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  transform: rotate(45deg);
+  transition: transform 0.15s ease;
+}
+.day-fold[open] > summary .day-chevron::before { top: 15px; transform: rotate(-135deg); }
+.day-fold:not([open]) > summary { border-bottom: 1px solid var(--line); padding-bottom: 16px; }
+.day-tools { display: flex; justify-content: flex-end; margin: 0 0 12px; }
+.day-tools[hidden] { display: none; }
+.day-toggle {
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.day-toggle:hover { background: var(--sand); }
+.overview-card .glance-grid { margin-bottom: 14px; }
+.overview-built { margin: 0; }
+.overview-built .glance-label { display: inline; margin-right: 6px; }
 .day-stops {
   list-style: none;
   margin: 18px 0 0;
@@ -460,7 +513,7 @@
 
 .map-sheet { display: none; }
 
-#getting-there, #stays, #overview, #itinerary { scroll-margin-top: 76px; }
+#getting-there, #getting-around, #stays, #tips, #overview, #itinerary { scroll-margin-top: 76px; }
 
 @media (max-width: 767px) {
   .trip-hero.has-photo { height: auto; min-height: 460px; }
@@ -526,4 +579,9 @@
 @media print {
   .trip-nav, .map-sheet, .trip-map, .stop-heart, .make-mine { display: none !important; }
   .trip-layout { display: block; }
+  .day-tools, .day-chevron { display: none !important; }
+  .day-fold:not([open]) > .day-body { display: block; }
+}
+@media print {
+  .day-fold::details-content { content-visibility: visible; display: block; }
 }
