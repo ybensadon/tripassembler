@@ -9,8 +9,8 @@ import re
 from urllib.parse import urlencode
 
 DISCLOSURE = (
-    "This plan is AI-generated. We haven't visited these hotels. "
-    "Confirm details and rates with the hotel."
+    "This plan was put together with AI tools. "
+    "Every hotel links to its official site so you can check rates and availability directly."
 )
 FORM_FIELDS = (
     "origin", "where", "budget", "who", "must", "when", "interests", "travel_mode", "flight_priority",

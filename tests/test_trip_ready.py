@@ -78,7 +78,9 @@ class ReadyToBookTest(unittest.TestCase):
     def test_card_html_has_disclosure_checkboxes_and_copy_all(self):
         html_out = trip_ready.book_card_html(trip_ready.book_items(PLAN, "", origin="Boston", mode="fly"))
         self.assertIn('id="book"', html_out)
-        self.assertIn(trip_ready.DISCLOSURE, html_out.replace("&#x27;", "'"))
+        self.assertIn(trip_ready.DISCLOSURE, html_out)
+        self.assertNotIn("haven't visited", html_out)
+        self.assertNotIn("visits or tests", html_out)
         self.assertGreaterEqual(html_out.count('class="book-check"'), 3)
         self.assertIn("Copy all links", html_out)
         self.assertEqual(trip_ready.book_card_html([]), "")
@@ -194,6 +196,9 @@ class EmailTripTest(unittest.TestCase):
         self.assertIn("Day 1: Harbor and Harpa", mail["text"])
         self.assertIn("https://www.hotelborg.is/", mail["text"])
         self.assertIn(trip_ready.DISCLOSURE, mail["text"])
+        self.assertIn(trip_ready.DISCLOSURE, mail["html"])
+        self.assertNotIn("haven't visited", mail["text"])
+        self.assertNotIn("haven't visited", mail["html"])
         self.assertIn("Unsubscribe", mail["html"])
         self.assertRegex(mail["unsub"], r"/email/unsubscribe\?t=[a-f0-9]{32}$")
         # Honeypot: pretend success, send nothing.

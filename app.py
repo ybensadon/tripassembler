@@ -4071,9 +4071,8 @@ def who_behind_html(heading="h2"):
         "built the same way.</p>"
     )
     paragraphs.append(
-        "<p>Hotels on these pages are drawn from public information, such as hotel websites and "
-        "published policies. Nobody associated with TripAssembler visits or tests the hotels. "
-        "Prices, fees, and policies change, so confirm them with the hotel before you book.</p>"
+        "<p>These plans were put together with AI tools. "
+        "Every hotel links to its official site so you can check rates and availability directly.</p>"
     )
     if email:
         href = html.escape("mailto:" + email, quote=True)
