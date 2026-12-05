@@ -3179,6 +3179,79 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("The shared header and footer are styled in site.css.", css)
         self.assertIn(".sheet-body { display: none; }", css)
 
+    def test_maps_links_only_point_at_real_places(self):
+        """Open in Maps is omitted for activity phrases, not for real sights."""
+        self.assertFalse(trip_view.is_mappable_place("Cook dinner"))
+        self.assertFalse(trip_view.is_mappable_place("Back in Osaka by late afternoon"))
+        self.assertFalse(trip_view.is_mappable_place("JR Special Rapid from Osaka to Kyoto"))
+        self.assertFalse(trip_view.is_mappable_place("Take the Gold Runner train to Merced"))
+        self.assertFalse(trip_view.is_mappable_place("Eat what is left in the fridge"))
+        self.assertTrue(trip_view.is_mappable_place("Osaka Castle"))
+        self.assertTrue(trip_view.is_mappable_place("Osaka Castle, Osaka, Japan"))
+        self.assertTrue(trip_view.is_mappable_place("Mirror Lake"))
+        self.assertTrue(trip_view.is_mappable_place("San Francisco International (SFO)"))
+        assembly = {
+            "title": "Osaka kitchen apartments",
+            "location": "Osaka, Japan",
+            "hotels": [{"name": "MIMARU Osaka Namba Station", "area": "Namba"}],
+            "attractions": [
+                {"name": "Osaka Castle"},
+                {"name": "Namba"},
+            ],
+            "itinerary": [
+                {
+                    "day": 2,
+                    "title": "Osaka, not a slogan",
+                    "morning": "Osaka Castle park for an hour outdoors.",
+                    "evening": "Cook dinner. You already ate street food last night.",
+                },
+                {
+                    "day": 3,
+                    "title": "Kyoto, if you want it, by train",
+                    "morning": "JR Special Rapid from Osaka to Kyoto.",
+                    "afternoon": "Back in Osaka by late afternoon. The apartment is the reward.",
+                },
+            ],
+            "map_places": [
+                {
+                    "name": "Osaka Castle",
+                    "city": "Osaka",
+                    "country": "Japan",
+                    "lat": 34.6873,
+                    "lng": 135.5262,
+                },
+            ],
+        }
+        records = app._clean_records(assembly["map_places"], assembly["location"])
+        page = app.build_trip_html(assembly, records, "osaka-maps-places")
+        self.assertIn("<h3>Cook dinner</h3>", page)
+        self.assertIn("<h3>Back in Osaka by late afternoon</h3>", page)
+        self.assertIn("<h3>Osaka Castle</h3>", page)
+        cook = re.search(r"<h3>Cook dinner</h3>.*?</article>", page, re.S).group(0)
+        back = re.search(
+            r"<h3>Back in Osaka by late afternoon</h3>.*?</article>", page, re.S
+        ).group(0)
+        transit = re.search(
+            r"<h3>JR Special Rapid from Osaka to Kyoto</h3>.*?</article>", page, re.S
+        ).group(0)
+        castle = re.search(r"<h3>Osaka Castle</h3>.*?</article>", page, re.S).group(0)
+        self.assertNotIn("maps-link", cook)
+        self.assertNotIn("maps-link", back)
+        self.assertNotIn("maps-link", transit)
+        self.assertIn("maps-link", castle)
+        self.assertIn("query=Osaka+Castle,Osaka,Japan", castle)
+        hrefs = re.findall(r'class="maps-link" href="([^"]+)"', page)
+        queries = [
+            unquote(html.unescape(href).split("query=", 1)[-1].replace("+", " ")).casefold()
+            for href in hrefs
+        ]
+        self.assertTrue(queries)
+        self.assertFalse(any("cook dinner" in query for query in queries))
+        self.assertFalse(any("back in osaka" in query for query in queries))
+        geo = trip_view.geocode_queries(assembly, records)
+        self.assertFalse(any("cook dinner" in query.casefold() for query in geo))
+        self.assertFalse(any("back in osaka" in query.casefold() for query in geo))
+
     def test_nominatim_caches_misses_and_respects_the_pace(self):
         calls = []
 

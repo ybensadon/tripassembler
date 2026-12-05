@@ -147,8 +147,54 @@ def _short_clause(text):
     return clause or text[:52]
 
 
+# Itinerary lines that are instructions, meals, or transit, not a place.
+_ACTIVITY_OPENER = re.compile(
+    r"(?ix)^(?:"
+    r"cook|take|walk|eat|use|return|explore|buy|enjoy|visit|see|"
+    r"head|go|get|catch|ride|board|leave|arrive|spend|have|try|grab|"
+    r"pick\s+up|drop\s+off|continue|make|do|start|finish|"
+    r"shop|browse|wander|stroll|hike|climb|swim|drive|fly|travel|"
+    r"shuttle|unpack|pack|rest|relax|"
+    r"check(?:\s+in|\s+out)|"
+    r"dinner|dining|lunch|breakfast|brunch|supper|"
+    r"back(?:\s+(?:in|to|at))?"
+    r")\b"
+)
+_NOT_A_PLACE = re.compile(
+    r"(?ix)("
+    r"\bfrom\b.+\bto\b"
+    r"|\bafter\s+dark\b"
+    r"|\bby\s+late\b"
+    r"|\beaten\b"
+    r"|\bin\s+the\s+fridge\b"
+    r"|\bfor\s+(?:dinner|lunch|breakfast|fruit|the\s+free)\b"
+    r"|\btrain\s+to\b"
+    r"|\bbus\s+to\b"
+    r")"
+)
+
+
+def is_mappable_place(name, text=""):
+    """True when a Maps search for this stop would land on a real place.
+
+    Activity lines such as 'Cook dinner' or 'Back in Osaka by late afternoon'
+    are not places. A known sight still uses its own label, not this check.
+    """
+    label = _text(name)
+    if len(label) < 2:
+        return False
+    if trip_geo.is_generic_hotel_stop(name, text):
+        return False
+    if _ACTIVITY_OPENER.search(label) or _NOT_A_PLACE.search(label):
+        return False
+    return True
+
+
 def _maps_href(label, encode_place):
-    query = encode_place(_text(label))
+    label = _text(label)
+    if not is_mappable_place(label):
+        return ""
+    query = encode_place(label)
     if not query:
         return ""
     return "https://www.google.com/maps/search/?api=1&query=" + query
@@ -228,7 +274,7 @@ def _stop_html(stop, seq, encode_place):
     info_html = ""
     if info:
         info_html = f'<a class="info-link" href="{info}">Info</a>'
-    maps = _maps_href(stop.get("maps_label") or name, encode_place)
+    maps = _maps_href(stop.get("maps_label"), encode_place)
     maps_html = ""
     if maps:
         maps_html = f'<a class="maps-link" href="{esc(maps)}">Open in Maps</a>'
@@ -376,7 +422,9 @@ def _build_stop(raw, day, places, city, assembly):
         hotel_coords_only = True
     else:
         name = _short_clause(raw["text"])
-        maps_label = name
+        # Only link a Maps search when the title itself is a place, not
+        # a sentence such as "Cook dinner".
+        maps_label = name if is_mappable_place(name, raw["text"]) else ""
         coords = None
     if coords is None and not hotel_coords_only and isinstance(day, dict):
         title = _text(day.get("wiki_title"))
@@ -537,6 +585,8 @@ def geocode_queries(assembly, records):
             if place and place.get("kind") != "hotel" and trip_geo.is_generic_hotel_stop(name, raw["text"]):
                 continue
             if trip_geo.is_generic_hotel_stop(name, raw["text"]) and not place:
+                continue
+            if not place and not is_mappable_place(name, raw["text"]):
                 continue
             add(name)
     return queries[:24]
