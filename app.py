@@ -28,6 +28,7 @@ import trip_quality
 import city_guides
 import trip_seo
 import trip_view
+import trip_ready
 import page_dates
 
 app = FastAPI()
@@ -3133,6 +3134,10 @@ def apply_traveler(assembly, fields):
     assembly["origin"] = origin
     assembly["travel_mode"] = mode
     assembly["flight_priority"] = priority
+    # Everything the visitor submitted, so "Change details" can reopen the form filled.
+    traveler = {key: clean_field(fields.get(key), 160) for key in trip_ready.FORM_FIELDS}
+    traveler.update(origin=origin, travel_mode=mode, flight_priority=priority)
+    assembly["traveler"] = {key: value for key, value in traveler.items() if value}
     return assembly
 
 
@@ -3911,7 +3916,7 @@ PROGRESS_SCRIPT = """
     var ready = document.getElementById("assembleReady");
     function go() {
       if (typeof redirect === "string" && redirect.indexOf("/pages/") === 0) {
-        window.location.href = redirect;
+        window.location.href = redirect + (redirect.indexOf("?") === -1 ? "?new=1" : "&new=1");
       }
     }
     if (!ready) {
@@ -4066,9 +4071,8 @@ def who_behind_html(heading="h2"):
         "built the same way.</p>"
     )
     paragraphs.append(
-        "<p>Hotels on these pages are drawn from public information, such as hotel websites and "
-        "published policies. Nobody associated with TripAssembler visits or tests the hotels. "
-        "Prices, fees, and policies change, so confirm them with the hotel before you book.</p>"
+        "<p>These plans were put together with AI tools. "
+        "Every hotel links to its official site so you can check rates and availability directly.</p>"
     )
     if email:
         href = html.escape("mailto:" + email, quote=True)
@@ -5094,6 +5098,7 @@ def present_trip_page(document, slug):
             document = document.replace("</body>", TRIP_ACTIONS_SCRIPT + "\n</body>", 1)
         else:
             document += "\n" + TRIP_ACTIONS_SCRIPT
+    document = trip_ready.with_email_form(document)
     document = _PROOF_P_RE.sub("", document, count=1)
     label = proof_paragraph(slug)
     if "<!--ta-proof-->" in document:
@@ -5459,7 +5464,7 @@ def build_trip_html(assembly, records, slug):
     body_class = "trip-page cover-photo" if "trip-hero has-photo" in hero_html else "trip-page"
     fragments = trip_view.map_fragments(points, open_url, _map_url, route=len(labels) >= 2)
     actions = trip_actions_block(slug, absolute_public_url(image_url))
-    return PAGE_TEMPLATE.format(
+    page = PAGE_TEMPLATE.format(
         title_tag=esc(document_title(title)),
         meta_desc=esc(desc),
         page_url=esc(page_url),
@@ -5492,6 +5497,12 @@ def build_trip_html(assembly, records, slug):
         map_sheet=fragments["sheet"],
         map_script=fragments["script"],
     )
+    # The fresh-trip panel, Ready to book and the Book tab go in after the page is
+    # built, anchored on the stays card, so the template itself stays as it is.
+    book_items = trip_ready.book_items(
+        assembly, open_url, origin=route["origin"], mode=route["mode"], airport=route["airport"],
+    )
+    return trip_ready.decorate_page(page, slug, assembly, book_items)
 
 
 def persist_assembly(assembly, records, slug="", created_at=None, quality=None):
@@ -6397,7 +6408,7 @@ async def assembling(job_id: str):
     refresh_job(job)
     redirect = str(job.get("redirect") or "")
     if job["status"] == "done" and redirect.startswith("/pages/"):
-        return RedirectResponse(redirect, status_code=303)
+        return RedirectResponse(redirect + ("&" if "?" in redirect else "?") + "new=1", status_code=303)
     body, status = render_assembling(job, job_id)
     return HTMLResponse(body, status_code=status, headers=headers)
 
@@ -6428,6 +6439,87 @@ async def job_status(job_id: str):
 
 def _action_json(body, status_code=200):
     return JSONResponse(body, status_code=status_code, headers={"Cache-Control": "no-store"})
+
+
+EMAIL_LIMITS = trip_ready.EmailLimits()
+
+
+def email_suppressions():
+    return trip_ready.Suppressions(os.path.join(PAGES_DIR, "email-suppressed.json"))
+
+
+def _email_reply(ok, error="", status=200):
+    return JSONResponse({"ok": ok, "error": error}, status_code=status, headers={"Cache-Control": "no-store"})
+
+
+@app.post("/api/trips/{slug}/email")
+async def email_trip(slug: str, request: Request):
+    """Email me this trip: one message to the address typed on the fresh-trip panel."""
+    if not trip_ready.email_enabled():
+        return _email_reply(False, "Email isn't available right now. Copy the link instead.", 404)
+    slug = slug.lower()
+    if not _SLUG_RE.fullmatch(slug) or not disk_page(slug):
+        return _email_reply(False, "We couldn't find that trip.", 404)
+    try:
+        data = await request.json()
+    except Exception:
+        data = None
+    if not isinstance(data, dict):
+        return _email_reply(False, "Enter a valid email address.", 400)
+    if str(data.get("website") or "").strip():
+        return _email_reply(True)
+    address = trip_ready.valid_email(data.get("email"))
+    if not address:
+        return _email_reply(False, "Enter a valid email address.", 400)
+    if data.get("consent") is not True:
+        return _email_reply(False, "Tick the box so we can send it.", 400)
+    page = trip_ready.read_page_data(read_text(os.path.join(PAGES_DIR, slug + ".html")))
+    if page is None:
+        return _email_reply(False, "This trip can't be emailed. Copy the link instead.", 409)
+    key = _quality_key()
+    token = trip_ready.email_token(key, address)
+    if email_suppressions().has(token):
+        return _email_reply(False, "That address unsubscribed from TripAssembler email.", 403)
+    peer = request.client.host if request.client else ""
+    ip_hash = trip_quality.hash_value(key, "ip", trip_quality.client_ip(request.headers, peer))
+    limited = EMAIL_LIMITS.allow(ip_hash, token)
+    if limited:
+        return _email_reply(False, "Too many emails for now. Try again later.", 429)
+    page_url = f"{BASE_URL}/pages/{slug}.html"
+    unsubscribe_url = f"{BASE_URL}/email/unsubscribe?t={token}"
+    subject, body, text = trip_ready.build_email(page, page_url, unsubscribe_url)
+    try:
+        async with httpx.AsyncClient() as http:
+            sent = await trip_ready.send_email(http, address, subject, body, text, unsubscribe_url)
+    except Exception:
+        log.exception("trip email failed for %s", slug)
+        sent = False
+    if not sent:
+        log.warning("trip email not accepted for %s", slug)
+        return _email_reply(False, "We couldn't send it. Try again in a minute.", 502)
+    log.info("trip email sent for %s", slug)
+    return _email_reply(True)
+
+
+@app.api_route("/email/unsubscribe", methods=["GET", "POST"], response_class=HTMLResponse)
+async def email_unsubscribe(t: str = ""):
+    """The email's unsubscribe link, and the one-click List-Unsubscribe POST."""
+    token = (t or "").strip().lower()
+    if re.fullmatch(r"[a-f0-9]{32}", token):
+        email_suppressions().add(token)
+        message = "You're unsubscribed. TripAssembler won't email this address again."
+    else:
+        message = "That unsubscribe link isn't valid. Email info@tripassembler.com and we'll remove you."
+    body = (
+        '<section class="nf-hero"><div class="nf-copy"><p class="eyebrow">Email</p>'
+        f"<h1>Unsubscribe</h1><p>{esc(message)}</p>"
+        f'<div class="nf-actions"><a class="btn-pill btn-accent" href="/">Back to TripAssembler</a></div>'
+        "</div></section>"
+    )
+    response = HTMLResponse(site_shell("Unsubscribe | TripAssembler", body, robots="noindex"))
+    response.headers["Cache-Control"] = "no-store"
+    response.headers["X-Robots-Tag"] = "noindex"
+    return response
 
 
 @app.post("/api/trips/{slug}/action")

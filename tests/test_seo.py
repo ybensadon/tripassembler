@@ -161,6 +161,13 @@ class SeoTests(unittest.TestCase):
         self.assertNotIn("no public inbox", contact.text)
         self.assertIn("Who&rsquo;s behind TripAssembler", about.text)
         self.assertIn("Ada Example", about.text)
+        self.assertIn(
+            "These plans were put together with AI tools. "
+            "Every hotel links to its official site so you can check rates and availability directly.",
+            about.text,
+        )
+        self.assertNotIn("visits or tests", about.text)
+        self.assertNotIn("haven't visited", about.text)
         self.assertIn('href="mailto:hello@example.com"', about.text)
 
     def test_contact_rejects_malformed_email(self):

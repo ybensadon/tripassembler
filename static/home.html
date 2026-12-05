@@ -367,19 +367,31 @@
     } catch (e) {}
   }
 
+  // A link can prefill some fields (Make it mine sends the destination). The
+  // saved draft still fills every field the link left empty. Fields tied to a
+  // destination come back only when the draft was for the same place.
+  var portable = {origin: 1, who: 1, budget: 1, travel_mode: 1, flight_priority: 1};
+  var defaults = {travel_mode: "either", flight_priority: "fewest_stops"};
   function restoreDraft() {
-    var any = false;
-    for (var i = 0; i < fields.length; i++) if (val(fields[i])) any = true;
-    if (any) return;
+    var data;
     try {
       var raw = localStorage.getItem(draftKey);
       if (!raw) return;
-      var data = JSON.parse(raw);
-      for (var j = 0; j < fields.length; j++) {
-        var el = document.getElementById(fields[j]);
-        if (el && data[fields[j]] && !el.value) el.value = data[fields[j]];
-      }
-    } catch (e) {}
+      data = JSON.parse(raw);
+    } catch (e) { return; }
+    if (!data) return;
+    var here = val("where").toLowerCase();
+    var samePlace = !here || String(data.where || "").trim().toLowerCase() === here;
+    for (var j = 0; j < fields.length; j++) {
+      var name = fields[j];
+      var el = document.getElementById(name);
+      var saved = String(data[name] || "").trim();
+      if (!el || !saved) continue;
+      var cur = el.value.trim();
+      var empty = !cur || (defaults[name] && cur === defaults[name]);
+      if (!empty) continue;
+      if (samePlace || portable[name]) el.value = saved;
+    }
   }
 
   var chipButtons = document.querySelectorAll(".chip");

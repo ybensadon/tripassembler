@@ -197,6 +197,45 @@
   font-size: 13px;
   font-weight: 600;
 }
+/* Your trip is ready: shown once, right after /assemble. */
+.ready-panel { border: 1px solid var(--accent); background: var(--accent-soft); }
+.ready-panel .ready-title { font-family: Fraunces, Georgia, serif; font-size: 22px; font-weight: 600; margin: 0 0 6px; }
+.ready-panel .ready-lede { margin: 0 0 14px; color: var(--ink-soft); }
+.ready-email { margin: 0 0 14px; }
+.ready-email > label:first-child { display: block; font-weight: 600; margin-bottom: 6px; }
+.ready-email-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.ready-email-row input { flex: 1 1 220px; min-width: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; font: inherit; }
+.ready-email-row button { border: 0; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; padding: 10px 18px; cursor: pointer; }
+.ready-email-row button:disabled { opacity: .6; cursor: default; }
+.ready-consent { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; color: var(--ink-soft); margin-top: 8px; }
+.ready-email .ready-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.ready-email-status, .ready-status { font-size: 13px; color: var(--ink-soft); margin: 6px 0 0; min-height: 1em; }
+.ready-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ready-btn { border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; font-size: 14px; font-weight: 600; padding: 8px 14px; text-decoration: none; cursor: pointer; }
+.ready-close { margin-left: auto; border: 0; background: none; color: var(--ink-mute); font: inherit; font-size: 13px; cursor: pointer; text-decoration: underline; }
+.is-fresh-trip .make-mine { display: none; }
+
+/* Ready to book */
+.book-disclosure { font-size: 13px; color: var(--ink-soft); background: var(--sand, #F3EDE3); border-radius: 10px; padding: 10px 12px; }
+.book-card h3 { margin: 16px 0 6px; font-size: 15px; }
+.book-list { list-style: none; margin: 0; padding: 0; }
+.book-item { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.book-item:last-child { border-bottom: 0; }
+.book-check { width: 18px; height: 18px; accent-color: var(--accent); margin: 0; }
+.book-title { flex: 1 1 200px; min-width: 0; }
+.book-check:checked + .book-title { text-decoration: line-through; color: var(--ink-mute); }
+.book-link { font-weight: 600; color: var(--accent-dark); white-space: nowrap; }
+.book-url { display: none; }
+.book-tools { margin: 14px 0 0; }
+.book-copy { border: 1px solid var(--line); border-radius: 999px; background: #fff; font: inherit; font-size: 14px; font-weight: 600; padding: 8px 14px; cursor: pointer; }
+.book-status { font-size: 13px; color: var(--ink-soft); }
+#book, #trip-ready { scroll-margin-top: 76px; }
+@media print {
+  .ready-panel, .book-tools { display: none !important; }
+  .book-card { display: block !important; break-inside: avoid; }
+  .book-url { display: block; flex-basis: 100%; font-size: 11px; color: #444; word-break: break-all; }
+}
+
 .trip-page .trip-actions { margin: 0; width: auto; container-type: normal; }
 .trip-page .trip-action-row,
 .trip-page .trip-actions .actions,
