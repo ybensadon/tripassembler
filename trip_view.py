@@ -474,7 +474,78 @@ def _route_start(records, assembly_bits):
     }
 
 
-def _render_section(number, title, summary, tip, built, seq, estimator, encode_place, points):
+def day_fold_html(section_id, kicker, title_html, summary_html, body_html, is_open=False):
+    """One day as a <details> fold. Every word stays in the HTML for crawlers
+    and print; only the display is collapsed. The heading lives in <summary>."""
+    return (
+        f'<section class="day" id="{section_id}">'
+        f'<details class="day-fold"{" open" if is_open else ""}>'
+        f'<summary class="day-head"><span class="day-kicker">{kicker}</span>'
+        f'<h2>{title_html}</h2>{summary_html}<span class="day-chevron" aria-hidden="true"></span></summary>'
+        f'<div class="day-body">{body_html}</div></details></section>'
+    )
+
+
+_DAY_SCRIPT = r"""
+<script id="day-fold-script">
+(function () {
+  var days = [].slice.call(document.querySelectorAll("details.day-fold"));
+  if (!days.length) return;
+  var tools = document.querySelector(".day-tools");
+  var button = document.querySelector("[data-day-toggle]");
+  function sync() {
+    if (!button) return;
+    var all = days.every(function (d) { return d.open; });
+    button.textContent = all ? "Collapse all" : "Expand all";
+    button.setAttribute("aria-expanded", all ? "true" : "false");
+  }
+  if (button) {
+    if (tools) tools.hidden = false;
+    button.addEventListener("click", function () {
+      var all = days.every(function (d) { return d.open; });
+      days.forEach(function (d) { d.open = !all; });
+      sync();
+    });
+    days.forEach(function (d) { d.addEventListener("toggle", sync); });
+    sync();
+  }
+  function openFor(hash) {
+    if (!hash || hash.length < 2) return;
+    var target = null;
+    try { target = document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) { return; }
+    var fold = target && target.closest ? target.closest("details.day-fold") : null;
+    if (fold) fold.open = true;
+  }
+  document.addEventListener("click", function (event) {
+    var link = event.target && event.target.closest ? event.target.closest('a[href^="#"]') : null;
+    if (link) openFor(link.getAttribute("href"));
+  });
+  window.addEventListener("hashchange", function () { openFor(location.hash); });
+  openFor(location.hash);
+  var before = [];
+  window.addEventListener("beforeprint", function () {
+    before = days.map(function (d) { return d.open; });
+    days.forEach(function (d) { d.open = true; });
+  });
+  window.addEventListener("afterprint", function () {
+    days.forEach(function (d, i) { d.open = before[i]; });
+    sync();
+  });
+})();
+</script>
+"""
+
+
+def day_tools_html():
+    """Expand all / Collapse all. Hidden until the script that drives it runs."""
+    return (
+        '<div class="day-tools" hidden>'
+        '<button type="button" class="day-toggle" data-day-toggle aria-expanded="false">Expand all</button>'
+        "</div>"
+    )
+
+
+def _render_section(number, title, summary, tip, built, seq, estimator, encode_place, points, is_open=False):
     items = []
     previous = None
     any_leg = False
@@ -508,18 +579,16 @@ def _render_section(number, title, summary, tip, built, seq, estimator, encode_p
             '<div class="day-note"><span class="note-mark" aria-hidden="true">✦</span>'
             f'<p><strong>Local note.</strong> {esc(tip)}</p></div>'
         )
-    summary_html = f'<p class="day-sub">{esc(summary)}</p>' if summary else ""
+    summary_html = f'<span class="day-sub">{esc(summary)}</span>' if summary else ""
     if isinstance(number, int):
         kicker = f"Day {number}"
         section_id = f"day{number}"
     else:
         kicker = "Route"
         section_id = "route-stops"
-    section = (
-        f'<section class="day" id="{section_id}">'
-        f'<div class="day-head"><p class="day-kicker">{esc(kicker)}</p>'
-        f'<h2>{esc(title)}</h2>{summary_html}</div>'
-        f'<ol class="day-stops">{"".join(items)}</ol>{tip_html}</section>'
+    section = day_fold_html(
+        section_id, kicker, esc(title), summary_html,
+        f'<ol class="day-stops">{"".join(items)}</ol>{tip_html}', is_open,
     )
     return section, seq, any_leg
 
@@ -639,7 +708,7 @@ def timeline_html(assembly, records, encode_place, estimator=None):
         title = _text(day.get("title")) or f"Day {number}"
         section, seq, leg = _render_section(
             number, title, _text(day.get("description")), _text(day.get("tips")),
-            built, seq, estimator, encode_place, points,
+            built, seq, estimator, encode_place, points, is_open=not parts,
         )
         parts.append(section)
         any_leg = any_leg or leg
@@ -665,7 +734,7 @@ def timeline_html(assembly, records, encode_place, estimator=None):
             )
         else:
             section, seq, leg = _render_section(
-                1, "Route", "", "", missing, seq, estimator, encode_place, points,
+                1, "Route", "", "", missing, seq, estimator, encode_place, points, is_open=True,
             )
         parts.append(section)
         any_leg = any_leg or leg
@@ -675,7 +744,8 @@ def timeline_html(assembly, records, encode_place, estimator=None):
             '<p class="leg-note">Walk times are approximate: straight-line distance × 1.3, '
             'at 4.8 km/h. A routing service can replace that estimate.</p>'
         )
-    return "".join(parts) + note, points
+    tools = day_tools_html() if len(parts) > 1 else ""
+    return tools + "".join(parts) + note + (_DAY_SCRIPT if parts else ""), points
 
 
 def _first_sentence(text, limit=96):
@@ -817,34 +887,123 @@ def hero_html(assembly, records, route, points, crumbs="", slug="", updated=""):
     )
 
 
-def _glance_card(label, value):
-    value = _text(value)
-    if not value:
-        return ""
-    return (
+def _budget_text(assembly):
+    budget = assembly.get("budget") if isinstance(assembly.get("budget"), dict) else {}
+    lodging = _text(budget.get("lodging_per_night") or assembly.get("budget_lodging"))
+    daily = _text(budget.get("per_day_total") or assembly.get("budget_daily"))
+    return " · ".join(bit for bit in (
+        f"{lodging} lodging" if lodging else "",
+        f"{daily} per day" if daily else "",
+    ) if bit)
+
+
+def _length_text(assembly):
+    length = _text(assembly.get("length_label"))
+    if not length and assembly.get("nights"):
+        length = trip_seo.plural(assembly.get("nights"), "night")
+    return length
+
+
+def glance_items(assembly):
+    """(label, text) pairs for the Overview. Each fact appears once, in full.
+
+    The ground transfer lives in the Getting there card and the summary in
+    the hero, so neither is repeated here."""
+    assembly = assembly or {}
+    return [
+        ("Who it's for", _text(assembly.get("who"))),
+        ("Best time", _text(assembly.get("best_time"))),
+        ("Suggested length", _length_text(assembly)),
+        ("Budget", _budget_text(assembly)),
+    ]
+
+
+def overview_markup(items, built_html=""):
+    """The one Overview card. `items` are (label, already-escaped html) pairs.
+
+    The hero already shows the summary, so it is not repeated here."""
+    cards = "".join(
         f'<div class="glance"><p class="glance-label">{esc(label)}</p>'
-        f'<p class="glance-value">{esc(value)}</p></div>'
+        f'<p class="glance-value">{value}</p></div>'
+        for label, value in items if str(value or "").strip()
+    )
+    grid = f'<div class="glance-grid">{cards}</div>' if cards else ""
+    built = ""
+    if str(built_html or "").strip():
+        built = (
+            '<p class="overview-built"><span class="glance-label">Built around</span> '
+            f"{built_html}</p>"
+        )
+    return (
+        '<div id="overview"><div class="card overview-card"><h2>Overview</h2>'
+        f"{grid}{built}</div></div>"
     )
 
 
-def glance_html(assembly, route):
-    assembly = assembly or {}
-    budget = assembly.get("budget") if isinstance(assembly.get("budget"), dict) else {}
-    daily = _text(budget.get("per_day_total") or assembly.get("budget_daily"))
-    transfer = ""
-    block = assembly.get("getting_there") if isinstance(assembly.get("getting_there"), dict) else {}
-    ground = block.get("ground_transfer") if isinstance(block.get("ground_transfer"), dict) else {}
-    if ground:
-        transfer = " · ".join(bit for bit in (_text(ground.get("mode")), _text(ground.get("time"))) if bit)
-    cards = "".join((
-        _glance_card("Who it's for", assembly.get("who")),
-        _glance_card("Per day", daily),
-        _glance_card("Getting there", transfer),
-        _glance_card("Best time", _first_sentence(assembly.get("best_time"), 110)),
-    ))
-    if not cards:
+def constraints_text(assembly):
+    raw = (assembly or {}).get("constraints") or []
+    if isinstance(raw, str):
+        raw = [raw]
+    elif not isinstance(raw, list):
+        raw = []
+    items = [_text(item) for item in raw if _text(item)]
+    glue = "; " if any("," in item for item in items) else ", "
+    return glue.join(items)
+
+
+def overview_html(assembly, route=None):
+    items = [(label, esc(value)) for label, value in glance_items(assembly)]
+    return overview_markup(items, esc(constraints_text(assembly)))
+
+
+def _tip_items(assembly):
+    out = []
+    for item in (assembly or {}).get("tips") or []:
+        text = item if isinstance(item, str) else ""
+        if isinstance(item, dict):
+            text = item.get("text") or item.get("tip") or ""
+        text = _text(text)
+        if text:
+            out.append(text)
+    return out
+
+
+def _has_tips_costs(assembly):
+    return bool(_tip_items(assembly) or _text((assembly or {}).get("budget_notes")))
+
+
+def tips_costs_html(assembly):
+    """One card for practical tips and budget notes."""
+    tips = _tip_items(assembly)
+    notes = _text((assembly or {}).get("budget_notes"))
+    if not (tips or notes):
         return ""
-    return f'<div class="glance-grid">{cards}</div>'
+    parts = ['<div class="card" id="tips"><h2>Tips &amp; costs</h2>']
+    if tips:
+        parts.append("<ul>" + "".join(f"<li>{esc(tip)}</li>" for tip in tips) + "</ul>")
+    if notes:
+        parts.append(("<h3>Costs</h3>" if tips else "") + f"<p>{esc(notes)}</p>")
+    parts.append("</div>")
+    return "".join(parts)
+
+
+def stays_html(assembly, hotels_html):
+    """One card: the neighborhoods to stay in, then the properties."""
+    areas = []
+    for item in (assembly or {}).get("neighborhoods") or []:
+        if isinstance(item, dict) and _text(item.get("name")):
+            why = _text(item.get("why"))
+            tail = f" {esc(why)}" if why else ""
+            areas.append(f"<p><strong>{esc(_text(item.get('name')))}.</strong>{tail}</p>")
+    hotels_html = hotels_html or ""
+    if not (areas or hotels_html.strip()):
+        return ""
+    body = ""
+    if areas:
+        body += "<h3>Best neighborhoods</h3>" + "".join(areas)
+        if hotels_html.strip():
+            body += "<h3>Recommended stays</h3>"
+    return f'<div class="card" id="stays"><h2>Where to stay</h2>{body}{hotels_html}</div>'
 
 
 def _plan_href(location):
@@ -873,10 +1032,14 @@ def nav_html(assembly, actions_html):
             continue
         seen.add(number)
         tabs.append(f'<a class="day-tab" href="#day{number}">Day {number}</a>')
-    if (assembly or {}).get("hotels"):
+    if (assembly or {}).get("hotels") or (assembly or {}).get("neighborhoods"):
         tabs.append('<a class="day-tab" href="#stays">Stays</a>')
     if isinstance((assembly or {}).get("getting_there"), dict):
         tabs.append('<a class="day-tab" href="#getting-there">Getting there</a>')
+    elif _text((assembly or {}).get("transport")):
+        tabs.append('<a class="day-tab" href="#getting-around">Getting around</a>')
+    if _has_tips_costs(assembly):
+        tabs.append('<a class="day-tab" href="#tips">Tips &amp; costs</a>')
     mine = _plan_href((assembly or {}).get("location"))
     mine_html = f'<a class="make-mine" href="{esc(mine)}">Make it mine</a>' if mine else ""
     return (
