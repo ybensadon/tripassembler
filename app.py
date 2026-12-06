@@ -30,6 +30,7 @@ import trip_seo
 import trip_view
 import trip_ready
 import page_dates
+import indexnow
 
 app = FastAPI()
 
@@ -5539,6 +5540,7 @@ def persist_assembly(assembly, records, slug="", created_at=None, quality=None):
     index.insert(0, entry)
     save_index(index)
     save_quality_meta(slug, entry)
+    indexnow.notify_published(slug, public=visibility == trip_quality.PUBLIC)
     return f"/pages/{slug}.html"
 
 
@@ -5765,14 +5767,27 @@ def curated_or_disk(slug):
 
 
 def live_page(slug):
-    """A slug that should return 200. Redirect sources stay live only as HTML fallback."""
+    """A slug that should return 200. Redirect sources are not live when their target is."""
     if not _SLUG_RE.fullmatch(slug or ""):
+        return False
+    target = follow_redirect(slug)
+    if target != slug and curated_or_disk(target):
         return False
     if curated_or_disk(slug):
         return True
-    if slug in redirects() and curated_or_disk(follow_redirect(slug)):
-        return False
     return legacy_page(slug)
+
+
+def public_sitemap_slug(slug):
+    """Canonical slug to list in the sitemap, or None for a redirect source or dead page."""
+    if not _SLUG_RE.fullmatch(slug or ""):
+        return None
+    target = follow_redirect(slug)
+    if target != slug and (curated_or_disk(target) or live_page(target)):
+        slug = target
+    if live_page(slug):
+        return slug
+    return None
 
 
 def closest_slug(name):
@@ -6162,7 +6177,7 @@ async def cache_headers(request, call_next):
         # Trip HTML sets a short max-age itself because the saved/shared count is live.
         # A versioned stylesheet sets a longer Cache-Control itself.
         response.headers.setdefault("Cache-Control", "public, max-age=86400")
-    elif path in {"/sitemap.xml", "/robots.txt"}:
+    elif path in {"/sitemap.xml", "/robots.txt", indexnow.KEY_PATH}:
         response.headers.setdefault("Cache-Control", "public, max-age=3600")
     elif path == "/":
         response.headers.setdefault("Cache-Control", "public, max-age=60")
@@ -7982,9 +7997,10 @@ async def sitemap():
     created_lookup = dict(generated_lastmod)
     urls = []
     seen = set()
-    # Curated pages, then legacy HTML that is still the page (not a redirect source).
+    # Curated pages, then legacy HTML. Redirect sources list their final URL once.
     for slug in list(curated_slugs()) + list(legacy_slugs()):
-        if slug in seen or not live_page(slug):
+        slug = public_sitemap_slug(slug)
+        if not slug or slug in seen:
             continue
         seen.add(slug)
         published, modified = trip_date_pair(slug)
@@ -8050,6 +8066,11 @@ async def robots():
         f"Sitemap: {BASE_URL}/sitemap.xml\n"
     )
     return Response(content=body, media_type="text/plain")
+
+
+@app.get(indexnow.KEY_PATH)
+async def indexnow_key():
+    return Response(content=indexnow.key_body(), media_type="text/plain")
 
 
 @app.get("/styles.css")
