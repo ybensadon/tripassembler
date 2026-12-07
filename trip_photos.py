@@ -589,6 +589,82 @@ def trigger_download(photo):
     return ok
 
 
+# Hand-picked city photos are shown on the homepage, city guides, and trip
+# cards, not only as a trip hero. Each one is "used" the first time a page
+# shows it, so those pages queue it here. A single background thread looks up
+# the download_location (cached) and pings it once, inside the hourly limit,
+# so a page view never waits on Unsplash. Tests switch the thread off.
+BACKGROUND_TRACKING = True
+_track = {"pending": {}, "skip": set(), "running": False}
+_track_lock = threading.Lock()
+
+
+def track_display(item):
+    """Queue the one-time download ping for a curated city photo that a page shows."""
+    if not BACKGROUND_TRACKING or not isinstance(item, dict) or not access_key():
+        return False
+    photo_id = photo_id_from_page(item.get("page"))
+    if not photo_id or photo_id in _state["pinged"] or photo_id in _track["skip"]:
+        return False
+    if paused() or calls_left() <= STOP_RESERVE:
+        return False
+    with _track_lock:
+        _track["pending"][photo_id] = item
+        if _track["running"]:
+            return True
+        _track["running"] = True
+    try:
+        threading.Thread(target=_track_worker, name="unsplash-download-pings", daemon=True).start()
+    except RuntimeError:
+        with _track_lock:
+            _track["running"] = False
+        return False
+    return True
+
+
+def _track_worker():
+    try:
+        drain_tracking()
+    except Exception as exc:
+        log.warning("Unsplash download tracking stopped (%s).", type(exc).__name__)
+    finally:
+        with _track_lock:
+            _track["running"] = False
+
+
+def drain_tracking():
+    """Ping every queued photo once. Stops, keeping the rest queued, when the limit is near."""
+    done = 0
+    while True:
+        with _track_lock:
+            if not _track["pending"]:
+                return done
+            photo_id = next(iter(_track["pending"]))
+        if paused() or calls_left() <= STOP_RESERVE:
+            return done
+        if _pinged(photo_id):
+            with _track_lock:
+                _track["pending"].pop(photo_id, None)
+            continue
+        location = lookup_download_location(photo_id)
+        if not location:
+            if paused():
+                return done
+            # No usable download_location (photo gone, or lookup failed): do not retry every render.
+            with _track_lock:
+                _track["pending"].pop(photo_id, None)
+                _track["skip"].add(photo_id)
+            continue
+        if calls_left() <= STOP_RESERVE:
+            return done
+        ok = trigger_download({"provider": "unsplash", "download_location": location, "photo_id": photo_id})
+        if not ok and not _pinged(photo_id):
+            return done
+        with _track_lock:
+            _track["pending"].pop(photo_id, None)
+        done += 1
+
+
 def venue_photo(stop):
     """Hook for a future Google Places venue photo.
 

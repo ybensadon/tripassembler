@@ -3424,6 +3424,7 @@ def render_home(error="", values=None):
         "%%HERO_SLIDES%%": home_hero_html(),
         "%%HOME_TRIPS%%": home_trip_cards_html(),
         "%%HUB_STRIP%%": home_hub_strip_html(),
+        "%%HUB_CREDIT%%": home_hub_credit_html(),
         "%%HUB_LIST%%": home_hub_list_html(),
         "%%MOST_SAVED%%": most_saved_html(),
     })
@@ -6678,6 +6679,7 @@ def home_hero_html():
         else:
             img = f'<img data-src="{src}" data-srcset="{srcset}" sizes="100vw" alt="{alt}" decoding="async">'
         state = ' class="hp-slide is-on"' if first else ' class="hp-slide" aria-hidden="true"'
+        trip_photos.track_display(item)
         who = html.escape(city_guides.photographer_url(item), quote=True)
         site = html.escape(city_guides.unsplash_url(), quote=True)
         slides.append(
@@ -6729,6 +6731,29 @@ def home_hub_strip_html():
     if not chips:
         return ""
     return '<ul class="hp-hub-strip" id="hub-strip">' + "".join(chips) + "</ul>"
+
+
+def home_hub_credit_html():
+    """Credit line for the round city photos in the strip, each name a utm link."""
+    parts = []
+    for token, display, _country in home_hubs():
+        item = city_guides.city_card_photo(token)
+        if not item or not item.get("name") or not item.get("handle"):
+            continue
+        trip_photos.track_display(item)
+        who = html.escape(city_guides.photographer_url(item), quote=True)
+        parts.append(
+            f'{esc(display)}, <a href="{who}" target="_blank" rel="noopener">{esc(item.get("name"))}</a>'
+        )
+    if not parts:
+        return ""
+    site = html.escape(city_guides.unsplash_url(), quote=True)
+    return (
+        '<p class="hp-strip-credit">Photo credits, all on '
+        f'<a href="{site}" target="_blank" rel="noopener">Unsplash</a>: '
+        + " · ".join(parts)
+        + "</p>"
+    )
 
 
 def home_hub_list_html():
@@ -6788,6 +6813,7 @@ def photo_credit_html(item, css="credit"):
     """Photo by NAME on Unsplash, both links with utm_source=tripassembler."""
     if not item:
         return ""
+    trip_photos.track_display(item)
     who = html.escape(city_guides.photographer_url(item), quote=True)
     site = html.escape(city_guides.unsplash_url(), quote=True)
     return (
@@ -7764,6 +7790,7 @@ def saved_card_data(saved, slug):
     photo = city_guides.trip_photo(slug, token)
     photo_data = None
     if photo:
+        trip_photos.track_display(photo)
         photo_data = {
             "src": city_guides.photo_src(photo, 800, 600),
             "name": photo.get("name"),

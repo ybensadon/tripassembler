@@ -28,7 +28,10 @@ from starlette.middleware.gzip import GZipMiddleware
 import app
 import social_proof
 import trip_geo
+import trip_photos
 import trip_view
+
+trip_photos.BACKGROUND_TRACKING = False  # no background pings in tests
 
 
 def form_token(age=30):
