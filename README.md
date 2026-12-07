@@ -47,6 +47,17 @@ A failed API call (non-200, timeout, bad JSON) is not cached. It logs one line, 
 
 When the key is unset, or the API fails, a trip uses its curated city photo, then a Wikipedia photo that is at least 400 pixels wide, or a sand card with the stop name. No weather is invented. Golden hour is shown only when the trip has a real date and coordinates.
 
+### `TA_ADMIN_SECRET`
+
+Turns on the admin review API for visitor-generated trips. **When it is unset or blank, every `/api/admin/*` route answers 404.** Set it in the Render service environment as a secret; never commit it.
+
+Every request needs `Authorization: Bearer <secret>`. The compare is constant-time and the token is never logged. After 8 wrong tokens from one IP, that IP gets `429` (with `Retry-After`) for 10 minutes, even with the right token. The routes send `Cache-Control: no-store` and `X-Robots-Tag: noindex, nofollow`, sit under `/api/` (disallowed in robots.txt) and are not in the sitemap.
+
+- `GET /api/admin/reviews?scope=attention|all&limit=N` lists visitor-generated trips, newest first (default `attention`, limit 50, at most 500). Curated trips and legacy pages are never listed. `attention` is every private trip plus every public trip the review heuristics flag (`trip_quality` and `trip_scan`, the same rules as `scripts/flag_test_trips.py`, plus test-like, gibberish and unsafe text in what the visitor typed), minus trips already decided. Each item has `slug`, `url`, `tier` (`private`/`public`), `reasons`, `created_at`, `title`, `location`, `from`, `to`, `request`, `inputs`, `stops`, `excerpt` and `decision`. Trips saved before this feature have no stored inputs, so `from`, `to`, `request` and `inputs` are `null` for them.
+- `POST /api/admin/reviews/trips/{slug}` with `{"decision": "publish" | "keep_private" | "delete"}`. `publish` makes the trip indexable and puts it in the sitemap and the related, popular and hub lists. `keep_private` keeps (or puts back) `noindex` and keeps it out of those lists. `delete` writes a tombstone and the slug answers `410` from then on, out of the sitemap and every list; the page file stays on the disk. A curated or legacy slug returns `422`, an unknown slug `404`, and a slug listed in `content/private.json` cannot be published (`409`).
+
+Decisions are stored with a UTC timestamp in `.trip-review.json` next to `.trip-quality.json` on the persistent pages disk, so they survive deploys and a decided trip is not queued again. The visitor's form inputs for new trips (From, To, budget, who, must-haves, timing, interests, free-text request) are kept in `.trip-quality.json` only, not in `index.json`.
+
 ### `TRIP_JOB_GEOCODE_BUDGET`
 
 A new trip is streamed from the model, so a long answer is no longer cut off at 45 seconds and silently regenerated; a stall of 30 seconds between chunks, or 100 seconds in total, fails the job. After the model answers, photos, coordinates and hotel previews are fetched at the same time. Nominatim allows one lookup a second, so the job waits on it for at most `TRIP_JOB_GEOCODE_BUDGET` seconds (default 4, `none` to wait for every lookup). The page goes up, and the remaining map pins are looked up in the background and written into the same page file.

@@ -291,6 +291,8 @@ def apply_actions(actions, pages_dir, index_path, gone_path, redirects_path, now
             log.append(f"301 {slug} -> {target}")
         else:
             record = dict(by_slug.get(slug) or meta.get(slug) or {"slug": slug})
+            if isinstance(meta.get(slug), dict) and meta[slug].get("inputs"):
+                record.setdefault("inputs", meta[slug]["inputs"])  # keep what the visitor typed
             record["visibility"] = kind
             record["reviewed"] = stamp or True
             meta[slug] = record

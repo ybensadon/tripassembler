@@ -31,6 +31,7 @@ import trip_view
 import trip_ready
 import page_dates
 import indexnow
+import trip_review
 
 app = FastAPI()
 
@@ -606,17 +607,28 @@ def save_quality_meta(slug, record):
         _meta_cache["key"] = None
 
 
-def gone_slugs():
-    """Slugs that answer 410. Curated and legacy slugs in the file are ignored."""
-    path = gone_file_path()
+def review_file_path():
+    # Next to .trip-quality.json on the persistent disk.
+    return trip_review.review_path(PAGES_DIR)
+
+
+def _stat_key(path):
     try:
         stat = os.stat(path)
-        key = (path, stat.st_mtime_ns, stat.st_size)
+        return (path, stat.st_mtime_ns, stat.st_size)
     except OSError:
-        key = (path, 0, 0)
+        return (path, 0, 0)
+
+
+def gone_slugs():
+    """Slugs that answer 410: content/gone.json plus the delete tombstones in
+    pages/.trip-review.json. Curated and legacy slugs are ignored."""
+    path = gone_file_path()
+    key = (_stat_key(path), _stat_key(review_file_path()), PAGES_DIR)
     if _gone_cache["key"] != key:
         protected = set(curated_slugs()) | set(legacy_slugs())
-        _gone_cache["slugs"] = trip_quality.load_gone(path, protected)
+        tombstones = trip_review.deleted_slugs(PAGES_DIR) - protected
+        _gone_cache["slugs"] = trip_quality.load_gone(path, protected) | tombstones
         _gone_cache["key"] = key
     return _gone_cache["slugs"]
 
@@ -5540,7 +5552,12 @@ def persist_assembly(assembly, records, slug="", created_at=None, quality=None):
     index = load_index()
     index.insert(0, entry)
     save_index(index)
-    save_quality_meta(slug, entry)
+    meta_entry = dict(entry)
+    if isinstance(quality.get("inputs"), dict) and quality["inputs"]:
+        # What the visitor typed, for the admin review. Kept next to the quality
+        # record only, so index.json stays small.
+        meta_entry["inputs"] = quality["inputs"]
+    save_quality_meta(slug, meta_entry)
     indexnow.notify_published(slug, public=visibility == trip_quality.PUBLIC)
     return f"/pages/{slug}.html"
 
@@ -5994,7 +6011,7 @@ def recover_generated_pages():
             entry["created_ts"] = record["created_ts"]
         elif created_ts is not None:
             entry["created_ts"] = created_ts
-        for key in ("reasons", "fingerprint", "ip_hash", "session_hash", "engaged_ms"):
+        for key in ("reasons", "fingerprint", "ip_hash", "session_hash", "engaged_ms", "inputs"):
             if record.get(key) not in (None, "", []):
                 entry[key] = record[key]
         if record.get("visibility"):
@@ -6009,7 +6026,7 @@ def recover_generated_pages():
         }
         if entry.get("created_ts") is not None:
             stored["created_ts"] = entry["created_ts"]
-        for key in ("reasons", "fingerprint", "ip_hash", "session_hash", "engaged_ms"):
+        for key in ("reasons", "fingerprint", "ip_hash", "session_hash", "engaged_ms", "inputs"):
             if entry.get(key) not in (None, "", []):
                 stored[key] = entry[key]
         if visibility == trip_quality.PRIVATE and "reasons" not in stored:
@@ -6259,6 +6276,213 @@ async def canonical_requests(request, call_next):
     return _transport_headers(request, response)
 
 
+# --- Admin review of visitor-generated trips ---------------------------------------------
+# Off unless TA_ADMIN_SECRET is set (then every route answers 404). Bearer auth,
+# constant-time compare, per-IP lockout. Never logs the token. No-store, noindex,
+# and under /api/, which robots.txt already disallows; none of it is in the sitemap.
+ADMIN_GATE = trip_review.AuthGate()
+_review_lock = threading.Lock()
+_ADMIN_HEADERS = {"Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow"}
+
+
+def _admin_json(body, status=200, headers=None):
+    merged = dict(_ADMIN_HEADERS)
+    merged.update(headers or {})
+    return JSONResponse(body, status_code=status, headers=merged)
+
+
+def _admin_denied(request):
+    """None when the bearer token is valid, else the response to send."""
+    peer = request.client.host if request.client else ""
+    ip = trip_quality.client_ip(request.headers, peer)
+    status, retry = ADMIN_GATE.check(os.getenv("TA_ADMIN_SECRET", "").strip(), request.headers.get("authorization"), ip)
+    if status == "ok":
+        return None
+    if status == "disabled":
+        return _admin_json({"detail": "Not Found"}, 404)
+    if status == "locked":
+        return _admin_json({"error": "too_many_attempts"}, 429, {"Retry-After": str(retry)})
+    return _admin_json({"error": "unauthorized"}, 401, {"WWW-Authenticate": "Bearer"})
+
+
+def _is_curated_slug(name):
+    return (
+        name in set(curated_slugs()) or name in set(legacy_slugs())
+        or os.path.isfile(curated_path(name))
+    )
+
+
+def _review_rows():
+    metas = {str(item.get("slug")): item for item in generated_entries(include_private=True)}
+    return trip_review.build_rows(
+        PAGES_DIR, INDEX_FILE, redirects(), set(gone_slugs()),
+        disk_page_visibility, lambda slug: metas.get(slug),
+    )
+
+
+def _review_item(row):
+    stops, excerpt = trip_review.page_facts(os.path.join(PAGES_DIR, row["slug"] + ".html"))
+    inputs = row["inputs"]
+    return {
+        "slug": row["slug"],
+        "url": f"{BASE_URL}/pages/{row['slug']}.html",
+        "tier": row["tier"],
+        "reasons": row["reasons"],
+        "created_at": row["created_at"],
+        "title": row["title"],
+        "location": row["location"],
+        "from": (inputs or {}).get("origin"),
+        "to": (inputs or {}).get("where"),
+        "request": (inputs or {}).get("request"),
+        "inputs": inputs,
+        "stops": stops,
+        "excerpt": excerpt,
+        "needs_attention": row["needs_attention"],
+        "decision": row["decision"],
+    }
+
+
+def _review_list(scope, limit):
+    rows, total = trip_review.select(_review_rows(), scope, limit)
+    return {
+        "scope": scope,
+        "limit": limit,
+        "total": total,
+        "count": len(rows),
+        "trips": [_review_item(row) for row in rows],
+    }
+
+
+@app.get("/api/admin/reviews")
+async def admin_reviews(request: Request, scope: str = "attention", limit: str = ""):
+    denied = _admin_denied(request)
+    if denied:
+        return denied
+    scope = (scope or "attention").strip().lower()
+    if scope not in trip_review.SCOPES:
+        return _admin_json({"error": "scope must be attention or all"}, 422)
+    try:
+        count = int(limit) if str(limit).strip() else trip_review.DEFAULT_LIMIT
+    except ValueError:
+        return _admin_json({"error": "limit must be a whole number"}, 422)
+    if count < 1:
+        return _admin_json({"error": "limit must be at least 1"}, 422)
+    count = min(count, trip_review.MAX_LIMIT)
+    return _admin_json(await asyncio.to_thread(_review_list, scope, count))
+
+
+def _review_set_visibility(name, visibility):
+    """Set public or private in the quality record and the index, and make the
+    saved page (and its sidecar) agree. Returns the stored record."""
+    path = os.path.join(PAGES_DIR, name + ".html")
+    meta = load_quality_meta().get(name)
+    index = load_index()
+    index = index if isinstance(index, list) else []
+    entry = next((item for item in index if isinstance(item, dict) and item.get("slug") == name), None)
+    record = dict(meta) if isinstance(meta, dict) else {}
+    if not record:
+        record = dict(entry or {})
+    if not record.get("slug"):
+        title, _facts = _title_from_page(path) if os.path.isfile(path) else ("", {})
+        created_at, created_ts = _created_from_slug(name)
+        record.update({
+            "slug": name,
+            "title": str(title or name.replace("-", " ")),
+            "location": str(record.get("location") or ""),
+            "created_at": str(created_at or ""),
+        })
+        if created_ts is not None:
+            record["created_ts"] = created_ts
+    record["slug"] = name
+    record["visibility"] = visibility
+    save_quality_meta(name, record)
+    if entry is not None:
+        entry["visibility"] = visibility
+        save_index(index)
+    else:
+        row = {k: v for k, v in record.items() if k != "inputs"}
+        index.insert(0, row)
+        index.sort(key=lambda item: -(item.get("created_ts") or 0) if isinstance(item, dict) else 0)
+        save_index(index)
+    for target in (path, sidecar_path(name)):
+        if not os.path.isfile(target):
+            continue
+        document = read_text(target)
+        updated = _html_noindex(document) if visibility == trip_quality.PRIVATE else trip_review.strip_noindex(document)
+        if updated != document:
+            write_text_atomic(target, updated)
+    _page_mem.pop(name, None)
+    return record
+
+
+def _review_apply(name, decision):
+    """Returns (status, body). Runs in a worker thread, one decision at a time."""
+    with _review_lock:
+        tombstoned = name in trip_review.deleted_slugs(PAGES_DIR)
+        if tombstoned:
+            if decision == "delete":
+                return 200, {"slug": name, "decision": "delete", "already": True,
+                             "decided_at": trip_review.load_decisions(PAGES_DIR)[name]["at"]}
+            return 409, {"error": "already_deleted", "detail": "This trip was deleted and answers 410."}
+        if name in redirects():
+            return 409, {"error": "redirected", "detail": "This slug is a reviewed 301, not a trip to moderate."}
+        known = any(str(item.get("slug")) == name for item in generated_entries(include_private=True))
+        known = known or os.path.isfile(os.path.join(PAGES_DIR, name + ".html"))
+        if not known:
+            return 404, {"error": "not_found"}
+        if decision == "publish" and is_listed_private(name):
+            return 409, {"error": "listed_private",
+                         "detail": "Listed in content/private.json, which wins. Remove it there to publish."}
+        if decision == "publish":
+            _review_set_visibility(name, trip_quality.PUBLIC)
+        elif decision == "keep_private":
+            _review_set_visibility(name, trip_quality.PRIVATE)
+        record = trip_review.record_decision(PAGES_DIR, name, decision, write_text_atomic)
+        _gone_cache["key"] = None
+        _page_mem.pop(name, None)
+    if decision == "publish":
+        try:
+            indexnow.notify_published(name, public=True)
+        except Exception:
+            log.warning("indexnow ping failed for %s", name, exc_info=True)
+    log.info("admin review: %s -> %s", name, decision)
+    return 200, {
+        "slug": name,
+        "decision": decision,
+        "decided_at": record["at"],
+        "tier": None if decision == "delete" else (
+            trip_quality.PUBLIC if decision == "publish" else trip_quality.PRIVATE
+        ),
+        "url": f"{BASE_URL}/pages/{name}.html",
+    }
+
+
+@app.post("/api/admin/reviews/trips/{slug}")
+async def admin_review_decide(slug: str, request: Request):
+    denied = _admin_denied(request)
+    if denied:
+        return denied
+    name = str(slug or "").lower()
+    if not _SLUG_RE.fullmatch(name):
+        return _admin_json({"error": "not_found"}, 404)
+    if _is_curated_slug(name):
+        return _admin_json({"error": "curated_page", "detail": "Curated and legacy pages are never moderated here."}, 422)
+    try:
+        body = await request.json()
+    except Exception:
+        body = None
+    decision = body.get("decision") if isinstance(body, dict) else None
+    if decision not in trip_review.DECISIONS:
+        return _admin_json({"error": "decision must be publish, keep_private or delete"}, 422)
+    lock = _page_locks.get(name)
+    if lock is None:
+        lock = asyncio.Lock()
+        _page_locks[name] = lock
+    async with lock:
+        status, payload = await asyncio.to_thread(_review_apply, name, decision)
+    return _admin_json(payload, status)
+
+
 @app.get("/healthz")
 async def healthz():
     """Cheap liveness check. Ping it to keep a free Render instance from sleeping."""
@@ -6375,6 +6599,7 @@ async def assemble(
         return HTMLResponse(render_home(ORIGIN_ERROR, fields), status_code=400)
     free_text = clean_field(request, 400)
     screen, quality = screen_submission(http_request, fields, free_text, engaged)
+    quality["inputs"] = trip_review.clean_inputs(fields, free_text)
     if screen["tier"] == trip_quality.REJECTED:
         reason = (screen["reasons"] or ["not_a_place"])[0]
         log.info("assemble: not started (%s)", ",".join(screen["reasons"]))
