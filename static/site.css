@@ -1239,6 +1239,9 @@ body.site-page {
   box-shadow: 0 0 0 3px #fff, var(--ta-card);
   transition: transform .25s, box-shadow .25s;
 }
+.hp-strip-credit { margin: 6px 0 0; font-size: 11px; line-height: 1.5; color: var(--ta-ink-soft); }
+.hp-strip-credit a { color: inherit; text-decoration: underline; text-decoration-color: rgba(0, 0, 0, .25); }
+.hp-strip-credit a:hover { color: var(--ta-accent-dark); }
 .hp-hub:hover img { transform: translateY(-2px); box-shadow: 0 0 0 3px var(--ta-accent), var(--ta-lift); }
 .hp-hub:focus-visible { outline: none; }
 .hp-hub:focus-visible img { box-shadow: 0 0 0 3px var(--ta-accent); }
