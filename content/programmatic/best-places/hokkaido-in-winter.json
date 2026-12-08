@@ -1,0 +1,165 @@
+{
+ "best_season": "December to March, with the deepest snow from January to February.",
+ "country": "Japan",
+ "country_codes": [
+  "jp"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Hokkaido",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Sapporo, Niseko, Otaru, Furano, Abashiri and Noboribetsu. Sapporo comes first: the Snow Festival in February and warming bowls of miso ramen.",
+   "question": "What are the best places to visit in Hokkaido in winter?"
+  },
+  {
+   "answer": "December to March, with the deepest snow from January to February.",
+   "question": "When is the best time to visit Hokkaido in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 320 km (199 mi) apart, between Niseko and Abashiri. Sapporo and Otaru are the closest pair, about 33 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Hokkaido?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Hokkaido plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Hokkaido in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Hokkaido in Winter",
+ "intro": "Hokkaido in winter is all about snow: deep powder, snow festivals, drift ice and steaming hot springs.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Hokkaido in Winter: Sapporo, Niseko, Otaru and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/hokkaido-in-winter",
+ "places": [
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Sapporo, Ishikari Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 43.06194,
+   "lon": 141.35429,
+   "name": "Sapporo",
+   "osm": {
+    "class": "boundary",
+    "id": 4085749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Snow Festival in February and warming bowls of miso ramen."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Niseko, Abuta County, Shiribeshi Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 42.80494,
+   "lon": 140.68805,
+   "name": "Niseko",
+   "osm": {
+    "class": "boundary",
+    "id": 4087840,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Famous powder snow and views of Mount Yotei."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Otaru, Shiribeshi Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 43.19068,
+   "lon": 140.9946,
+   "name": "Otaru",
+   "osm": {
+    "class": "boundary",
+    "id": 4085754,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A snowy canal town with glass workshops."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Furano, Kamikawa Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 43.34231,
+   "lon": 142.3835,
+   "name": "Furano",
+   "osm": {
+    "class": "boundary",
+    "id": 4064385,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Skiing with a relaxed town feel in central Hokkaido."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Abashiri, Okhotsk Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 44.0206,
+   "lon": 144.2732,
+   "name": "Abashiri",
+   "osm": {
+    "class": "boundary",
+    "id": 4069203,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Drift ice in the Sea of Okhotsk, seen from an icebreaker."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Noboribetsu, Iburi Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 42.41275,
+   "lon": 141.1065,
+   "name": "Noboribetsu",
+   "osm": {
+    "class": "boundary",
+    "id": 4085858,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Hot springs and steaming Hell Valley."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Hokkaido, Japan"
+ },
+ "primary_query": "best places to visit in hokkaido in winter",
+ "query_source": "autocomplete",
+ "region": "Hokkaido",
+ "rejected_candidates": [],
+ "selection_tier": "popular",
+ "slug": "hokkaido-in-winter",
+ "suggested_page": "best-places-to-visit-in-hokkaido-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Hokkaido in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:15:08+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.1520603,
+   45.7112046,
+   139.0672823,
+   145.9160328
+  ],
+  "region_query": "Hokkaido",
+  "status": "verified"
+ }
+}

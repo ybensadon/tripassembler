@@ -1,0 +1,166 @@
+{
+ "best_season": "Mid-December to April for dry weather and calmer seas.",
+ "country": "Jamaica",
+ "country_codes": [
+  "jm"
+ ],
+ "criterion": "kids",
+ "criterion_label": "for families",
+ "criterion_noun": "families with kids",
+ "destination": "Jamaica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dunn's River Falls, Negril, Montego Bay, Martha Brae, Reach Falls and YS Falls. Dunn's River Falls comes first: a guided climb up tiered falls that kids remember long after the trip.",
+   "question": "What are the best places to visit in Jamaica for families?"
+  },
+  {
+   "answer": "Mid-December to April for dry weather and calmer seas.",
+   "question": "When is the best time to visit Jamaica for families?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 217 km (135 mi) apart, between Negril and Reach Falls. Montego Bay and Martha Brae are the closest pair, about 28 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Jamaica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Jamaica plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Jamaica for families?"
+  }
+ ],
+ "h1": "Best Places to Visit in Jamaica for Families",
+ "intro": "Jamaica works for families when the plan mixes calm beaches with short, hands-on adventures like rafting and waterfalls.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Jamaica for Families: Dunn's River Falls, Negril and more, with why each fits, a map and when to go.",
+ "path": "/best-places/jamaica-with-kids",
+ "places": [
+  {
+   "area": "Saint Ann",
+   "geocoded_as": "Dunn's River Falls, Ocho Rios, Saint Ann, Middlesex County, Jamaica",
+   "lat": 18.41676,
+   "lon": -77.13992,
+   "name": "Dunn's River Falls",
+   "osm": {
+    "class": "waterway",
+    "id": 2064029671,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A guided climb up tiered falls that kids remember long after the trip."
+  },
+  {
+   "area": "Westmoreland",
+   "geocoded_as": "Negril, Westmoreland, Cornwall County, Jamaica",
+   "lat": 18.27795,
+   "lon": -78.34948,
+   "name": "Negril",
+   "osm": {
+    "class": "place",
+    "id": 290111762,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Shallow, gentle water along Seven Mile Beach."
+  },
+  {
+   "area": "Saint James",
+   "geocoded_as": "Montego Bay, Saint James, Cornwall County, Jamaica",
+   "lat": 18.47246,
+   "lon": -77.92174,
+   "name": "Montego Bay",
+   "osm": {
+    "class": "place",
+    "id": 1286677876,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A short airport transfer and family resorts for the first or last nights."
+  },
+  {
+   "area": "Trelawny",
+   "geocoded_as": "Martha Brae, Trelawny, Cornwall County, Jamaica",
+   "lat": 18.4721,
+   "lon": -77.65867,
+   "name": "Martha Brae",
+   "osm": {
+    "class": "place",
+    "id": 7044483520,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Slow bamboo-raft rides on a calm river."
+  },
+  {
+   "area": "Portland",
+   "geocoded_as": "Reach Falls, Portland, Surrey County, Jamaica",
+   "lat": 18.03058,
+   "lon": -76.31175,
+   "name": "Reach Falls",
+   "osm": {
+    "class": "waterway",
+    "id": 3036780683,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Pools and small cascades in the green northeast near Port Antonio."
+  },
+  {
+   "area": "Saint Elizabeth",
+   "geocoded_as": "YS Falls Office, B6, Mount Reece, Newton Farm, Cambridge, Saint Elizabeth, Cornwall County, Jamaica",
+   "lat": 18.14033,
+   "lon": -77.82825,
+   "name": "YS Falls",
+   "osm": {
+    "class": "tourism",
+    "id": 318426378,
+    "kind": "attraction",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Tiered waterfalls with swimming pools in the quiet southwest."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Jamaica",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in jamaica for families",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "jamaica-with-kids",
+ "suggested_page": "best-places-to-visit-in-jamaica-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Jamaica for Families | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:06:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   16.5899443,
+   18.7256394,
+   -78.5782366,
+   -75.7541143
+  ],
+  "region_query": "Jamaica",
+  "status": "verified"
+ }
+}

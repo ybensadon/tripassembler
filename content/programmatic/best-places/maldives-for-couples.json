@@ -1,0 +1,156 @@
+{
+ "best_season": "December to April, the dry northeast monsoon.",
+ "country": "Maldives",
+ "country_codes": [
+  "mv"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Maldives",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: North Malé Atoll, South Malé Atoll, Baa Atoll, Lhaviyani Atoll and Addu City. North Malé Atoll comes first: a short boat ride from the airport, so more time on the beach.",
+   "question": "What are the best places to visit in Maldives for couples?"
+  },
+  {
+   "answer": "December to April, the dry northeast monsoon.",
+   "question": "When is the best time to visit Maldives for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 672 km (417 mi) apart, between Lhaviyani Atoll and Addu City. Baa Atoll and Lhaviyani Atoll are the closest pair, about 51 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Maldives?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Maldives plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Maldives for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Maldives for Couples",
+ "intro": "A Maldives trip comes down to picking the right atoll: some are a quick speedboat ride away, others are far out and very quiet.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Maldives for Couples: North Malé Atoll, South Malé Atoll and more, with why each fits, a map and when to go.",
+ "path": "/best-places/maldives-for-couples",
+ "places": [
+  {
+   "area": "Malé Atoll",
+   "geocoded_as": "North Malé Atoll, Malé Atoll, Maldives",
+   "lat": 4.43781,
+   "lon": 73.53966,
+   "name": "North Malé Atoll",
+   "osm": {
+    "class": "place",
+    "id": 671807044,
+    "kind": "archipelago",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A short boat ride from the airport, so more time on the beach."
+  },
+  {
+   "area": "Malé Atoll",
+   "geocoded_as": "South Malé Atoll, Malé Atoll, Maldives",
+   "lat": 3.96907,
+   "lon": 73.43113,
+   "name": "South Malé Atoll",
+   "osm": {
+    "class": "place",
+    "id": 671807056,
+    "kind": "archipelago",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Close to the airport, with good snorkeling in the channels."
+  },
+  {
+   "area": "South Maalhosmadulu",
+   "geocoded_as": "Baa Atoll, South Maalhosmadulu, Maldives",
+   "lat": 5.18518,
+   "lon": 73.10369,
+   "name": "Baa Atoll",
+   "osm": {
+    "class": "place",
+    "id": 5993591,
+    "kind": "atoll",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A UNESCO biosphere reserve known for manta season at Hanifaru Bay."
+  },
+  {
+   "area": "Faadhippolhu",
+   "geocoded_as": "Lhaviyani Atoll, Faadhippolhu, Maldives",
+   "lat": 5.40622,
+   "lon": 73.504,
+   "name": "Lhaviyani Atoll",
+   "osm": {
+    "class": "tourism",
+    "id": 5608680421,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Reached by seaplane, calmer, with healthy house reefs."
+  },
+  {
+   "area": "Addu Atoll",
+   "geocoded_as": "Addu Atoll, Maldives",
+   "lat": -0.62635,
+   "lon": 73.17911,
+   "name": "Addu City",
+   "osm": {
+    "class": "boundary",
+    "id": 6599413,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The far south, with fewer visitors and a slower pace."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Maldives",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in maldives for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Ari Atoll",
+   "reason": "not a place (amenity=atm)"
+  }
+ ],
+ "selection_tier": "less-popular",
+ "slug": "maldives-for-couples",
+ "suggested_page": "best-places-to-visit-in-maldives-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Maldives for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:09:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   -0.9074935,
+   7.3106246,
+   72.3554187,
+   73.9700962
+  ],
+  "region_query": "Maldives",
+  "status": "verified"
+ }
+}

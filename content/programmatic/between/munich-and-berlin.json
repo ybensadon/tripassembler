@@ -1,0 +1,422 @@
+{
+ "best_season": "May to October, plus December for Christmas markets.",
+ "country": "Germany",
+ "country_codes": [
+  "de"
+ ],
+ "end": {
+  "geocoded_as": "Berlin, Germany",
+  "label": "Berlin",
+  "lat": 52.51739,
+  "lon": 13.39513,
+  "name": "Berlin",
+  "osm": {
+   "id": 62422,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Munich, good stops are Ingolstadt, Nuremberg, Bamberg, Bayreuth, Leipzig and Lutherstadt Wittenberg. Ingolstadt comes first: an old town on the Danube.",
+   "question": "What are the best stops between Munich and Berlin?"
+  },
+  {
+   "answer": "The most direct road route is about 585 km (364 mi), roughly 5 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 683 km (424 mi) and 8 h 45 min of driving.",
+   "question": "How long is the drive from Munich to Berlin?"
+  },
+  {
+   "answer": "On this route, Bayreuth is the stop closest to halfway, about 300 km (186 mi) from Munich by road.",
+   "question": "What is halfway between Munich and Berlin?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Munich to Berlin into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Munich to Berlin road trip?"
+  },
+  {
+   "answer": "May to October, plus December for Christmas markets.",
+   "question": "When is the best time to drive from Munich to Berlin?"
+  }
+ ],
+ "h1": "Best Stops Between Munich and Berlin",
+ "intro": "The drive from Munich to Berlin crosses Bavaria and eastern Germany, past old imperial cities and Reformation towns.",
+ "kind": "between",
+ "meta_description": "Best Stops Between Munich and Berlin: Ingolstadt, Nuremberg, Bamberg and more. About 683 km with every stop, each leg mapped with drive times.",
+ "path": "/between/munich-and-berlin",
+ "plan": {
+  "interests": "Road trip with stops: Ingolstadt, Nuremberg, Bamberg, Bayreuth",
+  "origin": "Munich",
+  "travel_mode": "drive",
+  "where": "Berlin"
+ },
+ "primary_query": "best stops between munich and berlin",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 585456,
+  "direct_duration_s": 21207,
+  "distance_m": 682826,
+  "duration_s": 31388,
+  "geometry": [
+   [
+    11.5749,
+    48.1367
+   ],
+   [
+    11.6474,
+    48.2598
+   ],
+   [
+    11.5953,
+    48.3627
+   ],
+   [
+    11.5926,
+    48.5769
+   ],
+   [
+    11.4248,
+    48.763
+   ],
+   [
+    11.4633,
+    48.7716
+   ],
+   [
+    11.467,
+    48.9246
+   ],
+   [
+    11.291,
+    49.0799
+   ],
+   [
+    11.1999,
+    49.3612
+   ],
+   [
+    11.077,
+    49.3978
+   ],
+   [
+    11.0768,
+    49.4539
+   ],
+   [
+    10.9884,
+    49.5773
+   ],
+   [
+    11.0596,
+    49.7553
+   ],
+   [
+    10.9964,
+    49.8454
+   ],
+   [
+    10.8865,
+    49.8917
+   ],
+   [
+    11.0279,
+    49.98
+   ],
+   [
+    11.2362,
+    50.0101
+   ],
+   [
+    11.4653,
+    50.0211
+   ],
+   [
+    11.5752,
+    49.9453
+   ],
+   [
+    11.6194,
+    50.0637
+   ],
+   [
+    11.7392,
+    50.1273
+   ],
+   [
+    11.8121,
+    50.2835
+   ],
+   [
+    11.7634,
+    50.3991
+   ],
+   [
+    11.8035,
+    50.4404
+   ],
+   [
+    11.7745,
+    50.5751
+   ],
+   [
+    11.8954,
+    50.789
+   ],
+   [
+    11.8347,
+    50.9485
+   ],
+   [
+    11.9147,
+    50.9938
+   ],
+   [
+    11.9583,
+    51.1238
+   ],
+   [
+    12.0577,
+    51.2348
+   ],
+   [
+    12.198,
+    51.2354
+   ],
+   [
+    12.2681,
+    51.263
+   ],
+   [
+    12.3947,
+    51.2466
+   ],
+   [
+    12.3757,
+    51.3408
+   ],
+   [
+    12.4184,
+    51.4454
+   ],
+   [
+    12.5848,
+    51.5948
+   ],
+   [
+    12.6436,
+    51.8654
+   ],
+   [
+    12.5789,
+    52.0157
+   ],
+   [
+    12.8837,
+    52.2007
+   ],
+   [
+    12.9175,
+    52.2897
+   ],
+   [
+    13.0828,
+    52.3004
+   ],
+   [
+    13.2764,
+    52.5015
+   ],
+   [
+    13.3951,
+    52.5174
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 80933,
+    "duration_s": 3509,
+    "from": "Munich",
+    "to": "Ingolstadt"
+   },
+   {
+    "distance_m": 95399,
+    "duration_s": 4018,
+    "from": "Ingolstadt",
+    "to": "Nuremberg"
+   },
+   {
+    "distance_m": 60085,
+    "duration_s": 3133,
+    "from": "Nuremberg",
+    "to": "Bamberg"
+   },
+   {
+    "distance_m": 63482,
+    "duration_s": 3161,
+    "from": "Bamberg",
+    "to": "Bayreuth"
+   },
+   {
+    "distance_m": 202344,
+    "duration_s": 7782,
+    "from": "Bayreuth",
+    "to": "Leipzig"
+   },
+   {
+    "distance_m": 69736,
+    "duration_s": 4237,
+    "from": "Leipzig",
+    "to": "Lutherstadt Wittenberg"
+   },
+   {
+    "distance_m": 110847,
+    "duration_s": 5549,
+    "from": "Lutherstadt Wittenberg",
+    "to": "Berlin"
+   }
+  ]
+ },
+ "selection_tier": "popular",
+ "slug": "munich-and-berlin",
+ "start": {
+  "geocoded_as": "Munich, Bavaria, Germany",
+  "label": "Munich",
+  "lat": 48.13711,
+  "lon": 11.57538,
+  "name": "Munich",
+  "osm": {
+   "id": 62428,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Bavaria",
+   "detour_m": 5721,
+   "geocoded_as": "Ingolstadt, Bavaria, Germany",
+   "lat": 48.76302,
+   "lon": 11.42504,
+   "name": "Ingolstadt",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 62381,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An old town on the Danube."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 22264,
+   "geocoded_as": "Nuremberg, Bavaria, Germany",
+   "lat": 49.45387,
+   "lon": 11.0773,
+   "name": "Nuremberg",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 62780,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Castle and old town."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 51208,
+   "geocoded_as": "Bamberg, Bavaria, Germany",
+   "lat": 49.8916,
+   "lon": 10.88685,
+   "name": "Bamberg",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 62525,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A UNESCO-listed old town with smoked beer."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 3916,
+   "geocoded_as": "Bayreuth, Bavaria, Germany",
+   "lat": 49.94463,
+   "lon": 11.57435,
+   "name": "Bayreuth",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 62640,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Wagner town."
+  },
+  {
+   "area": "Saxony",
+   "detour_m": 32210,
+   "geocoded_as": "Leipzig, Saxony, Germany",
+   "lat": 51.34063,
+   "lon": 12.37473,
+   "name": "Leipzig",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 62649,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lively city of music."
+  },
+  {
+   "area": "Saxony-Anhalt",
+   "detour_m": 19817,
+   "geocoded_as": "Wittenberg, Saxony-Anhalt, Germany",
+   "lat": 51.86641,
+   "lon": 12.64303,
+   "name": "Lutherstadt Wittenberg",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 1060610,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Reformation town."
+  }
+ ],
+ "suggested_page": "munich-to-berlin-road-trip",
+ "supporting_queries": [
+  "munich to berlin road trip"
+ ],
+ "title": "Best Stops Between Munich and Berlin | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:24:13+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T06:24:16+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

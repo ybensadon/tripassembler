@@ -1,0 +1,180 @@
+{
+ "best_season": "The dry season, late November to April, for firmer trails and easier river crossings.",
+ "country": "Belize",
+ "country_codes": [
+  "bz"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Belize",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Cockscomb Basin Wildlife Sanctuary, Mountain Pine Ridge Forest Reserve, Caracol, Actun Tunichil Muknal, St. Herman's Blue Hole National Park, Xunantunich and Mayflower Bocawina National Park. Cockscomb Basin Wildlife Sanctuary comes first: Jungle trails to waterfalls and a steep lookout climb in jaguar country.",
+   "question": "What are the best places to hike in Belize?"
+  },
+  {
+   "answer": "The dry season, late November to April, for firmer trails and easier river crossings.",
+   "question": "When is the best time to visit Belize for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 80 km (50 mi) apart, between Xunantunich and Mayflower Bocawina National Park. Actun Tunichil Muknal and St. Herman's Blue Hole National Park are the closest pair, about 17 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Belize?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Belize plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Belize for hiking?"
+  }
+ ],
+ "h1": "Best Places to Hike in Belize",
+ "intro": "Hiking in Belize means jungle trails, waterfalls and Maya ruins, mostly in the Cayo District and the south.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Hike in Belize: Cockscomb Basin Wildlife Sanctuary, Mountain Pine Ridge Forest Reserve and more, with why each fits, a map and when to go.",
+ "path": "/best-places/belize-for-hikers",
+ "places": [
+  {
+   "area": "Toledo",
+   "geocoded_as": "Cockscomb Basin Wildlife Sanctuary, Toledo, Belize",
+   "lat": 16.68795,
+   "lon": -88.74331,
+   "name": "Cockscomb Basin Wildlife Sanctuary",
+   "osm": {
+    "class": "leisure",
+    "id": 9477957,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Jungle trails to waterfalls and a steep lookout climb in jaguar country."
+  },
+  {
+   "area": "Cayo",
+   "geocoded_as": "Mountain Pine Ridge Forest Reserve, Cayo, Belize",
+   "lat": 16.94335,
+   "lon": -88.9073,
+   "name": "Mountain Pine Ridge Forest Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 9475651,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Pine-covered hills with Big Rock Falls and river pools."
+  },
+  {
+   "area": "Cayo",
+   "geocoded_as": "Caracol, Caracol Road, Tapir Camp, Cayo, Belize",
+   "lat": 16.76116,
+   "lon": -89.11849,
+   "name": "Caracol",
+   "osm": {
+    "class": "tourism",
+    "id": 28718695,
+    "kind": "attraction",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A remote Maya city with temple climbs deep in the forest."
+  },
+  {
+   "area": "Cayo",
+   "geocoded_as": "Actun Tunichil Muknal Site Entrance, Arizona Road, Cayo, Belize",
+   "lat": 17.12872,
+   "lon": -88.85067,
+   "name": "Actun Tunichil Muknal",
+   "osm": {
+    "class": "tourism",
+    "id": 6094085978,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A guided cave hike with river swims and ancient Maya artifacts."
+  },
+  {
+   "area": "Cayo",
+   "geocoded_as": "St. Herman's Blue Hole National Park, Hummingbird Highway, Ringtail, Cayo, Belize",
+   "lat": 17.1469,
+   "lon": -88.6893,
+   "name": "St. Herman's Blue Hole National Park",
+   "osm": {
+    "class": "tourism",
+    "id": 223261644,
+    "kind": "attraction",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Short jungle trails and a cool swimming hole."
+  },
+  {
+   "area": "Cayo",
+   "geocoded_as": "Xunantunich, Xunantunich Road, San José Succotz, Cayo, Belize",
+   "lat": 17.08972,
+   "lon": -89.14178,
+   "name": "Xunantunich",
+   "osm": {
+    "class": "historic",
+    "id": 8963265467,
+    "kind": "archaeological_site",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A climb up El Castillo for views across the border into Guatemala."
+  },
+  {
+   "area": "Stann Creek",
+   "geocoded_as": "Mayflower Bocawina National Park, Stann Creek, Belize",
+   "lat": 16.93072,
+   "lon": -88.40711,
+   "name": "Mayflower Bocawina National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 3403620,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "Waterfall trails in the hills near Hopkins."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Belize"
+ },
+ "primary_query": "best places to hike in belize",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "belize-for-hikers",
+ "suggested_page": "best-places-to-visit-in-belize-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Hike in Belize | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:07:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   15.8857286,
+   18.4959143,
+   -89.2275897,
+   -87.2765017
+  ],
+  "region_query": "Belize",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "October to December for mild weather. Summer is hot and humid, so plan indoor breaks.",
+ "country": "Hong Kong",
+ "country_codes": [
+  "cn"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with family",
+ "criterion_noun": "families with kids",
+ "destination": "Hong Kong",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ocean Park, Hong Kong Disneyland, Victoria Peak, Hong Kong Science Museum, Repulse Bay and Hong Kong Park. Ocean Park comes first: a theme park with aquariums and a cable-car ride over the sea.",
+   "question": "What are the best places to visit in Hong Kong with family?"
+  },
+  {
+   "answer": "October to December for mild weather. Summer is hot and humid, so plan indoor breaks.",
+   "question": "When is the best time to visit Hong Kong with family?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 18 km (11 mi) apart, between Hong Kong Disneyland and Repulse Bay. Victoria Peak and Hong Kong Park are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Hong Kong?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Hong Kong plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Hong Kong with family?"
+  }
+ ],
+ "h1": "Best Places to Visit in Hong Kong with Family",
+ "intro": "Hong Kong is easy with kids: short transit hops, big parks and beaches, and plenty of options for a rainy day.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Hong Kong with Family: Ocean Park, Hong Kong Disneyland and more, with why each fits, a map and when to go.",
+ "path": "/best-places/hong-kong-with-kids",
+ "places": [
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Ocean Park Hong Kong, Wong Chuk Hang Road, Wong Chuk Hang San Wai, Southern District, Hong Kong Island, Hong Kong, China",
+   "lat": 22.23477,
+   "lon": 114.17082,
+   "name": "Ocean Park",
+   "osm": {
+    "class": "leisure",
+    "id": 3676813,
+    "kind": "resort",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A theme park with aquariums and a cable-car ride over the sea."
+  },
+  {
+   "area": "New Territories",
+   "geocoded_as": "Hong Kong Disneyland, South Gate Parkway, Lantau, Islands District, New Territories, Hong Kong, China",
+   "lat": 22.31307,
+   "lon": 114.04098,
+   "name": "Hong Kong Disneyland",
+   "osm": {
+    "class": "tourism",
+    "id": 377094298,
+    "kind": "theme_park",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A compact park on Lantau, an easy train ride from the city."
+  },
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Victoria Peak, Hong Kong, China",
+   "lat": 22.27604,
+   "lon": 114.14546,
+   "name": "Victoria Peak",
+   "osm": {
+    "class": "natural",
+    "id": 26412171,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The steep Peak Tram ride is half the fun."
+  },
+  {
+   "area": "Kowloon",
+   "geocoded_as": "Hong Kong Science Museum, 2, Granville Road, Gun Club Hill, East Tsim Sha Tsui, Yau Tsim Mong District, Kowloon, Hong Kong, China",
+   "lat": 22.30093,
+   "lon": 114.17752,
+   "name": "Hong Kong Science Museum",
+   "osm": {
+    "class": "tourism",
+    "id": 56752303,
+    "kind": "museum",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Hands-on exhibits that fill a hot or rainy afternoon."
+  },
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Repulse Bay, Southern District, Hong Kong Island, Hong Kong, China",
+   "lat": 22.23811,
+   "lon": 114.19632,
+   "name": "Repulse Bay",
+   "osm": {
+    "class": "place",
+    "id": 2364363587,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A calm, sandy beach close to town."
+  },
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Hong Kong Park, 19, Admiralty, Central and Western District, Hong Kong Island, Hong Kong, China",
+   "lat": 22.27742,
+   "lon": 114.16151,
+   "name": "Hong Kong Park",
+   "osm": {
+    "class": "leisure",
+    "id": 42255430,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A walk-through aviary and a big playground in Central."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Hong Kong",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in hong kong with family",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "hong-kong-with-kids",
+ "suggested_page": "best-places-to-visit-in-hong-kong-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Hong Kong with Family | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:25:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   22.1367222,
+   22.5683333,
+   113.8171111,
+   114.5024444
+  ],
+  "region_query": "Hong Kong",
+  "status": "verified"
+ }
+}

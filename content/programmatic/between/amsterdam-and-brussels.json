@@ -1,0 +1,403 @@
+{
+ "best_season": "April to October; spring adds tulip fields near the start of the drive.",
+ "country": "Netherlands",
+ "country_codes": [
+  "nl",
+  "be"
+ ],
+ "end": {
+  "geocoded_as": "Brussels, Brussels-Capital, Belgium",
+  "label": "Brussels",
+  "lat": 50.84674,
+  "lon": 4.35249,
+  "name": "Brussels",
+  "osm": {
+   "id": 58274,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Amsterdam, good stops are Delft, Rotterdam, Kinderdijk, Breda, Antwerp and Mechelen. Delft comes first: Canals, blue pottery and a quiet market square.",
+   "question": "What are the best stops between Amsterdam and Brussels?"
+  },
+  {
+   "answer": "The most direct road route is about 205 km (127 mi), roughly 2 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 261 km (162 mi) and 4 h 25 min of driving.",
+   "question": "How long is the drive from Amsterdam to Brussels?"
+  },
+  {
+   "answer": "On this route, Breda is the stop closest to halfway, about 145 km (90 mi) from Amsterdam by road.",
+   "question": "What is halfway between Amsterdam and Brussels?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Amsterdam to Brussels into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan an Amsterdam to Brussels road trip?"
+  },
+  {
+   "answer": "April to October; spring adds tulip fields near the start of the drive.",
+   "question": "When is the best time to drive from Amsterdam to Brussels?"
+  }
+ ],
+ "h1": "Where to Stop Between Amsterdam and Brussels",
+ "intro": "Between Amsterdam and Brussels you pass canal towns, windmills and Flemish cities, so short stops add a lot to a simple drive.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Amsterdam and Brussels: Delft, Rotterdam, Kinderdijk and more. About 261 km with every stop, each leg mapped with drive times.",
+ "path": "/between/amsterdam-and-brussels",
+ "plan": {
+  "interests": "Road trip with stops: Delft, Rotterdam, Kinderdijk, Breda",
+  "origin": "Amsterdam",
+  "travel_mode": "drive",
+  "where": "Brussels"
+ },
+ "primary_query": "where to stop between amsterdam and brussels",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 204682,
+  "direct_duration_s": 10153,
+  "distance_m": 260829,
+  "duration_s": 15950,
+  "geometry": [
+   [
+    4.8932,
+    52.3729
+   ],
+   [
+    4.8913,
+    52.3896
+   ],
+   [
+    4.8434,
+    52.3919
+   ],
+   [
+    4.8404,
+    52.3399
+   ],
+   [
+    4.7577,
+    52.3206
+   ],
+   [
+    4.5992,
+    52.185
+   ],
+   [
+    4.3486,
+    52.0458
+   ],
+   [
+    4.3766,
+    52.0112
+   ],
+   [
+    4.3626,
+    51.9996
+   ],
+   [
+    4.3887,
+    51.9952
+   ],
+   [
+    4.4384,
+    51.9314
+   ],
+   [
+    4.4779,
+    51.9241
+   ],
+   [
+    4.5309,
+    51.9136
+   ],
+   [
+    4.5686,
+    51.9246
+   ],
+   [
+    4.6357,
+    51.8887
+   ],
+   [
+    4.6355,
+    51.8713
+   ],
+   [
+    4.6672,
+    51.8552
+   ],
+   [
+    4.5941,
+    51.8577
+   ],
+   [
+    4.6498,
+    51.8064
+   ],
+   [
+    4.6326,
+    51.724
+   ],
+   [
+    4.7208,
+    51.6025
+   ],
+   [
+    4.7758,
+    51.5894
+   ],
+   [
+    4.768,
+    51.5723
+   ],
+   [
+    4.7321,
+    51.5634
+   ],
+   [
+    4.7433,
+    51.5037
+   ],
+   [
+    4.6971,
+    51.4077
+   ],
+   [
+    4.4958,
+    51.2702
+   ],
+   [
+    4.4065,
+    51.2692
+   ],
+   [
+    4.4195,
+    51.2608
+   ],
+   [
+    4.3995,
+    51.2216
+   ],
+   [
+    4.4498,
+    51.0417
+   ],
+   [
+    4.4804,
+    51.0281
+   ],
+   [
+    4.4645,
+    50.9977
+   ],
+   [
+    4.4895,
+    50.9617
+   ],
+   [
+    4.4342,
+    50.9025
+   ],
+   [
+    4.4663,
+    50.8698
+   ],
+   [
+    4.3844,
+    50.8426
+   ],
+   [
+    4.3514,
+    50.8464
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 68065,
+    "duration_s": 3702,
+    "from": "Amsterdam",
+    "to": "Delft"
+   },
+   {
+    "distance_m": 14321,
+    "duration_s": 960,
+    "from": "Delft",
+    "to": "Rotterdam"
+   },
+   {
+    "distance_m": 15209,
+    "duration_s": 1538,
+    "from": "Rotterdam",
+    "to": "Kinderdijk"
+   },
+   {
+    "distance_m": 47311,
+    "duration_s": 2684,
+    "from": "Kinderdijk",
+    "to": "Breda"
+   },
+   {
+    "distance_m": 58526,
+    "duration_s": 3052,
+    "from": "Breda",
+    "to": "Antwerp"
+   },
+   {
+    "distance_m": 25269,
+    "duration_s": 1675,
+    "from": "Antwerp",
+    "to": "Mechelen"
+   },
+   {
+    "distance_m": 32129,
+    "duration_s": 2340,
+    "from": "Mechelen",
+    "to": "Brussels"
+   }
+  ]
+ },
+ "selection_tier": "less-popular",
+ "slug": "amsterdam-and-brussels",
+ "start": {
+  "geocoded_as": "Amsterdam, North Holland, Netherlands",
+  "label": "Amsterdam",
+  "lat": 52.37308,
+  "lon": 4.89245,
+  "name": "Amsterdam",
+  "osm": {
+   "id": 271110,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "South Holland",
+   "detour_m": 25484,
+   "geocoded_as": "Delft, South Holland, Netherlands",
+   "lat": 51.99946,
+   "lon": 4.36272,
+   "name": "Delft",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 324269,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Canals, blue pottery and a quiet market square."
+  },
+  {
+   "area": "South Holland",
+   "detour_m": 18975,
+   "geocoded_as": "Rotterdam, South Holland, Netherlands",
+   "lat": 51.92444,
+   "lon": 4.47775,
+   "name": "Rotterdam",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1411101,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Bold modern architecture and the Markthal."
+  },
+  {
+   "area": "South Holland",
+   "detour_m": 26244,
+   "geocoded_as": "Kinderdijk, Molenlanden, South Holland, Netherlands",
+   "lat": 51.8887,
+   "lon": 4.6357,
+   "name": "Kinderdijk",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2712091,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A row of historic windmills along the canals."
+  },
+  {
+   "area": "North Brabant",
+   "detour_m": 4288,
+   "geocoded_as": "Breda, North Brabant, Netherlands",
+   "lat": 51.58878,
+   "lon": 4.77602,
+   "name": "Breda",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2712700,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lively old center with a big church tower."
+  },
+  {
+   "area": "",
+   "detour_m": 3749,
+   "geocoded_as": "Antwerp, Flanders, Belgium",
+   "lat": 51.22111,
+   "lon": 4.39971,
+   "name": "Antwerp",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 59518,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The cathedral, diamond quarter and a grand railway station."
+  },
+  {
+   "area": "Antwerp",
+   "detour_m": 9910,
+   "geocoded_as": "Mechelen, Antwerp, Flanders, Belgium",
+   "lat": 51.02814,
+   "lon": 4.48035,
+   "name": "Mechelen",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 412864,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A compact Flemish town with a tall cathedral tower."
+  }
+ ],
+ "suggested_page": "amsterdam-to-brussels-road-trip",
+ "supporting_queries": [
+  "amsterdam to brussels road trip"
+ ],
+ "title": "Where to Stop Between Amsterdam and Brussels | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:16:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T06:16:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

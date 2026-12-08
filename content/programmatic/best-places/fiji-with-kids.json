@@ -1,0 +1,166 @@
+{
+ "best_season": "May to October for drier weather and fewer showers.",
+ "country": "Fiji",
+ "country_codes": [
+  "fj"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Fiji",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Denarau Island, Natadola Beach, Pacific Harbour, Sabeto, Savusavu and Malolo Island. Denarau Island comes first: a short transfer from Nadi and plenty of pools.",
+   "question": "What are the best places to visit in Fiji with kids?"
+  },
+  {
+   "answer": "May to October for drier weather and fewer showers.",
+   "question": "When is the best time to visit Fiji with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 259 km (161 mi) apart, between Natadola Beach and Savusavu. Denarau Island and Sabeto are the closest pair, about 14 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Fiji?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Fiji plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Fiji with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Fiji with Kids",
+ "intro": "Fiji is famously family-friendly, with kids' clubs, calm lagoons and short transfers from the main airport.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Fiji with Kids: Denarau Island, Natadola Beach and more, with why each fits, a map and when to go.",
+ "path": "/best-places/fiji-with-kids",
+ "places": [
+  {
+   "area": "Western",
+   "geocoded_as": "Denarau Island, Nadi, Ba, Western, Fiji",
+   "lat": -17.77532,
+   "lon": 177.37776,
+   "name": "Denarau Island",
+   "osm": {
+    "class": "natural",
+    "id": 15444637,
+    "kind": "peninsula",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A short transfer from Nadi and plenty of pools."
+  },
+  {
+   "area": "Western",
+   "geocoded_as": "Natadola Beach, Sanasana, Nadroga-Navosa, Western, Fiji",
+   "lat": -18.10363,
+   "lon": 177.3206,
+   "name": "Natadola Beach",
+   "osm": {
+    "class": "natural",
+    "id": 1188539083,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A wide, sandy beach with calm swimming."
+  },
+  {
+   "area": "Central",
+   "geocoded_as": "Pacific Harbour, Serua, Central, Fiji",
+   "lat": -18.23815,
+   "lon": 178.07633,
+   "name": "Pacific Harbour",
+   "osm": {
+    "class": "place",
+    "id": 2067995636,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "River trips and cultural shows on the south coast."
+  },
+  {
+   "area": "Western",
+   "geocoded_as": "Sabeto River, Nadi, Ba, Western, Fiji",
+   "lat": -17.72604,
+   "lon": 177.49685,
+   "name": "Sabeto",
+   "osm": {
+    "class": "waterway",
+    "id": 239122875,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Mud pools and an orchid garden in the hills behind Nadi."
+  },
+  {
+   "area": "Northern",
+   "geocoded_as": "Savusavu, Cakaudrove, Northern, Fiji",
+   "lat": -16.78022,
+   "lon": 179.3329,
+   "name": "Savusavu",
+   "osm": {
+    "class": "place",
+    "id": 511971991,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A sheltered bay and easy snorkeling on Vanua Levu."
+  },
+  {
+   "area": "Western",
+   "geocoded_as": "Malolo Island, Yaro, Nadroga-Navosa, Western, Fiji",
+   "lat": -17.74956,
+   "lon": 177.17065,
+   "name": "Malolo Island",
+   "osm": {
+    "class": "place",
+    "id": 22574030,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A Mamanuca island with shallow lagoons, a short boat ride away."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Fiji",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in fiji with kids",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "fiji-with-kids",
+ "suggested_page": "best-places-to-visit-in-fiji-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Fiji with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:09:14+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -21.9434274,
+   -12.2613866,
+   -180.0,
+   180.0
+  ],
+  "region_query": "Fiji",
+  "status": "verified"
+ }
+}

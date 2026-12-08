@@ -1,0 +1,155 @@
+{
+ "best_season": "December to March for snow. Mid-winter is the heart of the ski season around Karakol.",
+ "country": "Kyrgyzstan",
+ "country_codes": [
+  "kg"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Kyrgyzstan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Karakol, Bishkek, Cholpon-Ata, Jeti-Ögüz and Altyn-Arashan. Karakol comes first: the main ski base, with powder in the Tian Shan above town.",
+   "question": "What are the best places to visit in Kyrgyzstan in winter?"
+  },
+  {
+   "answer": "December to March for snow. Mid-winter is the heart of the ski season around Karakol.",
+   "question": "When is the best time to visit Kyrgyzstan in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 333 km (207 mi) apart, between Bishkek and Altyn-Arashan. Karakol and Jeti-Ögüz are the closest pair, about 16 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kyrgyzstan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kyrgyzstan plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kyrgyzstan in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Kyrgyzstan in Winter",
+ "intro": "Winter in Kyrgyzstan is for skiing, snowy valleys and hot springs, with the shores of Issyk-Kul staying open water.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Kyrgyzstan in Winter: Karakol, Bishkek, Cholpon-Ata and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kyrgyzstan-in-winter",
+ "places": [
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Karakol City, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.49174,
+   "lon": 78.39686,
+   "name": "Karakol",
+   "osm": {
+    "class": "boundary",
+    "id": 15585749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The main ski base, with powder in the Tian Shan above town."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bishkek City, Kyrgyzstan",
+   "lat": 42.87614,
+   "lon": 74.60367,
+   "name": "Bishkek",
+   "osm": {
+    "class": "boundary",
+    "id": 8493930,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A practical city start with bazaars and wide Soviet-era boulevards."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Cholpon-Ata, Issyk-Kul District, Issyk-Kul Region, 722100, Kyrgyzstan",
+   "lat": 42.64171,
+   "lon": 77.06652,
+   "name": "Cholpon-Ata",
+   "osm": {
+    "class": "place",
+    "id": 123651264,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "The north shore of Issyk-Kul, where the lake rarely freezes and mountain views stay clear."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Jeti-Ögüz, Jeti-Ögüz District, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.43073,
+   "lon": 78.21397,
+   "name": "Jeti-Ögüz",
+   "osm": {
+    "class": "place",
+    "id": 121900676,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Red rock formations and hot springs near Karakol."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Altyn Arashan, Ak-Suu District, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.3728,
+   "lon": 78.61173,
+   "name": "Altyn-Arashan",
+   "osm": {
+    "class": "place",
+    "id": 3458454806,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Hot springs reached by a winter trek or horse ride."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Kyrgyzstan"
+ },
+ "primary_query": "best places to visit in kyrgyzstan in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Ala Archa National Park",
+   "reason": "not a place (highway=bus_stop)"
+  }
+ ],
+ "selection_tier": "less-popular",
+ "slug": "kyrgyzstan-in-winter",
+ "suggested_page": "best-places-to-visit-in-kyrgyzstan-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Kyrgyzstan in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:09:24+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   39.1822561,
+   43.2669041,
+   69.2649523,
+   80.1878333
+  ],
+  "region_query": "Kyrgyzstan",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "best_season": "May to October, the drier and cooler season.",
+ "country": "Fiji",
+ "country_codes": [
+  "fj"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Fiji",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Nadi, Denarau Island, Sigatoka, Taveuni and Suva. Nadi comes first: the arrival hub, with the Garden of the Sleeping Giant close by.",
+   "question": "What are the best places to visit in Fiji for first timers?"
+  },
+  {
+   "answer": "May to October, the drier and cooler season.",
+   "question": "When is the best time to visit Fiji for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 308 km (191 mi) apart, between Sigatoka and Taveuni. Nadi and Denarau Island are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Fiji?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Fiji plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Fiji for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Fiji for First Timers",
+ "intro": "A first Fiji trip usually pairs a few nights on the main island with time out on the smaller island groups.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Fiji for First Timers: Nadi, Denarau Island, Sigatoka and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/fiji-for-first-timers",
+ "places": [
+  {
+   "area": "Western",
+   "geocoded_as": "Nadi, Ba, Western, Fiji",
+   "lat": -17.79927,
+   "lon": 177.41785,
+   "name": "Nadi",
+   "osm": {
+    "class": "place",
+    "id": 1747350047,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The arrival hub, with the Garden of the Sleeping Giant close by."
+  },
+  {
+   "area": "Western",
+   "geocoded_as": "Denarau Island, Nadi, Ba, Western, Fiji",
+   "lat": -17.77532,
+   "lon": 177.37776,
+   "name": "Denarau Island",
+   "osm": {
+    "class": "natural",
+    "id": 15444637,
+    "kind": "peninsula",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Resorts and the marina where island ferries leave."
+  },
+  {
+   "area": "Western",
+   "geocoded_as": "Sigatoka, Nadroga-Navosa, Western, Fiji",
+   "lat": -18.13816,
+   "lon": 177.50778,
+   "name": "Sigatoka",
+   "osm": {
+    "class": "place",
+    "id": 259291996,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Sand dunes and the Coral Coast's beachside resorts."
+  },
+  {
+   "area": "Northern",
+   "geocoded_as": "Taveuni, Cakaudrove, Northern, Fiji",
+   "lat": -16.82615,
+   "lon": -179.93546,
+   "name": "Taveuni",
+   "osm": {
+    "class": "place",
+    "id": 3237101,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The garden island, with waterfalls and diving on the Rainbow Reef."
+  },
+  {
+   "area": "Central",
+   "geocoded_as": "Suva, Rewa, Central, Fiji",
+   "lat": -18.14159,
+   "lon": 178.44217,
+   "name": "Suva",
+   "osm": {
+    "class": "place",
+    "id": 2289652909,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The capital's markets and the Fiji Museum."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Fiji"
+ },
+ "primary_query": "best places to visit in fiji for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Mamanuca Group",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Yasawa Group",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "less-popular",
+ "slug": "fiji-for-first-timers",
+ "suggested_page": "best-places-to-visit-in-fiji-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Fiji for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:09:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   -21.9434274,
+   -12.2613866,
+   -180.0,
+   180.0
+  ],
+  "region_query": "Fiji",
+  "status": "verified"
+ }
+}

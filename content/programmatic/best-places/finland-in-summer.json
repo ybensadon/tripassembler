@@ -1,0 +1,181 @@
+{
+ "best_season": "June to August, with very long days and the midnight sun in Lapland.",
+ "country": "Finland",
+ "country_codes": [
+  "fi",
+  "ax"
+ ],
+ "criterion": "summer",
+ "criterion_label": "in summer",
+ "criterion_noun": "a summer trip",
+ "destination": "Finland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Helsinki, Turku, Savonlinna, Lake Saimaa, Åland Islands, Koli National Park and Urho Kekkonen National Park. Helsinki comes first: Island ferries, harbor saunas and design shops under long evening light.",
+   "question": "What are the best places to visit in Finland in summer?"
+  },
+  {
+   "answer": "June to August, with very long days and the midnight sun in Lapland.",
+   "question": "When is the best time to visit Finland in summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 972 km (604 mi) apart, between Åland Islands and Urho Kekkonen National Park. Savonlinna and Lake Saimaa are the closest pair, about 32 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Finland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Finland plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Finland in summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in Finland in Summer",
+ "intro": "Summer in Finland means lakes, islands and nearly endless daylight, with a sauna and a swim at almost every stop.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Finland in Summer: Helsinki, Turku, Savonlinna and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/finland-in-summer",
+ "places": [
+  {
+   "area": "Uusimaa",
+   "geocoded_as": "Helsinki, Helsinki sub-region, Uusimaa, Mainland Finland, Finland",
+   "lat": 60.16662,
+   "lon": 24.94354,
+   "name": "Helsinki",
+   "osm": {
+    "class": "boundary",
+    "id": 34914,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Island ferries, harbor saunas and design shops under long evening light."
+  },
+  {
+   "area": "Southwest Finland",
+   "geocoded_as": "Turku, Turku sub-region, Southwest Finland, Mainland Finland, Finland",
+   "lat": 60.45159,
+   "lon": 22.267,
+   "name": "Turku",
+   "osm": {
+    "class": "boundary",
+    "id": 399906,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Finland's oldest city and the start of the archipelago route by bridge and ferry."
+  },
+  {
+   "area": "South Savo",
+   "geocoded_as": "Savonlinna, Savonlinna sub-region, South Savo, Mainland Finland, Finland",
+   "lat": 61.86992,
+   "lon": 28.88001,
+   "name": "Savonlinna",
+   "osm": {
+    "class": "boundary",
+    "id": 2673137,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A lakeside town around Olavinlinna castle and its summer opera festival."
+  },
+  {
+   "area": "South Savo",
+   "geocoded_as": "Saimaa, South Savo, Mainland Finland, Finland",
+   "lat": 61.83763,
+   "lon": 29.48697,
+   "name": "Lake Saimaa",
+   "osm": {
+    "class": "water",
+    "id": 7379046,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Huge lake country for canoeing, cottages and spotting the rare Saimaa ringed seal."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Åland Islands, Finland",
+   "lat": 60.15159,
+   "lon": 20.08803,
+   "name": "Åland Islands",
+   "osm": {
+    "class": "boundary",
+    "id": 2375171,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Cycling between red cottages and rocky shores on flat island roads."
+  },
+  {
+   "area": "North Karelia",
+   "geocoded_as": "Koli National Park, Lieksa, Pielinen Karelia, North Karelia, Mainland Finland, 83960, Finland",
+   "lat": 63.08776,
+   "lon": 29.82766,
+   "name": "Koli National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 7754689,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Hilltop views over Lake Pielinen, classic Finnish summer scenery."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Urho Kekkonen National Park, Lapland, Mainland Finland, Finland",
+   "lat": 68.16352,
+   "lon": 28.21644,
+   "name": "Urho Kekkonen National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 3100590,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "Midnight-sun hikes across open fells in Lapland."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "Finland"
+ },
+ "primary_query": "best places to visit in finland in summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "finland-in-summer",
+ "suggested_page": "best-places-to-visit-in-finland-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Finland in Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:06:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   59.4541578,
+   70.092293,
+   19.0832,
+   31.5867071
+  ],
+  "region_query": "Finland",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,335 @@
+"""Programmatic pages: /best-places/<slug> and /between/<slug>."""
+import html
+import json
+import os
+import re
+import shutil
+import sys
+import tempfile
+import unittest
+from unittest import mock
+from urllib.parse import parse_qs, urlsplit
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TMP = tempfile.mkdtemp(prefix="tripassembler-programmatic-")
+os.environ.setdefault("PAGES_DIR", os.path.join(TMP, "pages"))
+os.environ.setdefault("INDEX_FILE", os.path.join(TMP, "index.json"))
+os.environ.setdefault("WIKI_CACHE", os.path.join(TMP, "wiki.json"))
+os.environ.setdefault("OPENAI_API_KEY", "test-key")
+os.environ.setdefault("BASE_URL", "https://www.tripassembler.com")
+os.environ.pop("UNSPLASH_ACCESS_KEY", None)
+sys.path.insert(0, ROOT)
+
+import page_dates  # noqa: E402
+import programmatic  # noqa: E402
+import trip_seo  # noqa: E402
+
+BASE = "https://www.tripassembler.com"
+
+
+def ld_nodes(text):
+    nodes = []
+    for raw in re.findall(r'<script type="application/ld\+json">(.*?)<\/script>', text, re.S | re.I):
+        data = json.loads(raw.strip().replace("<\\/", "</"))
+        graph = data.get("@graph") if isinstance(data, dict) else None
+        nodes.extend(graph if isinstance(graph, list) else [data])
+    return nodes
+
+
+def visible_text(fragment):
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", fragment)).split())
+
+
+def h1_texts(text):
+    return [visible_text(m) for m in re.findall(r"<h1\b[^>]*>(.*?)</h1>", text, re.S | re.I)]
+
+
+def section(text, section_id):
+    match = re.search(rf'<section id="{section_id}"[^>]*>(.*?)</section>', text, re.S)
+    return match.group(1) if match else ""
+
+
+def cta_hrefs(text):
+    return [html.unescape(h) for h in re.findall(r'<a class="btn-pill btn-accent" href="([^"]+)"', text)]
+
+
+class ProgrammaticDataTests(unittest.TestCase):
+    def test_every_page_file_is_consistent(self):
+        pages = programmatic.load_pages()
+        self.assertGreaterEqual(len(pages), 90)
+        for (kind, slug), page in pages.items():
+            with self.subTest(slug=slug):
+                self.assertIn(kind, programmatic.KINDS)
+                self.assertEqual(page["path"], f"/{kind}/{slug}")
+                self.assertRegex(slug, programmatic.SLUG_RE)
+                self.assertIn(page["verification"]["status"], ("verified", "unverified"))
+                self.assertTrue(page["primary_query"])
+                self.assertTrue(4 <= len(page["faqs"]) <= 6, len(page["faqs"]))
+
+    def test_stored_status_matches_the_checks(self):
+        for page in programmatic.load_pages().values():
+            with self.subTest(path=page["path"]):
+                stored = page["verification"]["status"] == "verified"
+                self.assertEqual(stored, programmatic.is_verified(page), page["_problems"])
+                if not stored:
+                    self.assertTrue(page["verification"]["reasons"])
+
+    def test_both_templates_have_verified_pages(self):
+        self.assertGreaterEqual(len(programmatic.pages("best-places")), 40)
+        self.assertGreaterEqual(len(programmatic.pages("between")), 20)
+
+    def test_places_carry_geocoder_provenance(self):
+        for page in programmatic.pages():
+            geo = page["verification"]["geocoder"]
+            self.assertIn("Nominatim", geo["provider"])
+            self.assertTrue(geo["fetched_at"])
+            items = page.get("places") or page.get("stops")
+            for item in items:
+                with self.subTest(path=page["path"], place=item["name"]):
+                    self.assertTrue(item["osm"]["id"])
+                    self.assertIn(item["osm"]["type"], ("node", "way", "relation"))
+                    self.assertTrue(-90 <= item["lat"] <= 90 and -180 <= item["lon"] <= 180)
+            box = page["verification"].get("region_bbox")
+            if page["kind"] == "best-places" and box:
+                south, north, west, east = box
+                for item in items:
+                    self.assertTrue(south - 0.06 <= item["lat"] <= north + 0.06, item["name"])
+                    if east - west < 180:
+                        self.assertTrue(west - 0.06 <= item["lon"] <= east + 0.06, item["name"])
+
+    def test_route_legs_add_up_and_come_from_the_router(self):
+        for page in programmatic.pages("between"):
+            with self.subTest(path=page["path"]):
+                route = page["route"]
+                self.assertIn("OSRM", page["verification"]["router"]["provider"])
+                self.assertTrue(page["verification"]["router"]["fetched_at"])
+                self.assertEqual(len(route["legs"]), len(page["stops"]) + 1)
+                total = sum(leg["distance_m"] for leg in route["legs"])
+                self.assertLessEqual(abs(total - route["distance_m"]), max(50, route["distance_m"] * 0.01))
+                self.assertEqual(route["legs"][0]["from"], page["start"]["label"])
+                self.assertEqual(route["legs"][-1]["to"], page["end"]["label"])
+                for stop in page["stops"]:
+                    limit = max(0.25 * route["direct_distance_m"], 40000)
+                    self.assertLessEqual(stop["detour_m"], limit + 1, stop["name"])
+
+    def test_problems_flag_thin_pages_and_missing_legs(self):
+        best = programmatic.pages("best-places")[0]
+        thin = json.loads(json.dumps(best))
+        thin["places"] = thin["places"][:3]
+        self.assertTrue(programmatic.problems(thin))
+        route = json.loads(json.dumps(programmatic.pages("between")[0]))
+        route["route"]["legs"] = route["route"]["legs"][:-1]
+        self.assertIn("missing route legs", programmatic.problems(route))
+        no_geo = json.loads(json.dumps(best))
+        no_geo["verification"]["geocoder"]["provider"] = "LLM"
+        self.assertIn("no geocoder provenance", programmatic.problems(no_geo))
+
+    def test_pages_make_no_network_calls_at_runtime(self):
+        with open(os.path.join(ROOT, "programmatic.py"), encoding="utf-8") as fh:
+            source = fh.read()
+        for word in ("httpx", "urllib.request", "requests", "nominatim.openstreetmap.org/search?", "router.project-osrm"):
+            self.assertNotIn(word, source)
+
+
+class ProgrammaticRouteTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import app
+        from fastapi.testclient import TestClient
+        globals()["app"] = app
+        cls.client = TestClient(app.app)
+        cls.sitemap = cls.client.get("/sitemap.xml").text
+
+    def test_every_page_returns_200_with_h1_title_and_canonical(self):
+        for page in programmatic.load_pages().values():
+            with self.subTest(path=page["path"]):
+                response = self.client.get(page["path"])
+                self.assertEqual(response.status_code, 200)
+                text = response.text
+                self.assertEqual(h1_texts(text), [page["h1"]])
+                title = html.unescape(re.search(r"<title>(.*?)</title>", text, re.S).group(1))
+                self.assertEqual(title, page["h1"] + " | TripAssembler")
+                self.assertIn(f'<link rel="canonical" href="{BASE}{page["path"]}">', text)
+                self.assertIn('<meta name="description" content="', text)
+                self.assertIn(html.escape(app.AI_DISCLOSURE), text)
+                self.assertIn("OpenStreetMap contributors", text)
+                self.assertIn('id="pg-map-data"', text)
+
+    def test_h1_matches_the_primary_query(self):
+        def words(text):
+            return set(re.findall(r"[a-z]+", text.lower().replace(".", " "))) - {"the", "a", "for", "to", "in", "and", "with", "during", "from"}
+        for page in programmatic.load_pages().values():
+            with self.subTest(path=page["path"]):
+                query = words(page["primary_query"])
+                heading = words(page["h1"])
+                self.assertGreaterEqual(len(query & heading) / max(1, len(query)), 0.75, (page["primary_query"], page["h1"]))
+
+    def test_json_ld_is_valid_and_matches_visible_faqs(self):
+        for page in programmatic.load_pages().values():
+            with self.subTest(path=page["path"]):
+                text = self.client.get(page["path"]).text
+                nodes = ld_nodes(text)
+                types = [node.get("@type") for node in nodes]
+                for wanted in ("FAQPage", "ItemList", "BreadcrumbList"):
+                    self.assertEqual(types.count(wanted), 1, wanted)
+                faq = next(node for node in nodes if node["@type"] == "FAQPage")
+                visible = visible_text(section(text, "faq"))
+                self.assertEqual(len(faq["mainEntity"]), len(page["faqs"]))
+                for entity in faq["mainEntity"]:
+                    self.assertIn(entity["name"], visible)
+                    self.assertIn(entity["acceptedAnswer"]["text"], visible)
+                items = next(node for node in nodes if node["@type"] == "ItemList")
+                expected = page.get("places") if page["kind"] == "best-places" else page.get("stops")
+                self.assertEqual(items["numberOfItems"], len(expected))
+                self.assertEqual([el["item"]["name"] for el in items["itemListElement"]], [p["name"] for p in expected])
+                for el in items["itemListElement"]:
+                    self.assertTrue(el["url"].startswith(BASE + page["path"] + "#"))
+                    self.assertEqual(el["item"]["geo"]["@type"], "GeoCoordinates")
+                crumbs = next(node for node in nodes if node["@type"] == "BreadcrumbList")
+                self.assertEqual(trip_seo.breadcrumb_problems(crumbs), [])
+                self.assertEqual(crumbs["itemListElement"][-1]["name"], page["h1"])
+
+    def test_sitemap_lists_verified_pages_only_with_lastmod(self):
+        for page in programmatic.load_pages().values():
+            with self.subTest(path=page["path"]):
+                loc = f"<loc>{BASE}{page['path']}</loc>"
+                if programmatic.is_verified(page):
+                    lastmod = page_dates.for_programmatic(page["kind"], page["slug"])
+                    self.assertTrue(lastmod)
+                    self.assertIn(f"{loc}<lastmod>{lastmod}</lastmod>", self.sitemap)
+                else:
+                    self.assertNotIn(loc, self.sitemap)
+        self.assertIn(f"<loc>{BASE}/best-places</loc>", self.sitemap)
+        self.assertIn(f"<loc>{BASE}/between</loc>", self.sitemap)
+
+    def test_verified_pages_are_indexable(self):
+        page = programmatic.pages("best-places")[0]
+        response = self.client.get(page["path"])
+        self.assertNotIn("noindex", response.text.split("</head>")[0])
+        self.assertNotIn("x-robots-tag", {k.lower() for k in response.headers})
+
+    def test_cta_prefills_the_homepage_form(self):
+        best = programmatic.pages("best-places")[0]
+        href = cta_hrefs(self.client.get(best["path"]).text)[0]
+        parts = urlsplit(href)
+        self.assertEqual((parts.path, parts.fragment), ("/", "plan"))
+        query = {k: v[0] for k, v in parse_qs(parts.query).items()}
+        self.assertEqual(query["where"], best["plan"]["where"])
+        self.assertIn(best["destination"], query["where"])
+        home = self.client.get(parts.path + "?" + parts.query).text
+        self.assertIn(f'name="where" value="{html.escape(query["where"], quote=True)}"', home)
+        for key in ("who", "interests", "when", "budget"):
+            if key in query:
+                self.assertIn(f'name="{key}" value="{html.escape(query[key], quote=True)}"', home)
+
+        route = programmatic.pages("between")[0]
+        href = cta_hrefs(self.client.get(route["path"]).text)[0]
+        parts = urlsplit(href)
+        query = {k: v[0] for k, v in parse_qs(parts.query).items()}
+        self.assertEqual(query["origin"], route["start"]["name"])
+        self.assertEqual(query["where"], route["end"]["name"])
+        self.assertEqual(query["travel_mode"], "drive")
+        home = self.client.get(parts.path + "?" + parts.query).text
+        self.assertIn(f'name="origin" value="{html.escape(query["origin"], quote=True)}"', home)
+        self.assertIn(f'name="where" value="{html.escape(query["where"], quote=True)}"', home)
+
+    def test_index_pages_list_verified_pages(self):
+        for kind in programmatic.KINDS:
+            text = self.client.get(f"/{kind}").text
+            self.assertEqual(self.client.get(f"/{kind}").status_code, 200)
+            for page in programmatic.load_pages().values():
+                if page["kind"] != kind:
+                    continue
+                link = f'href="{page["path"]}"'
+                if programmatic.is_verified(page):
+                    self.assertIn(link, text)
+                else:
+                    self.assertNotIn(link, text)
+
+    def test_unknown_slug_is_404_and_uppercase_redirects(self):
+        self.assertEqual(self.client.get("/best-places/nowhere-for-nobody").status_code, 404)
+        self.assertEqual(self.client.get("/between/nowhere-and-elsewhere").status_code, 404)
+        page = programmatic.pages("between")[0]
+        response = self.client.get(page["path"].upper().replace("/BETWEEN/", "/between/"), follow_redirects=False)
+        self.assertEqual(response.status_code, 301)
+        self.assertEqual(response.headers["location"], page["path"])
+
+    def test_no_collisions_with_existing_routes_slugs_or_redirects(self):
+        ours = {"/best-places", "/best-places/{slug}", "/between", "/between/{slug}"}
+        for route in app.app.routes:
+            path = getattr(route, "path", "")
+            if path in ours:
+                continue
+            self.assertFalse(path.startswith(("/best-places", "/between")), path)
+        reserved = set(app.redirects()) | set(app.redirects().values()) | set(app.curated_slugs()) | set(app.legacy_slugs())
+        for page in programmatic.load_pages().values():
+            with self.subTest(path=page["path"]):
+                self.assertNotIn(page["slug"], reserved)
+                self.assertIsNone(app.desired_path(page["path"]))
+                self.assertEqual(self.client.get(page["path"], follow_redirects=False).status_code, 200)
+        robots = self.client.get("/robots.txt").text
+        for line in robots.splitlines():
+            if line.lower().startswith("disallow:"):
+                rule = line.split(":", 1)[1].strip()
+                self.assertFalse("/best-places".startswith(rule) or "/between".startswith(rule), line)
+
+    def test_hub_links_only_verified_pages(self):
+        groups = app.destination_groups()
+        for token in trip_seo.hub_tokens(groups):
+            text = self.client.get(f"/destinations/{token}").text
+            for page in programmatic.load_pages().values():
+                if not programmatic.is_verified(page):
+                    self.assertNotIn(f'href="{page["path"]}"', text)
+
+
+class UnverifiedPageTests(unittest.TestCase):
+    """Flip one page to unverified in a copy of the data and check it drops out everywhere."""
+
+    @classmethod
+    def setUpClass(cls):
+        import app
+        from fastapi.testclient import TestClient
+        globals()["app"] = app
+        cls.client = TestClient(app.app)
+        cls.orig_dir = programmatic.DATA_DIR
+        cls.tmp = tempfile.mkdtemp(prefix="pg-data-")
+        shutil.copytree(cls.orig_dir, os.path.join(cls.tmp, "programmatic"))
+        programmatic.DATA_DIR = os.path.join(cls.tmp, "programmatic")
+        programmatic._cache.update(stamp=None, pages=None)
+        cls.best = programmatic.pages("best-places")[0]
+        cls.route = programmatic.pages("between")[0]
+        for page, mutate in ((cls.best, "thin"), (cls.route, "legs")):
+            path = programmatic.file_path(page["kind"], page["slug"])
+            with open(path, encoding="utf-8") as fh:
+                data = json.load(fh)
+            if mutate == "thin":
+                data["places"] = data["places"][:2]
+            else:
+                data["route"]["legs"] = data["route"]["legs"][:-1]
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump(data, fh)
+        programmatic._cache.update(stamp=None, pages=None)
+
+    @classmethod
+    def tearDownClass(cls):
+        programmatic.DATA_DIR = cls.orig_dir
+        programmatic._cache.update(stamp=None, pages=None)
+        shutil.rmtree(cls.tmp, ignore_errors=True)
+
+    def test_unverified_pages_render_noindex_and_leave_every_list(self):
+        sitemap = self.client.get("/sitemap.xml").text
+        for page in (self.best, self.route):
+            with self.subTest(path=page["path"]):
+                self.assertFalse(programmatic.is_verified(programmatic.get(page["kind"], page["slug"])))
+                response = self.client.get(page["path"])
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.headers.get("x-robots-tag"), "noindex, follow")
+                self.assertIn('<meta name="robots" content="noindex, follow">', response.text)
+                self.assertNotIn(f"<loc>{BASE}{page['path']}</loc>", sitemap)
+                self.assertNotIn(f'href="{page["path"]}"', self.client.get(f"/{page['kind']}").text)
+                for other in programmatic.pages():
+                    self.assertNotIn(f'href="{page["path"]}"', self.client.get(other["path"]).text)
+
+
+if __name__ == "__main__":
+    unittest.main()

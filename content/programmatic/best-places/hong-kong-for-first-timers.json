@@ -1,0 +1,180 @@
+{
+ "best_season": "October to December for clear, mild days.",
+ "country": "Hong Kong",
+ "country_codes": [
+  "cn"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Hong Kong",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Victoria Peak, Tsim Sha Tsui, Central, Tian Tan Buddha, Dragon's Back, Mong Kok and Lamma Island. Victoria Peak comes first: the classic view over the harbor, reached by the Peak Tram or on foot.",
+   "question": "What are the best places to visit in Hong Kong for first timers?"
+  },
+  {
+   "answer": "October to December for clear, mild days.",
+   "question": "When is the best time to visit Hong Kong for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 35 km (22 mi) apart, between Tian Tan Buddha and Dragon's Back. Victoria Peak and Central are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Hong Kong?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Hong Kong plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Hong Kong for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Hong Kong for First Timers",
+ "intro": "A first trip to Hong Kong works best mixing harbor views and dense city streets with the hills and islands just minutes away.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Hong Kong for First Timers: Victoria Peak, Tsim Sha Tsui and more, with why each fits, a map and when to go.",
+ "path": "/best-places/hong-kong-for-first-timers",
+ "places": [
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Victoria Peak, Hong Kong, China",
+   "lat": 22.27604,
+   "lon": 114.14546,
+   "name": "Victoria Peak",
+   "osm": {
+    "class": "natural",
+    "id": 26412171,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The classic view over the harbor, reached by the Peak Tram or on foot."
+  },
+  {
+   "area": "Kowloon",
+   "geocoded_as": "Tsim Sha Tsui, Yau Tsim Mong District, Kowloon, Hong Kong, China",
+   "lat": 22.29856,
+   "lon": 114.1736,
+   "name": "Tsim Sha Tsui",
+   "osm": {
+    "class": "place",
+    "id": 12965899037,
+    "kind": "quarter",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A harbor-front promenade with skyline views from the Kowloon side."
+  },
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Central, Central District, Hong Kong Island, Hong Kong, China",
+   "lat": 22.28183,
+   "lon": 114.15828,
+   "name": "Central",
+   "osm": {
+    "class": "place",
+    "id": 26412835,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Hillside escalators, old markets and bars in the city's busy core."
+  },
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Tian Tan Buddha Statue, Ngong Ping Road, Lantau, Islands District, Ngong Ping, Hong Kong, China",
+   "lat": 22.25396,
+   "lon": 113.90501,
+   "name": "Tian Tan Buddha",
+   "osm": {
+    "class": "tourism",
+    "id": 45659816,
+    "kind": "attraction",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "The giant bronze Buddha at Ngong Ping, reached by cable car."
+  },
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Dragon's Back, Tai Long Wan, Southern District, Hong Kong Island, Hong Kong, China",
+   "lat": 22.23926,
+   "lon": 114.24199,
+   "name": "Dragon's Back",
+   "osm": {
+    "class": "natural",
+    "id": 888752502,
+    "kind": "ridge",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "An easy ridge hike that ends at Shek O beach."
+  },
+  {
+   "area": "Kowloon",
+   "geocoded_as": "Mong Kok, Yau Tsim Mong District, Kowloon, Hong Kong, China",
+   "lat": 22.32042,
+   "lon": 114.16981,
+   "name": "Mong Kok",
+   "osm": {
+    "class": "place",
+    "id": 1295654855,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Street markets and neon signs for a night walk."
+  },
+  {
+   "area": "New Territories",
+   "geocoded_as": "Lamma Island, New Territories, Hong Kong, China",
+   "lat": 22.20945,
+   "lon": 114.14973,
+   "name": "Lamma Island",
+   "osm": {
+    "class": "place",
+    "id": 12926172,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A car-free island with seafood restaurants and a coastal trail."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Hong Kong"
+ },
+ "primary_query": "best places to visit in hong kong for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "hong-kong-for-first-timers",
+ "suggested_page": "best-places-to-visit-in-hong-kong-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Hong Kong for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:27:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   22.1367222,
+   22.5683333,
+   113.8171111,
+   114.5024444
+  ],
+  "region_query": "Hong Kong",
+  "status": "verified"
+ }
+}

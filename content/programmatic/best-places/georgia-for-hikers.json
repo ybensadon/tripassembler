@@ -1,0 +1,170 @@
+{
+ "best_season": "July to September for high Caucasus trails. June and October suit lower routes.",
+ "country": "Georgia",
+ "country_codes": [
+  "ge"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Georgia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Stepantsminda, Mestia, Ushguli, Omalo, Truso Valley and Lagodekhi. Stepantsminda comes first: the Gergeti Trinity Church walk under Mount Kazbek.",
+   "question": "What are the best places in Georgia for hiking?"
+  },
+  {
+   "answer": "July to September for high Caucasus trails. June and October suit lower routes.",
+   "question": "When is the best time to visit Georgia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 321 km (200 mi) apart, between Mestia and Lagodekhi. Stepantsminda and Truso Valley are the closest pair, about 24 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Georgia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Georgia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Georgia for hiking?"
+  }
+ ],
+ "h1": "Best Places in Georgia for Hiking",
+ "intro": "The country of Georgia has some of the Caucasus's best trails, with stone towers, glaciers and guesthouses in remote villages.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Georgia for Hiking: Stepantsminda, Mestia, Ushguli and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/georgia-for-hikers",
+ "places": [
+  {
+   "area": "Mtskheta-Mtianeti",
+   "geocoded_as": "Stepantsminda, Kazbegi Municipality, Mtskheta-Mtianeti, 4700, Georgia",
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Stepantsminda",
+   "osm": {
+    "class": "place",
+    "id": 15904860,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Gergeti Trinity Church walk under Mount Kazbek."
+  },
+  {
+   "area": "Samegrelo-Upper Svaneti",
+   "geocoded_as": "Mestia, Mestia Municipality, Samegrelo-Upper Svaneti, Georgia",
+   "lat": 43.04376,
+   "lon": 42.72445,
+   "name": "Mestia",
+   "osm": {
+    "class": "place",
+    "id": 628347610,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Svaneti's main town, with trails to glaciers and lakes."
+  },
+  {
+   "area": "Samegrelo-Upper Svaneti",
+   "geocoded_as": "Ushguli, Mestia Municipality, Samegrelo-Upper Svaneti, 3200, Georgia",
+   "lat": 42.98913,
+   "lon": 43.12046,
+   "name": "Ushguli",
+   "osm": {
+    "class": "natural",
+    "id": 3607661101,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Medieval tower villages at the end of a classic multi-day trek."
+  },
+  {
+   "area": "Kakheti",
+   "geocoded_as": "Omalo, Akhmeta Municipality, Kakheti, Georgia",
+   "lat": 42.37092,
+   "lon": 45.63308,
+   "name": "Omalo",
+   "osm": {
+    "class": "landuse",
+    "id": 537387311,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "The gateway to Tusheti's remote valleys."
+  },
+  {
+   "area": "Mtskheta-Mtianeti",
+   "geocoded_as": "Truso Valley, Kazbegi Municipality, Mtskheta-Mtianeti, Georgia",
+   "lat": 42.61941,
+   "lon": 44.34995,
+   "name": "Truso Valley",
+   "osm": {
+    "class": "natural",
+    "id": 1313553559,
+    "kind": "valley",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "An easy valley walk past mineral springs and old towers."
+  },
+  {
+   "area": "Kakheti",
+   "geocoded_as": "Lagodekhi, Lagodekhi Municipality, Kakheti, Georgia",
+   "lat": 41.82428,
+   "lon": 46.27382,
+   "name": "Lagodekhi",
+   "osm": {
+    "class": "place",
+    "id": 33880381,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Waterfall trails in a forest reserve in the east."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Georgia"
+ },
+ "primary_query": "best places in georgia for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Borjomi-Kharagauli National Park",
+   "reason": "not a place (office=government)"
+  }
+ ],
+ "selection_tier": "popular",
+ "slug": "georgia-for-hikers",
+ "suggested_page": "best-places-to-visit-in-georgia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Georgia for Hiking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:14:09+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.0551284,
+   43.5864294,
+   39.8844803,
+   46.7365373
+  ],
+  "region_query": "Georgia",
+  "status": "verified"
+ }
+}

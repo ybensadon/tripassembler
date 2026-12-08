@@ -1,0 +1,181 @@
+{
+ "best_season": "December to April is dry and warm. Summer is hotter, with storm risk later in the season.",
+ "country": "Bahamas",
+ "country_codes": [
+  "bs"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Bahamas",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Harbour Island, Great Exuma, Eleuthera, Andros, Nassau, Bimini and Long Island. Harbour Island comes first: a pink-sand beach and pastel cottages, with golf carts instead of cars.",
+   "question": "What are the best places to visit in Bahamas for couples?"
+  },
+  {
+   "answer": "December to April is dry and warm. Summer is hotter, with storm risk later in the season.",
+   "question": "When is the best time to visit Bahamas for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 503 km (313 mi) apart, between Bimini and Long Island. Harbour Island and Eleuthera are the closest pair, about 68 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bahamas?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bahamas plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bahamas for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Bahamas for Couples",
+ "intro": "The Bahamas spread across many islands, so couples can choose between pink-sand beaches, quiet cays and days spent on a boat.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Bahamas for Couples: Harbour Island, Great Exuma, Eleuthera and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bahamas-for-couples",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Harbour Island, Bahamas",
+   "lat": 25.49974,
+   "lon": -76.63383,
+   "name": "Harbour Island",
+   "osm": {
+    "class": "boundary",
+    "id": 3776655,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A pink-sand beach and pastel cottages, with golf carts instead of cars."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Great Exuma Island, Bahamas",
+   "lat": 23.56541,
+   "lon": -75.88045,
+   "name": "Great Exuma",
+   "osm": {
+    "class": "place",
+    "id": 4087736,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Turquoise sandbars and boat days through the Exuma Cays."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Eleuthera, Bahamas",
+   "lat": 25.08845,
+   "lon": -76.13458,
+   "name": "Eleuthera",
+   "osm": {
+    "class": "place",
+    "id": 17135479,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A long, quiet island with empty beaches and the Glass Window Bridge viewpoint."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Andros Island, Bahamas",
+   "lat": 24.73687,
+   "lon": -78.02356,
+   "name": "Andros",
+   "osm": {
+    "class": "place",
+    "id": 11931225,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Blue holes, mangroves and a barrier reef for divers and snorkelers."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Nassau, New Providence, Bahamas",
+   "lat": 25.07823,
+   "lon": -77.33834,
+   "name": "Nassau",
+   "osm": {
+    "class": "place",
+    "id": 115664268,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Waterfront dining and colonial streets for a lively night or two on arrival."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bimini, Bahamas",
+   "lat": 25.72007,
+   "lon": -79.27446,
+   "name": "Bimini",
+   "osm": {
+    "class": "boundary",
+    "id": 3776645,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A small island close to Florida with clear water and a slow pace."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Long Island, Bahamas",
+   "lat": 23.26825,
+   "lon": -75.09634,
+   "name": "Long Island",
+   "osm": {
+    "class": "place",
+    "id": 6354990,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "Dean's Blue Hole and long, quiet beaches on a lightly visited island."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Bahamas",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in bahamas for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "bahamas-for-couples",
+ "suggested_page": "best-places-to-visit-in-bahamas-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Bahamas for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:05:53+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   20.7059846,
+   27.4734551,
+   -80.7001941,
+   -72.4477521
+  ],
+  "region_query": "Bahamas",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "December to May for dry weather. Batanes is best in spring.",
+ "country": "Philippines",
+ "country_codes": [
+  "ph"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Philippines",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Port Barton, Batanes, Siquijor, Siargao, Bantayan Island and Camiguin. Port Barton comes first: a sleepy Palawan bay with island-hopping and no big resorts.",
+   "question": "What are the best places to visit in Philippines for couples?"
+  },
+  {
+   "answer": "December to May for dry weather. Batanes is best in spring.",
+   "question": "When is the best time to visit Philippines for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,311 km (815 mi) apart, between Batanes and Camiguin. Siquijor and Camiguin are the closest pair, about 126 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Philippines?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Philippines plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Philippines for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Philippines for Couples",
+ "intro": "For couples, the Philippines has quieter islands than its famous names, each with a very different mood.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Philippines for Couples: Port Barton, Batanes, Siquijor and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/philippines-for-couples",
+ "places": [
+  {
+   "area": "Palawan",
+   "geocoded_as": "Port Barton, San Vicente, Palawan, Mimaropa, 5309, Philippines",
+   "lat": 10.4114,
+   "lon": 119.17796,
+   "name": "Port Barton",
+   "osm": {
+    "class": "place",
+    "id": 589734328,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A sleepy Palawan bay with island-hopping and no big resorts."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Batanes, Cagayan Valley, Philippines",
+   "lat": 20.64425,
+   "lon": 121.89395,
+   "name": "Batanes",
+   "osm": {
+    "class": "boundary",
+    "id": 1506352,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Rolling green hills and stone houses in the far north."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Siquijor, Negros Island Region, Philippines",
+   "lat": 9.18,
+   "lon": 123.58,
+   "name": "Siquijor",
+   "osm": {
+    "class": "boundary",
+    "id": 3604058,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Quiet coves, waterfalls and island lore."
+  },
+  {
+   "area": "Surigao del Norte",
+   "geocoded_as": "Siargao, Surigao del Norte, Caraga, Philippines",
+   "lat": 9.90376,
+   "lon": 126.05074,
+   "name": "Siargao",
+   "osm": {
+    "class": "place",
+    "id": 4480162,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Surf by day, laid-back dinners by night."
+  },
+  {
+   "area": "Cebu",
+   "geocoded_as": "Bantayan Island, Tabagak, Cebu, Central Visayas, Philippines",
+   "lat": 11.21856,
+   "lon": 123.72853,
+   "name": "Bantayan Island",
+   "osm": {
+    "class": "place",
+    "id": 3604189,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Calm beaches and a slow island pace."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Camiguin, Northern Mindanao, Philippines",
+   "lat": 9.17398,
+   "lon": 124.7257,
+   "name": "Camiguin",
+   "osm": {
+    "class": "boundary",
+    "id": 1552824,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Hot springs, waterfalls and a sandbar for sunset."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Philippines",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in philippines for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "philippines-for-couples",
+ "suggested_page": "best-places-to-visit-in-philippines-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Philippines for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:12:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   4.3833333,
+   21.321928,
+   114.1003696,
+   126.803083
+  ],
+  "region_query": "Philippines",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "best_season": "May to October for clear roads and green mountain views.",
+ "country": "Kazakhstan",
+ "country_codes": [
+  "kz",
+  "kg"
+ ],
+ "end": {
+  "geocoded_as": "Bishkek City, Kyrgyzstan",
+  "label": "Bishkek",
+  "lat": 42.87614,
+  "lon": 74.60367,
+  "name": "Bishkek",
+  "osm": {
+   "id": 8493930,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Almaty, good stops are Uzynagash, Korday and Ala Archa National Park. Uzynagash comes first: a steppe town on the main road, useful for fuel and a break.",
+   "question": "Where should I stop on the drive from Almaty to Bishkek?"
+  },
+  {
+   "answer": "The most direct road route is about 240 km (149 mi), roughly 3 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 285 km (177 mi) and 4 h 20 min of driving.",
+   "question": "How long is the drive from Almaty to Bishkek?"
+  },
+  {
+   "answer": "On this route, Korday is the stop closest to halfway, about 223 km (139 mi) from Almaty by road.",
+   "question": "What is halfway between Almaty and Bishkek?"
+  },
+  {
+   "answer": "May to October for clear roads and green mountain views.",
+   "question": "When is the best time to drive from Almaty to Bishkek?"
+  },
+  {
+   "answer": "Yes. Start from Almaty, set Bishkek as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Almaty to Bishkek road trip?"
+  }
+ ],
+ "h1": "Almaty to Bishkek Road Trip",
+ "intro": "The drive from Almaty to Bishkek runs west along the foot of the Tian Shan and crosses into Kyrgyzstan at Korday.",
+ "kind": "between",
+ "meta_description": "Almaty to Bishkek Road Trip: Uzynagash, Korday, Ala Archa National Park and more. About 285 km with every stop, each leg mapped with drive times.",
+ "path": "/between/almaty-and-bishkek",
+ "plan": {
+  "interests": "Road trip with stops: Uzynagash, Korday, Ala Archa National Park",
+  "origin": "Almaty",
+  "travel_mode": "drive",
+  "where": "Bishkek"
+ },
+ "primary_query": "almaty to bishkek road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Kaskelen",
+   "reason": "detour 341 km off the A-to-B route (limit 59 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 239887,
+  "direct_duration_s": 11863,
+  "distance_m": 284666,
+  "duration_s": 15474,
+  "geometry": [
+   [
+    76.946,
+    43.2364
+   ],
+   [
+    76.9352,
+    43.2377
+   ],
+   [
+    76.9329,
+    43.254
+   ],
+   [
+    76.856,
+    43.2459
+   ],
+   [
+    76.8526,
+    43.251
+   ],
+   [
+    76.7978,
+    43.2334
+   ],
+   [
+    76.6822,
+    43.2139
+   ],
+   [
+    76.6064,
+    43.2237
+   ],
+   [
+    76.4976,
+    43.2193
+   ],
+   [
+    76.3621,
+    43.2262
+   ],
+   [
+    76.3381,
+    43.2116
+   ],
+   [
+    76.3159,
+    43.2113
+   ],
+   [
+    76.2915,
+    43.2749
+   ],
+   [
+    76.224,
+    43.2957
+   ],
+   [
+    76.1067,
+    43.3023
+   ],
+   [
+    76.0559,
+    43.3216
+   ],
+   [
+    75.8243,
+    43.3252
+   ],
+   [
+    75.7795,
+    43.3135
+   ],
+   [
+    75.153,
+    43.3867
+   ],
+   [
+    75.0873,
+    43.4104
+   ],
+   [
+    75.0339,
+    43.363
+   ],
+   [
+    74.9796,
+    43.348
+   ],
+   [
+    74.8703,
+    43.2916
+   ],
+   [
+    74.8355,
+    43.2704
+   ],
+   [
+    74.8353,
+    43.262
+   ],
+   [
+    74.7605,
+    43.2368
+   ],
+   [
+    74.7571,
+    43.2251
+   ],
+   [
+    74.7333,
+    43.2118
+   ],
+   [
+    74.7223,
+    43.1719
+   ],
+   [
+    74.7042,
+    43.1496
+   ],
+   [
+    74.7045,
+    43.0732
+   ],
+   [
+    74.7145,
+    43.0427
+   ],
+   [
+    74.6373,
+    42.9345
+   ],
+   [
+    74.6287,
+    42.8868
+   ],
+   [
+    74.6118,
+    42.885
+   ],
+   [
+    74.6066,
+    42.8234
+   ],
+   [
+    74.5882,
+    42.8035
+   ],
+   [
+    74.5695,
+    42.8047
+   ],
+   [
+    74.5799,
+    42.7681
+   ],
+   [
+    74.5504,
+    42.7344
+   ],
+   [
+    74.5795,
+    42.7669
+   ],
+   [
+    74.5715,
+    42.8013
+   ],
+   [
+    74.5843,
+    42.8012
+   ],
+   [
+    74.5883,
+    42.8766
+   ],
+   [
+    74.6037,
+    42.876
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 55850,
+    "duration_s": 3046,
+    "from": "Almaty",
+    "to": "Uzynagash"
+   },
+   {
+    "distance_m": 167181,
+    "duration_s": 7632,
+    "from": "Uzynagash",
+    "to": "Korday"
+   },
+   {
+    "distance_m": 41627,
+    "duration_s": 3222,
+    "from": "Korday",
+    "to": "Ala Archa National Park"
+   },
+   {
+    "distance_m": 20008,
+    "duration_s": 1574,
+    "from": "Ala Archa National Park",
+    "to": "Bishkek"
+   }
+  ]
+ },
+ "selection_tier": "less-popular",
+ "slug": "almaty-and-bishkek",
+ "start": {
+  "geocoded_as": "Almaty, Kazakhstan",
+  "label": "Almaty",
+  "lat": 43.23639,
+  "lon": 76.94573,
+  "name": "Almaty",
+  "osm": {
+   "id": 2465058,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Almaty Region",
+   "detour_m": 5076,
+   "geocoded_as": "Uzynagash, Zhambyl District, Almaty Region, 040600, Kazakhstan",
+   "lat": 43.21184,
+   "lon": 76.31597,
+   "name": "Uzynagash",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 2470367,
+    "kind": "village",
+    "type": "relation"
+   },
+   "why": "A steppe town on the main road, useful for fuel and a break."
+  },
+  {
+   "area": "Jambyl Region",
+   "detour_m": 1178,
+   "geocoded_as": "Qorday, Qorday District, Jambyl Region, 080400, Kazakhstan",
+   "lat": 43.04297,
+   "lon": 74.71448,
+   "name": "Korday",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 38106478,
+    "kind": "town",
+    "type": "way"
+   },
+   "why": "The border town; have documents ready for the crossing."
+  },
+  {
+   "area": "Alamüdün District",
+   "detour_m": 38524,
+   "geocoded_as": "Ala-Archa, Alamüdün District, Chuy Region, Kyrgyzstan",
+   "lat": 42.73429,
+   "lon": 74.55099,
+   "name": "Ala Archa National Park",
+   "order": 3,
+   "osm": {
+    "class": "waterway",
+    "id": 7062681,
+    "kind": "river",
+    "type": "relation"
+   },
+   "why": "Alpine gorge walks just south of Bishkek."
+  }
+ ],
+ "suggested_page": "almaty-to-bishkek-road-trip",
+ "supporting_queries": [],
+ "title": "Almaty to Bishkek Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:26:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [
+   "only 3 stops verified near the route (minimum 4)"
+  ],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T06:26:09+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "unverified",
+  "stop_count": 3
+ }
+}

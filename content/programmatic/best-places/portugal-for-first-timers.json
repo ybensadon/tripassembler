@@ -1,0 +1,180 @@
+{
+ "best_season": "April to June and September to October for warm weather without the summer crowds.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Portugal",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Lisbon, Porto, Sintra, Lagos, Évora, Douro Valley and Coimbra. Lisbon comes first: Trams, viewpoints and pastel de nata in hilly old neighborhoods.",
+   "question": "What are the best places to visit in Portugal for first timers?"
+  },
+  {
+   "answer": "April to June and September to October for warm weather without the summer crowds.",
+   "question": "When is the best time to visit Portugal for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 458 km (285 mi) apart, between Lagos and Douro Valley. Lisbon and Sintra are the closest pair, about 23 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Portugal?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Portugal plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Portugal for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Portugal for First Timers",
+ "intro": "Portugal is compact, so a first trip can cover its two big cities, fairy-tale palaces and the Algarve coast.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Portugal for First Timers: Lisbon, Porto, Sintra and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/portugal-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Lisbon, Portugal",
+   "lat": 38.70775,
+   "lon": -9.13659,
+   "name": "Lisbon",
+   "osm": {
+    "class": "boundary",
+    "id": 5400890,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Trams, viewpoints and pastel de nata in hilly old neighborhoods."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Porto, Portugal",
+   "lat": 41.15022,
+   "lon": -8.61035,
+   "name": "Porto",
+   "osm": {
+    "class": "boundary",
+    "id": 3372453,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Riverside port lodges and tiled churches."
+  },
+  {
+   "area": "Lisbon",
+   "geocoded_as": "Sintra, Lisbon, Portugal",
+   "lat": 38.83554,
+   "lon": -9.35224,
+   "name": "Sintra",
+   "osm": {
+    "class": "boundary",
+    "id": 5400893,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Hilltop palaces in a misty forest near Lisbon."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Lagos, Faro, Portugal",
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "osm": {
+    "class": "boundary",
+    "id": 5404104,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Algarve cliffs, grottoes and sandy coves."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Évora, Portugal",
+   "lat": 38.57077,
+   "lon": -7.90928,
+   "name": "Évora",
+   "osm": {
+    "class": "boundary",
+    "id": 5402589,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A walled Alentejo town with a Roman temple."
+  },
+  {
+   "area": "Vila Real",
+   "geocoded_as": "Peso da Régua, Vila Real, Portugal",
+   "lat": 41.1637,
+   "lon": -7.78758,
+   "name": "Douro Valley",
+   "osm": {
+    "class": "boundary",
+    "id": 4203811,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Terraced vineyards along the river."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Coimbra, Portugal",
+   "lat": 40.21119,
+   "lon": -8.42915,
+   "name": "Coimbra",
+   "osm": {
+    "class": "boundary",
+    "id": 5379538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "An old university town above the Mondego river."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Portugal"
+ },
+ "primary_query": "best places to visit in portugal for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "popular",
+ "slug": "portugal-for-first-timers",
+ "suggested_page": "best-places-to-visit-in-portugal-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Portugal for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:15:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   29.828247,
+   42.1543112,
+   -31.5575303,
+   -6.1891593
+  ],
+  "region_query": "Portugal",
+  "status": "verified"
+ }
+}

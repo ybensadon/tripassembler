@@ -1,0 +1,165 @@
+{
+ "best_season": "December to May, the dry season in most of the country.",
+ "country": "Philippines",
+ "country_codes": [
+  "ph"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Philippines",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: El Nido, Coron, Boracay, Siargao, Panglao and Camiguin. El Nido comes first: Limestone lagoons and island-hopping boat days.",
+   "question": "What are the best places to visit in Philippines for beaches?"
+  },
+  {
+   "answer": "December to May, the dry season in most of the country.",
+   "question": "When is the best time to visit Philippines for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 742 km (461 mi) apart, between El Nido and Siargao. Panglao and Camiguin are the closest pair, about 117 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Philippines?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Philippines plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Philippines for beaches?"
+  }
+ ],
+ "h1": "Best Places to Visit in Philippines for Beaches",
+ "intro": "With thousands of islands, the Philippines rewards picking a few beach bases and island hopping from each.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Philippines for Beaches: El Nido, Coron, Boracay and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/philippines-for-beaches",
+ "places": [
+  {
+   "area": "Palawan",
+   "geocoded_as": "El Nido, Palawan, Mimaropa, 5313, Philippines",
+   "lat": 11.18004,
+   "lon": 119.3905,
+   "name": "El Nido",
+   "osm": {
+    "class": "boundary",
+    "id": 16029725,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Limestone lagoons and island-hopping boat days."
+  },
+  {
+   "area": "Palawan",
+   "geocoded_as": "Coron, Palawan, Mimaropa, 5316, Philippines",
+   "lat": 11.99855,
+   "lon": 120.20516,
+   "name": "Coron",
+   "osm": {
+    "class": "boundary",
+    "id": 3631298,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Lakes, shipwreck dives and quiet island beaches."
+  },
+  {
+   "area": "Aklan",
+   "geocoded_as": "Boracay, Caticlan, Malay, Aklan, Western Visayas, 5608, Philippines",
+   "lat": 11.96937,
+   "lon": 121.92273,
+   "name": "Boracay",
+   "osm": {
+    "class": "place",
+    "id": 958902,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The powdery sand of White Beach."
+  },
+  {
+   "area": "Surigao del Norte",
+   "geocoded_as": "Siargao, Surigao del Norte, Caraga, Philippines",
+   "lat": 9.90376,
+   "lon": 126.05074,
+   "name": "Siargao",
+   "osm": {
+    "class": "place",
+    "id": 4480162,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Surf breaks, lagoons and palm-lined roads."
+  },
+  {
+   "area": "Bohol",
+   "geocoded_as": "Panglao, Bohol, Central Visayas, 6340, Philippines",
+   "lat": 9.57919,
+   "lon": 123.74526,
+   "name": "Panglao",
+   "osm": {
+    "class": "boundary",
+    "id": 1550490,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Bohol's beaches, close to the Chocolate Hills."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Camiguin, Northern Mindanao, Philippines",
+   "lat": 9.17398,
+   "lon": 124.7257,
+   "name": "Camiguin",
+   "osm": {
+    "class": "boundary",
+    "id": 1552824,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A white sandbar island off a volcanic coast."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Philippines"
+ },
+ "primary_query": "best places to visit in philippines for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "philippines-for-beaches",
+ "suggested_page": "best-places-to-visit-in-philippines-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Philippines for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:12:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   4.3833333,
+   21.321928,
+   114.1003696,
+   126.803083
+  ],
+  "region_query": "Philippines",
+  "status": "verified"
+ }
+}

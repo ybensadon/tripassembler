@@ -1,0 +1,166 @@
+{
+ "best_season": "June to August and December to February are the drier windows for gorilla treks and game drives.",
+ "country": "Uganda",
+ "country_codes": [
+  "ug"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Uganda",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Bwindi Impenetrable National Park, Lake Bunyonyi, Queen Elizabeth National Park, Murchison Falls National Park, Kibale National Park and Jinja. Bwindi Impenetrable National Park comes first: Guided mountain gorilla treks through steep forest, a day you will talk about for years.",
+   "question": "What are the best places to visit in Uganda for couples?"
+  },
+  {
+   "answer": "June to August and December to February are the drier windows for gorilla treks and game drives.",
+   "question": "When is the best time to visit Uganda for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 456 km (283 mi) apart, between Lake Bunyonyi and Murchison Falls National Park. Bwindi Impenetrable National Park and Lake Bunyonyi are the closest pair, about 45 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Uganda?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Uganda plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Uganda for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Uganda for Couples",
+ "intro": "Uganda gives couples a trip with real adventure in it: forest treks, crater lakes and river safaris, with quiet lodges in between.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Uganda for Couples: Bwindi Impenetrable National Park, Lake Bunyonyi and more, with why each fits, a map and when to go.",
+ "path": "/best-places/uganda-for-couples",
+ "places": [
+  {
+   "area": "Kanungu",
+   "geocoded_as": "Bwindi Impenetrable National Park, Mpungu Sub-County, Kanungu, Western Region, Uganda",
+   "lat": -1.00376,
+   "lon": 29.64877,
+   "name": "Bwindi Impenetrable National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 934542,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Guided mountain gorilla treks through steep forest, a day you will talk about for years."
+  },
+  {
+   "area": "Rubanda",
+   "geocoded_as": "Lake Bunyonyi, Hamukaaka, Rubanda, Western Region, Uganda",
+   "lat": -1.31673,
+   "lon": 29.90546,
+   "name": "Lake Bunyonyi",
+   "osm": {
+    "class": "water",
+    "id": 5650239,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Terraced hills and calm water for canoeing and slow days after a trek."
+  },
+  {
+   "area": "Rubirizi",
+   "geocoded_as": "Queen Elizabeth National Park, Rubirizi, Western Region, Uganda",
+   "lat": -0.24995,
+   "lon": 29.88861,
+   "name": "Queen Elizabeth National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6712007,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Boat trips on the Kazinga Channel and savanna drives in the same park."
+  },
+  {
+   "area": "Kiryandongo",
+   "geocoded_as": "Murchison Falls National Park, Kiryandongo, Western Region, Uganda",
+   "lat": 2.26472,
+   "lon": 31.89672,
+   "name": "Murchison Falls National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 2316689,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The Nile forced through a narrow gorge, seen from the top and from a boat below."
+  },
+  {
+   "area": "Kamwenge",
+   "geocoded_as": "Kibale National Park, Kamwenge, Western Region, Uganda",
+   "lat": 0.44957,
+   "lon": 30.43014,
+   "name": "Kibale National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 220701103,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Chimpanzee tracking and crater lakes around Fort Portal."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jinja, Eastern Region, Uganda",
+   "lat": 0.57516,
+   "lon": 33.28053,
+   "name": "Jinja",
+   "osm": {
+    "class": "boundary",
+    "id": 3498111,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The source of the Nile, with rafting, kayaking or a sunset cruise."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Uganda",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in uganda for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "uganda-for-couples",
+ "suggested_page": "best-places-to-visit-in-uganda-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Uganda for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:05:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -1.4823179,
+   4.2340766,
+   29.573433,
+   35.000308
+  ],
+  "region_query": "Uganda",
+  "status": "verified"
+ }
+}

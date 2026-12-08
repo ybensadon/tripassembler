@@ -1,0 +1,312 @@
+{
+ "best_season": "April to May and September to October for mild weather.",
+ "country": "Uzbekistan",
+ "country_codes": [
+  "uz"
+ ],
+ "end": {
+  "geocoded_as": "Samarkand City, Samarqand Region, 140000, Uzbekistan",
+  "label": "Samarkand",
+  "lat": 39.655,
+  "lon": 66.9757,
+  "name": "Samarkand",
+  "osm": {
+   "id": 15589846,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Tashkent, good stops are Gulistan, Yangiyer, Zaamin National Park and Jizzakh. Gulistan comes first: a regional town for a break.",
+   "question": "Where should I stop on the drive from Tashkent to Samarkand?"
+  },
+  {
+   "answer": "The most direct road route is about 323 km (200 mi), roughly 4 h 45 min of driving without traffic or breaks. With every stop on this page it becomes about 387 km (240 mi) and 5 h 55 min of driving.",
+   "question": "How long is the drive from Tashkent to Samarkand?"
+  },
+  {
+   "answer": "On this route, Zaamin National Park is the stop closest to halfway, about 222 km (138 mi) from Tashkent by road.",
+   "question": "What is halfway between Tashkent and Samarkand?"
+  },
+  {
+   "answer": "April to May and September to October for mild weather.",
+   "question": "When is the best time to drive from Tashkent to Samarkand?"
+  },
+  {
+   "answer": "Yes. Start from Tashkent, set Samarkand as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Tashkent to Samarkand road trip?"
+  }
+ ],
+ "h1": "Tashkent to Samarkand Road Trip",
+ "intro": "The road from Tashkent to Samarkand crosses farmland and a mountain gap on the way to the Silk Road city.",
+ "kind": "between",
+ "meta_description": "Tashkent to Samarkand Road Trip: Gulistan, Yangiyer, Zaamin National Park and more. About 387 km with every stop, each leg mapped with drive times.",
+ "path": "/between/tashkent-and-samarkand",
+ "plan": {
+  "interests": "Road trip with stops: Gulistan, Yangiyer, Zaamin National Park, Jizzakh",
+  "origin": "Tashkent",
+  "travel_mode": "drive",
+  "where": "Samarkand"
+ },
+ "primary_query": "tashkent to samarkand road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 322577,
+  "direct_duration_s": 17238,
+  "distance_m": 386863,
+  "duration_s": 21282,
+  "geometry": [
+   [
+    69.2786,
+    41.3124
+   ],
+   [
+    69.3358,
+    41.2313
+   ],
+   [
+    69.3177,
+    41.1435
+   ],
+   [
+    69.335,
+    41.0724
+   ],
+   [
+    69.2654,
+    40.9423
+   ],
+   [
+    69.3006,
+    40.8858
+   ],
+   [
+    69.1285,
+    40.7359
+   ],
+   [
+    68.9452,
+    40.6836
+   ],
+   [
+    68.8845,
+    40.6193
+   ],
+   [
+    68.7205,
+    40.626
+   ],
+   [
+    68.7805,
+    40.5222
+   ],
+   [
+    68.7569,
+    40.508
+   ],
+   [
+    68.8162,
+    40.2701
+   ],
+   [
+    68.8149,
+    40.2168
+   ],
+   [
+    68.4847,
+    40.1384
+   ],
+   [
+    68.4935,
+    40.1208
+   ],
+   [
+    68.3965,
+    39.962
+   ],
+   [
+    68.3359,
+    40.0628
+   ],
+   [
+    68.3427,
+    40.1046
+   ],
+   [
+    68.2722,
+    40.0881
+   ],
+   [
+    67.8721,
+    40.0965
+   ],
+   [
+    67.8375,
+    40.1026
+   ],
+   [
+    67.8245,
+    40.1334
+   ],
+   [
+    67.8135,
+    40.0982
+   ],
+   [
+    67.6546,
+    40.0637
+   ],
+   [
+    67.4454,
+    39.8375
+   ],
+   [
+    66.9747,
+    39.6554
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 131650,
+    "duration_s": 7064,
+    "from": "Tashkent",
+    "to": "Gulistan"
+   },
+   {
+    "distance_m": 31797,
+    "duration_s": 1908,
+    "from": "Gulistan",
+    "to": "Yangiyer"
+   },
+   {
+    "distance_m": 58938,
+    "duration_s": 3070,
+    "from": "Yangiyer",
+    "to": "Zaamin National Park"
+   },
+   {
+    "distance_m": 65350,
+    "duration_s": 3568,
+    "from": "Zaamin National Park",
+    "to": "Jizzakh"
+   },
+   {
+    "distance_m": 99127,
+    "duration_s": 5673,
+    "from": "Jizzakh",
+    "to": "Samarkand"
+   }
+  ]
+ },
+ "selection_tier": "less-popular",
+ "slug": "tashkent-and-samarkand",
+ "start": {
+  "geocoded_as": "Tashkent, 100000, Uzbekistan",
+  "label": "Tashkent",
+  "lat": 41.31234,
+  "lon": 69.27871,
+  "name": "Tashkent",
+  "osm": {
+   "id": 2216724,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Sirdaryo Region",
+   "detour_m": 30111,
+   "geocoded_as": "Gulistan, Guliston Tumani, Sirdaryo Region, 120100, Uzbekistan",
+   "lat": 40.52211,
+   "lon": 68.78022,
+   "name": "Gulistan",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 8310445,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A regional town for a break."
+  },
+  {
+   "area": "Sirdaryo Region",
+   "detour_m": 24805,
+   "geocoded_as": "Yangiyer, Yangiyer shahri, Sirdaryo Region, 121003, Uzbekistan",
+   "lat": 40.27008,
+   "lon": 68.8166,
+   "name": "Yangiyer",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 246154460,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A small town on the steppe."
+  },
+  {
+   "area": "Jizzakh Region",
+   "detour_m": 50890,
+   "geocoded_as": "Zaamin, Zaamin District, Jizzakh Region, 130800, Uzbekistan",
+   "lat": 39.96195,
+   "lon": 68.397,
+   "name": "Zaamin National Park",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 1380186851,
+    "kind": "city",
+    "type": "way"
+   },
+   "why": "Juniper forests in the mountains south of the road."
+  },
+  {
+   "area": "Jizzakh Region",
+   "detour_m": 0,
+   "geocoded_as": "Jizzakh, Jizzakh Region, 130100, Uzbekistan",
+   "lat": 40.13318,
+   "lon": 67.82341,
+   "name": "Jizzakh",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 173931100,
+    "kind": "city",
+    "type": "way"
+   },
+   "why": "A town before the mountain gap."
+  }
+ ],
+ "suggested_page": "tashkent-to-samarkand-road-trip",
+ "supporting_queries": [],
+ "title": "Tashkent to Samarkand Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:19:31+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T06:27:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

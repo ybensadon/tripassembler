@@ -1,0 +1,170 @@
+{
+ "best_season": "May to June and September to October for most treks. Spiti is best in summer.",
+ "country": "India",
+ "country_codes": [
+  "in"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for trekking",
+ "criterion_noun": "hikers",
+ "destination": "Himachal Pradesh",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Triund, Kheerganga, Kaza, Bhrigu Lake, Great Himalayan National Park and Prashar Lake. Triund comes first: a short ridge trek above McLeod Ganj with Dhauladhar views.",
+   "question": "What are the best places to visit in Himachal Pradesh for trekking?"
+  },
+  {
+   "answer": "May to June and September to October for most treks. Spiti is best in summer.",
+   "question": "When is the best time to visit Himachal Pradesh for trekking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 162 km (100 mi) apart, between Triund and Kaza. Kheerganga and Great Himalayan National Park are the closest pair, about 30 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Himachal Pradesh?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Himachal Pradesh plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Himachal Pradesh for trekking?"
+  }
+ ],
+ "h1": "Best Places to Visit in Himachal Pradesh for Trekking",
+ "intro": "Himachal Pradesh has treks for every level, from short ridge walks above Dharamshala to high passes into Spiti.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Himachal Pradesh for Trekking: Triund, Kheerganga, Kaza and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/himachal-pradesh-for-hikers",
+ "places": [
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Triund, Dharamshala, Kangra, Himachal Pradesh, 176200, India",
+   "lat": 32.26144,
+   "lon": 76.35455,
+   "name": "Triund",
+   "osm": {
+    "class": "landuse",
+    "id": 56688966,
+    "kind": "meadow",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A short ridge trek above McLeod Ganj with Dhauladhar views."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Kheerganga Mountain View and restaurant, Barsheini to Khirganga, Khirganga, Bhuntar, Kullu, Himachal Pradesh, India",
+   "lat": 31.99481,
+   "lon": 77.51094,
+   "name": "Kheerganga",
+   "osm": {
+    "class": "tourism",
+    "id": 10971271507,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A forest trek in the Parvati Valley to hot springs."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Kaza, Spiti, Lahaul and Spiti, Himachal Pradesh, 172114, India",
+   "lat": 32.22438,
+   "lon": 78.07226,
+   "name": "Kaza",
+   "osm": {
+    "class": "place",
+    "id": 245773092,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The base for Spiti Valley walks among high-desert villages."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Bhrigu Lake, Manali, Kullu, Himachal Pradesh, India",
+   "lat": 32.29326,
+   "lon": 77.2425,
+   "name": "Bhrigu Lake",
+   "osm": {
+    "class": "water",
+    "id": 402138654,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "An alpine lake trek above Manali."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Great Himalayan National Park, Bhuntar, Kullu, Himachal Pradesh, India",
+   "lat": 31.79683,
+   "lon": 77.72393,
+   "name": "Great Himalayan National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 8815513,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Remote valleys and multi-day trails."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Prashar Lake, Aut, Mandi, Himachal Pradesh, India",
+   "lat": 31.75448,
+   "lon": 77.10164,
+   "name": "Prashar Lake",
+   "osm": {
+    "class": "natural",
+    "id": 2817778,
+    "kind": "wetland",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A lake and temple on a high meadow."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Himachal Pradesh, India"
+ },
+ "primary_query": "best places to visit in himachal pradesh for trekking",
+ "query_source": "autocomplete",
+ "region": "Himachal Pradesh",
+ "rejected_candidates": [
+  {
+   "name": "Hampta Pass",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "popular",
+ "slug": "himachal-pradesh-for-hikers",
+ "suggested_page": "best-places-to-visit-in-himachal-pradesh-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Himachal Pradesh for Trekking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:27:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   30.3771701,
+   33.2565165,
+   75.5940055,
+   79.0123843
+  ],
+  "region_query": "Himachal Pradesh",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "best_season": "June to August. Yerevan gets hot, so mix city days with time at altitude.",
+ "country": "Armenia",
+ "country_codes": [
+  "am"
+ ],
+ "criterion": "summer",
+ "criterion_label": "during summer",
+ "criterion_noun": "a summer trip",
+ "destination": "Armenia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Yerevan, Lake Sevan, Dilijan, Tsaghkadzor, Gyumri and Areni. Yerevan comes first: Long evenings, open-air cafes and fountain shows in Republic Square.",
+   "question": "What are the best places to visit in Armenia during summer?"
+  },
+  {
+   "answer": "June to August. Yerevan gets hot, so mix city days with time at altitude.",
+   "question": "When is the best time to visit Armenia during summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 164 km (102 mi) apart, between Gyumri and Areni. Dilijan and Tsaghkadzor are the closest pair, about 30 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Armenia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Armenia plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Armenia during summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in Armenia During Summer",
+ "intro": "Summer in Armenia is best spent moving from hot Yerevan up to cooler lakes, forests and mountain towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Armenia During Summer: Yerevan, Lake Sevan, Dilijan and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/armenia-in-summer",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Yerevan, Armenia",
+   "lat": 40.17771,
+   "lon": 44.51262,
+   "name": "Yerevan",
+   "osm": {
+    "class": "boundary",
+    "id": 364087,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Long evenings, open-air cafes and fountain shows in Republic Square."
+  },
+  {
+   "area": "Gegharkunik Province",
+   "geocoded_as": "Lake Sevan, Gegharkunik Province, Armenia",
+   "lat": 40.39252,
+   "lon": 45.34609,
+   "name": "Lake Sevan",
+   "osm": {
+    "class": "water",
+    "id": 36956,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Swimming beaches and the Sevanavank monastery on its peninsula."
+  },
+  {
+   "area": "Tavush Province",
+   "geocoded_as": "Dilijan, Dilijan community, Tavush Province, Armenia",
+   "lat": 40.74171,
+   "lon": 44.87222,
+   "name": "Dilijan",
+   "osm": {
+    "class": "place",
+    "id": 177131875,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A cool forest town for a break from the heat."
+  },
+  {
+   "area": "Kotayk Province",
+   "geocoded_as": "Tsaghkadzor, Hrazdan community, Kotayk Province, Armenia",
+   "lat": 40.51535,
+   "lon": 44.67215,
+   "name": "Tsaghkadzor",
+   "osm": {
+    "class": "waterway",
+    "id": 1245249006,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A mountain resort with a summer chairlift and hikes."
+  },
+  {
+   "area": "Shirak Province",
+   "geocoded_as": "Gyumri, Border Gyumri-Akhuryan, Shirak Province, Armenia",
+   "lat": 40.78521,
+   "lon": 43.84161,
+   "name": "Gyumri",
+   "osm": {
+    "class": "boundary",
+    "id": 7814501,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Black-stone architecture and a relaxed arts scene."
+  },
+  {
+   "area": "Vayots Dzor Province",
+   "geocoded_as": "Areni, Yeghegnadzor Community, Vayots Dzor Province, 3604, Armenia",
+   "lat": 39.72722,
+   "lon": 45.18831,
+   "name": "Areni",
+   "osm": {
+    "class": "place",
+    "id": 455660532,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Wine village in a red-rock gorge, close to the Areni cave."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "Armenia"
+ },
+ "primary_query": "best places to visit in armenia during summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "armenia-in-summer",
+ "suggested_page": "best-places-to-visit-in-armenia-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Armenia During Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:10:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   38.8404775,
+   41.3016463,
+   43.4471395,
+   46.6333087
+  ],
+  "region_query": "Armenia",
+  "status": "verified"
+ }
+}

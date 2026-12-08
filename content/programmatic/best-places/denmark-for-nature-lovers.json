@@ -1,0 +1,165 @@
+{
+ "best_season": "May to September for long days on the coast.",
+ "country": "Denmark",
+ "country_codes": [
+  "dk"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature",
+ "criterion_noun": "nature lovers",
+ "destination": "Denmark",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Møns Klint, Skagen, Thy National Park, Bornholm, Rømø and Stevns Klint. Møns Klint comes first: White chalk cliffs above the Baltic, with steps down to the beach.",
+   "question": "What are the best places to visit in Denmark for nature?"
+  },
+  {
+   "answer": "May to September for long days on the coast.",
+   "question": "When is the best time to visit Denmark for nature?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 452 km (281 mi) apart, between Thy National Park and Bornholm. Møns Klint and Stevns Klint are the closest pair, about 35 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Denmark?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Denmark plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Denmark for nature?"
+  }
+ ],
+ "h1": "Best Places to Visit in Denmark for Nature",
+ "intro": "Denmark's nature is mostly coastal: chalk cliffs, shifting dunes, wild beaches and island forests.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Denmark for Nature: Møns Klint, Skagen, Thy National Park and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/denmark-for-nature-lovers",
+ "places": [
+  {
+   "area": "Region Zealand",
+   "geocoded_as": "Møns Klint, Maglevandstrappen, Vordingborg Municipality, Region Zealand, Denmark",
+   "lat": 54.967,
+   "lon": 12.54845,
+   "name": "Møns Klint",
+   "osm": {
+    "class": "tourism",
+    "id": 29223703,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "White chalk cliffs above the Baltic, with steps down to the beach."
+  },
+  {
+   "area": "North Denmark Region",
+   "geocoded_as": "Skagen, Frederikshavn Municipality, North Denmark Region, 9990, Denmark",
+   "lat": 57.72597,
+   "lon": 10.58446,
+   "name": "Skagen",
+   "osm": {
+    "class": "place",
+    "id": 2208554046,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Where two seas meet at Grenen, with the migrating dune of Råbjerg Mile nearby."
+  },
+  {
+   "area": "North Denmark Region",
+   "geocoded_as": "Nationalpark Thy, North Denmark Region, Denmark",
+   "lat": 56.90773,
+   "lon": 8.36063,
+   "name": "Thy National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 7045682,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Wild dunes and heath on the North Sea coast."
+  },
+  {
+   "area": "Capital Region of Denmark",
+   "geocoded_as": "Bornholm, Capital Region of Denmark, Denmark",
+   "lat": 55.14312,
+   "lon": 14.92263,
+   "name": "Bornholm",
+   "osm": {
+    "class": "place",
+    "id": 5176019,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Rocky shores and forests on a Baltic island."
+  },
+  {
+   "area": "Region of Southern Denmark",
+   "geocoded_as": "Rømø, Region of Southern Denmark, 6792, Denmark",
+   "lat": 55.13513,
+   "lon": 8.51383,
+   "name": "Rømø",
+   "osm": {
+    "class": "place",
+    "id": 5178496,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Wide tidal flats in the Wadden Sea and seals offshore."
+  },
+  {
+   "area": "Region Zealand",
+   "geocoded_as": "Stevns Klint, Højerup Bygade, Harvig, Højerup, Stevns Municipality, Region Zealand, 4660, Denmark",
+   "lat": 55.27873,
+   "lon": 12.44611,
+   "name": "Stevns Klint",
+   "osm": {
+    "class": "tourism",
+    "id": 8545025117,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A UNESCO-listed cliff coast south of Copenhagen."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Denmark"
+ },
+ "primary_query": "best places to visit in denmark for nature",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "denmark-for-nature-lovers",
+ "suggested_page": "best-places-to-visit-in-denmark-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Denmark for Nature | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:11:10+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   54.4516667,
+   57.9524297,
+   7.7153255,
+   15.5530641
+  ],
+  "region_query": "Denmark",
+  "status": "verified"
+ }
+}

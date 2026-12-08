@@ -1,0 +1,165 @@
+{
+ "best_season": "June to September for high trails. Spring and autumn suit the lower valleys.",
+ "country": "Slovenia",
+ "country_codes": [
+  "si"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Slovenia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Triglav National Park, Lake Bohinj, Vintgar Gorge, Velika Planina, Bovec and Logarska Dolina. Triglav National Park comes first: the Julian Alps' main hiking area, from hut-to-hut routes to the summit of Triglav.",
+   "question": "What are the best places in Slovenia for hiking?"
+  },
+  {
+   "answer": "June to September for high trails. Spring and autumn suit the lower valleys.",
+   "question": "When is the best time to visit Slovenia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 80 km (50 mi) apart, between Velika Planina and Bovec. Triglav National Park and Lake Bohinj are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Slovenia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Slovenia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Slovenia for hiking?"
+  }
+ ],
+ "h1": "Best Places in Slovenia for Hiking",
+ "intro": "Slovenia is compact, so alpine summits, lake walks and river gorges are rarely more than an hour or two apart.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Slovenia for Hiking: Triglav National Park, Lake Bohinj and more, with why each fits, a map and when to go.",
+ "path": "/best-places/slovenia-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Triglav National Park, Slovenia",
+   "lat": 46.33605,
+   "lon": 13.81387,
+   "name": "Triglav National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 2868142,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Julian Alps' main hiking area, from hut-to-hut routes to the summit of Triglav."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lake Bohinj, Ribčev Laz, Bohinj, 4265, Slovenia",
+   "lat": 46.28227,
+   "lon": 13.86453,
+   "name": "Lake Bohinj",
+   "osm": {
+    "class": "water",
+    "id": 11315147,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Flat lakeside walks and the climb to the Savica waterfall."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Vintgar gorge, Podhom, Gorje, 4273, Slovenia",
+   "lat": 46.39862,
+   "lon": 14.09275,
+   "name": "Vintgar Gorge",
+   "osm": {
+    "class": "natural",
+    "id": 702317076,
+    "kind": "gorge",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Boardwalks over a rushing river just outside Bled."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Velika Planina, Kamnik, Upravna Enota Kamnik, 1242, Slovenia",
+   "lat": 46.29594,
+   "lon": 14.65201,
+   "name": "Velika Planina",
+   "osm": {
+    "class": "place",
+    "id": 768013684,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Herders' huts on a high, rolling plateau."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bovec, Slovenia",
+   "lat": 46.35634,
+   "lon": 13.61442,
+   "name": "Bovec",
+   "osm": {
+    "class": "boundary",
+    "id": 1675776,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Emerald river trails in the Soča Valley and waterfalls nearby."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Logarska Dolina, Solčava, 3335, Slovenia",
+   "lat": 46.39918,
+   "lon": 14.63271,
+   "name": "Logarska Dolina",
+   "osm": {
+    "class": "place",
+    "id": 307354437,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A glacial valley with the Rinka waterfall in the Kamnik–Savinja Alps."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Slovenia"
+ },
+ "primary_query": "best places in slovenia for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "slovenia-for-hikers",
+ "suggested_page": "best-places-to-visit-in-slovenia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Slovenia for Hiking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:27:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.4214681,
+   46.8766816,
+   13.3754696,
+   16.596705
+  ],
+  "region_query": "Slovenia",
+  "status": "verified"
+ }
+}

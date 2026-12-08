@@ -1,0 +1,166 @@
+{
+ "best_season": "April to June and September to October for warm days without the summer peak.",
+ "country": "Cyprus",
+ "country_codes": [
+  "cy"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Cyprus",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Paphos, Petra tou Romiou, Troodos, Omodos, Latchi and Cape Greco. Paphos comes first: Harbor sunsets and ancient mosaics.",
+   "question": "What are the best places to visit in Cyprus for couples?"
+  },
+  {
+   "answer": "April to June and September to October for warm days without the summer peak.",
+   "question": "When is the best time to visit Cyprus for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 154 km (96 mi) apart, between Latchi and Cape Greco. Troodos and Omodos are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cyprus?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cyprus plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cyprus for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Cyprus for Couples",
+ "intro": "Cyprus pairs warm seas with mountain villages, so couples can split time between the coast and the Troodos.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Cyprus for Couples: Paphos, Petra tou Romiou, Troodos and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cyprus-for-couples",
+ "places": [
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Paphos Municipality, Paphos District, Cyprus",
+   "lat": 34.7744,
+   "lon": 32.42316,
+   "name": "Paphos",
+   "osm": {
+    "class": "boundary",
+    "id": 533386,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Harbor sunsets and ancient mosaics."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Petra tou Romiou, B6, Kouklia Community, Σύμπλεγμα Κοινοτήτων Αφροδίτη Πάφου, Paphos District, Cyprus, 8509, Cyprus",
+   "lat": 34.66409,
+   "lon": 32.62707,
+   "name": "Petra tou Romiou",
+   "osm": {
+    "class": "tourism",
+    "id": 46576389,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Aphrodite's Rock, the legendary birthplace of the goddess."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Troodos, Σύμπλεγμα Κοινοτήτων Τροόδους, Limassol District, Cyprus, 4800, Cyprus",
+   "lat": 34.92332,
+   "lon": 32.87761,
+   "name": "Troodos",
+   "osm": {
+    "class": "boundary",
+    "id": 13043881,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Cool mountain villages and painted churches."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Omodos, Σύμπλεγμα Κοινοτήτων Κρασοχωρίων, Limassol District, Cyprus, 4760, Cyprus",
+   "lat": 34.84809,
+   "lon": 32.80781,
+   "name": "Omodos",
+   "osm": {
+    "class": "boundary",
+    "id": 14996358,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A wine village with cobbled lanes."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Latchi, Polis, Polis Chrysochous, Δήμος Πόλις Χρυσοχούς, Paphos District, Cyprus, 8840, Cyprus",
+   "lat": 35.04081,
+   "lon": 32.39391,
+   "name": "Latchi",
+   "osm": {
+    "class": "place",
+    "id": 38990908,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A small harbor for boat trips to quiet coves."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Cape Greco Lighthouse, Ayia Napa, Agia Napa Municipality, Famagusta District, Cyprus, 5330, Cyprus",
+   "lat": 34.9612,
+   "lon": 34.08416,
+   "name": "Cape Greco",
+   "osm": {
+    "class": "landuse",
+    "id": 2415480,
+    "kind": "military",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Sea caves and cliff walks at the island's southeast tip."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Cyprus",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in cyprus for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "cyprus-for-couples",
+ "suggested_page": "best-places-to-visit-in-cyprus-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Cyprus for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:11:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   34.4383706,
+   35.913252,
+   32.0227581,
+   34.8553182
+  ],
+  "region_query": "Cyprus",
+  "status": "verified"
+ }
+}

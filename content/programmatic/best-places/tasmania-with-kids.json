@@ -1,0 +1,166 @@
+{
+ "best_season": "December to March for the warmest weather and long days.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Tasmania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Hobart, Bonorong Wildlife Sanctuary, Cradle Mountain, Freycinet National Park, Port Arthur and Cataract Gorge. Hobart comes first: the Salamanca Market and a waterfront that kids enjoy exploring.",
+   "question": "What are the best places to visit in Tasmania with kids?"
+  },
+  {
+   "answer": "December to March for the warmest weather and long days.",
+   "question": "When is the best time to visit Tasmania with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 225 km (140 mi) apart, between Cradle Mountain and Port Arthur. Hobart and Bonorong Wildlife Sanctuary are the closest pair, about 20 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Tasmania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Tasmania plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Tasmania with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Tasmania with Kids",
+ "intro": "Tasmania is easy with kids: short drives, lots of wildlife and walks that suit little legs.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Tasmania with Kids: Hobart, Bonorong Wildlife Sanctuary and more, with why each fits, a map and when to go.",
+ "path": "/best-places/tasmania-with-kids",
+ "places": [
+  {
+   "area": "Tasmania",
+   "geocoded_as": "Hobart, Tasmania, Australia",
+   "lat": -42.88251,
+   "lon": 147.32812,
+   "name": "Hobart",
+   "osm": {
+    "class": "place",
+    "id": 10632745,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Salamanca Market and a waterfront that kids enjoy exploring."
+  },
+  {
+   "area": "Tasmania",
+   "geocoded_as": "Bonorong Wildlife Sanctuary, 593, Briggs Road, Honeywood, Brighton, Tasmania, 7030, Australia",
+   "lat": -42.70922,
+   "lon": 147.27155,
+   "name": "Bonorong Wildlife Sanctuary",
+   "osm": {
+    "class": "tourism",
+    "id": 255750278,
+    "kind": "zoo",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Close-up time with Tasmanian devils and wombats."
+  },
+  {
+   "area": "Tasmania",
+   "geocoded_as": "Cradle Mountain, Tasmania, Australia",
+   "lat": -41.68464,
+   "lon": 145.9513,
+   "name": "Cradle Mountain",
+   "osm": {
+    "class": "natural",
+    "id": 59141009,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Short boardwalks and wombats grazing near the trails."
+  },
+  {
+   "area": "Tasmania",
+   "geocoded_as": "Freycinet National Park, Coles Bay, Tasmania, Australia",
+   "lat": -42.31839,
+   "lon": 148.27706,
+   "name": "Freycinet National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 3044789,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The Wineglass Bay lookout walk and calm swimming beaches."
+  },
+  {
+   "area": "Tasmania",
+   "geocoded_as": "Port Arthur, Tasmania, Australia",
+   "lat": -43.14353,
+   "lon": 147.84404,
+   "name": "Port Arthur",
+   "osm": {
+    "class": "boundary",
+    "id": 10625163,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A historic site with boat rides and open grounds."
+  },
+  {
+   "area": "Tasmania",
+   "geocoded_as": "Cataract Gorge Reserve, Trevallyn, Launceston, Tasmania, Australia",
+   "lat": -41.44861,
+   "lon": 147.11603,
+   "name": "Cataract Gorge",
+   "osm": {
+    "class": "leisure",
+    "id": 10654170,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A chairlift, a pool and easy walks in Launceston."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Tasmania, Australia",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in tasmania with kids",
+ "query_source": "autocomplete",
+ "region": "Tasmania",
+ "rejected_candidates": [],
+ "selection_tier": "popular",
+ "slug": "tasmania-with-kids",
+ "suggested_page": "best-places-to-visit-in-tasmania-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Tasmania with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:13:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -55.1730541,
+   -39.1984777,
+   143.748821,
+   159.0840828
+  ],
+  "region_query": "Tasmania",
+  "status": "verified"
+ }
+}

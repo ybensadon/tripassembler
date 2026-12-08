@@ -30,6 +30,7 @@ import trip_seo
 import trip_view
 import trip_ready
 import page_dates
+import programmatic
 import indexnow
 import trip_review
 
@@ -7626,6 +7627,9 @@ def render_destination_hub(token):
     saved = most_saved_html(city_token=token)
     if saved:
         sections.append(f'<section class="guide-section">{saved}</section>')
+    ideas = pg_hub_section(token, display, country)
+    if ideas:
+        sections.append(ideas)
     sections.append(
         '<section class="guide-section" id="nearby" aria-labelledby="nearby-title">'
         '<p class="eyebrow">Related destinations</p>'
@@ -8232,6 +8236,20 @@ async def hosted_photo(name: str):
     return FileResponse(path, media_type="image/jpeg", headers={"Cache-Control": "public, max-age=86400"})
 
 
+def programmatic_sitemap_urls():
+    """Verified programmatic pages and their two index pages. Unverified pages never appear."""
+    out = []
+    for kind, (index_path, _label) in PG_INDEX.items():
+        pages = programmatic.pages(kind)
+        if not pages:
+            continue
+        dates = [page_dates.for_programmatic(kind, page["slug"]) for page in pages]
+        out.append({"loc": f"{BASE_URL}{index_path}", "lastmod": page_dates.max_iso(dates)})
+        for page, lastmod in zip(pages, dates):
+            out.append({"loc": f"{BASE_URL}{page['path']}", "lastmod": lastmod})
+    return out
+
+
 @app.get("/sitemap.xml")
 async def sitemap():
     generated_lastmod = {}
@@ -8292,6 +8310,7 @@ async def sitemap():
             {"loc": f"{BASE_URL}/itinerary-planner", "lastmod": page_dates.for_page("itinerary-planner")},
         ]
         + hub_urls
+        + programmatic_sitemap_urls()
         + urls
     )
     parts = [
@@ -8728,6 +8747,487 @@ async def ai_trip_planner_page():
 @app.get("/itinerary-planner", response_class=HTMLResponse)
 async def itinerary_planner_page():
     return HTMLResponse(render_itinerary_planner())
+
+
+# ---- Programmatic pages: best places by trip style, and stops between two places ----
+# Data is built on the box (OpenStreetMap Nominatim + OSRM) and committed under
+# content/programmatic/. No geocoding or routing happens at request time.
+
+PG_INDEX = {
+    "best-places": ("/best-places", "Best places to visit"),
+    "between": ("/between", "Road trip stops"),
+}
+_PG_COUNTRY_ALIASES = {"czech republic": "czechia", "türkiye": "turkey"}
+_PG_ROBOTS = "noindex, follow"
+PG_OSM_CREDIT = (
+    'Map data © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>. '
+)
+
+PG_MAP_SCRIPT = r"""<script id="pg-map-script">
+(function () {
+  var el = document.getElementById("pg-map");
+  var dataEl = document.getElementById("pg-map-data");
+  if (!el || !dataEl) return;
+  var data;
+  try { data = JSON.parse(dataEl.textContent || ""); } catch (e) { return; }
+  var points = (data && data.points) || [];
+  if (!points.length) return;
+  var started = false;
+  function draw() {
+    var map = new maplibregl.Map({
+      container: el,
+      style: "https://tiles.openfreemap.org/styles/positron",
+      center: [points[0].lng, points[0].lat],
+      zoom: 6,
+      attributionControl: { compact: true },
+      cooperativeGestures: true
+    });
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
+    map.on("load", function () {
+      if (data.line && data.line.length > 1) {
+        map.addSource("pg-route", { type: "geojson", data: { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: data.line } } });
+        map.addLayer({ id: "pg-route-halo", type: "line", source: "pg-route", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#fff", "line-width": 7 } });
+        map.addLayer({ id: "pg-route", type: "line", source: "pg-route", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#D2512B", "line-width": 4 } });
+      }
+    });
+    var bounds = new maplibregl.LngLatBounds([points[0].lng, points[0].lat], [points[0].lng, points[0].lat]);
+    points.forEach(function (p) {
+      var pin = document.createElement("div");
+      pin.className = "pg-pin" + (p.end ? " is-end" : "");
+      pin.textContent = p.label;
+      pin.setAttribute("title", p.name);
+      new maplibregl.Marker({ element: pin, anchor: "center" })
+        .setLngLat([p.lng, p.lat])
+        .setPopup(new maplibregl.Popup({ offset: 16, closeButton: false }).setText(p.name))
+        .addTo(map);
+      bounds.extend([p.lng, p.lat]);
+    });
+    map.fitBounds(bounds, { padding: 48, duration: 0, maxZoom: 11 });
+  }
+  function load() {
+    if (started) return;
+    started = true;
+    if (window.maplibregl) { draw(); return; }
+    var link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = "/vendor/maplibre-gl/maplibre-gl.css";
+    document.head.appendChild(link);
+    var script = document.createElement("script");
+    script.src = "/vendor/maplibre-gl/maplibre-gl.js";
+    script.async = true;
+    script.onload = draw;
+    document.head.appendChild(script);
+  }
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); }
+    }, { rootMargin: "240px" });
+    io.observe(el);
+  } else {
+    load();
+  }
+})();
+</script>"""
+
+
+def _pg_norm_country(name):
+    low = str(name or "").strip().lower()
+    return _PG_COUNTRY_ALIASES.get(low, low)
+
+
+def pg_plan_href(page):
+    plan = {key: value for key, value in (page.get("plan") or {}).items() if value}
+    return "/?" + urlencode(plan) + "#plan"
+
+
+def pg_hub_links(page, limit=4):
+    """Destination hubs to link up to: route endpoints first, then hubs in the same country."""
+    groups = destination_groups()
+    country = _pg_norm_country(page.get("country"))
+    wanted = []
+    if page.get("kind") == "between":
+        for end in (page.get("start") or {}, page.get("end") or {}):
+            token = slugify(end.get("name") or "")
+            if token in groups and groups[token].get("hub"):
+                wanted.append(token)
+    for token in trip_seo.hub_tokens(groups):
+        if _pg_norm_country(groups[token].get("country")) == country and token not in wanted:
+            wanted.append(token)
+    out = []
+    for token in wanted[:limit]:
+        bucket = groups.get(token) or {}
+        out.append((f"/destinations/{token}", f"{bucket.get('display') or token} itineraries"))
+    return out
+
+
+def pg_related(page, limit=6):
+    """Verified sibling pages: same country first, then the same trip style or a shared endpoint."""
+    country = _pg_norm_country(page.get("country"))
+    same_country, same_style = [], []
+    ends = set()
+    if page.get("kind") == "between":
+        ends = {slugify((page.get(side) or {}).get("name") or "") for side in ("start", "end")}
+    for other in programmatic.pages():
+        if other.get("path") == page.get("path"):
+            continue
+        if _pg_norm_country(other.get("country")) == country:
+            same_country.append(other)
+        elif page.get("kind") == "best-places" and other.get("criterion") == page.get("criterion"):
+            same_style.append(other)
+        elif ends and other.get("kind") == "between":
+            other_ends = {slugify((other.get(side) or {}).get("name") or "") for side in ("start", "end")}
+            if ends & other_ends:
+                same_style.append(other)
+    return same_country[:limit], same_style[:limit]
+
+
+def _pg_link_list(items, css="planner-links"):
+    if not items:
+        return ""
+    lis = "".join(f'<li><a href="{esc(href)}">{esc(label)}</a></li>' for href, label in items)
+    return f'<ul class="{css}">{lis}</ul>'
+
+
+def _pg_points(page):
+    points = []
+    if page.get("kind") == "best-places":
+        for place in page.get("places") or []:
+            points.append({"label": str(place["rank"]), "name": place["name"], "lat": place["lat"], "lng": place["lon"]})
+        line = []
+    else:
+        start, end = page.get("start") or {}, page.get("end") or {}
+        points.append({"label": "A", "name": start.get("name"), "lat": start.get("lat"), "lng": start.get("lon"), "end": True})
+        for stop in page.get("stops") or []:
+            points.append({"label": str(stop["order"]), "name": stop["name"], "lat": stop["lat"], "lng": stop["lon"]})
+        points.append({"label": "B", "name": end.get("name"), "lat": end.get("lat"), "lng": end.get("lon"), "end": True})
+        line = list(((page.get("route") or {}).get("geometry")) or [])
+    lngs = [p["lng"] for p in points if isinstance(p.get("lng"), (int, float))]
+    if lngs and max(lngs) - min(lngs) > 180:
+        # Keep pins on one side of the antimeridian so the map frames them together.
+        for p in points:
+            if p["lng"] < 0:
+                p["lng"] += 360
+        line = [[lng + 360 if lng < 0 else lng, lat] for lng, lat in line]
+    return {"points": points, "line": line}
+
+
+def pg_map_html(page, label):
+    payload = json.dumps(_pg_points(page), ensure_ascii=True).replace("<", "\\u003c")
+    router = " Driving routes from OSRM." if page.get("kind") == "between" else ""
+    return (
+        f'<div class="pg-map" id="pg-map" role="region" aria-label="{esc(label)}"></div>'
+        f'<p class="pg-credit">{PG_OSM_CREDIT}Places geocoded with Nominatim.{router}</p>'
+        f'<script type="application/json" id="pg-map-data">{payload}</script>'
+    )
+
+
+def _pg_place_ld(item):
+    return {
+        "@type": "Place",
+        "name": item["name"],
+        "geo": {"@type": "GeoCoordinates", "latitude": item["lat"], "longitude": item["lon"]},
+    }
+
+
+def pg_json_ld(page, url):
+    if page.get("kind") == "best-places":
+        elements = [
+            {"@type": "ListItem", "position": place["rank"], "url": f"{url}#place-{place['rank']}",
+             "item": _pg_place_ld(place)}
+            for place in page.get("places") or []
+        ]
+    else:
+        elements = [
+            {"@type": "ListItem", "position": stop["order"], "url": f"{url}#stop-{stop['order']}",
+             "item": _pg_place_ld(stop)}
+            for stop in page.get("stops") or []
+        ]
+    item_list = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": page.get("h1"),
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": len(elements),
+        "itemListElement": elements,
+    }
+    faq_page = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": item["question"],
+             "acceptedAnswer": {"@type": "Answer", "text": item["answer"]}}
+            for item in page.get("faqs") or []
+        ],
+    }
+    return _json_ld_script(item_list) + _json_ld_script(faq_page)
+
+
+def _pg_best_places_html(page):
+    noun = page.get("criterion_noun") or "this trip"
+    items = []
+    for place in page.get("places") or []:
+        area = ", ".join(bit for bit in (place.get("area"), page.get("country")) if bit and bit != place.get("name"))
+        items.append(
+            f'<li class="pg-item" id="place-{place["rank"]}"><span class="pg-num" aria-hidden="true">{place["rank"]}</span>'
+            f'<div><h3>{esc(place["name"])}</h3>'
+            + (f'<p class="pg-area">{esc(area)}</p>' if area else "")
+            + f'<p><strong>Why it fits {esc(noun)}:</strong> {esc(place["why"])}</p></div></li>'
+        )
+    return f'<ol class="pg-list">{"".join(items)}</ol>'
+
+
+def _pg_route_html(page):
+    route = page.get("route") or {}
+    legs = route.get("legs") or []
+    start, end = page.get("start") or {}, page.get("end") or {}
+    rows = [
+        f'<li class="pg-item is-end"><span class="pg-num" aria-hidden="true">A</span>'
+        f'<div><h3>Start: {esc(start.get("name"))}</h3></div></li>'
+    ]
+    stops = page.get("stops") or []
+    for index, stop in enumerate(stops):
+        if index < len(legs):
+            leg = legs[index]
+            rows.append(
+                f'<li class="pg-leg">{esc(programmatic.distance_text(leg["distance_m"]))} · '
+                f'about {esc(programmatic.duration_text(leg["duration_s"]))}</li>'
+            )
+        area = ", ".join(bit for bit in (stop.get("area"),) if bit and bit != stop.get("name"))
+        rows.append(
+            f'<li class="pg-item" id="stop-{stop["order"]}"><span class="pg-num" aria-hidden="true">{stop["order"]}</span>'
+            f'<div><h3>{esc(stop["name"])}</h3>'
+            + (f'<p class="pg-area">{esc(area)}</p>' if area else "")
+            + f'<p>{esc(stop["why"])}</p></div></li>'
+        )
+    if len(legs) > len(stops):
+        leg = legs[len(stops)]
+        rows.append(
+            f'<li class="pg-leg">{esc(programmatic.distance_text(leg["distance_m"]))} · '
+            f'about {esc(programmatic.duration_text(leg["duration_s"]))}</li>'
+        )
+    rows.append(
+        f'<li class="pg-item is-end"><span class="pg-num" aria-hidden="true">B</span>'
+        f'<div><h3>End: {esc(end.get("name"))}</h3></div></li>'
+    )
+    return f'<ol class="pg-list pg-route">{"".join(rows)}</ol>'
+
+
+def _pg_route_summary(page):
+    route = page.get("route") or {}
+    if not route.get("legs"):
+        return ""
+    return (
+        '<div class="mini-cards pg-totals">'
+        f'<div class="mini-card"><b>{esc(programmatic.distance_text(route["distance_m"]))}</b>'
+        '<span>Total with every stop</span></div>'
+        f'<div class="mini-card"><b>{esc(programmatic.duration_text(route["duration_s"]))}</b>'
+        '<span>Total driving time</span></div>'
+        f'<div class="mini-card"><b>{esc(programmatic.distance_text(route["direct_distance_m"]))}</b>'
+        '<span>Direct route, no stops</span></div>'
+        "</div>"
+    )
+
+
+def render_programmatic_page(page):
+    kind = page["kind"]
+    url = BASE_URL + page["path"]
+    index_path, index_label = PG_INDEX[kind]
+    crumbs = [("Home", "/"), (index_label, index_path), (page["h1"], "")]
+    plan_href = pg_plan_href(page)
+    button = (
+        f'<a class="btn-pill btn-accent" href="{html.escape(plan_href, quote=True)}" '
+        f'style="text-decoration:none;color:#fff">{"Plan this road trip" if kind == "between" else "Plan this trip"} →</a>'
+    )
+    updated = page_dates.updated_line(page_dates.for_programmatic(kind, page["slug"]))
+    same_country, same_style = pg_related(page)
+    hubs = pg_hub_links(page)
+    if kind == "best-places":
+        eyebrow = f"{page.get('destination')} · {page.get('criterion_label')}"
+        toc = [("places", "The places"), ("map", "Map"), ("when", "When to go"), ("more", "More ideas"), ("faq", "FAQ")]
+        main = (
+            '<section id="places">'
+            f"<h2>{esc(len(page.get('places') or []))} places, ranked</h2>"
+            + _pg_best_places_html(page)
+            + "</section>"
+            + '<section id="map"><h2>Map</h2>'
+            + pg_map_html(page, f"Map of {page['h1']}")
+            + "</section>"
+            + '<section id="when"><h2>When to go</h2>'
+            + f"<p>{esc(page.get('best_season'))}</p></section>"
+        )
+        style_heading = f"Same trip style, other places"
+    else:
+        start, end = page.get("start") or {}, page.get("end") or {}
+        eyebrow = f"Road trip · {start.get('name')} to {end.get('name')}"
+        toc = [("route", "The route"), ("map", "Map"), ("when", "When to go"), ("more", "More ideas"), ("faq", "FAQ")]
+        main = (
+            '<section id="route">'
+            f"<h2>Stops from {esc(start.get('name'))} to {esc(end.get('name'))}, in order</h2>"
+            + _pg_route_summary(page)
+            + _pg_route_html(page)
+            + '<p class="pg-note">Distances and drive times are road-routing estimates without traffic or breaks.</p>'
+            + "</section>"
+            + '<section id="map"><h2>Route map</h2>'
+            + pg_map_html(page, f"Route map from {start.get('name')} to {end.get('name')}")
+            + "</section>"
+            + '<section id="when"><h2>When to go</h2>'
+            + f"<p>{esc(page.get('best_season'))}</p></section>"
+        )
+        style_heading = "Routes that share a city"
+    more = []
+    if hubs:
+        more.append("<h3>Destination guides</h3>" + _pg_link_list(hubs, "planner-links planner-hubs"))
+    if same_country:
+        more.append(f"<h3>More for {esc(page.get('country'))}</h3>" + _pg_link_list([(p["path"], p["h1"]) for p in same_country]))
+    if same_style:
+        more.append(f"<h3>{esc(style_heading)}</h3>" + _pg_link_list([(p["path"], p["h1"]) for p in same_style]))
+    more.append(f'<p><a href="{index_path}">See all {esc(index_label.lower())} →</a></p>')
+    faqs = "".join(
+        f"<h3>{esc(item['question'])}</h3><p>{esc(item['answer'])}</p>" for item in page.get("faqs") or []
+    )
+    body = (
+        '<section class="text-hero"><div class="wrap">'
+        + breadcrumb_nav_from(crumbs)
+        + f'<p class="eyebrow">{esc(eyebrow)}</p>'
+        + f"<h1>{esc(page['h1'])}</h1>"
+        + f'<p class="lede">{esc(page.get("intro"))}</p>'
+        + updated
+        + f'<p class="planner-cta">{button}</p>'
+        + "</div></section>"
+        + '<div class="text-layout pg-layout">'
+        + _toc_html(toc)
+        + '<article class="text-article">'
+        + main
+        + '<section id="more"><h2>More ideas</h2>' + "".join(more) + "</section>"
+        + '<section id="faq"><h2>Frequently asked questions</h2>' + faqs + "</section>"
+        + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
+        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
+        + f"<p>{button}</p></section>"
+        + "</article>"
+        + '<aside><div class="aside-stack">'
+        + '<div class="aside-card is-dark"><small>AI trip planner</small>'
+        + "Turn this list into a fresh, custom day-by-day plan."
+        + f'<a href="{html.escape(plan_href, quote=True)}" style="color:#fff">Plan it →</a></div>'
+        + '<div class="aside-card"><strong>How this page was made</strong>'
+        + "<p>Places were picked with AI for this trip style, then every one was matched to OpenStreetMap "
+        + "before it went on the map.</p>"
+        + '<a href="/ai-trip-planner">AI trip planner →</a></div>'
+        + "</div></aside>"
+        + "</div>"
+    )
+    head = (
+        _share_head(page["title"], page.get("meta_description") or "", url)
+        + pg_json_ld(page, url)
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
+    robots = "" if programmatic.is_verified(page) else _PG_ROBOTS
+    return site_shell(page["title"], body, head, TOC_SCRIPT + PG_MAP_SCRIPT, robots=robots)
+
+
+def render_programmatic_index(kind):
+    index_path, index_label = PG_INDEX[kind]
+    url = BASE_URL + index_path
+    crumbs = [("Home", "/"), (index_label, "")]
+    pages = programmatic.pages(kind)
+    by_country = {}
+    for page in pages:
+        by_country.setdefault(page.get("country") or "More", []).append(page)
+    sections = []
+    for country in sorted(by_country):
+        links = [(p["path"], p["h1"]) for p in sorted(by_country[country], key=lambda p: p["h1"])]
+        sections.append(f"<h3>{esc(country)}</h3>" + _pg_link_list(links))
+    if kind == "best-places":
+        title = "Best Places to Visit by Trip Style | TripAssembler"
+        heading = "Best Places to Visit by Trip Style"
+        lede = ("Ranked places for hiking, couples, kids, beaches, winter and more, each with why it fits "
+                "and a map of every place.")
+    else:
+        title = "Road Trip Stops Between Cities | TripAssembler"
+        heading = "Road Trip Stops Between Cities"
+        lede = "Stops between two places, in driving order, with the distance and drive time for every leg."
+    description = lede
+    items = [
+        {"@type": "ListItem", "position": index, "name": page["h1"], "url": BASE_URL + page["path"]}
+        for index, page in enumerate(sorted(pages, key=lambda p: ((p.get("country") or ""), p["h1"])), start=1)
+    ]
+    body = (
+        '<section class="text-hero"><div class="wrap">'
+        + breadcrumb_nav_from(crumbs)
+        + f'<p class="eyebrow">{esc(index_label)}</p>'
+        + f"<h1>{esc(heading)}</h1>"
+        + f'<p class="lede">{esc(lede)}</p>'
+        + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Plan a trip →</a></p>'
+        + "</div></section>"
+        + '<div class="text-layout pg-index">'
+        + '<article class="text-article"><section id="all">'
+        + "".join(sections)
+        + "</section>"
+        + '<section id="start" class="planner-start">'
+        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p></section>'
+        + "</article></div>"
+    )
+    head = (
+        _share_head(title, description, url)
+        + _json_ld_script({"@context": "https://schema.org", "@type": "ItemList", "name": heading,
+                           "numberOfItems": len(items), "itemListElement": items})
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
+    return site_shell(title, body, head)
+
+
+def pg_hub_section(token, display, country):
+    """Verified programmatic pages for a destination hub (same country, or a route from/to the city)."""
+    wanted = _pg_norm_country(country)
+    items = []
+    for page in programmatic.pages():
+        ends = set()
+        if page.get("kind") == "between":
+            ends = {slugify((page.get(side) or {}).get("name") or "") for side in ("start", "end")}
+        if token in ends or (wanted and _pg_norm_country(page.get("country")) == wanted):
+            items.append((page["path"], page["h1"]))
+    if not items:
+        return ""
+    return (
+        '<section class="guide-section" id="ideas" aria-labelledby="ideas-title">'
+        '<p class="eyebrow">Trip ideas</p>'
+        f'<h2 class="section-title" id="ideas-title">Best places and road trips near {esc(display)}</h2>'
+        + _pg_link_list(items[:8], "planner-links pg-hub-links")
+        + "</section>"
+    )
+
+
+def _pg_response(kind, slug):
+    if slug != slug.lower():
+        return RedirectResponse(f"{PG_INDEX[kind][0]}/{slug.lower()}", status_code=301)
+    page = programmatic.get(kind, slug)
+    if not page:
+        return HTMLResponse(render_not_found(), status_code=404)
+    response = HTMLResponse(render_programmatic_page(page))
+    if not programmatic.is_verified(page):
+        response.headers["X-Robots-Tag"] = _PG_ROBOTS
+    return response
+
+
+@app.get("/best-places", response_class=HTMLResponse)
+async def best_places_index():
+    return HTMLResponse(render_programmatic_index("best-places"))
+
+
+@app.get("/best-places/{slug}", response_class=HTMLResponse)
+async def best_places_page(slug: str):
+    return _pg_response("best-places", slug)
+
+
+@app.get("/between", response_class=HTMLResponse)
+async def between_index():
+    return HTMLResponse(render_programmatic_index("between"))
+
+
+@app.get("/between/{slug}", response_class=HTMLResponse)
+async def between_page(slug: str):
+    return _pg_response("between", slug)
 
 
 def plain_text(fragment):

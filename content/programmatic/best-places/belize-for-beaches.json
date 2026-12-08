@@ -1,0 +1,165 @@
+{
+ "best_season": "Late November to April, the dry season.",
+ "country": "Belize",
+ "country_codes": [
+  "bz"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Belize",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ambergris Caye, Caye Caulker, Placencia, Hopkins, Tobacco Caye and Laughing Bird Caye. Ambergris Caye comes first: an island base with San Pedro's beach bars and the Hol Chan reserve nearby.",
+   "question": "Where to go in Belize for beaches?"
+  },
+  {
+   "answer": "Late November to April, the dry season.",
+   "question": "When is the best time to visit Belize for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 164 km (102 mi) apart, between Ambergris Caye and Laughing Bird Caye. Ambergris Caye and Caye Caulker are the closest pair, about 18 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Belize?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Belize plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Belize for beaches?"
+  }
+ ],
+ "h1": "Where to Go in Belize for Beaches",
+ "intro": "Belize's best beach time is on the cayes and the Placencia peninsula, with the barrier reef just offshore.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Belize for Beaches: Ambergris Caye, Caye Caulker, Placencia and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/belize-for-beaches",
+ "places": [
+  {
+   "area": "Belize District",
+   "geocoded_as": "Ambergris Caye, Belize District, Belize",
+   "lat": 17.90263,
+   "lon": -87.98179,
+   "name": "Ambergris Caye",
+   "osm": {
+    "class": "place",
+    "id": 12026435,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "An island base with San Pedro's beach bars and the Hol Chan reserve nearby."
+  },
+  {
+   "area": "Belize District",
+   "geocoded_as": "Caye Caulker Village, Belize District, Belize",
+   "lat": 17.7432,
+   "lon": -88.02503,
+   "name": "Caye Caulker",
+   "osm": {
+    "class": "boundary",
+    "id": 11520785,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A barefoot island pace and The Split for swimming."
+  },
+  {
+   "area": "Stann Creek",
+   "geocoded_as": "Placencia, Stann Creek, Belize",
+   "lat": 16.51561,
+   "lon": -88.36718,
+   "name": "Placencia",
+   "osm": {
+    "class": "boundary",
+    "id": 11520908,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A long, sandy peninsula with a laid-back village on the mainland."
+  },
+  {
+   "area": "Stann Creek",
+   "geocoded_as": "Hopkins Village, Stann Creek, Belize",
+   "lat": 16.86042,
+   "lon": -88.28453,
+   "name": "Hopkins",
+   "osm": {
+    "class": "boundary",
+    "id": 17884479,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A Garifuna village beach with drumming and fewer visitors."
+  },
+  {
+   "area": "Stann Creek",
+   "geocoded_as": "Tobacco Caye, Stann Creek, Belize",
+   "lat": 16.89827,
+   "lon": -88.06167,
+   "name": "Tobacco Caye",
+   "osm": {
+    "class": "place",
+    "id": 14531217,
+    "kind": "islet",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A tiny island right on the reef for snorkeling straight off the beach."
+  },
+  {
+   "area": "Stann Creek",
+   "geocoded_as": "Laughing Bird Caye, Stann Creek, Belize",
+   "lat": 16.44375,
+   "lon": -88.19639,
+   "name": "Laughing Bird Caye",
+   "osm": {
+    "class": "place",
+    "id": 14531410,
+    "kind": "islet",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A small national park island near Placencia for snorkel days."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Belize"
+ },
+ "primary_query": "where to go in belize for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "belize-for-beaches",
+ "suggested_page": "best-places-to-visit-in-belize-for-beaches",
+ "supporting_queries": [],
+ "title": "Where to Go in Belize for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:07:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   15.8857286,
+   18.4959143,
+   -89.2275897,
+   -87.2765017
+  ],
+  "region_query": "Belize",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "best_season": "Spring and autumn suit the north. The south is driest from December to April.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Vietnam",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ha Long Bay, Phong Nha-Ke Bang National Park, Sa Pa, Ninh Bình, Hà Giang and Ban Gioc Waterfall. Ha Long Bay comes first: Limestone islands rising from the sea, seen by boat.",
+   "question": "What are the best places to visit in Vietnam for nature lovers?"
+  },
+  {
+   "answer": "Spring and autumn suit the north. The south is driest from December to April.",
+   "question": "When is the best time to visit Vietnam for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 593 km (368 mi) apart, between Phong Nha-Ke Bang National Park and Ban Gioc Waterfall. Sa Pa and Hà Giang are the closest pair, about 128 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Vietnam?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Vietnam plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Vietnam for nature lovers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Vietnam for Nature Lovers",
+ "intro": "Vietnam's nature changes a lot from north to south: limestone bays, rice terraces, cave country and river karsts.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Vietnam for Nature Lovers: Ha Long Bay, Phong Nha-Ke Bang National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/vietnam-for-nature-lovers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Hạ Long Bay, Quang Ninh City, Vietnam",
+   "lat": 20.90844,
+   "lon": 107.06828,
+   "name": "Ha Long Bay",
+   "osm": {
+    "class": "natural",
+    "id": 2707025319,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Limestone islands rising from the sea, seen by boat."
+  },
+  {
+   "area": "Quảng Trị Province",
+   "geocoded_as": "Phong Nha - Ke Bang National Park, Quảng Trị Province, Vietnam",
+   "lat": 17.55526,
+   "lon": 106.1123,
+   "name": "Phong Nha-Ke Bang National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 7039289,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Huge caves and jungle rivers."
+  },
+  {
+   "area": "Lào Cai Province",
+   "geocoded_as": "Sa Pa, Xã Tả Van, Lào Cai Province, Vietnam",
+   "lat": 22.31539,
+   "lon": 103.83998,
+   "name": "Sa Pa",
+   "osm": {
+    "class": "boundary",
+    "id": 7097141,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Rice terraces and trails to hill villages."
+  },
+  {
+   "area": "Ninh Bình Province",
+   "geocoded_as": "Hoa Lư Ward, Ninh Bình Province, Vietnam",
+   "lat": 20.25725,
+   "lon": 105.97189,
+   "name": "Ninh Bình",
+   "osm": {
+    "class": "boundary",
+    "id": 19539208,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Boat rides through karst landscapes and rice fields."
+  },
+  {
+   "area": "Ha Giang province",
+   "geocoded_as": "Ha Giang province, Vietnam",
+   "lat": 22.73361,
+   "lon": 105.00273,
+   "name": "Hà Giang",
+   "osm": {
+    "class": "place",
+    "id": 3219720970,
+    "kind": "state",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Mountain passes and dramatic valleys in the far north."
+  },
+  {
+   "area": "Cao Bằng Province",
+   "geocoded_as": "Thác Bản Giốc, Xã Đàm Thủy, Cao Bằng Province, Vietnam",
+   "lat": 22.8539,
+   "lon": 106.72329,
+   "name": "Ban Gioc Waterfall",
+   "osm": {
+    "class": "waterway",
+    "id": 4759574761,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Broad falls on the northern border."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Vietnam"
+ },
+ "primary_query": "best places to visit in vietnam for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Cát Bà",
+   "reason": "not a place (amenity=bus_station)"
+  }
+ ],
+ "selection_tier": "popular",
+ "slug": "vietnam-for-nature-lovers",
+ "suggested_page": "best-places-to-visit-in-vietnam-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Vietnam for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:14:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   7.6920852,
+   23.3926918,
+   102.1438643,
+   114.8572578
+  ],
+  "region_query": "Vietnam",
+  "status": "verified"
+ }
+}

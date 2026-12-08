@@ -1,0 +1,165 @@
+{
+ "best_season": "December to February. Days are short, and December brings Christmas markets.",
+ "country": "Denmark",
+ "country_codes": [
+  "dk"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Denmark",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Copenhagen, Aarhus, Odense, Ribe, Roskilde and Helsingør. Copenhagen comes first: Tivoli at Christmas and harbor saunas.",
+   "question": "What are the best places to visit in Denmark in winter?"
+  },
+  {
+   "answer": "December to February. Days are short, and December brings Christmas markets.",
+   "question": "When is the best time to visit Denmark in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 254 km (158 mi) apart, between Ribe and Helsingør. Copenhagen and Roskilde are the closest pair, about 31 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Denmark?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Denmark plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Denmark in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Denmark in Winter",
+ "intro": "Denmark in winter is cozy in the best way: candlelit cafes, Christmas markets and bracing coastal walks.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Denmark in Winter: Copenhagen, Aarhus, Odense and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/denmark-in-winter",
+ "places": [
+  {
+   "area": "Capital Region of Denmark",
+   "geocoded_as": "Copenhagen, Copenhagen Municipality, Capital Region of Denmark, 1550, Denmark",
+   "lat": 55.6761,
+   "lon": 12.56861,
+   "name": "Copenhagen",
+   "osm": {
+    "class": "place",
+    "id": 13707878,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Tivoli at Christmas and harbor saunas."
+  },
+  {
+   "area": "Central Denmark Region",
+   "geocoded_as": "Aarhus, Aarhus Municipality, Central Denmark Region, 8000, Denmark",
+   "lat": 56.14963,
+   "lon": 10.2134,
+   "name": "Aarhus",
+   "osm": {
+    "class": "place",
+    "id": 26559213,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Den Gamle By's old-town Christmas and the ARoS art museum."
+  },
+  {
+   "area": "Region of Southern Denmark",
+   "geocoded_as": "Odense, Odense Municipality, Region of Southern Denmark, 5000, Denmark",
+   "lat": 55.39972,
+   "lon": 10.38521,
+   "name": "Odense",
+   "osm": {
+    "class": "place",
+    "id": 26559274,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Hans Christian Andersen's hometown, with winter markets."
+  },
+  {
+   "area": "Region of Southern Denmark",
+   "geocoded_as": "Ribe, Esbjerg Municipality, Region of Southern Denmark, 6760, Denmark",
+   "lat": 55.3284,
+   "lon": 8.76478,
+   "name": "Ribe",
+   "osm": {
+    "class": "place",
+    "id": 597643755,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Denmark's oldest town and its night watchman walks."
+  },
+  {
+   "area": "Region Zealand",
+   "geocoded_as": "Roskilde, Roskilde Municipality, Region Zealand, 4000, Denmark",
+   "lat": 55.64335,
+   "lon": 12.08192,
+   "name": "Roskilde",
+   "osm": {
+    "class": "place",
+    "id": 21040334,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The Viking Ship Museum and a royal cathedral."
+  },
+  {
+   "area": "Capital Region of Denmark",
+   "geocoded_as": "Elsinore, Helsingør Municipality, Capital Region of Denmark, 3000, Denmark",
+   "lat": 56.03487,
+   "lon": 12.61301,
+   "name": "Helsingør",
+   "osm": {
+    "class": "place",
+    "id": 21040320,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Kronborg Castle on the sound."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Denmark"
+ },
+ "primary_query": "best places to visit in denmark in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "denmark-in-winter",
+ "suggested_page": "best-places-to-visit-in-denmark-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Denmark in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:11:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   54.4516667,
+   57.9524297,
+   7.7153255,
+   15.5530641
+  ],
+  "region_query": "Denmark",
+  "status": "verified"
+ }
+}

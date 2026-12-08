@@ -1,0 +1,166 @@
+{
+ "best_season": "April to June and September to October for warm days without the peak heat.",
+ "country": "Turkey",
+ "country_codes": [
+  "tr"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Turkey",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Göreme, Kaş, Istanbul, Ölüdeniz, Alaçatı and Pamukkale. Göreme comes first: Cappadocia's hot-air balloons at sunrise and cave hotels.",
+   "question": "What are the best places to visit in Turkey for couples?"
+  },
+  {
+   "answer": "April to June and September to October for warm days without the peak heat.",
+   "question": "When is the best time to visit Turkey for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 737 km (458 mi) apart, between Göreme and Alaçatı. Kaş and Ölüdeniz are the closest pair, about 61 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Turkey?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Turkey plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Turkey for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Turkey for Couples",
+ "intro": "Turkey gives couples balloon rides, Aegean villages and turquoise bays, with short flights linking them.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Turkey for Couples: Göreme, Kaş, Istanbul and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/turkey-for-couples",
+ "places": [
+  {
+   "area": "Central Anatolia Region",
+   "geocoded_as": "Göreme, Nevşehir, Central Anatolia Region, 50180, Turkey",
+   "lat": 38.64209,
+   "lon": 34.82962,
+   "name": "Göreme",
+   "osm": {
+    "class": "boundary",
+    "id": 1774221,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Cappadocia's hot-air balloons at sunrise and cave hotels."
+  },
+  {
+   "area": "Mediterranean Region",
+   "geocoded_as": "Kaş, Antalya, Mediterranean Region, Turkey",
+   "lat": 36.19938,
+   "lon": 29.64134,
+   "name": "Kaş",
+   "osm": {
+    "class": "boundary",
+    "id": 1727265,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A small harbor town with sea kayaking and sunsets."
+  },
+  {
+   "area": "Marmara Region",
+   "geocoded_as": "Istanbul, Fatih, Istanbul, Marmara Region, 34122, Turkey",
+   "lat": 41.00638,
+   "lon": 28.97587,
+   "name": "Istanbul",
+   "osm": {
+    "class": "place",
+    "id": 1882099475,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Bosphorus ferries and rooftop views at dusk."
+  },
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Oludeniz, Fethiye, Muğla, Aegean Region, Turkey",
+   "lat": 36.57089,
+   "lon": 29.14025,
+   "name": "Ölüdeniz",
+   "osm": {
+    "class": "boundary",
+    "id": 14865454,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A calm lagoon below paragliding hills."
+  },
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Alaçatı Mahallesi, Çeşme, Izmir, Aegean Region, 35937, Turkey",
+   "lat": 38.28476,
+   "lon": 26.37452,
+   "name": "Alaçatı",
+   "osm": {
+    "class": "boundary",
+    "id": 10911859,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Stone houses, windmills and boutique cafes."
+  },
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Pamukkale Natural Park, Pamukkale, Denizli, Aegean Region, Turkey",
+   "lat": 37.92004,
+   "lon": 29.12175,
+   "name": "Pamukkale",
+   "osm": {
+    "class": "leisure",
+    "id": 373706054,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "White travertine terraces and warm pools."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Turkey",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in turkey for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "popular",
+ "slug": "turkey-for-couples",
+ "suggested_page": "best-places-to-visit-in-turkey-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Turkey for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:14:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   35.8058974,
+   42.297,
+   25.5656305,
+   44.8176638
+  ],
+  "region_query": "Turkey",
+  "status": "verified"
+ }
+}
