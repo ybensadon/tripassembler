@@ -3496,13 +3496,10 @@ _BODY_OPEN_RE = re.compile(r"<body\b[^>]*>", re.I)
 def site_header_html(home=False, active="", overlay=False):
     """One header for every page: Destinations, Saved, About, and Plan a trip.
 
-    The home page keeps the site name as the h1. Every other page uses a
-    span, so the page title can be the h1. overlay sits on a hero photo.
+    The brand name is a span, so each page's own title can be the h1 (on the
+    home page, the hero heading). overlay sits on a hero photo.
     """
-    if home:
-        name = "<h1>TripAssembler</h1>"
-    else:
-        name = '<span class="brand-name">TripAssembler</span>'
+    name = '<span class="brand-name">TripAssembler</span>'
     links = []
     menu = []
     for key, label, href in NAV_ITEMS:
@@ -4116,6 +4113,8 @@ def site_footer_html():
         '<p class="site-footer-tag">Custom assemblies for real travel constraints. No account to create.</p></div>'
         '<div><p class="site-footer-h">Explore</p><ul>'
         '<li><a href="/destinations">Destinations</a></li>'
+        '<li><a href="/ai-trip-planner">AI trip planner</a></li>'
+        '<li><a href="/itinerary-planner">Itinerary planner</a></li>'
         f'<li><a href="{PLAN_HREF}">{PLAN_LABEL}</a></li>'
         '<li><a href="/saved">Saved trips</a></li></ul></div>'
         '<div><p class="site-footer-h">Site</p><ul>'
@@ -8289,6 +8288,8 @@ async def sitemap():
             {"loc": f"{BASE_URL}/about", "lastmod": page_dates.for_page("about")},
             {"loc": f"{BASE_URL}/contact", "lastmod": page_dates.for_page("contact")},
             {"loc": f"{BASE_URL}/privacy", "lastmod": page_dates.for_page("privacy")},
+            {"loc": f"{BASE_URL}/ai-trip-planner", "lastmod": page_dates.for_page("ai-trip-planner")},
+            {"loc": f"{BASE_URL}/itinerary-planner", "lastmod": page_dates.for_page("itinerary-planner")},
         ]
         + hub_urls
         + urls
@@ -8445,6 +8446,290 @@ _OLD_RELATED_RE = re.compile(
     r"\s*(?:<div class=\"card\">\s*)?<h2>\s*More trip assemblies\s*</h2>\s*<ul>.*?</ul>\s*(?:</div>)?",
     re.I | re.S,
 )
+# ---- SEO landing pages: /ai-trip-planner and /itinerary-planner ----------
+
+AI_DISCLOSURE = (
+    "These plans were put together with AI tools. "
+    "Every hotel links to its official site so you can check rates and availability directly."
+)
+
+
+def _planner_trip_links(slugs):
+    items = []
+    for slug in slugs:
+        if not live_page(slug):
+            continue
+        data = load_curated(slug) or {}
+        title = data.get("title") or slug.replace("-", " ").title()
+        items.append(f'<li><a href="/pages/{esc(slug)}.html">{esc(title)}</a></li>')
+    return f'<ul class="planner-links">{"".join(items)}</ul>' if items else ""
+
+
+def _planner_hub_links(tokens):
+    groups = destination_groups()
+    items = []
+    for token in tokens:
+        bucket = groups.get(token) or {}
+        if not bucket.get("hub"):
+            continue
+        display = bucket.get("display") or token
+        items.append(f'<li><a href="/destinations/{esc(token)}">{esc(display)} itineraries</a></li>')
+    return f'<ul class="planner-links planner-hubs">{"".join(items)}</ul>' if items else ""
+
+
+def _planner_steps_html(steps):
+    cards = []
+    for index, (name, text) in enumerate(steps, start=1):
+        cards.append(
+            f'<li class="mini-card"><div class="step">{index}</div>'
+            f"<strong>{esc(name)}</strong><span>{esc(text)}</span></li>"
+        )
+    return f'<ol class="mini-cards planner-steps">{"".join(cards)}</ol>'
+
+
+def _planner_faqs_html(faqs):
+    return "".join(
+        f"<h3>{esc(item['question'])}</h3><p>{esc(item['answer'])}</p>" for item in faqs
+    )
+
+
+def _planner_json_ld(url, how_name, how_description, steps, faqs):
+    how_to = {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": how_name,
+        "description": how_description,
+        "step": [
+            {
+                "@type": "HowToStep",
+                "position": index,
+                "name": name,
+                "text": text,
+                "url": f"{url}#how-it-works",
+            }
+            for index, (name, text) in enumerate(steps, start=1)
+        ],
+    }
+    faq_page = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": item["question"],
+                "acceptedAnswer": {"@type": "Answer", "text": item["answer"]},
+            }
+            for item in faqs
+        ],
+    }
+    return _json_ld_script(how_to) + _json_ld_script(faq_page)
+
+
+def _planner_page(path, title_tag, description, crumb, eyebrow, heading, lede, cta_label,
+                  how_heading, how_intro, steps, faqs, hubs, trips, examples_intro, aside):
+    url = BASE_URL + path
+    crumbs = [("Home", "/"), (crumb, "")]
+    plan_button = (
+        f'<a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">'
+        f"{esc(cta_label)}</a>"
+    )
+    body = (
+        '<section class="text-hero"><div class="wrap">'
+        + breadcrumb_nav_from(crumbs)
+        + f'<p class="eyebrow">{esc(eyebrow)}</p>'
+        + f"<h1>{esc(heading)}</h1>"
+        + f'<p class="lede">{esc(lede)}</p>'
+        + f'<p class="planner-cta">{plan_button}</p>'
+        + "</div></section>"
+        + '<div class="text-layout">'
+        + _toc_html([
+            ("how-it-works", "How it works"),
+            ("examples", "Example trips"),
+            ("destinations", "Destinations"),
+            ("faq", "FAQ"),
+        ])
+        + '<article class="text-article">'
+        + '<section id="how-it-works">'
+        + f"<h2>{esc(how_heading)}</h2>"
+        + f"<p>{esc(how_intro)}</p>"
+        + _planner_steps_html(steps)
+        + "</section>"
+        + '<section id="examples">'
+        + "<h2>Example trips</h2>"
+        + f"<p>{esc(examples_intro)}</p>"
+        + _planner_trip_links(trips)
+        + "</section>"
+        + '<section id="destinations">'
+        + "<h2>Plan by destination</h2>"
+        + "<p>Open a city guide for published itineraries, when to go, and where to stay.</p>"
+        + _planner_hub_links(hubs)
+        + '<p><a href="/destinations">See every destination →</a></p>'
+        + "</section>"
+        + '<section id="faq">'
+        + "<h2>Frequently asked questions</h2>"
+        + _planner_faqs_html(faqs)
+        + "</section>"
+        + '<section id="start" class="planner-start">'
+        + "<h2>Start your trip</h2>"
+        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
+        + f"<p>{plan_button}</p>"
+        + "</section>"
+        + "</article>"
+        + f'<aside><div class="aside-stack">{aside}</div></aside>'
+        + "</div>"
+    )
+    head = (
+        _share_head(title_tag, description, url)
+        + _planner_json_ld(url, how_heading, how_intro, steps, faqs)
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
+    return site_shell(title_tag, body, head, TOC_SCRIPT)
+
+
+def render_ai_trip_planner():
+    steps = [
+        ("Tell us your constraints",
+         "Where you are coming from, where you want to go, how many nights, who is coming, "
+         "a budget, and one must-have."),
+        ("AI builds a fresh plan",
+         "The AI trip planner turns those details into a custom trip: how to get there, "
+         "the neighborhoods that fit, a few places to stay, and a plan for each day."),
+        ("Make it yours",
+         "Use the plan as a starting point, change what you like, and check current prices "
+         "before you book."),
+    ]
+    faqs = [
+        {"question": "What is an AI trip planner?",
+         "answer": "An AI trip planner turns a few details about your trip into a complete plan. "
+                   "TripAssembler uses AI to build a fresh, custom day-by-day trip from your "
+                   "constraints: how to get there, the neighborhoods that fit, places to stay, "
+                   "and what to do each day."},
+        {"question": "What do I need to enter?",
+         "answer": "Where you are coming from, a destination, how many nights, who is coming, "
+                   "a budget, and one must-have, such as no car, a private pool, or a quiet "
+                   "place at night. Add interests if you like."},
+        {"question": "Is each trip plan custom?",
+         "answer": "Yes. Every plan is built fresh for the constraints you enter, so it fits "
+                   "your trip rather than a one-size-fits-all template."},
+        {"question": "Does the AI trip planner pick places to stay?",
+         "answer": "Yes. Each plan names a few places to stay in neighborhoods that fit your "
+                   "must-have, and every hotel links to its official site so you can check "
+                   "rates and availability directly."},
+        {"question": "Do I need an account?",
+         "answer": "No. There is no account to create. You can save a trip in your browser "
+                   "if you want to come back to it."},
+        {"question": "Can I look at example trips first?",
+         "answer": "Yes. Browse the example trips and destination guides on this page, then "
+                   "use the form to build your own."},
+    ]
+    aside = (
+        '<div class="aside-card is-dark"><small>AI trip planner</small>'
+        "A few real constraints in, a fresh custom trip out."
+        f'<a href="{PLAN_HREF}" style="color:#fff">Assemble a trip →</a></div>'
+        '<div class="aside-card"><strong>Itinerary planner</strong>'
+        "<p>See how a day-by-day trip itinerary comes together.</p>"
+        '<a href="/itinerary-planner">Trip itinerary planner →</a></div>'
+    )
+    return _planner_page(
+        "/ai-trip-planner",
+        "AI Trip Planner: Fresh, Custom Trips | TripAssembler",
+        "Use the AI trip planner to turn a few real constraints into a fresh, custom "
+        "day-by-day trip, with how to get there, places to stay, and each day planned.",
+        "AI trip planner",
+        "AI trip planner",
+        "AI Trip Planner for Fresh, Custom Trips",
+        "Tell us where you are coming from, where you want to go, and one must-have. "
+        "Our AI trip planner builds a fresh, custom day-by-day trip around them.",
+        "Plan my trip with AI →",
+        "How the AI trip planner works",
+        "Three short steps from a few constraints to a custom trip plan.",
+        steps,
+        faqs,
+        ("paris", "lisbon", "rome", "tokyo", "bali", "new-york"),
+        ("kyoto-luxury-garden-hotels", "paris-on-foot-marais-pantheon",
+         "lisbon-chiado-apartments", "tokyo-nishi-shinjuku-apartments"),
+        "Each example is a finished trip built from real constraints. Open one to see "
+        "what an AI-built plan looks like.",
+        aside,
+    )
+
+
+def render_itinerary_planner():
+    steps = [
+        ("Set up your trip",
+         "Enter where you leave from, your destination, the number of nights, who is "
+         "coming, a budget, and one must-have."),
+        ("Get a day-by-day itinerary",
+         "Your trip itinerary is laid out day by day, with how to get there, the "
+         "neighborhoods that fit, and a few places to stay."),
+        ("Follow it and adjust",
+         "Use the itinerary as a starting point, reorder or swap days to suit you, and "
+         "confirm times and prices before you book."),
+    ]
+    faqs = [
+        {"question": "What is an itinerary planner?",
+         "answer": "An itinerary planner organizes a trip into a clear plan. TripAssembler "
+                   "builds a day-by-day itinerary from your constraints, with each day, "
+                   "how to get there, and places to stay in one place."},
+        {"question": "What is a trip itinerary planner?",
+         "answer": "A trip itinerary planner builds the full plan for one trip. "
+                   "TripAssembler lays out how to get there, the neighborhoods that fit, "
+                   "a few places to stay, a plan for each day, and practical tips."},
+        {"question": "Is the itinerary planned day by day?",
+         "answer": "Yes. Each day gets its own plan, so you can see what to do and where "
+                   "to go from arrival to departure."},
+        {"question": "Can I plan the itinerary around one must-have?",
+         "answer": "Yes. Add one must-have, such as walking everywhere, a private pool, or "
+                   "a published pet policy, and the itinerary is built around it."},
+        {"question": "Does the itinerary planner book flights or hotels?",
+         "answer": "No. It gives you a plan to work from. Every hotel links to its official "
+                   "site, so you can check rates and book directly."},
+        {"question": "Where can I see example itineraries?",
+         "answer": "Open one of the example trips or destination guides on this page to see "
+                   "a finished day-by-day itinerary."},
+    ]
+    aside = (
+        '<div class="aside-card is-dark"><small>Itinerary planner</small>'
+        "Your trip, laid out day by day."
+        f'<a href="{PLAN_HREF}" style="color:#fff">Build my itinerary →</a></div>'
+        '<div class="aside-card"><strong>AI trip planner</strong>'
+        "<p>How AI builds a fresh, custom trip from your constraints.</p>"
+        '<a href="/ai-trip-planner">AI trip planner →</a></div>'
+    )
+    return _planner_page(
+        "/itinerary-planner",
+        "Trip Itinerary Planner: Day-by-Day Plans | TripAssembler",
+        "Plan a trip itinerary day by day. The itinerary planner lays out how to get "
+        "there, where to stay, and what to do each day, built around your constraints.",
+        "Itinerary planner",
+        "Itinerary planner",
+        "Trip Itinerary Planner for Day-by-Day Plans",
+        "Build a trip itinerary day by day. Tell us your constraints, and the itinerary "
+        "planner lays out each day, plus how to get there and where to stay.",
+        "Build my itinerary →",
+        "How the itinerary planner works",
+        "Three short steps from your trip details to a day-by-day itinerary.",
+        steps,
+        faqs,
+        ("london", "amsterdam", "barcelona", "marrakech", "santorini", "bangkok"),
+        ("amsterdam-canal-belt-walkable", "santorini-caldera-view-hotels",
+         "marrakech-luxury-riad-hotels", "rome-campo-de-fiori-walkable"),
+        "See how a finished itinerary reads, day by day, before you build your own.",
+        aside,
+    )
+
+
+@app.get("/ai-trip-planner", response_class=HTMLResponse)
+async def ai_trip_planner_page():
+    return HTMLResponse(render_ai_trip_planner())
+
+
+@app.get("/itinerary-planner", response_class=HTMLResponse)
+async def itinerary_planner_page():
+    return HTMLResponse(render_itinerary_planner())
+
+
 def plain_text(fragment):
     text = re.sub(r"<[^>]+>", " ", fragment or "")
     return " ".join(html.unescape(text).split())
