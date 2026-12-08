@@ -148,5 +148,15 @@ class LandingPageTests(unittest.TestCase):
         self.assertIn("Assemble the perfect trip.", headings[0])
 
 
+    def test_mobile_on_this_page_pills_wrap(self):
+        # The mobile "On this page" pill row must wrap instead of widening the page.
+        css = self.client.get("/site.css").text
+        rules = re.findall(r"\.toc ol \{([^}]*)\}", css)
+        mobile_flex = [rule for rule in rules if "display: flex" in rule]
+        self.assertEqual(len(mobile_flex), 1)
+        self.assertIn("flex-wrap: wrap", mobile_flex[0])
+        for path in LANDING:
+            self.assertIn('<nav class="toc"', self.pages[path].text)
+
 if __name__ == "__main__":
     unittest.main()
