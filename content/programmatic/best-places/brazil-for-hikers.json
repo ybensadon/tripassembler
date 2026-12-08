@@ -1,0 +1,156 @@
+{
+ "best_season": "April to September is drier in most hiking regions.",
+ "country": "Brazil",
+ "country_codes": [
+  "br"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Brazil",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Chapada Diamantina, Serra dos Órgãos, Ilha Grande, Itatiaia National Park and Lençóis Maranhenses. Chapada Diamantina comes first: Canyons, caves and waterfalls.",
+   "question": "What are the best places in Brazil for hikers?"
+  },
+  {
+   "answer": "April to September is drier in most hiking regions.",
+   "question": "When is the best time to visit Brazil for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,296 km (1,427 mi) apart, between Ilha Grande and Lençóis Maranhenses. Ilha Grande and Itatiaia National Park are the closest pair, about 86 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Brazil?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Brazil plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Brazil for hikers?"
+  }
+ ],
+ "h1": "Best Places in Brazil for Hikers",
+ "intro": "Brazil's hikes go from tabletop mountains to rainforest coast and waterfalls.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Brazil for Hikers: Chapada Diamantina, Serra dos Órgãos, Ilha Grande and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/brazil-for-hikers",
+ "places": [
+  {
+   "area": "Bahia",
+   "geocoded_as": "Chapada Diamantina, Mucugê, Bahia, Northeast Region, Brazil",
+   "lat": -12.82773,
+   "lon": -41.42771,
+   "name": "Chapada Diamantina",
+   "osm": {
+    "class": "natural",
+    "id": 8167638723,
+    "kind": "mountain_range",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Canyons, caves and waterfalls."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "geocoded_as": "Serra dos Orgaos, Guapimirim, Rio de Janeiro, Southeast Region, 25960-602, Brazil",
+   "lat": -22.46879,
+   "lon": -43.03036,
+   "name": "Serra dos Órgãos",
+   "osm": {
+    "class": "leisure",
+    "id": 337586461,
+    "kind": "nature_reserve",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Granite peaks near Rio."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "geocoded_as": "Ilha Grande, Abraão, Angra dos Reis, Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -23.15554,
+   "lon": -44.23448,
+   "name": "Ilha Grande",
+   "osm": {
+    "class": "place",
+    "id": 3766465,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Rainforest trails to beaches."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "geocoded_as": "Itatiaia, Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -22.44315,
+   "lon": -44.56352,
+   "name": "Itatiaia National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 2217373,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Brazil's oldest national park."
+  },
+  {
+   "area": "Maranhão",
+   "geocoded_as": "Lençóis Maranhenses National Park, Maranhão, Northeast Region, Brazil",
+   "lat": -2.53879,
+   "lon": -43.01684,
+   "name": "Lençóis Maranhenses",
+   "osm": {
+    "class": "boundary",
+    "id": 7458131,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Dunes and lagoons."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Brazil"
+ },
+ "primary_query": "best places to hike in brazil",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Chapada dos Veadeiros",
+   "reason": "not a place (highway=residential)"
+  }
+ ],
+ "selection_tier": "fill",
+ "slug": "brazil-for-hikers",
+ "source_hash": "0a619f32f9884f0c",
+ "suggested_page": "best-places-to-visit-in-brazil-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Brazil for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:01:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   -33.8694284,
+   5.2695808,
+   -73.9830625,
+   -28.6289646
+  ],
+  "region_query": "Brazil",
+  "status": "verified"
+ }
+}

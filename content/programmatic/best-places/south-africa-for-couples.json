@@ -1,0 +1,167 @@
+{
+ "best_season": "October to April for the Cape; May to September for safaris.",
+ "country": "South Africa",
+ "country_codes": [
+  "za"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "South Africa",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Cape Town, Franschhoek, Hermanus, Kruger National Park, Plettenberg Bay and Knysna. Cape Town comes first: Sunsets on Table Mountain.",
+   "question": "What are the best places in South Africa for couples?"
+  },
+  {
+   "answer": "October to April for the Cape; May to September for safaris.",
+   "question": "When is the best time to visit South Africa for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,688 km (1,049 mi) apart, between Cape Town and Kruger National Park. Plettenberg Bay and Knysna are the closest pair, about 30 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in South Africa?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom South Africa plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to South Africa for couples?"
+  }
+ ],
+ "h1": "Best Places in South Africa for Couples",
+ "intro": "South Africa for couples means wine farms, coastal drives and safari lodges.",
+ "kind": "best-places",
+ "meta_description": "Best Places in South Africa for Couples: Cape Town, Franschhoek, Hermanus and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/south-africa-for-couples",
+ "places": [
+  {
+   "area": "Western Cape",
+   "geocoded_as": "Cape Town, City of Cape Town, Western Cape, 8001, South Africa",
+   "lat": -33.92883,
+   "lon": 18.41722,
+   "name": "Cape Town",
+   "osm": {
+    "class": "place",
+    "id": 32675806,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Sunsets on Table Mountain."
+  },
+  {
+   "area": "Western Cape",
+   "geocoded_as": "Franschhoek, Stellenbosch Local Municipality, Cape Winelands District Municipality, Western Cape, 7690, South Africa",
+   "lat": -33.90917,
+   "lon": 19.11944,
+   "name": "Franschhoek",
+   "osm": {
+    "class": "place",
+    "id": 235539362,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Wine farms and food."
+  },
+  {
+   "area": "Western Cape",
+   "geocoded_as": "Hermanus, Overstrand Local Municipality, Overberg District Municipality, Western Cape, 7200, South Africa",
+   "lat": -34.4175,
+   "lon": 19.23611,
+   "name": "Hermanus",
+   "osm": {
+    "class": "place",
+    "id": 29162331,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Clifftop walks above the bay, with whales offshore in season."
+  },
+  {
+   "area": "Limpopo",
+   "geocoded_as": "Kruger National Park, Limpopo, 1350, South Africa",
+   "lat": -23.93578,
+   "lon": 31.50837,
+   "name": "Kruger National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 1752987,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Safari lodges and game drives, from rustic camps to private reserves."
+  },
+  {
+   "area": "Western Cape",
+   "geocoded_as": "Plettenberg Bay, George, Western Cape, 6600, South Africa",
+   "lat": -34.05278,
+   "lon": 23.36944,
+   "name": "Plettenberg Bay",
+   "osm": {
+    "class": "place",
+    "id": 25928781,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A Garden Route beach."
+  },
+  {
+   "area": "Western Cape",
+   "geocoded_as": "Knysna, George, Western Cape, 6570, South Africa",
+   "lat": -34.03573,
+   "lon": 23.04848,
+   "name": "Knysna",
+   "osm": {
+    "class": "place",
+    "id": 1490089707,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A lagoon town with oysters, forest walks and sunset cruises."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "South Africa",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in south africa for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "south-africa-for-couples",
+ "source_hash": "5fc4cad1b27b1cd1",
+ "suggested_page": "best-places-to-visit-in-south-africa-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in South Africa for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:00:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -47.1788335,
+   -22.1250301,
+   16.3335213,
+   38.2898954
+  ],
+  "region_query": "South Africa",
+  "status": "verified"
+ }
+}

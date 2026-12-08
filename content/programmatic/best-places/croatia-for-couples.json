@@ -1,0 +1,167 @@
+{
+ "best_season": "May, June and September.",
+ "country": "Croatia",
+ "country_codes": [
+  "hr"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Croatia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dubrovnik, Hvar, Rovinj, Korčula, Plitvice Lakes National Park and Vis. Dubrovnik comes first: City walls at sunset.",
+   "question": "What are the best places in Croatia for couples?"
+  },
+  {
+   "answer": "May, June and September.",
+   "question": "When is the best time to visit Croatia for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 448 km (279 mi) apart, between Dubrovnik and Rovinj. Hvar and Vis are the closest pair, about 35 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Croatia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Croatia plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Croatia for couples?"
+  }
+ ],
+ "h1": "Best Places in Croatia for Couples",
+ "intro": "Croatia for couples means island towns, old walls and sunsets.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Croatia for Couples: Dubrovnik, Hvar, Rovinj and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/croatia-for-couples",
+ "places": [
+  {
+   "area": "Dubrovnik-Neretva County",
+   "geocoded_as": "Dubrovnik, Dubrovnik-Neretva County, Croatia",
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "osm": {
+    "class": "boundary",
+    "id": 8796464,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "City walls at sunset."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Hvar, Split-Dalmatia County, Croatia",
+   "lat": 43.17394,
+   "lon": 16.55652,
+   "name": "Hvar",
+   "osm": {
+    "class": "place",
+    "id": 6114691,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Island town and lavender."
+  },
+  {
+   "area": "Istria County",
+   "geocoded_as": "Rovinj, Grad Rovinj, Istria County, Croatia",
+   "lat": 45.08258,
+   "lon": 13.63435,
+   "name": "Rovinj",
+   "osm": {
+    "class": "boundary",
+    "id": 15977741,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A romantic harbor."
+  },
+  {
+   "area": "Dubrovnik-Neretva County",
+   "geocoded_as": "Korčula, Dubrovnik-Neretva County, Croatia",
+   "lat": 42.94378,
+   "lon": 16.91348,
+   "name": "Korčula",
+   "osm": {
+    "class": "place",
+    "id": 6114785,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A walled island town."
+  },
+  {
+   "area": "Lika-Senj County",
+   "geocoded_as": "Plitvice Lakes National Park, Lika-Senj County, Croatia",
+   "lat": 44.8523,
+   "lon": 15.59035,
+   "name": "Plitvice Lakes National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 10047860,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Lakes and waterfalls."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Vis, Grad Vis, Split-Dalmatia County, Croatia",
+   "lat": 43.04342,
+   "lon": 16.16551,
+   "name": "Vis",
+   "osm": {
+    "class": "place",
+    "id": 2853086,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A quiet island with coves and good food."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Croatia",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in croatia for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "croatia-for-couples",
+ "source_hash": "ce97e2f0c97707ac",
+ "suggested_page": "best-places-to-visit-in-croatia-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in Croatia for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.1765993,
+   46.5550254,
+   13.2125413,
+   19.4472713
+  ],
+  "region_query": "Croatia",
+  "status": "verified"
+ }
+}

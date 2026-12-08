@@ -1,0 +1,166 @@
+{
+ "best_season": "November to February is cool and dry in most of the country.",
+ "country": "Thailand",
+ "country_codes": [
+  "th"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Thailand",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Khao Sok National Park, Doi Inthanon, Railay, Erawan National Park, Ko Phi Phi and Khao Yai National Park. Khao Sok National Park comes first: Rainforest and a lake ringed by karsts.",
+   "question": "What are the best places in Thailand for nature lovers?"
+  },
+  {
+   "answer": "November to February is cool and dry in most of the country.",
+   "question": "When is the best time to visit Thailand for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,177 km (731 mi) apart, between Doi Inthanon and Railay. Khao Sok National Park and Railay are the closest pair, about 121 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Thailand?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Thailand plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Thailand for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Thailand for Nature Lovers",
+ "intro": "Thailand's nature runs from limestone islands to rainforest parks and northern mountains.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Thailand for Nature Lovers: Khao Sok National Park, Doi Inthanon and more, with why each fits, a map and when to go.",
+ "path": "/best-places/thailand-for-nature-lovers",
+ "places": [
+  {
+   "area": "Ban Ta Khun District",
+   "geocoded_as": "Khao Sok National Park, Ban Ta Khun District, Surat Thani Province, Thailand",
+   "lat": 9.06869,
+   "lon": 98.5738,
+   "name": "Khao Sok National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 12095603,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Rainforest and a lake ringed by karsts."
+  },
+  {
+   "area": "Mae Chaem District",
+   "geocoded_as": "Doi Inthanon, Tha Pha, Mae Chaem District, Chiang Mai Province, Thailand",
+   "lat": 18.58848,
+   "lon": 98.48746,
+   "name": "Doi Inthanon",
+   "osm": {
+    "class": "natural",
+    "id": 259288817,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The highest peak, with cloud forest and waterfalls."
+  },
+  {
+   "area": "Mueang Krabi District",
+   "geocoded_as": "Railay, Ban Ao Nang, Krabi Noi, Mueang Krabi District, Krabi Province, 81000, Thailand",
+   "lat": 8.01068,
+   "lon": 98.83966,
+   "name": "Railay",
+   "osm": {
+    "class": "place",
+    "id": 2421053017,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Limestone cliffs on a beach you reach by boat."
+  },
+  {
+   "area": "Erawan District",
+   "geocoded_as": "Erawan, Erawan District, Loei Province, Thailand",
+   "lat": 17.36936,
+   "lon": 101.89208,
+   "name": "Erawan National Park",
+   "osm": {
+    "class": "place",
+    "id": 8227388430,
+    "kind": "municipality",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Turquoise falls in a tiered forest."
+  },
+  {
+   "area": "Ko Kut District",
+   "geocoded_as": "Ko Phi, Ko Kut District, Trat Province, Thailand",
+   "lat": 11.82375,
+   "lon": 102.44635,
+   "name": "Ko Phi Phi",
+   "osm": {
+    "class": "place",
+    "id": 105843166,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Island bays and snorkeling."
+  },
+  {
+   "area": "Bang Lamung District",
+   "geocoded_as": "Khao Yai, Pattaya City, Bang Lamung District, Chon Buri Province, Thailand",
+   "lat": 12.91908,
+   "lon": 100.77688,
+   "name": "Khao Yai National Park",
+   "osm": {
+    "class": "natural",
+    "id": 11375949541,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Wildlife and trails near Bangkok."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Thailand"
+ },
+ "primary_query": "best places to visit in thailand for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "thailand-for-nature-lovers",
+ "source_hash": "06894195d7f71c01",
+ "suggested_page": "best-places-to-visit-in-thailand-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Thailand for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:46:10+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   5.612851,
+   20.4648135,
+   97.3438072,
+   105.636812
+  ],
+  "region_query": "Thailand",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "gate_drops": {
+  "fewer than 4 places matched": [
+   "/best-places/cotswolds-with-pets"
+  ],
+  "fewer than 4 stops near the route": [
+   "/between/almaty-and-bishkek",
+   "/between/bilbao-and-san-sebastian",
+   "/between/da-nang-and-hue",
+   "/between/fes-and-chefchaouen",
+   "/between/fethiye-and-antalya",
+   "/between/luang-prabang-and-vang-vieng",
+   "/between/san-jose-and-monteverde"
+  ]
+ },
+ "item_drops": {
+  "detour": 76,
+  "name mismatch": 18,
+  "no geocoder result": 7,
+  "no road route": 1,
+  "not a place": 24,
+  "outside region bbox": 2
+ },
+ "not_written": [
+  "/best-places/cotswolds-with-pets",
+  "/between/fethiye-and-antalya"
+ ],
+ "pages": {
+  "best-places": {
+   "unverified": 0,
+   "verified": 315
+  },
+  "between": {
+   "unverified": 6,
+   "verified": 172
+  }
+ },
+ "unknown_countries": []
+}

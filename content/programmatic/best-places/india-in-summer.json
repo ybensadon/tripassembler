@@ -1,0 +1,166 @@
+{
+ "best_season": "April to June is hot on the plains, so the hills and the far north are the places to be.",
+ "country": "India",
+ "country_codes": [
+  "in"
+ ],
+ "criterion": "summer",
+ "criterion_label": "in summer",
+ "criterion_noun": "a summer trip",
+ "destination": "India",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Leh, Manali, Darjeeling, Shimla, Munnar and Ooty. Leh comes first: High desert monasteries and mountain passes.",
+   "question": "What are the best places to visit in India in summer?"
+  },
+  {
+   "answer": "April to June is hot on the plains, so the hills and the far north are the places to be.",
+   "question": "What is India like in summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,660 km (1,653 mi) apart, between Leh and Munnar. Manali and Shimla are the closest pair, about 127 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in India?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom India plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to India in summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in India in Summer",
+ "intro": "Indian summers send travelers up to the hills, where tea towns and Himalayan valleys stay cool.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in India in Summer: Leh, Manali, Darjeeling and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/india-in-summer",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Leh, India",
+   "lat": 34.00411,
+   "lon": 77.65735,
+   "name": "Leh",
+   "osm": {
+    "class": "boundary",
+    "id": 1768896,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "High desert monasteries and mountain passes."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Manali, Kullu, Himachal Pradesh, 175131, India",
+   "lat": 32.24546,
+   "lon": 77.18729,
+   "name": "Manali",
+   "osm": {
+    "class": "place",
+    "id": 245773022,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Pine valleys and river walks."
+  },
+  {
+   "area": "West Bengal",
+   "geocoded_as": "Darjeeling, Darjeeling Pulbazar, Darjeeling, West Bengal, 734101, India",
+   "lat": 27.03776,
+   "lon": 88.26318,
+   "name": "Darjeeling",
+   "osm": {
+    "class": "place",
+    "id": 3411073296,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Tea gardens with Himalayan views."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Shimla, Shimla (urban), Shimla, Himachal Pradesh, 171001, India",
+   "lat": 31.10404,
+   "lon": 77.17079,
+   "name": "Shimla",
+   "osm": {
+    "class": "place",
+    "id": 316417040,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "An old hill station with a long ridge walk."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Munnar, Devikulam, Idukki, Kerala, 685612, India",
+   "lat": 10.087,
+   "lon": 77.06009,
+   "name": "Munnar",
+   "osm": {
+    "class": "place",
+    "id": 3870703092,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Cool tea hills in the south."
+  },
+  {
+   "area": "Tamil Nadu",
+   "geocoded_as": "Udhagamandalam, Nilgiris, Tamil Nadu, 643001, India",
+   "lat": 11.41268,
+   "lon": 76.70305,
+   "name": "Ooty",
+   "osm": {
+    "class": "place",
+    "id": 245592179,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A hill town and toy train."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "India"
+ },
+ "primary_query": "best places to visit in india in summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "india-in-summer",
+ "source_hash": "35bbe49334b933c1",
+ "suggested_page": "best-places-to-visit-in-india-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in India in Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:48:10+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   6.5531169,
+   35.6729307,
+   67.9160885,
+   97.3950905
+  ],
+  "region_query": "India",
+  "status": "verified"
+ }
+}

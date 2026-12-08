@@ -1,0 +1,166 @@
+{
+ "best_season": "April to October is the dry season.",
+ "country": "Indonesia",
+ "country_codes": [
+  "id"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Bali",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Mount Batur, Mount Agung, Campuhan Ridge Walk, Jatiluwih, Munduk and Sekumpul. Mount Batur comes first: a sunrise volcano hike.",
+   "question": "What are the best places in Bali for hikers?"
+  },
+  {
+   "answer": "April to October is the dry season.",
+   "question": "When is the best time to visit Bali for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 48 km (30 mi) apart, between Mount Agung and Munduk. Campuhan Ridge Walk and Jatiluwih are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bali?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bali plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bali for hikers?"
+  }
+ ],
+ "h1": "Best Places in Bali for Hikers",
+ "intro": "Bali's hikes include volcano sunrises and rice terrace walks.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Bali for Hikers: Mount Batur, Mount Agung, Campuhan Ridge Walk and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bali-for-hikers",
+ "places": [
+  {
+   "area": "Bali",
+   "geocoded_as": "Mount Batur, Kintamani, Bangli, Bali, 80256, Indonesia",
+   "lat": -8.23942,
+   "lon": 115.37796,
+   "name": "Mount Batur",
+   "osm": {
+    "class": "natural",
+    "id": 292801401,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A sunrise volcano hike."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Mount Agung, Selat, Karangasem, Bali, Indonesia",
+   "lat": -8.34149,
+   "lon": 115.50327,
+   "name": "Mount Agung",
+   "osm": {
+    "class": "natural",
+    "id": 2209572545,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Bali's highest peak."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Campuhan Antapan waterfall, Antapan, Baturiti, Tabanan, Bali, 82191, Indonesia",
+   "lat": -8.35911,
+   "lon": 115.19477,
+   "name": "Campuhan Ridge Walk",
+   "osm": {
+    "class": "waterway",
+    "id": 13255303426,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "An easy ridge in Ubud."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Jatiluwih, Penebel, Tabanan, Bali, 82152, Indonesia",
+   "lat": -8.3574,
+   "lon": 115.11879,
+   "name": "Jatiluwih",
+   "osm": {
+    "class": "boundary",
+    "id": 20447390,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Rice terrace trails."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Munduk, Banjar, Buleleng, Bali, 81152, Indonesia",
+   "lat": -8.26837,
+   "lon": 115.07771,
+   "name": "Munduk",
+   "osm": {
+    "class": "boundary",
+    "id": 20447774,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Waterfall walks."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Sekumpul, Sawan, Buleleng, Bali, 81171, Indonesia",
+   "lat": -8.16749,
+   "lon": 115.18639,
+   "name": "Sekumpul",
+   "osm": {
+    "class": "boundary",
+    "id": 20447736,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A waterfall valley."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Bali, Indonesia"
+ },
+ "primary_query": "best places to hike in bali",
+ "query_source": "autocomplete",
+ "region": "Bali",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "bali-for-hikers",
+ "source_hash": "449f7aa25d6f7dae",
+ "suggested_page": "best-places-to-visit-in-bali-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Bali for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:03:34+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -9.0502287,
+   -7.4627963,
+   114.4126778,
+   115.8324222
+  ],
+  "region_query": "Bali",
+  "status": "verified"
+ }
+}

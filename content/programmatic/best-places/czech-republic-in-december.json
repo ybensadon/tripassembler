@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cold, with Christmas markets from late November and snow in the mountains.",
+ "country": "Czech Republic",
+ "country_codes": [
+  "cz"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Czech Republic",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Prague, Český Krumlov, Brno, Olomouc, Karlovy Vary and Kutná Hora. Prague comes first: Markets in Old Town and Wenceslas squares.",
+   "question": "What are the best places to visit in the Czech Republic in December?"
+  },
+  {
+   "answer": "December is cold, with Christmas markets from late November and snow in the mountains.",
+   "question": "What is Czech Republic like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 322 km (200 mi) apart, between Olomouc and Karlovy Vary. Prague and Kutná Hora are the closest pair, about 62 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Czech Republic?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Czech Republic plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Czech Republic in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Czech Republic in December",
+ "intro": "The Czech Republic in December means Christmas markets in old squares and snowy castle towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Czech Republic in December: Prague, Český Krumlov, Brno and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/czech-republic-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Prague, Czechia",
+   "lat": 50.08747,
+   "lon": 14.42125,
+   "name": "Prague",
+   "osm": {
+    "class": "boundary",
+    "id": 435514,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Markets in Old Town and Wenceslas squares."
+  },
+  {
+   "area": "South Bohemian Region",
+   "geocoded_as": "Český Krumlov, okres Český Krumlov, South Bohemian Region, Czechia",
+   "lat": 48.81065,
+   "lon": 14.31506,
+   "name": "Český Krumlov",
+   "osm": {
+    "class": "boundary",
+    "id": 438508,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A castle town under snow."
+  },
+  {
+   "area": "South Moravian Region",
+   "geocoded_as": "Brno, okres Brno-město, South Moravian Region, Czechia",
+   "lat": 49.19224,
+   "lon": 16.61134,
+   "name": "Brno",
+   "osm": {
+    "class": "boundary",
+    "id": 438171,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Several markets and a lively student city."
+  },
+  {
+   "area": "Olomouc Region",
+   "geocoded_as": "Olomouc, okres Olomouc, Olomouc Region, Czechia",
+   "lat": 49.59406,
+   "lon": 17.25114,
+   "name": "Olomouc",
+   "osm": {
+    "class": "boundary",
+    "id": 437057,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A baroque square with a market and fewer crowds."
+  },
+  {
+   "area": "Karlovy Vary Region",
+   "geocoded_as": "Karlovy Vary, okres Karlovy Vary, Karlovy Vary Region, Czechia",
+   "lat": 50.23062,
+   "lon": 12.87014,
+   "name": "Karlovy Vary",
+   "osm": {
+    "class": "boundary",
+    "id": 439482,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Hot springs colonnades in the cold."
+  },
+  {
+   "area": "Central Bohemian Region",
+   "geocoded_as": "Kutná Hora, okres Kutná Hora, Central Bohemian Region, Czechia",
+   "lat": 49.94866,
+   "lon": 15.26811,
+   "name": "Kutná Hora",
+   "osm": {
+    "class": "boundary",
+    "id": 441804,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A Gothic cathedral and a bone chapel."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Czech Republic"
+ },
+ "primary_query": "best places to visit in czech republic in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "czech-republic-in-december",
+ "source_hash": "8e6b65e71bba85e6",
+ "suggested_page": "best-places-to-visit-in-czech-republic-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Czech Republic in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:50:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   48.5518081,
+   51.0557008,
+   12.0905752,
+   18.8592531
+  ],
+  "region_query": "Czechia",
+  "status": "verified"
+ }
+}

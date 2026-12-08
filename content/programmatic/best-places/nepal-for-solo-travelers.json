@@ -1,0 +1,166 @@
+{
+ "best_season": "October to November and March to April for clear skies and trekking.",
+ "country": "Nepal",
+ "country_codes": [
+  "np"
+ ],
+ "criterion": "solo",
+ "criterion_label": "for solo travelers",
+ "criterion_noun": "solo travelers",
+ "destination": "Nepal",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kathmandu, Pokhara, Namche Bazaar, Bandipur, Chitwan National Park and Lumbini. Kathmandu comes first: Thamel hostels and an easy start.",
+   "question": "What are the best places in Nepal for solo travelers?"
+  },
+  {
+   "answer": "October to November and March to April for clear skies and trekking.",
+   "question": "When is the best time to visit Nepal for solo travelers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 370 km (230 mi) apart, between Namche Bazaar and Lumbini. Bandipur and Chitwan National Park are the closest pair, about 36 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Nepal?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Nepal plan made for solo travelers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Nepal for solo travelers?"
+  }
+ ],
+ "h1": "Best Places in Nepal for Solo Travelers",
+ "intro": "Nepal is friendly for solo travelers, with tea houses and busy trekking routes.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Nepal for Solo Travelers: Kathmandu, Pokhara, Namche Bazaar and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/nepal-for-solo-travelers",
+ "places": [
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Kathmandu Metropolitan City, Kathmandu, Bagamati Province, Nepal",
+   "lat": 27.70832,
+   "lon": 85.32058,
+   "name": "Kathmandu",
+   "osm": {
+    "class": "boundary",
+    "id": 12394677,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Thamel hostels and an easy start."
+  },
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Pokhara, Kaski, Gandaki Province, Nepal",
+   "lat": 28.20954,
+   "lon": 83.9914,
+   "name": "Pokhara",
+   "osm": {
+    "class": "boundary",
+    "id": 6104486,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A lake town with paragliding and cafés."
+  },
+  {
+   "area": "Koshi Province",
+   "geocoded_as": "Namche Bazaar, Khumbu Pasang Lhamu, Solukhumbu, Koshi Province, 56002, Nepal",
+   "lat": 27.80417,
+   "lon": 86.7098,
+   "name": "Namche Bazaar",
+   "osm": {
+    "class": "place",
+    "id": 274016404,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The Everest region's hub."
+  },
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Bandipur, Tanahun, Gandaki Province, 33904, Nepal",
+   "lat": 27.93802,
+   "lon": 84.4067,
+   "name": "Bandipur",
+   "osm": {
+    "class": "boundary",
+    "id": 12405037,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A quiet hilltop town."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Chitwan, Bagamati Province, Nepal",
+   "lat": 27.61809,
+   "lon": 84.45362,
+   "name": "Chitwan National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 4589410,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Group jungle safaris."
+  },
+  {
+   "area": "Lumbini Province",
+   "geocoded_as": "Lumbini Province, Nepal",
+   "lat": 27.98071,
+   "lon": 82.95319,
+   "name": "Lumbini",
+   "osm": {
+    "class": "boundary",
+    "id": 10493722,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Monasteries and quiet gardens."
+  }
+ ],
+ "plan": {
+  "where": "Nepal",
+  "who": "Solo traveler"
+ },
+ "primary_query": "best places in nepal for solo trip",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "nepal-for-solo-travelers",
+ "source_hash": "84860336b872f7cf",
+ "suggested_page": "best-places-to-visit-in-nepal-for-solo-travelers",
+ "supporting_queries": [],
+ "title": "Best Places in Nepal for Solo Travelers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   26.3477581,
+   30.446945,
+   80.0570812,
+   88.2015257
+  ],
+  "region_query": "Nepal",
+  "status": "verified"
+ }
+}

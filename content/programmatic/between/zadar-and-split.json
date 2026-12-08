@@ -1,0 +1,568 @@
+{
+ "best_season": "May to October.",
+ "country": "Croatia",
+ "country_codes": [
+  "hr"
+ ],
+ "end": {
+  "country_code": "hr",
+  "geocoded_as": "Split, Grad Split, Split-Dalmatia County, Croatia",
+  "label": "Split",
+  "lat": 43.51164,
+  "lon": 16.43997,
+  "name": "Split",
+  "osm": {
+   "id": 11153757,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Zadar, good stops are Biograd na Moru, Skradin, Šibenik, Primošten and Trogir. Biograd na Moru comes first: a seaside town with island ferries.",
+   "question": "What are the best stops between Zadar and Split?"
+  },
+  {
+   "answer": "The most direct road route is about 157 km (97 mi), roughly 1 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 192 km (119 mi) and 3 h 45 min of driving.",
+   "question": "How long is the drive from Zadar to Split?"
+  },
+  {
+   "answer": "On this route, Šibenik is the stop closest to halfway, about 103 km (64 mi) from Zadar by road.",
+   "question": "What is halfway between Zadar and Split?"
+  },
+  {
+   "answer": "Biograd na Moru: A seaside town with island ferries. Skradin: The gateway to Krka's waterfalls. Šibenik: A stone cathedral and fortresses.",
+   "question": "What is there to see between Zadar and Split?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from Zadar to Split?"
+  },
+  {
+   "answer": "Yes. Start from Zadar, set Split as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Zadar to Split road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Zadar and Split",
+ "intro": "The coast road from Zadar to Split passes island towns, a national park with waterfalls and a walled city.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Zadar and Split: Biograd na Moru, Skradin, Šibenik and more. About 192 km with every stop, each leg mapped with drive times.",
+ "path": "/between/zadar-and-split",
+ "plan": {
+  "interests": "Road trip with stops: Biograd na Moru, Skradin, Šibenik, Primošten",
+  "origin": "Zadar",
+  "travel_mode": "drive",
+  "where": "Split"
+ },
+ "primary_query": "where to stop between zadar and split",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Vrana Lake",
+   "reason": "detour 535 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 156518,
+  "direct_duration_s": 6862,
+  "distance_m": 192054,
+  "duration_s": 13470,
+  "geometry": [
+   [
+    15.2353,
+    44.1169
+   ],
+   [
+    15.2469,
+    44.1029
+   ],
+   [
+    15.2633,
+    44.1039
+   ],
+   [
+    15.2702,
+    44.0987
+   ],
+   [
+    15.2828,
+    44.0868
+   ],
+   [
+    15.2975,
+    44.0601
+   ],
+   [
+    15.3216,
+    44.0408
+   ],
+   [
+    15.3435,
+    44.0306
+   ],
+   [
+    15.3958,
+    43.9781
+   ],
+   [
+    15.447,
+    43.9512
+   ],
+   [
+    15.4477,
+    43.9376
+   ],
+   [
+    15.4836,
+    43.9646
+   ],
+   [
+    15.4871,
+    43.9885
+   ],
+   [
+    15.5132,
+    44.0136
+   ],
+   [
+    15.5302,
+    44.0199
+   ],
+   [
+    15.5548,
+    44.0122
+   ],
+   [
+    15.5665,
+    44.0184
+   ],
+   [
+    15.5787,
+    44.0071
+   ],
+   [
+    15.5855,
+    44.0104
+   ],
+   [
+    15.6206,
+    43.992
+   ],
+   [
+    15.6575,
+    43.9644
+   ],
+   [
+    15.7788,
+    43.8985
+   ],
+   [
+    15.8152,
+    43.8661
+   ],
+   [
+    15.8648,
+    43.8499
+   ],
+   [
+    15.8856,
+    43.8356
+   ],
+   [
+    15.8968,
+    43.8376
+   ],
+   [
+    15.8993,
+    43.8428
+   ],
+   [
+    15.9235,
+    43.8178
+   ],
+   [
+    15.9344,
+    43.8191
+   ],
+   [
+    15.9301,
+    43.8118
+   ],
+   [
+    15.9352,
+    43.8083
+   ],
+   [
+    15.929,
+    43.8098
+   ],
+   [
+    15.9294,
+    43.8072
+   ],
+   [
+    15.966,
+    43.7845
+   ],
+   [
+    15.9648,
+    43.779
+   ],
+   [
+    15.9385,
+    43.7692
+   ],
+   [
+    15.9364,
+    43.7526
+   ],
+   [
+    15.9428,
+    43.7445
+   ],
+   [
+    15.9182,
+    43.7255
+   ],
+   [
+    15.9097,
+    43.7281
+   ],
+   [
+    15.9078,
+    43.7335
+   ],
+   [
+    15.8946,
+    43.7342
+   ],
+   [
+    15.9141,
+    43.7136
+   ],
+   [
+    15.9042,
+    43.6924
+   ],
+   [
+    15.9236,
+    43.6743
+   ],
+   [
+    15.9479,
+    43.6605
+   ],
+   [
+    15.9512,
+    43.6464
+   ],
+   [
+    15.9752,
+    43.6319
+   ],
+   [
+    15.9623,
+    43.629
+   ],
+   [
+    15.9184,
+    43.6322
+   ],
+   [
+    15.9227,
+    43.6234
+   ],
+   [
+    15.9177,
+    43.6201
+   ],
+   [
+    15.9274,
+    43.6123
+   ],
+   [
+    15.9213,
+    43.6052
+   ],
+   [
+    15.9266,
+    43.5975
+   ],
+   [
+    15.9234,
+    43.5868
+   ],
+   [
+    15.9355,
+    43.5867
+   ],
+   [
+    15.9483,
+    43.5595
+   ],
+   [
+    15.9583,
+    43.5561
+   ],
+   [
+    15.9694,
+    43.5408
+   ],
+   [
+    15.9908,
+    43.5404
+   ],
+   [
+    16.0894,
+    43.5127
+   ],
+   [
+    16.115,
+    43.5131
+   ],
+   [
+    16.1184,
+    43.5177
+   ],
+   [
+    16.1274,
+    43.5161
+   ],
+   [
+    16.1319,
+    43.5214
+   ],
+   [
+    16.1613,
+    43.5124
+   ],
+   [
+    16.194,
+    43.5137
+   ],
+   [
+    16.2222,
+    43.521
+   ],
+   [
+    16.2491,
+    43.5172
+   ],
+   [
+    16.2643,
+    43.5225
+   ],
+   [
+    16.2648,
+    43.5281
+   ],
+   [
+    16.2853,
+    43.5362
+   ],
+   [
+    16.2996,
+    43.5483
+   ],
+   [
+    16.3393,
+    43.559
+   ],
+   [
+    16.3618,
+    43.5587
+   ],
+   [
+    16.4349,
+    43.5502
+   ],
+   [
+    16.4876,
+    43.5331
+   ],
+   [
+    16.4903,
+    43.5264
+   ],
+   [
+    16.4806,
+    43.5187
+   ],
+   [
+    16.451,
+    43.5201
+   ],
+   [
+    16.4397,
+    43.5118
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 28443,
+    "duration_s": 2240,
+    "from": "Zadar",
+    "to": "Biograd na Moru"
+   },
+   {
+    "distance_m": 54774,
+    "duration_s": 2983,
+    "from": "Biograd na Moru",
+    "to": "Skradin"
+   },
+   {
+    "distance_m": 19899,
+    "duration_s": 1477,
+    "from": "Skradin",
+    "to": "Šibenik"
+   },
+   {
+    "distance_m": 27353,
+    "duration_s": 2109,
+    "from": "Šibenik",
+    "to": "Primošten"
+   },
+   {
+    "distance_m": 33334,
+    "duration_s": 2506,
+    "from": "Primošten",
+    "to": "Trogir"
+   },
+   {
+    "distance_m": 28251,
+    "duration_s": 2154,
+    "from": "Trogir",
+    "to": "Split"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "zadar-and-split",
+ "source_hash": "6afc993067d84765",
+ "start": {
+  "country_code": "hr",
+  "geocoded_as": "Zadar, Grad Zadar, Zadar County, Croatia",
+  "label": "Zadar",
+  "lat": 44.11686,
+  "lon": 15.23533,
+  "name": "Zadar",
+  "osm": {
+   "id": 12597837,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Zadar County",
+   "detour_m": 7928,
+   "geocoded_as": "Grad Biograd na Moru, Zadar County, Croatia",
+   "lat": 43.93771,
+   "lon": 15.44776,
+   "name": "Biograd na Moru",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 7480948,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A seaside town with island ferries."
+  },
+  {
+   "area": "Šibenik-Knin County",
+   "detour_m": 11010,
+   "geocoded_as": "Skradin, Grad Skradin, Šibenik-Knin County, Croatia",
+   "lat": 43.81785,
+   "lon": 15.92332,
+   "name": "Skradin",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 19060150,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The gateway to Krka's waterfalls."
+  },
+  {
+   "area": "Šibenik-Knin County",
+   "detour_m": 12734,
+   "geocoded_as": "Grad Šibenik, Šibenik-Knin County, Croatia",
+   "lat": 43.73406,
+   "lon": 15.89448,
+   "name": "Šibenik",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 8820767,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A stone cathedral and fortresses."
+  },
+  {
+   "area": "Šibenik-Knin County",
+   "detour_m": 16986,
+   "geocoded_as": "Primošten, Općina Primošten, Šibenik-Knin County, 22202, Croatia",
+   "lat": 43.58633,
+   "lon": 15.92278,
+   "name": "Primošten",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 12989498,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An old town on a small peninsula."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "detour_m": 1068,
+   "geocoded_as": "Grad Trogir, Split-Dalmatia County, Croatia",
+   "lat": 43.51641,
+   "lon": 16.24972,
+   "name": "Trogir",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 10479832,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A walled island town."
+  }
+ ],
+ "suggested_page": "zadar-to-split-road-trip",
+ "supporting_queries": [
+  "best places to visit between zadar and split"
+ ],
+ "title": "Where to Stop Between Zadar and Split | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:29:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:29:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

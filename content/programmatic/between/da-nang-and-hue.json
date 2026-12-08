@@ -1,0 +1,416 @@
+{
+ "best_season": "February to August.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "end": {
+  "country_code": "vn",
+  "geocoded_as": "Huế, Vietnam",
+  "label": "Hue",
+  "lat": 16.55305,
+  "lon": 107.69004,
+  "name": "Hue",
+  "osm": {
+   "id": 1891483,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Da Nang, good stops are Son Tra Peninsula and Lang Co. Son Tra Peninsula comes first: a big Lady Buddha statue and forest roads.",
+   "question": "What are the best stops between Da Nang and Hue?"
+  },
+  {
+   "answer": "The most direct road route is about 98 km (61 mi), roughly 1 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 136 km (85 mi) and 2 h 20 min of driving.",
+   "question": "How long is the drive from Da Nang to Hue?"
+  },
+  {
+   "answer": "On this route, Lang Co is the stop closest to halfway, about 73 km (46 mi) from Da Nang by road.",
+   "question": "What is halfway between Da Nang and Hue?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Da Nang to Hue into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Da Nang to Hue road trip?"
+  },
+  {
+   "answer": "February to August.",
+   "question": "When is the best time to drive from Da Nang to Hue?"
+  }
+ ],
+ "h1": "Best Stops Between Hue and Da Nang",
+ "intro": "The drive from Da Nang to Hue crosses the Hai Van Pass.",
+ "kind": "between",
+ "meta_description": "Best Stops Between Hue and Da Nang: Son Tra Peninsula, Lang Co and more. About 136 km with every stop, each leg mapped with drive times.",
+ "path": "/between/da-nang-and-hue",
+ "plan": {
+  "interests": "Road trip with stops: Son Tra Peninsula, Lang Co",
+  "origin": "Da Nang",
+  "travel_mode": "drive",
+  "where": "Hue"
+ },
+ "primary_query": "best stops between hue and da nang",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Hai Van Pass",
+   "reason": "not a place (highway=trunk)"
+  },
+  {
+   "name": "Elephant Springs",
+   "reason": "detour 2390 km off the A-to-B route (limit 40 km)"
+  },
+  {
+   "name": "Bach Ma National Park",
+   "reason": "detour 115 km off the A-to-B route (limit 40 km)"
+  },
+  {
+   "name": "Tam Giang Lagoon",
+   "reason": "detour 1417 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 98092,
+  "direct_duration_s": 5741,
+  "distance_m": 136293,
+  "duration_s": 8408,
+  "geometry": [
+   [
+    108.2239,
+    16.0685
+   ],
+   [
+    108.2231,
+    16.061
+   ],
+   [
+    108.2345,
+    16.0614
+   ],
+   [
+    108.2307,
+    16.0749
+   ],
+   [
+    108.2412,
+    16.0872
+   ],
+   [
+    108.2469,
+    16.1059
+   ],
+   [
+    108.2646,
+    16.1021
+   ],
+   [
+    108.2683,
+    16.0969
+   ],
+   [
+    108.2701,
+    16.1011
+   ],
+   [
+    108.28,
+    16.0984
+   ],
+   [
+    108.2821,
+    16.1034
+   ],
+   [
+    108.2987,
+    16.1066
+   ],
+   [
+    108.3062,
+    16.0983
+   ],
+   [
+    108.3061,
+    16.1209
+   ],
+   [
+    108.3062,
+    16.0983
+   ],
+   [
+    108.2987,
+    16.1066
+   ],
+   [
+    108.2821,
+    16.1034
+   ],
+   [
+    108.28,
+    16.0984
+   ],
+   [
+    108.2701,
+    16.1011
+   ],
+   [
+    108.2683,
+    16.0969
+   ],
+   [
+    108.2646,
+    16.1022
+   ],
+   [
+    108.2465,
+    16.1058
+   ],
+   [
+    108.2411,
+    16.0873
+   ],
+   [
+    108.2306,
+    16.0749
+   ],
+   [
+    108.2343,
+    16.0615
+   ],
+   [
+    108.2062,
+    16.0589
+   ],
+   [
+    108.2024,
+    16.0659
+   ],
+   [
+    108.1887,
+    16.0659
+   ],
+   [
+    108.1675,
+    16.0567
+   ],
+   [
+    108.1524,
+    16.0674
+   ],
+   [
+    108.1194,
+    16.128
+   ],
+   [
+    108.1062,
+    16.1281
+   ],
+   [
+    108.1112,
+    16.138
+   ],
+   [
+    108.1051,
+    16.1475
+   ],
+   [
+    108.1075,
+    16.1644
+   ],
+   [
+    108.0919,
+    16.2184
+   ],
+   [
+    108.0598,
+    16.2679
+   ],
+   [
+    108.0578,
+    16.2711
+   ],
+   [
+    108.0407,
+    16.2603
+   ],
+   [
+    108.0274,
+    16.2699
+   ],
+   [
+    107.9253,
+    16.273
+   ],
+   [
+    107.9079,
+    16.2825
+   ],
+   [
+    107.9075,
+    16.2881
+   ],
+   [
+    107.9184,
+    16.293
+   ],
+   [
+    107.9235,
+    16.302
+   ],
+   [
+    107.9265,
+    16.3283
+   ],
+   [
+    107.921,
+    16.3327
+   ],
+   [
+    107.9188,
+    16.3493
+   ],
+   [
+    107.9064,
+    16.348
+   ],
+   [
+    107.8749,
+    16.357
+   ],
+   [
+    107.8542,
+    16.3793
+   ],
+   [
+    107.8418,
+    16.3745
+   ],
+   [
+    107.8344,
+    16.3891
+   ],
+   [
+    107.7912,
+    16.4267
+   ],
+   [
+    107.7502,
+    16.4743
+   ],
+   [
+    107.7465,
+    16.4924
+   ],
+   [
+    107.6973,
+    16.5258
+   ],
+   [
+    107.6873,
+    16.5398
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 19384,
+    "duration_s": 1369,
+    "from": "Da Nang",
+    "to": "Son Tra Peninsula"
+   },
+   {
+    "distance_m": 53860,
+    "duration_s": 3270,
+    "from": "Son Tra Peninsula",
+    "to": "Lang Co"
+   },
+   {
+    "distance_m": 63050,
+    "duration_s": 3769,
+    "from": "Lang Co",
+    "to": "Hue"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "da-nang-and-hue",
+ "source_hash": "3c8df3770041657b",
+ "start": {
+  "country_code": "vn",
+  "geocoded_as": "Đà Nẵng, Vietnam",
+  "label": "Da Nang",
+  "lat": 16.0685,
+  "lon": 108.22402,
+  "name": "Da Nang",
+  "osm": {
+   "id": 1891418,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "",
+   "detour_m": 37091,
+   "geocoded_as": "InterContinental Danang Sun Peninsula Resort, Đường Hoàng Sa, Sơn Trà Ward, Đà Nẵng, 50414, Vietnam",
+   "lat": 16.12109,
+   "lon": 108.30614,
+   "name": "Son Tra Peninsula",
+   "order": 1,
+   "osm": {
+    "class": "tourism",
+    "id": 360113559,
+    "kind": "hotel",
+    "type": "way"
+   },
+   "why": "A big Lady Buddha statue and forest roads."
+  },
+  {
+   "area": "Huế",
+   "detour_m": 1110,
+   "geocoded_as": "Lăng Cô, Phú Hải Trong, Chân Mây - Lăng Cô Commune, Huế, Vietnam",
+   "lat": 16.26927,
+   "lon": 108.06218,
+   "name": "Lang Co",
+   "order": 2,
+   "osm": {
+    "class": "natural",
+    "id": 256675637,
+    "kind": "beach",
+    "type": "way"
+   },
+   "why": "A lagoon and beach below the pass."
+  }
+ ],
+ "suggested_page": "da-nang-to-hue-road-trip",
+ "supporting_queries": [
+  "da nang to hue road trip"
+ ],
+ "title": "Best Stops Between Hue and Da Nang | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:36:34+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [
+   "only 2 stops matched near the route (minimum 4)"
+  ],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:36:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "unverified",
+  "stop_count": 2
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "December to March for skiing.",
+ "country": "Georgia",
+ "country_codes": [
+  "ge"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Georgia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Gudauri, Bakuriani, Tbilisi, Mestia, Kutaisi and Sighnaghi. Gudauri comes first: Ski slopes on the Military Road with wide open runs.",
+   "question": "What are the best places to visit in Georgia in winter?"
+  },
+  {
+   "answer": "December to March for skiing.",
+   "question": "What is Georgia like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 307 km (191 mi) apart, between Mestia and Sighnaghi. Mestia and Kutaisi are the closest pair, about 87 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Georgia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Georgia plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Georgia in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Georgia in Winter",
+ "intro": "Georgia in winter means affordable skiing and warm food.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Georgia in Winter: Gudauri, Bakuriani, Tbilisi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/georgia-in-winter",
+ "places": [
+  {
+   "area": "Mtskheta-Mtianeti",
+   "geocoded_as": "Gudauri, Kazbegi Municipality, Mtskheta-Mtianeti, Georgia",
+   "lat": 42.47656,
+   "lon": 44.47703,
+   "name": "Gudauri",
+   "osm": {
+    "class": "place",
+    "id": 537488614,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "Ski slopes on the Military Road with wide open runs."
+  },
+  {
+   "area": "Samtskhe-Javakheti",
+   "geocoded_as": "Bakuriani, Borjomi Municipality, Samtskhe-Javakheti, Georgia",
+   "lat": 41.75109,
+   "lon": 43.52801,
+   "name": "Bakuriani",
+   "osm": {
+    "class": "place",
+    "id": 715323243,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Family skiing in a small mountain resort."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Tbilisi, Georgia",
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "osm": {
+    "class": "boundary",
+    "id": 1996871,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Baths and old streets."
+  },
+  {
+   "area": "Samegrelo-Upper Svaneti",
+   "geocoded_as": "Mestia, Mestia Municipality, Samegrelo-Upper Svaneti, Georgia",
+   "lat": 43.04376,
+   "lon": 42.72445,
+   "name": "Mestia",
+   "osm": {
+    "class": "place",
+    "id": 628347610,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Snow and towers."
+  },
+  {
+   "area": "Imereti",
+   "geocoded_as": "Kutaisi, Imereti, 4600, Georgia",
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "osm": {
+    "class": "place",
+    "id": 8742174,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Caves and monasteries nearby, with milder weather."
+  },
+  {
+   "area": "Kakheti",
+   "geocoded_as": "Sighnaghi, Signagi Municipality, Kakheti, Georgia",
+   "lat": 41.61899,
+   "lon": 45.92281,
+   "name": "Sighnaghi",
+   "osm": {
+    "class": "place",
+    "id": 16768135,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Wine cellars and views over the Alazani Valley."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Georgia"
+ },
+ "primary_query": "best places to visit in georgia in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "georgia-in-winter",
+ "source_hash": "6484964156a02815",
+ "suggested_page": "best-places-to-visit-in-georgia-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Georgia in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.0551284,
+   43.5864294,
+   39.8844803,
+   46.7365373
+  ],
+  "region_query": "Georgia",
+  "status": "verified"
+ }
+}

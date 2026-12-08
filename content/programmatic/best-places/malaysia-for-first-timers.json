@@ -1,0 +1,166 @@
+{
+ "best_season": "December to February is drier on the west coast; March to October for the east coast islands.",
+ "country": "Malaysia",
+ "country_codes": [
+  "my"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Malaysia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kuala Lumpur, Penang, Malacca, Cameron Highlands, Langkawi and Kota Kinabalu. Kuala Lumpur comes first: the towers, food courts and Batu Caves.",
+   "question": "What are the best places to visit in Malaysia for first timers?"
+  },
+  {
+   "answer": "December to February is drier on the west coast; March to October for the east coast islands.",
+   "question": "When is the best time to visit Malaysia for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,800 km (1,119 mi) apart, between Langkawi and Kota Kinabalu. Kuala Lumpur and Malacca are the closest pair, about 113 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malaysia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malaysia plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malaysia for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Malaysia for First Timers",
+ "intro": "A first trip to Malaysia can link the capital, a heritage town, tea hills and an island.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Malaysia for First Timers: Kuala Lumpur, Penang, Malacca and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malaysia-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Kuala Lumpur, Malaysia",
+   "lat": 3.1517,
+   "lon": 101.69424,
+   "name": "Kuala Lumpur",
+   "osm": {
+    "class": "boundary",
+    "id": 2939672,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The towers, food courts and Batu Caves."
+  },
+  {
+   "area": "",
+   "geocoded_as": "George Town, Penang, Malaysia",
+   "lat": 5.41416,
+   "lon": 100.32874,
+   "name": "Penang",
+   "osm": {
+    "class": "boundary",
+    "id": 11203697,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Street food and old shophouses."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Malacca, Malaysia",
+   "lat": 2.32937,
+   "lon": 102.2881,
+   "name": "Malacca",
+   "osm": {
+    "class": "boundary",
+    "id": 2939673,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A riverside heritage town."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Cameron Highlands, Pahang, Malaysia",
+   "lat": 4.47108,
+   "lon": 101.37517,
+   "name": "Cameron Highlands",
+   "osm": {
+    "class": "boundary",
+    "id": 10744325,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Tea hills and cool air."
+  },
+  {
+   "area": "Kedah",
+   "geocoded_as": "Langkawi, Kedah, Malaysia",
+   "lat": 6.37004,
+   "lon": 99.79286,
+   "name": "Langkawi",
+   "osm": {
+    "class": "boundary",
+    "id": 4763405,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Beaches and a cable car."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Kota Kinabalu, West Coast Division, Sabah, 88000, Malaysia",
+   "lat": 5.97801,
+   "lon": 116.0729,
+   "name": "Kota Kinabalu",
+   "osm": {
+    "class": "place",
+    "id": 303545829,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "The start of Borneo trips."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Malaysia"
+ },
+ "primary_query": "best places to visit in malaysia for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "malaysia-for-first-timers",
+ "source_hash": "5992137ea33a3de8",
+ "suggested_page": "best-places-to-visit-in-malaysia-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Malaysia for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:03:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   0.8538205,
+   8.3801468,
+   98.7365109,
+   119.4699634
+  ],
+  "region_query": "Malaysia",
+  "status": "verified"
+ }
+}

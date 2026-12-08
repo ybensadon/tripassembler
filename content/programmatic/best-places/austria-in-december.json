@@ -1,0 +1,166 @@
+{
+ "best_season": "December brings Christmas markets and the start of the ski season.",
+ "country": "Austria",
+ "country_codes": [
+  "at"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Austria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Vienna, Salzburg, Hallstatt, Innsbruck, St. Wolfgang and Kitzbühel. Vienna comes first: Christmas markets and coffee houses.",
+   "question": "What are the best places to visit in Austria in December?"
+  },
+  {
+   "answer": "December brings Christmas markets and the start of the ski season.",
+   "question": "What is Austria like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 387 km (240 mi) apart, between Vienna and Innsbruck. Hallstatt and St. Wolfgang are the closest pair, about 25 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Austria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Austria plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Austria in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Austria in December",
+ "intro": "Austria in December is Christmas markets, snowy mountain towns and warm cafés.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Austria in December: Vienna, Salzburg, Hallstatt and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/austria-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Vienna, Austria",
+   "lat": 48.20835,
+   "lon": 16.3725,
+   "name": "Vienna",
+   "osm": {
+    "class": "boundary",
+    "id": 109166,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Christmas markets and coffee houses."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Salzburg, Austria",
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "osm": {
+    "class": "boundary",
+    "id": 86538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A market below the fortress."
+  },
+  {
+   "area": "Upper Austria",
+   "geocoded_as": "Hallstatt, Bezirk Gmunden, Upper Austria, Austria",
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "osm": {
+    "class": "boundary",
+    "id": 546245,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A lake village in winter quiet."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Innsbruck, Tyrol, Austria",
+   "lat": 47.26543,
+   "lon": 11.39277,
+   "name": "Innsbruck",
+   "osm": {
+    "class": "boundary",
+    "id": 4835169,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "City markets with mountains behind."
+  },
+  {
+   "area": "Upper Austria",
+   "geocoded_as": "St. Wolfgang im Salzkammergut, Bezirk Gmunden, Upper Austria, 5360, Austria",
+   "lat": 47.74975,
+   "lon": 13.50269,
+   "name": "St. Wolfgang",
+   "osm": {
+    "class": "boundary",
+    "id": 66033,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A lake village Christmas market."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Kitzbühel, Bezirk Kitzbühel, Tyrol, Austria",
+   "lat": 47.44636,
+   "lon": 12.39115,
+   "name": "Kitzbühel",
+   "osm": {
+    "class": "boundary",
+    "id": 85657,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Early-season skiing."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Austria"
+ },
+ "primary_query": "best places to visit in austria in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "austria-in-december",
+ "source_hash": "b422086d3acc8e19",
+ "suggested_page": "best-places-to-visit-in-austria-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Austria in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:46:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   46.3722987,
+   49.0205249,
+   9.5307327,
+   17.160776
+  ],
+  "region_query": "Austria",
+  "status": "verified"
+ }
+}

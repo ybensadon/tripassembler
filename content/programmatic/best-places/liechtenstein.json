@@ -1,0 +1,165 @@
+{
+ "best_season": "May to October for walking; winter for skiing.",
+ "country": "Liechtenstein",
+ "country_codes": [
+  "li"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Liechtenstein",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Vaduz, Malbun, Triesenberg, Schaan, Balzers and Gamprin. Vaduz comes first: the capital with a castle above.",
+   "question": "What are the best places to visit in Liechtenstein?"
+  },
+  {
+   "answer": "May to October for walking; winter for skiing.",
+   "question": "When is the best time to visit Liechtenstein?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 17 km (10 mi) apart, between Balzers and Gamprin. Vaduz and Triesenberg are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Liechtenstein?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Liechtenstein plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Liechtenstein?"
+  }
+ ],
+ "h1": "Best Places to Visit in Liechtenstein",
+ "intro": "Liechtenstein is tiny, with castle views, vineyards and mountain trails.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Liechtenstein: Vaduz, Malbun, Triesenberg and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/liechtenstein",
+ "places": [
+  {
+   "area": "Oberland",
+   "geocoded_as": "Vaduz, Oberland, 9490, Liechtenstein",
+   "lat": 47.13929,
+   "lon": 9.5228,
+   "name": "Vaduz",
+   "osm": {
+    "class": "boundary",
+    "id": 1155956,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital with a castle above."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Malbun, Triesenberg, Oberland, 9497, Liechtenstein",
+   "lat": 47.10262,
+   "lon": 9.60831,
+   "name": "Malbun",
+   "osm": {
+    "class": "place",
+    "id": 347290636,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A mountain village for walks and skiing."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Triesenberg, Oberland, 9497, Liechtenstein",
+   "lat": 47.11862,
+   "lon": 9.54337,
+   "name": "Triesenberg",
+   "osm": {
+    "class": "boundary",
+    "id": 1155948,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Mountain views over the Rhine valley."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Schaan, Oberland, 9494, Liechtenstein",
+   "lat": 47.16634,
+   "lon": 9.51031,
+   "name": "Schaan",
+   "osm": {
+    "class": "boundary",
+    "id": 1155952,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A small town with a museum."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Balzers, Oberland, 9496, Liechtenstein",
+   "lat": 47.06888,
+   "lon": 9.50616,
+   "name": "Balzers",
+   "osm": {
+    "class": "boundary",
+    "id": 1155953,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A castle on a hill."
+  },
+  {
+   "area": "Unterland",
+   "geocoded_as": "Gamprin, Unterland, 9487, Liechtenstein",
+   "lat": 47.21909,
+   "lon": 9.51025,
+   "name": "Gamprin",
+   "osm": {
+    "class": "boundary",
+    "id": 1155947,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A quiet village with a historic trail."
+  }
+ ],
+ "plan": {
+  "where": "Liechtenstein"
+ },
+ "primary_query": "best places to visit in liechtenstein",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "liechtenstein",
+ "source_hash": "ee0f21dbd1e026a2",
+ "suggested_page": "best-places-to-visit-in-liechtenstein",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Liechtenstein | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:44:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   47.0484269,
+   47.2705751,
+   9.4716829,
+   9.6356933
+  ],
+  "region_query": "Liechtenstein",
+  "status": "verified"
+ }
+}

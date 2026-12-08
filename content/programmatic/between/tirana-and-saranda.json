@@ -1,0 +1,375 @@
+{
+ "best_season": "May to October.",
+ "country": "Albania",
+ "country_codes": [
+  "al"
+ ],
+ "end": {
+  "country_code": "al",
+  "geocoded_as": "Saranda, Bashkia Sarandë, Vlorë County, 9701, Albania",
+  "label": "Sarandë",
+  "lat": 39.87522,
+  "lon": 20.00653,
+  "name": "Sarandë",
+  "osm": {
+   "id": 1255541,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Tirana, good stops are Durrës, Fier, Vlorë, Llogara Pass, Himara and Porto Palermo. Durrës comes first: an amphitheater.",
+   "question": "Where should I stop on the drive from Tirana to Sarandë?"
+  },
+  {
+   "answer": "The most direct road route is about 253 km (157 mi), roughly 4 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 283 km (176 mi) and 5 h 35 min of driving.",
+   "question": "How long is the drive from Tirana to Sarandë?"
+  },
+  {
+   "answer": "On this route, Vlorë is the stop closest to halfway, about 157 km (98 mi) from Tirana by road.",
+   "question": "What is halfway between Tirana and Sarandë?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from Tirana to Sarandë?"
+  },
+  {
+   "answer": "Yes. Start from Tirana, set Sarandë as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Tirana to Sarandë road trip?"
+  }
+ ],
+ "h1": "Tirana to Saranda Road Trip",
+ "intro": "The drive from Tirana to Saranda can follow the coast past ruins and riviera bays.",
+ "kind": "between",
+ "meta_description": "Tirana to Saranda Road Trip: Durrës, Fier, Vlorë and more. About 283 km with every stop, each leg mapped with drive times.",
+ "path": "/between/tirana-and-saranda",
+ "plan": {
+  "interests": "Road trip with stops: Durrës, Fier, Vlorë, Llogara Pass",
+  "origin": "Tirana",
+  "travel_mode": "drive",
+  "where": "Sarandë"
+ },
+ "primary_query": "road trip tirana to saranda",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 252584,
+  "direct_duration_s": 14901,
+  "distance_m": 283081,
+  "duration_s": 20031,
+  "geometry": [
+   [
+    19.8191,
+    41.3277
+   ],
+   [
+    19.6825,
+    41.371
+   ],
+   [
+    19.6453,
+    41.4002
+   ],
+   [
+    19.6155,
+    41.3739
+   ],
+   [
+    19.5555,
+    41.3672
+   ],
+   [
+    19.4465,
+    41.3132
+   ],
+   [
+    19.4958,
+    41.3206
+   ],
+   [
+    19.5432,
+    41.1846
+   ],
+   [
+    19.6447,
+    41.0652
+   ],
+   [
+    19.7017,
+    40.9207
+   ],
+   [
+    19.5858,
+    40.7624
+   ],
+   [
+    19.5575,
+    40.7486
+   ],
+   [
+    19.5582,
+    40.7252
+   ],
+   [
+    19.4457,
+    40.6477
+   ],
+   [
+    19.4776,
+    40.6025
+   ],
+   [
+    19.4588,
+    40.5148
+   ],
+   [
+    19.4913,
+    40.4706
+   ],
+   [
+    19.4824,
+    40.305
+   ],
+   [
+    19.579,
+    40.2134
+   ],
+   [
+    19.5596,
+    40.2351
+   ],
+   [
+    19.6193,
+    40.1557
+   ],
+   [
+    19.7307,
+    40.1334
+   ],
+   [
+    19.7473,
+    40.1022
+   ],
+   [
+    19.7794,
+    40.0743
+   ],
+   [
+    19.8083,
+    40.0468
+   ],
+   [
+    19.852,
+    40.0651
+   ],
+   [
+    19.8701,
+    40.0534
+   ],
+   [
+    19.8969,
+    40.0028
+   ],
+   [
+    19.9634,
+    39.965
+   ],
+   [
+    20.0278,
+    39.8694
+   ],
+   [
+    20.0066,
+    39.8752
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 38918,
+    "duration_s": 2469,
+    "from": "Tirana",
+    "to": "Durrës"
+   },
+   {
+    "distance_m": 81149,
+    "duration_s": 4317,
+    "from": "Durrës",
+    "to": "Fier"
+   },
+   {
+    "distance_m": 37223,
+    "duration_s": 2157,
+    "from": "Fier",
+    "to": "Vlorë"
+   },
+   {
+    "distance_m": 36738,
+    "duration_s": 2924,
+    "from": "Vlorë",
+    "to": "Llogara Pass"
+   },
+   {
+    "distance_m": 35390,
+    "duration_s": 3601,
+    "from": "Llogara Pass",
+    "to": "Himara"
+   },
+   {
+    "distance_m": 6949,
+    "duration_s": 922,
+    "from": "Himara",
+    "to": "Porto Palermo"
+   },
+   {
+    "distance_m": 46715,
+    "duration_s": 3640,
+    "from": "Porto Palermo",
+    "to": "Sarandë"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "tirana-and-saranda",
+ "source_hash": "43d4ca3b7232261e",
+ "start": {
+  "country_code": "al",
+  "geocoded_as": "Tirana, Tirana Municipality, Tirana County, 1001-1028, Albania",
+  "label": "Tirana",
+  "lat": 41.32838,
+  "lon": 19.81798,
+  "name": "Tirana",
+  "osm": {
+   "id": 1250106,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Durrës County",
+   "detour_m": 6533,
+   "geocoded_as": "Durrës, Durrës County, Albania",
+   "lat": 41.31325,
+   "lon": 19.44623,
+   "name": "Durrës",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 1249871,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An amphitheater."
+  },
+  {
+   "area": "Fier County",
+   "detour_m": 0,
+   "geocoded_as": "Fier, Bashkia Fier, Fier County, Albania",
+   "lat": 40.72511,
+   "lon": 19.55821,
+   "name": "Fier",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1251483,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The ancient ruins of Apollonia nearby."
+  },
+  {
+   "area": "Vlorë County",
+   "detour_m": 18224,
+   "geocoded_as": "Vlora, Bashkia Vlorë, Vlorë County, 9401-9403, Albania",
+   "lat": 40.47076,
+   "lon": 19.49127,
+   "name": "Vlorë",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1255534,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A seafront promenade on the bay."
+  },
+  {
+   "area": "Vlorë County",
+   "detour_m": 26642,
+   "geocoded_as": "Llogara National Park, Orikum, Bashkia Vlorë, Vlorë County, 9426, Albania",
+   "lat": 40.21302,
+   "lon": 19.5753,
+   "name": "Llogara Pass",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 359638411,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "why": "Views over the Riviera from a mountain pass."
+  },
+  {
+   "area": "Vlorë County",
+   "detour_m": 18448,
+   "geocoded_as": "Himarë, Bashkia Himarë, Vlorë County, 9425, Albania",
+   "lat": 40.10216,
+   "lon": 19.7473,
+   "name": "Himara",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 1255539,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Beaches and an old upper village."
+  },
+  {
+   "area": "Vlorë County",
+   "detour_m": 17809,
+   "geocoded_as": "Porto Palermo, Himarë, Bashkia Himarë, Vlorë County, 9425, Albania",
+   "lat": 40.07359,
+   "lon": 19.77657,
+   "name": "Porto Palermo",
+   "order": 6,
+   "osm": {
+    "class": "landuse",
+    "id": 362452031,
+    "kind": "military",
+    "type": "way"
+   },
+   "why": "A castle on a small peninsula."
+  }
+ ],
+ "suggested_page": "tirana-to-saranda-road-trip",
+ "supporting_queries": [],
+ "title": "Tirana to Saranda Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:35:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:35:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

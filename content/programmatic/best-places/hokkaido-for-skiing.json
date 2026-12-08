@@ -1,0 +1,167 @@
+{
+ "best_season": "December to March, with the deepest powder in January and February.",
+ "country": "Japan",
+ "country_codes": [
+  "jp"
+ ],
+ "criterion": "skiing",
+ "criterion_label": "for skiing",
+ "criterion_noun": "a ski trip",
+ "destination": "Hokkaido",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Niseko, Furano, Rusutsu, Kiroro, Asahidake and Sapporo Teine. Niseko comes first: Deep powder and a big international ski village.",
+   "question": "What are the best places in Hokkaido for skiing?"
+  },
+  {
+   "answer": "December to March, with the deepest powder in January and February.",
+   "question": "When is the best time to visit Hokkaido for skiing?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 241 km (150 mi) apart, between Niseko and Kiroro. Niseko and Rusutsu are the closest pair, about 17 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Hokkaido?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Hokkaido plan made for a ski trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Hokkaido for skiing?"
+  }
+ ],
+ "h1": "Best Places in Hokkaido for Skiing",
+ "intro": "Hokkaido is famous for light powder snow, with resorts from big towns to small local hills.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Hokkaido for Skiing: Niseko, Furano, Rusutsu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/hokkaido-for-skiing",
+ "places": [
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Niseko, Abuta County, Shiribeshi Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 42.80494,
+   "lon": 140.68805,
+   "name": "Niseko",
+   "osm": {
+    "class": "boundary",
+    "id": 4087840,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Deep powder and a big international ski village."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Furano, Kamikawa Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 43.34231,
+   "lon": 142.3835,
+   "name": "Furano",
+   "osm": {
+    "class": "boundary",
+    "id": 4064385,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A quieter town with long runs."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Rusutsu, Abuta County, Shiribeshi Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 42.73742,
+   "lon": 140.87548,
+   "name": "Rusutsu",
+   "osm": {
+    "class": "boundary",
+    "id": 4085906,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Tree skiing on three mountains."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Kiroro, Urahoro, Tokachi County, Tokachi Subprefecture, Hokkaido Prefecture, Hokkaido Region, 089-3587, Japan",
+   "lat": 43.10055,
+   "lon": 143.61796,
+   "name": "Kiroro",
+   "osm": {
+    "class": "place",
+    "id": 8653803869,
+    "kind": "neighbourhood",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Heavy snowfall close to Otaru."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Mount Asahi-dake, Higashikawa, Kamikawa County, Kamikawa Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 43.66359,
+   "lon": 142.85411,
+   "name": "Asahidake",
+   "osm": {
+    "class": "natural",
+    "id": 811793558,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Backcountry on a volcano."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Sapporo Teine, Sapporo, Ishikari Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 43.0867,
+   "lon": 141.20421,
+   "name": "Sapporo Teine",
+   "osm": {
+    "class": "landuse",
+    "id": 1083658291,
+    "kind": "winter_sports",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Skiing with views over the city."
+  }
+ ],
+ "plan": {
+  "interests": "skiing",
+  "when": "Winter",
+  "where": "Hokkaido, Japan"
+ },
+ "primary_query": "best places in hokkaido to ski",
+ "query_source": "autocomplete",
+ "region": "Hokkaido",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "hokkaido-for-skiing",
+ "source_hash": "9ba6e792e0024e75",
+ "suggested_page": "best-places-to-visit-in-hokkaido-for-skiing",
+ "supporting_queries": [],
+ "title": "Best Places in Hokkaido for Skiing | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.1520603,
+   45.7112046,
+   139.0672823,
+   145.9160328
+  ],
+  "region_query": "Hokkaido",
+  "status": "verified"
+ }
+}

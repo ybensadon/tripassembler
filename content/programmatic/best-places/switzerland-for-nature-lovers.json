@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for alpine scenery.",
+ "country": "Switzerland",
+ "country_codes": [
+  "ch"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Switzerland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Aletsch Glacier, Lauterbrunnen, Swiss National Park, Lake Lucerne, Oeschinensee and Engadine. Aletsch Glacier comes first: the longest glacier in the Alps.",
+   "question": "What are the best places in Switzerland for nature lovers?"
+  },
+  {
+   "answer": "June to September for alpine scenery.",
+   "question": "When is the best time to visit Switzerland for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 182 km (113 mi) apart, between Swiss National Park and Oeschinensee. Aletsch Glacier and Lauterbrunnen are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Switzerland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Switzerland plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Switzerland for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Switzerland for Nature Lovers",
+ "intro": "Switzerland's nature is lakes, glaciers and high valleys.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Switzerland for Nature Lovers: Aletsch Glacier, Lauterbrunnen and more, with why each fits, a map and when to go.",
+ "path": "/best-places/switzerland-for-nature-lovers",
+ "places": [
+  {
+   "area": "Bern",
+   "geocoded_as": "Aletsch, 106, Obere Bönigstrasse, Matten bei Interlaken, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, 3800, Switzerland",
+   "lat": 46.68123,
+   "lon": 7.8771,
+   "name": "Aletsch Glacier",
+   "osm": {
+    "class": "tourism",
+    "id": 238031876,
+    "kind": "attraction",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "The longest glacier in the Alps."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Lauterbrunnen, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, Switzerland",
+   "lat": 46.5939,
+   "lon": 7.9078,
+   "name": "Lauterbrunnen",
+   "osm": {
+    "class": "boundary",
+    "id": 1682529,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A valley of waterfalls beneath sheer cliffs."
+  },
+  {
+   "area": "Grisons",
+   "geocoded_as": "Zernez, Engiadina Bassa/Val Müstair, Grisons, Switzerland",
+   "lat": 46.69798,
+   "lon": 10.09433,
+   "name": "Swiss National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 4447274,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Wildlife such as ibex and marmots on marked trails."
+  },
+  {
+   "area": "Schwyz",
+   "geocoded_as": "Lake Lucerne, Gersau, Schwyz, Switzerland",
+   "lat": 46.98543,
+   "lon": 8.49884,
+   "name": "Lake Lucerne",
+   "osm": {
+    "class": "water",
+    "id": 1442399,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lakes and peaks."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Oeschinen Lake, Kandersteg, Frutigen-Niedersimmental administrative district, Oberland administrative region, Bern, 3718, Switzerland",
+   "lat": 46.4985,
+   "lon": 7.72684,
+   "name": "Oeschinensee",
+   "osm": {
+    "class": "water",
+    "id": 4806832,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "An alpine lake ringed by cliffs above Kandersteg."
+  },
+  {
+   "area": "Grisons",
+   "geocoded_as": "Sils im Engadin/Segl, Maloja, Grisons, Switzerland",
+   "lat": 46.42868,
+   "lon": 9.76375,
+   "name": "Engadine",
+   "osm": {
+    "class": "boundary",
+    "id": 1684169,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Wide valley lakes."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Switzerland"
+ },
+ "primary_query": "best places to visit in switzerland for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "switzerland-for-nature-lovers",
+ "source_hash": "8eda5df6f59dd335",
+ "suggested_page": "best-places-to-visit-in-switzerland-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Switzerland for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:31+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.8179585,
+   47.8084543,
+   5.955902,
+   10.4921713
+  ],
+  "region_query": "Switzerland",
+  "status": "verified"
+ }
+}

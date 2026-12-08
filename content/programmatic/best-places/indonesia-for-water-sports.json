@@ -1,0 +1,166 @@
+{
+ "best_season": "April to October is the dry season in most of Indonesia.",
+ "country": "Indonesia",
+ "country_codes": [
+  "id"
+ ],
+ "criterion": "water-sports",
+ "criterion_label": "for water sports",
+ "criterion_noun": "water sports",
+ "destination": "Indonesia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Raja Ampat, Komodo National Park, Uluwatu, Gili Trawangan, Nusa Lembongan and Mentawai Islands. Raja Ampat comes first: Reef diving with rich marine life.",
+   "question": "What are the best places in Indonesia for water sports?"
+  },
+  {
+   "answer": "April to October is the dry season in most of Indonesia.",
+   "question": "When is the best time to visit Indonesia for water sports?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,493 km (2,170 mi) apart, between Raja Ampat and Mentawai Islands. Gili Trawangan and Nusa Lembongan are the closest pair, about 73 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Indonesia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Indonesia plan made for water sports, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Indonesia for water sports?"
+  }
+ ],
+ "h1": "Best Places in Indonesia for Water Sports",
+ "intro": "Indonesia is huge for water sports, with world-class diving, surf and calm lagoons.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Indonesia for Water Sports: Raja Ampat, Komodo National Park, Uluwatu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/indonesia-for-water-sports",
+ "places": [
+  {
+   "area": "Southwest Papua",
+   "geocoded_as": "Raja Ampat, Southwest Papua, Indonesia",
+   "lat": -0.71256,
+   "lon": 130.30345,
+   "name": "Raja Ampat",
+   "osm": {
+    "class": "boundary",
+    "id": 14954983,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Reef diving with rich marine life."
+  },
+  {
+   "area": "East Nusa Tenggara",
+   "geocoded_as": "Komodo Island, Komodo Village, Manggarai Barat, East Nusa Tenggara, Indonesia",
+   "lat": -8.58919,
+   "lon": 119.46241,
+   "name": "Komodo National Park",
+   "osm": {
+    "class": "natural",
+    "id": 4633057,
+    "kind": "scrub",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Drift dives and manta spots."
+  },
+  {
+   "area": "Banten",
+   "geocoded_as": "Uluwatu, Benda Baru, Pamulang, South Tangerang, Banten, Indonesia",
+   "lat": -6.34275,
+   "lon": 106.71869,
+   "name": "Uluwatu",
+   "osm": {
+    "class": "landuse",
+    "id": 1447763419,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Famous surf breaks in Bali."
+  },
+  {
+   "area": "West Nusa Tenggara",
+   "geocoded_as": "Gili Trawangan, Tanjung, Lombok Utara, West Nusa Tenggara, Indonesia",
+   "lat": -8.35034,
+   "lon": 116.03626,
+   "name": "Gili Trawangan",
+   "osm": {
+    "class": "place",
+    "id": 34890127,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Easy snorkeling and turtles."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Nusa Lembongan, Jungutbatu, Nusa Penida, Klungkung Regency, Bali, 80771, Indonesia",
+   "lat": -8.67873,
+   "lon": 115.45755,
+   "name": "Nusa Lembongan",
+   "osm": {
+    "class": "place",
+    "id": 9830649,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Snorkeling and mangroves."
+  },
+  {
+   "area": "West Sumatra",
+   "geocoded_as": "Kepulauan Mentawai, West Sumatra, Indonesia",
+   "lat": -1.35878,
+   "lon": 98.89501,
+   "name": "Mentawai Islands",
+   "osm": {
+    "class": "boundary",
+    "id": 14925535,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Remote islands off Sumatra known among surfers for consistent reef breaks, reached by boat."
+  }
+ ],
+ "plan": {
+  "interests": "water sports, snorkeling, surfing",
+  "where": "Indonesia"
+ },
+ "primary_query": "best places in indonesia for snorkeling",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "indonesia-for-water-sports",
+ "source_hash": "987ded382e9522b5",
+ "suggested_page": "best-places-to-visit-in-indonesia-for-water-sports",
+ "supporting_queries": [],
+ "title": "Best Places in Indonesia for Water Sports | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:50:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -11.2085669,
+   6.2744496,
+   94.7717124,
+   141.0194444
+  ],
+  "region_query": "Indonesia",
+  "status": "verified"
+ }
+}

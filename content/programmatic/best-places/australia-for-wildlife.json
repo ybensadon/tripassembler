@@ -1,0 +1,166 @@
+{
+ "best_season": "Varies by region; the south is good in spring, the north in the dry season.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for wildlife",
+ "criterion_noun": "a wildlife trip",
+ "destination": "Australia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kangaroo Island, Phillip Island, Great Barrier Reef, Kakadu National Park, Rottnest Island and Daintree Rainforest. Kangaroo Island comes first: Kangaroos, koalas and sea lions.",
+   "question": "What are the best places in Australia for wildlife?"
+  },
+  {
+   "answer": "Varies by region; the south is good in spring, the north in the dry season.",
+   "question": "When is the best time to visit Australia for wildlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,511 km (2,181 mi) apart, between Great Barrier Reef and Rottnest Island. Great Barrier Reef and Daintree Rainforest are the closest pair, about 209 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Australia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Australia plan made for a wildlife trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Australia for wildlife?"
+  }
+ ],
+ "h1": "Best Places in Australia for Wildlife",
+ "intro": "Australia's wildlife is unlike anywhere else, with kangaroos, koalas and reef life.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Australia for Wildlife: Kangaroo Island, Phillip Island and more, with why each fits, a map and when to go.",
+ "path": "/best-places/australia-for-wildlife",
+ "places": [
+  {
+   "area": "South Australia",
+   "geocoded_as": "Kangaroo Island, South Australia, Australia",
+   "lat": -35.81826,
+   "lon": 137.15661,
+   "name": "Kangaroo Island",
+   "osm": {
+    "class": "place",
+    "id": 2110130,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Kangaroos, koalas and sea lions."
+  },
+  {
+   "area": "Victoria",
+   "geocoded_as": "Phillip Island, Ventnor, Victoria, 3922, Australia",
+   "lat": -38.50718,
+   "lon": 145.18881,
+   "name": "Phillip Island",
+   "osm": {
+    "class": "place",
+    "id": 9402938,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Little penguins at dusk."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Great Barrier Reef Marine Park, Australia",
+   "lat": -17.61591,
+   "lon": 146.68622,
+   "name": "Great Barrier Reef",
+   "osm": {
+    "class": "leisure",
+    "id": 16623818,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Turtles and reef fish."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kakadu, Northern Territory, Australia",
+   "lat": -12.96359,
+   "lon": 132.53626,
+   "name": "Kakadu National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 11716611,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Crocodiles and birds."
+  },
+  {
+   "area": "Western Australia",
+   "geocoded_as": "Rottnest Island, Western Australia, 6161, Australia",
+   "lat": -32.00701,
+   "lon": 115.52053,
+   "name": "Rottnest Island",
+   "osm": {
+    "class": "place",
+    "id": 8145344,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Quokkas near Perth."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Daintree, Daintree Village, Queensland, Australia",
+   "lat": -16.25732,
+   "lon": 145.33209,
+   "name": "Daintree Rainforest",
+   "osm": {
+    "class": "boundary",
+    "id": 11677348,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Cassowaries and tropical birds."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "Australia"
+ },
+ "primary_query": "best places in australia for wildlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "australia-for-wildlife",
+ "source_hash": "53317496353103c9",
+ "suggested_page": "best-places-to-visit-in-australia-for-wildlife",
+ "supporting_queries": [],
+ "title": "Best Places in Australia for Wildlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:58:10+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -55.3228175,
+   -9.0880125,
+   72.2461932,
+   168.2261259
+  ],
+  "region_query": "Australia",
+  "status": "verified"
+ }
+}

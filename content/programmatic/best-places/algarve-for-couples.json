@@ -1,0 +1,167 @@
+{
+ "best_season": "May, June and September for warm days and quiet beaches.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Algarve",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Lagos, Benagil, Tavira, Carvoeiro, Sagres and Monchique. Lagos comes first: Cliffs and sunset views.",
+   "question": "What are the best places in the Algarve for couples?"
+  },
+  {
+   "answer": "May, June and September for warm days and quiet beaches.",
+   "question": "When is the best time to visit Algarve for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 115 km (72 mi) apart, between Tavira and Sagres. Benagil and Carvoeiro are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Algarve?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Algarve plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Algarve for couples?"
+  }
+ ],
+ "h1": "Best Places in the Algarve for Couples",
+ "intro": "The Algarve for couples means sea caves, clifftop walks and quiet towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places in the Algarve for Couples: Lagos, Benagil, Tavira and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/algarve-for-couples",
+ "places": [
+  {
+   "area": "Faro",
+   "geocoded_as": "Lagos, Faro, Portugal",
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "osm": {
+    "class": "boundary",
+    "id": 5404104,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Cliffs and sunset views."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Benagil, Lagoa, Lagoa e Carvoeiro, Lagoa, Faro, 8400-427, Portugal",
+   "lat": 37.08837,
+   "lon": -8.42596,
+   "name": "Benagil",
+   "osm": {
+    "class": "place",
+    "id": 9842060864,
+    "kind": "neighbourhood",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The famous sea cave, best reached by kayak or boat."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Tavira, Faro, Portugal",
+   "lat": 37.12625,
+   "lon": -7.64991,
+   "name": "Tavira",
+   "osm": {
+    "class": "boundary",
+    "id": 5404224,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A quiet river town with old bridges and island beaches."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Carvoeiro, Lagoa e Carvoeiro, Lagoa, Faro, 8400-518, Portugal",
+   "lat": 37.09706,
+   "lon": -8.47111,
+   "name": "Carvoeiro",
+   "osm": {
+    "class": "place",
+    "id": 1121314090,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A cliff village."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Sagres, Vila do Bispo, Faro, Portugal",
+   "lat": 37.00783,
+   "lon": -8.94192,
+   "name": "Sagres",
+   "osm": {
+    "class": "boundary",
+    "id": 6431749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Wild cliffs at the southwest tip."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Monchique, Faro, Portugal",
+   "lat": 37.31797,
+   "lon": -8.55587,
+   "name": "Monchique",
+   "osm": {
+    "class": "boundary",
+    "id": 5404105,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Hills, spa waters and quiet stays away from the coast."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Algarve, Portugal",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in algarve for couples",
+ "query_source": "autocomplete",
+ "region": "Algarve",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "algarve-for-couples",
+ "source_hash": "90230aa0d9023855",
+ "suggested_page": "best-places-to-visit-in-algarve-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in the Algarve for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   36.2449218,
+   38.2449218,
+   -9.1959563,
+   -7.1959563
+  ],
+  "region_query": "Algarve",
+  "status": "verified"
+ }
+}

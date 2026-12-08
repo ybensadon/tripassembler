@@ -1,0 +1,485 @@
+{
+ "best_season": "September to April for warm coastal weather.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Melbourne, Victoria, Australia",
+  "label": "Melbourne",
+  "lat": -37.81425,
+  "lon": 144.96317,
+  "name": "Melbourne",
+  "osm": {
+   "id": 4246124,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Sydney, good stops are Wollongong, Kiama, Jervis Bay, Narooma, Eden and Lakes Entrance. Wollongong comes first: Beaches below an escarpment.",
+   "question": "What are the best stops between Sydney and Melbourne?"
+  },
+  {
+   "answer": "The most direct road route is about 865 km (537 mi), roughly 10 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 1,077 km (669 mi) and 15 h 35 min of driving.",
+   "question": "How long is the drive from Sydney to Melbourne?"
+  },
+  {
+   "answer": "On this route, Eden is the stop closest to halfway, about 517 km (321 mi) from Sydney by road.",
+   "question": "What is halfway between Sydney and Melbourne?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Sydney to Melbourne into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Sydney to Melbourne road trip?"
+  },
+  {
+   "answer": "September to April for warm coastal weather.",
+   "question": "When is the best time to drive from Sydney to Melbourne?"
+  }
+ ],
+ "h1": "Stops Between Sydney and Melbourne",
+ "intro": "The coastal route from Sydney to Melbourne passes beaches, forests and fishing towns.",
+ "kind": "between",
+ "meta_description": "Stops Between Sydney and Melbourne: Wollongong, Kiama, Jervis Bay and more. About 1,077 km with every stop, each leg mapped with drive times.",
+ "path": "/between/sydney-and-melbourne",
+ "plan": {
+  "interests": "Road trip with stops: Wollongong, Kiama, Jervis Bay, Narooma",
+  "origin": "Sydney",
+  "travel_mode": "drive",
+  "where": "Melbourne"
+ },
+ "primary_query": "stops between sydney and melbourne",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 864747,
+  "direct_duration_s": 36759,
+  "distance_m": 1076949,
+  "duration_s": 56010,
+  "geometry": [
+   [
+    151.2077,
+    -33.8698
+   ],
+   [
+    151.1658,
+    -33.8728
+   ],
+   [
+    151.1802,
+    -33.9145
+   ],
+   [
+    151.1108,
+    -34.0088
+   ],
+   [
+    150.9954,
+    -34.1006
+   ],
+   [
+    150.9274,
+    -34.2866
+   ],
+   [
+    150.8574,
+    -34.3568
+   ],
+   [
+    150.8929,
+    -34.4278
+   ],
+   [
+    150.7955,
+    -34.6967
+   ],
+   [
+    150.8474,
+    -34.6821
+   ],
+   [
+    150.817,
+    -34.7444
+   ],
+   [
+    150.6046,
+    -34.8237
+   ],
+   [
+    150.5889,
+    -34.9839
+   ],
+   [
+    150.7078,
+    -35.1494
+   ],
+   [
+    150.6615,
+    -35.0804
+   ],
+   [
+    150.5706,
+    -35.0716
+   ],
+   [
+    150.444,
+    -35.1659
+   ],
+   [
+    150.4207,
+    -35.2907
+   ],
+   [
+    150.4729,
+    -35.3644
+   ],
+   [
+    150.2599,
+    -35.5728
+   ],
+   [
+    150.0853,
+    -35.8867
+   ],
+   [
+    150.1053,
+    -36.0185
+   ],
+   [
+    150.0474,
+    -36.0844
+   ],
+   [
+    150.1317,
+    -36.2191
+   ],
+   [
+    150.1249,
+    -36.2834
+   ],
+   [
+    150.0644,
+    -36.3317
+   ],
+   [
+    149.8956,
+    -36.3823
+   ],
+   [
+    149.8444,
+    -36.4314
+   ],
+   [
+    149.8096,
+    -36.8218
+   ],
+   [
+    149.8722,
+    -36.8766
+   ],
+   [
+    149.904,
+    -37.0639
+   ],
+   [
+    149.8661,
+    -37.0831
+   ],
+   [
+    149.8173,
+    -37.2594
+   ],
+   [
+    149.6419,
+    -37.4426
+   ],
+   [
+    149.4825,
+    -37.5343
+   ],
+   [
+    149.3727,
+    -37.5351
+   ],
+   [
+    149.3103,
+    -37.5762
+   ],
+   [
+    148.9233,
+    -37.5824
+   ],
+   [
+    148.7002,
+    -37.7079
+   ],
+   [
+    148.4814,
+    -37.7014
+   ],
+   [
+    148.4115,
+    -37.7459
+   ],
+   [
+    148.2725,
+    -37.7571
+   ],
+   [
+    148.0947,
+    -37.7305
+   ],
+   [
+    148.0023,
+    -37.8774
+   ],
+   [
+    147.8844,
+    -37.8246
+   ],
+   [
+    147.6497,
+    -37.8189
+   ],
+   [
+    147.1267,
+    -37.9442
+   ],
+   [
+    147.0663,
+    -37.9895
+   ],
+   [
+    147.0738,
+    -38.068
+   ],
+   [
+    146.4325,
+    -38.2456
+   ],
+   [
+    146.2719,
+    -38.1816
+   ],
+   [
+    146.0525,
+    -38.2026
+   ],
+   [
+    145.9191,
+    -38.1697
+   ],
+   [
+    145.8456,
+    -38.097
+   ],
+   [
+    145.7307,
+    -38.0761
+   ],
+   [
+    145.3895,
+    -38.072
+   ],
+   [
+    145.1459,
+    -37.8956
+   ],
+   [
+    144.9632,
+    -37.8143
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 84112,
+    "duration_s": 4902,
+    "from": "Sydney",
+    "to": "Wollongong"
+   },
+   {
+    "distance_m": 38584,
+    "duration_s": 2576,
+    "from": "Wollongong",
+    "to": "Kiama"
+   },
+   {
+    "distance_m": 82614,
+    "duration_s": 5387,
+    "from": "Kiama",
+    "to": "Jervis Bay"
+   },
+   {
+    "distance_m": 182415,
+    "duration_s": 9924,
+    "from": "Jervis Bay",
+    "to": "Narooma"
+   },
+   {
+    "distance_m": 129485,
+    "duration_s": 6537,
+    "from": "Narooma",
+    "to": "Eden"
+   },
+   {
+    "distance_m": 240864,
+    "duration_s": 11152,
+    "from": "Eden",
+    "to": "Lakes Entrance"
+   },
+   {
+    "distance_m": 318876,
+    "duration_s": 15531,
+    "from": "Lakes Entrance",
+    "to": "Melbourne"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "sydney-and-melbourne",
+ "source_hash": "b1839936ebdde85c",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Sydney, New South Wales, Australia",
+  "label": "Sydney",
+  "lat": -33.86984,
+  "lon": 151.20828,
+  "name": "Sydney",
+  "osm": {
+   "id": 5750005,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "New South Wales",
+   "detour_m": 43234,
+   "geocoded_as": "Wollongong, New South Wales, Australia",
+   "lat": -34.42781,
+   "lon": 150.89305,
+   "name": "Wollongong",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6076763,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Beaches below an escarpment."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 63265,
+   "geocoded_as": "The Council of the Municipality of Kiama, New South Wales, Australia",
+   "lat": -34.69582,
+   "lon": 150.79591,
+   "name": "Kiama",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6311642,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A blowhole by the harbor and coastal walks."
+  },
+  {
+   "area": "",
+   "detour_m": 171078,
+   "geocoded_as": "Jervis Bay, Jervis Bay Village, Jervis Bay Territory, Australia",
+   "lat": -35.14944,
+   "lon": 150.70853,
+   "name": "Jervis Bay",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11716766,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "White sand beaches and clear water, a short detour off the highway."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 166639,
+   "geocoded_as": "Narooma, New South Wales, Australia",
+   "lat": -36.21902,
+   "lon": 150.13172,
+   "name": "Narooma",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 6079557,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Seals and oysters."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 164837,
+   "geocoded_as": "Eden, New South Wales, Australia",
+   "lat": -37.06405,
+   "lon": 149.90351,
+   "name": "Eden",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 6041444,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Whale watching in season and a killer whale museum."
+  },
+  {
+   "area": "Victoria",
+   "detour_m": 153613,
+   "geocoded_as": "Lakes Entrance, Victoria, Australia",
+   "lat": -37.8778,
+   "lon": 148.00239,
+   "name": "Lakes Entrance",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 2645722,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lake town with seafood and boat trips on the Gippsland Lakes."
+  }
+ ],
+ "suggested_page": "sydney-to-melbourne-road-trip",
+ "supporting_queries": [
+  "sydney to melbourne road trip"
+ ],
+ "title": "Stops Between Sydney and Melbourne | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:11:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:11:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

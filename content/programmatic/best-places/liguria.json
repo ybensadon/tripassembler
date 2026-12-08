@@ -1,0 +1,165 @@
+{
+ "best_season": "May, June and September for warm days without peak crowds.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Liguria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Cinque Terre, Portofino, Genoa, Camogli, Finale Ligure and Sanremo. Cinque Terre comes first: Five cliffside villages linked by trails and trains.",
+   "question": "Most beautiful towns in Liguria?"
+  },
+  {
+   "answer": "May, June and September for warm days without peak crowds.",
+   "question": "When is the best time to visit Liguria?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 159 km (99 mi) apart, between Cinque Terre and Sanremo. Portofino and Camogli are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Liguria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Liguria plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Liguria?"
+  }
+ ],
+ "h1": "Most Beautiful Towns in Liguria",
+ "intro": "Liguria is a narrow coast of fishing villages, hiking paths and Genoa's old port.",
+ "kind": "best-places",
+ "meta_description": "Most Beautiful Towns in Liguria: Cinque Terre, Portofino, Genoa and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/liguria",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Cinque Terre, Vernazza, La Spezia, Liguria, 19018, Italy",
+   "lat": 44.12221,
+   "lon": 9.71325,
+   "name": "Cinque Terre",
+   "osm": {
+    "class": "place",
+    "id": 2739724691,
+    "kind": "region",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Five cliffside villages linked by trails and trains."
+  },
+  {
+   "area": "Liguria",
+   "geocoded_as": "Portofino, Genoa, Liguria, Italy",
+   "lat": 44.30325,
+   "lon": 9.20956,
+   "name": "Portofino",
+   "osm": {
+    "class": "boundary",
+    "id": 43028,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A small harbor of painted houses and yachts."
+  },
+  {
+   "area": "Liguria",
+   "geocoded_as": "Genoa, Liguria, Italy",
+   "lat": 44.40726,
+   "lon": 8.93386,
+   "name": "Genoa",
+   "osm": {
+    "class": "boundary",
+    "id": 44875,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A big medieval center and the old port."
+  },
+  {
+   "area": "Liguria",
+   "geocoded_as": "Camogli, Genoa, Liguria, Italy",
+   "lat": 44.35114,
+   "lon": 9.15249,
+   "name": "Camogli",
+   "osm": {
+    "class": "boundary",
+    "id": 43035,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A quieter fishing town with a pebble beach."
+  },
+  {
+   "area": "Liguria",
+   "geocoded_as": "Finale Ligure, Savona, Liguria, 17024, Italy",
+   "lat": 44.16915,
+   "lon": 8.34359,
+   "name": "Finale Ligure",
+   "osm": {
+    "class": "boundary",
+    "id": 42925,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Beaches and climbing nearby."
+  },
+  {
+   "area": "Liguria",
+   "geocoded_as": "Sanremo, Provincia di Imperia, Liguria, Italy",
+   "lat": 43.81704,
+   "lon": 7.77506,
+   "name": "Sanremo",
+   "osm": {
+    "class": "boundary",
+    "id": 42651,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Flowers, a casino and a seaside promenade."
+  }
+ ],
+ "plan": {
+  "where": "Liguria, Italy"
+ },
+ "primary_query": "most beautiful towns in liguria",
+ "query_source": "autocomplete",
+ "region": "Liguria",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "liguria",
+ "source_hash": "0d14baad67f1add2",
+ "suggested_page": "best-places-to-visit-in-liguria",
+ "supporting_queries": [],
+ "title": "Most Beautiful Towns in Liguria | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:40:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   43.7756906,
+   44.6764424,
+   7.4951614,
+   10.0715114
+  ],
+  "region_query": "Liguria",
+  "status": "verified"
+ }
+}

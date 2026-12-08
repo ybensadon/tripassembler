@@ -1,0 +1,410 @@
+{
+ "best_season": "March to May and October to November.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Austin, Travis County, Texas, United States",
+  "label": "Austin",
+  "lat": 30.26493,
+  "lon": -97.74741,
+  "name": "Austin",
+  "osm": {
+   "id": 113314,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Houston, good stops are Katy, Sealy, Round Top, La Grange and Bastrop. Katy comes first: a city on the way out.",
+   "question": "What are the best stops between Houston and Austin?"
+  },
+  {
+   "answer": "The most direct road route is about 263 km (163 mi), roughly 3 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 321 km (199 mi) and 4 h 25 min of driving.",
+   "question": "How long is the drive from Houston to Austin?"
+  },
+  {
+   "answer": "On this route, Round Top is the stop closest to halfway, about 169 km (105 mi) from Houston by road.",
+   "question": "What is halfway between Houston and Austin?"
+  },
+  {
+   "answer": "March to May and October to November.",
+   "question": "When is the best time to drive from Houston to Austin?"
+  },
+  {
+   "answer": "Yes. Start from Houston, set Austin as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Houston to Austin road trip?"
+  }
+ ],
+ "h1": "Places to Stop Between Houston and Austin",
+ "intro": "The drive from Houston to Austin crosses German-settled towns and barbecue country.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Houston and Austin: Katy, Sealy, Round Top and more. About 321 km with every stop, each leg mapped with drive times.",
+ "path": "/between/houston-and-austin",
+ "plan": {
+  "interests": "Road trip with stops: Katy, Sealy, Round Top, La Grange",
+  "origin": "Houston",
+  "travel_mode": "drive",
+  "where": "Austin"
+ },
+ "primary_query": "places to stop between houston and austin",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Columbus",
+   "reason": "detour 3587 km off the A-to-B route (limit 65 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 262967,
+  "direct_duration_s": 11025,
+  "distance_m": 321009,
+  "duration_s": 15967,
+  "geometry": [
+   [
+    -95.3679,
+    29.7587
+   ],
+   [
+    -95.3652,
+    29.7713
+   ],
+   [
+    -95.3759,
+    29.7794
+   ],
+   [
+    -95.8244,
+    29.7858
+   ],
+   [
+    -95.8579,
+    29.7775
+   ],
+   [
+    -95.983,
+    29.7827
+   ],
+   [
+    -96.043,
+    29.7699
+   ],
+   [
+    -96.1223,
+    29.7758
+   ],
+   [
+    -96.1557,
+    29.7639
+   ],
+   [
+    -96.1568,
+    29.7789
+   ],
+   [
+    -96.1709,
+    29.8403
+   ],
+   [
+    -96.2464,
+    29.9275
+   ],
+   [
+    -96.2529,
+    29.9486
+   ],
+   [
+    -96.2888,
+    29.9736
+   ],
+   [
+    -96.3241,
+    30.0542
+   ],
+   [
+    -96.3404,
+    30.0627
+   ],
+   [
+    -96.4231,
+    30.1672
+   ],
+   [
+    -96.5126,
+    30.1899
+   ],
+   [
+    -96.5866,
+    30.1833
+   ],
+   [
+    -96.6826,
+    30.1034
+   ],
+   [
+    -96.6958,
+    30.0649
+   ],
+   [
+    -96.7765,
+    29.9656
+   ],
+   [
+    -96.8087,
+    29.9383
+   ],
+   [
+    -96.8734,
+    29.9078
+   ],
+   [
+    -96.8932,
+    29.9
+   ],
+   [
+    -96.9871,
+    29.9366
+   ],
+   [
+    -97.0775,
+    29.9476
+   ],
+   [
+    -97.1755,
+    30.0436
+   ],
+   [
+    -97.2784,
+    30.1009
+   ],
+   [
+    -97.3731,
+    30.1112
+   ],
+   [
+    -97.4176,
+    30.0434
+   ],
+   [
+    -97.3978,
+    30.042
+   ],
+   [
+    -97.3975,
+    30.0571
+   ],
+   [
+    -97.3899,
+    30.0573
+   ],
+   [
+    -97.3975,
+    30.0571
+   ],
+   [
+    -97.3978,
+    30.042
+   ],
+   [
+    -97.4176,
+    30.0434
+   ],
+   [
+    -97.3731,
+    30.1112
+   ],
+   [
+    -97.4135,
+    30.1117
+   ],
+   [
+    -97.5454,
+    30.1848
+   ],
+   [
+    -97.6151,
+    30.1867
+   ],
+   [
+    -97.6802,
+    30.2244
+   ],
+   [
+    -97.7041,
+    30.2576
+   ],
+   [
+    -97.7476,
+    30.2649
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 47524,
+    "duration_s": 2307,
+    "from": "Houston",
+    "to": "Katy"
+   },
+   {
+    "distance_m": 35512,
+    "duration_s": 1658,
+    "from": "Katy",
+    "to": "Sealy"
+   },
+   {
+    "distance_m": 86317,
+    "duration_s": 3801,
+    "from": "Sealy",
+    "to": "Round Top"
+   },
+   {
+    "distance_m": 25340,
+    "duration_s": 1427,
+    "from": "Round Top",
+    "to": "La Grange"
+   },
+   {
+    "distance_m": 70341,
+    "duration_s": 3568,
+    "from": "La Grange",
+    "to": "Bastrop"
+   },
+   {
+    "distance_m": 55976,
+    "duration_s": 3206,
+    "from": "Bastrop",
+    "to": "Austin"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "houston-and-austin",
+ "source_hash": "80ef0ee919bb87a9",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Houston, Harris County, Texas, United States",
+  "label": "Houston",
+  "lat": 29.75894,
+  "lon": -95.3677,
+  "name": "Houston",
+  "osm": {
+   "id": 2688911,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Texas",
+   "detour_m": 377,
+   "geocoded_as": "Katy, Fort Bend County, Texas, United States",
+   "lat": 29.78579,
+   "lon": -95.8244,
+   "name": "Katy",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6586787,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city on the way out."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 3998,
+   "geocoded_as": "Sealy, Austin County, Texas, 77474, United States",
+   "lat": 29.77899,
+   "lon": -96.15684,
+   "name": "Sealy",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6586816,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town for a break off I-10."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 16840,
+   "geocoded_as": "Round Top, Fayette County, Texas, United States",
+   "lat": 30.0651,
+   "lon": -96.69554,
+   "name": "Round Top",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 9228320,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Antiques fairs and a historic square."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 158,
+   "geocoded_as": "La Grange, Fayette County, Texas, United States",
+   "lat": 29.908,
+   "lon": -96.87304,
+   "name": "La Grange",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 8077614,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A German heritage town."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 26254,
+   "geocoded_as": "Bastrop County, Texas, United States",
+   "lat": 30.05411,
+   "lon": -97.38878,
+   "name": "Bastrop",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 1837663,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A riverside town."
+  }
+ ],
+ "suggested_page": "houston-to-austin-road-trip",
+ "supporting_queries": [],
+ "title": "Places to Stop Between Houston and Austin | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:21:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:21:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

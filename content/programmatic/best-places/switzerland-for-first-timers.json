@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for mountains; December to March for snow.",
+ "country": "Switzerland",
+ "country_codes": [
+  "ch"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Switzerland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Lucerne, Interlaken, Zermatt, Zurich, Geneva and Lauterbrunnen. Lucerne comes first: a lake city with a covered bridge.",
+   "question": "What are the best places to visit in Switzerland for first timers?"
+  },
+  {
+   "answer": "June to September for mountains; December to March for snow.",
+   "question": "When is the best time to visit Switzerland for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 224 km (139 mi) apart, between Zurich and Geneva. Interlaken and Lauterbrunnen are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Switzerland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Switzerland plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Switzerland for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Switzerland for First Timers",
+ "intro": "A first trip to Switzerland usually links lakes, alpine villages and scenic trains.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Switzerland for First Timers: Lucerne, Interlaken, Zermatt and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/switzerland-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Lucerne, Switzerland",
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "osm": {
+    "class": "boundary",
+    "id": 1682891,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A lake city with a covered bridge."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Interlaken, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, 3800, Switzerland",
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "osm": {
+    "class": "boundary",
+    "id": 1682493,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A base for the Jungfrau region."
+  },
+  {
+   "area": "Valais/Wallis",
+   "geocoded_as": "Zermatt, Visp, Oberwallis, Valais/Wallis, 3920, Switzerland",
+   "lat": 46.02121,
+   "lon": 7.74925,
+   "name": "Zermatt",
+   "osm": {
+    "class": "boundary",
+    "id": 1685406,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A car-free village beneath the Matterhorn."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Zurich, District Zurich, Zurich, Switzerland",
+   "lat": 47.37445,
+   "lon": 8.54104,
+   "name": "Zurich",
+   "osm": {
+    "class": "boundary",
+    "id": 1682248,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A lake city and old town."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Geneva, Switzerland",
+   "lat": 46.20176,
+   "lon": 6.1466,
+   "name": "Geneva",
+   "osm": {
+    "class": "boundary",
+    "id": 1685488,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Lake Geneva, the Jet d'Eau and an easy old town."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Lauterbrunnen, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, Switzerland",
+   "lat": 46.5939,
+   "lon": 7.9078,
+   "name": "Lauterbrunnen",
+   "osm": {
+    "class": "boundary",
+    "id": 1682529,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A valley of waterfalls."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Switzerland"
+ },
+ "primary_query": "best places to visit in switzerland for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "switzerland-for-first-timers",
+ "source_hash": "b0d68711bcfef957",
+ "suggested_page": "best-places-to-visit-in-switzerland-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Switzerland for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.8179585,
+   47.8084543,
+   5.955902,
+   10.4921713
+  ],
+  "region_query": "Switzerland",
+  "status": "verified"
+ }
+}

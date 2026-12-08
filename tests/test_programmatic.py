@@ -24,6 +24,7 @@ sys.path.insert(0, ROOT)
 import page_dates  # noqa: E402
 import programmatic  # noqa: E402
 import trip_seo  # noqa: E402
+from sitemap_util import full_sitemap  # noqa: E402
 
 BASE = "https://www.tripassembler.com"
 
@@ -139,7 +140,7 @@ class ProgrammaticRouteTests(unittest.TestCase):
         from fastapi.testclient import TestClient
         globals()["app"] = app
         cls.client = TestClient(app.app)
-        cls.sitemap = cls.client.get("/sitemap.xml").text
+        cls.sitemap = full_sitemap(cls.client).text
 
     def test_every_page_returns_200_with_h1_title_and_canonical(self):
         for page in programmatic.load_pages().values():
@@ -235,17 +236,23 @@ class ProgrammaticRouteTests(unittest.TestCase):
         self.assertIn(f'name="where" value="{html.escape(query["where"], quote=True)}"', home)
 
     def test_index_pages_list_verified_pages(self):
+        """Each index links every verified page directly or through a hub page it links to."""
         for kind in programmatic.KINDS:
-            text = self.client.get(f"/{kind}").text
-            self.assertEqual(self.client.get(f"/{kind}").status_code, 200)
+            response = self.client.get(f"/{kind}")
+            self.assertEqual(response.status_code, 200)
+            text = response.text
+            reachable = set(re.findall(r'href="([^"]+)"', text))
+            for href in list(reachable):
+                if href.startswith(f"/{kind}/") and programmatic.get(kind, href.split("/")[2]) is None:
+                    reachable |= set(re.findall(r'href="([^"]+)"', self.client.get(href).text))
             for page in programmatic.load_pages().values():
                 if page["kind"] != kind:
                     continue
-                link = f'href="{page["path"]}"'
-                if programmatic.is_verified(page):
-                    self.assertIn(link, text)
-                else:
-                    self.assertNotIn(link, text)
+                with self.subTest(path=page["path"]):
+                    if programmatic.is_verified(page):
+                        self.assertIn(page["path"], reachable)
+                    else:
+                        self.assertNotIn(f'href="{page["path"]}"', text)
 
     def test_unknown_slug_is_404_and_uppercase_redirects(self):
         self.assertEqual(self.client.get("/best-places/nowhere-for-nobody").status_code, 404)
@@ -256,7 +263,8 @@ class ProgrammaticRouteTests(unittest.TestCase):
         self.assertEqual(response.headers["location"], page["path"])
 
     def test_no_collisions_with_existing_routes_slugs_or_redirects(self):
-        ours = {"/best-places", "/best-places/{slug}", "/between", "/between/{slug}"}
+        ours = {"/best-places", "/best-places/{slug}", "/between", "/between/{slug}",
+                "/best-places/{slug}/page/{number:int}", "/between/{slug}/page/{number:int}"}
         for route in app.app.routes:
             path = getattr(route, "path", "")
             if path in ours:
@@ -318,7 +326,7 @@ class UnverifiedPageTests(unittest.TestCase):
         shutil.rmtree(cls.tmp, ignore_errors=True)
 
     def test_unverified_pages_render_noindex_and_leave_every_list(self):
-        sitemap = self.client.get("/sitemap.xml").text
+        sitemap = full_sitemap(self.client).text
         for page in (self.best, self.route):
             with self.subTest(path=page["path"]):
                 self.assertFalse(programmatic.is_verified(programmatic.get(page["kind"], page["slug"])))
@@ -392,6 +400,9 @@ class NoRuntimeGeocodingTests(unittest.TestCase):
     def programmatic_paths(self):
         pages = programmatic.load_pages()
         paths = ["/best-places", "/between"] + sorted(page["path"] for page in pages.values())
+        for hub in programmatic.hubs(indexable_only=False):
+            if hub["children"] and hub.get("merged") is None:
+                paths += [p for p in programmatic.hub_paths(hub) if p not in paths]
         # Suspects from the log review: the noindex Almaty-Bishkek route,
         # Cairo-Luxor (Abydos and Dendera labels were blanked) and Hong Kong.
         for must in ("/between/almaty-and-bishkek", "/between/cairo-and-luxor"):

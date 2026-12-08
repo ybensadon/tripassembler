@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for the mountains.",
+ "country": "Albania",
+ "country_codes": [
+  "al"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Albania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Theth, Valbona, Llogara National Park, Osum Canyon, Tomorr and Dajti. Theth comes first: a valley in the Albanian Alps.",
+   "question": "What are the best places in Albania for hikers?"
+  },
+  {
+   "answer": "June to September for the mountains.",
+   "question": "When is the best time to visit Albania for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 248 km (154 mi) apart, between Valbona and Llogara National Park. Theth and Valbona are the closest pair, about 19 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Albania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Albania plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Albania for hikers?"
+  }
+ ],
+ "h1": "Best Places in Albania for Hikers",
+ "intro": "Albania's mountains are wild, with village guesthouses between trails.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Albania for Hikers: Theth, Valbona, Llogara National Park and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/albania-for-hikers",
+ "places": [
+  {
+   "area": "Shkodër County",
+   "geocoded_as": "Theth, Shalë, Shkodër Municipality, Shkodër County, 4009, Albania",
+   "lat": 42.39466,
+   "lon": 19.77506,
+   "name": "Theth",
+   "osm": {
+    "class": "place",
+    "id": 728416858,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A valley in the Albanian Alps."
+  },
+  {
+   "area": "Kukës County",
+   "geocoded_as": "Valbona, Kukës County, Albania",
+   "lat": 42.417,
+   "lon": 20.00938,
+   "name": "Valbona",
+   "osm": {
+    "class": "waterway",
+    "id": 17682526,
+    "kind": "river",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A pass walk from Theth."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Llogara National Park, Orikum, Bashkia Vlorë, Vlorë County, 9426, Albania",
+   "lat": 40.21302,
+   "lon": 19.5753,
+   "name": "Llogara National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 359638411,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Coastal views from forested passes above the Riviera."
+  },
+  {
+   "area": "Berat County",
+   "geocoded_as": "Osum Canyon, SH72, Grepcka, Qendër Skrapar, Bashkia Skrapar, Berat County, 5401, Albania",
+   "lat": 40.46904,
+   "lon": 20.25673,
+   "name": "Osum Canyon",
+   "osm": {
+    "class": "tourism",
+    "id": 8394479,
+    "kind": "attraction",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Canyon walks and rafting near Çorovodë."
+  },
+  {
+   "area": "Berat County",
+   "geocoded_as": "Tomorr, Vërtop, Bashkia Poliçan, Berat County, 5017, Albania",
+   "lat": 40.69588,
+   "lon": 20.10426,
+   "name": "Tomorr",
+   "osm": {
+    "class": "place",
+    "id": 728424374,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A sacred mountain."
+  },
+  {
+   "area": "Tirana County",
+   "geocoded_as": "Dajti, SH47, Shermina (Linza), Dajt, Tirana Municipality, Tirana County, 1040, Albania",
+   "lat": 41.36779,
+   "lon": 19.90517,
+   "name": "Dajti",
+   "osm": {
+    "class": "tourism",
+    "id": 5149227321,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Trails above Tirana."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Albania"
+ },
+ "primary_query": "best places to hike in albania",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "albania-for-hikers",
+ "source_hash": "e574613ea985db62",
+ "suggested_page": "best-places-to-visit-in-albania-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Albania for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:03:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   39.640394,
+   42.6610848,
+   19.0009866,
+   21.0574335
+  ],
+  "region_query": "Albania",
+  "status": "verified"
+ }
+}

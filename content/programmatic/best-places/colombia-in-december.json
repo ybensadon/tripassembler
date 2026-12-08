@@ -1,0 +1,166 @@
+{
+ "best_season": "December starts the dry season in much of Colombia, with holiday lights and festivals.",
+ "country": "Colombia",
+ "country_codes": [
+  "co"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Colombia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Medellín, Cartagena, Cali, Santa Marta, Bogotá and Guatapé. Medellín comes first: Famous river lights in December.",
+   "question": "What are the best places to visit in Colombia in December?"
+  },
+  {
+   "answer": "December starts the dry season in much of Colombia, with holiday lights and festivals.",
+   "question": "What is Colombia like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 909 km (565 mi) apart, between Cali and Santa Marta. Medellín and Guatapé are the closest pair, about 49 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Colombia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Colombia plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Colombia in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Colombia in December",
+ "intro": "December in Colombia brings dry weather, Christmas lights and the Cali Fair.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Colombia in December: Medellín, Cartagena, Cali and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/colombia-in-december",
+ "places": [
+  {
+   "area": "Antioquia",
+   "geocoded_as": "Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 0500, Colombia",
+   "lat": 6.26973,
+   "lon": -75.60256,
+   "name": "Medellín",
+   "osm": {
+    "class": "boundary",
+    "id": 1343264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Famous river lights in December."
+  },
+  {
+   "area": "Bolívar",
+   "geocoded_as": "Cartagena, Dique, Bolívar, RAP Caribe, Colombia",
+   "lat": 10.42656,
+   "lon": -75.54417,
+   "name": "Cartagena",
+   "osm": {
+    "class": "boundary",
+    "id": 1343457,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Caribbean warmth and old town nights."
+  },
+  {
+   "area": "Valle del Cauca",
+   "geocoded_as": "Cali, Sur, Valle del Cauca, RAP Pacífico, Colombia",
+   "lat": 3.41084,
+   "lon": -76.58121,
+   "name": "Cali",
+   "osm": {
+    "class": "boundary",
+    "id": 1320707,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The salsa fair at the end of the year."
+  },
+  {
+   "area": "Magdalena",
+   "geocoded_as": "Santa Marta, Magdalena, RAP Caribe, Colombia",
+   "lat": 11.23209,
+   "lon": -74.19509,
+   "name": "Santa Marta",
+   "osm": {
+    "class": "boundary",
+    "id": 13994662,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A base for Tayrona and the Sierra Nevada."
+  },
+  {
+   "area": "Bogota, Capital District",
+   "geocoded_as": "Bogota, Bogota, Capital District, RAP (Especial) Central, Colombia",
+   "lat": 4.65338,
+   "lon": -74.08363,
+   "name": "Bogotá",
+   "osm": {
+    "class": "boundary",
+    "id": 7426387,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Christmas lights in Monserrate and the center."
+  },
+  {
+   "area": "Antioquia",
+   "geocoded_as": "Guatapé, Oriente, Antioquia, RAP del Agua y la Montaña, Colombia",
+   "lat": 6.23422,
+   "lon": -75.16175,
+   "name": "Guatapé",
+   "osm": {
+    "class": "boundary",
+    "id": 1350599,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Bright houses and a big rock."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Colombia"
+ },
+ "primary_query": "best places to visit in colombia in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "colombia-in-december",
+ "source_hash": "1f3ab9ea566a010c",
+ "suggested_page": "best-places-to-visit-in-colombia-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Colombia in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:51:14+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -4.2280906,
+   16.0495518,
+   -82.1243611,
+   -66.8511118
+  ],
+  "region_query": "Colombia",
+  "status": "verified"
+ }
+}

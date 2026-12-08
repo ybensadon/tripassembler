@@ -1,0 +1,395 @@
+{
+ "best_season": "June to September.",
+ "country": "Switzerland",
+ "country_codes": [
+  "ch"
+ ],
+ "end": {
+  "country_code": "ch",
+  "geocoded_as": "Täsch, Visp, Oberwallis, Valais/Wallis, 3929, Switzerland",
+  "label": "Zermatt",
+  "lat": 46.06768,
+  "lon": 7.77702,
+  "name": "Zermatt",
+  "osm": {
+   "id": 1685386,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Zurich, good stops are Zug, Lucerne, Interlaken, Kandersteg, Visp and Stalden. Zug comes first: a lake town with an old quarter.",
+   "question": "Where should I stop on the drive from Zurich to Zermatt?"
+  },
+  {
+   "answer": "The most direct road route is about 225 km (140 mi), roughly 3 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 260 km (162 mi) and 4 h 45 min of driving.",
+   "question": "How long is the drive from Zurich to Zermatt?"
+  },
+  {
+   "answer": "On this route, Interlaken is the stop closest to halfway, about 146 km (91 mi) from Zurich by road.",
+   "question": "What is halfway between Zurich and Zermatt?"
+  },
+  {
+   "answer": "June to September.",
+   "question": "When is the best time to drive from Zurich to Zermatt?"
+  },
+  {
+   "answer": "Yes. Start from Zurich, set Zermatt as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Zurich to Zermatt road trip?"
+  }
+ ],
+ "h1": "Zurich to Zermatt Road Trip",
+ "intro": "The drive from Zurich to Zermatt crosses central Switzerland; cars stop at Täsch.",
+ "kind": "between",
+ "meta_description": "Zurich to Zermatt Road Trip: Zug, Lucerne, Interlaken and more. About 260 km with every stop, each leg mapped with drive times.",
+ "path": "/between/zurich-and-zermatt",
+ "plan": {
+  "interests": "Road trip with stops: Zug, Lucerne, Interlaken, Kandersteg",
+  "origin": "Zurich",
+  "travel_mode": "drive",
+  "where": "Zermatt"
+ },
+ "primary_query": "zurich to zermatt road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 225334,
+  "direct_duration_s": 12754,
+  "distance_m": 260015,
+  "duration_s": 17200,
+  "geometry": [
+   [
+    8.541,
+    47.3744
+   ],
+   [
+    8.523,
+    47.3669
+   ],
+   [
+    8.5232,
+    47.3362
+   ],
+   [
+    8.6147,
+    47.2298
+   ],
+   [
+    8.6077,
+    47.2111
+   ],
+   [
+    8.5776,
+    47.2178
+   ],
+   [
+    8.5527,
+    47.1481
+   ],
+   [
+    8.5611,
+    47.1771
+   ],
+   [
+    8.4596,
+    47.2
+   ],
+   [
+    8.4281,
+    47.1498
+   ],
+   [
+    8.2869,
+    47.0654
+   ],
+   [
+    8.3049,
+    47.0528
+   ],
+   [
+    8.3074,
+    46.9798
+   ],
+   [
+    8.2787,
+    46.956
+   ],
+   [
+    8.2457,
+    46.8668
+   ],
+   [
+    8.1722,
+    46.8174
+   ],
+   [
+    8.1741,
+    46.7837
+   ],
+   [
+    8.1418,
+    46.7757
+   ],
+   [
+    8.1285,
+    46.7511
+   ],
+   [
+    8.036,
+    46.7393
+   ],
+   [
+    7.9174,
+    46.6872
+   ],
+   [
+    7.857,
+    46.6851
+   ],
+   [
+    7.7712,
+    46.6515
+   ],
+   [
+    7.6692,
+    46.6857
+   ],
+   [
+    7.6916,
+    46.63
+   ],
+   [
+    7.6509,
+    46.5814
+   ],
+   [
+    7.6758,
+    46.4978
+   ],
+   [
+    7.6665,
+    46.4789
+   ],
+   [
+    7.7108,
+    46.4544
+   ],
+   [
+    7.7578,
+    46.3643
+   ],
+   [
+    7.7449,
+    46.3056
+   ],
+   [
+    7.8306,
+    46.3075
+   ],
+   [
+    7.8812,
+    46.2913
+   ],
+   [
+    7.8702,
+    46.2328
+   ],
+   [
+    7.7997,
+    46.1722
+   ],
+   [
+    7.7775,
+    46.0676
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 36357,
+    "duration_s": 2735,
+    "from": "Zurich",
+    "to": "Zug"
+   },
+   {
+    "distance_m": 40089,
+    "duration_s": 2852,
+    "from": "Zug",
+    "to": "Lucerne"
+   },
+   {
+    "distance_m": 69435,
+    "duration_s": 4177,
+    "from": "Lucerne",
+    "to": "Interlaken"
+   },
+   {
+    "distance_m": 42829,
+    "duration_s": 2815,
+    "from": "Interlaken",
+    "to": "Kandersteg"
+   },
+   {
+    "distance_m": 40233,
+    "duration_s": 2442,
+    "from": "Kandersteg",
+    "to": "Visp"
+   },
+   {
+    "distance_m": 7706,
+    "duration_s": 598,
+    "from": "Visp",
+    "to": "Stalden"
+   },
+   {
+    "distance_m": 23366,
+    "duration_s": 1582,
+    "from": "Stalden",
+    "to": "Zermatt"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "zurich-and-zermatt",
+ "source_hash": "d4d8463bd826dff3",
+ "start": {
+  "country_code": "ch",
+  "geocoded_as": "Zurich, District Zurich, Zurich, Switzerland",
+  "label": "Zurich",
+  "lat": 47.37445,
+  "lon": 8.54104,
+  "name": "Zurich",
+  "osm": {
+   "id": 1682248,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "",
+   "detour_m": 3860,
+   "geocoded_as": "Zug, Switzerland",
+   "lat": 47.14861,
+   "lon": 8.55394,
+   "name": "Zug",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 1686447,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lake town with an old quarter."
+  },
+  {
+   "area": "",
+   "detour_m": 15680,
+   "geocoded_as": "Lucerne, Switzerland",
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1682891,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A covered bridge."
+  },
+  {
+   "area": "Bern",
+   "detour_m": 46184,
+   "geocoded_as": "Interlaken, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, 3800, Switzerland",
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1682493,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Lakes and mountain trips."
+  },
+  {
+   "area": "Bern",
+   "detour_m": 25770,
+   "geocoded_as": "Kandersteg, Frutigen-Niedersimmental administrative district, Oberland administrative region, Bern, 3718, Switzerland",
+   "lat": 46.49759,
+   "lon": 7.67566,
+   "name": "Kandersteg",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1682502,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Mountains and the Oeschinensee."
+  },
+  {
+   "area": "Valais/Wallis",
+   "detour_m": 906,
+   "geocoded_as": "Visp, Oberwallis, Valais/Wallis, 3930, Switzerland",
+   "lat": 46.29131,
+   "lon": 7.88119,
+   "name": "Visp",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 1685398,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A valley town where you change for Zermatt."
+  },
+  {
+   "area": "Valais/Wallis",
+   "detour_m": 703,
+   "geocoded_as": "Stalden (VS), Visp, Oberwallis, Valais/Wallis, 3922, Switzerland",
+   "lat": 46.2326,
+   "lon": 7.87042,
+   "name": "Stalden",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 1685379,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A valley junction."
+  }
+ ],
+ "suggested_page": "zurich-to-zermatt-road-trip",
+ "supporting_queries": [],
+ "title": "Zurich to Zermatt Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:43:08+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:43:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

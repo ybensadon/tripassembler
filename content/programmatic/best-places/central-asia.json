@@ -1,0 +1,164 @@
+{
+ "best_season": "April to June and September to October for mild weather in the cities and open mountain roads.",
+ "country": "Multi-country",
+ "country_codes": [
+  "uz",
+  "kz",
+  "kg",
+  "tj",
+  "tm"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Central Asia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Samarkand, Bukhara, Khiva, Almaty, Issyk-Kul and Iskanderkul. Samarkand comes first: the Registan square and blue-tiled madrasas.",
+   "question": "What are the best places to visit in Central Asia?"
+  },
+  {
+   "answer": "April to June and September to October for mild weather in the cities and open mountain roads.",
+   "question": "When is the best time to visit Central Asia?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,617 km (1,005 mi) apart, between Khiva and Issyk-Kul. Samarkand and Iskanderkul are the closest pair, about 136 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Central Asia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Central Asia plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Central Asia?"
+  }
+ ],
+ "h1": "Best Places to Visit in Central Asia",
+ "intro": "Central Asia joins Silk Road cities with high mountain lakes, so a trip can mix blue-tiled squares and yurt nights.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Central Asia: Samarkand, Bukhara, Khiva and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/central-asia",
+ "places": [
+  {
+   "area": "Samarqand Region",
+   "geocoded_as": "Samarkand City, Samarqand Region, 140000, Uzbekistan",
+   "lat": 39.655,
+   "lon": 66.9757,
+   "name": "Samarkand",
+   "osm": {
+    "class": "boundary",
+    "id": 15589846,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Registan square and blue-tiled madrasas."
+  },
+  {
+   "area": "Bukhara Region",
+   "geocoded_as": "Bukhara, Bukhara Region, Uzbekistan",
+   "lat": 39.77598,
+   "lon": 64.41515,
+   "name": "Bukhara",
+   "osm": {
+    "class": "boundary",
+    "id": 13070474,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An old town of domes, bazaars and quiet courtyards."
+  },
+  {
+   "area": "Xorazm Region",
+   "geocoded_as": "Khiva, Xorazm Region, 220900, Uzbekistan",
+   "lat": 41.37751,
+   "lon": 60.36346,
+   "name": "Khiva",
+   "osm": {
+    "class": "place",
+    "id": 110260748,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A walled inner town that feels like an open-air museum."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Almaty, Kazakhstan",
+   "lat": 43.23639,
+   "lon": 76.94573,
+   "name": "Almaty",
+   "osm": {
+    "class": "boundary",
+    "id": 2465058,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A green city with mountains close enough for a day hike."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Merzbacher Lake, Ak-Suu District, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.22665,
+   "lon": 79.88039,
+   "name": "Issyk-Kul",
+   "osm": {
+    "class": "water",
+    "id": 27426748,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A huge mountain lake with beaches and hot springs."
+  },
+  {
+   "area": "Sughd Region",
+   "geocoded_as": "Campsite Iskanderkul, Ayni District, Sughd Region, Tajikistan",
+   "lat": 39.08458,
+   "lon": 68.37101,
+   "name": "Iskanderkul",
+   "osm": {
+    "class": "tourism",
+    "id": 2339598386,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A turquoise lake in the Fann Mountains."
+  }
+ ],
+ "plan": {
+  "where": "Central Asia"
+ },
+ "primary_query": "best places to visit in central asia",
+ "query_source": "autocomplete",
+ "region": "Central Asia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "central-asia",
+ "source_hash": "2863dda701a2f23a",
+ "suggested_page": "best-places-to-visit-in-central-asia",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Central Asia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:45:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

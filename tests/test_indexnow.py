@@ -19,6 +19,7 @@ os.environ.pop("RENDER", None)
 sys.path.insert(0, ROOT)
 
 import indexnow
+from sitemap_util import full_sitemap  # noqa: E402
 
 
 class FakeResponse:
@@ -168,7 +169,7 @@ class IndexNowTests(unittest.TestCase):
         )
 
     def test_sitemap_lists_canonical_urls_not_redirect_sources(self):
-        xml = self.client.get("/sitemap.xml").text
+        xml = full_sitemap(self.client).text
         locs = re.findall(r"<loc>([^<]+)</loc>", xml)
         self.assertIn(
             "https://www.tripassembler.com/pages/london-central-premier-inns.html",
@@ -201,7 +202,7 @@ class IndexNowTests(unittest.TestCase):
             self.assertTrue(app.disk_page(source))
             self.assertFalse(app.live_page(source))
             self.assertEqual(app.public_sitemap_slug(source), target)
-            xml = self.client.get("/sitemap.xml").text
+            xml = full_sitemap(self.client).text
             self.assertNotIn("london-budget-hotels.html", xml)
             self.assertIn("london-central-premier-inns.html", xml)
             self.assertEqual(xml.count("london-central-premier-inns.html"), 1)

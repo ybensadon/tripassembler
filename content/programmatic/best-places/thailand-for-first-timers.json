@@ -1,0 +1,166 @@
+{
+ "best_season": "November to February.",
+ "country": "Thailand",
+ "country_codes": [
+  "th"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Thailand",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Bangkok, Chiang Mai, Phuket, Krabi, Ayutthaya and Ko Samui. Bangkok comes first: Temples and markets.",
+   "question": "What are the best places to visit in Thailand for first timers?"
+  },
+  {
+   "answer": "November to February.",
+   "question": "When is the best time to visit Thailand for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,209 km (751 mi) apart, between Chiang Mai and Phuket. Bangkok and Ayutthaya are the closest pair, about 63 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Thailand?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Thailand plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Thailand for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Thailand for First Timers",
+ "intro": "A first trip to Thailand usually links Bangkok, the north and an island.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Thailand for First Timers: Bangkok, Chiang Mai, Phuket and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/thailand-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Bangkok, Thailand",
+   "lat": 13.75249,
+   "lon": 100.49351,
+   "name": "Bangkok",
+   "osm": {
+    "class": "boundary",
+    "id": 92277,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Temples and markets."
+  },
+  {
+   "area": "Mueang Chiang Mai District",
+   "geocoded_as": "Chiang Mai City Municipality, Fa Ham, Mueang Chiang Mai District, Chiang Mai Province, Thailand",
+   "lat": 18.78828,
+   "lon": 98.98588,
+   "name": "Chiang Mai",
+   "osm": {
+    "class": "boundary",
+    "id": 18271830,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Temples and night markets."
+  },
+  {
+   "area": "Phuket Province",
+   "geocoded_as": "Phuket Province, Thailand",
+   "lat": 7.9366,
+   "lon": 98.35293,
+   "name": "Phuket",
+   "osm": {
+    "class": "boundary",
+    "id": 2934604,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Beaches, island trips and plenty of places to stay."
+  },
+  {
+   "area": "Krabi Province",
+   "geocoded_as": "Krabi Province, Thailand",
+   "lat": 8.11117,
+   "lon": 99.10973,
+   "name": "Krabi",
+   "osm": {
+    "class": "boundary",
+    "id": 1908779,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Cliffs and islands."
+  },
+  {
+   "area": "Phra Nakhon Si Ayutthaya Province",
+   "geocoded_as": "Phra Nakhon Si Ayutthaya Province, Thailand",
+   "lat": 14.31895,
+   "lon": 100.51117,
+   "name": "Ayutthaya",
+   "osm": {
+    "class": "boundary",
+    "id": 1908806,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Old capital ruins."
+  },
+  {
+   "area": "Surat Thani Province",
+   "geocoded_as": "Ko Samui, Surat Thani Province, Thailand",
+   "lat": 9.50139,
+   "lon": 99.99562,
+   "name": "Ko Samui",
+   "osm": {
+    "class": "place",
+    "id": 16507025,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Island life with easy flights and many beaches."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Thailand"
+ },
+ "primary_query": "best places to visit in thailand for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "thailand-for-first-timers",
+ "source_hash": "e664da4ac6fc0eac",
+ "suggested_page": "best-places-to-visit-in-thailand-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Thailand for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:18+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   5.612851,
+   20.4648135,
+   97.3438072,
+   105.636812
+  ],
+  "region_query": "Thailand",
+  "status": "verified"
+ }
+}

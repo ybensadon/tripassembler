@@ -18,6 +18,7 @@ os.environ.pop("UNSPLASH_ACCESS_KEY", None)
 sys.path.insert(0, ROOT)
 
 import page_dates  # noqa: E402
+from sitemap_util import full_sitemap  # noqa: E402
 
 BASE = "https://www.tripassembler.com"
 LANDING = {
@@ -122,7 +123,7 @@ class LandingPageTests(unittest.TestCase):
         self.assertNotEqual(ai, itin)
 
     def test_sitemap_lists_landing_pages_with_real_lastmod(self):
-        xml = self.client.get("/sitemap.xml").text
+        xml = full_sitemap(self.client).text
         for path in LANDING:
             with self.subTest(path=path):
                 match = re.search(

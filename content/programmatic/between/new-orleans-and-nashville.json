@@ -1,0 +1,328 @@
+{
+ "best_season": "March to May and September to November.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Nashville, Davidson County, Middle Tennessee, Tennessee, United States",
+  "label": "Nashville",
+  "lat": 36.16228,
+  "lon": -86.7743,
+  "name": "Nashville",
+  "osm": {
+   "id": 197472,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from New Orleans, good stops are Jackson, Tupelo, Florence and Franklin. Jackson comes first: Civil rights history.",
+   "question": "Where should I stop on the drive from New Orleans to Nashville?"
+  },
+  {
+   "answer": "The most direct road route is about 853 km (530 mi), roughly 9 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 966 km (600 mi) and 11 h 55 min of driving.",
+   "question": "How long is the drive from New Orleans to Nashville?"
+  },
+  {
+   "answer": "On this route, Tupelo is the stop closest to halfway, about 613 km (381 mi) from New Orleans by road.",
+   "question": "What is halfway between New Orleans and Nashville?"
+  },
+  {
+   "answer": "March to May and September to November.",
+   "question": "When is the best time to drive from New Orleans to Nashville?"
+  },
+  {
+   "answer": "Yes. Start from New Orleans, set Nashville as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my New Orleans to Nashville road trip?"
+  }
+ ],
+ "h1": "New Orleans to Nashville Road Trip Map",
+ "intro": "The drive from New Orleans to Nashville passes old plantations and the Natchez Trace.",
+ "kind": "between",
+ "meta_description": "New Orleans to Nashville Road Trip Map: Jackson, Tupelo, Florence and more. About 966 km with every stop, each leg mapped with drive times.",
+ "path": "/between/new-orleans-and-nashville",
+ "plan": {
+  "interests": "Road trip with stops: Jackson, Tupelo, Florence, Franklin",
+  "origin": "New Orleans",
+  "travel_mode": "drive",
+  "where": "Nashville"
+ },
+ "primary_query": "new orleans to nashville road trip map",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Baton Rouge",
+   "reason": "detour 226 km off the A-to-B route (limit 213 km)"
+  },
+  {
+   "name": "Natchez",
+   "reason": "detour 271 km off the A-to-B route (limit 213 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 852522,
+  "direct_duration_s": 34740,
+  "distance_m": 965887,
+  "duration_s": 42819,
+  "geometry": [
+   [
+    -90.0624,
+    29.9571
+   ],
+   [
+    -90.4361,
+    30.0888
+   ],
+   [
+    -90.3985,
+    30.2692
+   ],
+   [
+    -90.5326,
+    30.6634
+   ],
+   [
+    -90.4061,
+    31.9156
+   ],
+   [
+    -90.1829,
+    32.2998
+   ],
+   [
+    -89.9598,
+    32.3822
+   ],
+   [
+    -89.6002,
+    32.7477
+   ],
+   [
+    -89.104,
+    33.0806
+   ],
+   [
+    -88.9003,
+    33.2804
+   ],
+   [
+    -88.8485,
+    33.4941
+   ],
+   [
+    -88.657,
+    33.4859
+   ],
+   [
+    -88.7385,
+    33.928
+   ],
+   [
+    -88.7034,
+    34.2576
+   ],
+   [
+    -88.3398,
+    34.2355
+   ],
+   [
+    -88.3138,
+    34.338
+   ],
+   [
+    -88.1229,
+    34.4426
+   ],
+   [
+    -87.7323,
+    34.4885
+   ],
+   [
+    -87.6475,
+    34.6316
+   ],
+   [
+    -87.6773,
+    34.7998
+   ],
+   [
+    -87.5507,
+    34.8598
+   ],
+   [
+    -87.5037,
+    35.0374
+   ],
+   [
+    -87.3494,
+    35.1575
+   ],
+   [
+    -87.2189,
+    35.5467
+   ],
+   [
+    -87.1016,
+    35.63
+   ],
+   [
+    -86.893,
+    35.6428
+   ],
+   [
+    -86.8689,
+    35.9254
+   ],
+   [
+    -86.7744,
+    36.1623
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 300141,
+    "duration_s": 12678,
+    "from": "New Orleans",
+    "to": "Jackson"
+   },
+   {
+    "distance_m": 312802,
+    "duration_s": 13858,
+    "from": "Jackson",
+    "to": "Tupelo"
+   },
+   {
+    "distance_m": 146701,
+    "duration_s": 6912,
+    "from": "Tupelo",
+    "to": "Florence"
+   },
+   {
+    "distance_m": 171840,
+    "duration_s": 7731,
+    "from": "Florence",
+    "to": "Franklin"
+   },
+   {
+    "distance_m": 34402,
+    "duration_s": 1641,
+    "from": "Franklin",
+    "to": "Nashville"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "new-orleans-and-nashville",
+ "source_hash": "e8cdb2dc07330f06",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "New Orleans, Orleans Parish, Louisiana, United States",
+  "label": "New Orleans",
+  "lat": 29.95747,
+  "lon": -90.06295,
+  "name": "New Orleans",
+  "osm": {
+   "id": 131885,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Mississippi",
+   "detour_m": 114262,
+   "geocoded_as": "Jackson, Hinds County, Mississippi, United States",
+   "lat": 32.29987,
+   "lon": -90.18304,
+   "name": "Jackson",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 109847,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Civil rights history."
+  },
+  {
+   "area": "Mississippi",
+   "detour_m": 37462,
+   "geocoded_as": "Tupelo, Lee County, Mississippi, United States",
+   "lat": 34.25761,
+   "lon": -88.70339,
+   "name": "Tupelo",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 7155943,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Elvis's birthplace."
+  },
+  {
+   "area": "Alabama",
+   "detour_m": 0,
+   "geocoded_as": "Florence, Lauderdale County, Alabama, United States",
+   "lat": 34.79981,
+   "lon": -87.67725,
+   "name": "Florence",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 111033,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Music history near the Muscle Shoals studios."
+  },
+  {
+   "area": "Tennessee",
+   "detour_m": 9067,
+   "geocoded_as": "Franklin, Williamson County, Middle Tennessee, Tennessee, United States",
+   "lat": 35.92521,
+   "lon": -86.86894,
+   "name": "Franklin",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 197474,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic main street."
+  }
+ ],
+ "suggested_page": "new-orleans-to-nashville-road-trip",
+ "supporting_queries": [],
+ "title": "New Orleans to Nashville Road Trip Map | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:50:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:50:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

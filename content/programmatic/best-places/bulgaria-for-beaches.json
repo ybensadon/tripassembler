@@ -1,0 +1,156 @@
+{
+ "best_season": "July and August for the warmest sea; June and September for quieter sand.",
+ "country": "Bulgaria",
+ "country_codes": [
+  "bg"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for a beach holiday",
+ "criterion_noun": "a beach trip",
+ "destination": "Bulgaria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Sozopol, Sunny Beach, Golden Sands, Sinemorets and Albena. Sozopol comes first: an old town on a peninsula with two beaches.",
+   "question": "Where to go in Bulgaria for a beach holiday?"
+  },
+  {
+   "answer": "July and August for the warmest sea; June and September for quieter sand.",
+   "question": "When is the best time to visit Bulgaria for a beach holiday?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 146 km (90 mi) apart, between Sinemorets and Albena. Golden Sands and Albena are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bulgaria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bulgaria plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bulgaria for a beach holiday?"
+  }
+ ],
+ "h1": "Where to Go in Bulgaria for a Beach Holiday",
+ "intro": "Bulgaria's Black Sea coast mixes big resorts, old towns and quiet sandy bays.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Bulgaria for a Beach Holiday: Sozopol, Sunny Beach, Golden Sands and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bulgaria-for-beaches",
+ "places": [
+  {
+   "area": "Burgas",
+   "geocoded_as": "Sozopol, Burgas, 8130, Bulgaria",
+   "lat": 42.41816,
+   "lon": 27.69431,
+   "name": "Sozopol",
+   "osm": {
+    "class": "place",
+    "id": 273488867,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "An old town on a peninsula with two beaches."
+  },
+  {
+   "area": "Burgas",
+   "geocoded_as": "Sunny Beach, Към плаж Лазур, Sunny Beach Resort, kv. Kamelia, Nesebar, Burgas, 8240, Bulgaria",
+   "lat": 42.68761,
+   "lon": 27.71259,
+   "name": "Sunny Beach",
+   "osm": {
+    "class": "leisure",
+    "id": 172564874,
+    "kind": "beach_resort",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A long beach and lively resort."
+  },
+  {
+   "area": "Varna",
+   "geocoded_as": "Golden Sands, 9, Varna, Primorski District, Varna, 9007, Bulgaria",
+   "lat": 43.28548,
+   "lon": 28.04405,
+   "name": "Golden Sands",
+   "osm": {
+    "class": "leisure",
+    "id": 533036337,
+    "kind": "resort",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Wide sand near Varna."
+  },
+  {
+   "area": "Burgas",
+   "geocoded_as": "Sinemorets, Tsarevo, Burgas, 8279, Bulgaria",
+   "lat": 42.06105,
+   "lon": 27.97615,
+   "name": "Sinemorets",
+   "osm": {
+    "class": "place",
+    "id": 273880326,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Wild beaches near the Turkish border."
+  },
+  {
+   "area": "Dobrich",
+   "geocoded_as": "Albena Resort, 9, Obrochishte, Balchik, Dobrich, 9343, Bulgaria",
+   "lat": 43.36776,
+   "lon": 28.07718,
+   "name": "Albena",
+   "osm": {
+    "class": "leisure",
+    "id": 252967612,
+    "kind": "resort",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Shallow water for families."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Bulgaria"
+ },
+ "primary_query": "where to go in bulgaria for beach holiday",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Nessebar",
+   "reason": "name mismatch: Nesebar, Burgas, Bulgaria"
+  }
+ ],
+ "selection_tier": "fill",
+ "slug": "bulgaria-for-beaches",
+ "source_hash": "d2caab2a6d34a895",
+ "suggested_page": "best-places-to-visit-in-bulgaria-for-beaches",
+ "supporting_queries": [],
+ "title": "Where to Go in Bulgaria for a Beach Holiday | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:58:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   41.2353678,
+   44.2162232,
+   22.3571459,
+   28.8875409
+  ],
+  "region_query": "Bulgaria",
+  "status": "verified"
+ }
+}

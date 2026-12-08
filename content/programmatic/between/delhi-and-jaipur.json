@@ -1,0 +1,378 @@
+{
+ "best_season": "October to March.",
+ "country": "India",
+ "country_codes": [
+  "in"
+ ],
+ "end": {
+  "country_code": "in",
+  "geocoded_as": "Jaipur, Jaipur Municipal Corporation, Jaipur Tehsil, Jaipur, Rajasthan, 302001, India",
+  "label": "Jaipur",
+  "lat": 26.91546,
+  "lon": 75.81898,
+  "name": "Jaipur",
+  "osm": {
+   "id": 315734346,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Delhi, good stops are Neemrana, Behror, Bhangarh and Amer. Neemrana comes first: a hilltop fort palace.",
+   "question": "What are the best stops between Delhi and Jaipur?"
+  },
+  {
+   "answer": "The most direct road route is about 302 km (187 mi), roughly 3 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 367 km (228 mi) and 5 h 20 min of driving.",
+   "question": "How long is the drive from Delhi to Jaipur?"
+  },
+  {
+   "answer": "On this route, Behror is the stop closest to halfway, about 156 km (97 mi) from Delhi by road.",
+   "question": "What is halfway between Delhi and Jaipur?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Delhi to Jaipur into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Delhi to Jaipur road trip?"
+  },
+  {
+   "answer": "October to March.",
+   "question": "When is the best time to drive from Delhi to Jaipur?"
+  }
+ ],
+ "h1": "Stops Between Delhi and Jaipur",
+ "intro": "The road from Delhi to Jaipur crosses Haryana and Rajasthan, with forts and stepwells.",
+ "kind": "between",
+ "meta_description": "Stops Between Delhi and Jaipur: Neemrana, Behror, Bhangarh and more. About 367 km with every stop, each leg mapped with drive times.",
+ "path": "/between/delhi-and-jaipur",
+ "plan": {
+  "interests": "Road trip with stops: Neemrana, Behror, Bhangarh, Amer",
+  "origin": "Delhi",
+  "travel_mode": "drive",
+  "where": "Jaipur"
+ },
+ "primary_query": "stops between delhi and jaipur",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Gurugram",
+   "reason": "detour 502 km off the A-to-B route (limit 75 km)"
+  },
+  {
+   "name": "Shahpura",
+   "reason": "detour 1260 km off the A-to-B route (limit 75 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 301642,
+  "direct_duration_s": 12418,
+  "distance_m": 367369,
+  "duration_s": 19319,
+  "geometry": [
+   [
+    77.217,
+    28.6667
+   ],
+   [
+    77.1154,
+    28.5374
+   ],
+   [
+    77.0496,
+    28.553
+   ],
+   [
+    76.9689,
+    28.4642
+   ],
+   [
+    76.9616,
+    28.4301
+   ],
+   [
+    76.8129,
+    28.3655
+   ],
+   [
+    76.7886,
+    28.3136
+   ],
+   [
+    76.697,
+    28.3036
+   ],
+   [
+    76.6501,
+    28.2599
+   ],
+   [
+    76.6258,
+    28.2315
+   ],
+   [
+    76.696,
+    28.1658
+   ],
+   [
+    76.455,
+    28.0031
+   ],
+   [
+    76.3979,
+    27.9771
+   ],
+   [
+    76.3857,
+    27.9921
+   ],
+   [
+    76.3979,
+    27.9771
+   ],
+   [
+    76.2852,
+    27.89
+   ],
+   [
+    76.2053,
+    27.7163
+   ],
+   [
+    76.0781,
+    27.5927
+   ],
+   [
+    76.0427,
+    27.4639
+   ],
+   [
+    75.9685,
+    27.3923
+   ],
+   [
+    75.9515,
+    27.3221
+   ],
+   [
+    75.9835,
+    27.2759
+   ],
+   [
+    76.0907,
+    27.2305
+   ],
+   [
+    76.1642,
+    27.2552
+   ],
+   [
+    76.2031,
+    27.2294
+   ],
+   [
+    76.266,
+    27.2243
+   ],
+   [
+    76.2911,
+    27.1945
+   ],
+   [
+    76.3115,
+    27.0928
+   ],
+   [
+    76.2886,
+    27.0961
+   ],
+   [
+    76.3142,
+    27.0854
+   ],
+   [
+    76.2608,
+    27.0385
+   ],
+   [
+    76.2708,
+    27.0134
+   ],
+   [
+    76.1594,
+    27.0551
+   ],
+   [
+    76.0905,
+    27.0218
+   ],
+   [
+    76.0595,
+    27.044
+   ],
+   [
+    75.9004,
+    26.967
+   ],
+   [
+    75.8672,
+    26.9607
+   ],
+   [
+    75.8756,
+    26.9933
+   ],
+   [
+    75.8559,
+    26.9886
+   ],
+   [
+    75.8197,
+    26.9153
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 137971,
+    "duration_s": 6593,
+    "from": "Delhi",
+    "to": "Neemrana"
+   },
+   {
+    "distance_m": 17988,
+    "duration_s": 1023,
+    "from": "Neemrana",
+    "to": "Behror"
+   },
+   {
+    "distance_m": 132892,
+    "duration_s": 6776,
+    "from": "Behror",
+    "to": "Bhangarh"
+   },
+   {
+    "distance_m": 68575,
+    "duration_s": 4153,
+    "from": "Bhangarh",
+    "to": "Amer"
+   },
+   {
+    "distance_m": 9942,
+    "duration_s": 775,
+    "from": "Amer",
+    "to": "Jaipur"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "delhi-and-jaipur",
+ "source_hash": "fc8110b6b16fcde5",
+ "start": {
+  "country_code": "in",
+  "geocoded_as": "Delhi, Old Delhi, Delhi, India",
+  "label": "Delhi",
+  "lat": 28.66645,
+  "lon": 77.21698,
+  "name": "Delhi",
+  "osm": {
+   "id": 21180767,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Rajasthan",
+   "detour_m": 0,
+   "geocoded_as": "Neemrana, Neemrana Tehsil, Kotputli-Behror, Rajasthan, 301705, India",
+   "lat": 27.99216,
+   "lon": 76.38566,
+   "name": "Neemrana",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 3195599865,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A hilltop fort palace."
+  },
+  {
+   "area": "Rajasthan",
+   "detour_m": 0,
+   "geocoded_as": "Behror Tehsil, Kotputli-Behror, Rajasthan, India",
+   "lat": 27.89007,
+   "lon": 76.28582,
+   "name": "Behror",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 9645436,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A highway town with food stops."
+  },
+  {
+   "area": "Rajasthan",
+   "detour_m": 42051,
+   "geocoded_as": "Bhangarh Haunted Fort, SH29A;77, Ramnagar, Gola Ka Bas, Rajgarh Tehsil, Alwar, Rajasthan, 303507, India",
+   "lat": 27.09549,
+   "lon": 76.28775,
+   "name": "Bhangarh",
+   "order": 3,
+   "osm": {
+    "class": "historic",
+    "id": 1036086240,
+    "kind": "castle",
+    "type": "way"
+   },
+   "why": "Ruined fort a detour away."
+  },
+  {
+   "area": "Rajasthan",
+   "detour_m": 0,
+   "geocoded_as": "Amber, Jaipur Municipal Corporation, Amber Tehsil, Jaipur, Rajasthan, 303101, India",
+   "lat": 26.98883,
+   "lon": 75.85589,
+   "name": "Amer",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 316420607,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "The Amber Fort above Jaipur."
+  }
+ ],
+ "suggested_page": "delhi-to-jaipur-road-trip",
+ "supporting_queries": [
+  "delhi to jaipur road trip"
+ ],
+ "title": "Stops Between Delhi and Jaipur | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:10:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:10:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

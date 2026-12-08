@@ -1,0 +1,369 @@
+{
+ "best_season": "May to September.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "end": {
+  "country_code": "gb",
+  "geocoded_as": "City of Edinburgh, Scotland, United Kingdom",
+  "label": "Edinburgh",
+  "lat": 55.95335,
+  "lon": -3.18837,
+  "name": "Edinburgh",
+  "osm": {
+   "id": 1920901,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from London, good stops are Cambridge, Lincoln, York, Durham, Alnwick and Berwick-upon-Tweed. Cambridge comes first: Colleges and punting.",
+   "question": "Where should I stop on the drive from London to Edinburgh?"
+  },
+  {
+   "answer": "The most direct road route is about 649 km (403 mi), roughly 7 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 729 km (453 mi) and 10 h of driving.",
+   "question": "How long is the drive from London to Edinburgh?"
+  },
+  {
+   "answer": "On this route, York is the stop closest to halfway, about 373 km (232 mi) from London by road.",
+   "question": "What is halfway between London and Edinburgh?"
+  },
+  {
+   "answer": "Cambridge: Colleges and punting. Lincoln: A cathedral and castle. York: City walls and the Minster.",
+   "question": "What is there to see between London and Edinburgh?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to drive from London to Edinburgh?"
+  },
+  {
+   "answer": "Yes. Start from London, set Edinburgh as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my London to Edinburgh road trip?"
+  }
+ ],
+ "h1": "London to Edinburgh Road Trip",
+ "intro": "The drive from London to Edinburgh passes cathedral cities, the Yorkshire Dales and Northumberland.",
+ "kind": "between",
+ "meta_description": "London to Edinburgh Road Trip: Cambridge, Lincoln, York and more. About 729 km with every stop, each leg mapped with drive times.",
+ "path": "/between/london-and-edinburgh",
+ "plan": {
+  "interests": "Road trip with stops: Cambridge, Lincoln, York, Durham",
+  "origin": "London",
+  "travel_mode": "drive",
+  "where": "Edinburgh"
+ },
+ "primary_query": "london to edinburgh road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 648930,
+  "direct_duration_s": 28318,
+  "distance_m": 728624,
+  "duration_s": 36116,
+  "geometry": [
+   [
+    -0.1278,
+    51.5075
+   ],
+   [
+    0.0428,
+    51.5762
+   ],
+   [
+    0.2222,
+    51.9025
+   ],
+   [
+    0.1389,
+    52.1973
+   ],
+   [
+    -0.2435,
+    52.3091
+   ],
+   [
+    -0.2969,
+    52.5131
+   ],
+   [
+    -0.5912,
+    52.7096
+   ],
+   [
+    -0.789,
+    53.0941
+   ],
+   [
+    -0.5404,
+    53.2295
+   ],
+   [
+    -0.5581,
+    53.5433
+   ],
+   [
+    -0.9887,
+    53.5908
+   ],
+   [
+    -1.0741,
+    53.9659
+   ],
+   [
+    -1.3789,
+    54.0092
+   ],
+   [
+    -1.6618,
+    54.3971
+   ],
+   [
+    -1.7471,
+    54.6685
+   ],
+   [
+    -1.6526,
+    54.6607
+   ],
+   [
+    -1.5147,
+    54.739
+   ],
+   [
+    -1.5613,
+    54.9032
+   ],
+   [
+    -1.6981,
+    54.9656
+   ],
+   [
+    -1.6284,
+    55.0366
+   ],
+   [
+    -1.7248,
+    55.1653
+   ],
+   [
+    -1.7072,
+    55.4132
+   ],
+   [
+    -2.0027,
+    55.7692
+   ],
+   [
+    -2.0786,
+    55.843
+   ],
+   [
+    -2.3127,
+    55.883
+   ],
+   [
+    -2.5039,
+    55.9874
+   ],
+   [
+    -3.0533,
+    55.9243
+   ],
+   [
+    -3.1885,
+    55.9534
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 93768,
+    "duration_s": 5422,
+    "from": "London",
+    "to": "Cambridge"
+   },
+   {
+    "distance_m": 163921,
+    "duration_s": 7047,
+    "from": "Cambridge",
+    "to": "Lincoln"
+   },
+   {
+    "distance_m": 114993,
+    "duration_s": 6038,
+    "from": "Lincoln",
+    "to": "York"
+   },
+   {
+    "distance_m": 104835,
+    "duration_s": 5266,
+    "from": "York",
+    "to": "Durham"
+   },
+   {
+    "distance_m": 111201,
+    "duration_s": 5493,
+    "from": "Durham",
+    "to": "Alnwick"
+   },
+   {
+    "distance_m": 48391,
+    "duration_s": 2414,
+    "from": "Alnwick",
+    "to": "Berwick-upon-Tweed"
+   },
+   {
+    "distance_m": 91515,
+    "duration_s": 4436,
+    "from": "Berwick-upon-Tweed",
+    "to": "Edinburgh"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "london-and-edinburgh",
+ "source_hash": "0856721ece13a9d1",
+ "start": {
+  "country_code": "gb",
+  "geocoded_as": "Greater London, England, United Kingdom",
+  "label": "London",
+  "lat": 51.50745,
+  "lon": -0.12777,
+  "name": "London",
+  "osm": {
+   "id": 175342,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "England",
+   "detour_m": 16930,
+   "geocoded_as": "Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England, United Kingdom",
+   "lat": 52.19758,
+   "lon": 0.13915,
+   "name": "Cambridge",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 295355,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Colleges and punting."
+  },
+  {
+   "area": "England",
+   "detour_m": 42914,
+   "geocoded_as": "Lincoln, Lincolnshire, Greater Lincolnshire, England, LN2 1DA, United Kingdom",
+   "lat": 53.22935,
+   "lon": -0.54048,
+   "name": "Lincoln",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 10671639,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A cathedral and castle."
+  },
+  {
+   "area": "England",
+   "detour_m": 20248,
+   "geocoded_as": "York, York and North Yorkshire, England, United Kingdom",
+   "lat": 53.96566,
+   "lon": -1.07431,
+   "name": "York",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 134353,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "City walls and the Minster."
+  },
+  {
+   "area": "England",
+   "detour_m": 0,
+   "geocoded_as": "County Durham, North East, England, United Kingdom",
+   "lat": 54.66667,
+   "lon": -1.75,
+   "name": "Durham",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 88067,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A cathedral above a river."
+  },
+  {
+   "area": "England",
+   "detour_m": 1731,
+   "geocoded_as": "Alnwick, Northumberland, North East, England, United Kingdom",
+   "lat": 55.41334,
+   "lon": -1.70724,
+   "name": "Alnwick",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 8418485,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A castle and gardens."
+  },
+  {
+   "area": "England",
+   "detour_m": 0,
+   "geocoded_as": "Berwick-upon-Tweed, Northumberland, North East, England, United Kingdom",
+   "lat": 55.76924,
+   "lon": -2.00265,
+   "name": "Berwick-upon-Tweed",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 8417817,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Walls by the border."
+  }
+ ],
+ "suggested_page": "london-to-edinburgh-road-trip",
+ "supporting_queries": [
+  "best places to stop between london and edinburgh"
+ ],
+ "title": "London to Edinburgh Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:19:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:19:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

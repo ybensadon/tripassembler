@@ -1,0 +1,166 @@
+{
+ "best_season": "June to August for long days; winter for northern lights.",
+ "country": "Sweden",
+ "country_codes": [
+  "se"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Sweden",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Abisko National Park, Stockholm Archipelago, High Coast, Lapland, Gotland and Dalarna. Abisko National Park comes first: Mountains and auroras.",
+   "question": "What are the best places in Sweden for nature lovers?"
+  },
+  {
+   "answer": "June to August for long days; winter for northern lights.",
+   "question": "When is the best time to visit Sweden for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,216 km (755 mi) apart, between Abisko National Park and Gotland. Stockholm Archipelago and Gotland are the closest pair, about 214 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sweden?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sweden plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sweden for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Sweden for Nature Lovers",
+ "intro": "Sweden's nature ranges from Arctic mountains to islands and forests.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Sweden for Nature Lovers: Abisko National Park, Stockholm Archipelago and more, with why each fits, a map and when to go.",
+ "path": "/best-places/sweden-for-nature-lovers",
+ "places": [
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Abisko, Kiruna kommun, Norrbotten County, 981 07, Sweden",
+   "lat": 68.35017,
+   "lon": 18.83001,
+   "name": "Abisko National Park",
+   "osm": {
+    "class": "place",
+    "id": 388483157,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Mountains and auroras."
+  },
+  {
+   "area": "Stockholm County",
+   "geocoded_as": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+   "lat": 59.32512,
+   "lon": 18.07109,
+   "name": "Stockholm Archipelago",
+   "osm": {
+    "class": "place",
+    "id": 25929985,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Thousands of islands."
+  },
+  {
+   "area": "Västernorrland County",
+   "geocoded_as": "Höga Kusten Bridge, Högakustenbron, Mörtsal, Utansjö, Nora District, Kramfors kommun, Västernorrland County, 872 94, Sweden",
+   "lat": 62.79797,
+   "lon": 17.9384,
+   "name": "High Coast",
+   "osm": {
+    "class": "tourism",
+    "id": 5402129723,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Coastal cliffs, forests and islands on a UNESCO-listed uplifted coastline."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Lapland View Lodge, Övertorneå kommun, Norrbotten County, Sweden",
+   "lat": 66.31211,
+   "lon": 23.61055,
+   "name": "Lapland",
+   "osm": {
+    "class": "landuse",
+    "id": 1378968064,
+    "kind": "commercial",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Wild Arctic landscapes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gotland, Sweden",
+   "lat": 57.41748,
+   "lon": 18.53696,
+   "name": "Gotland",
+   "osm": {
+    "class": "place",
+    "id": 5176205,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Limestone sea stacks, quiet beaches and cycling between old churches."
+  },
+  {
+   "area": "Dalarna County",
+   "geocoded_as": "Dalarna County, Sweden",
+   "lat": 61.06038,
+   "lon": 14.21512,
+   "name": "Dalarna",
+   "osm": {
+    "class": "boundary",
+    "id": 52834,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Lakes and forests."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Sweden"
+ },
+ "primary_query": "best places to visit in sweden for nature",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "sweden-for-nature-lovers",
+ "source_hash": "e1eff0aa47a8de09",
+ "suggested_page": "best-places-to-visit-in-sweden-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Sweden for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:00:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   55.1370957,
+   69.0599735,
+   10.5935025,
+   24.177685
+  ],
+  "region_query": "Sweden",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "December to February for snow and markets.",
+ "country": "Poland",
+ "country_codes": [
+  "pl"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Poland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Zakopane, Krakow, Wrocław, Karpacz, Gdańsk and Białowieża Forest. Zakopane comes first: the Tatras in snow.",
+   "question": "What are the best places to visit in Poland in winter?"
+  },
+  {
+   "answer": "December to February for snow and markets.",
+   "question": "What is Poland like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 598 km (372 mi) apart, between Karpacz and Białowieża Forest. Zakopane and Krakow are the closest pair, about 85 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Poland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Poland plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Poland in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Poland in Winter",
+ "intro": "Poland in winter brings snowy mountains, Christmas markets and warm food.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Poland in Winter: Zakopane, Krakow, Wrocław and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/poland-in-winter",
+ "places": [
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Zakopane, Tatra County, Lesser Poland Voivodeship, Poland",
+   "lat": 49.29691,
+   "lon": 19.95048,
+   "name": "Zakopane",
+   "osm": {
+    "class": "boundary",
+    "id": 2431742,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Tatras in snow."
+  },
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Kraków, Lesser Poland Voivodeship, Poland",
+   "lat": 50.06195,
+   "lon": 19.93686,
+   "name": "Krakow",
+   "osm": {
+    "class": "boundary",
+    "id": 449696,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Winter markets in the main square and a historic old town."
+  },
+  {
+   "area": "Lower Silesian Voivodeship",
+   "geocoded_as": "Wrocław, Lower Silesian Voivodeship, Poland",
+   "lat": 51.12631,
+   "lon": 16.9782,
+   "name": "Wrocław",
+   "osm": {
+    "class": "boundary",
+    "id": 2805691,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Lights and markets."
+  },
+  {
+   "area": "Lower Silesian Voivodeship",
+   "geocoded_as": "Karpacz, Karkonosze County, Lower Silesian Voivodeship, 58-540, Poland",
+   "lat": 50.764,
+   "lon": 15.7452,
+   "name": "Karpacz",
+   "osm": {
+    "class": "boundary",
+    "id": 2935505,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Ski slopes and snowy walks in the Karkonosze."
+  },
+  {
+   "area": "Pomeranian Voivodeship",
+   "geocoded_as": "Gdansk, Gdańsk, Pomeranian Voivodeship, Poland",
+   "lat": 54.37069,
+   "lon": 18.61298,
+   "name": "Gdańsk",
+   "osm": {
+    "class": "boundary",
+    "id": 2597485,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A Christmas market."
+  },
+  {
+   "area": "Podlachia Voivodeship",
+   "geocoded_as": "Bialowieza, gmina Białowieża, Hajnówka County, Podlachia Voivodeship, 17-230, Poland",
+   "lat": 52.70274,
+   "lon": 23.85126,
+   "name": "Białowieża Forest",
+   "osm": {
+    "class": "boundary",
+    "id": 6713413,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Bison in the snow."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Poland"
+ },
+ "primary_query": "best places to visit in poland in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "poland-in-winter",
+ "source_hash": "1b83ba44d588d08d",
+ "suggested_page": "best-places-to-visit-in-poland-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Poland in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:09+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   49.0020468,
+   55.03605,
+   14.0696389,
+   24.145783
+  ],
+  "region_query": "Poland",
+  "status": "verified"
+ }
+}

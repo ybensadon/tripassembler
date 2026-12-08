@@ -1,0 +1,166 @@
+{
+ "best_season": "November to April is the dry season with calm water and good visibility.",
+ "country": "Maldives",
+ "country_codes": [
+  "mv"
+ ],
+ "criterion": "water-sports",
+ "criterion_label": "for water sports",
+ "criterion_noun": "water sports",
+ "destination": "Maldives",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Maafushi, Baa Atoll, Ari Atoll, Thulusdhoo, Fuvahmulah and Dhigurah. Maafushi comes first: Budget-friendly snorkel and dive trips.",
+   "question": "What are the best places in the Maldives for water sports?"
+  },
+  {
+   "answer": "November to April is the dry season with calm water and good visibility.",
+   "question": "When is the best time to visit Maldives for water sports?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 610 km (379 mi) apart, between Baa Atoll and Fuvahmulah. Ari Atoll and Dhigurah are the closest pair, about 41 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Maldives?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Maldives plan made for water sports, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Maldives for water sports?"
+  }
+ ],
+ "h1": "Best Places in the Maldives for Water Sports",
+ "intro": "The Maldives are made for water sports, with reefs, mantas and surf breaks.",
+ "kind": "best-places",
+ "meta_description": "Best Places in the Maldives for Water Sports: Maafushi, Baa Atoll, Ari Atoll and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/maldives-for-water-sports",
+ "places": [
+  {
+   "area": "Malé Atoll",
+   "geocoded_as": "Maafushi, Malé Atoll, 08090, Maldives",
+   "lat": 3.94116,
+   "lon": 73.49001,
+   "name": "Maafushi",
+   "osm": {
+    "class": "place",
+    "id": 9328389,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Budget-friendly snorkel and dive trips."
+  },
+  {
+   "area": "South Maalhosmadulu",
+   "geocoded_as": "Baa Atoll, South Maalhosmadulu, Maldives",
+   "lat": 5.18518,
+   "lon": 73.10369,
+   "name": "Baa Atoll",
+   "osm": {
+    "class": "place",
+    "id": 5993591,
+    "kind": "atoll",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Manta rays at Hanifaru Bay."
+  },
+  {
+   "area": "North Ari Atoll",
+   "geocoded_as": "Ari Atoll, North Ari Atoll, Maldives",
+   "lat": 3.88108,
+   "lon": 72.83175,
+   "name": "Ari Atoll",
+   "osm": {
+    "class": "natural",
+    "id": 671807122,
+    "kind": "atoll",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Whale shark sightings in the south of the atoll."
+  },
+  {
+   "area": "Malé Atoll",
+   "geocoded_as": "Thulusdhoo, Malé Atoll, 08040, Maldives",
+   "lat": 4.3734,
+   "lon": 73.64853,
+   "name": "Thulusdhoo",
+   "osm": {
+    "class": "place",
+    "id": 19882192,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Surf breaks close to Malé."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Fuvahmulah, Maldives",
+   "lat": -0.29484,
+   "lon": 73.42406,
+   "name": "Fuvahmulah",
+   "osm": {
+    "class": "place",
+    "id": 223971265,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Diving with tiger sharks."
+  },
+  {
+   "area": "South Ari Atoll",
+   "geocoded_as": "Dhigurah, South Ari Atoll, 00070, Maldives",
+   "lat": 3.52535,
+   "lon": 72.92298,
+   "name": "Dhigurah",
+   "osm": {
+    "class": "place",
+    "id": 19882064,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Snorkeling and long sandbanks."
+  }
+ ],
+ "plan": {
+  "interests": "water sports, snorkeling, surfing",
+  "where": "Maldives"
+ },
+ "primary_query": "best places in maldives for snorkeling",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "maldives-for-water-sports",
+ "source_hash": "3d21838a843fbf69",
+ "suggested_page": "best-places-to-visit-in-maldives-for-water-sports",
+ "supporting_queries": [],
+ "title": "Best Places in the Maldives for Water Sports | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:56:31+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -0.9074935,
+   7.3106246,
+   72.3554187,
+   73.9700962
+  ],
+  "region_query": "Maldives",
+  "status": "verified"
+ }
+}

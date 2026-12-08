@@ -1,0 +1,410 @@
+{
+ "best_season": "May to October.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Boston, Suffolk County, Massachusetts, United States",
+  "label": "Boston",
+  "lat": 42.35883,
+  "lon": -71.05783,
+  "name": "Boston",
+  "osm": {
+   "id": 2315704,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from New York, good stops are New Haven, Old Saybrook, Newport and Providence. New Haven comes first: Yale's campus and the city's famous pizza.",
+   "question": "Where should I stop on the drive from New York to Boston?"
+  },
+  {
+   "answer": "The most direct road route is about 344 km (214 mi), roughly 4 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 429 km (267 mi) and 6 h 10 min of driving.",
+   "question": "How long is the drive from New York to Boston?"
+  },
+  {
+   "answer": "On this route, Old Saybrook is the stop closest to halfway, about 178 km (111 mi) from New York by road.",
+   "question": "What is halfway between New York and Boston?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from New York to Boston into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a New York to Boston road trip?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from New York to Boston?"
+  }
+ ],
+ "h1": "New York to Boston Road Trip Stops",
+ "intro": "The drive from New York to Boston follows the Connecticut and Rhode Island coast.",
+ "kind": "between",
+ "meta_description": "New York to Boston Road Trip Stops: New Haven, Old Saybrook, Newport and more. About 429 km with every stop, each leg mapped with drive times.",
+ "path": "/between/new-york-and-boston",
+ "plan": {
+  "interests": "Road trip with stops: New Haven, Old Saybrook, Newport, Providence",
+  "origin": "New York",
+  "travel_mode": "drive",
+  "where": "Boston"
+ },
+ "primary_query": "new york to boston road trip stops",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Mystic",
+   "reason": "detour 3593 km off the A-to-B route (limit 85 km)"
+  },
+  {
+   "name": "Westerly",
+   "reason": "detour 1779 km off the A-to-B route (limit 85 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 343625,
+  "direct_duration_s": 16839,
+  "distance_m": 429254,
+  "duration_s": 22284,
+  "geometry": [
+   [
+    -74.0057,
+    40.7121
+   ],
+   [
+    -73.9779,
+    40.712
+   ],
+   [
+    -73.9311,
+    40.8013
+   ],
+   [
+    -73.8254,
+    40.8346
+   ],
+   [
+    -73.8148,
+    40.8861
+   ],
+   [
+    -73.7226,
+    40.9741
+   ],
+   [
+    -73.4678,
+    41.0745
+   ],
+   [
+    -73.4285,
+    41.1046
+   ],
+   [
+    -73.3204,
+    41.121
+   ],
+   [
+    -73.2275,
+    41.1679
+   ],
+   [
+    -73.1521,
+    41.1754
+   ],
+   [
+    -73.0661,
+    41.2352
+   ],
+   [
+    -73.0186,
+    41.2403
+   ],
+   [
+    -72.9248,
+    41.3085
+   ],
+   [
+    -72.8647,
+    41.2817
+   ],
+   [
+    -72.7513,
+    41.2969
+   ],
+   [
+    -72.5376,
+    41.2874
+   ],
+   [
+    -72.3814,
+    41.3043
+   ],
+   [
+    -72.3762,
+    41.2918
+   ],
+   [
+    -72.3559,
+    41.3175
+   ],
+   [
+    -72.2497,
+    41.3255
+   ],
+   [
+    -72.1935,
+    41.3746
+   ],
+   [
+    -72.0489,
+    41.359
+   ],
+   [
+    -71.8802,
+    41.3872
+   ],
+   [
+    -71.6944,
+    41.5095
+   ],
+   [
+    -71.6553,
+    41.6
+   ],
+   [
+    -71.6105,
+    41.5791
+   ],
+   [
+    -71.5017,
+    41.5792
+   ],
+   [
+    -71.4678,
+    41.5281
+   ],
+   [
+    -71.3713,
+    41.526
+   ],
+   [
+    -71.3138,
+    41.4898
+   ],
+   [
+    -71.371,
+    41.5261
+   ],
+   [
+    -71.4667,
+    41.5325
+   ],
+   [
+    -71.5042,
+    41.5831
+   ],
+   [
+    -71.4702,
+    41.718
+   ],
+   [
+    -71.4027,
+    41.7985
+   ],
+   [
+    -71.4127,
+    41.8239
+   ],
+   [
+    -71.4,
+    41.8702
+   ],
+   [
+    -71.3362,
+    41.9125
+   ],
+   [
+    -71.2885,
+    42.0023
+   ],
+   [
+    -71.2476,
+    42.0351
+   ],
+   [
+    -71.222,
+    42.0799
+   ],
+   [
+    -71.2231,
+    42.1309
+   ],
+   [
+    -71.1404,
+    42.205
+   ],
+   [
+    -71.0752,
+    42.2031
+   ],
+   [
+    -71.0208,
+    42.2264
+   ],
+   [
+    -71.0503,
+    42.2723
+   ],
+   [
+    -71.0578,
+    42.3588
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 127685,
+    "duration_s": 7167,
+    "from": "New York",
+    "to": "New Haven"
+   },
+   {
+    "distance_m": 50218,
+    "duration_s": 2364,
+    "from": "New Haven",
+    "to": "Old Saybrook"
+   },
+   {
+    "distance_m": 117509,
+    "duration_s": 5775,
+    "from": "Old Saybrook",
+    "to": "Newport"
+   },
+   {
+    "distance_m": 54351,
+    "duration_s": 2947,
+    "from": "Newport",
+    "to": "Providence"
+   },
+   {
+    "distance_m": 79491,
+    "duration_s": 4030,
+    "from": "Providence",
+    "to": "Boston"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "new-york-and-boston",
+ "source_hash": "f736af336411b898",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "New York, United States",
+  "label": "New York",
+  "lat": 40.71273,
+  "lon": -74.00602,
+  "name": "New York",
+  "osm": {
+   "id": 175905,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Connecticut",
+   "detour_m": 4311,
+   "geocoded_as": "New Haven, South Central Connecticut Planning Region, Connecticut, United States",
+   "lat": 41.30821,
+   "lon": -72.92505,
+   "name": "New Haven",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 270191,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Yale's campus and the city's famous pizza."
+  },
+  {
+   "area": "Connecticut",
+   "detour_m": 33544,
+   "geocoded_as": "Old Saybrook, Lower Connecticut River Valley Planning Region, Connecticut, 06475, United States",
+   "lat": 41.29177,
+   "lon": -72.3762,
+   "name": "Old Saybrook",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11059428,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A river mouth town."
+  },
+  {
+   "area": "Rhode Island",
+   "detour_m": 60229,
+   "geocoded_as": "Newport, Newport County, Rhode Island, 02840, United States",
+   "lat": 41.48998,
+   "lon": -71.31377,
+   "name": "Newport",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 191230,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Gilded Age mansions and the Cliff Walk."
+  },
+  {
+   "area": "Rhode Island",
+   "detour_m": 29313,
+   "geocoded_as": "Providence, Providence County, Rhode Island, United States",
+   "lat": 41.82399,
+   "lon": -71.41283,
+   "name": "Providence",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 191210,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A river city with WaterFire nights and a lively food scene."
+  }
+ ],
+ "suggested_page": "new-york-to-boston-road-trip",
+ "supporting_queries": [
+  "new york to boston road trip"
+ ],
+ "title": "New York to Boston Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:15:10+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:15:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

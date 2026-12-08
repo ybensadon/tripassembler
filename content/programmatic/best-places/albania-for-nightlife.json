@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for beach clubs; Tirana is lively all year.",
+ "country": "Albania",
+ "country_codes": [
+  "al"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Albania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tirana, Ksamil, Dhërmi, Sarandë, Durrës and Vlorë. Tirana comes first: the Blloku area bars.",
+   "question": "What are the best places in Albania for nightlife?"
+  },
+  {
+   "answer": "June to September for beach clubs; Tirana is lively all year.",
+   "question": "When is the best time to visit Albania for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 178 km (111 mi) apart, between Ksamil and Durrës. Ksamil and Sarandë are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Albania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Albania plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Albania for nightlife?"
+  }
+ ],
+ "h1": "Best Places in Albania for Nightlife",
+ "intro": "Albania's nightlife runs from Tirana's bars to beach clubs on the coast.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Albania for Nightlife: Tirana, Ksamil, Dhërmi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/albania-for-nightlife",
+ "places": [
+  {
+   "area": "Tirana County",
+   "geocoded_as": "Tirana, Tirana Municipality, Tirana County, 1001-1028, Albania",
+   "lat": 41.32838,
+   "lon": 19.81798,
+   "name": "Tirana",
+   "osm": {
+    "class": "boundary",
+    "id": 1250106,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Blloku area bars."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Ksamil, Bashkia Sarandë, Vlorë County, 9706, Albania",
+   "lat": 39.77014,
+   "lon": 20.00379,
+   "name": "Ksamil",
+   "osm": {
+    "class": "boundary",
+    "id": 1255537,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Summer beach bars."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Dhërmi, Himarë, Bashkia Himarë, Vlorë County, 9425, Albania",
+   "lat": 40.1512,
+   "lon": 19.64141,
+   "name": "Dhërmi",
+   "osm": {
+    "class": "place",
+    "id": 713605581,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Summer beach parties and bars on the Riviera, livelier in July and August."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Saranda, Bashkia Sarandë, Vlorë County, 9701, Albania",
+   "lat": 39.87522,
+   "lon": 20.00653,
+   "name": "Sarandë",
+   "osm": {
+    "class": "boundary",
+    "id": 1255541,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A seafront strip."
+  },
+  {
+   "area": "Durrës County",
+   "geocoded_as": "Durrës, Durrës County, Albania",
+   "lat": 41.31325,
+   "lon": 19.44623,
+   "name": "Durrës",
+   "osm": {
+    "class": "boundary",
+    "id": 1249871,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Beach bars near the capital."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Vlora, Bashkia Vlorë, Vlorë County, 9401-9403, Albania",
+   "lat": 40.47076,
+   "lon": 19.49127,
+   "name": "Vlorë",
+   "osm": {
+    "class": "boundary",
+    "id": 1255534,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A promenade with bars."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Albania"
+ },
+ "primary_query": "best places in albania for nightlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "albania-for-nightlife",
+ "source_hash": "cf7e7494ae06f6f9",
+ "suggested_page": "best-places-to-visit-in-albania-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in Albania for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:52:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   39.640394,
+   42.6610848,
+   19.0009866,
+   21.0574335
+  ],
+  "region_query": "Albania",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "best_season": "November to April.",
+ "country": "Mexico",
+ "country_codes": [
+  "mx"
+ ],
+ "criterion": "budget",
+ "criterion_label": "on a budget",
+ "criterion_noun": "a budget trip",
+ "destination": "Mexico",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Oaxaca, San Cristóbal de las Casas, Guanajuato, Puerto Escondido, Mérida and Bacalar. Oaxaca comes first: Markets and cheap food.",
+   "question": "What are the best places to visit in Mexico on a budget?"
+  },
+  {
+   "answer": "November to April.",
+   "question": "When is the best time to visit Mexico on a budget?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,314 km (816 mi) apart, between Guanajuato and Bacalar. Oaxaca and Puerto Escondido are the closest pair, about 140 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mexico?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mexico plan made for a budget trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mexico on a budget?"
+  }
+ ],
+ "h1": "Best Places to Visit in Mexico on a Budget",
+ "intro": "Mexico can be very good value, especially inland.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Mexico on a Budget: Oaxaca, San Cristóbal de las Casas and more, with why each fits, a map and when to go.",
+ "path": "/best-places/mexico-on-a-budget",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Oaxaca, Mexico",
+   "lat": 17.0,
+   "lon": -96.5,
+   "name": "Oaxaca",
+   "osm": {
+    "class": "boundary",
+    "id": 2529822,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Markets and cheap food."
+  },
+  {
+   "area": "Chiapas",
+   "geocoded_as": "San Cristóbal de las Casas, Chiapas, 29200, Mexico",
+   "lat": 16.73538,
+   "lon": -92.63873,
+   "name": "San Cristóbal de las Casas",
+   "osm": {
+    "class": "place",
+    "id": 269911011,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A highland town."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Guanajuato, Mexico",
+   "lat": 20.9877,
+   "lon": -101.0,
+   "name": "Guanajuato",
+   "osm": {
+    "class": "boundary",
+    "id": 2340909,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Colorful streets."
+  },
+  {
+   "area": "Oaxaca",
+   "geocoded_as": "Puerto Escondido, San Pedro Mixtepec, Oaxaca, 71800, Mexico",
+   "lat": 15.86933,
+   "lon": -97.07264,
+   "name": "Puerto Escondido",
+   "osm": {
+    "class": "place",
+    "id": 458608856,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Surf and hostels."
+  },
+  {
+   "area": "Yucatán",
+   "geocoded_as": "Mérida, Yucatán, 97000, Mexico",
+   "lat": 20.96708,
+   "lon": -89.62374,
+   "name": "Mérida",
+   "osm": {
+    "class": "place",
+    "id": 269908858,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Cheap eats, free events and an easy base for cenotes."
+  },
+  {
+   "area": "Quintana Roo",
+   "geocoded_as": "Bacalar, Quintana Roo, Mexico",
+   "lat": 18.94079,
+   "lon": -88.61643,
+   "name": "Bacalar",
+   "osm": {
+    "class": "boundary",
+    "id": 5961441,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A lagoon of blue water with affordable stays."
+  }
+ ],
+ "plan": {
+  "budget": "Budget",
+  "interests": "backpacking",
+  "where": "Mexico"
+ },
+ "primary_query": "best places to visit in mexico on a budget",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "mexico-on-a-budget",
+ "source_hash": "69b188dd155c24f1",
+ "suggested_page": "best-places-to-visit-in-mexico-on-a-budget",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Mexico on a Budget | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:12+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   14.3811832,
+   32.7187133,
+   -118.599188,
+   -86.493266
+  ],
+  "region_query": "Mexico",
+  "status": "verified"
+ }
+}

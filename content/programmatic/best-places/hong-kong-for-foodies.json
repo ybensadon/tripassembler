@@ -1,0 +1,166 @@
+{
+ "best_season": "October to December for clear, cooler days.",
+ "country": "Hong Kong",
+ "country_codes": [
+  "cn"
+ ],
+ "criterion": "food",
+ "criterion_label": "for foodies",
+ "criterion_noun": "food lovers",
+ "destination": "Hong Kong",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Sham Shui Po, Mong Kok, Central, Sai Kung, Lamma Island and Temple Street Night Market. Sham Shui Po comes first: Street food and old-school snacks.",
+   "question": "What are the best places in Hong Kong for foodies?"
+  },
+  {
+   "answer": "October to December for clear, cooler days.",
+   "question": "When is the best time to visit Hong Kong for foodies?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 23 km (14 mi) apart, between Sai Kung and Lamma Island. Sham Shui Po and Mong Kok are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Hong Kong?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Hong Kong plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Hong Kong for foodies?"
+  }
+ ],
+ "h1": "Best Places in Hong Kong for Foodies",
+ "intro": "Hong Kong is a food city, with dim sum halls, street stalls and seafood villages.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Hong Kong for Foodies: Sham Shui Po, Mong Kok, Central and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/hong-kong-for-foodies",
+ "places": [
+  {
+   "area": "Kowloon",
+   "geocoded_as": "Sham Shui Po, Sham Shui Po District, Kowloon, Hong Kong, China",
+   "lat": 22.32976,
+   "lon": 114.16085,
+   "name": "Sham Shui Po",
+   "osm": {
+    "class": "place",
+    "id": 2621314796,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Street food and old-school snacks."
+  },
+  {
+   "area": "Kowloon",
+   "geocoded_as": "Mong Kok, Yau Tsim Mong District, Kowloon, Hong Kong, China",
+   "lat": 22.32042,
+   "lon": 114.16981,
+   "name": "Mong Kok",
+   "osm": {
+    "class": "place",
+    "id": 1295654855,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Night market bites."
+  },
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Central, Central District, Hong Kong Island, Hong Kong, China",
+   "lat": 22.28183,
+   "lon": 114.15828,
+   "name": "Central",
+   "osm": {
+    "class": "place",
+    "id": 26412835,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Dim sum and noodle shops."
+  },
+  {
+   "area": "Hong Kong",
+   "geocoded_as": "Sai Kung, Hong Kong, China",
+   "lat": 22.38225,
+   "lon": 114.27283,
+   "name": "Sai Kung",
+   "osm": {
+    "class": "place",
+    "id": 1809087008,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Seafood by the harbor."
+  },
+  {
+   "area": "New Territories",
+   "geocoded_as": "Lamma Island, New Territories, Hong Kong, China",
+   "lat": 22.20945,
+   "lon": 114.14973,
+   "name": "Lamma Island",
+   "osm": {
+    "class": "place",
+    "id": 12926172,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Island seafood restaurants."
+  },
+  {
+   "area": "Kowloon",
+   "geocoded_as": "Temple Street, Kwun Chung, Yau Ma Tei, Yau Tsim Mong District, Kowloon, Hong Kong, China",
+   "lat": 22.30418,
+   "lon": 114.16972,
+   "name": "Temple Street Night Market",
+   "osm": {
+    "class": "tourism",
+    "id": 4780310523,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Clay-pot rice at night."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Hong Kong"
+ },
+ "primary_query": "best places in hong kong for food",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "hong-kong-for-foodies",
+ "source_hash": "9a4299137ce13ba4",
+ "suggested_page": "best-places-to-visit-in-hong-kong-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places in Hong Kong for Foodies | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:57:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   22.1367222,
+   22.5683333,
+   113.8171111,
+   114.5024444
+  ],
+  "region_query": "Hong Kong",
+  "status": "verified"
+ }
+}

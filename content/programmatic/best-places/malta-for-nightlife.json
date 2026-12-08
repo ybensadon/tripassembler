@@ -1,0 +1,156 @@
+{
+ "best_season": "June to September for open-air clubs; Valletta is lively all year.",
+ "country": "Malta",
+ "country_codes": [
+  "mt"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Malta",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Valletta, Sliema, St. Julian's, Bugibba and Victoria. Valletta comes first: Wine bars in old streets.",
+   "question": "Where to go in Malta for nightlife?"
+  },
+  {
+   "answer": "June to September for open-air clubs; Valletta is lively all year.",
+   "question": "When is the best time to visit Malta for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 29 km (18 mi) apart, between Valletta and Victoria. Sliema and St. Julian's are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malta?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malta plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malta for nightlife?"
+  }
+ ],
+ "h1": "Where to Go in Malta for Nightlife",
+ "intro": "Malta's nightlife centers on Paceville, with quieter bars in Valletta and Sliema.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Malta for Nightlife: Valletta, Sliema, St. Julian's and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malta-for-nightlife",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Valletta, Port Region, Malta",
+   "lat": 35.899,
+   "lon": 14.51366,
+   "name": "Valletta",
+   "osm": {
+    "class": "boundary",
+    "id": 7510580,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Wine bars in old streets."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sliema, Eastern Region, Malta",
+   "lat": 35.91276,
+   "lon": 14.50207,
+   "name": "Sliema",
+   "osm": {
+    "class": "boundary",
+    "id": 6172199,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Seafront bars and a promenade a short walk from the clubs of St Julian's."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Saint Julian's, Eastern Region, Malta",
+   "lat": 35.91992,
+   "lon": 14.48771,
+   "name": "St. Julian's",
+   "osm": {
+    "class": "boundary",
+    "id": 7510589,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Bars by the bay."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Buġibba, Saint Paul's Bay, Northern Region, SPB 2703, Malta",
+   "lat": 35.94832,
+   "lon": 14.41051,
+   "name": "Bugibba",
+   "osm": {
+    "class": "place",
+    "id": 291986788,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A summer resort strip."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Rabat (Victoria), Gozo Region, Malta",
+   "lat": 36.04289,
+   "lon": 14.23985,
+   "name": "Victoria",
+   "osm": {
+    "class": "boundary",
+    "id": 7508583,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A quieter night on Gozo."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Malta"
+ },
+ "primary_query": "where to go in malta for nightlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Paceville",
+   "reason": "not a place (highway=bus_stop)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "malta-for-nightlife",
+ "source_hash": "5daa90c253748bf8",
+ "suggested_page": "best-places-to-visit-in-malta-for-nightlife",
+ "supporting_queries": [],
+ "title": "Where to Go in Malta for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:52:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   35.5853691,
+   36.2825455,
+   13.9360446,
+   14.822786
+  ],
+  "region_query": "Malta",
+  "status": "verified"
+ }
+}

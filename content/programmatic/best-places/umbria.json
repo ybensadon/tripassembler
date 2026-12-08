@@ -1,0 +1,165 @@
+{
+ "best_season": "April to June and September to October for mild weather.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Umbria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Assisi, Perugia, Orvieto, Spoleto, Gubbio and Lake Trasimeno. Assisi comes first: the basilica of St. Francis.",
+   "question": "What are the best places to visit in Umbria?"
+  },
+  {
+   "answer": "April to June and September to October for mild weather.",
+   "question": "When is the best time to visit Umbria?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 80 km (50 mi) apart, between Orvieto and Gubbio. Assisi and Perugia are the closest pair, about 18 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Umbria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Umbria plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Umbria?"
+  }
+ ],
+ "h1": "Best Places to Visit in Umbria",
+ "intro": "Umbria is the green heart of Italy, with hill towns and quiet countryside.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Umbria: Assisi, Perugia, Orvieto and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/umbria",
+ "places": [
+  {
+   "area": "Umbria",
+   "geocoded_as": "Assisi, Perugia, Umbria, 06081, Italy",
+   "lat": 43.0712,
+   "lon": 12.61467,
+   "name": "Assisi",
+   "osm": {
+    "class": "boundary",
+    "id": 42284,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The basilica of St. Francis."
+  },
+  {
+   "area": "Umbria",
+   "geocoded_as": "Perugia, Umbria, Italy",
+   "lat": 43.10703,
+   "lon": 12.403,
+   "name": "Perugia",
+   "osm": {
+    "class": "boundary",
+    "id": 42106,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A hill-top capital."
+  },
+  {
+   "area": "Umbria",
+   "geocoded_as": "Orvieto, Terni, Umbria, 05018, Italy",
+   "lat": 42.71862,
+   "lon": 12.10879,
+   "name": "Orvieto",
+   "osm": {
+    "class": "boundary",
+    "id": 42117,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A cathedral on a rock."
+  },
+  {
+   "area": "Umbria",
+   "geocoded_as": "Spoleto, Perugia, Umbria, 06049, Italy",
+   "lat": 42.7343,
+   "lon": 12.7382,
+   "name": "Spoleto",
+   "osm": {
+    "class": "boundary",
+    "id": 42105,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A bridge and festival town."
+  },
+  {
+   "area": "Umbria",
+   "geocoded_as": "Gubbio, Perugia, Umbria, 06024, Italy",
+   "lat": 43.35176,
+   "lon": 12.5773,
+   "name": "Gubbio",
+   "osm": {
+    "class": "boundary",
+    "id": 42390,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A medieval stone town."
+  },
+  {
+   "area": "Umbria",
+   "geocoded_as": "Lake Trasimeno, Perugia, Umbria, 06069, Italy",
+   "lat": 43.13769,
+   "lon": 12.10264,
+   "name": "Lake Trasimeno",
+   "osm": {
+    "class": "water",
+    "id": 903525,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Islands and lakeside towns."
+  }
+ ],
+ "plan": {
+  "where": "Umbria, Italy"
+ },
+ "primary_query": "best places to visit in umbria",
+ "query_source": "autocomplete",
+ "region": "Umbria",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "umbria",
+ "source_hash": "831e368088943c85",
+ "suggested_page": "best-places-to-visit-in-umbria",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Umbria | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:42:44+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.3647769,
+   43.6173443,
+   11.8920337,
+   13.2641895
+  ],
+  "region_query": "Umbria",
+  "status": "verified"
+ }
+}

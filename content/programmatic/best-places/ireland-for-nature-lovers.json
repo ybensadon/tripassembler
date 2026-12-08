@@ -1,0 +1,156 @@
+{
+ "best_season": "May to September for longer days.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Ireland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Killarney National Park, The Burren, Cliffs of Moher, Giant's Causeway region and Glendalough. Killarney National Park comes first: Lakes and old woods.",
+   "question": "What are the best places in Ireland for nature lovers?"
+  },
+  {
+   "answer": "May to September for longer days.",
+   "question": "When is the best time to visit Ireland for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 247 km (153 mi) apart, between Killarney National Park and Giant's Causeway region. The Burren and Giant's Causeway region are the closest pair, about 38 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ireland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ireland plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ireland for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Ireland for Nature Lovers",
+ "intro": "Ireland's nature is wild coasts, lakes and green national parks.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Ireland for Nature Lovers: Killarney National Park, The Burren and more, with why each fits, a map and when to go.",
+ "path": "/best-places/ireland-for-nature-lovers",
+ "places": [
+  {
+   "area": "Killarney Municipal District",
+   "geocoded_as": "Killarney, Killarney Municipal District, County Kerry, Munster, Ireland",
+   "lat": 52.05957,
+   "lon": -9.50532,
+   "name": "Killarney National Park",
+   "osm": {
+    "class": "place",
+    "id": 14579951,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Lakes and old woods."
+  },
+  {
+   "area": "Castlebar Municipal District",
+   "geocoded_as": "Burren, Castlebar Municipal District, County Mayo, Connacht, Ireland",
+   "lat": 53.93858,
+   "lon": -9.32985,
+   "name": "The Burren",
+   "osm": {
+    "class": "natural",
+    "id": 10100669126,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Limestone landscapes."
+  },
+  {
+   "area": "West Clare Municipal District",
+   "geocoded_as": "Cliffs of Moher, Ballysteen ED, West Clare Municipal District, County Clare, Munster, Ireland",
+   "lat": 52.95955,
+   "lon": -9.44401,
+   "name": "Cliffs of Moher",
+   "osm": {
+    "class": "natural",
+    "id": 228848010,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Sea cliffs and coastal paths above the Atlantic."
+  },
+  {
+   "area": "Ballina Municipal District",
+   "geocoded_as": "Ballycastle, Ballina Municipal District, County Mayo, Connacht, Ireland",
+   "lat": 54.2788,
+   "lon": -9.36928,
+   "name": "Giant's Causeway region",
+   "osm": {
+    "class": "place",
+    "id": 52270300,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Northern coast walks."
+  },
+  {
+   "area": "The Municipal District of Wicklow",
+   "geocoded_as": "Glendalough, R757, Brockagh ED, The Municipal District of Wicklow, County Wicklow, Leinster, A98 X9C1, Ireland",
+   "lat": 53.01082,
+   "lon": -6.32634,
+   "name": "Glendalough",
+   "osm": {
+    "class": "historic",
+    "id": 1523041047,
+    "kind": "monastery",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A glacial valley."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Ireland"
+ },
+ "primary_query": "best places to visit in ireland for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Connemara",
+   "reason": "not a place (craft=distillery)"
+  }
+ ],
+ "selection_tier": "fill",
+ "slug": "ireland-for-nature-lovers",
+ "source_hash": "c9cbb62baa07f857",
+ "suggested_page": "best-places-to-visit-in-ireland-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Ireland for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   51.222,
+   55.636,
+   -11.0133788,
+   -5.6582363
+  ],
+  "region_query": "Ireland",
+  "status": "verified"
+ }
+}

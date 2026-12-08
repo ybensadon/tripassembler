@@ -1,0 +1,165 @@
+{
+ "best_season": "May, June and September for warm sea and fewer crowds.",
+ "country": "Greece",
+ "country_codes": [
+  "gr"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Greek Islands",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Santorini, Naxos, Milos, Paros, Corfu and Rhodes. Santorini comes first: Caldera views and cliff-top villages at sunset.",
+   "question": "What are the best places to visit in the Greek Islands?"
+  },
+  {
+   "answer": "May, June and September for warm sea and fewer crowds.",
+   "question": "When is the best time to visit Greek Islands?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 803 km (499 mi) apart, between Corfu and Rhodes. Naxos and Paros are the closest pair, about 25 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Greek Islands?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Greek Islands plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Greek Islands?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Greek Islands",
+ "intro": "The Greek Islands range from famous caldera views to quiet beaches, and ferries link many of them.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Greek Islands: Santorini, Naxos, Milos and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/greek-islands",
+ "places": [
+  {
+   "area": "South Aegean",
+   "geocoded_as": "Santorini, Thira Municipal Unit, Municipality of Thira, Thira Regional Unit, South Aegean, Aegean, Greece",
+   "lat": 36.40711,
+   "lon": 25.45666,
+   "name": "Santorini",
+   "osm": {
+    "class": "place",
+    "id": 453964,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Caldera views and cliff-top villages at sunset."
+  },
+  {
+   "area": "South Aegean",
+   "geocoded_as": "Naxos, Naxos Regional Unit, South Aegean, Aegean, Greece",
+   "lat": 37.06001,
+   "lon": 25.47076,
+   "name": "Naxos",
+   "osm": {
+    "class": "place",
+    "id": 453091,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Long sandy beaches and mountain villages inland."
+  },
+  {
+   "area": "South Aegean",
+   "geocoded_as": "Milos, Milos Regional Unit, South Aegean, Aegean, 848 00, Greece",
+   "lat": 36.70934,
+   "lon": 24.50683,
+   "name": "Milos",
+   "osm": {
+    "class": "place",
+    "id": 531969,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Unusual rock coves and boat trips to hidden beaches."
+  },
+  {
+   "area": "South Aegean",
+   "geocoded_as": "Paros, Paros Regional Unit, South Aegean, Aegean, Greece",
+   "lat": 37.06515,
+   "lon": 25.19198,
+   "name": "Paros",
+   "osm": {
+    "class": "place",
+    "id": 453214,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Pretty harbor towns and easy ferry links."
+  },
+  {
+   "area": "Ionian Islands",
+   "geocoded_as": "Corfu, Corfu Regional Unit, Ionian Islands, Peloponnese, Western Greece and the Ionian, Greece",
+   "lat": 39.59134,
+   "lon": 19.85962,
+   "name": "Corfu",
+   "osm": {
+    "class": "place",
+    "id": 966358,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Green hills, an old town and Ionian beaches."
+  },
+  {
+   "area": "Aegean",
+   "geocoded_as": "Rhodes, Aegean, Greece",
+   "lat": 36.1724,
+   "lon": 27.91948,
+   "name": "Rhodes",
+   "osm": {
+    "class": "place",
+    "id": 452614,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A walled medieval town and beaches on two coasts."
+  }
+ ],
+ "plan": {
+  "where": "Greek Islands, Greece"
+ },
+ "primary_query": "best places to visit in greek islands",
+ "query_source": "autocomplete",
+ "region": "Greek Islands",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "greek-islands",
+ "source_hash": "602c03babb328242",
+ "suggested_page": "best-places-to-visit-in-greek-islands",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Greek Islands | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:39:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   34.7188863,
+   41.7488889,
+   19.1127535,
+   29.68381
+  ],
+  "region_query": "Greece",
+  "status": "verified"
+ }
+}

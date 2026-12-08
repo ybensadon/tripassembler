@@ -21,6 +21,7 @@ os.environ.pop("CONTACT_EMAIL", None)
 sys.path.insert(0, ROOT)
 
 import page_dates
+from sitemap_util import full_sitemap  # noqa: E402
 
 
 def title_text(html):
@@ -78,7 +79,7 @@ class SeoTests(unittest.TestCase):
         self.assertNotEqual(modified, "2026-11-22")
 
     def test_sitemap_uses_real_lastmod_and_includes_contact(self):
-        xml = self.client.get("/sitemap.xml").text
+        xml = full_sitemap(self.client).text
         self.assertIn("2026-11-30", xml)
         self.assertNotIn("2026-11-22", xml)
         self.assertIn("https://www.tripassembler.com/contact", xml)

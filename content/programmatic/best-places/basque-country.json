@@ -1,0 +1,165 @@
+{
+ "best_season": "June to September for beaches; spring and autumn for walking and food.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Basque Country",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: San Sebastian, Bilbao, Gaztelugatxe, Getaria, Zarautz and Vitoria-Gasteiz. San Sebastian comes first: Pintxos bars and a beautiful city beach.",
+   "question": "What are the best places to visit in the Basque Country?"
+  },
+  {
+   "answer": "June to September for beaches; spring and autumn for walking and food.",
+   "question": "When is the best time to visit Basque Country?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 77 km (48 mi) apart, between San Sebastian and Bilbao. Getaria and Zarautz are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Basque Country?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Basque Country plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Basque Country?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Basque Country",
+ "intro": "The Basque Country in Spain mixes surf beaches, green hills and some of Europe's best food towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Basque Country: San Sebastian, Bilbao, Gaztelugatxe and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/basque-country",
+ "places": [
+  {
+   "area": "Autonomous Community of the Basque Country",
+   "geocoded_as": "San Sebastián, Gipuzkoa, Autonomous Community of the Basque Country, Spain",
+   "lat": 43.32242,
+   "lon": -1.98389,
+   "name": "San Sebastian",
+   "osm": {
+    "class": "boundary",
+    "id": 346465,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Pintxos bars and a beautiful city beach."
+  },
+  {
+   "area": "Autonomous Community of the Basque Country",
+   "geocoded_as": "Bilbao, Biscay, Autonomous Community of the Basque Country, Spain",
+   "lat": 43.263,
+   "lon": -2.935,
+   "name": "Bilbao",
+   "osm": {
+    "class": "boundary",
+    "id": 339549,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The Guggenheim and an old town by the river."
+  },
+  {
+   "area": "Autonomous Community of the Basque Country",
+   "geocoded_as": "Gaztelugatxeko Doniane / San Juan de Gaztelugatxe, Gibelortzagako San Pelaio, Gibelarrotzagako - San Pelaio, Bakio, Biscay, Autonomous Community of the Basque Country, 48130, Spain",
+   "lat": 43.44741,
+   "lon": -2.78483,
+   "name": "Gaztelugatxe",
+   "osm": {
+    "class": "amenity",
+    "id": 28746138,
+    "kind": "place_of_worship",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A hermitage on a rock reached by a stone path."
+  },
+  {
+   "area": "Autonomous Community of the Basque Country",
+   "geocoded_as": "Getaria, Gipuzkoa, Autonomous Community of the Basque Country, 20808, Spain",
+   "lat": 43.30446,
+   "lon": -2.20374,
+   "name": "Getaria",
+   "osm": {
+    "class": "boundary",
+    "id": 342893,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A fishing village known for grilled fish and local wine."
+  },
+  {
+   "area": "Autonomous Community of the Basque Country",
+   "geocoded_as": "Zarautz, Gipuzkoa, Autonomous Community of the Basque Country, 20800, Spain",
+   "lat": 43.28349,
+   "lon": -2.17235,
+   "name": "Zarautz",
+   "osm": {
+    "class": "boundary",
+    "id": 342241,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A long surf beach."
+  },
+  {
+   "area": "Autonomous Community of the Basque Country",
+   "geocoded_as": "Vitoria-Gasteiz, Gasteizko kuadrilla, Álava, Autonomous Community of the Basque Country, Spain",
+   "lat": 42.85058,
+   "lon": -2.66145,
+   "name": "Vitoria-Gasteiz",
+   "osm": {
+    "class": "boundary",
+    "id": 344337,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A green capital with a medieval quarter."
+  }
+ ],
+ "plan": {
+  "where": "Basque Country, Spain"
+ },
+ "primary_query": "best places to visit in basque country",
+ "query_source": "autocomplete",
+ "region": "Basque Country",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "basque-country",
+ "source_hash": "2f1f7bc5a6439f22",
+ "suggested_page": "best-places-to-visit-in-basque-country",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Basque Country | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:40:28+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.4713392,
+   43.4568595,
+   -3.450912,
+   -1.7292688
+  ],
+  "region_query": "Basque Country",
+  "status": "verified"
+ }
+}

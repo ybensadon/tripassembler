@@ -1,0 +1,166 @@
+{
+ "best_season": "January is dry season in much of the country.",
+ "country": "Colombia",
+ "country_codes": [
+  "co"
+ ],
+ "criterion": "month-january",
+ "criterion_label": "in January",
+ "criterion_noun": "a January trip",
+ "destination": "Colombia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Cartagena, Tayrona National Park, Salento, Medellín, Villa de Leyva and San Andrés. Cartagena comes first: a walled old town by the sea.",
+   "question": "What are the best places to visit in Colombia in January?"
+  },
+  {
+   "answer": "January is dry season in much of the country.",
+   "question": "What is Colombia like in January?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,214 km (754 mi) apart, between Tayrona National Park and San Andrés. Tayrona National Park and Villa de Leyva are the closest pair, about 119 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Colombia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Colombia plan made for a January trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Colombia in January?"
+  }
+ ],
+ "h1": "Best Places to Visit in Colombia in January",
+ "intro": "January is one of the driest months in Colombia, good for the coast, coffee country and mountain towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Colombia in January: Cartagena, Tayrona National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/colombia-in-january",
+ "places": [
+  {
+   "area": "Bolívar",
+   "geocoded_as": "Cartagena, Dique, Bolívar, RAP Caribe, Colombia",
+   "lat": 10.42656,
+   "lon": -75.54417,
+   "name": "Cartagena",
+   "osm": {
+    "class": "boundary",
+    "id": 1343457,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A walled old town by the sea."
+  },
+  {
+   "area": "Bogota, Capital District",
+   "geocoded_as": "Tayrona, UPZs de Bogotá, Localidad Usaquén, Bogota, Bogota, Capital District, RAP (Especial) Central, Colombia",
+   "lat": 4.71777,
+   "lon": -74.03626,
+   "name": "Tayrona National Park",
+   "osm": {
+    "class": "landuse",
+    "id": 187995714,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Beaches and jungle trails."
+  },
+  {
+   "area": "Quindío",
+   "geocoded_as": "Salento, Fría, Quindío, RAP Eje Cafetero, Colombia",
+   "lat": 4.6373,
+   "lon": -75.5698,
+   "name": "Salento",
+   "osm": {
+    "class": "boundary",
+    "id": 1356246,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Coffee country and wax palm valleys."
+  },
+  {
+   "area": "Antioquia",
+   "geocoded_as": "Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 0500, Colombia",
+   "lat": 6.26973,
+   "lon": -75.60256,
+   "name": "Medellín",
+   "osm": {
+    "class": "boundary",
+    "id": 1343264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Spring-like weather and lively neighborhoods."
+  },
+  {
+   "area": "Boyacá",
+   "geocoded_as": "Villa de Leyva, Ricaurte, Boyacá, RAP (Especial) Central, Colombia",
+   "lat": 5.66199,
+   "lon": -73.52838,
+   "name": "Villa de Leyva",
+   "osm": {
+    "class": "boundary",
+    "id": 1315417,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A colonial town with a vast square."
+  },
+  {
+   "area": "Archipelago of San Andrés, Providencia and Santa Catalina",
+   "geocoded_as": "San Andrés, Archipelago of San Andrés, Providencia and Santa Catalina, 880001, Colombia",
+   "lat": 12.58301,
+   "lon": -81.69757,
+   "name": "San Andrés",
+   "osm": {
+    "class": "place",
+    "id": 306381625,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Caribbean island waters."
+  }
+ ],
+ "plan": {
+  "when": "January",
+  "where": "Colombia"
+ },
+ "primary_query": "best places to visit in colombia in january",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "colombia-in-january",
+ "source_hash": "b4b77ce835a47d75",
+ "suggested_page": "best-places-to-visit-in-colombia-in-january",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Colombia in January | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:47:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -4.2280906,
+   16.0495518,
+   -82.1243611,
+   -66.8511118
+  ],
+  "region_query": "Colombia",
+  "status": "verified"
+ }
+}

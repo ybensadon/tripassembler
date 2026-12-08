@@ -1,0 +1,167 @@
+{
+ "best_season": "December to April for the south and west.",
+ "country": "Sri Lanka",
+ "country_codes": [
+  "lk"
+ ],
+ "criterion": "kids",
+ "criterion_label": "for families",
+ "criterion_noun": "families with kids",
+ "destination": "Sri Lanka",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Yala National Park, Kandy, Ella, Bentota, Galle and Udawalawe National Park. Yala National Park comes first: Jeep safaris looking for elephants and leopards.",
+   "question": "What are the best places to visit in Sri Lanka for families?"
+  },
+  {
+   "answer": "December to April for the south and west.",
+   "question": "When is the best time to visit Sri Lanka for families?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 168 km (104 mi) apart, between Yala National Park and Bentota. Bentota and Galle are the closest pair, about 49 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sri Lanka?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sri Lanka plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sri Lanka for families?"
+  }
+ ],
+ "h1": "Best Places to Visit in Sri Lanka for Families",
+ "intro": "Sri Lanka works with kids thanks to short drives, safaris and train rides.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Sri Lanka for Families: Yala National Park, Kandy, Ella and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sri-lanka-with-kids",
+ "places": [
+  {
+   "area": "Southern Province",
+   "geocoded_as": "Yala, Hambantota District, Southern Province, Sri Lanka",
+   "lat": 6.36396,
+   "lon": 81.51764,
+   "name": "Yala National Park",
+   "osm": {
+    "class": "place",
+    "id": 12296477002,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Jeep safaris looking for elephants and leopards."
+  },
+  {
+   "area": "Central Province",
+   "geocoded_as": "Kandy, Kandy District, Central Province, 20000, Sri Lanka",
+   "lat": 7.29312,
+   "lon": 80.63504,
+   "name": "Kandy",
+   "osm": {
+    "class": "place",
+    "id": 2908772560,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "An elephant-friendly lake city."
+  },
+  {
+   "area": "Uva Province",
+   "geocoded_as": "Ella, Badulla District, Uva Province, 90090, Sri Lanka",
+   "lat": 6.87361,
+   "lon": 81.04899,
+   "name": "Ella",
+   "osm": {
+    "class": "place",
+    "id": 41626831,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Train rides and short walks."
+  },
+  {
+   "area": "Southern Province",
+   "geocoded_as": "Bentota, Galle District, Southern Province, 12080, Sri Lanka",
+   "lat": 6.42153,
+   "lon": 79.99785,
+   "name": "Bentota",
+   "osm": {
+    "class": "place",
+    "id": 1606175319,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Calm beaches and river trips on the west coast."
+  },
+  {
+   "area": "Southern Province",
+   "geocoded_as": "Galle, Galle District, Southern Province, Sri Lanka",
+   "lat": 6.03281,
+   "lon": 80.21496,
+   "name": "Galle",
+   "osm": {
+    "class": "boundary",
+    "id": 5345077,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A fort to explore."
+  },
+  {
+   "area": "Sabaragamuwa Province",
+   "geocoded_as": "Udawalawe, Ratnapura District, Sabaragamuwa Province, 70190, Sri Lanka",
+   "lat": 6.42419,
+   "lon": 80.81728,
+   "name": "Udawalawe National Park",
+   "osm": {
+    "class": "place",
+    "id": 1723290057,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Elephant herds seen easily from a jeep."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Sri Lanka",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in sri lanka for families",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "sri-lanka-with-kids",
+ "source_hash": "7ab1ca23923841f4",
+ "suggested_page": "best-places-to-visit-in-sri-lanka-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Sri Lanka for Families | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   5.719,
+   10.035,
+   79.421989,
+   82.0810141
+  ],
+  "region_query": "Sri Lanka",
+  "status": "verified"
+ }
+}

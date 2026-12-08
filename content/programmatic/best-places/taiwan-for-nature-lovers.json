@@ -1,0 +1,166 @@
+{
+ "best_season": "October to April for dry, cool hiking weather.",
+ "country": "Taiwan",
+ "country_codes": [
+  "tw"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Taiwan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Taroko Gorge, Alishan, Yushan National Park, Kenting National Park, Sun Moon Lake and Hehuanshan. Taroko Gorge comes first: Marble canyons and trails.",
+   "question": "What are the best places in Taiwan for nature lovers?"
+  },
+  {
+   "answer": "October to April for dry, cool hiking weather.",
+   "question": "When is the best time to visit Taiwan for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 262 km (163 mi) apart, between Taroko Gorge and Kenting National Park. Taroko Gorge and Hehuanshan are the closest pair, about 24 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Taiwan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Taiwan plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Taiwan for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Taiwan for Nature Lovers",
+ "intro": "Taiwan is mountainous and green, with gorges, high peaks and a wild east coast.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Taiwan for Nature Lovers: Taroko Gorge, Alishan, Yushan National Park and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/taiwan-for-nature-lovers",
+ "places": [
+  {
+   "area": "Hualien County",
+   "geocoded_as": "Taroko National Park, Hualien County, Taiwan",
+   "lat": 24.21344,
+   "lon": 121.4903,
+   "name": "Taroko Gorge",
+   "osm": {
+    "class": "boundary",
+    "id": 5240045,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Marble canyons and trails."
+  },
+  {
+   "area": "Chiayi County",
+   "geocoded_as": "Alishan Township, Chiayi County, 605, Taiwan",
+   "lat": 23.47122,
+   "lon": 120.71465,
+   "name": "Alishan",
+   "osm": {
+    "class": "boundary",
+    "id": 2790541,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Old forests and sunrise views."
+  },
+  {
+   "area": "Nantou County",
+   "geocoded_as": "Yushan, Xinyi Township, Nantou County, Taiwan",
+   "lat": 23.46999,
+   "lon": 120.95727,
+   "name": "Yushan National Park",
+   "osm": {
+    "class": "natural",
+    "id": 3428095932,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Taiwan's highest peak."
+  },
+  {
+   "area": "Pingtung County",
+   "geocoded_as": "Kenting, Hengchun, Pingtung County, 946, Taiwan",
+   "lat": 21.94531,
+   "lon": 120.79879,
+   "name": "Kenting National Park",
+   "osm": {
+    "class": "place",
+    "id": 4252467696,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Coral coast and beaches."
+  },
+  {
+   "area": "Nantou County",
+   "geocoded_as": "Sun Moon Lake, Riyue Village, Yuchi Township, Nantou County, Taiwan",
+   "lat": 23.85233,
+   "lon": 120.92861,
+   "name": "Sun Moon Lake",
+   "osm": {
+    "class": "water",
+    "id": 3858334,
+    "kind": "reservoir",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A mountain lake."
+  },
+  {
+   "area": "Nantou County",
+   "geocoded_as": "Hehuanshan, Renai Township, Nantou County, Taiwan",
+   "lat": 24.14261,
+   "lon": 121.2712,
+   "name": "Hehuanshan",
+   "osm": {
+    "class": "natural",
+    "id": 1660542386,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "High ridges reachable by road."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Taiwan"
+ },
+ "primary_query": "best places to visit in taiwan for nature",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "taiwan-for-nature-lovers",
+ "source_hash": "701273943e64d0b3",
+ "suggested_page": "best-places-to-visit-in-taiwan-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Taiwan for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:12+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   10.3267657,
+   26.4372222,
+   114.2857874,
+   122.3283
+  ],
+  "region_query": "Taiwan",
+  "status": "verified"
+ }
+}

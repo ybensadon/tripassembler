@@ -1,0 +1,165 @@
+{
+ "best_season": "May, June and September for beaches and city walks.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Catalonia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Barcelona, Girona, Montserrat, Tarragona, Cadaqués and Besalu. Barcelona comes first: Gaudi buildings, food markets and beaches.",
+   "question": "What are the best places to visit in Catalonia?"
+  },
+  {
+   "answer": "May, June and September for beaches and city walks.",
+   "question": "When is the best time to visit Catalonia?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 212 km (132 mi) apart, between Tarragona and Cadaqués. Girona and Besalu are the closest pair, about 26 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Catalonia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Catalonia plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Catalonia?"
+  }
+ ],
+ "h1": "Best Places to Visit in Catalonia",
+ "intro": "Catalonia is more than Barcelona, with Roman ruins, Costa Brava coves and Pyrenees valleys.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Catalonia: Barcelona, Girona, Montserrat and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/catalonia",
+ "places": [
+  {
+   "area": "Catalonia",
+   "geocoded_as": "Barcelona, Barcelonès, Barcelona, Catalonia, Spain",
+   "lat": 41.38258,
+   "lon": 2.17707,
+   "name": "Barcelona",
+   "osm": {
+    "class": "boundary",
+    "id": 347950,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Gaudi buildings, food markets and beaches."
+  },
+  {
+   "area": "Catalonia",
+   "geocoded_as": "Girona, Gironès, Girona, Catalonia, Spain",
+   "lat": 41.9793,
+   "lon": 2.81994,
+   "name": "Girona",
+   "osm": {
+    "class": "boundary",
+    "id": 343535,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A medieval old town and city walls."
+  },
+  {
+   "area": "Catalonia",
+   "geocoded_as": "Montserrat, Marganell, Bages, Barcelona, Catalonia, Spain",
+   "lat": 41.60672,
+   "lon": 1.81094,
+   "name": "Montserrat",
+   "osm": {
+    "class": "natural",
+    "id": 492819272,
+    "kind": "mountain_range",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A monastery on jagged mountains."
+  },
+  {
+   "area": "Catalonia",
+   "geocoded_as": "Tarragona, Tarragonès, Tarragona, Catalonia, Spain",
+   "lat": 41.11724,
+   "lon": 1.25461,
+   "name": "Tarragona",
+   "osm": {
+    "class": "boundary",
+    "id": 339887,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Roman ruins by the sea."
+  },
+  {
+   "area": "Catalonia",
+   "geocoded_as": "Cadaqués, Upper Empordà, Girona, Catalonia, 17488, Spain",
+   "lat": 42.28935,
+   "lon": 3.27522,
+   "name": "Cadaqués",
+   "osm": {
+    "class": "boundary",
+    "id": 344128,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A whitewashed bay town on the Costa Brava."
+  },
+  {
+   "area": "Catalonia",
+   "geocoded_as": "Besalú, Garrotxa, Girona, Catalonia, 17850, Spain",
+   "lat": 42.19864,
+   "lon": 2.69596,
+   "name": "Besalu",
+   "osm": {
+    "class": "boundary",
+    "id": 343835,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A medieval bridge and a small Jewish quarter."
+  }
+ ],
+ "plan": {
+  "where": "Catalonia, Spain"
+ },
+ "primary_query": "best places to visit in catalonia",
+ "query_source": "autocomplete",
+ "region": "Catalonia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "catalonia",
+ "source_hash": "9e2d33ad63a51227",
+ "suggested_page": "best-places-to-visit-in-catalonia",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Catalonia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:41:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   40.5229822,
+   42.861442,
+   0.1594133,
+   3.3222508
+  ],
+  "region_query": "Catalonia",
+  "status": "verified"
+ }
+}

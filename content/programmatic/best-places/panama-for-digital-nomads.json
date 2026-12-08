@@ -1,0 +1,166 @@
+{
+ "best_season": "December to April is the dry season.",
+ "country": "Panama",
+ "country_codes": [
+  "pa"
+ ],
+ "criterion": "digital-nomads",
+ "criterion_label": "for digital nomads",
+ "criterion_noun": "remote work",
+ "destination": "Panama",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Panama City, Boquete, Bocas del Toro, Santa Catalina, El Valle de Antón and Pedasí. Panama City comes first: Coworking spaces and fast internet.",
+   "question": "What are the best places in Panama for digital nomads?"
+  },
+  {
+   "answer": "December to April is the dry season.",
+   "question": "When is the best time to visit Panama for digital nomads?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 314 km (195 mi) apart, between Panama City and Boquete. Boquete and Bocas del Toro are the closest pair, about 75 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Panama?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Panama plan made for remote work, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Panama for digital nomads?"
+  }
+ ],
+ "h1": "Best Places in Panama for Digital Nomads",
+ "intro": "Panama gives remote workers a modern capital, Caribbean islands and mountain towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Panama for Digital Nomads: Panama City, Boquete, Bocas del Toro and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/panama-for-digital-nomads",
+ "places": [
+  {
+   "area": "Panamá Province",
+   "geocoded_as": "Panama City, Calidonia, Distrito de Panamá, Panamá Province, 0843, Panama",
+   "lat": 8.97145,
+   "lon": -79.53418,
+   "name": "Panama City",
+   "osm": {
+    "class": "place",
+    "id": 1242998122,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Coworking spaces and fast internet."
+  },
+  {
+   "area": "Chiriquí",
+   "geocoded_as": "Boquete, Chiriquí, 0413, Panama",
+   "lat": 8.74075,
+   "lon": -82.38538,
+   "name": "Boquete",
+   "osm": {
+    "class": "boundary",
+    "id": 8400067,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A cool mountain town with a remote-work crowd."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bocas del Toro, Panama",
+   "lat": 9.26752,
+   "lon": -81.95754,
+   "name": "Bocas del Toro",
+   "osm": {
+    "class": "boundary",
+    "id": 3420383,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Caribbean island life with water taxis, cafés and guesthouses for longer stays."
+  },
+  {
+   "area": "Ngäbe-Buglé",
+   "geocoded_as": "Santa Catalina o Calovébora District, Ngäbe-Buglé, Panama",
+   "lat": 8.6629,
+   "lon": -81.35979,
+   "name": "Santa Catalina",
+   "osm": {
+    "class": "boundary",
+    "id": 8467968,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A small Pacific surf village and the gateway to Coiba National Park."
+  },
+  {
+   "area": "Coclé",
+   "geocoded_as": "El Valle, Antón, Coclé, 0212, Panama",
+   "lat": 8.60251,
+   "lon": -80.12161,
+   "name": "El Valle de Antón",
+   "osm": {
+    "class": "boundary",
+    "id": 9360209,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A quiet crater town."
+  },
+  {
+   "area": "Los Santos",
+   "geocoded_as": "Pedasí, Los Santos, Panama",
+   "lat": 7.53145,
+   "lon": -80.0701,
+   "name": "Pedasí",
+   "osm": {
+    "class": "boundary",
+    "id": 8435890,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Beaches on the Azuero Peninsula."
+  }
+ ],
+ "plan": {
+  "interests": "remote work, coworking, longer stays",
+  "where": "Panama"
+ },
+ "primary_query": "best places in panama for digital nomads",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "panama-for-digital-nomads",
+ "source_hash": "7d51ee4e8d9f55e7",
+ "suggested_page": "best-places-to-visit-in-panama-for-digital-nomads",
+ "supporting_queries": [],
+ "title": "Best Places in Panama for Digital Nomads | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:56:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   7.0027171,
+   9.8469028,
+   -83.0518594,
+   -77.1585751
+  ],
+  "region_query": "Panama",
+  "status": "verified"
+ }
+}

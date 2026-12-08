@@ -1,0 +1,156 @@
+{
+ "best_season": "March to October is drier in Sabah, with orangutans seen all year.",
+ "country": "Malaysia",
+ "country_codes": [
+  "my"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for wildlife",
+ "criterion_noun": "a wildlife trip",
+ "destination": "Borneo",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Sepilok, Kinabatangan River, Danum Valley, Kinabalu Park and Tabin Wildlife Reserve. Sepilok comes first: an orangutan rehabilitation center with feeding platforms.",
+   "question": "Where to go in Borneo for wildlife?"
+  },
+  {
+   "answer": "March to October is drier in Sabah, with orangutans seen all year.",
+   "question": "When is the best time to visit Borneo for wildlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 253 km (157 mi) apart, between Kinabalu Park and Tabin Wildlife Reserve. Kinabatangan River and Danum Valley are the closest pair, about 64 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Borneo?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Borneo plan made for a wildlife trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Borneo for wildlife?"
+  }
+ ],
+ "h1": "Where to Go in Borneo for Wildlife",
+ "intro": "Malaysian Borneo is one of the best places in Asia to see orangutans, proboscis monkeys and pygmy elephants.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Borneo for Wildlife: Sepilok, Kinabatangan River, Danum Valley and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/borneo-for-wildlife",
+ "places": [
+  {
+   "area": "Sabah",
+   "geocoded_as": "Sungai Sepilok, Batu 14, Sandakan District, Sandakan Division, Sabah, Malaysia",
+   "lat": 5.88927,
+   "lon": 117.95296,
+   "name": "Sepilok",
+   "osm": {
+    "class": "waterway",
+    "id": 364620660,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "An orangutan rehabilitation center with feeding platforms."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Kinabatangan, Sandakan Division, Sabah, 90200, Malaysia",
+   "lat": 5.33265,
+   "lon": 118.12129,
+   "name": "Kinabatangan River",
+   "osm": {
+    "class": "boundary",
+    "id": 15974771,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "River cruises past monkeys and hornbills."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Danum Valley Conservation Area, Lahad Datu, Tawau Division, Sabah, Malaysia",
+   "lat": 4.93972,
+   "lon": 117.69567,
+   "name": "Danum Valley",
+   "osm": {
+    "class": "leisure",
+    "id": 1418008830,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Old rainforest with canopy walks."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Kinabalu Park, Ranau, West Coast Division, Sabah, Malaysia",
+   "lat": 6.24707,
+   "lon": 116.67684,
+   "name": "Kinabalu Park",
+   "osm": {
+    "class": "leisure",
+    "id": 499086161,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Mountain forest with pitcher plants and birds."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Tabin Wildlife Reserve, Sabah, Malaysia",
+   "lat": 5.22271,
+   "lon": 118.7216,
+   "name": "Tabin Wildlife Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 1416922025,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Mud volcanoes and night drives."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "Borneo, Malaysia"
+ },
+ "primary_query": "where to.go.in borneo for wildlife",
+ "query_source": "autocomplete",
+ "region": "Borneo",
+ "rejected_candidates": [
+  {
+   "name": "Bako National Park",
+   "reason": "outside region bbox"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "borneo-for-wildlife",
+ "source_hash": "ee1f82bb0746d83a",
+ "suggested_page": "best-places-to-visit-in-borneo-for-wildlife",
+ "supporting_queries": [],
+ "title": "Where to Go in Borneo for Wildlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   3.9026919,
+   8.3801468,
+   113.5902426,
+   119.4699634
+  ],
+  "region_query": "Sabah",
+  "status": "verified"
+ }
+}

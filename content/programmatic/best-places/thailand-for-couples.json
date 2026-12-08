@@ -1,0 +1,167 @@
+{
+ "best_season": "November to February is cool and dry.",
+ "country": "Thailand",
+ "country_codes": [
+  "th"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Thailand",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ko Samui, Railay, Chiang Mai, Ko Yao Noi, Ko Lipe and Pai. Ko Samui comes first: Beach villas and resort stays on a well-connected island.",
+   "question": "What are the best places in Thailand for couples?"
+  },
+  {
+   "answer": "November to February is cool and dry.",
+   "question": "When is the best time to visit Thailand for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,434 km (891 mi) apart, between Ko Lipe and Pai. Railay and Ko Yao Noi are the closest pair, about 26 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Thailand?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Thailand plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Thailand for couples?"
+  }
+ ],
+ "h1": "Best Places in Thailand for Couples",
+ "intro": "Thailand for couples means island sunsets, mountain towns and riverside temples.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Thailand for Couples: Ko Samui, Railay, Chiang Mai and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/thailand-for-couples",
+ "places": [
+  {
+   "area": "Surat Thani Province",
+   "geocoded_as": "Ko Samui, Surat Thani Province, Thailand",
+   "lat": 9.50139,
+   "lon": 99.99562,
+   "name": "Ko Samui",
+   "osm": {
+    "class": "place",
+    "id": 16507025,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Beach villas and resort stays on a well-connected island."
+  },
+  {
+   "area": "Mueang Krabi District",
+   "geocoded_as": "Railay, Ban Ao Nang, Krabi Noi, Mueang Krabi District, Krabi Province, 81000, Thailand",
+   "lat": 8.01068,
+   "lon": 98.83966,
+   "name": "Railay",
+   "osm": {
+    "class": "place",
+    "id": 2421053017,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Limestone cliffs."
+  },
+  {
+   "area": "Mueang Chiang Mai District",
+   "geocoded_as": "Chiang Mai City Municipality, Fa Ham, Mueang Chiang Mai District, Chiang Mai Province, Thailand",
+   "lat": 18.78828,
+   "lon": 98.98588,
+   "name": "Chiang Mai",
+   "osm": {
+    "class": "boundary",
+    "id": 18271830,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Temples and cooking classes."
+  },
+  {
+   "area": "Phang-nga Province",
+   "geocoded_as": "Coastal Escape Koh Yao Noi, accessible when low tide, Haad Tha Kao, Ko Yao Yai, Phang-nga Province, 82160, Thailand",
+   "lat": 8.1147,
+   "lon": 98.62376,
+   "name": "Ko Yao Noi",
+   "osm": {
+    "class": "tourism",
+    "id": 826526284,
+    "kind": "hotel",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A quiet island in Phang Nga Bay with karst views."
+  },
+  {
+   "area": "Mueang Satun District",
+   "geocoded_as": "Ko Lipe, Ban Ko Li Pe, Mueang Satun District, Satun Province, Thailand",
+   "lat": 6.48759,
+   "lon": 99.30247,
+   "name": "Ko Lipe",
+   "osm": {
+    "class": "place",
+    "id": 15406584,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Clear water and small beaches for slow days."
+  },
+  {
+   "area": "Pai District",
+   "geocoded_as": "Pai, Pai District, Mae Hong Son Province, 58130, Thailand",
+   "lat": 19.35811,
+   "lon": 98.44058,
+   "name": "Pai",
+   "osm": {
+    "class": "place",
+    "id": 262585787,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A mountain valley."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Thailand",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in thailand for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "thailand-for-couples",
+ "source_hash": "6fd433d9bae16165",
+ "suggested_page": "best-places-to-visit-in-thailand-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in Thailand for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   5.612851,
+   20.4648135,
+   97.3438072,
+   105.636812
+  ],
+  "region_query": "Thailand",
+  "status": "verified"
+ }
+}

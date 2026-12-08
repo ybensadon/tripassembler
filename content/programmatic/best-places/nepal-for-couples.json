@@ -1,0 +1,167 @@
+{
+ "best_season": "October to November and March to April.",
+ "country": "Nepal",
+ "country_codes": [
+  "np"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Nepal",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Pokhara, Bandipur, Nagarkot, Bhaktapur, Chitwan National Park and Dhulikhel. Pokhara comes first: Lake views and paragliding.",
+   "question": "What are the best places in Nepal for couples?"
+  },
+  {
+   "answer": "October to November and March to April.",
+   "question": "When is the best time to visit Nepal for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 167 km (104 mi) apart, between Pokhara and Dhulikhel. Nagarkot and Bhaktapur are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Nepal?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Nepal plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Nepal for couples?"
+  }
+ ],
+ "h1": "Best Places in Nepal for Couples",
+ "intro": "Nepal for couples means lake views, mountain lodges and old towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Nepal for Couples: Pokhara, Bandipur, Nagarkot and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/nepal-for-couples",
+ "places": [
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Pokhara, Kaski, Gandaki Province, Nepal",
+   "lat": 28.20954,
+   "lon": 83.9914,
+   "name": "Pokhara",
+   "osm": {
+    "class": "boundary",
+    "id": 6104486,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Lake views and paragliding."
+  },
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Bandipur, Tanahun, Gandaki Province, 33904, Nepal",
+   "lat": 27.93802,
+   "lon": 84.4067,
+   "name": "Bandipur",
+   "osm": {
+    "class": "boundary",
+    "id": 12405037,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A quiet hilltop town."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Nagarkot, Mandandeupur-02, Mandandeupur, Kavrepalanchok, Bagamati Province, 44812, Nepal",
+   "lat": 27.71851,
+   "lon": 85.51973,
+   "name": "Nagarkot",
+   "osm": {
+    "class": "place",
+    "id": 316984476,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Sunrise over the Himalaya."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Bhaktapur, Bhaktapur Municipality, Bhaktapur, Bagamati Province, 89130, Nepal",
+   "lat": 27.67111,
+   "lon": 85.42617,
+   "name": "Bhaktapur",
+   "osm": {
+    "class": "place",
+    "id": 2035862217,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "An old town to wander."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Chitwan, Bagamati Province, Nepal",
+   "lat": 27.61809,
+   "lon": 84.45362,
+   "name": "Chitwan National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 4589410,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Jungle lodges, jeep safaris and canoe trips in search of rhinos."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Dhulikhel, Kavrepalanchok, Bagamati Province, 09771, Nepal",
+   "lat": 27.61892,
+   "lon": 85.55292,
+   "name": "Dhulikhel",
+   "osm": {
+    "class": "place",
+    "id": 1833834697,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Mountain views near Kathmandu."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Nepal",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in nepal for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "nepal-for-couples",
+ "source_hash": "a6bf34b5af48ac75",
+ "suggested_page": "best-places-to-visit-in-nepal-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in Nepal for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:00:36+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   26.3477581,
+   30.446945,
+   80.0570812,
+   88.2015257
+  ],
+  "region_query": "Nepal",
+  "status": "verified"
+ }
+}

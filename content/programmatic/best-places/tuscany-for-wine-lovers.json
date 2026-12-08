@@ -1,0 +1,166 @@
+{
+ "best_season": "September and October for the harvest; May and June for green vineyards.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "wine",
+ "criterion_label": "for wine lovers",
+ "criterion_noun": "wine lovers",
+ "destination": "Tuscany",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Montalcino, Montepulciano, Greve in Chianti, Bolgheri, San Gimignano and Castellina in Chianti. Montalcino comes first: Home of Brunello.",
+   "question": "What are the best places in Tuscany for wine lovers?"
+  },
+  {
+   "answer": "September and October for the harvest; May and June for green vineyards.",
+   "question": "When is the best time to visit Tuscany for wine lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 96 km (59 mi) apart, between Montepulciano and Bolgheri. Greve in Chianti and Castellina in Chianti are the closest pair, about 16 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Tuscany?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Tuscany plan made for wine lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Tuscany for wine lovers?"
+  }
+ ],
+ "h1": "Best Places in Tuscany for Wine Lovers",
+ "intro": "Tuscany for wine lovers means Chianti hills, Brunello towns and Super Tuscan coast.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Tuscany for Wine Lovers: Montalcino, Montepulciano, Greve in Chianti and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/tuscany-for-wine-lovers",
+ "places": [
+  {
+   "area": "Tuscany",
+   "geocoded_as": "Montalcino, Siena, Tuscany, Italy",
+   "lat": 43.05756,
+   "lon": 11.49028,
+   "name": "Montalcino",
+   "osm": {
+    "class": "boundary",
+    "id": 42262,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Home of Brunello."
+  },
+  {
+   "area": "Tuscany",
+   "geocoded_as": "Montepulciano, Unione dei Comuni Valdichiana Senese, Siena, Tuscany, 53045, Italy",
+   "lat": 43.09453,
+   "lon": 11.78268,
+   "name": "Montepulciano",
+   "osm": {
+    "class": "boundary",
+    "id": 42308,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A hill town of Vino Nobile cellars."
+  },
+  {
+   "area": "Tuscany",
+   "geocoded_as": "Greve in Chianti, Florence, Tuscany, Italy",
+   "lat": 43.60695,
+   "lon": 11.33201,
+   "name": "Greve in Chianti",
+   "osm": {
+    "class": "boundary",
+    "id": 42503,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The heart of Chianti."
+  },
+  {
+   "area": "Tuscany",
+   "geocoded_as": "Bolgheri, Castagneto Carducci, Livorno, Tuscany, 57020, Italy",
+   "lat": 43.23401,
+   "lon": 10.61793,
+   "name": "Bolgheri",
+   "osm": {
+    "class": "place",
+    "id": 1387548758,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Coastal estates and cypress avenues."
+  },
+  {
+   "area": "Tuscany",
+   "geocoded_as": "San Gimignano, Siena, Tuscany, Italy",
+   "lat": 43.4678,
+   "lon": 11.04321,
+   "name": "San Gimignano",
+   "osm": {
+    "class": "boundary",
+    "id": 42458,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Vernaccia white wine and towers."
+  },
+  {
+   "area": "Tuscany",
+   "geocoded_as": "Castellina in Chianti, Siena, Tuscany, 53011, Italy",
+   "lat": 43.46918,
+   "lon": 11.28729,
+   "name": "Castellina in Chianti",
+   "osm": {
+    "class": "boundary",
+    "id": 42442,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A wine village on a ridge."
+  }
+ ],
+ "plan": {
+  "interests": "wine",
+  "where": "Tuscany, Italy"
+ },
+ "primary_query": "best places to visit in tuscany for wine",
+ "query_source": "autocomplete",
+ "region": "Tuscany",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "tuscany-for-wine-lovers",
+ "source_hash": "d249671e30aa489a",
+ "suggested_page": "best-places-to-visit-in-tuscany-for-wine-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Tuscany for Wine Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:50:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.237615,
+   44.4725419,
+   9.6867692,
+   12.3722747
+  ],
+  "region_query": "Tuscany",
+  "status": "verified"
+ }
+}

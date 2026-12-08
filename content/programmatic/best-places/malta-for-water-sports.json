@@ -1,0 +1,156 @@
+{
+ "best_season": "June to October for warm, clear water.",
+ "country": "Malta",
+ "country_codes": [
+  "mt"
+ ],
+ "criterion": "water-sports",
+ "criterion_label": "for water sports",
+ "criterion_noun": "water sports",
+ "destination": "Malta",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Gozo, Cirkewwa, Wied iż-Żurrieq, St. Paul's Bay and Xlendi. Gozo comes first: Diving around the island's caves and reefs.",
+   "question": "What are the best places in Malta for water sports?"
+  },
+  {
+   "answer": "June to October for warm, clear water.",
+   "question": "When is the best time to visit Malta for water sports?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 32 km (20 mi) apart, between Wied iż-Żurrieq and Xlendi. Gozo and Xlendi are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malta?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malta plan made for water sports, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malta for water sports?"
+  }
+ ],
+ "h1": "Best Places in Malta for Water Sports",
+ "intro": "Malta's clear water and wrecks make it a top spot for diving, snorkeling and kayaking.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Malta for Water Sports: Gozo, Cirkewwa, Wied iż-Żurrieq and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malta-for-water-sports",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Gozo, Malta",
+   "lat": 36.04678,
+   "lon": 14.25826,
+   "name": "Gozo",
+   "osm": {
+    "class": "place",
+    "id": 9353903,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Diving around the island's caves and reefs."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Il-Ponta taċ-Ċirkewwa, Mellieħa, Northern Region, MLH 9080, Malta",
+   "lat": 35.98732,
+   "lon": 14.3274,
+   "name": "Cirkewwa",
+   "osm": {
+    "class": "natural",
+    "id": 12748105651,
+    "kind": "peninsula",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Shore dives to wrecks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Wied iż-Żurrieq, Qrendi, Western Region, QRD 3043, Malta",
+   "lat": 35.81967,
+   "lon": 14.45299,
+   "name": "Wied iż-Żurrieq",
+   "osm": {
+    "class": "place",
+    "id": 146670300,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Boat trips to the Blue Grotto."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Saint Paul's Bay, Northern Region, Malta",
+   "lat": 35.94794,
+   "lon": 14.39724,
+   "name": "St. Paul's Bay",
+   "osm": {
+    "class": "boundary",
+    "id": 7510596,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Water sports centers."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Xlendi, Munxar, Gozo Region, XLN 1101, Malta",
+   "lat": 36.0312,
+   "lon": 14.21827,
+   "name": "Xlendi",
+   "osm": {
+    "class": "place",
+    "id": 60796220,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A Gozo bay for snorkeling."
+  }
+ ],
+ "plan": {
+  "interests": "water sports, snorkeling, surfing",
+  "where": "Malta"
+ },
+ "primary_query": "best places in malta for snorkeling",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Comino",
+   "reason": "name mismatch: Kemmuna, Malta"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "malta-for-water-sports",
+ "source_hash": "d30aee5df1b169cc",
+ "suggested_page": "best-places-to-visit-in-malta-for-water-sports",
+ "supporting_queries": [],
+ "title": "Best Places in Malta for Water Sports | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:57:21+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   35.5853691,
+   36.2825455,
+   13.9360446,
+   14.822786
+  ],
+  "region_query": "Malta",
+  "status": "verified"
+ }
+}

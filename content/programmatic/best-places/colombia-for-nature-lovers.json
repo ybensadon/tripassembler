@@ -1,0 +1,166 @@
+{
+ "best_season": "December to March for the driest weather.",
+ "country": "Colombia",
+ "country_codes": [
+  "co"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Colombia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Cocora Valley, Caño Cristales, Tayrona National Park, Tatacoa Desert, Amazon and Los Nevados National Park. Cocora Valley comes first: Tall wax palms in green hills, on a loop hike from Salento.",
+   "question": "What are the best places in Colombia for nature lovers?"
+  },
+  {
+   "answer": "December to March for the driest weather.",
+   "question": "When is the best time to visit Colombia for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,170 km (727 mi) apart, between Amazon and Los Nevados National Park. Cocora Valley and Los Nevados National Park are the closest pair, about 19 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Colombia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Colombia plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Colombia for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Colombia for Nature Lovers",
+ "intro": "Colombia has huge natural variety, from cloud forest to deserts and rivers.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Colombia for Nature Lovers: Cocora Valley, Caño Cristales and more, with why each fits, a map and when to go.",
+ "path": "/best-places/colombia-for-nature-lovers",
+ "places": [
+  {
+   "area": "Quindío",
+   "geocoded_as": "Valle del Cocora - Palma de Cera, Cocora, Salento, Fría, Quindío, RAP Eje Cafetero, Colombia",
+   "lat": 4.63711,
+   "lon": -75.47833,
+   "name": "Cocora Valley",
+   "osm": {
+    "class": "natural",
+    "id": 625655033,
+    "kind": "grassland",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "Tall wax palms in green hills, on a loop hike from Salento."
+  },
+  {
+   "area": "Meta",
+   "geocoded_as": "Caño Cristales, La Macarena, Subregión Ariari, Meta, RAP (Especial) Central, Colombia",
+   "lat": 2.27221,
+   "lon": -73.76546,
+   "name": "Caño Cristales",
+   "osm": {
+    "class": "waterway",
+    "id": 195032417,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A colorful river."
+  },
+  {
+   "area": "Bogota, Capital District",
+   "geocoded_as": "Tayrona, UPZs de Bogotá, Localidad Usaquén, Bogota, Bogota, Capital District, RAP (Especial) Central, Colombia",
+   "lat": 4.71777,
+   "lon": -74.03626,
+   "name": "Tayrona National Park",
+   "osm": {
+    "class": "landuse",
+    "id": 187995714,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Jungle and beaches."
+  },
+  {
+   "area": "Huila",
+   "geocoded_as": "Desierto de la Tatacoa, Villavieja, Norte, Huila, RAP (Especial) Central, 411027, Colombia",
+   "lat": 3.25361,
+   "lon": -75.14677,
+   "name": "Tatacoa Desert",
+   "osm": {
+    "class": "natural",
+    "id": 62753354,
+    "kind": "bare_rock",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Red and grey desert canyons with clear night skies."
+  },
+  {
+   "area": "Amazonas",
+   "geocoded_as": "Leticia, Amazonas, RAP Amazonía, Colombia",
+   "lat": -4.21292,
+   "lon": -69.9426,
+   "name": "Amazon",
+   "osm": {
+    "class": "boundary",
+    "id": 1335174,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Rainforest trips by river from Leticia."
+  },
+  {
+   "area": "Risaralda",
+   "geocoded_as": "Parque Nacional Natural Los Nevados, Villamaría, Centro, Risaralda, RAP Eje Cafetero, Colombia",
+   "lat": 4.78497,
+   "lon": -75.40177,
+   "name": "Los Nevados National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 911601,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Volcanoes, páramo and high-altitude lakes."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Colombia"
+ },
+ "primary_query": "best places to visit in colombia for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "colombia-for-nature-lovers",
+ "source_hash": "30070d2763f15946",
+ "suggested_page": "best-places-to-visit-in-colombia-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Colombia for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -4.2280906,
+   16.0495518,
+   -82.1243611,
+   -66.8511118
+  ],
+  "region_query": "Colombia",
+  "status": "verified"
+ }
+}

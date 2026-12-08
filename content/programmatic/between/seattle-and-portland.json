@@ -1,0 +1,326 @@
+{
+ "best_season": "May to September for dry weather.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Portland, Multnomah County, Oregon, United States",
+  "label": "Portland",
+  "lat": 45.52025,
+  "lon": -122.67419,
+  "name": "Portland",
+  "osm": {
+   "id": 186579,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Seattle, good stops are Tacoma, Olympia, Chehalis and Kelso. Tacoma comes first: Museums and a waterfront.",
+   "question": "Where should I stop on the drive from Seattle to Portland?"
+  },
+  {
+   "answer": "The most direct road route is about 279 km (173 mi), roughly 3 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 288 km (179 mi) and 3 h 45 min of driving.",
+   "question": "How long is the drive from Seattle to Portland?"
+  },
+  {
+   "answer": "On this route, Chehalis is the stop closest to halfway, about 148 km (92 mi) from Seattle by road.",
+   "question": "What is halfway between Seattle and Portland?"
+  },
+  {
+   "answer": "May to September for dry weather.",
+   "question": "When is the best time to drive from Seattle to Portland?"
+  },
+  {
+   "answer": "Yes. Start from Seattle, set Portland as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Seattle to Portland road trip?"
+  }
+ ],
+ "h1": "Seattle to Portland Road Trip Stops",
+ "intro": "The drive from Seattle to Portland follows I-5 past Puget Sound and volcano views.",
+ "kind": "between",
+ "meta_description": "Seattle to Portland Road Trip Stops: Tacoma, Olympia, Chehalis and more. About 288 km with every stop, each leg mapped with drive times.",
+ "path": "/between/seattle-and-portland",
+ "plan": {
+  "interests": "Road trip with stops: Tacoma, Olympia, Chehalis, Kelso",
+  "origin": "Seattle",
+  "travel_mode": "drive",
+  "where": "Portland"
+ },
+ "primary_query": "road trip stops seattle to portland",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Centralia",
+   "reason": "detour 6607 km off the A-to-B route (limit 69 km)"
+  },
+  {
+   "name": "Castle Rock",
+   "reason": "detour 3912 km off the A-to-B route (limit 69 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 278926,
+  "direct_duration_s": 12303,
+  "distance_m": 288051,
+  "duration_s": 13628,
+  "geometry": [
+   [
+    -122.3295,
+    47.6037
+   ],
+   [
+    -122.3212,
+    47.5579
+   ],
+   [
+    -122.2646,
+    47.4904
+   ],
+   [
+    -122.2954,
+    47.3212
+   ],
+   [
+    -122.3366,
+    47.2434
+   ],
+   [
+    -122.4388,
+    47.2456
+   ],
+   [
+    -122.4329,
+    47.2339
+   ],
+   [
+    -122.4635,
+    47.2277
+   ],
+   [
+    -122.4682,
+    47.1748
+   ],
+   [
+    -122.5712,
+    47.1106
+   ],
+   [
+    -122.7138,
+    47.0683
+   ],
+   [
+    -122.8775,
+    47.0363
+   ],
+   [
+    -122.895,
+    47.0453
+   ],
+   [
+    -123.0106,
+    46.7964
+   ],
+   [
+    -122.9754,
+    46.7365
+   ],
+   [
+    -122.9799,
+    46.6602
+   ],
+   [
+    -122.9635,
+    46.66
+   ],
+   [
+    -122.8768,
+    46.5639
+   ],
+   [
+    -122.9152,
+    46.3181
+   ],
+   [
+    -122.8841,
+    46.253
+   ],
+   [
+    -122.9053,
+    46.1422
+   ],
+   [
+    -122.842,
+    45.9981
+   ],
+   [
+    -122.7095,
+    45.8704
+   ],
+   [
+    -122.6769,
+    45.7956
+   ],
+   [
+    -122.653,
+    45.7113
+   ],
+   [
+    -122.6846,
+    45.5977
+   ],
+   [
+    -122.6742,
+    45.5202
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 52151,
+    "duration_s": 2561,
+    "from": "Seattle",
+    "to": "Tacoma"
+   },
+   {
+    "distance_m": 48559,
+    "duration_s": 2506,
+    "from": "Tacoma",
+    "to": "Olympia"
+   },
+   {
+    "distance_m": 47278,
+    "duration_s": 2246,
+    "from": "Olympia",
+    "to": "Chehalis"
+   },
+   {
+    "distance_m": 62039,
+    "duration_s": 2734,
+    "from": "Chehalis",
+    "to": "Kelso"
+   },
+   {
+    "distance_m": 78024,
+    "duration_s": 3580,
+    "from": "Kelso",
+    "to": "Portland"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "seattle-and-portland",
+ "source_hash": "87ac8d7a7250d7b5",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Seattle, King County, Washington, United States",
+  "label": "Seattle",
+  "lat": 47.60383,
+  "lon": -122.33006,
+  "name": "Seattle",
+  "osm": {
+   "id": 237385,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Washington",
+   "detour_m": 3164,
+   "geocoded_as": "Tacoma, Pierce County, Washington, United States",
+   "lat": 47.2455,
+   "lon": -122.43833,
+   "name": "Tacoma",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 8348295,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Museums and a waterfront."
+  },
+  {
+   "area": "Washington",
+   "detour_m": 2588,
+   "geocoded_as": "Olympia, Thurston County, Washington, United States",
+   "lat": 47.0451,
+   "lon": -122.89501,
+   "name": "Olympia",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 238005,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The state capitol."
+  },
+  {
+   "area": "Washington",
+   "detour_m": 1480,
+   "geocoded_as": "Chehalis, Lewis County, Washington, United States",
+   "lat": 46.65997,
+   "lon": -122.96343,
+   "name": "Chehalis",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 237445,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Antique shops and a historic downtown, an easy break halfway down I-5."
+  },
+  {
+   "area": "Washington",
+   "detour_m": 1892,
+   "geocoded_as": "Kelso, Cowlitz County, Washington, 98626, United States",
+   "lat": 46.14212,
+   "lon": -122.9053,
+   "name": "Kelso",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 237699,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A riverside town."
+  }
+ ],
+ "suggested_page": "seattle-to-portland-road-trip",
+ "supporting_queries": [
+  "is the drive from seattle to portland scenic"
+ ],
+ "title": "Seattle to Portland Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:10:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:10:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

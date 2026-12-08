@@ -1,0 +1,167 @@
+{
+ "best_season": "May to September.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Cornwall",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: St Ives, Fowey, Mousehole, Port Isaac, St Michael's Mount and Padstow. St Ives comes first: Art and beaches.",
+   "question": "What are the best places in Cornwall for couples?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to visit Cornwall for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 76 km (47 mi) apart, between Mousehole and Port Isaac. Mousehole and St Michael's Mount are the closest pair, about 6 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cornwall?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cornwall plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cornwall for couples?"
+  }
+ ],
+ "h1": "Best Places in Cornwall for Couples",
+ "intro": "Cornwall for couples means harbor villages and cliff walks.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Cornwall for Couples: St Ives, Fowey, Mousehole and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cornwall-for-couples",
+ "places": [
+  {
+   "area": "England",
+   "geocoded_as": "St. Ives, Cornwall, England, United Kingdom",
+   "lat": 50.21491,
+   "lon": -5.47951,
+   "name": "St Ives",
+   "osm": {
+    "class": "boundary",
+    "id": 5845435,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Art and beaches."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Fowey, Cornwall, England, United Kingdom",
+   "lat": 50.33578,
+   "lon": -4.6366,
+   "name": "Fowey",
+   "osm": {
+    "class": "boundary",
+    "id": 5828035,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A river town with harbor walks and ferries."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Mousehole, Penzance, Cornwall, England, TR19 6PQ, United Kingdom",
+   "lat": 50.08399,
+   "lon": -5.53896,
+   "name": "Mousehole",
+   "osm": {
+    "class": "place",
+    "id": 29170208,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A tiny harbor village with cottages and pubs."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Port Isaac, Cornwall, England, PL29 3SB, United Kingdom",
+   "lat": 50.59388,
+   "lon": -4.82999,
+   "name": "Port Isaac",
+   "osm": {
+    "class": "place",
+    "id": 280487798,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Cliff walks and a fishing harbor."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "St Michael's Mount, Longrock, Cornwall, England, United Kingdom",
+   "lat": 50.1184,
+   "lon": -5.47765,
+   "name": "St Michael's Mount",
+   "osm": {
+    "class": "boundary",
+    "id": 5846797,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A tidal island with a castle, reached on foot at low tide."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Padstow, Cornwall, England, United Kingdom",
+   "lat": 50.54038,
+   "lon": -4.93699,
+   "name": "Padstow",
+   "osm": {
+    "class": "boundary",
+    "id": 3520296,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Food and harbor."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Cornwall, United Kingdom",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in cornwall for couples",
+ "query_source": "autocomplete",
+ "region": "Cornwall",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "cornwall-for-couples",
+ "source_hash": "7e794b5d9d61688b",
+ "suggested_page": "best-places-to-visit-in-cornwall-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in Cornwall for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:47+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   49.8646365,
+   50.9312729,
+   -6.4458104,
+   -4.1649444
+  ],
+  "region_query": "Cornwall",
+  "status": "verified"
+ }
+}

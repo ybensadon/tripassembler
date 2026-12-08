@@ -1,0 +1,166 @@
+{
+ "best_season": "December is the start of the dry season on the Pacific side, though the Caribbean coast can stay wet.",
+ "country": "Costa Rica",
+ "country_codes": [
+  "cr"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Costa Rica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Manuel Antonio, Arenal, Monteverde, Tamarindo, Nosara and Santa Teresa. Manuel Antonio comes first: Beaches and monkeys in a small national park.",
+   "question": "What are the best places to visit in Costa Rica in December?"
+  },
+  {
+   "answer": "December is the start of the dry season on the Pacific side, though the Caribbean coast can stay wet.",
+   "question": "What is Costa Rica like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 209 km (130 mi) apart, between Manuel Antonio and Tamarindo. Arenal and Santa Teresa are the closest pair, about 22 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Costa Rica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Costa Rica plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Costa Rica in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Costa Rica in December",
+ "intro": "In December, Costa Rica's Pacific beaches and volcano parks dry out and turn green after the rains.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Costa Rica in December: Manuel Antonio, Arenal, Monteverde and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/costa-rica-in-december",
+ "places": [
+  {
+   "area": "Quepos",
+   "geocoded_as": "Manuel Antonio, Quepos, Puntarenas Province, 60601, Costa Rica",
+   "lat": 9.40857,
+   "lon": -84.15476,
+   "name": "Manuel Antonio",
+   "osm": {
+    "class": "place",
+    "id": 12100653086,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Beaches and monkeys in a small national park."
+  },
+  {
+   "area": "Alajuela Province",
+   "geocoded_as": "La Fortuna, San Carlos, Alajuela Province, 21007, Costa Rica",
+   "lat": 10.47168,
+   "lon": -84.64444,
+   "name": "Arenal",
+   "osm": {
+    "class": "boundary",
+    "id": 6362231,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Hot springs below the volcano."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Monteverde, Puntarenas Province, 61201, Costa Rica",
+   "lat": 10.29115,
+   "lon": -84.81364,
+   "name": "Monteverde",
+   "osm": {
+    "class": "boundary",
+    "id": 6150825,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Cloud forest and hanging bridges."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "Tamarindo, Santa Cruz, Guanacaste, 50309, Costa Rica",
+   "lat": 10.29841,
+   "lon": -85.83995,
+   "name": "Tamarindo",
+   "osm": {
+    "class": "boundary",
+    "id": 6411126,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A lively surf and beach town."
+  },
+  {
+   "area": "Nicoya",
+   "geocoded_as": "Nosara, Nicoya, Guanacaste, 50206, Costa Rica",
+   "lat": 9.97837,
+   "lon": -85.6279,
+   "name": "Nosara",
+   "osm": {
+    "class": "boundary",
+    "id": 6413263,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Quieter surf beaches and yoga."
+  },
+  {
+   "area": "Alajuela Province",
+   "geocoded_as": "Santa Teresa, Cutris, San Carlos, Alajuela Province, 21011, Costa Rica",
+   "lat": 10.55794,
+   "lon": -84.45898,
+   "name": "Santa Teresa",
+   "osm": {
+    "class": "place",
+    "id": 6223945321,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Sunset beaches on the Nicoya Peninsula."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Costa Rica"
+ },
+ "primary_query": "best places to visit in costa rica in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "costa-rica-in-december",
+ "source_hash": "08e71085ba34028d",
+ "suggested_page": "best-places-to-visit-in-costa-rica-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Costa Rica in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:47:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   5.4991601,
+   11.2195684,
+   -87.1019965,
+   -82.4299043
+  ],
+  "region_query": "Costa Rica",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "July to September for open trails.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Alberta",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Banff National Park, Jasper National Park, Lake Louise, Waterton Lakes National Park, Kananaskis and Moraine Lake. Banff National Park comes first: Lakes and peaks.",
+   "question": "What are the best places in Alberta for hikers?"
+  },
+  {
+   "answer": "July to September for open trails.",
+   "question": "When is the best time to visit Alberta for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 516 km (321 mi) apart, between Jasper National Park and Waterton Lakes National Park. Lake Louise and Moraine Lake are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Alberta?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Alberta plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Alberta for hikers?"
+  }
+ ],
+ "h1": "Best Places in Alberta for Hikers",
+ "intro": "Alberta's hiking is in the Rockies, with lakes and glaciers.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Alberta for Hikers: Banff National Park, Jasper National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/alberta-for-hikers",
+ "places": [
+  {
+   "area": "Alberta",
+   "geocoded_as": "Banff, Alberta, Canada",
+   "lat": 51.17508,
+   "lon": -115.57208,
+   "name": "Banff National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 8452792,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Lakes and peaks."
+  },
+  {
+   "area": "Alberta",
+   "geocoded_as": "Jasper, Alberta, Canada",
+   "lat": 52.87523,
+   "lon": -118.08243,
+   "name": "Jasper National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6282024,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Wild valleys, lakes and wildlife on quieter trails."
+  },
+  {
+   "area": "Alberta",
+   "geocoded_as": "Lake Louise, Improvement District No. 9, Alberta, Canada",
+   "lat": 51.42497,
+   "lon": -116.17754,
+   "name": "Lake Louise",
+   "osm": {
+    "class": "place",
+    "id": 2665400241,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Lake hikes to teahouses and glacier views."
+  },
+  {
+   "area": "Alberta",
+   "geocoded_as": "Waterton Park, Improvement District No. 04, Alberta, T0K 0C3, Canada",
+   "lat": 49.05092,
+   "lon": -113.90702,
+   "name": "Waterton Lakes National Park",
+   "osm": {
+    "class": "place",
+    "id": 9174974666,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Peaks and lakes."
+  },
+  {
+   "area": "Alberta",
+   "geocoded_as": "Kananaskis Improvement District, Alberta, Canada",
+   "lat": 50.70101,
+   "lon": -114.85375,
+   "name": "Kananaskis",
+   "osm": {
+    "class": "boundary",
+    "id": 8845133,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Quiet trails close to Calgary."
+  },
+  {
+   "area": "Alberta",
+   "geocoded_as": "Moraine Lake, Larch Valley Trail, Improvement District No. 9, Alberta, Canada",
+   "lat": 51.32157,
+   "lon": -116.18599,
+   "name": "Moraine Lake",
+   "osm": {
+    "class": "water",
+    "id": 356877446,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Valley of the Ten Peaks."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Alberta, Canada"
+ },
+ "primary_query": "best places to hike in alberta",
+ "query_source": "autocomplete",
+ "region": "Alberta",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "alberta-for-hikers",
+ "source_hash": "409745c9a374001b",
+ "suggested_page": "best-places-to-visit-in-alberta-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Alberta for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   48.996665,
+   60.0004699,
+   -120.0013835,
+   -110.0047639
+  ],
+  "region_query": "Alberta",
+  "status": "verified"
+ }
+}

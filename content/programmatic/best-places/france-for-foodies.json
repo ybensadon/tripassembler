@@ -1,0 +1,166 @@
+{
+ "best_season": "Year-round; autumn for harvest food and wine.",
+ "country": "France",
+ "country_codes": [
+  "fr"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "France",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Lyon, Paris, Bordeaux, Nice, Strasbourg and Dijon. Lyon comes first: the capital of French food.",
+   "question": "What are the best places to visit in France for food?"
+  },
+  {
+   "answer": "Year-round; autumn for harvest food and wine.",
+   "question": "When is the best time to visit France for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 759 km (471 mi) apart, between Bordeaux and Strasbourg. Lyon and Dijon are the closest pair, about 175 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in France?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom France plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to France for food?"
+  }
+ ],
+ "h1": "Best Places to Visit in France for Food",
+ "intro": "France for foodies means Lyon's bouchons, Normandy cream and Provençal markets.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in France for Food: Lyon, Paris, Bordeaux and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/france-for-foodies",
+ "places": [
+  {
+   "area": "Auvergne-Rhône-Alpes",
+   "geocoded_as": "Lyon, Métropole de Lyon, Rhône, Auvergne-Rhône-Alpes, Metropolitan France, France",
+   "lat": 45.75781,
+   "lon": 4.83201,
+   "name": "Lyon",
+   "osm": {
+    "class": "boundary",
+    "id": 120965,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital of French food."
+  },
+  {
+   "area": "Ile-de-France",
+   "geocoded_as": "Paris, Ile-de-France, Metropolitan France, France",
+   "lat": 48.8535,
+   "lon": 2.34839,
+   "name": "Paris",
+   "osm": {
+    "class": "boundary",
+    "id": 71525,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Bakeries and bistros."
+  },
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "Bordeaux, Gironde, Nouvelle-Aquitaine, Metropolitan France, France",
+   "lat": 44.84123,
+   "lon": -0.58004,
+   "name": "Bordeaux",
+   "osm": {
+    "class": "boundary",
+    "id": 105270,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Wine bars, markets and vineyards close to the city."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, France",
+   "lat": 43.70094,
+   "lon": 7.26839,
+   "name": "Nice",
+   "osm": {
+    "class": "boundary",
+    "id": 170100,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Niçoise dishes and the Cours Saleya market."
+  },
+  {
+   "area": "Great East",
+   "geocoded_as": "Strasbourg, Bas-Rhin, Great East, Metropolitan France, France",
+   "lat": 48.58461,
+   "lon": 7.75071,
+   "name": "Strasbourg",
+   "osm": {
+    "class": "boundary",
+    "id": 71033,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Alsatian food in timbered taverns."
+  },
+  {
+   "area": "Bourgogne – Franche-Comté",
+   "geocoded_as": "Dijon, Côte-d'Or, Bourgogne – Franche-Comté, Metropolitan France, 21000, France",
+   "lat": 47.32158,
+   "lon": 5.04147,
+   "name": "Dijon",
+   "osm": {
+    "class": "boundary",
+    "id": 74090,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Burgundy food and mustard."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "France"
+ },
+ "primary_query": "best places to visit in france for food",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "france-for-foodies",
+ "source_hash": "9920083307aaa797",
+ "suggested_page": "best-places-to-visit-in-france-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in France for Food | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -50.2187169,
+   51.3055721,
+   -178.3873749,
+   172.3057152
+  ],
+  "region_query": "France",
+  "status": "verified"
+ }
+}

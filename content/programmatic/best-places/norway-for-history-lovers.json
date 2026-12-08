@@ -1,0 +1,181 @@
+{
+ "best_season": "May to September, when Viking centres and open-air museums run their full programmes.",
+ "country": "Norway",
+ "country_codes": [
+  "no"
+ ],
+ "criterion": "history-culture",
+ "criterion_label": "for viking history",
+ "criterion_noun": "history lovers",
+ "destination": "Norway",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Oslo, Borre, Tønsberg, Borg, Avaldsnes, Gudvangen and Stavanger. Oslo comes first: Viking-age finds in the city's museums and an easy base for the Oslofjord sites.",
+   "question": "Where to go in Norway for viking history?"
+  },
+  {
+   "answer": "May to September, when Viking centres and open-air museums run their full programmes.",
+   "question": "When is the best time to visit Norway for viking history?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,102 km (685 mi) apart, between Borg and Stavanger. Borre and Tønsberg are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Norway?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Norway plan made for history lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Norway for viking history?"
+  }
+ ],
+ "h1": "Where to Go in Norway for Viking History",
+ "intro": "Norway's Viking past survives in burial mounds, reconstructed longhouses and the coastal towns where kings once ruled.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Norway for Viking History: Oslo, Borre, Tønsberg and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/norway-for-history-lovers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Oslo, Norway",
+   "lat": 59.91333,
+   "lon": 10.73897,
+   "name": "Oslo",
+   "osm": {
+    "class": "boundary",
+    "id": 406091,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Viking-age finds in the city's museums and an easy base for the Oslofjord sites."
+  },
+  {
+   "area": "Vestfold",
+   "geocoded_as": "Borre, Horten, Vestfold, 3184, Norway",
+   "lat": 59.38147,
+   "lon": 10.45515,
+   "name": "Borre",
+   "osm": {
+    "class": "place",
+    "id": 324372557,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Large Viking burial mounds in a coastal park, with the Midgard Viking Centre."
+  },
+  {
+   "area": "Vestfold",
+   "geocoded_as": "Tønsberg, Vestfold, Norway",
+   "lat": 59.35498,
+   "lon": 10.28205,
+   "name": "Tønsberg",
+   "osm": {
+    "class": "boundary",
+    "id": 10152542,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Often called Norway's oldest town, near the mound where the Oseberg ship was found."
+  },
+  {
+   "area": "Nordland",
+   "geocoded_as": "Bøstad, Vestvågøy, Nordland, 8360, Norway",
+   "lat": 68.23976,
+   "lon": 13.75033,
+   "name": "Borg",
+   "osm": {
+    "class": "place",
+    "id": 249162255,
+    "kind": "quarter",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The Lofotr Viking Museum, with a rebuilt chieftain's longhouse in Lofoten."
+  },
+  {
+   "area": "Rogaland",
+   "geocoded_as": "Avaldsnes, Karmøy, Rogaland, 4262, Norway",
+   "lat": 59.35494,
+   "lon": 5.27857,
+   "name": "Avaldsnes",
+   "osm": {
+    "class": "place",
+    "id": 715831317,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "An old royal seat on Karmøy with a Viking farm and a history centre."
+  },
+  {
+   "area": "Vestland",
+   "geocoded_as": "Gudvangen, Aurland, Vestland, 5747, Norway",
+   "lat": 60.87911,
+   "lon": 6.83963,
+   "name": "Gudvangen",
+   "osm": {
+    "class": "place",
+    "id": 2372711321,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Njardarheimr, a reconstructed Viking village at the end of the Nærøyfjord."
+  },
+  {
+   "area": "Rogaland",
+   "geocoded_as": "Stavanger, Rogaland, Norway",
+   "lat": 58.96997,
+   "lon": 5.73181,
+   "name": "Stavanger",
+   "osm": {
+    "class": "boundary",
+    "id": 10150658,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "The Swords in Rock monument at Hafrsfjord, linked to the unification of Norway."
+  }
+ ],
+ "plan": {
+  "interests": "history, culture",
+  "where": "Norway"
+ },
+ "primary_query": "where to go in norway for viking history",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "norway-for-history-lovers",
+ "source_hash": "19205733be9558dd",
+ "suggested_page": "best-places-to-visit-in-norway-for-history-lovers",
+ "supporting_queries": [],
+ "title": "Where to Go in Norway for Viking History | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:59:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -54.654,
+   81.0280176,
+   -9.6846279,
+   34.6889114
+  ],
+  "region_query": "Norway",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "Spring and autumn for the south; May to October for the north.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "criterion": "solo",
+ "criterion_label": "for solo travelers",
+ "criterion_noun": "solo travelers",
+ "destination": "Australia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Sydney, Melbourne, Byron Bay, Cairns, Hobart and Noosa. Sydney comes first: Beaches and city walks.",
+   "question": "What are the best places in Australia for solo travelers?"
+  },
+  {
+   "answer": "Spring and autumn for the south; May to October for the north.",
+   "question": "When is the best time to visit Australia for solo travelers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,891 km (1,796 mi) apart, between Cairns and Hobart. Byron Bay and Noosa are the closest pair, about 268 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Australia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Australia plan made for solo travelers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Australia for solo travelers?"
+  }
+ ],
+ "h1": "Best Places in Australia for Solo Travelers",
+ "intro": "Australia is easy to travel alone, with hostels, tours and well-worn routes.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Australia for Solo Travelers: Sydney, Melbourne, Byron Bay and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/australia-for-solo-travelers",
+ "places": [
+  {
+   "area": "New South Wales",
+   "geocoded_as": "Sydney, New South Wales, Australia",
+   "lat": -33.86984,
+   "lon": 151.20828,
+   "name": "Sydney",
+   "osm": {
+    "class": "place",
+    "id": 5750005,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Beaches and city walks."
+  },
+  {
+   "area": "Victoria",
+   "geocoded_as": "Melbourne, Victoria, Australia",
+   "lat": -37.81425,
+   "lon": 144.96317,
+   "name": "Melbourne",
+   "osm": {
+    "class": "place",
+    "id": 4246124,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Laneway cafés and live music."
+  },
+  {
+   "area": "New South Wales",
+   "geocoded_as": "Byron Bay, New South Wales, Australia",
+   "lat": -28.64833,
+   "lon": 153.61778,
+   "name": "Byron Bay",
+   "osm": {
+    "class": "boundary",
+    "id": 6069744,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A social beach town."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Cairns, Queensland, 4870, Australia",
+   "lat": -16.92067,
+   "lon": 145.77219,
+   "name": "Cairns",
+   "osm": {
+    "class": "place",
+    "id": 29405229,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Reef tours with other travelers."
+  },
+  {
+   "area": "Tasmania",
+   "geocoded_as": "Hobart, Tasmania, Australia",
+   "lat": -42.88251,
+   "lon": 147.32812,
+   "name": "Hobart",
+   "osm": {
+    "class": "place",
+    "id": 10632745,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A small, friendly city."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Noosa Shire, Queensland, Australia",
+   "lat": -26.31824,
+   "lon": 152.9308,
+   "name": "Noosa",
+   "osm": {
+    "class": "boundary",
+    "id": 11676212,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Coastal walks and surf."
+  }
+ ],
+ "plan": {
+  "where": "Australia",
+  "who": "Solo traveler"
+ },
+ "primary_query": "best places in australia for solo travel",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "australia-for-solo-travelers",
+ "source_hash": "025703fc5cefcd44",
+ "suggested_page": "best-places-to-visit-in-australia-for-solo-travelers",
+ "supporting_queries": [],
+ "title": "Best Places in Australia for Solo Travelers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:58:31+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -55.3228175,
+   -9.0880125,
+   72.2461932,
+   168.2261259
+  ],
+  "region_query": "Australia",
+  "status": "verified"
+ }
+}

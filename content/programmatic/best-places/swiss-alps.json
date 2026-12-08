@@ -1,0 +1,165 @@
+{
+ "best_season": "June to September for hiking; December to April for snow.",
+ "country": "Switzerland",
+ "country_codes": [
+  "ch"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Swiss Alps",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Zermatt, Grindelwald, Lauterbrunnen, St. Moritz, Mürren and Saas-Fee. Zermatt comes first: the Matterhorn above a car-free village.",
+   "question": "What are the best places to visit in the Swiss Alps?"
+  },
+  {
+   "answer": "June to September for hiking; December to April for snow.",
+   "question": "When is the best time to visit Swiss Alps?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 169 km (105 mi) apart, between Zermatt and St. Moritz. Lauterbrunnen and Mürren are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Swiss Alps?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Swiss Alps plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Swiss Alps?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Swiss Alps",
+ "intro": "The Swiss Alps pack famous peaks, car-free villages and scenic trains into one region.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Swiss Alps: Zermatt, Grindelwald, Lauterbrunnen and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/swiss-alps",
+ "places": [
+  {
+   "area": "Valais/Wallis",
+   "geocoded_as": "Zermatt, Visp, Oberwallis, Valais/Wallis, 3920, Switzerland",
+   "lat": 46.02121,
+   "lon": 7.74925,
+   "name": "Zermatt",
+   "osm": {
+    "class": "boundary",
+    "id": 1685406,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Matterhorn above a car-free village."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Grindelwald, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, 3818, Switzerland",
+   "lat": 46.62427,
+   "lon": 8.03675,
+   "name": "Grindelwald",
+   "osm": {
+    "class": "boundary",
+    "id": 1682457,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Eiger views and trails."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Lauterbrunnen, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, Switzerland",
+   "lat": 46.5939,
+   "lon": 7.9078,
+   "name": "Lauterbrunnen",
+   "osm": {
+    "class": "boundary",
+    "id": 1682529,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A valley of waterfalls."
+  },
+  {
+   "area": "Grisons",
+   "geocoded_as": "St. Moritz, Maloja, Grisons, 7500, Switzerland",
+   "lat": 46.4979,
+   "lon": 9.83924,
+   "name": "St. Moritz",
+   "osm": {
+    "class": "boundary",
+    "id": 1684175,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A lake resort in the Engadine."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Mürren, Lauterbrunnen, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, 3825, Switzerland",
+   "lat": 46.55914,
+   "lon": 7.89288,
+   "name": "Mürren",
+   "osm": {
+    "class": "place",
+    "id": 240056378,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A cliff-top village."
+  },
+  {
+   "area": "Valais/Wallis",
+   "geocoded_as": "Saas-Fee, Visp, Oberwallis, Valais/Wallis, 3906, Switzerland",
+   "lat": 46.10734,
+   "lon": 7.92471,
+   "name": "Saas-Fee",
+   "osm": {
+    "class": "boundary",
+    "id": 1685362,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A glacier village."
+  }
+ ],
+ "plan": {
+  "where": "Swiss Alps, Switzerland"
+ },
+ "primary_query": "best places to visit in swiss alps",
+ "query_source": "autocomplete",
+ "region": "Swiss Alps",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "swiss-alps",
+ "source_hash": "c8cfb8397c6b014c",
+ "suggested_page": "best-places-to-visit-in-swiss-alps",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Swiss Alps | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:58:35+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.8179585,
+   47.8084543,
+   5.955902,
+   10.4921713
+  ],
+  "region_query": "Switzerland",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "best_season": "November to April for the Andaman coast; the Gulf islands are best from February to September.",
+ "country": "Thailand",
+ "country_codes": [
+  "th"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Thailand",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Railay, Ko Phi Phi, Ko Samui, Ko Lipe and Ko Lanta. Railay comes first: Limestone cliffs.",
+   "question": "What are the best places in Thailand for beaches?"
+  },
+  {
+   "answer": "November to April for the Andaman coast; the Gulf islands are best from February to September.",
+   "question": "When is the best time to visit Thailand for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 686 km (426 mi) apart, between Ko Phi Phi and Ko Lipe. Railay and Ko Lanta are the closest pair, about 56 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Thailand?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Thailand plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Thailand for beaches?"
+  }
+ ],
+ "h1": "Best Places in Thailand for Beaches",
+ "intro": "Thailand's beaches are on two coasts with different seasons.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Thailand for Beaches: Railay, Ko Phi Phi, Ko Samui and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/thailand-for-beaches",
+ "places": [
+  {
+   "area": "Mueang Krabi District",
+   "geocoded_as": "Railay, Ban Ao Nang, Krabi Noi, Mueang Krabi District, Krabi Province, 81000, Thailand",
+   "lat": 8.01068,
+   "lon": 98.83966,
+   "name": "Railay",
+   "osm": {
+    "class": "place",
+    "id": 2421053017,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Limestone cliffs."
+  },
+  {
+   "area": "Ko Kut District",
+   "geocoded_as": "Ko Phi, Ko Kut District, Trat Province, Thailand",
+   "lat": 11.82375,
+   "lon": 102.44635,
+   "name": "Ko Phi Phi",
+   "osm": {
+    "class": "place",
+    "id": 105843166,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Bays and snorkeling."
+  },
+  {
+   "area": "Surat Thani Province",
+   "geocoded_as": "Ko Samui, Surat Thani Province, Thailand",
+   "lat": 9.50139,
+   "lon": 99.99562,
+   "name": "Ko Samui",
+   "osm": {
+    "class": "place",
+    "id": 16507025,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Long sandy beaches."
+  },
+  {
+   "area": "Mueang Satun District",
+   "geocoded_as": "Ko Lipe, Ban Ko Li Pe, Mueang Satun District, Satun Province, Thailand",
+   "lat": 6.48759,
+   "lon": 99.30247,
+   "name": "Ko Lipe",
+   "osm": {
+    "class": "place",
+    "id": 15406584,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Clear water and coral close to shore."
+  },
+  {
+   "area": "Ko Lanta District",
+   "geocoded_as": "Ko Lanta Yai, Haad Khlong Khong, Sala Dan, Ko Lanta District, Krabi Province, Thailand",
+   "lat": 7.55984,
+   "lon": 99.05729,
+   "name": "Ko Lanta",
+   "osm": {
+    "class": "place",
+    "id": 51250144,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Quiet beaches and a relaxed island pace."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Thailand"
+ },
+ "primary_query": "best places to visit in thailand for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Ko Kut",
+   "reason": "name mismatch: Ko Kut, Ao Ta Nin, Ko Kut District, Trat Province, Thailand"
+  }
+ ],
+ "selection_tier": "fill",
+ "slug": "thailand-for-beaches",
+ "source_hash": "79984d66ce0cff92",
+ "suggested_page": "best-places-to-visit-in-thailand-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Thailand for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   5.612851,
+   20.4648135,
+   97.3438072,
+   105.636812
+  ],
+  "region_query": "Thailand",
+  "status": "verified"
+ }
+}

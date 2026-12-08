@@ -1,0 +1,166 @@
+{
+ "best_season": "December to February is dry and clear, cold in the mountains and mild in the lowlands.",
+ "country": "Nepal",
+ "country_codes": [
+  "np"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Nepal",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Pokhara, Chitwan National Park, Kathmandu, Bhaktapur, Nagarkot and Lumbini. Pokhara comes first: Mild days by the lake with clear peaks.",
+   "question": "What are the best places to visit in Nepal in winter?"
+  },
+  {
+   "answer": "December to February is dry and clear, cold in the mountains and mild in the lowlands.",
+   "question": "What is Nepal like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 254 km (158 mi) apart, between Nagarkot and Lumbini. Bhaktapur and Nagarkot are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Nepal?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Nepal plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Nepal in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Nepal in Winter",
+ "intro": "Nepal in winter brings clear views, quiet trails and comfortable lowland safaris.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Nepal in Winter: Pokhara, Chitwan National Park, Kathmandu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/nepal-in-winter",
+ "places": [
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Pokhara, Kaski, Gandaki Province, Nepal",
+   "lat": 28.20954,
+   "lon": 83.9914,
+   "name": "Pokhara",
+   "osm": {
+    "class": "boundary",
+    "id": 6104486,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Mild days by the lake with clear peaks."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Chitwan, Bagamati Province, Nepal",
+   "lat": 27.61809,
+   "lon": 84.45362,
+   "name": "Chitwan National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 4589410,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Jungle safaris in cool weather."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Kathmandu Metropolitan City, Kathmandu, Bagamati Province, Nepal",
+   "lat": 27.70832,
+   "lon": 85.32058,
+   "name": "Kathmandu",
+   "osm": {
+    "class": "boundary",
+    "id": 12394677,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Temples and squares."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Bhaktapur, Bhaktapur Municipality, Bhaktapur, Bagamati Province, 89130, Nepal",
+   "lat": 27.67111,
+   "lon": 85.42617,
+   "name": "Bhaktapur",
+   "osm": {
+    "class": "place",
+    "id": 2035862217,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A historic old town."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Nagarkot, Mandandeupur-02, Mandandeupur, Kavrepalanchok, Bagamati Province, 44812, Nepal",
+   "lat": 27.71851,
+   "lon": 85.51973,
+   "name": "Nagarkot",
+   "osm": {
+    "class": "place",
+    "id": 316984476,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Mountain sunrises."
+  },
+  {
+   "area": "Lumbini Province",
+   "geocoded_as": "Lumbini Province, Nepal",
+   "lat": 27.98071,
+   "lon": 82.95319,
+   "name": "Lumbini",
+   "osm": {
+    "class": "boundary",
+    "id": 10493722,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The birthplace of the Buddha."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Nepal"
+ },
+ "primary_query": "best places to visit in nepal in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "nepal-in-winter",
+ "source_hash": "9299bdad123a5dc9",
+ "suggested_page": "best-places-to-visit-in-nepal-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Nepal in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   26.3477581,
+   30.446945,
+   80.0570812,
+   88.2015257
+  ],
+  "region_query": "Nepal",
+  "status": "verified"
+ }
+}

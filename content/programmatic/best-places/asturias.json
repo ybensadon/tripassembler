@@ -1,0 +1,165 @@
+{
+ "best_season": "June to September for warm, mostly dry days.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Asturias",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Picos de Europa, Covadonga, Cudillero, Oviedo, Gijón and Llanes. Picos de Europa comes first: Limestone peaks and gorges for walking.",
+   "question": "Most beautiful towns and places to visit in Asturias?"
+  },
+  {
+   "answer": "June to September for warm, mostly dry days.",
+   "question": "When is the best time to visit Asturias?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 117 km (73 mi) apart, between Cudillero and Llanes. Picos de Europa and Covadonga are the closest pair, about 22 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Asturias?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Asturias plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Asturias?"
+  }
+ ],
+ "h1": "Most Beautiful Towns and Places to Visit in Asturias",
+ "intro": "Asturias is green Spain, with mountains, cider houses and fishing villages.",
+ "kind": "best-places",
+ "meta_description": "Most Beautiful Towns and Places to Visit in Asturias: Picos de Europa, Covadonga and more, with why each fits, a map and when to go.",
+ "path": "/best-places/asturias",
+ "places": [
+  {
+   "area": "Asturias",
+   "geocoded_as": "Picos de Europa, Cabrales, Asturias, 33554, Spain",
+   "lat": 43.1896,
+   "lon": -4.83275,
+   "name": "Picos de Europa",
+   "osm": {
+    "class": "natural",
+    "id": 2146258561,
+    "kind": "mountain_range",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Limestone peaks and gorges for walking."
+  },
+  {
+   "area": "Asturias",
+   "geocoded_as": "Cuadonga / Covadonga, Cangas de Onís, Asturias, Spain",
+   "lat": 43.30421,
+   "lon": -5.06154,
+   "name": "Covadonga",
+   "osm": {
+    "class": "boundary",
+    "id": 19588060,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A shrine in the mountains and the lakes above it."
+  },
+  {
+   "area": "Asturias",
+   "geocoded_as": "Cudillero, Asturias, Spain",
+   "lat": 43.54336,
+   "lon": -6.19363,
+   "name": "Cudillero",
+   "osm": {
+    "class": "boundary",
+    "id": 345579,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A fishing village of colorful houses."
+  },
+  {
+   "area": "Asturias",
+   "geocoded_as": "Oviedo, Asturias, Spain",
+   "lat": 43.35335,
+   "lon": -5.87951,
+   "name": "Oviedo",
+   "osm": {
+    "class": "boundary",
+    "id": 346397,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A compact old town with pre-Romanesque churches."
+  },
+  {
+   "area": "Asturias",
+   "geocoded_as": "Gijón, Asturias, Spain",
+   "lat": 43.54494,
+   "lon": -5.66275,
+   "name": "Gijón",
+   "osm": {
+    "class": "boundary",
+    "id": 345576,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A seaside city with a long beach."
+  },
+  {
+   "area": "Asturias",
+   "geocoded_as": "Llanes, Asturias, Spain",
+   "lat": 43.42112,
+   "lon": -4.75308,
+   "name": "Llanes",
+   "osm": {
+    "class": "boundary",
+    "id": 341201,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Beaches and cliffs on the east coast."
+  }
+ ],
+ "plan": {
+  "where": "Asturias, Spain"
+ },
+ "primary_query": "most beautiful towns in asturias",
+ "query_source": "autocomplete",
+ "region": "Asturias",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "asturias",
+ "source_hash": "28142ce46ecbcf49",
+ "suggested_page": "best-places-to-visit-in-asturias",
+ "supporting_queries": [],
+ "title": "Most Beautiful Towns and Places to Visit in Asturias | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:41:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.8825428,
+   43.6665324,
+   -7.1831688,
+   -4.5105944
+  ],
+  "region_query": "Asturias",
+  "status": "verified"
+ }
+}

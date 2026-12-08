@@ -1,0 +1,166 @@
+{
+ "best_season": "April to October is the dry season.",
+ "country": "Indonesia",
+ "country_codes": [
+  "id"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Bali",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Uluwatu, Nusa Dua, Seminyak, Padang Padang, Sanur and Amed. Uluwatu comes first: Cliff coves and surf.",
+   "question": "What are the best places in Bali for beaches?"
+  },
+  {
+   "answer": "April to October is the dry season.",
+   "question": "When is the best time to visit Bali for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 82 km (51 mi) apart, between Uluwatu and Amed. Uluwatu and Padang Padang are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bali?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bali plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bali for beaches?"
+  }
+ ],
+ "h1": "Best Places in Bali for Beaches",
+ "intro": "Bali's beaches range from cliff-backed coves to long surf beaches and calm bays.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Bali for Beaches: Uluwatu, Nusa Dua, Seminyak and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bali-for-beaches",
+ "places": [
+  {
+   "area": "Bali",
+   "geocoded_as": "Uluwatu, Pecatu, Kuta Selatan, Badung, Bali, 80362, Indonesia",
+   "lat": -8.82824,
+   "lon": 115.08796,
+   "name": "Uluwatu",
+   "osm": {
+    "class": "place",
+    "id": 14247078232,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Cliff coves and surf."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Nusa Dua, Kuta Selatan, Badung, Bali, 80363, Indonesia",
+   "lat": -8.80168,
+   "lon": 115.22393,
+   "name": "Nusa Dua",
+   "osm": {
+    "class": "place",
+    "id": 429572571,
+    "kind": "region",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Calm water for swimming."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Seminyak, Kuta, Badung, Bali, 80361, Indonesia",
+   "lat": -8.68986,
+   "lon": 115.16678,
+   "name": "Seminyak",
+   "osm": {
+    "class": "boundary",
+    "id": 7760995,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Sunset beach bars."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Padang Padang Beach, Pecatu, Kuta Selatan, Badung, Bali, 80361, Indonesia",
+   "lat": -8.81122,
+   "lon": 115.10364,
+   "name": "Padang Padang",
+   "osm": {
+    "class": "natural",
+    "id": 156791354,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A small beach in a rock gap."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Sanur, South Denpasar, Denpasar, Bali, 80228, Indonesia",
+   "lat": -8.69465,
+   "lon": 115.26058,
+   "name": "Sanur",
+   "osm": {
+    "class": "boundary",
+    "id": 20447277,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Calm water for families."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Amed, Purwa Kerthi, Abang, Karangasem, Bali, 80852, Indonesia",
+   "lat": -8.33458,
+   "lon": 115.64094,
+   "name": "Amed",
+   "osm": {
+    "class": "place",
+    "id": 452909699,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Black sand and snorkeling."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Bali, Indonesia"
+ },
+ "primary_query": "best places to visit in bali for beaches",
+ "query_source": "autocomplete",
+ "region": "Bali",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "bali-for-beaches",
+ "source_hash": "63b7076e989724c5",
+ "suggested_page": "best-places-to-visit-in-bali-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Bali for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -9.0502287,
+   -7.4627963,
+   114.4126778,
+   115.8324222
+  ],
+  "region_query": "Bali",
+  "status": "verified"
+ }
+}

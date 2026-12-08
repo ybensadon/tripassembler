@@ -1,0 +1,167 @@
+{
+ "best_season": "Depends on the coast; the west is driest from November to April.",
+ "country": "Malaysia",
+ "country_codes": [
+  "my"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Malaysia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Langkawi, Penang, Perhentian Islands, Cameron Highlands, Malacca and Tioman Island. Langkawi comes first: Island sunsets, a cable car and quiet beach resorts.",
+   "question": "What are the best places in Malaysia for couples?"
+  },
+  {
+   "answer": "Depends on the coast; the west is driest from November to April.",
+   "question": "When is the best time to visit Malaysia for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 627 km (389 mi) apart, between Langkawi and Tioman Island. Langkawi and Penang are the closest pair, about 119 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malaysia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malaysia plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malaysia for couples?"
+  }
+ ],
+ "h1": "Best Places in Malaysia for Couples",
+ "intro": "Malaysia for couples means island resorts, cool highlands and heritage towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Malaysia for Couples: Langkawi, Penang, Perhentian Islands and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malaysia-for-couples",
+ "places": [
+  {
+   "area": "Kedah",
+   "geocoded_as": "Langkawi, Kedah, Malaysia",
+   "lat": 6.37004,
+   "lon": 99.79286,
+   "name": "Langkawi",
+   "osm": {
+    "class": "boundary",
+    "id": 4763405,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Island sunsets, a cable car and quiet beach resorts."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Penang, Malaysia",
+   "lat": 5.4065,
+   "lon": 100.25591,
+   "name": "Penang",
+   "osm": {
+    "class": "boundary",
+    "id": 4445131,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Street food and heritage walks."
+  },
+  {
+   "area": "Terengganu",
+   "geocoded_as": "Perhentian Islands, Fishermen’s Village, Besut, Terengganu, Malaysia",
+   "lat": 5.90289,
+   "lon": 102.75575,
+   "name": "Perhentian Islands",
+   "osm": {
+    "class": "place",
+    "id": 5641990,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Clear water for snorkelling and simple beach stays."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Cameron Highlands, Pahang, Malaysia",
+   "lat": 4.47108,
+   "lon": 101.37517,
+   "name": "Cameron Highlands",
+   "osm": {
+    "class": "boundary",
+    "id": 10744325,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Tea hills and cool air for slow walks and colonial-style stays."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Malacca, Malaysia",
+   "lat": 2.32937,
+   "lon": 102.2881,
+   "name": "Malacca",
+   "osm": {
+    "class": "boundary",
+    "id": 2939673,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A river heritage town."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Tioman, Rompin, Pahang, Malaysia",
+   "lat": 2.80651,
+   "lon": 104.17213,
+   "name": "Tioman Island",
+   "osm": {
+    "class": "boundary",
+    "id": 12333027,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Jungle and beaches."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Malaysia",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in malaysia for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "malaysia-for-couples",
+ "source_hash": "1d3755b0bd424524",
+ "suggested_page": "best-places-to-visit-in-malaysia-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in Malaysia for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:00:13+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   0.8538205,
+   8.3801468,
+   98.7365109,
+   119.4699634
+  ],
+  "region_query": "Malaysia",
+  "status": "verified"
+ }
+}

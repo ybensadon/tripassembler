@@ -1,0 +1,168 @@
+{
+ "best_season": "June to September for open high trails; late spring and autumn for lower routes.",
+ "country": "Multi-country",
+ "country_codes": [
+  "al",
+  "me",
+  "ba",
+  "mk",
+  "si",
+  "bg",
+  "xk",
+  "rs"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Balkans",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Theth, Durmitor National Park, Triglav National Park, Rila, Sutjeska National Park and Mavrovo National Park. Theth comes first: a valley in the Albanian Alps, start of the walk to Valbona.",
+   "question": "What are the best places in the Balkans for hikers?"
+  },
+  {
+   "answer": "June to September for open high trails; late spring and autumn for lower routes.",
+   "question": "When is the best time to visit Balkans for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 905 km (562 mi) apart, between Triglav National Park and Rila. Durmitor National Park and Sutjeska National Park are the closest pair, about 37 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Balkans?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Balkans plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Balkans for hikers?"
+  }
+ ],
+ "h1": "Best Places in the Balkans for Hikers",
+ "intro": "The Balkans hide some of Europe's wildest mountains, with village guesthouses between trails.",
+ "kind": "best-places",
+ "meta_description": "Best Places in the Balkans for Hikers: Theth, Durmitor National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/balkans-for-hikers",
+ "places": [
+  {
+   "area": "Shkodër County",
+   "geocoded_as": "Theth, Shalë, Shkodër Municipality, Shkodër County, 4009, Albania",
+   "lat": 42.39466,
+   "lon": 19.77506,
+   "name": "Theth",
+   "osm": {
+    "class": "place",
+    "id": 728416858,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A valley in the Albanian Alps, start of the walk to Valbona."
+  },
+  {
+   "area": "Žabljak Municipality",
+   "geocoded_as": "Durmitor, Motički gaj, Žabljak Municipality, Montenegro",
+   "lat": 43.12476,
+   "lon": 19.0457,
+   "name": "Durmitor National Park",
+   "osm": {
+    "class": "natural",
+    "id": 341901437,
+    "kind": "ridge",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Glacial lakes and peaks in Montenegro."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Triglav, Bohinj, Slovenia",
+   "lat": 46.3783,
+   "lon": 13.83658,
+   "name": "Triglav National Park",
+   "osm": {
+    "class": "natural",
+    "id": 26864958,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Slovenia's high Julian Alps."
+  },
+  {
+   "area": "Sofia",
+   "geocoded_as": "Rila mountain range, Samokov, Sofia, Bulgaria",
+   "lat": 42.18,
+   "lon": 23.58535,
+   "name": "Rila",
+   "osm": {
+    "class": "natural",
+    "id": 8391832700,
+    "kind": "mountain_range",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Lakes and monasteries in Bulgaria's highest range."
+  },
+  {
+   "area": "Republika Srpska",
+   "geocoded_as": "Sutjeska, City of Foča (RS), Republika Srpska, Bosnia and Herzegovina",
+   "lat": 43.32301,
+   "lon": 18.67667,
+   "name": "Sutjeska National Park",
+   "osm": {
+    "class": "waterway",
+    "id": 17616332,
+    "kind": "river",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Old forest and big peaks in Bosnia."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mavrovo, Municipality of Mavrovo and Rostusha, North Macedonia",
+   "lat": 41.65178,
+   "lon": 20.73581,
+   "name": "Mavrovo National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6891015,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Ridges and waterfalls in North Macedonia."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Balkans"
+ },
+ "primary_query": "best places to hike in the balkans",
+ "query_source": "autocomplete",
+ "region": "Balkans",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "balkans-for-hikers",
+ "source_hash": "ced3c644a7d1a74e",
+ "suggested_page": "best-places-to-visit-in-balkans-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in the Balkans for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:53:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

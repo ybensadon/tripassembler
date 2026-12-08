@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for paddling and climbing; winter for snow sports.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "criterion": "adventure",
+ "criterion_label": "for adventure",
+ "criterion_noun": "an adventure trip",
+ "destination": "Ontario",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Algonquin Provincial Park, Bruce Peninsula National Park, Killarney Provincial Park, Lake Superior Provincial Park, Elora Gorge and Blue Mountain. Algonquin Provincial Park comes first: Multi-day canoe trips.",
+   "question": "What are the best places in Ontario for adventure?"
+  },
+  {
+   "answer": "June to September for paddling and climbing; winter for snow sports.",
+   "question": "When is the best time to visit Ontario for adventure?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 545 km (339 mi) apart, between Lake Superior Provincial Park and Elora Gorge. Bruce Peninsula National Park and Blue Mountain are the closest pair, about 79 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ontario?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ontario plan made for an adventure trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ontario for adventure?"
+  }
+ ],
+ "h1": "Best Places in Ontario for Adventure",
+ "intro": "Ontario's adventure scene covers canoe routes, cliffs, caves and big lakes.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Ontario for Adventure: Algonquin Provincial Park, Bruce Peninsula National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/ontario-for-adventure",
+ "places": [
+  {
+   "area": "Ontario",
+   "geocoded_as": "Algonquin Provincial Park, Ontario, Canada",
+   "lat": 45.65714,
+   "lon": -78.49954,
+   "name": "Algonquin Provincial Park",
+   "osm": {
+    "class": "leisure",
+    "id": 910784,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Multi-day canoe trips."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Bruce Peninsula, Bruce County, Southwestern Ontario, Ontario, Canada",
+   "lat": 44.88325,
+   "lon": -81.17995,
+   "name": "Bruce Peninsula National Park",
+   "osm": {
+    "class": "natural",
+    "id": 15543489,
+    "kind": "peninsula",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Cliffs, caves and the Grotto."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Killarney Provincial Park, 960, Killarney, Sudbury District, Northeastern Ontario, Ontario, P0M 2A0, Canada",
+   "lat": 46.10209,
+   "lon": -81.41293,
+   "name": "Killarney Provincial Park",
+   "osm": {
+    "class": "leisure",
+    "id": 14107244,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Quartz ridges and lakes."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Lake Superior Provincial Park, Algoma District, Northeastern Ontario, Ontario, Canada",
+   "lat": 47.56403,
+   "lon": -84.71192,
+   "name": "Lake Superior Provincial Park",
+   "osm": {
+    "class": "leisure",
+    "id": 1116914,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Wild coast hiking."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Elora Gorge, Elora, Centre Wellington, Wellington County, Southwestern Ontario, Ontario, N1M 1K4, Canada",
+   "lat": 43.6728,
+   "lon": -80.44875,
+   "name": "Elora Gorge",
+   "osm": {
+    "class": "natural",
+    "id": 479696093,
+    "kind": "gorge",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Tubing through a gorge."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Blue Mountains, The Blue Mountains, Grey County, Southwestern Ontario, Ontario, N0H 2E0, Canada",
+   "lat": 44.49929,
+   "lon": -80.34179,
+   "name": "Blue Mountain",
+   "osm": {
+    "class": "natural",
+    "id": 2393363444,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Mountain biking and skiing."
+  }
+ ],
+ "plan": {
+  "interests": "adventure sports",
+  "where": "Ontario, Canada"
+ },
+ "primary_query": "best places in ontario for camping",
+ "query_source": "autocomplete",
+ "region": "Ontario",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "ontario-for-adventure",
+ "source_hash": "a0e480c9e906ef93",
+ "suggested_page": "best-places-to-visit-in-ontario-for-adventure",
+ "supporting_queries": [],
+ "title": "Best Places in Ontario for Adventure | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:55:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.6765597,
+   56.8613501,
+   -95.1560176,
+   -74.3201062
+  ],
+  "region_query": "Ontario",
+  "status": "verified"
+ }
+}

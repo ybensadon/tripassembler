@@ -1,0 +1,167 @@
+{
+ "best_season": "May, June and September for warm days and fewer crowds.",
+ "country": "Montenegro",
+ "country_codes": [
+  "me"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Montenegro",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kotor, Perast, Sveti Stefan, Budva, Lake Skadar and Žabljak. Kotor comes first: an old town on the bay.",
+   "question": "What are the best places in Montenegro for couples?"
+  },
+  {
+   "answer": "May, June and September for warm days and fewer crowds.",
+   "question": "When is the best time to visit Montenegro for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 108 km (67 mi) apart, between Lake Skadar and Žabljak. Sveti Stefan and Budva are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Montenegro?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Montenegro plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Montenegro for couples?"
+  }
+ ],
+ "h1": "Best Places in Montenegro for Couples",
+ "intro": "Montenegro is great for couples, with bay towns, island villages and mountain views.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Montenegro for Couples: Kotor, Perast, Sveti Stefan and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/montenegro-for-couples",
+ "places": [
+  {
+   "area": "Kotor Municipality",
+   "geocoded_as": "Kotor, Kotor Municipality, 85339, Montenegro",
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "osm": {
+    "class": "boundary",
+    "id": 18452118,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "An old town on the bay."
+  },
+  {
+   "area": "Kotor Municipality",
+   "geocoded_as": "Perast, Kotor Municipality, 85336, Montenegro",
+   "lat": 42.48627,
+   "lon": 18.69886,
+   "name": "Perast",
+   "osm": {
+    "class": "place",
+    "id": 48069998,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A tiny baroque town."
+  },
+  {
+   "area": "Budva Municipality",
+   "geocoded_as": "Sveti Stefan, Budva Municipality, 85315, Montenegro",
+   "lat": 42.2559,
+   "lon": 18.89118,
+   "name": "Sveti Stefan",
+   "osm": {
+    "class": "boundary",
+    "id": 14861567,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An island village."
+  },
+  {
+   "area": "Budva Municipality",
+   "geocoded_as": "Budva, Budva Municipality, Montenegro",
+   "lat": 42.28857,
+   "lon": 18.84195,
+   "name": "Budva",
+   "osm": {
+    "class": "boundary",
+    "id": 18019999,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Old town and beaches."
+  },
+  {
+   "area": "Zeta Municipality",
+   "geocoded_as": "Lake Skadar, Zeta Municipality, Montenegro",
+   "lat": 42.19531,
+   "lon": 19.29269,
+   "name": "Lake Skadar",
+   "osm": {
+    "class": "water",
+    "id": 392575,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Boat trips and monasteries."
+  },
+  {
+   "area": "Žabljak Municipality",
+   "geocoded_as": "Žabljak, Žabljak Municipality, Montenegro",
+   "lat": 43.15675,
+   "lon": 19.13386,
+   "name": "Žabljak",
+   "osm": {
+    "class": "boundary",
+    "id": 21917333,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Mountain lakes and Durmitor walks, with quiet cabins for two."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Montenegro",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in montenegro for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "montenegro-for-couples",
+ "source_hash": "3d39a1813514994c",
+ "suggested_page": "best-places-to-visit-in-montenegro-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in Montenegro for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:00:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.6849866,
+   43.5585061,
+   18.4195781,
+   20.3529276
+  ],
+  "region_query": "Montenegro",
+  "status": "verified"
+ }
+}

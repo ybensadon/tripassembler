@@ -1,0 +1,165 @@
+{
+ "best_season": "May, June and September for warm sea and easier roads than August.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Amalfi Coast",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Positano, Amalfi, Ravello, Path of the Gods, Praiano and Minori. Positano comes first: Pastel houses stacked above a beach, best seen from the water.",
+   "question": "What are the best places to visit on the Amalfi Coast?"
+  },
+  {
+   "answer": "May, June and September for warm sea and easier roads than August.",
+   "question": "When is the best time to visit Amalfi Coast?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 12 km (7 mi) apart, between Positano and Minori. Ravello and Minori are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Amalfi Coast?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Amalfi Coast plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Amalfi Coast?"
+  }
+ ],
+ "h1": "Best Places to Visit on the Amalfi Coast",
+ "intro": "The Amalfi Coast strings cliffside towns along one winding road, with boats and footpaths between them.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit on the Amalfi Coast: Positano, Amalfi, Ravello and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/amalfi-coast",
+ "places": [
+  {
+   "area": "Campania",
+   "geocoded_as": "Positano, Salerno, Campania, 84017, Italy",
+   "lat": 40.62866,
+   "lon": 14.4855,
+   "name": "Positano",
+   "osm": {
+    "class": "boundary",
+    "id": 40642,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Pastel houses stacked above a beach, best seen from the water."
+  },
+  {
+   "area": "Campania",
+   "geocoded_as": "Amalfi, Salerno, Campania, 84011, Italy",
+   "lat": 40.63367,
+   "lon": 14.60261,
+   "name": "Amalfi",
+   "osm": {
+    "class": "boundary",
+    "id": 40641,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The cathedral town at the center of the coast, with ferries in every direction."
+  },
+  {
+   "area": "Campania",
+   "geocoded_as": "Ravello, Salerno, Campania, Italy",
+   "lat": 40.66329,
+   "lon": 14.61256,
+   "name": "Ravello",
+   "osm": {
+    "class": "boundary",
+    "id": 40658,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Garden villas high above the sea, calmer than the towns below."
+  },
+  {
+   "area": "Campania",
+   "geocoded_as": "Path of the gods starting point, Via Pendola, Bomerano, Agerola, Naples, Campania, 80051, Italy",
+   "lat": 40.62507,
+   "lon": 14.53488,
+   "name": "Path of the Gods",
+   "osm": {
+    "class": "tourism",
+    "id": 8877119017,
+    "kind": "information",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A cliff path with views down the whole coast."
+  },
+  {
+   "area": "Campania",
+   "geocoded_as": "Praiano, Salerno, Campania, Italy",
+   "lat": 40.61111,
+   "lon": 14.53134,
+   "name": "Praiano",
+   "osm": {
+    "class": "boundary",
+    "id": 40639,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A quieter base between Positano and Amalfi."
+  },
+  {
+   "area": "Campania",
+   "geocoded_as": "Minori, Salerno, Campania, Italy",
+   "lat": 40.65271,
+   "lon": 14.62494,
+   "name": "Minori",
+   "osm": {
+    "class": "boundary",
+    "id": 40665,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A small beach town with a Roman villa."
+  }
+ ],
+ "plan": {
+  "where": "Amalfi Coast, Italy"
+ },
+ "primary_query": "best places to visit in amalfi coast",
+ "query_source": "autocomplete",
+ "region": "Amalfi Coast",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "amalfi-coast",
+ "source_hash": "67d1fb600ee0799f",
+ "suggested_page": "best-places-to-visit-in-amalfi-coast",
+ "supporting_queries": [],
+ "title": "Best Places to Visit on the Amalfi Coast | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:44:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   40.6068048,
+   40.7224473,
+   14.4622617,
+   14.7370579
+  ],
+  "region_query": "Amalfi Coast",
+  "status": "verified"
+ }
+}

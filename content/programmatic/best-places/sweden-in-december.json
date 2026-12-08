@@ -1,0 +1,166 @@
+{
+ "best_season": "December is dark and cold, with Lucia celebrations and Christmas markets.",
+ "country": "Sweden",
+ "country_codes": [
+  "se"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Sweden",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Stockholm, Gothenburg, Kiruna, Abisko, Uppsala and Jukkasjärvi. Stockholm comes first: Christmas markets in Gamla Stan.",
+   "question": "What are the best places to visit in Sweden in December?"
+  },
+  {
+   "answer": "December is dark and cold, with Lucia celebrations and Christmas markets.",
+   "question": "What is Sweden like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,231 km (765 mi) apart, between Gothenburg and Abisko. Kiruna and Jukkasjärvi are the closest pair, about 13 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sweden?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sweden plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sweden in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Sweden in December",
+ "intro": "Sweden in December is Christmas markets, candle-lit cafés and northern lights.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Sweden in December: Stockholm, Gothenburg, Kiruna and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sweden-in-december",
+ "places": [
+  {
+   "area": "Stockholm County",
+   "geocoded_as": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+   "lat": 59.32512,
+   "lon": 18.07109,
+   "name": "Stockholm",
+   "osm": {
+    "class": "place",
+    "id": 25929985,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Christmas markets in Gamla Stan."
+  },
+  {
+   "area": "Västra Götaland County",
+   "geocoded_as": "Gothenburg, Göteborgs Stad, Västra Götaland County, 411 10, Sweden",
+   "lat": 57.70723,
+   "lon": 11.96702,
+   "name": "Gothenburg",
+   "osm": {
+    "class": "place",
+    "id": 25930131,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The Liseberg Christmas market."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Kiruna, Kiruna kommun, Norrbotten County, 981 30, Sweden",
+   "lat": 67.84961,
+   "lon": 20.30625,
+   "name": "Kiruna",
+   "osm": {
+    "class": "place",
+    "id": 12245954798,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Northern lights and snow."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Abisko, Kiruna kommun, Norrbotten County, 981 07, Sweden",
+   "lat": 68.35017,
+   "lon": 18.83001,
+   "name": "Abisko",
+   "osm": {
+    "class": "place",
+    "id": 388483157,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A small Lapland village known for clear skies and aurora nights over Lake Torneträsk."
+  },
+  {
+   "area": "Uppsala County",
+   "geocoded_as": "Uppsala, Uppsala kommun, Uppsala County, 753 20, Sweden",
+   "lat": 59.85861,
+   "lon": 17.63874,
+   "name": "Uppsala",
+   "osm": {
+    "class": "place",
+    "id": 25735371,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A cathedral town."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Jukkasjärvi, Kiruna kommun, Norrbotten County, Sweden",
+   "lat": 67.85038,
+   "lon": 20.6053,
+   "name": "Jukkasjärvi",
+   "osm": {
+    "class": "place",
+    "id": 311153967,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Home of the Icehotel, rebuilt from river ice each winter, with dog sledding nearby."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Sweden"
+ },
+ "primary_query": "best places to visit in sweden in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "sweden-in-december",
+ "source_hash": "edb19c4e9ed550d7",
+ "suggested_page": "best-places-to-visit-in-sweden-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Sweden in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:51:36+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   55.1370957,
+   69.0599735,
+   10.5935025,
+   24.177685
+  ],
+  "region_query": "Sweden",
+  "status": "verified"
+ }
+}

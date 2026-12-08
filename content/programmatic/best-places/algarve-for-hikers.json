@@ -1,0 +1,166 @@
+{
+ "best_season": "October to May.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Algarve",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Seven Hanging Valleys Trail, Sagres, Monchique, Ponta da Piedade, Aljezur and Alte. Seven Hanging Valleys Trail comes first: a cliff path over sea caves and coves.",
+   "question": "What are the best places in the Algarve for hikers?"
+  },
+  {
+   "answer": "October to May.",
+   "question": "When is the best time to visit Algarve for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 73 km (45 mi) apart, between Sagres and Alte. Seven Hanging Valleys Trail and Ponta da Piedade are the closest pair, about 20 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Algarve?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Algarve plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Algarve for hikers?"
+  }
+ ],
+ "h1": "Best Places in the Algarve for Hikers",
+ "intro": "The Algarve's hiking includes cliff paths and hills.",
+ "kind": "best-places",
+ "meta_description": "Best Places in the Algarve for Hikers: Seven Hanging Valleys Trail, Sagres and more, with why each fits, a map and when to go.",
+ "path": "/best-places/algarve-for-hikers",
+ "places": [
+  {
+   "area": "Faro",
+   "geocoded_as": "Lagoa, Faro, Portugal",
+   "lat": 37.13258,
+   "lon": -8.45505,
+   "name": "Seven Hanging Valleys Trail",
+   "osm": {
+    "class": "boundary",
+    "id": 5404103,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A cliff path over sea caves and coves."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Sagres, Vila do Bispo, Faro, Portugal",
+   "lat": 37.00783,
+   "lon": -8.94192,
+   "name": "Sagres",
+   "osm": {
+    "class": "boundary",
+    "id": 6431749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Coastal walks to the cape at the southwest tip."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Monchique, Faro, Portugal",
+   "lat": 37.31797,
+   "lon": -8.55587,
+   "name": "Monchique",
+   "osm": {
+    "class": "boundary",
+    "id": 5404105,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A climb to Fóia peak, the Algarve's highest point."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Ponta da Piedade, Porto de Mós, São Gonçalo de Lagos, Lagos, Faro, 8600-282, Portugal",
+   "lat": 37.07919,
+   "lon": -8.66778,
+   "name": "Ponta da Piedade",
+   "osm": {
+    "class": "natural",
+    "id": 14023832377,
+    "kind": "cape",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Cliffs, sea arches and stairs down to the water."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Aljezur, Faro, Portugal",
+   "lat": 37.31515,
+   "lon": -8.80405,
+   "name": "Aljezur",
+   "osm": {
+    "class": "boundary",
+    "id": 5404102,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Fisherman's Trail."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Alte, Loulé, Faro, Portugal",
+   "lat": 37.23606,
+   "lon": -8.17539,
+   "name": "Alte",
+   "osm": {
+    "class": "boundary",
+    "id": 6430263,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Inland trails and springs in a whitewashed village."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Algarve, Portugal"
+ },
+ "primary_query": "best places to hike in algarve",
+ "query_source": "autocomplete",
+ "region": "Algarve",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "algarve-for-hikers",
+ "source_hash": "03be1e320ad8fd08",
+ "suggested_page": "best-places-to-visit-in-algarve-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in the Algarve for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   36.2449218,
+   38.2449218,
+   -9.1959563,
+   -7.1959563
+  ],
+  "region_query": "Algarve",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "December to March is the driest time in much of the country.",
+ "country": "Colombia",
+ "country_codes": [
+  "co"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Colombia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Cartagena, Medellín, Salento, Bogotá, Guatapé and Tayrona National Park. Cartagena comes first: a walled old town.",
+   "question": "What are the best places to visit in Colombia for first timers?"
+  },
+  {
+   "answer": "December to March is the driest time in much of the country.",
+   "question": "When is the best time to visit Colombia for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 662 km (411 mi) apart, between Cartagena and Bogotá. Bogotá and Tayrona National Park are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Colombia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Colombia plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Colombia for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Colombia for First Timers",
+ "intro": "A first Colombia trip often links Cartagena, Medellín and coffee country.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Colombia for First Timers: Cartagena, Medellín, Salento and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/colombia-for-first-timers",
+ "places": [
+  {
+   "area": "Bolívar",
+   "geocoded_as": "Cartagena, Dique, Bolívar, RAP Caribe, Colombia",
+   "lat": 10.42656,
+   "lon": -75.54417,
+   "name": "Cartagena",
+   "osm": {
+    "class": "boundary",
+    "id": 1343457,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A walled old town."
+  },
+  {
+   "area": "Antioquia",
+   "geocoded_as": "Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 0500, Colombia",
+   "lat": 6.26973,
+   "lon": -75.60256,
+   "name": "Medellín",
+   "osm": {
+    "class": "boundary",
+    "id": 1343264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A city of spring weather."
+  },
+  {
+   "area": "Quindío",
+   "geocoded_as": "Salento, Fría, Quindío, RAP Eje Cafetero, Colombia",
+   "lat": 4.6373,
+   "lon": -75.5698,
+   "name": "Salento",
+   "osm": {
+    "class": "boundary",
+    "id": 1356246,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Coffee country tours and the wax palms of the Cocora Valley."
+  },
+  {
+   "area": "Bogota, Capital District",
+   "geocoded_as": "Bogota, Bogota, Capital District, RAP (Especial) Central, Colombia",
+   "lat": 4.65338,
+   "lon": -74.08363,
+   "name": "Bogotá",
+   "osm": {
+    "class": "boundary",
+    "id": 7426387,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Museums and a mountain view."
+  },
+  {
+   "area": "Antioquia",
+   "geocoded_as": "Guatapé, Oriente, Antioquia, RAP del Agua y la Montaña, Colombia",
+   "lat": 6.23422,
+   "lon": -75.16175,
+   "name": "Guatapé",
+   "osm": {
+    "class": "boundary",
+    "id": 1350599,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Bright painted houses and the El Peñol rock above a lake."
+  },
+  {
+   "area": "Bogota, Capital District",
+   "geocoded_as": "Tayrona, UPZs de Bogotá, Localidad Usaquén, Bogota, Bogota, Capital District, RAP (Especial) Central, Colombia",
+   "lat": 4.71777,
+   "lon": -74.03626,
+   "name": "Tayrona National Park",
+   "osm": {
+    "class": "landuse",
+    "id": 187995714,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Jungle trails to Caribbean beaches."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Colombia"
+ },
+ "primary_query": "best places to visit in colombia for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "colombia-for-first-timers",
+ "source_hash": "77e51c4cedabe0bc",
+ "suggested_page": "best-places-to-visit-in-colombia-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Colombia for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:51:14+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -4.2280906,
+   16.0495518,
+   -82.1243611,
+   -66.8511118
+  ],
+  "region_query": "Colombia",
+  "status": "verified"
+ }
+}

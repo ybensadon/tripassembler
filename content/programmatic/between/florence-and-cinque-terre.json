@@ -1,0 +1,436 @@
+{
+ "best_season": "April to June and September to October.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "end": {
+  "country_code": "it",
+  "geocoded_as": "Monterosso al Mare, La Spezia, Liguria, 19016, Italy",
+  "label": "Cinque Terre",
+  "lat": 44.14652,
+  "lon": 9.65556,
+  "name": "Cinque Terre",
+  "osm": {
+   "id": 42903,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Florence, good stops are Prato, Pistoia, Carrara and La Spezia. Prato comes first: a textile city with a cathedral.",
+   "question": "Where should I stop on the drive from Florence to Cinque Terre?"
+  },
+  {
+   "answer": "The most direct road route is about 186 km (115 mi), roughly 2 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 251 km (156 mi) and 4 h 20 min of driving.",
+   "question": "How long is the drive from Florence to Cinque Terre?"
+  },
+  {
+   "answer": "On this route, Carrara is the stop closest to halfway, about 158 km (98 mi) from Florence by road.",
+   "question": "What is halfway between Florence and Cinque Terre?"
+  },
+  {
+   "answer": "April to June and September to October.",
+   "question": "When is the best time to drive from Florence to Cinque Terre?"
+  },
+  {
+   "answer": "Yes. Start from Florence, set Cinque Terre as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Florence to Cinque Terre road trip?"
+  }
+ ],
+ "h1": "Road Trip from Florence to Cinque Terre",
+ "intro": "The drive from Florence to Cinque Terre passes Pisa and Lucca.",
+ "kind": "between",
+ "meta_description": "Road Trip from Florence to Cinque Terre: Prato, Pistoia, Carrara and more. About 251 km with every stop, each leg mapped with drive times.",
+ "path": "/between/florence-and-cinque-terre",
+ "plan": {
+  "interests": "Road trip with stops: Prato, Pistoia, Carrara, La Spezia",
+  "origin": "Florence",
+  "travel_mode": "drive",
+  "where": "Cinque Terre"
+ },
+ "primary_query": "road trip from florence to cinque terre",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Lucca",
+   "reason": "detour 86 km off the A-to-B route (limit 46 km)"
+  },
+  {
+   "name": "Pisa",
+   "reason": "detour 69 km off the A-to-B route (limit 46 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 185516,
+  "direct_duration_s": 8620,
+  "distance_m": 250527,
+  "duration_s": 15460,
+  "geometry": [
+   [
+    11.2578,
+    43.7706
+   ],
+   [
+    11.2705,
+    43.7749
+   ],
+   [
+    11.2629,
+    43.7841
+   ],
+   [
+    11.2432,
+    43.7825
+   ],
+   [
+    11.2308,
+    43.7962
+   ],
+   [
+    11.201,
+    43.801
+   ],
+   [
+    11.0826,
+    43.8731
+   ],
+   [
+    11.1018,
+    43.8978
+   ],
+   [
+    11.0942,
+    43.936
+   ],
+   [
+    11.0891,
+    43.9067
+   ],
+   [
+    10.9779,
+    43.9426
+   ],
+   [
+    10.9067,
+    43.9452
+   ],
+   [
+    10.8983,
+    43.9609
+   ],
+   [
+    10.8549,
+    43.9787
+   ],
+   [
+    10.8688,
+    43.9746
+   ],
+   [
+    10.895,
+    43.9615
+   ],
+   [
+    10.8935,
+    43.9286
+   ],
+   [
+    10.9109,
+    43.9155
+   ],
+   [
+    10.8312,
+    43.903
+   ],
+   [
+    10.809,
+    43.8769
+   ],
+   [
+    10.7623,
+    43.8698
+   ],
+   [
+    10.6827,
+    43.8198
+   ],
+   [
+    10.666,
+    43.8147
+   ],
+   [
+    10.5016,
+    43.8289
+   ],
+   [
+    10.4348,
+    43.8524
+   ],
+   [
+    10.3755,
+    43.8532
+   ],
+   [
+    10.3635,
+    43.8696
+   ],
+   [
+    10.3402,
+    43.8795
+   ],
+   [
+    10.2605,
+    43.8918
+   ],
+   [
+    10.1866,
+    43.9681
+   ],
+   [
+    10.1293,
+    44.0115
+   ],
+   [
+    10.1002,
+    44.0232
+   ],
+   [
+    10.1288,
+    44.0496
+   ],
+   [
+    10.0973,
+    44.0798
+   ],
+   [
+    10.0738,
+    44.0503
+   ],
+   [
+    10.1007,
+    44.0367
+   ],
+   [
+    10.1067,
+    44.0229
+   ],
+   [
+    9.9826,
+    44.0764
+   ],
+   [
+    9.9019,
+    44.1541
+   ],
+   [
+    9.8739,
+    44.1688
+   ],
+   [
+    9.8553,
+    44.1977
+   ],
+   [
+    9.7779,
+    44.207
+   ],
+   [
+    9.7515,
+    44.2238
+   ],
+   [
+    9.6889,
+    44.2413
+   ],
+   [
+    9.6505,
+    44.2365
+   ],
+   [
+    9.6918,
+    44.239
+   ],
+   [
+    9.7192,
+    44.2321
+   ],
+   [
+    9.691,
+    44.2475
+   ],
+   [
+    9.6411,
+    44.2381
+   ],
+   [
+    9.6232,
+    44.2112
+   ],
+   [
+    9.6287,
+    44.1922
+   ],
+   [
+    9.6192,
+    44.1756
+   ],
+   [
+    9.6507,
+    44.1713
+   ],
+   [
+    9.6644,
+    44.1451
+   ],
+   [
+    9.655,
+    44.1482
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 30688,
+    "duration_s": 2540,
+    "from": "Florence",
+    "to": "Prato"
+   },
+   {
+    "distance_m": 28709,
+    "duration_s": 2802,
+    "from": "Prato",
+    "to": "Pistoia"
+   },
+   {
+    "distance_m": 98173,
+    "duration_s": 4754,
+    "from": "Pistoia",
+    "to": "Carrara"
+   },
+   {
+    "distance_m": 61688,
+    "duration_s": 3043,
+    "from": "Carrara",
+    "to": "La Spezia"
+   },
+   {
+    "distance_m": 31269,
+    "duration_s": 2321,
+    "from": "La Spezia",
+    "to": "Cinque Terre"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "florence-and-cinque-terre",
+ "source_hash": "e27b348ac97b7a69",
+ "start": {
+  "country_code": "it",
+  "geocoded_as": "Florence, Tuscany, Italy",
+  "label": "Florence",
+  "lat": 43.7698,
+  "lon": 11.25564,
+  "name": "Florence",
+  "osm": {
+   "id": 42602,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Tuscany",
+   "detour_m": 15410,
+   "geocoded_as": "Prato, Tuscany, Italy",
+   "lat": 43.93572,
+   "lon": 11.09415,
+   "name": "Prato",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 42619,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A textile city with a cathedral."
+  },
+  {
+   "area": "Tuscany",
+   "detour_m": 21182,
+   "geocoded_as": "Pistoia, Tuscany, Italy",
+   "lat": 43.9741,
+   "lon": 10.86871,
+   "name": "Pistoia",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 42637,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small city with a fine square."
+  },
+  {
+   "area": "Tuscany",
+   "detour_m": 20023,
+   "geocoded_as": "Carrara, Massa-Carrara, Tuscany, 54033, Italy",
+   "lat": 44.07965,
+   "lon": 10.09775,
+   "name": "Carrara",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 42819,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Marble quarries in the mountains."
+  },
+  {
+   "area": "Liguria",
+   "detour_m": 13312,
+   "geocoded_as": "La Spezia, Liguria, Italy",
+   "lat": 44.23837,
+   "lon": 9.69123,
+   "name": "La Spezia",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 49131,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The gateway to the Cinque Terre."
+  }
+ ],
+ "suggested_page": "florence-to-cinque-terre-road-trip",
+ "supporting_queries": [],
+ "title": "Road Trip from Florence to Cinque Terre | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:41:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:41:44+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "best_season": "November to April is the dry season for most of the country.",
+ "country": "Mexico",
+ "country_codes": [
+  "mx"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Mexico",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Playa del Carmen, Mexico City, Isla Mujeres, Oaxaca, Teotihuacan and Puerto Vallarta. Playa del Carmen comes first: Easy beaches and day trips to cenotes and eco parks.",
+   "question": "What are the best places to visit in Mexico with kids?"
+  },
+  {
+   "answer": "November to April is the dry season for most of the country.",
+   "question": "When is the best time to visit Mexico with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,920 km (1,193 mi) apart, between Isla Mujeres and Puerto Vallarta. Mexico City and Teotihuacan are the closest pair, about 50 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mexico?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mexico plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mexico with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Mexico with Kids",
+ "intro": "Mexico offers families calm Caribbean water, pyramids to climb and colorful towns with plazas to play in.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Mexico with Kids: Playa del Carmen, Mexico City and more, with why each fits, a map and when to go.",
+ "path": "/best-places/mexico-with-kids",
+ "places": [
+  {
+   "area": "Quintana Roo",
+   "geocoded_as": "Playa del Carmen, Quintana Roo, Mexico",
+   "lat": 20.64628,
+   "lon": -87.08079,
+   "name": "Playa del Carmen",
+   "osm": {
+    "class": "boundary",
+    "id": 6329645,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Easy beaches and day trips to cenotes and eco parks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mexico City, Mexico",
+   "lat": 19.32077,
+   "lon": -99.15147,
+   "name": "Mexico City",
+   "osm": {
+    "class": "boundary",
+    "id": 1376330,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Chapultepec Park, big museums and boat rides in Xochimilco."
+  },
+  {
+   "area": "Quintana Roo",
+   "geocoded_as": "Isla Mujeres, Quintana Roo, Mexico",
+   "lat": 21.23719,
+   "lon": -86.735,
+   "name": "Isla Mujeres",
+   "osm": {
+    "class": "boundary",
+    "id": 10525366,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Small, calm and easy to get around by golf cart."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Oaxaca, Mexico",
+   "lat": 17.0,
+   "lon": -96.5,
+   "name": "Oaxaca",
+   "osm": {
+    "class": "boundary",
+    "id": 2529822,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Markets, hot chocolate and a gentle pace."
+  },
+  {
+   "area": "State of Mexico",
+   "geocoded_as": "Teotihuacán, State of Mexico, Mexico",
+   "lat": 19.69336,
+   "lon": -98.88313,
+   "name": "Teotihuacan",
+   "osm": {
+    "class": "boundary",
+    "id": 5606467,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Wide avenues and pyramids that kids can climb."
+  },
+  {
+   "area": "Jalisco",
+   "geocoded_as": "Puerto Vallarta, Región Costa Norte, Jalisco, 48300, Mexico",
+   "lat": 20.64072,
+   "lon": -105.22031,
+   "name": "Puerto Vallarta",
+   "osm": {
+    "class": "place",
+    "id": 2052329081,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A malecon walk, beaches and whale season in winter."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Mexico",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in mexico with young kids",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "mexico-with-kids",
+ "source_hash": "4896f8510cea8de0",
+ "suggested_page": "best-places-to-visit-in-mexico-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Mexico with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:39:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   14.3811832,
+   32.7187133,
+   -118.599188,
+   -86.493266
+  ],
+  "region_query": "Mexico",
+  "status": "verified"
+ }
+}

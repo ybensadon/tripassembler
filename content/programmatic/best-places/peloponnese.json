@@ -1,0 +1,165 @@
+{
+ "best_season": "April to June and September to October for warm days without the heat.",
+ "country": "Greece",
+ "country_codes": [
+  "gr"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Peloponnese",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Nafplio, Monemvasia, Mycenae, Olympia, Mystras and Kardamyli. Nafplio comes first: an elegant harbor town under a hilltop fortress.",
+   "question": "What are the best places to visit in the Peloponnese?"
+  },
+  {
+   "answer": "April to June and September to October for warm days without the heat.",
+   "question": "When is the best time to visit Peloponnese?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 164 km (102 mi) apart, between Monemvasia and Olympia. Nafplio and Mycenae are the closest pair, about 19 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Peloponnese?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Peloponnese plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Peloponnese?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Peloponnese",
+ "intro": "The Peloponnese packs ancient sites, castle towns and quiet beaches into one region south of Athens.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Peloponnese: Nafplio, Monemvasia, Mycenae and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/peloponnese",
+ "places": [
+  {
+   "area": "Peloponnese Region",
+   "geocoded_as": "Nafplio, Municipal Unit of Nafplio, Municipality of Nafplio, Argolis Regional Unit, Peloponnese Region, Peloponnese, Western Greece and the Ionian, 211 00, Greece",
+   "lat": 37.56592,
+   "lon": 22.80688,
+   "name": "Nafplio",
+   "osm": {
+    "class": "place",
+    "id": 161668036,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "An elegant harbor town under a hilltop fortress."
+  },
+  {
+   "area": "Peloponnese Region",
+   "geocoded_as": "Monemvasia, Gefyra, Municipality of Monemvasia, Laconia Regional Unit, Peloponnese Region, Peloponnese, Western Greece and the Ionian, 230 70, Greece",
+   "lat": 36.68786,
+   "lon": 23.05057,
+   "name": "Monemvasia",
+   "osm": {
+    "class": "place",
+    "id": 17897262,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A walled medieval town on a rock in the sea."
+  },
+  {
+   "area": "Peloponnese Region",
+   "geocoded_as": "Mycenae, Mykines, Municipal Unit of Mykines, Municipality of Argos and Mykines, Argolis Regional Unit, Peloponnese Region, Peloponnese, Western Greece and the Ionian, 212 00, Greece",
+   "lat": 37.7292,
+   "lon": 22.75442,
+   "name": "Mycenae",
+   "osm": {
+    "class": "historic",
+    "id": 30109566,
+    "kind": "archaeological_site",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Ruins of the Bronze Age citadel and its Lion Gate."
+  },
+  {
+   "area": "Western Greece",
+   "geocoded_as": "Olympia, Ancient Olympia, Municipal Unit of Archea Olympia, Municipality of Ancient Olympia, Elis Regional Unit, Western Greece, Peloponnese, Western Greece and the Ionian, 270 65, Greece",
+   "lat": 37.63825,
+   "lon": 21.63057,
+   "name": "Olympia",
+   "osm": {
+    "class": "leisure",
+    "id": 39984003,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "The site of the ancient Games."
+  },
+  {
+   "area": "Peloponnese Region",
+   "geocoded_as": "Archaeological Site of Mystras, Taygeti, Community of Mystras, Municipal Unit of Mystras, Municipality of Sparta, Laconia Regional Unit, Peloponnese Region, Peloponnese, Western Greece and the Ionian, 231 00, Greece",
+   "lat": 37.07266,
+   "lon": 22.36799,
+   "name": "Mystras",
+   "osm": {
+    "class": "boundary",
+    "id": 969401097,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Byzantine churches climbing a hillside."
+  },
+  {
+   "area": "Peloponnese Region",
+   "geocoded_as": "Kardamyli, Municipal Unit of Lefktro, Municipality of West Mani, Messenia Regional Unit, Peloponnese Region, Peloponnese, Western Greece and the Ionian, 240 22, Greece",
+   "lat": 36.88838,
+   "lon": 22.23238,
+   "name": "Kardamyli",
+   "osm": {
+    "class": "place",
+    "id": 338271090,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A stone village on the Mani coast with walking paths."
+  }
+ ],
+ "plan": {
+  "where": "Peloponnese, Greece"
+ },
+ "primary_query": "best places to visit in peloponnese",
+ "query_source": "autocomplete",
+ "region": "Peloponnese",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "peloponnese",
+ "source_hash": "8d4ce0109e5b96ff",
+ "suggested_page": "best-places-to-visit-in-peloponnese",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Peloponnese | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:45:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   36.3853354,
+   38.341405,
+   21.1050727,
+   23.5245191
+  ],
+  "region_query": "Peloponnese",
+  "status": "verified"
+ }
+}

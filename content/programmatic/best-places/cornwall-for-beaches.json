@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Cornwall",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Porthcurno, Kynance Cove, Fistral Beach, St Ives, Perranporth and Polzeath. Porthcurno comes first: a cove below an open-air theater.",
+   "question": "What are the best places in Cornwall for beaches?"
+  },
+  {
+   "answer": "June to September.",
+   "question": "When is the best time to visit Cornwall for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 79 km (49 mi) apart, between Porthcurno and Polzeath. Fistral Beach and Perranporth are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cornwall?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cornwall plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cornwall for beaches?"
+  }
+ ],
+ "h1": "Best Places in Cornwall for Beaches",
+ "intro": "Cornwall's beaches range from surf bays to sheltered coves.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Cornwall for Beaches: Porthcurno, Kynance Cove, Fistral Beach and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cornwall-for-beaches",
+ "places": [
+  {
+   "area": "England",
+   "geocoded_as": "Porthcurno, Cornwall, England, TR19 6HL, United Kingdom",
+   "lat": 50.04765,
+   "lon": -5.65698,
+   "name": "Porthcurno",
+   "osm": {
+    "class": "place",
+    "id": 29169816,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A cove below an open-air theater."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Kynance Cove, Lizard, England, TR12 7PJ, United Kingdom",
+   "lat": 49.9738,
+   "lon": -5.23014,
+   "name": "Kynance Cove",
+   "osm": {
+    "class": "natural",
+    "id": 534019254,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Rock stacks and clear water."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Fistral Beach, Trenance, Newquay, Cornwall, England, United Kingdom",
+   "lat": 50.41829,
+   "lon": -5.10025,
+   "name": "Fistral Beach",
+   "osm": {
+    "class": "natural",
+    "id": 1017447,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Surf in Newquay."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "St. Ives, Cornwall, England, United Kingdom",
+   "lat": 50.21491,
+   "lon": -5.47951,
+   "name": "St Ives",
+   "osm": {
+    "class": "boundary",
+    "id": 5845435,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Several town beaches."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Perranporth, Perranzabuloe, Cornwall, England, TR6 0HR, United Kingdom",
+   "lat": 50.34442,
+   "lon": -5.15384,
+   "name": "Perranporth",
+   "osm": {
+    "class": "place",
+    "id": 1600818794,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A huge sandy beach."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Polzeath, Cornwall, England, PL27 6SP, United Kingdom",
+   "lat": 50.57284,
+   "lon": -4.9149,
+   "name": "Polzeath",
+   "osm": {
+    "class": "place",
+    "id": 1595260024,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Family surf beach."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Cornwall, United Kingdom"
+ },
+ "primary_query": "best places to visit in cornwall for beaches",
+ "query_source": "autocomplete",
+ "region": "Cornwall",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "cornwall-for-beaches",
+ "source_hash": "d1e165895c6be258",
+ "suggested_page": "best-places-to-visit-in-cornwall-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Cornwall for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   49.8646365,
+   50.9312729,
+   -6.4458104,
+   -4.1649444
+  ],
+  "region_query": "Cornwall",
+  "status": "verified"
+ }
+}

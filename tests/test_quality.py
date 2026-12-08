@@ -25,6 +25,7 @@ import httpx  # noqa: E402
 
 import trip_quality as tq  # noqa: E402
 import trip_scan  # noqa: E402
+from sitemap_util import full_sitemap  # noqa: E402
 
 
 class _Message:
@@ -261,7 +262,7 @@ class GateTests(unittest.TestCase):
         self.assertEqual(app.JOBS, {})
 
     def sitemap(self):
-        return self.client.get("/sitemap.xml").text
+        return full_sitemap(self.client).text
 
     # rejected
     def test_unchanged_example_is_rejected_and_nothing_written(self):

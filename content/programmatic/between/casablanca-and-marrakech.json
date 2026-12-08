@@ -1,0 +1,433 @@
+{
+ "best_season": "March to May and September to November.",
+ "country": "Morocco",
+ "country_codes": [
+  "ma"
+ ],
+ "end": {
+  "country_code": "ma",
+  "geocoded_as": "Marrakesh, Pachalik de Marrakech, Marrakesh Prefecture, Marrakech-Safi, Morocco",
+  "label": "Marrakech",
+  "lat": 31.62583,
+  "lon": -7.98916,
+  "name": "Marrakech",
+  "osm": {
+   "id": 2799538,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Casablanca, good stops are Berrechid, Azemmour, El Jadida, Settat, Sidi Bennour and Benguerir. Berrechid comes first: a town on the motorway for a quick break.",
+   "question": "Where should I stop on the drive from Casablanca to Marrakech?"
+  },
+  {
+   "answer": "The most direct road route is about 242 km (151 mi), roughly 2 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 554 km (344 mi) and 8 h 10 min of driving.",
+   "question": "How long is the drive from Casablanca to Marrakech?"
+  },
+  {
+   "answer": "On this route, Settat is the stop closest to halfway, about 300 km (187 mi) from Casablanca by road.",
+   "question": "What is halfway between Casablanca and Marrakech?"
+  },
+  {
+   "answer": "March to May and September to November.",
+   "question": "When is the best time to drive from Casablanca to Marrakech?"
+  },
+  {
+   "answer": "Yes. Start from Casablanca, set Marrakech as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Casablanca to Marrakech road trip?"
+  }
+ ],
+ "h1": "Casablanca to Marrakech Road Trip",
+ "intro": "The drive from Casablanca to Marrakech crosses farmland to the Atlas.",
+ "kind": "between",
+ "meta_description": "Casablanca to Marrakech Road Trip: Berrechid, Azemmour, El Jadida and more. About 554 km with every stop, each leg mapped with drive times.",
+ "path": "/between/casablanca-and-marrakech",
+ "plan": {
+  "interests": "Road trip with stops: Berrechid, Azemmour, El Jadida, Settat",
+  "origin": "Casablanca",
+  "travel_mode": "drive",
+  "where": "Marrakech"
+ },
+ "primary_query": "casablanca to marrakech road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 242494,
+  "direct_duration_s": 10392,
+  "distance_m": 553622,
+  "duration_s": 29470,
+  "geometry": [
+   [
+    -7.6198,
+    33.5944
+   ],
+   [
+    -7.6442,
+    33.5689
+   ],
+   [
+    -7.6334,
+    33.4493
+   ],
+   [
+    -7.5811,
+    33.2673
+   ],
+   [
+    -7.6169,
+    33.2608
+   ],
+   [
+    -7.727,
+    33.3178
+   ],
+   [
+    -7.8176,
+    33.4197
+   ],
+   [
+    -8.1291,
+    33.301
+   ],
+   [
+    -8.3009,
+    33.2818
+   ],
+   [
+    -8.3455,
+    33.2579
+   ],
+   [
+    -8.3432,
+    33.2882
+   ],
+   [
+    -8.4992,
+    33.2293
+   ],
+   [
+    -8.4548,
+    33.2465
+   ],
+   [
+    -8.4032,
+    33.2349
+   ],
+   [
+    -8.3,
+    33.2818
+   ],
+   [
+    -8.1262,
+    33.3017
+   ],
+   [
+    -7.8434,
+    33.3972
+   ],
+   [
+    -7.6847,
+    33.4987
+   ],
+   [
+    -7.6303,
+    33.4992
+   ],
+   [
+    -7.6058,
+    33.3229
+   ],
+   [
+    -7.547,
+    33.285
+   ],
+   [
+    -7.5738,
+    33.2266
+   ],
+   [
+    -7.5854,
+    33.0962
+   ],
+   [
+    -7.6266,
+    33.0618
+   ],
+   [
+    -7.62,
+    33.0025
+   ],
+   [
+    -7.6991,
+    33.0215
+   ],
+   [
+    -7.9319,
+    32.907
+   ],
+   [
+    -7.9882,
+    32.9026
+   ],
+   [
+    -8.0627,
+    32.8621
+   ],
+   [
+    -8.1789,
+    32.7505
+   ],
+   [
+    -8.2693,
+    32.7361
+   ],
+   [
+    -8.4241,
+    32.6508
+   ],
+   [
+    -8.3736,
+    32.5402
+   ],
+   [
+    -8.3855,
+    32.5086
+   ],
+   [
+    -8.3398,
+    32.3122
+   ],
+   [
+    -8.262,
+    32.2237
+   ],
+   [
+    -8.0518,
+    32.2079
+   ],
+   [
+    -7.9466,
+    32.2329
+   ],
+   [
+    -7.976,
+    32.2274
+   ],
+   [
+    -7.9907,
+    32.2002
+   ],
+   [
+    -8.0262,
+    31.9114
+   ],
+   [
+    -7.9831,
+    31.8024
+   ],
+   [
+    -7.9833,
+    31.7017
+   ],
+   [
+    -8.0114,
+    31.6672
+   ],
+   [
+    -7.9883,
+    31.6249
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 39387,
+    "duration_s": 2257,
+    "from": "Casablanca",
+    "to": "Berrechid"
+   },
+   {
+    "distance_m": 89750,
+    "duration_s": 4511,
+    "from": "Berrechid",
+    "to": "Azemmour"
+   },
+   {
+    "distance_m": 17379,
+    "duration_s": 1222,
+    "from": "Azemmour",
+    "to": "El Jadida"
+   },
+   {
+    "distance_m": 153805,
+    "duration_s": 6442,
+    "from": "El Jadida",
+    "to": "Settat"
+   },
+   {
+    "distance_m": 93930,
+    "duration_s": 5737,
+    "from": "Settat",
+    "to": "Sidi Bennour"
+   },
+   {
+    "distance_m": 83256,
+    "duration_s": 5394,
+    "from": "Sidi Bennour",
+    "to": "Benguerir"
+   },
+   {
+    "distance_m": 76114,
+    "duration_s": 3906,
+    "from": "Benguerir",
+    "to": "Marrakech"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "casablanca-and-marrakech",
+ "source_hash": "073d6531c1cd667e",
+ "start": {
+  "country_code": "ma",
+  "geocoded_as": "Casablanca, Pachalik de Casablanca باشوية الدار البيضاء, Prefecture of Casablanca, Casablanca-Settat, Morocco",
+  "label": "Casablanca",
+  "lat": 33.59451,
+  "lon": -7.62003,
+  "name": "Casablanca",
+  "osm": {
+   "id": 4072985,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Casablanca-Settat",
+   "detour_m": 0,
+   "geocoded_as": "Berrechid, Pachalik de Berrechid باشوية برشيد, Berrechid Province, Casablanca-Settat, Morocco",
+   "lat": 33.26767,
+   "lon": -7.58115,
+   "name": "Berrechid",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 2522561,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the motorway for a quick break."
+  },
+  {
+   "area": "Casablanca-Settat",
+   "detour_m": 54630,
+   "geocoded_as": "Azemmour, Pachalik d'Azemmour, El Jadida Province, Casablanca-Settat, Morocco",
+   "lat": 33.28814,
+   "lon": -8.34321,
+   "name": "Azemmour",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 2806100,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A riverside medina."
+  },
+  {
+   "area": "Casablanca-Settat",
+   "detour_m": 56492,
+   "geocoded_as": "El Jadida, El Jadida Province, Casablanca-Settat, Morocco",
+   "lat": 33.22932,
+   "lon": -8.49936,
+   "name": "El Jadida",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2806096,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Portuguese fortress and cistern by the sea."
+  },
+  {
+   "area": "Casablanca-Settat",
+   "detour_m": 2084,
+   "geocoded_as": "Settat, Pachalik de Settat باشوية سطات, Settat Province, Casablanca-Settat, Morocco",
+   "lat": 33.0024,
+   "lon": -7.61987,
+   "name": "Settat",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2879955,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city on the main road for fuel and a meal."
+  },
+  {
+   "area": "Casablanca-Settat",
+   "detour_m": 51344,
+   "geocoded_as": "Sidi Bennour, Pachalik de Sidi Bennour باشوية سيدي بنور, Sidi Bennour Province, Casablanca-Settat, Morocco",
+   "lat": 32.65078,
+   "lon": -8.42421,
+   "name": "Sidi Bennour",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2823035,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A farm town for a detour stop."
+  },
+  {
+   "area": "Marrakech-Safi",
+   "detour_m": 9113,
+   "geocoded_as": "Pachalik de Benguerir باشوية ابن جرير, Rhamna Province, Marrakech-Safi, Morocco",
+   "lat": 32.23274,
+   "lon": -7.9465,
+   "name": "Benguerir",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 5175806,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town halfway to Marrakech for a rest stop."
+  }
+ ],
+ "suggested_page": "casablanca-to-marrakech-road-trip",
+ "supporting_queries": [
+  "things to do between marrakech and casablanca"
+ ],
+ "title": "Casablanca to Marrakech Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:26:14+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:26:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

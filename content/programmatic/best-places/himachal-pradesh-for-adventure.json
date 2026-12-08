@@ -1,0 +1,166 @@
+{
+ "best_season": "March to June and September to November for open passes and clear skies.",
+ "country": "India",
+ "country_codes": [
+  "in"
+ ],
+ "criterion": "adventure",
+ "criterion_label": "for adventure",
+ "criterion_noun": "an adventure trip",
+ "destination": "Himachal Pradesh",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Bir Billing, Manali, Spiti Valley, Kasol, Solang Valley and Dharamshala. Bir Billing comes first: Paragliding over the Kangra Valley.",
+   "question": "What are the best places in Himachal Pradesh for adventure?"
+  },
+  {
+   "answer": "March to June and September to November for open passes and clear skies.",
+   "question": "When is the best time to visit Himachal Pradesh for adventure?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 167 km (104 mi) apart, between Spiti Valley and Dharamshala. Manali and Solang Valley are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Himachal Pradesh?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Himachal Pradesh plan made for an adventure trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Himachal Pradesh for adventure?"
+  }
+ ],
+ "h1": "Best Places in Himachal Pradesh for Adventure",
+ "intro": "Himachal Pradesh is a playground for paragliding, rafting and high mountain treks.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Himachal Pradesh for Adventure: Bir Billing, Manali, Spiti Valley and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/himachal-pradesh-for-adventure",
+ "places": [
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Billing, Bir, Baijnath, Kangra, Himachal Pradesh, 176077, India",
+   "lat": 32.05843,
+   "lon": 76.74463,
+   "name": "Bir Billing",
+   "osm": {
+    "class": "place",
+    "id": 699749090,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Paragliding over the Kangra Valley."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Manali, Kullu, Himachal Pradesh, 175131, India",
+   "lat": 32.24546,
+   "lon": 77.18729,
+   "name": "Manali",
+   "osm": {
+    "class": "place",
+    "id": 245773022,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Rafting, climbing and a base for passes."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Spiti, Lahaul and Spiti, Himachal Pradesh, India",
+   "lat": 32.36851,
+   "lon": 78.08628,
+   "name": "Spiti Valley",
+   "osm": {
+    "class": "boundary",
+    "id": 9972675,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "High desert roads and monasteries."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Kasol, Bhuntar, Kullu, Himachal Pradesh, 175105, India",
+   "lat": 32.01043,
+   "lon": 77.3166,
+   "name": "Kasol",
+   "osm": {
+    "class": "place",
+    "id": 756382658,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Riverside camps and treks."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Solang, Manali, Kullu, Himachal Pradesh, 175103, India",
+   "lat": 32.3161,
+   "lon": 77.15656,
+   "name": "Solang Valley",
+   "osm": {
+    "class": "place",
+    "id": 402282690,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Snow sports and zip-lines."
+  },
+  {
+   "area": "Himachal Pradesh",
+   "geocoded_as": "Dharamshala, Kangra, Himachal Pradesh, 176200, India",
+   "lat": 32.2143,
+   "lon": 76.31967,
+   "name": "Dharamshala",
+   "osm": {
+    "class": "place",
+    "id": 245773086,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "The Triund trek and mountain views."
+  }
+ ],
+ "plan": {
+  "interests": "adventure sports",
+  "where": "Himachal Pradesh, India"
+ },
+ "primary_query": "best places in himachal pradesh for camping",
+ "query_source": "autocomplete",
+ "region": "Himachal Pradesh",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "himachal-pradesh-for-adventure",
+ "source_hash": "7cc85be20ead9cd1",
+ "suggested_page": "best-places-to-visit-in-himachal-pradesh-for-adventure",
+ "supporting_queries": [],
+ "title": "Best Places in Himachal Pradesh for Adventure | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:55:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   30.3771701,
+   33.2565165,
+   75.5940055,
+   79.0123843
+  ],
+  "region_query": "Himachal Pradesh",
+  "status": "verified"
+ }
+}

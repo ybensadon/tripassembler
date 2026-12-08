@@ -1,0 +1,166 @@
+{
+ "best_season": "December is mild by the coast, with rain on some days and snow possible on the Troodos peaks.",
+ "country": "Cyprus",
+ "country_codes": [
+  "cy"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Cyprus",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Paphos, Limassol, Nicosia, Troodos Mountains, Larnaca and Omodos. Paphos comes first: Mild days by the harbor and ancient mosaics.",
+   "question": "What are the best places to visit in Cyprus in December?"
+  },
+  {
+   "answer": "December is mild by the coast, with rain on some days and snow possible on the Troodos peaks.",
+   "question": "What is Cyprus like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 111 km (69 mi) apart, between Paphos and Larnaca. Troodos Mountains and Omodos are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cyprus?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cyprus plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cyprus in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Cyprus in December",
+ "intro": "Cyprus in December offers mild coastal days, mountain villages and Christmas lights.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Cyprus in December: Paphos, Limassol, Nicosia and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cyprus-in-december",
+ "places": [
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Paphos Municipality, Paphos District, Cyprus",
+   "lat": 34.7744,
+   "lon": 32.42316,
+   "name": "Paphos",
+   "osm": {
+    "class": "boundary",
+    "id": 533386,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Mild days by the harbor and ancient mosaics."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Limassol, Limassol Municipality, Limassol District, Cyprus, 3085, Cyprus",
+   "lat": 34.68529,
+   "lon": 33.03327,
+   "name": "Limassol",
+   "osm": {
+    "class": "place",
+    "id": 9331795,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A seaside promenade and old town."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Nicosia, Nicosia Muncipality, Nicosia District, Cyprus, 1107, Cyprus",
+   "lat": 35.17465,
+   "lon": 33.36388,
+   "name": "Nicosia",
+   "osm": {
+    "class": "place",
+    "id": 1893015330,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Old walls and a lively center."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Troodos, Σύμπλεγμα Κοινοτήτων Τροόδους, Limassol District, Cyprus, 4800, Cyprus",
+   "lat": 34.92332,
+   "lon": 32.87761,
+   "name": "Troodos Mountains",
+   "osm": {
+    "class": "boundary",
+    "id": 13043881,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Painted churches and winter snow."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Larnaca, Δήμος Λάρνακας, Larnaca District, Cyprus",
+   "lat": 34.92361,
+   "lon": 33.62362,
+   "name": "Larnaca",
+   "osm": {
+    "class": "boundary",
+    "id": 533154,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A palm-lined seafront."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Omodos, Σύμπλεγμα Κοινοτήτων Κρασοχωρίων, Limassol District, Cyprus, 4760, Cyprus",
+   "lat": 34.84809,
+   "lon": 32.80781,
+   "name": "Omodos",
+   "osm": {
+    "class": "boundary",
+    "id": 14996358,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A wine village in the hills."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Cyprus"
+ },
+ "primary_query": "best places to visit in cyprus in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "cyprus-in-december",
+ "source_hash": "b78cfd3d24fee3b6",
+ "suggested_page": "best-places-to-visit-in-cyprus-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Cyprus in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:49:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   34.4383706,
+   35.913252,
+   32.0227581,
+   34.8553182
+  ],
+  "region_query": "Cyprus",
+  "status": "verified"
+ }
+}

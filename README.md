@@ -93,3 +93,61 @@ Review existing trips (read only), then apply a reviewed CSV:
     python3 scripts/flag_test_trips.py > trips-review.csv   # never changes anything
     python3 scripts/review_trips.py reviewed.csv            # dry run
     python3 scripts/review_trips.py reviewed.csv --apply    # writes gone.json / redirects.json / visibility
+
+## Programmatic pages (/best-places, /between)
+
+Pages live in `content/programmatic/{best-places,between}/*.json` and are built at build
+time from the topic files in `content/programmatic/topics/*.txt`. The web server never geocodes
+or routes; it only reads the committed JSON.
+
+**Daily batch (about 100 topics).** Append topic blocks to a file in
+`content/programmatic/topics/` (or add a new `batch-NN-*.txt` file there), then run from the
+repo root:
+
+```
+env -u UNSPLASH_ACCESS_KEY python3 scripts/programmatic/build.py
+```
+
+No code or template changes are needed. The build geocodes new or changed topics with
+OpenStreetMap Nominatim (at most 1 request per second, identifying User-Agent, cached),
+routes between pages with the OSRM demo server (one request every 1.5 s, cached), drops
+places the gate rejects, writes the page JSON plus `content/programmatic/build-report.json`
+(pages, gate drops by reason, dropped items), and refreshes `content/page_dates.json`.
+Unchanged topics are reused without network calls, and an interrupted run can simply be
+started again: everything already fetched is in the cache (`scripts/programmatic/cache/`,
+git-ignored; override with `--cache DIR` or `TA_PG_CACHE`). Then run the tests:
+
+```
+env -u UNSPLASH_ACCESS_KEY python3 -m unittest discover -s tests
+```
+
+Hubs (`/best-places/{country}`, `/best-places/for-{criterion}`, `/between/{country}`), breadcrumbs,
+Related links and the sitemap index are derived from the page data at request time, so new
+pages appear in them automatically. A new country needs one entry in
+`content/programmatic/countries.json` (code, region, neighbours); the build report lists any
+page whose country is missing there.
+
+Topic block format (one block per page):
+
+```
+== best-places-to-visit-in-calabria      # the query's suggested page key
+query: best places to visit in calabria
+also: other | supporting | queries
+source: autocomplete
+tier: deferred
+destination: Calabria                    # best-places only
+country: Italy
+area: Calabria
+criteria: general                        # e.g. kids, hiking, month-december, couples+beaches
+h1: Best Places to Visit in Calabria
+cc: it                                   # ISO country code(s) used to bound the geocoder
+region: Calabria                         # optional: geocoder query for the region bounding box
+a: Hanoi                                 # between only: start and end
+b: Ho Chi Minh City
+season: When to go, one sentence.
+intro: One or two sentences.
+- Place name {optional geocoder query} :: Why it fits, one sentence.
+```
+
+Blurbs are AI-drafted from general knowledge: no invented statistics, and no claims that
+places or hotels were visited or verified in person.

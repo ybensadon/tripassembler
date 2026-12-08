@@ -1,0 +1,417 @@
+{
+ "best_season": "November to February, after the monsoon, when the coast road is green and dry.",
+ "country": "India",
+ "country_codes": [
+  "in"
+ ],
+ "end": {
+  "country_code": "in",
+  "geocoded_as": "Panaji, Tiswadi, North Goa, Goa, 403001, India",
+  "label": "Goa",
+  "lat": 15.49899,
+  "lon": 73.82821,
+  "name": "Goa",
+  "osm": {
+   "id": 21793032,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Mumbai, good stops are Alibag, Murud, Ratnagiri, Ganpatipule, Tarkarli and Sawantwadi. Alibag comes first: Beaches and a sea fort just across the harbor from Mumbai.",
+   "question": "What are the best stops between Mumbai and Goa?"
+  },
+  {
+   "answer": "The most direct road route is about 537 km (334 mi), roughly 6 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 733 km (456 mi) and 11 h 30 min of driving.",
+   "question": "How long is the drive from Mumbai to Goa?"
+  },
+  {
+   "answer": "On this route, Ratnagiri is the stop closest to halfway, about 353 km (220 mi) from Mumbai by road.",
+   "question": "What is halfway between Mumbai and Goa?"
+  },
+  {
+   "answer": "November to February, after the monsoon, when the coast road is green and dry.",
+   "question": "When is the best time to drive from Mumbai to Goa?"
+  },
+  {
+   "answer": "Yes. Start from Mumbai, set Goa as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Mumbai to Goa road trip?"
+  }
+ ],
+ "h1": "Best Places to Visit Between Mumbai and Goa",
+ "intro": "The coastal route from Mumbai to Goa runs through the Konkan, past forts, beaches and fishing towns.",
+ "kind": "between",
+ "meta_description": "Best Places to Visit Between Mumbai and Goa: Alibag, Murud, Ratnagiri and more. About 733 km with every stop, each leg mapped with drive times.",
+ "path": "/between/mumbai-and-goa",
+ "plan": {
+  "interests": "Road trip with stops: Alibag, Murud, Ratnagiri, Ganpatipule",
+  "origin": "Mumbai",
+  "travel_mode": "drive",
+  "where": "Goa"
+ },
+ "primary_query": "best places to visit between mumbai and goa",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 536932,
+  "direct_duration_s": 24730,
+  "distance_m": 733488,
+  "duration_s": 41516,
+  "geometry": [
+   [
+    72.869,
+    19.0551
+   ],
+   [
+    72.8548,
+    18.9969
+   ],
+   [
+    72.9759,
+    18.9899
+   ],
+   [
+    73.0333,
+    18.9395
+   ],
+   [
+    73.0961,
+    18.7817
+   ],
+   [
+    73.0325,
+    18.6975
+   ],
+   [
+    72.9297,
+    18.697
+   ],
+   [
+    72.8765,
+    18.65
+   ],
+   [
+    72.9252,
+    18.5912
+   ],
+   [
+    72.8958,
+    18.4588
+   ],
+   [
+    72.9603,
+    18.3224
+   ],
+   [
+    73.038,
+    18.2716
+   ],
+   [
+    73.0467,
+    18.3167
+   ],
+   [
+    73.1039,
+    18.2694
+   ],
+   [
+    73.2388,
+    18.3066
+   ],
+   [
+    73.3389,
+    18.1017
+   ],
+   [
+    73.4622,
+    18.0965
+   ],
+   [
+    73.3997,
+    17.7104
+   ],
+   [
+    73.5388,
+    17.5326
+   ],
+   [
+    73.5037,
+    17.5101
+   ],
+   [
+    73.5401,
+    17.4118
+   ],
+   [
+    73.454,
+    17.3595
+   ],
+   [
+    73.4596,
+    17.2792
+   ],
+   [
+    73.4329,
+    17.2664
+   ],
+   [
+    73.4443,
+    17.3471
+   ],
+   [
+    73.2203,
+    17.2928
+   ],
+   [
+    73.2699,
+    17.1477
+   ],
+   [
+    73.2925,
+    17.0049
+   ],
+   [
+    73.4284,
+    17.0118
+   ],
+   [
+    73.5306,
+    16.9157
+   ],
+   [
+    73.5864,
+    16.7455
+   ],
+   [
+    73.5244,
+    16.6437
+   ],
+   [
+    73.6292,
+    16.5617
+   ],
+   [
+    73.7201,
+    16.3215
+   ],
+   [
+    73.6724,
+    16.1141
+   ],
+   [
+    73.4918,
+    16.0067
+   ],
+   [
+    73.6871,
+    16.0088
+   ],
+   [
+    73.8206,
+    15.9081
+   ],
+   [
+    73.8697,
+    15.8143
+   ],
+   [
+    73.8065,
+    15.7352
+   ],
+   [
+    73.8282,
+    15.4991
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 89946,
+    "duration_s": 4347,
+    "from": "Mumbai",
+    "to": "Alibag"
+   },
+   {
+    "distance_m": 49199,
+    "duration_s": 2835,
+    "from": "Alibag",
+    "to": "Murud"
+   },
+   {
+    "distance_m": 214141,
+    "duration_s": 11231,
+    "from": "Murud",
+    "to": "Ratnagiri"
+   },
+   {
+    "distance_m": 71882,
+    "duration_s": 6775,
+    "from": "Ratnagiri",
+    "to": "Ganpatipule"
+   },
+   {
+    "distance_m": 196864,
+    "duration_s": 9691,
+    "from": "Ganpatipule",
+    "to": "Tarkarli"
+   },
+   {
+    "distance_m": 53398,
+    "duration_s": 3438,
+    "from": "Tarkarli",
+    "to": "Sawantwadi"
+   },
+   {
+    "distance_m": 58059,
+    "duration_s": 3199,
+    "from": "Sawantwadi",
+    "to": "Goa"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "mumbai-and-goa",
+ "source_hash": "65e3fb360bc728e8",
+ "start": {
+  "country_code": "in",
+  "geocoded_as": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+  "label": "Mumbai",
+  "lat": 19.055,
+  "lon": 72.8692,
+  "name": "Mumbai",
+  "osm": {
+   "id": 7888990,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Maharashtra",
+   "detour_m": 44578,
+   "geocoded_as": "Alibag, Alibag Taluka, Raigad, Maharashtra, 402200, India",
+   "lat": 18.64984,
+   "lon": 72.87655,
+   "name": "Alibag",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 628932479,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "Beaches and a sea fort just across the harbor from Mumbai."
+  },
+  {
+   "area": "Maharashtra",
+   "detour_m": 78509,
+   "geocoded_as": "Murud, Murud Taluka, Raigad, Maharashtra, 402400, India",
+   "lat": 18.32204,
+   "lon": 72.96048,
+   "name": "Murud",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 245644195,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "The island fort of Janjira, reached by sailboat."
+  },
+  {
+   "area": "Maharashtra",
+   "detour_m": 53262,
+   "geocoded_as": "Ratnagiri, Maharashtra, India",
+   "lat": 17.28261,
+   "lon": 73.45698,
+   "name": "Ratnagiri",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1986246,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A port town known for Alphonso mangoes."
+  },
+  {
+   "area": "Maharashtra",
+   "detour_m": 53312,
+   "geocoded_as": "Ganpatipule, Ratnagiri Taluka, Ratnagiri, Maharashtra, 415615, India",
+   "lat": 17.1467,
+   "lon": 73.26975,
+   "name": "Ganpatipule",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 485571519,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A seaside temple on a long beach."
+  },
+  {
+   "area": "Maharashtra",
+   "detour_m": 49194,
+   "geocoded_as": "Tarkarli, Malvan Taluka, Sindhudurg, Maharashtra, 416605, India",
+   "lat": 16.00681,
+   "lon": 73.49184,
+   "name": "Tarkarli",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 342119716,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "Clear water for snorkeling near Malvan."
+  },
+  {
+   "area": "Maharashtra",
+   "detour_m": 4850,
+   "geocoded_as": "Sawantwadi, Sawantwadi Taluka, Sindhudurg, Maharashtra, 416500, India",
+   "lat": 15.90796,
+   "lon": 73.82053,
+   "name": "Sawantwadi",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 245633662,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small palace town with lacquered wooden toys."
+  }
+ ],
+ "suggested_page": "mumbai-to-goa-road-trip",
+ "supporting_queries": [
+  "how is the drive from mumbai to goa"
+ ],
+ "title": "Best Places to Visit Between Mumbai and Goa | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:08:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:08:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

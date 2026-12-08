@@ -1,0 +1,165 @@
+{
+ "best_season": "May to September for the coast; autumn for truffles and wine.",
+ "country": "Croatia",
+ "country_codes": [
+  "hr"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Istria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Rovinj, Pula, Motovun, Poreč, Grožnjan and Novigrad. Rovinj comes first: a harbor old town and sunsets.",
+   "question": "What are the best places to visit in Istria?"
+  },
+  {
+   "answer": "May to September for the coast; autumn for truffles and wine.",
+   "question": "When is the best time to visit Istria?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 57 km (36 mi) apart, between Pula and Grožnjan. Motovun and Grožnjan are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Istria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Istria plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Istria?"
+  }
+ ],
+ "h1": "Best Places to Visit in Istria",
+ "intro": "Istria mixes Venetian harbor towns with hill villages and food.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Istria: Rovinj, Pula, Motovun and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/istria",
+ "places": [
+  {
+   "area": "Istria County",
+   "geocoded_as": "Rovinj, Grad Rovinj, Istria County, Croatia",
+   "lat": 45.08258,
+   "lon": 13.63435,
+   "name": "Rovinj",
+   "osm": {
+    "class": "boundary",
+    "id": 15977741,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A harbor old town and sunsets."
+  },
+  {
+   "area": "Istria County",
+   "geocoded_as": "Grad Pula, Istria County, Croatia",
+   "lat": 44.87023,
+   "lon": 13.84553,
+   "name": "Pula",
+   "osm": {
+    "class": "boundary",
+    "id": 2259875,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A Roman amphitheater."
+  },
+  {
+   "area": "Istria County",
+   "geocoded_as": "Motovun, Općina Motovun, Istria County, 52424, Croatia",
+   "lat": 45.33671,
+   "lon": 13.82828,
+   "name": "Motovun",
+   "osm": {
+    "class": "boundary",
+    "id": 18810758,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A hill town above truffle forests."
+  },
+  {
+   "area": "Istria County",
+   "geocoded_as": "Grad Poreč, Istria County, Croatia",
+   "lat": 45.2272,
+   "lon": 13.59573,
+   "name": "Poreč",
+   "osm": {
+    "class": "boundary",
+    "id": 6466255,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A basilica with mosaics."
+  },
+  {
+   "area": "Istria County",
+   "geocoded_as": "Općina Grožnjan, Istria County, Croatia",
+   "lat": 45.37865,
+   "lon": 13.72245,
+   "name": "Grožnjan",
+   "osm": {
+    "class": "boundary",
+    "id": 6466288,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A hill village of artists."
+  },
+  {
+   "area": "Istria County",
+   "geocoded_as": "Grad Novigrad, Istria County, Croatia",
+   "lat": 45.31592,
+   "lon": 13.56303,
+   "name": "Novigrad",
+   "osm": {
+    "class": "boundary",
+    "id": 6466286,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A small walled harbor town."
+  }
+ ],
+ "plan": {
+  "where": "Istria, Croatia"
+ },
+ "primary_query": "best places to visit in istria",
+ "query_source": "autocomplete",
+ "region": "Istria",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "istria",
+ "source_hash": "73954ea57e57bd15",
+ "suggested_page": "best-places-to-visit-in-istria",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Istria | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:42:16+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   44.7660505,
+   45.6208134,
+   13.4899021,
+   14.3290764
+  ],
+  "region_query": "Istria",
+  "status": "verified"
+ }
+}

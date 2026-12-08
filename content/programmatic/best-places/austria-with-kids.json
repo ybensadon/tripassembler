@@ -1,0 +1,167 @@
+{
+ "best_season": "June to September or winter for snow.",
+ "country": "Austria",
+ "country_codes": [
+  "at"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Austria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Vienna, Salzburg, Innsbruck, Zell am See, Hallstatt and Wörthersee. Vienna comes first: the zoo at Schönbrunn and the Prater rides.",
+   "question": "What are the best places in Austria with kids?"
+  },
+  {
+   "answer": "June to September or winter for snow.",
+   "question": "When is the best time to visit Austria with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 387 km (240 mi) apart, between Vienna and Innsbruck. Salzburg and Hallstatt are the closest pair, about 51 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Austria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Austria plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Austria with kids?"
+  }
+ ],
+ "h1": "Best Places in Austria with Kids",
+ "intro": "Austria with kids means lakes, castles and mountain lifts.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Austria with Kids: Vienna, Salzburg, Innsbruck and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/austria-with-kids",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Vienna, Austria",
+   "lat": 48.20835,
+   "lon": 16.3725,
+   "name": "Vienna",
+   "osm": {
+    "class": "boundary",
+    "id": 109166,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The zoo at Schönbrunn and the Prater rides."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Salzburg, Austria",
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "osm": {
+    "class": "boundary",
+    "id": 86538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Hellbrunn's trick fountains."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Innsbruck, Tyrol, Austria",
+   "lat": 47.26543,
+   "lon": 11.39277,
+   "name": "Innsbruck",
+   "osm": {
+    "class": "boundary",
+    "id": 4835169,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The alpine zoo and cable cars into the mountains."
+  },
+  {
+   "area": "Salzburg",
+   "geocoded_as": "Zell am See, Bezirk Zell am See, Salzburg, 5700, Austria",
+   "lat": 47.32396,
+   "lon": 12.79632,
+   "name": "Zell am See",
+   "osm": {
+    "class": "boundary",
+    "id": 945962,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lakes for swimming and boat rides."
+  },
+  {
+   "area": "Upper Austria",
+   "geocoded_as": "Hallstatt, Bezirk Gmunden, Upper Austria, Austria",
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "osm": {
+    "class": "boundary",
+    "id": 546245,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A salt mine tour with slides inside."
+  },
+  {
+   "area": "Carinthia",
+   "geocoded_as": "Lake Wörth, Schiefling am Wörthersee, Bezirk Klagenfurt-Land, Carinthia, Austria",
+   "lat": 46.62148,
+   "lon": 14.0884,
+   "name": "Wörthersee",
+   "osm": {
+    "class": "water",
+    "id": 301560,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Warm lake swimming and beaches."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Austria",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in austria with kids",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "austria-with-kids",
+ "source_hash": "704cc0425a94e978",
+ "suggested_page": "best-places-to-visit-in-austria-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places in Austria with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:44+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   46.3722987,
+   49.0205249,
+   9.5307327,
+   17.160776
+  ],
+  "region_query": "Austria",
+  "status": "verified"
+ }
+}

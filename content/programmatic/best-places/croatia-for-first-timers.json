@@ -1,0 +1,166 @@
+{
+ "best_season": "May to June and September.",
+ "country": "Croatia",
+ "country_codes": [
+  "hr"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Croatia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dubrovnik, Split, Plitvice Lakes National Park, Hvar, Zagreb and Zadar. Dubrovnik comes first: Walls and old town.",
+   "question": "What are the best places to visit in Croatia for first timers?"
+  },
+  {
+   "answer": "May to June and September.",
+   "question": "When is the best time to visit Croatia for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 390 km (242 mi) apart, between Dubrovnik and Zagreb. Split and Hvar are the closest pair, about 39 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Croatia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Croatia plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Croatia for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Croatia for First Timers",
+ "intro": "A first Croatia trip usually links Dubrovnik, Split and Plitvice.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Croatia for First Timers: Dubrovnik, Split and more, with why each fits, a map and when to go.",
+ "path": "/best-places/croatia-for-first-timers",
+ "places": [
+  {
+   "area": "Dubrovnik-Neretva County",
+   "geocoded_as": "Dubrovnik, Dubrovnik-Neretva County, Croatia",
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "osm": {
+    "class": "boundary",
+    "id": 8796464,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Walls and old town."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Split, Grad Split, Split-Dalmatia County, Croatia",
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "osm": {
+    "class": "boundary",
+    "id": 11153757,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Diocletian's Palace."
+  },
+  {
+   "area": "Lika-Senj County",
+   "geocoded_as": "Plitvice Lakes National Park, Lika-Senj County, Croatia",
+   "lat": 44.8523,
+   "lon": 15.59035,
+   "name": "Plitvice Lakes National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 10047860,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Lakes and waterfalls on wooden boardwalks."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Hvar, Split-Dalmatia County, Croatia",
+   "lat": 43.17394,
+   "lon": 16.55652,
+   "name": "Hvar",
+   "osm": {
+    "class": "place",
+    "id": 6114691,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "An island town with a harbor, fortress and beaches nearby."
+  },
+  {
+   "area": "",
+   "geocoded_as": "City of Zagreb, Croatia",
+   "lat": 45.8131,
+   "lon": 15.97728,
+   "name": "Zagreb",
+   "osm": {
+    "class": "boundary",
+    "id": 226224,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The capital, with cafés, museums and an upper town."
+  },
+  {
+   "area": "Zadar County",
+   "geocoded_as": "Zadar, Grad Zadar, Zadar County, Croatia",
+   "lat": 44.11686,
+   "lon": 15.23533,
+   "name": "Zadar",
+   "osm": {
+    "class": "boundary",
+    "id": 12597837,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The Sea Organ and sunsets on the waterfront."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Croatia"
+ },
+ "primary_query": "best places to visit in croatia for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "croatia-for-first-timers",
+ "source_hash": "505c05ff86bda382",
+ "suggested_page": "best-places-to-visit-in-croatia-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Croatia for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.1765993,
+   46.5550254,
+   13.2125413,
+   19.4472713
+  ],
+  "region_query": "Croatia",
+  "status": "verified"
+ }
+}

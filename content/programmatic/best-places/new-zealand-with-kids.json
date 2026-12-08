@@ -1,0 +1,167 @@
+{
+ "best_season": "December to March is summer, with long days for beaches, lakes and walks.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "New Zealand",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Rotorua, Queenstown, Abel Tasman National Park, Kaikoura, Waitomo Caves and Wellington. Rotorua comes first: Bubbling mud pools, geysers and a forest canopy walk.",
+   "question": "What are the best places to visit in New Zealand with kids?"
+  },
+  {
+   "answer": "December to March is summer, with long days for beaches, lakes and walks.",
+   "question": "When is the best time to visit New Zealand with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 992 km (617 mi) apart, between Rotorua and Queenstown. Rotorua and Waitomo Caves are the closest pair, about 101 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in New Zealand?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom New Zealand plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to New Zealand with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in New Zealand with Kids",
+ "intro": "New Zealand suits families with short scenic walks, easy wildlife spotting and towns built around outdoor play.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in New Zealand with Kids: Rotorua, Queenstown and more, with why each fits, a map and when to go.",
+ "path": "/best-places/new-zealand-with-kids",
+ "places": [
+  {
+   "area": "Bay of Plenty",
+   "geocoded_as": "Rotorua, Rotorua Lakes District, Bay of Plenty, New Zealand",
+   "lat": -38.13607,
+   "lon": 176.25254,
+   "name": "Rotorua",
+   "osm": {
+    "class": "place",
+    "id": 1447662046,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "Bubbling mud pools, geysers and a forest canopy walk."
+  },
+  {
+   "area": "Otago",
+   "geocoded_as": "Queenstown, Queenstown-Lakes District, Otago, 9348, New Zealand",
+   "lat": -45.03219,
+   "lon": 168.661,
+   "name": "Queenstown",
+   "osm": {
+    "class": "place",
+    "id": 175734291,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A gondola, lakeside playgrounds and the luge track above town."
+  },
+  {
+   "area": "Tasman",
+   "geocoded_as": "Abel Tasman National Park, Tasman District, Tasman, New Zealand",
+   "lat": -40.88983,
+   "lon": 172.97043,
+   "name": "Abel Tasman National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 8497759,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Golden beaches and water taxis, so little legs walk only short sections."
+  },
+  {
+   "area": "Canterbury",
+   "geocoded_as": "Kaikōura, Kaikōura District, Canterbury, 7300, New Zealand",
+   "lat": -42.4006,
+   "lon": 173.68114,
+   "name": "Kaikoura",
+   "osm": {
+    "class": "place",
+    "id": 205039578,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Seals on the rocks and boat trips to look for whales and dolphins."
+  },
+  {
+   "area": "Waikato",
+   "geocoded_as": "Waitomo Caves, Waitomo District, Waikato, 3981, New Zealand",
+   "lat": -38.26109,
+   "lon": 175.11032,
+   "name": "Waitomo Caves",
+   "osm": {
+    "class": "place",
+    "id": 293889084,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Boat rides under glowworms in a quiet cave."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Wellington, Wellington City, Wellington, 6011, New Zealand",
+   "lat": -41.2888,
+   "lon": 174.77721,
+   "name": "Wellington",
+   "osm": {
+    "class": "place",
+    "id": 204648,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "The Te Papa museum and a cable car up to the botanic garden."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "New Zealand",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in new zealand with family",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "new-zealand-with-kids",
+ "source_hash": "dd87e6ccc30a71df",
+ "suggested_page": "best-places-to-visit-in-new-zealand-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in New Zealand with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:38:56+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -52.8213687,
+   -29.0303303,
+   -179.059153,
+   179.3643594
+  ],
+  "region_query": "New Zealand",
+  "status": "verified"
+ }
+}

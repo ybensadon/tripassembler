@@ -1,0 +1,382 @@
+{
+ "best_season": "May to September.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie",
+  "gb"
+ ],
+ "end": {
+  "country_code": "gb",
+  "geocoded_as": "Belfast City District, County Antrim, Northern Ireland, United Kingdom",
+  "label": "Belfast",
+  "lat": 54.59639,
+  "lon": -5.93018,
+  "name": "Belfast",
+  "osm": {
+   "id": 19414244,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Dublin, good stops are Newgrange, Drogheda, Dundalk, Carlingford, Newry and Banbridge. Newgrange comes first: a Stone Age passage tomb.",
+   "question": "What are the best stops between Dublin and Belfast?"
+  },
+  {
+   "answer": "The most direct road route is about 166 km (103 mi), roughly 2 h of driving without traffic or breaks. With every stop on this page it becomes about 201 km (125 mi) and 3 h of driving.",
+   "question": "How long is the drive from Dublin to Belfast?"
+  },
+  {
+   "answer": "On this route, Dundalk is the stop closest to halfway, about 97 km (60 mi) from Dublin by road.",
+   "question": "What is halfway between Dublin and Belfast?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Dublin to Belfast into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Dublin to Belfast road trip?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to drive from Dublin to Belfast?"
+  }
+ ],
+ "h1": "Places to Stop Between Dublin and Belfast",
+ "intro": "The drive from Dublin to Belfast passes ancient tombs, medieval towns and the Mourne Mountains.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Dublin and Belfast: Newgrange, Drogheda, Dundalk and more. About 201 km with every stop, each leg mapped with drive times.",
+ "path": "/between/dublin-and-belfast",
+ "plan": {
+  "interests": "Road trip with stops: Newgrange, Drogheda, Dundalk, Carlingford",
+  "origin": "Dublin",
+  "travel_mode": "drive",
+  "where": "Belfast"
+ },
+ "primary_query": "places to stop between dublin and belfast",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 165950,
+  "direct_duration_s": 7116,
+  "distance_m": 201070,
+  "duration_s": 10906,
+  "geometry": [
+   [
+    -6.2602,
+    53.3494
+   ],
+   [
+    -6.2031,
+    53.4506
+   ],
+   [
+    -6.2133,
+    53.5894
+   ],
+   [
+    -6.2585,
+    53.6413
+   ],
+   [
+    -6.3416,
+    53.6673
+   ],
+   [
+    -6.382,
+    53.7008
+   ],
+   [
+    -6.4462,
+    53.6944
+   ],
+   [
+    -6.4164,
+    53.6921
+   ],
+   [
+    -6.3524,
+    53.7149
+   ],
+   [
+    -6.3977,
+    53.7278
+   ],
+   [
+    -6.4151,
+    53.7578
+   ],
+   [
+    -6.3993,
+    53.8067
+   ],
+   [
+    -6.4281,
+    53.8579
+   ],
+   [
+    -6.4132,
+    53.928
+   ],
+   [
+    -6.4279,
+    53.9905
+   ],
+   [
+    -6.4008,
+    54.0044
+   ],
+   [
+    -6.3852,
+    54.0359
+   ],
+   [
+    -6.2774,
+    54.0023
+   ],
+   [
+    -6.2012,
+    53.9966
+   ],
+   [
+    -6.178,
+    54.0188
+   ],
+   [
+    -6.1863,
+    54.0411
+   ],
+   [
+    -6.3015,
+    54.119
+   ],
+   [
+    -6.3376,
+    54.1776
+   ],
+   [
+    -6.2973,
+    54.3273
+   ],
+   [
+    -6.2714,
+    54.3515
+   ],
+   [
+    -6.197,
+    54.376
+   ],
+   [
+    -6.1597,
+    54.4151
+   ],
+   [
+    -6.1225,
+    54.4233
+   ],
+   [
+    -6.0625,
+    54.4949
+   ],
+   [
+    -6.0096,
+    54.5164
+   ],
+   [
+    -5.991,
+    54.5677
+   ],
+   [
+    -5.9301,
+    54.596
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 50714,
+    "duration_s": 2546,
+    "from": "Dublin",
+    "to": "Newgrange"
+   },
+   {
+    "distance_m": 8179,
+    "duration_s": 702,
+    "from": "Newgrange",
+    "to": "Drogheda"
+   },
+   {
+    "distance_m": 37745,
+    "duration_s": 1869,
+    "from": "Drogheda",
+    "to": "Dundalk"
+   },
+   {
+    "distance_m": 23845,
+    "duration_s": 1422,
+    "from": "Dundalk",
+    "to": "Carlingford"
+   },
+   {
+    "distance_m": 19278,
+    "duration_s": 1276,
+    "from": "Carlingford",
+    "to": "Newry"
+   },
+   {
+    "distance_m": 21813,
+    "duration_s": 1212,
+    "from": "Newry",
+    "to": "Banbridge"
+   },
+   {
+    "distance_m": 39496,
+    "duration_s": 1878,
+    "from": "Banbridge",
+    "to": "Belfast"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "dublin-and-belfast",
+ "source_hash": "ecbf2a8f0e167c56",
+ "start": {
+  "country_code": "ie",
+  "geocoded_as": "Dublin, County Dublin, Leinster, Ireland",
+  "label": "Dublin",
+  "lat": 53.34938,
+  "lon": -6.26056,
+  "name": "Dublin",
+  "osm": {
+   "id": 1109531,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "The Municipal District of Laytown — Bettystown",
+   "detour_m": 9669,
+   "geocoded_as": "Brú na Bóinne Visitor Centre Access, L1601, Duleek ED, The Municipal District of Laytown — Bettystown, County Meath, Leinster, Ireland",
+   "lat": 53.69446,
+   "lon": -6.44627,
+   "name": "Newgrange",
+   "order": 1,
+   "osm": {
+    "class": "tourism",
+    "id": 4206848151,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "why": "A Stone Age passage tomb."
+  },
+  {
+   "area": "Leinster",
+   "detour_m": 4449,
+   "geocoded_as": "Drogheda, County Louth, Leinster, Ireland",
+   "lat": 53.71499,
+   "lon": -6.35242,
+   "name": "Drogheda",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 14584315,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A medieval town."
+  },
+  {
+   "area": "Leinster",
+   "detour_m": 0,
+   "geocoded_as": "Dundalk, County Louth, Leinster, Ireland",
+   "lat": 54.0046,
+   "lon": -6.40089,
+   "name": "Dundalk",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 14586831,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A border town for a coffee stop, with the Cooley Peninsula close by."
+  },
+  {
+   "area": "Leinster",
+   "detour_m": 23292,
+   "geocoded_as": "Carlingford, County Louth, Leinster, Ireland",
+   "lat": 54.04108,
+   "lon": -6.18651,
+   "name": "Carlingford",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 14578143,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A lough village."
+  },
+  {
+   "area": "Northern Ireland",
+   "detour_m": 0,
+   "geocoded_as": "Newry, County Down, Northern Ireland, BT34 1BT, United Kingdom",
+   "lat": 54.17753,
+   "lon": -6.33751,
+   "name": "Newry",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 663428001,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A canal town just across the border, handy for a break."
+  },
+  {
+   "area": "Northern Ireland",
+   "detour_m": 991,
+   "geocoded_as": "Banbridge, Armagh City, Banbridge and Craigavon District, County Down, Northern Ireland, BT32 3DH, United Kingdom",
+   "lat": 54.35142,
+   "lon": -6.27146,
+   "name": "Banbridge",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 267762560,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A quiet Northern Irish town."
+  }
+ ],
+ "suggested_page": "dublin-to-belfast-road-trip",
+ "supporting_queries": [
+  "best road trip from dublin to belfast"
+ ],
+ "title": "Places to Stop Between Dublin and Belfast | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:11:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:11:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

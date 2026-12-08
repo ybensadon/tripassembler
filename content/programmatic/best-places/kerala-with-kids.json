@@ -1,0 +1,167 @@
+{
+ "best_season": "October to March is dry and less humid than the monsoon months.",
+ "country": "India",
+ "country_codes": [
+  "in"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Kerala",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Alleppey, Munnar, Thekkady, Kochi, Varkala and Kumarakom. Alleppey comes first: Houseboat nights on the backwaters, with plenty to watch from the deck.",
+   "question": "What are the best places to visit in Kerala with kids?"
+  },
+  {
+   "answer": "October to March is dry and less humid than the monsoon months.",
+   "question": "When is the best time to visit Kerala with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 155 km (96 mi) apart, between Munnar and Varkala. Alleppey and Kumarakom are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kerala?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kerala plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kerala with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Kerala with Kids",
+ "intro": "Kerala works well for families who like slow days on boats, beaches and cool hills.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Kerala with Kids: Alleppey, Munnar, Thekkady and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kerala-with-kids",
+ "places": [
+  {
+   "area": "Kerala",
+   "geocoded_as": "Alappuzha, Kerala, India",
+   "lat": 9.50034,
+   "lon": 76.41234,
+   "name": "Alleppey",
+   "osm": {
+    "class": "boundary",
+    "id": 3743889,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Houseboat nights on the backwaters, with plenty to watch from the deck."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Munnar, Devikulam, Idukki, Kerala, 685612, India",
+   "lat": 10.087,
+   "lon": 77.06009,
+   "name": "Munnar",
+   "osm": {
+    "class": "place",
+    "id": 3870703092,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Cool tea hills and short walks with wide views."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Thekkady, Peerumade, Idukki, Kerala, 685509, India",
+   "lat": 9.5805,
+   "lon": 77.18114,
+   "name": "Thekkady",
+   "osm": {
+    "class": "place",
+    "id": 1662853069,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Boat rides on Periyar Lake and spice garden walks."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Kochi, Ernakulam, Kerala, 682001, India",
+   "lat": 9.9679,
+   "lon": 76.24444,
+   "name": "Kochi",
+   "osm": {
+    "class": "place",
+    "id": 3862624198,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Chinese fishing nets, ferries and an old town to wander."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Varkala, Thiruvananthapuram, Kerala, 695141, India",
+   "lat": 8.73404,
+   "lon": 76.72529,
+   "name": "Varkala",
+   "osm": {
+    "class": "place",
+    "id": 1185039574,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Cliff-top cafés above a sandy beach."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Kumarakom, Kottayam, Kerala, 686563, India",
+   "lat": 9.59605,
+   "lon": 76.43054,
+   "name": "Kumarakom",
+   "osm": {
+    "class": "place",
+    "id": 245584504,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Calm lake resorts and bird spotting on the water."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Kerala, India",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in kerala with family and kids",
+ "query_source": "autocomplete",
+ "region": "Kerala",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "kerala-with-kids",
+ "source_hash": "3801aa7a204085a7",
+ "suggested_page": "best-places-to-visit-in-kerala-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Kerala with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:39:38+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   8.2935318,
+   12.7960559,
+   74.8640682,
+   77.4123612
+  ],
+  "region_query": "Kerala",
+  "status": "verified"
+ }
+}

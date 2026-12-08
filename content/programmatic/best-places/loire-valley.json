@@ -1,0 +1,155 @@
+{
+ "best_season": "May to September, when the castle gardens are at their best.",
+ "country": "France",
+ "country_codes": [
+  "fr"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Loire Valley",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Chambord, Amboise, Tours, Blois and Villandry. Chambord comes first: the biggest Renaissance castle in the valley.",
+   "question": "What are the best places to visit in the Loire Valley?"
+  },
+  {
+   "answer": "May to September, when the castle gardens are at their best.",
+   "question": "When is the best time to visit Loire Valley?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 81 km (51 mi) apart, between Chambord and Villandry. Chambord and Blois are the closest pair, about 14 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Loire Valley?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Loire Valley plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Loire Valley?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Loire Valley",
+ "intro": "The Loire Valley is château country, with cycling paths and wine towns along the river.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Loire Valley: Chambord, Amboise, Tours and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/loire-valley",
+ "places": [
+  {
+   "area": "Centre-Val de Loire",
+   "geocoded_as": "Chambord castle, Court of Honor, Le Château, Chambord, Blois, Loir-et-Cher, Centre-Val de Loire, Metropolitan France, 41250, France",
+   "lat": 47.61607,
+   "lon": 1.51705,
+   "name": "Chambord",
+   "osm": {
+    "class": "historic",
+    "id": 240990589,
+    "kind": "castle",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "The biggest Renaissance castle in the valley."
+  },
+  {
+   "area": "Centre-Val de Loire",
+   "geocoded_as": "Amboise, Loches, Indre-et-Loire, Centre-Val de Loire, Metropolitan France, 37400, France",
+   "lat": 47.41104,
+   "lon": 0.9837,
+   "name": "Amboise",
+   "osm": {
+    "class": "boundary",
+    "id": 80302,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A town with a royal château and Leonardo's last home."
+  },
+  {
+   "area": "Centre-Val de Loire",
+   "geocoded_as": "Tours, Indre-et-Loire, Centre-Val de Loire, Metropolitan France, France",
+   "lat": 47.39005,
+   "lon": 0.68893,
+   "name": "Tours",
+   "osm": {
+    "class": "boundary",
+    "id": 76306,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A lively base with an old quarter."
+  },
+  {
+   "area": "Centre-Val de Loire",
+   "geocoded_as": "Blois, Loir-et-Cher, Centre-Val de Loire, Metropolitan France, 41000, France",
+   "lat": 47.58769,
+   "lon": 1.33376,
+   "name": "Blois",
+   "osm": {
+    "class": "boundary",
+    "id": 273622,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A royal château above the river."
+  },
+  {
+   "area": "Centre-Val de Loire",
+   "geocoded_as": "Château de Villandry, M 7, Le Bourg, Le Château, Villandry, Tours, Indre-et-Loire, Centre-Val de Loire, Metropolitan France, 37510, France",
+   "lat": 47.34057,
+   "lon": 0.51461,
+   "name": "Villandry",
+   "osm": {
+    "class": "tourism",
+    "id": 75445880,
+    "kind": "attraction",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Famous formal gardens."
+  }
+ ],
+ "plan": {
+  "where": "Loire Valley, France"
+ },
+ "primary_query": "best places to visit in loire valley",
+ "query_source": "autocomplete",
+ "region": "Loire Valley",
+ "rejected_candidates": [
+  {
+   "name": "Chenonceau",
+   "reason": "not a place (highway=service)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "loire-valley",
+ "source_hash": "31d99fe7c53e5187",
+ "suggested_page": "best-places-to-visit-in-loire-valley",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Loire Valley | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:41:30+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   46.3471572,
+   48.9410263,
+   0.0527585,
+   3.1286392
+  ],
+  "region_query": "Centre-Val de Loire",
+  "status": "verified"
+ }
+}

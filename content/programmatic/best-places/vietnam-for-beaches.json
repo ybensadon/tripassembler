@@ -1,0 +1,166 @@
+{
+ "best_season": "February to August for the central coast; November to April for the south.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Vietnam",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Phu Quoc, Nha Trang, Da Nang, Hoi An, Quy Nhon and Con Dao. Phu Quoc comes first: Island beaches with calm water on the west coast.",
+   "question": "What are the best places in Vietnam for beaches?"
+  },
+  {
+   "answer": "February to August for the central coast; November to April for the south.",
+   "question": "When is the best time to visit Vietnam for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 838 km (521 mi) apart, between Da Nang and Con Dao. Da Nang and Hoi An are the closest pair, about 24 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Vietnam?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Vietnam plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Vietnam for beaches?"
+  }
+ ],
+ "h1": "Best Places in Vietnam for Beaches",
+ "intro": "Vietnam has a long coast of beaches and islands.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Vietnam for Beaches: Phu Quoc, Nha Trang, Da Nang and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/vietnam-for-beaches",
+ "places": [
+  {
+   "area": "An Giang Province",
+   "geocoded_as": "Phú Quốc, Đặc khu Thổ Châu, An Giang Province, 92515, Vietnam",
+   "lat": 10.22879,
+   "lon": 104.01436,
+   "name": "Phu Quoc",
+   "osm": {
+    "class": "boundary",
+    "id": 7135978,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Island beaches with calm water on the west coast."
+  },
+  {
+   "area": "Khánh Hòa Province",
+   "geocoded_as": "Nha Trang, Khánh Hòa Province, Vietnam",
+   "lat": 12.2085,
+   "lon": 109.28712,
+   "name": "Nha Trang",
+   "osm": {
+    "class": "boundary",
+    "id": 7081538,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A city beach with islands and diving offshore."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Đà Nẵng, Vietnam",
+   "lat": 16.0685,
+   "lon": 108.22402,
+   "name": "Da Nang",
+   "osm": {
+    "class": "boundary",
+    "id": 1891418,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "My Khe Beach, long and sandy, right by the city."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hoi An, Đà Nẵng, 51319, Vietnam",
+   "lat": 15.87959,
+   "lon": 108.33194,
+   "name": "Hoi An",
+   "osm": {
+    "class": "place",
+    "id": 110506070,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "An Bang Beach, a short ride from the old town."
+  },
+  {
+   "area": "Gia Lai Province",
+   "geocoded_as": "Phường Quy Nhơn, Quy Nhon, Gia Lai Province, Vietnam",
+   "lat": 13.77006,
+   "lon": 109.23178,
+   "name": "Quy Nhon",
+   "osm": {
+    "class": "boundary",
+    "id": 19372380,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Quiet beaches and fishing villages."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Côn Đảo District, Ho Chi Minh City, Vietnam",
+   "lat": 8.70034,
+   "lon": 106.60679,
+   "name": "Con Dao",
+   "osm": {
+    "class": "boundary",
+    "id": 19392147,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Remote islands with turtles and clear water."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Vietnam"
+ },
+ "primary_query": "best places to visit in vietnam for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "vietnam-for-beaches",
+ "source_hash": "dfa50813b5376e2a",
+ "suggested_page": "best-places-to-visit-in-vietnam-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Vietnam for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   7.6920852,
+   23.3926918,
+   102.1438643,
+   114.8572578
+  ],
+  "region_query": "Vietnam",
+  "status": "verified"
+ }
+}

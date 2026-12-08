@@ -1,0 +1,406 @@
+{
+ "best_season": "April to June and October to November.",
+ "country": "Japan",
+ "country_codes": [
+  "jp"
+ ],
+ "end": {
+  "country_code": "jp",
+  "geocoded_as": "Nikkō, Tochigi Prefecture, Japan",
+  "label": "Nikko",
+  "lat": 36.71976,
+  "lon": 139.69814,
+  "name": "Nikko",
+  "osm": {
+   "id": 4196326,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Tokyo, good stops are Kawagoe, Sano, Utsunomiya, Kanuma and Tochigi. Kawagoe comes first: Old warehouses in a merchant district.",
+   "question": "Where should I stop on the drive from Tokyo to Nikko?"
+  },
+  {
+   "answer": "The most direct road route is about 137 km (85 mi), roughly 2 h of driving without traffic or breaks. With every stop on this page it becomes about 202 km (125 mi) and 3 h 20 min of driving.",
+   "question": "How long is the drive from Tokyo to Nikko?"
+  },
+  {
+   "answer": "On this route, Sano is the stop closest to halfway, about 108 km (67 mi) from Tokyo by road.",
+   "question": "What is halfway between Tokyo and Nikko?"
+  },
+  {
+   "answer": "April to June and October to November.",
+   "question": "When is the best time to drive from Tokyo to Nikko?"
+  },
+  {
+   "answer": "Yes. Start from Tokyo, set Nikko as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Tokyo to Nikko road trip?"
+  }
+ ],
+ "h1": "Tokyo to Nikko Road Trip",
+ "intro": "The drive from Tokyo to Nikko passes old towns and the Kanto plain.",
+ "kind": "between",
+ "meta_description": "Tokyo to Nikko Road Trip: Kawagoe, Sano, Utsunomiya and more. About 202 km with every stop, each leg mapped with drive times.",
+ "path": "/between/tokyo-and-nikko",
+ "plan": {
+  "interests": "Road trip with stops: Kawagoe, Sano, Utsunomiya, Kanuma",
+  "origin": "Tokyo",
+  "travel_mode": "drive",
+  "where": "Nikko"
+ },
+ "primary_query": "tokyo to nikko road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Imaichi",
+   "reason": "detour 2314 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 136958,
+  "direct_duration_s": 7155,
+  "distance_m": 201865,
+  "duration_s": 12106,
+  "geometry": [
+   [
+    139.7631,
+    35.677
+   ],
+   [
+    139.7502,
+    35.7024
+   ],
+   [
+    139.7309,
+    35.711
+   ],
+   [
+    139.7072,
+    35.7408
+   ],
+   [
+    139.7034,
+    35.7664
+   ],
+   [
+    139.6441,
+    35.7868
+   ],
+   [
+    139.648,
+    35.8149
+   ],
+   [
+    139.5944,
+    35.9094
+   ],
+   [
+    139.4854,
+    35.9251
+   ],
+   [
+    139.5002,
+    35.9816
+   ],
+   [
+    139.5288,
+    35.9899
+   ],
+   [
+    139.5188,
+    36.0026
+   ],
+   [
+    139.5996,
+    36.0429
+   ],
+   [
+    139.6577,
+    36.0486
+   ],
+   [
+    139.6345,
+    36.1176
+   ],
+   [
+    139.5953,
+    36.1549
+   ],
+   [
+    139.5696,
+    36.2133
+   ],
+   [
+    139.5776,
+    36.2427
+   ],
+   [
+    139.6185,
+    36.2908
+   ],
+   [
+    139.5866,
+    36.2921
+   ],
+   [
+    139.5788,
+    36.3144
+   ],
+   [
+    139.6188,
+    36.316
+   ],
+   [
+    139.6137,
+    36.328
+   ],
+   [
+    139.6296,
+    36.3694
+   ],
+   [
+    139.6585,
+    36.3728
+   ],
+   [
+    139.7142,
+    36.407
+   ],
+   [
+    139.7283,
+    36.4759
+   ],
+   [
+    139.7979,
+    36.5402
+   ],
+   [
+    139.804,
+    36.5345
+   ],
+   [
+    139.8371,
+    36.5499
+   ],
+   [
+    139.8829,
+    36.5548
+   ],
+   [
+    139.8514,
+    36.5635
+   ],
+   [
+    139.7458,
+    36.568
+   ],
+   [
+    139.7534,
+    36.5784
+   ],
+   [
+    139.7267,
+    36.6389
+   ],
+   [
+    139.7345,
+    36.6343
+   ],
+   [
+    139.7605,
+    36.6606
+   ],
+   [
+    139.7858,
+    36.6568
+   ],
+   [
+    139.8169,
+    36.6683
+   ],
+   [
+    139.8105,
+    36.6784
+   ],
+   [
+    139.7579,
+    36.6938
+   ],
+   [
+    139.7399,
+    36.7125
+   ],
+   [
+    139.6982,
+    36.7197
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 44952,
+    "duration_s": 2843,
+    "from": "Tokyo",
+    "to": "Kawagoe"
+   },
+   {
+    "distance_m": 62874,
+    "duration_s": 3092,
+    "from": "Kawagoe",
+    "to": "Sano"
+   },
+   {
+    "distance_m": 47158,
+    "duration_s": 2584,
+    "from": "Sano",
+    "to": "Utsunomiya"
+   },
+   {
+    "distance_m": 13443,
+    "duration_s": 1050,
+    "from": "Utsunomiya",
+    "to": "Kanuma"
+   },
+   {
+    "distance_m": 20938,
+    "duration_s": 1516,
+    "from": "Kanuma",
+    "to": "Tochigi"
+   },
+   {
+    "distance_m": 12500,
+    "duration_s": 1021,
+    "from": "Tochigi",
+    "to": "Nikko"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "tokyo-and-nikko",
+ "source_hash": "e4859e47385882b7",
+ "start": {
+  "country_code": "jp",
+  "geocoded_as": "Tokyo, Japan",
+  "label": "Tokyo",
+  "lat": 35.67686,
+  "lon": 139.76389,
+  "name": "Tokyo",
+  "osm": {
+   "id": 1543125,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Saitama Prefecture",
+   "detour_m": 23913,
+   "geocoded_as": "Kawagoe, Saitama Prefecture, Japan",
+   "lat": 35.92511,
+   "lon": 139.48569,
+   "name": "Kawagoe",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 1768985,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Old warehouses in a merchant district."
+  },
+  {
+   "area": "Tochigi Prefecture",
+   "detour_m": 7450,
+   "geocoded_as": "Sano, Tochigi Prefecture, Japan",
+   "lat": 36.31441,
+   "lon": 139.57843,
+   "name": "Sano",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 4846993,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city known for ramen."
+  },
+  {
+   "area": "Tochigi Prefecture",
+   "detour_m": 17456,
+   "geocoded_as": "Utsunomiya, Tochigi Prefecture, Japan",
+   "lat": 36.55497,
+   "lon": 139.88288,
+   "name": "Utsunomiya",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 4846975,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city known for gyoza."
+  },
+  {
+   "area": "Tochigi Prefecture",
+   "detour_m": 655,
+   "geocoded_as": "Kanuma, Tochigi Prefecture, Japan",
+   "lat": 36.56823,
+   "lon": 139.74578,
+   "name": "Kanuma",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 4846995,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town for a break before the mountains."
+  },
+  {
+   "area": "Tochigi Prefecture",
+   "detour_m": 9075,
+   "geocoded_as": "Tochigi Prefecture, Japan",
+   "lat": 36.67822,
+   "lon": 139.80965,
+   "name": "Tochigi",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 1800742,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Canals and old storehouses."
+  }
+ ],
+ "suggested_page": "tokyo-to-nikko-road-trip",
+ "supporting_queries": [],
+ "title": "Tokyo to Nikko Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:40:29+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:40:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

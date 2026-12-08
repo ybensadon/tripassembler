@@ -1,0 +1,166 @@
+{
+ "best_season": "April to June and September to October.",
+ "country": "China",
+ "country_codes": [
+  "cn"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "China",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Guilin, Zhangjiajie, Jiuzhaigou, Zhangye Danxia, Huangshan and Yangshuo. Guilin comes first: Karst hills and the Li River.",
+   "question": "What are the best places in China for nature lovers?"
+  },
+  {
+   "answer": "April to June and September to October.",
+   "question": "When is the best time to visit China for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,980 km (1,230 mi) apart, between Zhangye Danxia and Huangshan. Guilin and Yangshuo are the closest pair, about 50 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in China?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom China plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to China for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in China for Nature Lovers",
+ "intro": "China's landscapes include karst rivers, rainbow mountains and alpine lakes.",
+ "kind": "best-places",
+ "meta_description": "Best Places in China for Nature Lovers: Guilin, Zhangjiajie, Jiuzhaigou and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/china-for-nature-lovers",
+ "places": [
+  {
+   "area": "Guangxi",
+   "geocoded_as": "Guilin, Guangxi, China",
+   "lat": 25.27799,
+   "lon": 110.29106,
+   "name": "Guilin",
+   "osm": {
+    "class": "boundary",
+    "id": 3471982,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Karst hills and the Li River."
+  },
+  {
+   "area": "Hunan",
+   "geocoded_as": "Zhangjiajie, Hunan, China",
+   "lat": 29.37383,
+   "lon": 110.53014,
+   "name": "Zhangjiajie",
+   "osm": {
+    "class": "boundary",
+    "id": 3152588,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Sandstone pillars."
+  },
+  {
+   "area": "Sichuan",
+   "geocoded_as": "Jiuzhaigou County, Ngawa Tibetan and Qiang Autonomous Prefecture, Sichuan, 623400, China",
+   "lat": 33.30716,
+   "lon": 103.9326,
+   "name": "Jiuzhaigou",
+   "osm": {
+    "class": "boundary",
+    "id": 2111958,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Lakes and waterfalls."
+  },
+  {
+   "area": "Gansu",
+   "geocoded_as": "Zhangye Prefecture, Gansu, China",
+   "lat": 39.12183,
+   "lon": 99.92495,
+   "name": "Zhangye Danxia",
+   "osm": {
+    "class": "boundary",
+    "id": 165803,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Rainbow mountains."
+  },
+  {
+   "area": "Anhui",
+   "geocoded_as": "Huangshan, Anhui, China",
+   "lat": 29.71726,
+   "lon": 118.33248,
+   "name": "Huangshan",
+   "osm": {
+    "class": "boundary",
+    "id": 2992498,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Granite peaks, twisted pines and sea-of-cloud views on stone stair trails."
+  },
+  {
+   "area": "Guangxi",
+   "geocoded_as": "Yangshuo County, Guilin, Guangxi, China",
+   "lat": 24.86303,
+   "lon": 110.48718,
+   "name": "Yangshuo",
+   "osm": {
+    "class": "boundary",
+    "id": 2773823,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Cycling between karsts."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "China"
+ },
+ "primary_query": "best places to visit in china for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "china-for-nature-lovers",
+ "source_hash": "f23112cf51fff248",
+ "suggested_page": "best-places-to-visit-in-china-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in China for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:00:04+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   8.6650385,
+   53.5608154,
+   73.4997347,
+   134.7734492
+  ],
+  "region_query": "China",
+  "status": "verified"
+ }
+}

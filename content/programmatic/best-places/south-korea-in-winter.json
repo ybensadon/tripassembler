@@ -1,0 +1,166 @@
+{
+ "best_season": "December to February is cold and dry with snow in the mountains.",
+ "country": "South Korea",
+ "country_codes": [
+  "kr"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "South Korea",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Pyeongchang, Seoul, Hwacheon, Seoraksan, Busan and Jeju Island. Pyeongchang comes first: Ski slopes and the Olympic venues in the snowy mountains.",
+   "question": "What are the best places to visit in South Korea in winter?"
+  },
+  {
+   "answer": "December to February is cold and dry with snow in the mountains.",
+   "question": "What is South Korea like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 545 km (338 mi) apart, between Seoraksan and Jeju Island. Hwacheon and Seoraksan are the closest pair, about 62 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in South Korea?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom South Korea plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to South Korea in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in South Korea in Winter",
+ "intro": "South Korea in winter brings ski slopes, snow festivals and hot food.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in South Korea in Winter: Pyeongchang, Seoul, Hwacheon and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/south-korea-in-winter",
+ "places": [
+  {
+   "area": "Pyeongchang-gun",
+   "geocoded_as": "Pyeongchang-gun, Gangwon State, South Korea",
+   "lat": 37.3705,
+   "lon": 128.3903,
+   "name": "Pyeongchang",
+   "osm": {
+    "class": "boundary",
+    "id": 2529085,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Ski slopes and the Olympic venues in the snowy mountains."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Seoul, South Korea",
+   "lat": 37.56668,
+   "lon": 126.97829,
+   "name": "Seoul",
+   "osm": {
+    "class": "boundary",
+    "id": 2297418,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Winter lights and palaces."
+  },
+  {
+   "area": "Hwacheon-gun",
+   "geocoded_as": "Hwacheon-gun, Gangwon State, South Korea",
+   "lat": 38.1063,
+   "lon": 127.708,
+   "name": "Hwacheon",
+   "osm": {
+    "class": "boundary",
+    "id": 2517797,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An ice fishing festival."
+  },
+  {
+   "area": "Inje-gun",
+   "geocoded_as": "Seoraksan National Park, Inje-gun, Gangwon State, South Korea",
+   "lat": 38.13409,
+   "lon": 128.41722,
+   "name": "Seoraksan",
+   "osm": {
+    "class": "boundary",
+    "id": 17335482,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Snowy peaks and temples on winter hikes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Busan, South Korea",
+   "lat": 35.17995,
+   "lon": 129.07524,
+   "name": "Busan",
+   "osm": {
+    "class": "boundary",
+    "id": 2396450,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Milder winter weather, beaches and seafood markets."
+  },
+  {
+   "area": "Jeju",
+   "geocoded_as": "Jeju, South Korea",
+   "lat": 33.48877,
+   "lon": 126.49871,
+   "name": "Jeju Island",
+   "osm": {
+    "class": "boundary",
+    "id": 2398560,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Snow on Hallasan."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "South Korea"
+ },
+ "primary_query": "best places to visit in south korea in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "south-korea-in-winter",
+ "source_hash": "85860ce6d7aaaaa5",
+ "suggested_page": "best-places-to-visit-in-south-korea-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in South Korea in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:03:00+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   32.9104556,
+   38.61772,
+   124.3727348,
+   132.1236111
+  ],
+  "region_query": "South Korea",
+  "status": "verified"
+ }
+}

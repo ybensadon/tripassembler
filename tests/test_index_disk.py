@@ -18,6 +18,7 @@ sys.path.insert(0, ROOT)
 
 import social_proof  # noqa: E402
 import trip_scan  # noqa: E402
+from sitemap_util import full_sitemap  # noqa: E402
 
 
 def _write_page(pages, slug, title, words=400, extra=""):
@@ -145,7 +146,7 @@ class RecoverPagesTests(unittest.TestCase):
             os.remove(app.INDEX_FILE)
 
     def sitemap(self):
-        return self.client.get("/sitemap.xml").text
+        return full_sitemap(self.client).text
 
     def test_pre_gate_real_trip_is_re_registered_public(self):
         app = self.app

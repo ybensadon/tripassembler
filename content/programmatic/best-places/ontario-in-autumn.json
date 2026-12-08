@@ -1,0 +1,166 @@
+{
+ "best_season": "Late September to mid October for peak fall color in most areas.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "criterion": "autumn",
+ "criterion_label": "in autumn",
+ "criterion_noun": "an autumn trip",
+ "destination": "Ontario",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Algonquin Provincial Park, Muskoka, Niagara-on-the-Lake, Agawa Canyon, Prince Edward County and Bruce Peninsula. Algonquin Provincial Park comes first: Maple forests and lakes in peak color.",
+   "question": "What are the best places to visit in Ontario in autumn?"
+  },
+  {
+   "answer": "Late September to mid October for peak fall color in most areas.",
+   "question": "What is Ontario like in autumn?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 679 km (422 mi) apart, between Agawa Canyon and Prince Edward County. Algonquin Provincial Park and Muskoka are the closest pair, about 91 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ontario?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ontario plan made for an autumn trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ontario in autumn?"
+  }
+ ],
+ "h1": "Best Places to Visit in Ontario in Autumn",
+ "intro": "Ontario in autumn means bright maple forests, lake views and harvest towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Ontario in Autumn: Algonquin Provincial Park, Muskoka and more, with why each fits, a map and when to go.",
+ "path": "/best-places/ontario-in-autumn",
+ "places": [
+  {
+   "area": "Ontario",
+   "geocoded_as": "Algonquin Provincial Park, Ontario, Canada",
+   "lat": 45.65714,
+   "lon": -78.49954,
+   "name": "Algonquin Provincial Park",
+   "osm": {
+    "class": "leisure",
+    "id": 910784,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Maple forests and lakes in peak color."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Muskoka District, Central Ontario, Ontario, Canada",
+   "lat": 45.1307,
+   "lon": -79.38396,
+   "name": "Muskoka",
+   "osm": {
+    "class": "boundary",
+    "id": 9178832,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Lake cottages and fall drives."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Niagara-on-the-Lake, Niagara Region, Ontario, Canada",
+   "lat": 43.25561,
+   "lon": -79.07233,
+   "name": "Niagara-on-the-Lake",
+   "osm": {
+    "class": "boundary",
+    "id": 2388052,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Vineyards at harvest."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Agawa Canyon, Unorganized North Algoma, Algoma District, Northeastern Ontario, Ontario, Canada",
+   "lat": 47.4651,
+   "lon": -84.49281,
+   "name": "Agawa Canyon",
+   "osm": {
+    "class": "natural",
+    "id": 2737816213,
+    "kind": "land",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A train ride through fall color in the north."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Prince Edward County, Central Ontario, Ontario, Canada",
+   "lat": 44.03183,
+   "lon": -77.24693,
+   "name": "Prince Edward County",
+   "osm": {
+    "class": "boundary",
+    "id": 3776364,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Farms and wineries by the lake."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Bruce Peninsula, Bruce County, Southwestern Ontario, Ontario, Canada",
+   "lat": 44.88325,
+   "lon": -81.17995,
+   "name": "Bruce Peninsula",
+   "osm": {
+    "class": "natural",
+    "id": 15543489,
+    "kind": "peninsula",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Cliffs and coastal paths."
+  }
+ ],
+ "plan": {
+  "when": "Autumn",
+  "where": "Ontario, Canada"
+ },
+ "primary_query": "best places to visit in ontario in fall",
+ "query_source": "autocomplete",
+ "region": "Ontario",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "ontario-in-autumn",
+ "source_hash": "293032e366620060",
+ "suggested_page": "best-places-to-visit-in-ontario-in-autumn",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Ontario in Autumn | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:46:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.6765597,
+   56.8613501,
+   -95.1560176,
+   -74.3201062
+  ],
+  "region_query": "Ontario",
+  "status": "verified"
+ }
+}

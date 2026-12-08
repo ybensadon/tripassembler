@@ -1,0 +1,381 @@
+{
+ "best_season": "May to October.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "end": {
+  "country_code": "ca",
+  "geocoded_as": "Montreal, Urban agglomeration of Montreal, Montreal (administrative region), Quebec, Canada",
+  "label": "Montreal",
+  "lat": 45.50318,
+  "lon": -73.56981,
+  "name": "Montreal",
+  "osm": {
+   "id": 1634158,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Toronto, good stops are Cobourg, Prince Edward County, Kingston, Gananoque, Brockville and Cornwall. Cobourg comes first: a lakeside beach.",
+   "question": "Where should I stop on the drive from Toronto to Montreal?"
+  },
+  {
+   "answer": "The most direct road route is about 548 km (340 mi), roughly 6 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 605 km (376 mi) and 7 h 50 min of driving.",
+   "question": "How long is the drive from Toronto to Montreal?"
+  },
+  {
+   "answer": "On this route, Kingston is the stop closest to halfway, about 313 km (194 mi) from Toronto by road.",
+   "question": "What is halfway between Toronto and Montreal?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from Toronto to Montreal?"
+  },
+  {
+   "answer": "Yes. Start from Toronto, set Montreal as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Toronto to Montreal road trip?"
+  }
+ ],
+ "h1": "Toronto to Montreal Road Trip Stops",
+ "intro": "The drive from Toronto to Montreal follows Lake Ontario and the St. Lawrence.",
+ "kind": "between",
+ "meta_description": "Toronto to Montreal Road Trip Stops: Cobourg, Prince Edward County, Kingston and more. About 605 km with every stop, each leg mapped with drive times.",
+ "path": "/between/toronto-and-montreal",
+ "plan": {
+  "interests": "Road trip with stops: Cobourg, Prince Edward County, Kingston, Gananoque",
+  "origin": "Toronto",
+  "travel_mode": "drive",
+  "where": "Montreal"
+ },
+ "primary_query": "road trip stops from toronto to montreal",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 547896,
+  "direct_duration_s": 23454,
+  "distance_m": 605323,
+  "duration_s": 28330,
+  "geometry": [
+   [
+    -79.3842,
+    43.6541
+   ],
+   [
+    -79.3253,
+    43.7129
+   ],
+   [
+    -79.3361,
+    43.7673
+   ],
+   [
+    -79.1479,
+    43.796
+   ],
+   [
+    -79.0536,
+    43.8463
+   ],
+   [
+    -78.2293,
+    43.9832
+   ],
+   [
+    -78.1678,
+    43.9596
+   ],
+   [
+    -78.1605,
+    43.9922
+   ],
+   [
+    -77.8851,
+    44.0272
+   ],
+   [
+    -77.4007,
+    44.1914
+   ],
+   [
+    -77.3754,
+    44.0791
+   ],
+   [
+    -77.2491,
+    44.0391
+   ],
+   [
+    -77.1637,
+    44.0202
+   ],
+   [
+    -77.0845,
+    44.092
+   ],
+   [
+    -77.1145,
+    44.2372
+   ],
+   [
+    -76.8649,
+    44.2758
+   ],
+   [
+    -76.4935,
+    44.269
+   ],
+   [
+    -76.4253,
+    44.3062
+   ],
+   [
+    -76.1649,
+    44.3352
+   ],
+   [
+    -75.9361,
+    44.4019
+   ],
+   [
+    -75.7018,
+    44.6039
+   ],
+   [
+    -75.3311,
+    44.8569
+   ],
+   [
+    -75.0743,
+    44.9803
+   ],
+   [
+    -74.8397,
+    45.0673
+   ],
+   [
+    -74.7339,
+    45.0472
+   ],
+   [
+    -74.0483,
+    45.3549
+   ],
+   [
+    -74.0289,
+    45.4139
+   ],
+   [
+    -73.9305,
+    45.4202
+   ],
+   [
+    -73.7706,
+    45.4893
+   ],
+   [
+    -73.6652,
+    45.5026
+   ],
+   [
+    -73.6001,
+    45.4696
+   ],
+   [
+    -73.5698,
+    45.5032
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 117060,
+    "duration_s": 5265,
+    "from": "Toronto",
+    "to": "Cobourg"
+   },
+   {
+    "distance_m": 99385,
+    "duration_s": 4858,
+    "from": "Cobourg",
+    "to": "Prince Edward County"
+   },
+   {
+    "distance_m": 96384,
+    "duration_s": 4913,
+    "from": "Prince Edward County",
+    "to": "Kingston"
+   },
+   {
+    "distance_m": 26084,
+    "duration_s": 1318,
+    "from": "Kingston",
+    "to": "Gananoque"
+   },
+   {
+    "distance_m": 52379,
+    "duration_s": 2360,
+    "from": "Gananoque",
+    "to": "Brockville"
+   },
+   {
+    "distance_m": 97638,
+    "duration_s": 4143,
+    "from": "Brockville",
+    "to": "Cornwall"
+   },
+   {
+    "distance_m": 116394,
+    "duration_s": 5473,
+    "from": "Cornwall",
+    "to": "Montreal"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "toronto-and-montreal",
+ "source_hash": "fae142ad9b50520c",
+ "start": {
+  "country_code": "ca",
+  "geocoded_as": "Toronto, Ontario, Canada",
+  "label": "Toronto",
+  "lat": 43.65348,
+  "lon": -79.38393,
+  "name": "Toronto",
+  "osm": {
+   "id": 324211,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Ontario",
+   "detour_m": 4821,
+   "geocoded_as": "Cobourg, Northumberland County, Central Ontario, Ontario, Canada",
+   "lat": 43.9596,
+   "lon": -78.16778,
+   "name": "Cobourg",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 7445435,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lakeside beach."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 41612,
+   "geocoded_as": "Prince Edward County, Central Ontario, Ontario, Canada",
+   "lat": 44.03183,
+   "lon": -77.24693,
+   "name": "Prince Edward County",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 3776364,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Wineries, beaches and farm stands on a lakeside detour."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 5548,
+   "geocoded_as": "Kingston, Eastern Ontario, Ontario, Canada",
+   "lat": 44.30542,
+   "lon": -76.42838,
+   "name": "Kingston",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 4145881,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic fort town."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 1340,
+   "geocoded_as": "Gananoque, Eastern Ontario, Ontario, Canada",
+   "lat": 44.33527,
+   "lon": -76.16466,
+   "name": "Gananoque",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 9090328,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Thousand Islands cruises."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 2370,
+   "geocoded_as": "Brockville, Eastern Ontario, Ontario, Canada",
+   "lat": 44.60392,
+   "lon": -75.70168,
+   "name": "Brockville",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 7434058,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A river town with the Thousand Islands and a railway tunnel."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 1737,
+   "geocoded_as": "Cornwall, Eastern Ontario, Ontario, Canada",
+   "lat": 45.047,
+   "lon": -74.73338,
+   "name": "Cornwall",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 4136858,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The last Ontario town."
+  }
+ ],
+ "suggested_page": "toronto-to-montreal-road-trip",
+ "supporting_queries": [
+  "is the drive from toronto to montreal scenic"
+ ],
+ "title": "Toronto to Montreal Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:13:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:13:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

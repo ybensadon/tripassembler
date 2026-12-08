@@ -1,0 +1,166 @@
+{
+ "best_season": "December to February is cold inland with snow, and mild on the south coast.",
+ "country": "Turkey",
+ "country_codes": [
+  "tr"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Turkey",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Istanbul, Cappadocia, Uludağ, Erzurum, Antalya and Pamukkale. Istanbul comes first: Museums and quiet bazaars.",
+   "question": "What are the best places to visit in Turkey in winter?"
+  },
+  {
+   "answer": "December to February is cold inland with snow, and mild on the south coast.",
+   "question": "What is Turkey like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,073 km (667 mi) apart, between Erzurum and Pamukkale. Istanbul and Uludağ are the closest pair, about 106 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Turkey?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Turkey plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Turkey in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Turkey in Winter",
+ "intro": "Turkey in winter brings snowy Cappadocia, ski slopes and quiet Istanbul.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Turkey in Winter: Istanbul, Cappadocia, Uludağ and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/turkey-in-winter",
+ "places": [
+  {
+   "area": "Marmara Region",
+   "geocoded_as": "Istanbul, Fatih, Istanbul, Marmara Region, 34122, Turkey",
+   "lat": 41.00638,
+   "lon": 28.97587,
+   "name": "Istanbul",
+   "osm": {
+    "class": "place",
+    "id": 1882099475,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Museums and quiet bazaars."
+  },
+  {
+   "area": "Central Anatolia Region",
+   "geocoded_as": "Göreme, Nevşehir, Central Anatolia Region, 50180, Turkey",
+   "lat": 38.64209,
+   "lon": 34.82962,
+   "name": "Cappadocia",
+   "osm": {
+    "class": "boundary",
+    "id": 1774221,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Snow on fairy chimneys."
+  },
+  {
+   "area": "Marmara Region",
+   "geocoded_as": "Uludağ, Osmangazi, Bursa, Marmara Region, Turkey",
+   "lat": 40.07053,
+   "lon": 29.22201,
+   "name": "Uludağ",
+   "osm": {
+    "class": "natural",
+    "id": 440642722,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Ski slopes near Bursa."
+  },
+  {
+   "area": "Eastern Anatolia Region",
+   "geocoded_as": "Erzurum, Yakutiye, Erzurum, Eastern Anatolia Region, 25050, Turkey",
+   "lat": 39.90632,
+   "lon": 41.27277,
+   "name": "Erzurum",
+   "osm": {
+    "class": "place",
+    "id": 26486754,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Palandöken skiing."
+  },
+  {
+   "area": "Mediterranean Region",
+   "geocoded_as": "Antalya, Muratpaşa, Antalya, Mediterranean Region, 07050, Turkey",
+   "lat": 36.88657,
+   "lon": 30.70302,
+   "name": "Antalya",
+   "osm": {
+    "class": "place",
+    "id": 428039517,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Mild winter weather."
+  },
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Pamukkale Natural Park, Pamukkale, Denizli, Aegean Region, Turkey",
+   "lat": 37.92004,
+   "lon": 29.12175,
+   "name": "Pamukkale",
+   "osm": {
+    "class": "leisure",
+    "id": 373706054,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Travertines without the crowds."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Turkey"
+ },
+ "primary_query": "best places to visit in turkey in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "turkey-in-winter",
+ "source_hash": "61b71b4b32d5a15e",
+ "suggested_page": "best-places-to-visit-in-turkey-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Turkey in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:36+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   35.8058974,
+   42.297,
+   25.5656305,
+   44.8176638
+  ],
+  "region_query": "Turkey",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "December is dry on the west coast and in Borneo's Sabah lowlands, while the east coast of the peninsula has its monsoon.",
+ "country": "Malaysia",
+ "country_codes": [
+  "my"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Malaysia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Langkawi, Penang, Kuala Lumpur, Cameron Highlands, Malacca and Kota Kinabalu. Langkawi comes first: Calm west coast beaches in the dry season.",
+   "question": "What are the best places to visit in Malaysia in December?"
+  },
+  {
+   "answer": "December is dry on the west coast and in Borneo's Sabah lowlands, while the east coast of the peninsula has its monsoon.",
+   "question": "What is Malaysia like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,800 km (1,119 mi) apart, between Langkawi and Kota Kinabalu. Kuala Lumpur and Malacca are the closest pair, about 113 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malaysia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malaysia plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malaysia in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Malaysia in December",
+ "intro": "In December, Malaysia's west coast islands and highlands are the places to aim for, while the east coast is wet.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Malaysia in December: Langkawi, Penang, Kuala Lumpur and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malaysia-in-december",
+ "places": [
+  {
+   "area": "Kedah",
+   "geocoded_as": "Langkawi, Kedah, Malaysia",
+   "lat": 6.37004,
+   "lon": 99.79286,
+   "name": "Langkawi",
+   "osm": {
+    "class": "boundary",
+    "id": 4763405,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Calm west coast beaches in the dry season."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Penang, Malaysia",
+   "lat": 5.4065,
+   "lon": 100.25591,
+   "name": "Penang",
+   "osm": {
+    "class": "boundary",
+    "id": 4445131,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Street food and the old town of George Town."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kuala Lumpur, Malaysia",
+   "lat": 3.1517,
+   "lon": 101.69424,
+   "name": "Kuala Lumpur",
+   "osm": {
+    "class": "boundary",
+    "id": 2939672,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Christmas lights in the malls and markets."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Cameron Highlands, Pahang, Malaysia",
+   "lat": 4.47108,
+   "lon": 101.37517,
+   "name": "Cameron Highlands",
+   "osm": {
+    "class": "boundary",
+    "id": 10744325,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Cool tea hills away from the heat."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Malacca, Malaysia",
+   "lat": 2.32937,
+   "lon": 102.2881,
+   "name": "Malacca",
+   "osm": {
+    "class": "boundary",
+    "id": 2939673,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A riverside heritage town."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Kota Kinabalu, West Coast Division, Sabah, 88000, Malaysia",
+   "lat": 5.97801,
+   "lon": 116.0729,
+   "name": "Kota Kinabalu",
+   "osm": {
+    "class": "place",
+    "id": 303545829,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A base for islands and Mount Kinabalu in Sabah."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Malaysia"
+ },
+ "primary_query": "best places to visit in malaysia in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "malaysia-in-december",
+ "source_hash": "b363e68dc97282e5",
+ "suggested_page": "best-places-to-visit-in-malaysia-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Malaysia in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:45:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   0.8538205,
+   8.3801468,
+   98.7365109,
+   119.4699634
+  ],
+  "region_query": "Malaysia",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "March to May and September to November for warm water without the summer heat.",
+ "country": "Egypt",
+ "country_codes": [
+  "eg"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for a beach holiday",
+ "criterion_noun": "a beach trip",
+ "destination": "Egypt",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Hurghada, Sharm El Sheikh, Dahab, Marsa Alam, El Gouna and Alexandria. Hurghada comes first: Easy reef trips and long beaches.",
+   "question": "Where to go in Egypt for a beach holiday?"
+  },
+  {
+   "answer": "March to May and September to November for warm water without the summer heat.",
+   "question": "When is the best time to visit Egypt for a beach holiday?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 839 km (521 mi) apart, between Marsa Alam and Alexandria. Hurghada and El Gouna are the closest pair, about 25 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Egypt?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Egypt plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Egypt for a beach holiday?"
+  }
+ ],
+ "h1": "Where to Go in Egypt for a Beach Holiday",
+ "intro": "Egypt's beaches line the Red Sea, with coral reefs close to shore.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Egypt for a Beach Holiday: Hurghada, Sharm El Sheikh, Dahab and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/egypt-for-beaches",
+ "places": [
+  {
+   "area": "Red Sea",
+   "geocoded_as": "Hurghada, Red Sea, 84512, Egypt",
+   "lat": 27.22256,
+   "lon": 33.83071,
+   "name": "Hurghada",
+   "osm": {
+    "class": "place",
+    "id": 27084072,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Easy reef trips and long beaches."
+  },
+  {
+   "area": "South Sinai",
+   "geocoded_as": "Sharm El Sheikh, Ras Umm Sid, South Sinai, 25080, Egypt",
+   "lat": 27.86444,
+   "lon": 34.29545,
+   "name": "Sharm El Sheikh",
+   "osm": {
+    "class": "place",
+    "id": 428339450,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Reefs at Ras Mohammed."
+  },
+  {
+   "area": "South Sinai",
+   "geocoded_as": "Dahab, South Sinai, 55555, Egypt",
+   "lat": 28.49636,
+   "lon": 34.51457,
+   "name": "Dahab",
+   "osm": {
+    "class": "place",
+    "id": 27043265,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A relaxed bay town with shore diving."
+  },
+  {
+   "area": "Red Sea",
+   "geocoded_as": "Marsa Alam City, Red Sea, 84721, Egypt",
+   "lat": 25.06999,
+   "lon": 34.89382,
+   "name": "Marsa Alam",
+   "osm": {
+    "class": "place",
+    "id": 756293880,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Quiet beaches and dugongs."
+  },
+  {
+   "area": "Red Sea",
+   "geocoded_as": "El Gouna, Red Sea, 84513, Egypt",
+   "lat": 27.39893,
+   "lon": 33.67416,
+   "name": "El Gouna",
+   "osm": {
+    "class": "place",
+    "id": 27133981,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A lagoon town with calm water."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Alexandria, 21519, Egypt",
+   "lat": 31.19918,
+   "lon": 29.89517,
+   "name": "Alexandria",
+   "osm": {
+    "class": "place",
+    "id": 27565020,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Mediterranean city beaches."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Egypt"
+ },
+ "primary_query": "where to go in egypt for beach holiday",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "egypt-for-beaches",
+ "source_hash": "6a968fa0a9fa9aa0",
+ "suggested_page": "best-places-to-visit-in-egypt-for-beaches",
+ "supporting_queries": [],
+ "title": "Where to Go in Egypt for a Beach Holiday | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:49:09+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   21.9936018,
+   31.8330854,
+   24.6499112,
+   37.1153517
+  ],
+  "region_query": "Egypt",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "best_season": "December to April.",
+ "country": "Mexico",
+ "country_codes": [
+  "mx"
+ ],
+ "end": {
+  "country_code": "mx",
+  "geocoded_as": "Tulum, Quintana Roo, Mexico",
+  "label": "Tulum",
+  "lat": 20.42965,
+  "lon": -87.65293,
+  "name": "Tulum",
+  "osm": {
+   "id": 5961574,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Cancún, good stops are Puerto Morelos, Playa del Carmen, Xcaret, Puerto Aventuras, Akumal and Xel-Há. Puerto Morelos comes first: a reef town with snorkelling.",
+   "question": "What are the best stops between Cancún and Tulum?"
+  },
+  {
+   "answer": "The most direct road route is about 142 km (88 mi), roughly 2 h of driving without traffic or breaks. With every stop on this page it becomes about 235 km (146 mi) and 3 h 25 min of driving.",
+   "question": "How long is the drive from Cancún to Tulum?"
+  },
+  {
+   "answer": "On this route, Playa del Carmen is the stop closest to halfway, about 127 km (79 mi) from Cancún by road.",
+   "question": "What is halfway between Cancún and Tulum?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Cancún to Tulum into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Cancún to Tulum road trip?"
+  },
+  {
+   "answer": "December to April.",
+   "question": "When is the best time to drive from Cancún to Tulum?"
+  }
+ ],
+ "h1": "Things to Do Between Cancun and Tulum",
+ "intro": "The road from Cancún to Tulum passes cenotes and beach towns.",
+ "kind": "between",
+ "meta_description": "Things to Do Between Cancun and Tulum: Puerto Morelos, Playa del Carmen, Xcaret and more. About 235 km with every stop, each leg mapped with drive times.",
+ "path": "/between/cancun-and-tulum",
+ "plan": {
+  "interests": "Road trip with stops: Puerto Morelos, Playa del Carmen, Xcaret, Puerto Aventuras",
+  "origin": "Cancún",
+  "travel_mode": "drive",
+  "where": "Tulum"
+ },
+ "primary_query": "things to do between cancun and tulum",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 142240,
+  "direct_duration_s": 7292,
+  "distance_m": 234879,
+  "duration_s": 12415,
+  "geometry": [
+   [
+    -86.8427,
+    21.1527
+   ],
+   [
+    -86.8516,
+    21.1621
+   ],
+   [
+    -87.1973,
+    20.98
+   ],
+   [
+    -87.2156,
+    20.9837
+   ],
+   [
+    -87.2119,
+    20.9715
+   ],
+   [
+    -87.2156,
+    20.9837
+   ],
+   [
+    -87.1971,
+    20.9826
+   ],
+   [
+    -87.4402,
+    20.894
+   ],
+   [
+    -87.3525,
+    20.7907
+   ],
+   [
+    -87.2484,
+    20.7287
+   ],
+   [
+    -87.2045,
+    20.7315
+   ],
+   [
+    -87.1674,
+    20.7135
+   ],
+   [
+    -87.0883,
+    20.6616
+   ],
+   [
+    -87.0808,
+    20.6463
+   ],
+   [
+    -87.1029,
+    20.629
+   ],
+   [
+    -87.094,
+    20.6181
+   ],
+   [
+    -87.1291,
+    20.5921
+   ],
+   [
+    -87.1172,
+    20.5816
+   ],
+   [
+    -87.1287,
+    20.5925
+   ],
+   [
+    -87.2297,
+    20.5062
+   ],
+   [
+    -87.2877,
+    20.4478
+   ],
+   [
+    -87.3175,
+    20.3986
+   ],
+   [
+    -87.3636,
+    20.324
+   ],
+   [
+    -87.3574,
+    20.3189
+   ],
+   [
+    -87.3636,
+    20.3241
+   ],
+   [
+    -87.429,
+    20.223
+   ],
+   [
+    -87.4533,
+    20.2144
+   ],
+   [
+    -87.4696,
+    20.2583
+   ],
+   [
+    -87.5324,
+    20.3075
+   ],
+   [
+    -87.6532,
+    20.4299
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 46538,
+    "duration_s": 2504,
+    "from": "Cancún",
+    "to": "Puerto Morelos"
+   },
+   {
+    "distance_m": 80853,
+    "duration_s": 3785,
+    "from": "Puerto Morelos",
+    "to": "Playa del Carmen"
+   },
+   {
+    "distance_m": 12163,
+    "duration_s": 914,
+    "from": "Playa del Carmen",
+    "to": "Xcaret"
+   },
+   {
+    "distance_m": 16973,
+    "duration_s": 958,
+    "from": "Xcaret",
+    "to": "Puerto Aventuras"
+   },
+   {
+    "distance_m": 15879,
+    "duration_s": 747,
+    "from": "Puerto Aventuras",
+    "to": "Akumal"
+   },
+   {
+    "distance_m": 12353,
+    "duration_s": 762,
+    "from": "Akumal",
+    "to": "Xel-Há"
+   },
+   {
+    "distance_m": 50120,
+    "duration_s": 2745,
+    "from": "Xel-Há",
+    "to": "Tulum"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "cancun-and-tulum",
+ "source_hash": "a3892680be05fe35",
+ "start": {
+  "country_code": "mx",
+  "geocoded_as": "Cancún, Benito Juárez, Distrito 5, Quintana Roo, Mexico",
+  "label": "Cancún",
+  "lat": 21.15275,
+  "lon": -86.84258,
+  "name": "Cancún",
+  "osm": {
+   "id": 17611454,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Quintana Roo",
+   "detour_m": 7674,
+   "geocoded_as": "Puerto Morelos, Quintana Roo, Mexico",
+   "lat": 20.93176,
+   "lon": -87.20118,
+   "name": "Puerto Morelos",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 13006906,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A reef town with snorkelling."
+  },
+  {
+   "area": "Quintana Roo",
+   "detour_m": 20951,
+   "geocoded_as": "Playa del Carmen, Quintana Roo, Mexico",
+   "lat": 20.64628,
+   "lon": -87.08079,
+   "name": "Playa del Carmen",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6329645,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A beach town with ferries to Cozumel."
+  },
+  {
+   "area": "Quintana Roo",
+   "detour_m": 23512,
+   "geocoded_as": "Xcaret, Carretera Reforma Agraria - Puerto Juárez, Playa del Carmen, Quintana Roo, 77717, Mexico",
+   "lat": 20.58139,
+   "lon": -87.11904,
+   "name": "Xcaret",
+   "order": 3,
+   "osm": {
+    "class": "tourism",
+    "id": 13652365,
+    "kind": "theme_park",
+    "type": "relation"
+   },
+   "why": "An eco-park with rivers and shows."
+  },
+  {
+   "area": "Quintana Roo",
+   "detour_m": 18368,
+   "geocoded_as": "Ciudad Aventuras, Playa del Carmen, Quintana Roo, Mexico",
+   "lat": 20.50667,
+   "lon": -87.23006,
+   "name": "Puerto Aventuras",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 19211816,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A marina town."
+  },
+  {
+   "area": "Quintana Roo",
+   "detour_m": 20848,
+   "geocoded_as": "Akumal, Tulum, Quintana Roo, 77737, Mexico",
+   "lat": 20.3988,
+   "lon": -87.31734,
+   "name": "Akumal",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 854200484,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "Snorkelling with turtles."
+  },
+  {
+   "area": "Quintana Roo",
+   "detour_m": 20493,
+   "geocoded_as": "Xel-Há, Carretera Reforma Agraria - Puerto Juárez, Tulum, Ciudad Aventuras, Playa del Carmen, Quintana Roo, 77784, Mexico",
+   "lat": 20.3185,
+   "lon": -87.35827,
+   "name": "Xel-Há",
+   "order": 6,
+   "osm": {
+    "class": "tourism",
+    "id": 16824265,
+    "kind": "theme_park",
+    "type": "relation"
+   },
+   "why": "A lagoon park for snorkelling."
+  }
+ ],
+ "suggested_page": "cancun-to-tulum-road-trip",
+ "supporting_queries": [
+  "road trip from cancun to tulum"
+ ],
+ "title": "Things to Do Between Cancun and Tulum | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:42:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:42:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

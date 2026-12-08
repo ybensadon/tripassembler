@@ -1,0 +1,394 @@
+{
+ "best_season": "March to May and October to November.",
+ "country": "Japan",
+ "country_codes": [
+  "jp"
+ ],
+ "end": {
+  "country_code": "jp",
+  "geocoded_as": "Nara, Nara Prefecture, Japan",
+  "label": "Nara",
+  "lat": 34.68454,
+  "lon": 135.80484,
+  "name": "Nara",
+  "osm": {
+   "id": 3227707,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Kyoto, good stops are Fushimi Inari Taisha, Uji, Jōyō, Seika and Kizugawa. Fushimi Inari Taisha comes first: Thousands of red torii gates.",
+   "question": "What are the best stops between Kyoto and Nara?"
+  },
+  {
+   "answer": "The most direct road route is about 43 km (27 mi), roughly 50 min of driving without traffic or breaks. With every stop on this page it becomes about 52 km (32 mi) and 1 h 20 min of driving.",
+   "question": "How long is the drive from Kyoto to Nara?"
+  },
+  {
+   "answer": "On this route, Jōyō is the stop closest to halfway, about 27 km (16 mi) from Kyoto by road.",
+   "question": "What is halfway between Kyoto and Nara?"
+  },
+  {
+   "answer": "March to May and October to November.",
+   "question": "When is the best time to drive from Kyoto to Nara?"
+  },
+  {
+   "answer": "Yes. Start from Kyoto, set Nara as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Kyoto to Nara road trip?"
+  }
+ ],
+ "h1": "Things to Do Between Nara and Kyoto",
+ "intro": "The drive from Kyoto to Nara passes tea and temples.",
+ "kind": "between",
+ "meta_description": "Things to Do Between Nara and Kyoto: Fushimi Inari Taisha, Uji, Jōyō and more. About 52 km with every stop, each leg mapped with drive times.",
+ "path": "/between/kyoto-and-nara",
+ "plan": {
+  "interests": "Road trip with stops: Fushimi Inari Taisha, Uji, Jōyō, Seika",
+  "origin": "Kyoto",
+  "travel_mode": "drive",
+  "where": "Nara"
+ },
+ "primary_query": "things to do between nara and kyoto",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Yamashiro",
+   "reason": "detour 311 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 42681,
+  "direct_duration_s": 3116,
+  "distance_m": 52201,
+  "duration_s": 4678,
+  "geometry": [
+   [
+    135.7682,
+    35.0121
+   ],
+   [
+    135.7673,
+    35.0133
+   ],
+   [
+    135.7724,
+    35.0132
+   ],
+   [
+    135.7678,
+    34.9918
+   ],
+   [
+    135.7684,
+    34.9631
+   ],
+   [
+    135.7779,
+    34.9614
+   ],
+   [
+    135.7818,
+    34.9644
+   ],
+   [
+    135.78,
+    34.9654
+   ],
+   [
+    135.778,
+    34.9614
+   ],
+   [
+    135.7684,
+    34.9631
+   ],
+   [
+    135.7656,
+    34.9452
+   ],
+   [
+    135.7686,
+    34.9439
+   ],
+   [
+    135.7681,
+    34.9287
+   ],
+   [
+    135.7704,
+    34.9241
+   ],
+   [
+    135.7828,
+    34.9153
+   ],
+   [
+    135.7831,
+    34.8931
+   ],
+   [
+    135.7924,
+    34.8914
+   ],
+   [
+    135.7931,
+    34.8866
+   ],
+   [
+    135.7994,
+    34.8852
+   ],
+   [
+    135.7933,
+    34.8827
+   ],
+   [
+    135.7811,
+    34.8857
+   ],
+   [
+    135.7764,
+    34.8592
+   ],
+   [
+    135.7799,
+    34.8528
+   ],
+   [
+    135.7918,
+    34.8358
+   ],
+   [
+    135.7948,
+    34.8225
+   ],
+   [
+    135.7882,
+    34.8183
+   ],
+   [
+    135.7888,
+    34.7996
+   ],
+   [
+    135.7746,
+    34.7987
+   ],
+   [
+    135.7768,
+    34.7844
+   ],
+   [
+    135.7878,
+    34.7721
+   ],
+   [
+    135.7857,
+    34.7606
+   ],
+   [
+    135.792,
+    34.7594
+   ],
+   [
+    135.7965,
+    34.7368
+   ],
+   [
+    135.8202,
+    34.7374
+   ],
+   [
+    135.8226,
+    34.7365
+   ],
+   [
+    135.8214,
+    34.7282
+   ],
+   [
+    135.8062,
+    34.7076
+   ],
+   [
+    135.8118,
+    34.69
+   ],
+   [
+    135.8059,
+    34.6877
+   ],
+   [
+    135.8048,
+    34.6845
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 8069,
+    "duration_s": 944,
+    "from": "Kyoto",
+    "to": "Fushimi Inari Taisha"
+   },
+   {
+    "distance_m": 12425,
+    "duration_s": 1091,
+    "from": "Fushimi Inari Taisha",
+    "to": "Uji"
+   },
+   {
+    "distance_m": 6051,
+    "duration_s": 506,
+    "from": "Uji",
+    "to": "Jōyō"
+   },
+   {
+    "distance_m": 12727,
+    "duration_s": 991,
+    "from": "Jōyō",
+    "to": "Seika"
+   },
+   {
+    "distance_m": 5618,
+    "duration_s": 560,
+    "from": "Seika",
+    "to": "Kizugawa"
+   },
+   {
+    "distance_m": 7311,
+    "duration_s": 585,
+    "from": "Kizugawa",
+    "to": "Nara"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "kyoto-and-nara",
+ "source_hash": "83fa7f6d23da027e",
+ "start": {
+  "country_code": "jp",
+  "geocoded_as": "Kyoto, Kyoto Prefecture, Japan",
+  "label": "Kyoto",
+  "lat": 35.01158,
+  "lon": 135.76814,
+  "name": "Kyoto",
+  "osm": {
+   "id": 357794,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Kyoto Prefecture",
+   "detour_m": 3588,
+   "geocoded_as": "Fushimi Inari-taisha, Fushimi Ward, Kyoto, Kyoto Prefecture, 612-0882, Japan",
+   "lat": 34.96752,
+   "lon": 135.77971,
+   "name": "Fushimi Inari Taisha",
+   "order": 1,
+   "osm": {
+    "class": "landuse",
+    "id": 96291583,
+    "kind": "religious",
+    "type": "way"
+   },
+   "why": "Thousands of red torii gates."
+  },
+  {
+   "area": "Kyoto Prefecture",
+   "detour_m": 710,
+   "geocoded_as": "Uji, Kyoto Prefecture, Japan",
+   "lat": 34.88512,
+   "lon": 135.79957,
+   "name": "Uji",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 358602,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Green tea and the Byodo-in temple."
+  },
+  {
+   "area": "Kyoto Prefecture",
+   "detour_m": 1060,
+   "geocoded_as": "Joyo, Kyoto Prefecture, Japan",
+   "lat": 34.85302,
+   "lon": 135.77993,
+   "name": "Jōyō",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 358611,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Plum blossom in early spring."
+  },
+  {
+   "area": "Soraku County",
+   "detour_m": 3730,
+   "geocoded_as": "Seika, Soraku County, Kyoto Prefecture, Japan",
+   "lat": 34.76087,
+   "lon": 135.78576,
+   "name": "Seika",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 358647,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town for a break."
+  },
+  {
+   "area": "Kyoto Prefecture",
+   "detour_m": 0,
+   "geocoded_as": "Kizugawa, Kyoto Prefecture, Japan",
+   "lat": 34.73714,
+   "lon": 135.82017,
+   "name": "Kizugawa",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 358625,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Temples in the hills."
+  }
+ ],
+ "suggested_page": "kyoto-to-nara-road-trip",
+ "supporting_queries": [],
+ "title": "Things to Do Between Nara and Kyoto | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:47:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:47:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

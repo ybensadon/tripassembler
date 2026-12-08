@@ -1,0 +1,605 @@
+{
+ "best_season": "April to June and September to October.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "end": {
+  "country_code": "it",
+  "geocoded_as": "Naples, Campania, Italy",
+  "label": "Naples",
+  "lat": 40.83588,
+  "lon": 14.24877,
+  "name": "Naples",
+  "osm": {
+   "id": 40767,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Rome, good stops are Frascati, Anagni, Sperlonga, Montecassino, Gaeta and Caserta. Frascati comes first: Wine hills and villas south of Rome.",
+   "question": "What are the best stops between Rome and Naples?"
+  },
+  {
+   "answer": "The most direct road route is about 224 km (139 mi), roughly 2 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 403 km (250 mi) and 7 h 35 min of driving.",
+   "question": "How long is the drive from Rome to Naples?"
+  },
+  {
+   "answer": "On this route, Montecassino is the stop closest to halfway, about 232 km (144 mi) from Rome by road.",
+   "question": "What is halfway between Rome and Naples?"
+  },
+  {
+   "answer": "Frascati: Wine hills and villas south of Rome. Anagni: A papal town with a medieval cathedral. Sperlonga: Beaches below a white hill town.",
+   "question": "What is there to see between Rome and Naples?"
+  },
+  {
+   "answer": "April to June and September to October.",
+   "question": "When is the best time to drive from Rome to Naples?"
+  },
+  {
+   "answer": "Yes. Start from Rome, set Naples as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Rome to Naples road trip?"
+  }
+ ],
+ "h1": "Stops Between Rome and Naples",
+ "intro": "The drive from Rome to Naples passes monasteries, beaches and royal palaces.",
+ "kind": "between",
+ "meta_description": "Stops Between Rome and Naples: Frascati, Anagni, Sperlonga and more. About 403 km with every stop, each leg mapped with drive times.",
+ "path": "/between/rome-and-naples",
+ "plan": {
+  "interests": "Road trip with stops: Frascati, Anagni, Sperlonga, Montecassino",
+  "origin": "Rome",
+  "travel_mode": "drive",
+  "where": "Naples"
+ },
+ "primary_query": "stops between rome and naples",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 224448,
+  "direct_duration_s": 9398,
+  "distance_m": 402869,
+  "duration_s": 27213,
+  "geometry": [
+   [
+    12.4818,
+    41.8937
+   ],
+   [
+    12.4879,
+    41.8836
+   ],
+   [
+    12.5336,
+    41.8718
+   ],
+   [
+    12.5906,
+    41.8376
+   ],
+   [
+    12.6805,
+    41.8084
+   ],
+   [
+    12.7078,
+    41.8209
+   ],
+   [
+    12.7078,
+    41.8286
+   ],
+   [
+    12.7903,
+    41.8177
+   ],
+   [
+    12.8648,
+    41.7793
+   ],
+   [
+    12.9923,
+    41.7493
+   ],
+   [
+    13.0609,
+    41.7482
+   ],
+   [
+    13.1138,
+    41.7218
+   ],
+   [
+    13.1237,
+    41.7512
+   ],
+   [
+    13.1527,
+    41.7448
+   ],
+   [
+    13.1403,
+    41.7528
+   ],
+   [
+    13.1222,
+    41.7513
+   ],
+   [
+    13.1135,
+    41.722
+   ],
+   [
+    13.2732,
+    41.6335
+   ],
+   [
+    13.3178,
+    41.6205
+   ],
+   [
+    13.2705,
+    41.5764
+   ],
+   [
+    13.2715,
+    41.5155
+   ],
+   [
+    13.2091,
+    41.4951
+   ],
+   [
+    13.2,
+    41.4679
+   ],
+   [
+    13.2065,
+    41.3965
+   ],
+   [
+    13.1831,
+    41.3207
+   ],
+   [
+    13.257,
+    41.2871
+   ],
+   [
+    13.2799,
+    41.2994
+   ],
+   [
+    13.3478,
+    41.2938
+   ],
+   [
+    13.4081,
+    41.2811
+   ],
+   [
+    13.4331,
+    41.2604
+   ],
+   [
+    13.4268,
+    41.2656
+   ],
+   [
+    13.4619,
+    41.2414
+   ],
+   [
+    13.5035,
+    41.2274
+   ],
+   [
+    13.553,
+    41.2364
+   ],
+   [
+    13.5668,
+    41.2286
+   ],
+   [
+    13.5834,
+    41.2487
+   ],
+   [
+    13.6204,
+    41.2609
+   ],
+   [
+    13.6785,
+    41.2643
+   ],
+   [
+    13.7134,
+    41.2792
+   ],
+   [
+    13.7322,
+    41.2947
+   ],
+   [
+    13.7562,
+    41.3415
+   ],
+   [
+    13.7282,
+    41.3944
+   ],
+   [
+    13.7581,
+    41.4046
+   ],
+   [
+    13.7808,
+    41.4258
+   ],
+   [
+    13.8251,
+    41.4825
+   ],
+   [
+    13.8227,
+    41.4947
+   ],
+   [
+    13.8149,
+    41.4845
+   ],
+   [
+    13.8132,
+    41.4901
+   ],
+   [
+    13.8149,
+    41.4845
+   ],
+   [
+    13.8228,
+    41.4946
+   ],
+   [
+    13.8237,
+    41.4755
+   ],
+   [
+    13.8013,
+    41.463
+   ],
+   [
+    13.7808,
+    41.4258
+   ],
+   [
+    13.759,
+    41.4053
+   ],
+   [
+    13.728,
+    41.394
+   ],
+   [
+    13.7563,
+    41.3423
+   ],
+   [
+    13.7276,
+    41.2891
+   ],
+   [
+    13.6781,
+    41.2645
+   ],
+   [
+    13.6194,
+    41.2609
+   ],
+   [
+    13.5828,
+    41.2485
+   ],
+   [
+    13.5629,
+    41.2184
+   ],
+   [
+    13.5828,
+    41.2485
+   ],
+   [
+    13.6204,
+    41.2609
+   ],
+   [
+    13.6824,
+    41.2669
+   ],
+   [
+    13.7559,
+    41.254
+   ],
+   [
+    13.7802,
+    41.2393
+   ],
+   [
+    13.8211,
+    41.2424
+   ],
+   [
+    13.8678,
+    41.2214
+   ],
+   [
+    13.9212,
+    41.2195
+   ],
+   [
+    13.977,
+    41.2287
+   ],
+   [
+    14.0039,
+    41.2042
+   ],
+   [
+    14.0321,
+    41.1985
+   ],
+   [
+    14.0623,
+    41.1784
+   ],
+   [
+    14.1018,
+    41.1766
+   ],
+   [
+    14.0937,
+    41.1874
+   ],
+   [
+    14.1141,
+    41.2008
+   ],
+   [
+    14.1228,
+    41.2005
+   ],
+   [
+    14.1207,
+    41.2097
+   ],
+   [
+    14.1407,
+    41.202
+   ],
+   [
+    14.1704,
+    41.1616
+   ],
+   [
+    14.286,
+    41.0878
+   ],
+   [
+    14.3222,
+    41.0496
+   ],
+   [
+    14.3277,
+    40.9572
+   ],
+   [
+    14.3182,
+    40.8538
+   ],
+   [
+    14.2909,
+    40.8417
+   ],
+   [
+    14.2625,
+    40.8457
+   ],
+   [
+    14.2492,
+    40.8353
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 22174,
+    "duration_s": 2070,
+    "from": "Rome",
+    "to": "Frascati"
+   },
+   {
+    "distance_m": 48224,
+    "duration_s": 2373,
+    "from": "Frascati",
+    "to": "Anagni"
+   },
+   {
+    "distance_m": 92454,
+    "duration_s": 5835,
+    "from": "Anagni",
+    "to": "Sperlonga"
+   },
+   {
+    "distance_m": 68885,
+    "duration_s": 5398,
+    "from": "Sperlonga",
+    "to": "Montecassino"
+   },
+   {
+    "distance_m": 55520,
+    "duration_s": 4416,
+    "from": "Montecassino",
+    "to": "Gaeta"
+   },
+   {
+    "distance_m": 57903,
+    "duration_s": 3992,
+    "from": "Gaeta",
+    "to": "Caserta"
+   },
+   {
+    "distance_m": 57708,
+    "duration_s": 3129,
+    "from": "Caserta",
+    "to": "Naples"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "rome-and-naples",
+ "source_hash": "0921353b9dad70cd",
+ "start": {
+  "country_code": "it",
+  "geocoded_as": "Rome, Roma Capitale, Lazio, Italy",
+  "label": "Rome",
+  "lat": 41.89332,
+  "lon": 12.48293,
+  "name": "Rome",
+  "osm": {
+   "id": 41485,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Lazio",
+   "detour_m": 2774,
+   "geocoded_as": "Frascati, Roma Capitale, Lazio, 00044, Italy",
+   "lat": 41.80825,
+   "lon": 12.68037,
+   "name": "Frascati",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 41568,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Wine hills and villas south of Rome."
+  },
+  {
+   "area": "Lazio",
+   "detour_m": 13620,
+   "geocoded_as": "Anagni, Frosinone, Lazio, 03012, Italy",
+   "lat": 41.7447,
+   "lon": 13.15263,
+   "name": "Anagni",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 41475,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A papal town with a medieval cathedral."
+  },
+  {
+   "area": "Lazio",
+   "detour_m": 31588,
+   "geocoded_as": "Sperlonga, Latina, Lazio, 04029, Italy",
+   "lat": 41.26021,
+   "lon": 13.43311,
+   "name": "Sperlonga",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 41201,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Beaches below a white hill town."
+  },
+  {
+   "area": "Lazio",
+   "detour_m": 28664,
+   "geocoded_as": "Monte Cassino, Cassino, Frosinone, Lazio, 03040, Italy",
+   "lat": 41.48995,
+   "lon": 13.81333,
+   "name": "Montecassino",
+   "order": 4,
+   "osm": {
+    "class": "natural",
+    "id": 4311950317,
+    "kind": "peak",
+    "type": "node"
+   },
+   "why": "The rebuilt hilltop abbey."
+  },
+  {
+   "area": "Lazio",
+   "detour_m": 39766,
+   "geocoded_as": "Gaeta, Latina, Lazio, 04024, Italy",
+   "lat": 41.21831,
+   "lon": 13.56281,
+   "name": "Gaeta",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 41173,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A fortress town with a seafront."
+  },
+  {
+   "area": "Campania",
+   "detour_m": 11088,
+   "geocoded_as": "Caserta, Campania, Italy",
+   "lat": 41.20352,
+   "lon": 14.11686,
+   "name": "Caserta",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 40940,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A royal palace with huge gardens."
+  }
+ ],
+ "suggested_page": "rome-to-naples-road-trip",
+ "supporting_queries": [
+  "places to visit between rome and naples"
+ ],
+ "title": "Stops Between Rome and Naples | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:24:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:24:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

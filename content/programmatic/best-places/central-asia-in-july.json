@@ -1,0 +1,164 @@
+{
+ "best_season": "July is hot on the plains and in the cities, so the mountains and high lakes are the best places to be.",
+ "country": "Multi-country",
+ "country_codes": [
+  "kz",
+  "kg",
+  "tj",
+  "uz"
+ ],
+ "criterion": "month-july",
+ "criterion_label": "in July",
+ "criterion_noun": "a July trip",
+ "destination": "Central Asia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Song-Kul, Issyk-Kul, Karakol, Almaty, Iskanderkul and Kolsai Lakes. Song-Kul comes first: Yurt camps on a high lake.",
+   "question": "What are the best places to visit in Central Asia in July?"
+  },
+  {
+   "answer": "July is hot on the plains and in the cities, so the mountains and high lakes are the best places to be.",
+   "question": "What is Central Asia like in July?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,031 km (641 mi) apart, between Issyk-Kul and Iskanderkul. Karakol and Kolsai Lakes are the closest pair, about 56 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Central Asia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Central Asia plan made for a July trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Central Asia in July?"
+  }
+ ],
+ "h1": "Best Places to Visit in Central Asia in July",
+ "intro": "In July, Central Asia's mountains and lakes are at their best while lowland cities heat up.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Central Asia in July: Song-Kul, Issyk-Kul, Karakol and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/central-asia-in-july",
+ "places": [
+  {
+   "area": "Naryn Region",
+   "geocoded_as": "Song-Kul, Koçkor district, Naryn Region, Kyrgyzstan",
+   "lat": 41.84137,
+   "lon": 75.15518,
+   "name": "Song-Kul",
+   "osm": {
+    "class": "water",
+    "id": 15576907,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Yurt camps on a high lake."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Merzbacher Lake, Ak-Suu District, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.22665,
+   "lon": 79.88039,
+   "name": "Issyk-Kul",
+   "osm": {
+    "class": "water",
+    "id": 27426748,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Beaches and mountain views."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Karakol City, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.49174,
+   "lon": 78.39686,
+   "name": "Karakol",
+   "osm": {
+    "class": "boundary",
+    "id": 15585749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A base for summer valley treks to alpine lakes and hot springs in the Tian Shan."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Almaty, Kazakhstan",
+   "lat": 43.23639,
+   "lon": 76.94573,
+   "name": "Almaty",
+   "osm": {
+    "class": "boundary",
+    "id": 2465058,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Mountain trails close to the city."
+  },
+  {
+   "area": "Sughd Region",
+   "geocoded_as": "Campsite Iskanderkul, Ayni District, Sughd Region, Tajikistan",
+   "lat": 39.08458,
+   "lon": 68.37101,
+   "name": "Iskanderkul",
+   "osm": {
+    "class": "tourism",
+    "id": 2339598386,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A cool mountain lake."
+  },
+  {
+   "area": "Almaty Region",
+   "geocoded_as": "Camping place Kolsai lakes, P-16, Kegen District, Almaty Region, Kazakhstan",
+   "lat": 42.99125,
+   "lon": 78.32792,
+   "name": "Kolsai Lakes",
+   "osm": {
+    "class": "tourism",
+    "id": 5043328221,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Forested lakes in the Tian Shan."
+  }
+ ],
+ "plan": {
+  "when": "July",
+  "where": "Central Asia"
+ },
+ "primary_query": "best places to visit in central asia in july",
+ "query_source": "autocomplete",
+ "region": "Central Asia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "central-asia-in-july",
+ "source_hash": "ce9f43fb9daf3039",
+ "suggested_page": "best-places-to-visit-in-central-asia-in-july",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Central Asia in July | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:49:44+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

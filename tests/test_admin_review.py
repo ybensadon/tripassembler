@@ -16,6 +16,7 @@ os.environ.pop("UNSPLASH_ACCESS_KEY", None)
 sys.path.insert(0, ROOT)
 
 import trip_review  # noqa: E402
+from sitemap_util import full_sitemap  # noqa: E402
 
 CURATED = "lisbon-shared-hotel-pools"
 SECRET = "unit-test-admin-secret"
@@ -140,7 +141,7 @@ class ReviewApiTests(unittest.TestCase):
         return self.client.post(f"/api/admin/reviews/trips/{slug}", json={"decision": decision}, headers=headers)
 
     def sitemap(self):
-        return self.client.get("/sitemap.xml").text
+        return full_sitemap(self.client).text
 
     def page(self, slug):
         return self.client.get(f"/pages/{slug}.html")

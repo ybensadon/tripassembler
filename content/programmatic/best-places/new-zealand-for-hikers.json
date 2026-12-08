@@ -1,0 +1,166 @@
+{
+ "best_season": "November to April for alpine tracks.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "New Zealand",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tongariro National Park, Fiordland National Park, Abel Tasman National Park, Aoraki / Mount Cook, Wanaka and Routeburn Track. Tongariro National Park comes first: the Alpine Crossing.",
+   "question": "What are the best places in New Zealand for hikers?"
+  },
+  {
+   "answer": "November to April for alpine tracks.",
+   "question": "When is the best time to visit New Zealand for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 958 km (595 mi) apart, between Tongariro National Park and Fiordland National Park. Wanaka and Routeburn Track are the closest pair, about 65 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in New Zealand?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom New Zealand plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to New Zealand for hikers?"
+  }
+ ],
+ "h1": "Best Places in New Zealand for Hikers",
+ "intro": "New Zealand is famous for its Great Walks and day hikes through volcanic and alpine land.",
+ "kind": "best-places",
+ "meta_description": "Best Places in New Zealand for Hikers: Tongariro National Park, Fiordland National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/new-zealand-for-hikers",
+ "places": [
+  {
+   "area": "Manawatū-Whanganui",
+   "geocoded_as": "Mount Tongariro, Ruapehu District, Manawatū-Whanganui, New Zealand",
+   "lat": -39.12988,
+   "lon": 175.63537,
+   "name": "Tongariro National Park",
+   "osm": {
+    "class": "natural",
+    "id": 377569196,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The Alpine Crossing."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Fiordland National Park, 9679, New Zealand",
+   "lat": -45.29155,
+   "lon": 167.48799,
+   "name": "Fiordland National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6998361,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The Milford and Kepler tracks."
+  },
+  {
+   "area": "Tasman",
+   "geocoded_as": "Abel Tasman National Park, Tasman District, Tasman, New Zealand",
+   "lat": -40.88983,
+   "lon": 172.97043,
+   "name": "Abel Tasman National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 8497759,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Coastal track walks."
+  },
+  {
+   "area": "Canterbury",
+   "geocoded_as": "Aoraki / Mount Cook, Mackenzie District, Canterbury, New Zealand",
+   "lat": -43.595,
+   "lon": 170.14217,
+   "name": "Aoraki / Mount Cook",
+   "osm": {
+    "class": "natural",
+    "id": 2625064349,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The Hooker Valley track to a glacier lake beneath the highest peak."
+  },
+  {
+   "area": "Otago",
+   "geocoded_as": "Wānaka, Queenstown-Lakes District, Otago, 9305, New Zealand",
+   "lat": -44.69417,
+   "lon": 169.13646,
+   "name": "Wanaka",
+   "osm": {
+    "class": "place",
+    "id": 175803613,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The steep Roys Peak track and lake views."
+  },
+  {
+   "area": "Otago",
+   "geocoded_as": "Routeburn Station, Queenstown-Lakes District, Otago, New Zealand",
+   "lat": -44.74661,
+   "lon": 168.31307,
+   "name": "Routeburn Track",
+   "osm": {
+    "class": "place",
+    "id": 12141880755,
+    "kind": "isolated_dwelling",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A mountain crossing."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "New Zealand"
+ },
+ "primary_query": "best places in new zealand for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "new-zealand-for-hikers",
+ "source_hash": "67819537a1258cd4",
+ "suggested_page": "best-places-to-visit-in-new-zealand-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in New Zealand for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -52.8213687,
+   -29.0303303,
+   -179.059153,
+   179.3643594
+  ],
+  "region_query": "New Zealand",
+  "status": "verified"
+ }
+}

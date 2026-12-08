@@ -1,0 +1,359 @@
+{
+ "best_season": "May to October.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Saint Louis, Missouri, United States",
+  "label": "St. Louis",
+  "lat": 38.62541,
+  "lon": -90.19001,
+  "name": "St. Louis",
+  "osm": {
+   "id": 1180533,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Chicago, good stops are Joliet, Pontiac, Bloomington, Springfield, Litchfield and Edwardsville. Joliet comes first: a Route 66 museum.",
+   "question": "What are the best stops between Chicago and St. Louis?"
+  },
+  {
+   "answer": "The most direct road route is about 476 km (296 mi), roughly 5 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 503 km (312 mi) and 6 h 40 min of driving.",
+   "question": "How long is the drive from Chicago to St. Louis?"
+  },
+  {
+   "answer": "On this route, Bloomington is the stop closest to halfway, about 229 km (142 mi) from Chicago by road.",
+   "question": "What is halfway between Chicago and St. Louis?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from Chicago to St. Louis?"
+  },
+  {
+   "answer": "Yes. Start from Chicago, set St. Louis as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Chicago to St. Louis road trip?"
+  }
+ ],
+ "h1": "Places to Stop Between Chicago and St Louis",
+ "intro": "The Route 66 drive from Chicago to St. Louis crosses the Illinois prairie.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Chicago and St Louis: Joliet, Pontiac, Bloomington and more. About 503 km with every stop, each leg mapped with drive times.",
+ "path": "/between/chicago-and-st-louis",
+ "plan": {
+  "interests": "Road trip with stops: Joliet, Pontiac, Bloomington, Springfield",
+  "origin": "Chicago",
+  "travel_mode": "drive",
+  "where": "St. Louis"
+ },
+ "primary_query": "places to stop between chicago and st louis",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 476241,
+  "direct_duration_s": 20094,
+  "distance_m": 502507,
+  "duration_s": 23873,
+  "geometry": [
+   [
+    -87.6244,
+    41.8756
+   ],
+   [
+    -87.6251,
+    41.7188
+   ],
+   [
+    -87.7472,
+    41.5644
+   ],
+   [
+    -88.003,
+    41.5141
+   ],
+   [
+    -88.084,
+    41.5264
+   ],
+   [
+    -88.1971,
+    41.4555
+   ],
+   [
+    -88.1944,
+    41.3131
+   ],
+   [
+    -88.6433,
+    40.9206
+   ],
+   [
+    -88.6298,
+    40.8809
+   ],
+   [
+    -88.6739,
+    40.8733
+   ],
+   [
+    -88.7731,
+    40.6629
+   ],
+   [
+    -88.9937,
+    40.4798
+   ],
+   [
+    -89.3102,
+    40.1874
+   ],
+   [
+    -89.4162,
+    40.1782
+   ],
+   [
+    -89.418,
+    40.0992
+   ],
+   [
+    -89.595,
+    39.9102
+   ],
+   [
+    -89.595,
+    39.8044
+   ],
+   [
+    -89.644,
+    39.7988
+   ],
+   [
+    -89.6414,
+    39.2365
+   ],
+   [
+    -89.6843,
+    39.1767
+   ],
+   [
+    -89.6554,
+    39.1769
+   ],
+   [
+    -89.7551,
+    39.0814
+   ],
+   [
+    -89.7513,
+    38.9698
+   ],
+   [
+    -89.8954,
+    38.7972
+   ],
+   [
+    -89.953,
+    38.8115
+   ],
+   [
+    -89.9586,
+    38.7102
+   ],
+   [
+    -90.19,
+    38.6254
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 71688,
+    "duration_s": 3782,
+    "from": "Chicago",
+    "to": "Joliet"
+   },
+   {
+    "distance_m": 96034,
+    "duration_s": 4441,
+    "from": "Joliet",
+    "to": "Pontiac"
+   },
+   {
+    "distance_m": 61574,
+    "duration_s": 3007,
+    "from": "Pontiac",
+    "to": "Bloomington"
+   },
+   {
+    "distance_m": 105854,
+    "duration_s": 4712,
+    "from": "Bloomington",
+    "to": "Springfield"
+   },
+   {
+    "distance_m": 73716,
+    "duration_s": 3389,
+    "from": "Springfield",
+    "to": "Litchfield"
+   },
+   {
+    "distance_m": 57322,
+    "duration_s": 2576,
+    "from": "Litchfield",
+    "to": "Edwardsville"
+   },
+   {
+    "distance_m": 36319,
+    "duration_s": 1966,
+    "from": "Edwardsville",
+    "to": "St. Louis"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "chicago-and-st-louis",
+ "source_hash": "b9bf70a2aeb936d9",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Chicago, South Chicago Township, Cook County, Illinois, United States",
+  "label": "Chicago",
+  "lat": 41.87556,
+  "lon": -87.62442,
+  "name": "Chicago",
+  "osm": {
+   "id": 122604,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Illinois",
+   "detour_m": 9453,
+   "geocoded_as": "Joliet, Will County, Illinois, United States",
+   "lat": 41.52636,
+   "lon": -88.08402,
+   "name": "Joliet",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 124820,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Route 66 museum."
+  },
+  {
+   "area": "Illinois",
+   "detour_m": 4525,
+   "geocoded_as": "Pontiac, Pontiac Township, Livingston County, Illinois, 61764, United States",
+   "lat": 40.88087,
+   "lon": -88.62978,
+   "name": "Pontiac",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 125876,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Route 66 murals."
+  },
+  {
+   "area": "Illinois",
+   "detour_m": 0,
+   "geocoded_as": "Bloomington, McLean County, Illinois, United States",
+   "lat": 40.47978,
+   "lon": -88.99391,
+   "name": "Bloomington",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 126797,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A college town with Route 66 history."
+  },
+  {
+   "area": "Illinois",
+   "detour_m": 2695,
+   "geocoded_as": "Springfield, Sangamon County, Illinois, United States",
+   "lat": 39.79902,
+   "lon": -89.64396,
+   "name": "Springfield",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 126326,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Lincoln's home, tomb and presidential museum."
+  },
+  {
+   "area": "Illinois",
+   "detour_m": 6397,
+   "geocoded_as": "Litchfield, Montgomery County, Illinois, 62056, United States",
+   "lat": 39.17686,
+   "lon": -89.65561,
+   "name": "Litchfield",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 125924,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Route 66 diner."
+  },
+  {
+   "area": "Illinois",
+   "detour_m": 4696,
+   "geocoded_as": "Edwardsville, Madison County, Illinois, United States",
+   "lat": 38.81144,
+   "lon": -89.95316,
+   "name": "Edwardsville",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 126626,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small city with a historic downtown near the river."
+  }
+ ],
+ "suggested_page": "chicago-to-st-louis-road-trip",
+ "supporting_queries": [],
+ "title": "Places to Stop Between Chicago and St Louis | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:50:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:50:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

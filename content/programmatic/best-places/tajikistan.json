@@ -1,0 +1,155 @@
+{
+ "best_season": "June to September for mountain roads.",
+ "country": "Tajikistan",
+ "country_codes": [
+  "tj"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Tajikistan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Dushanbe, Iskanderkul, Seven Lakes, Murghab and Khujand. Dushanbe comes first: a green capital with tea houses.",
+   "question": "What are the best places to visit in Tajikistan?"
+  },
+  {
+   "answer": "June to September for mountain roads.",
+   "question": "When is the best time to visit Tajikistan?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 545 km (338 mi) apart, between Seven Lakes and Murghab. Iskanderkul and Seven Lakes are the closest pair, about 47 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Tajikistan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Tajikistan plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Tajikistan?"
+  }
+ ],
+ "h1": "Best Places to Visit in Tajikistan",
+ "intro": "Tajikistan is high mountain country, with lakes and long drives on the Pamir Highway.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Tajikistan: Dushanbe, Iskanderkul, Seven Lakes and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/tajikistan",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Dushanbe, Tajikistan",
+   "lat": 38.5767,
+   "lon": 68.78543,
+   "name": "Dushanbe",
+   "osm": {
+    "class": "boundary",
+    "id": 7328360,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A green capital with tea houses."
+  },
+  {
+   "area": "Sughd Region",
+   "geocoded_as": "Campsite Iskanderkul, Ayni District, Sughd Region, Tajikistan",
+   "lat": 39.08458,
+   "lon": 68.37101,
+   "name": "Iskanderkul",
+   "osm": {
+    "class": "tourism",
+    "id": 2339598386,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A turquoise mountain lake."
+  },
+  {
+   "area": "Sughd Region",
+   "geocoded_as": "Haft Kul (Seven Lakes), Padrud, Panjakent District, Sughd Region, Tajikistan",
+   "lat": 39.16367,
+   "lon": 67.83908,
+   "name": "Seven Lakes",
+   "osm": {
+    "class": "natural",
+    "id": 1227204218,
+    "kind": "valley",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A chain of colored lakes."
+  },
+  {
+   "area": "Gorno-Badakhshan Autonomous Region",
+   "geocoded_as": "Murghab, Murghob District, Gorno-Badakhshan Autonomous Region, 736600, Tajikistan",
+   "lat": 38.17133,
+   "lon": 73.98447,
+   "name": "Murghab",
+   "osm": {
+    "class": "waterway",
+    "id": 23083983,
+    "kind": "stream",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A high plateau town."
+  },
+  {
+   "area": "Sughd Region",
+   "geocoded_as": "Khujand, Sughd Region, Tajikistan",
+   "lat": 40.28422,
+   "lon": 69.61912,
+   "name": "Khujand",
+   "osm": {
+    "class": "boundary",
+    "id": 15520796,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An old city by the river."
+  }
+ ],
+ "plan": {
+  "where": "Tajikistan"
+ },
+ "primary_query": "best places to visit in tajikistan",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Khorog",
+   "reason": "name mismatch: Khorugh, Shughnon District, Gorno-Badakhshan Autonomous Regi"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "tajikistan",
+ "source_hash": "781d8dd9ead0fb78",
+ "suggested_page": "best-places-to-visit-in-tajikistan",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Tajikistan | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:43:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   36.6711153,
+   41.0450935,
+   67.3332775,
+   75.1539563
+  ],
+  "region_query": "Tajikistan",
+  "status": "verified"
+ }
+}

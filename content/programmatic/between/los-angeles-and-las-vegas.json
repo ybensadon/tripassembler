@@ -1,0 +1,350 @@
+{
+ "best_season": "October to April for cooler desert weather.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Las Vegas, Clark County, Nevada, United States",
+  "label": "Las Vegas",
+  "lat": 36.16743,
+  "lon": -115.14841,
+  "name": "Las Vegas",
+  "osm": {
+   "id": 170117,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Los Angeles, good stops are Rancho Cucamonga, Victorville, Barstow and Primm. Rancho Cucamonga comes first: Wine history and a Route 66 stretch at the foot of the mountains.",
+   "question": "Where should I stop on the drive from Los Angeles to Las Vegas?"
+  },
+  {
+   "answer": "The most direct road route is about 433 km (269 mi), roughly 4 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 438 km (272 mi) and 5 h 20 min of driving.",
+   "question": "How long is the drive from Los Angeles to Las Vegas?"
+  },
+  {
+   "answer": "On this route, Barstow is the stop closest to halfway, about 187 km (116 mi) from Los Angeles by road.",
+   "question": "What is halfway between Los Angeles and Las Vegas?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Los Angeles to Las Vegas into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Los Angeles to Las Vegas road trip?"
+  },
+  {
+   "answer": "October to April for cooler desert weather.",
+   "question": "When is the best time to drive from Los Angeles to Las Vegas?"
+  }
+ ],
+ "h1": "Los Angeles to Las Vegas Road Trip Stops",
+ "intro": "The drive from Los Angeles to Las Vegas crosses the Mojave Desert.",
+ "kind": "between",
+ "meta_description": "Los Angeles to Las Vegas Road Trip Stops: Rancho Cucamonga, Victorville, Barstow and more. About 438 km with every stop, each leg mapped with drive times.",
+ "path": "/between/los-angeles-and-las-vegas",
+ "plan": {
+  "interests": "Road trip with stops: Rancho Cucamonga, Victorville, Barstow, Primm",
+  "origin": "Los Angeles",
+  "travel_mode": "drive",
+  "where": "Las Vegas"
+ },
+ "primary_query": "road trip stops from los angeles to las vegas",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Calico",
+   "reason": "detour 276 km off the A-to-B route (limit 108 km)"
+  },
+  {
+   "name": "Baker",
+   "reason": "no road route via this stop"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 432587,
+  "direct_duration_s": 17837,
+  "distance_m": 438083,
+  "duration_s": 19068,
+  "geometry": [
+   [
+    -118.2423,
+    34.0534
+   ],
+   [
+    -118.143,
+    34.0712
+   ],
+   [
+    -117.8121,
+    34.0638
+   ],
+   [
+    -117.6111,
+    34.0921
+   ],
+   [
+    -117.5702,
+    34.1215
+   ],
+   [
+    -117.5758,
+    34.1355
+   ],
+   [
+    -117.4945,
+    34.1356
+   ],
+   [
+    -117.4191,
+    34.1957
+   ],
+   [
+    -117.41,
+    34.2245
+   ],
+   [
+    -117.4488,
+    34.2544
+   ],
+   [
+    -117.4817,
+    34.3345
+   ],
+   [
+    -117.4415,
+    34.3477
+   ],
+   [
+    -117.3103,
+    34.5388
+   ],
+   [
+    -117.2912,
+    34.5366
+   ],
+   [
+    -117.2164,
+    34.6464
+   ],
+   [
+    -117.1931,
+    34.7235
+   ],
+   [
+    -117.099,
+    34.8079
+   ],
+   [
+    -117.0575,
+    34.8915
+   ],
+   [
+    -117.0244,
+    34.8987
+   ],
+   [
+    -116.7251,
+    34.9274
+   ],
+   [
+    -116.4001,
+    35.0784
+   ],
+   [
+    -116.2636,
+    35.1019
+   ],
+   [
+    -116.1544,
+    35.1926
+   ],
+   [
+    -116.1218,
+    35.2
+   ],
+   [
+    -116.0876,
+    35.2541
+   ],
+   [
+    -115.9128,
+    35.3673
+   ],
+   [
+    -115.5899,
+    35.4733
+   ],
+   [
+    -115.4534,
+    35.4688
+   ],
+   [
+    -115.3863,
+    35.6124
+   ],
+   [
+    -115.3542,
+    35.7449
+   ],
+   [
+    -115.1839,
+    35.9442
+   ],
+   [
+    -115.1803,
+    36.131
+   ],
+   [
+    -115.1482,
+    36.1678
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 67921,
+    "duration_s": 3258,
+    "from": "Los Angeles",
+    "to": "Rancho Cucamonga"
+   },
+   {
+    "distance_m": 68811,
+    "duration_s": 3078,
+    "from": "Rancho Cucamonga",
+    "to": "Victorville"
+   },
+   {
+    "distance_m": 50475,
+    "duration_s": 2293,
+    "from": "Victorville",
+    "to": "Barstow"
+   },
+   {
+    "distance_m": 182400,
+    "duration_s": 7430,
+    "from": "Barstow",
+    "to": "Primm"
+   },
+   {
+    "distance_m": 68476,
+    "duration_s": 3009,
+    "from": "Primm",
+    "to": "Las Vegas"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "los-angeles-and-las-vegas",
+ "source_hash": "77c1cc3ce0471c99",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Los Angeles, Los Angeles County, California, United States",
+  "label": "Los Angeles",
+  "lat": 34.05369,
+  "lon": -118.24277,
+  "name": "Los Angeles",
+  "osm": {
+   "id": 207359,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "California",
+   "detour_m": 1242,
+   "geocoded_as": "Rancho Cucamonga, San Bernardino County, California, United States",
+   "lat": 34.12184,
+   "lon": -117.57015,
+   "name": "Rancho Cucamonga",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6411728,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Wine history and a Route 66 stretch at the foot of the mountains."
+  },
+  {
+   "area": "California",
+   "detour_m": 2539,
+   "geocoded_as": "Victorville, San Bernardino County, California, United States",
+   "lat": 34.53611,
+   "lon": -117.29116,
+   "name": "Victorville",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 111840,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Route 66 museum."
+  },
+  {
+   "area": "California",
+   "detour_m": 1391,
+   "geocoded_as": "Barstow, San Bernardino County, California, United States",
+   "lat": 34.89862,
+   "lon": -117.02443,
+   "name": "Barstow",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 4291960,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A railroad town."
+  },
+  {
+   "area": "Nevada",
+   "detour_m": 323,
+   "geocoded_as": "Primm, Clark County, Nevada, United States",
+   "lat": 35.6124,
+   "lon": -115.3863,
+   "name": "Primm",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 150980835,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "The Nevada state line, with outlets and a last fuel stop."
+  }
+ ],
+ "suggested_page": "los-angeles-to-las-vegas-road-trip",
+ "supporting_queries": [
+  "best road trip from los angeles to las vegas"
+ ],
+ "title": "Los Angeles to Las Vegas Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:14:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:14:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

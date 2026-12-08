@@ -1,0 +1,166 @@
+{
+ "best_season": "May to September for long days; December for Christmas markets.",
+ "country": "Germany",
+ "country_codes": [
+  "de"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Germany",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Berlin, Munich, Cologne, Heidelberg, Rothenburg ob der Tauber and Hamburg. Berlin comes first: History, museums and nightlife in the capital.",
+   "question": "What are the best places to visit in Germany for first timers?"
+  },
+  {
+   "answer": "May to September for long days; December for Christmas markets.",
+   "question": "When is the best time to visit Germany for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 612 km (380 mi) apart, between Munich and Hamburg. Heidelberg and Rothenburg ob der Tauber are the closest pair, about 106 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Germany?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Germany plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Germany for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Germany for First Timers",
+ "intro": "A first trip to Germany can cover a big capital, a Bavarian city, Rhine castles and a fairy-tale town.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Germany for First Timers: Berlin, Munich, Cologne and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/germany-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Berlin, Germany",
+   "lat": 52.51739,
+   "lon": 13.39513,
+   "name": "Berlin",
+   "osm": {
+    "class": "boundary",
+    "id": 62422,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "History, museums and nightlife in the capital."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Munich, Bavaria, Germany",
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "osm": {
+    "class": "boundary",
+    "id": 62428,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Beer gardens and a gateway to the Alps."
+  },
+  {
+   "area": "North Rhine-Westphalia",
+   "geocoded_as": "Cologne, North Rhine-Westphalia, Germany",
+   "lat": 50.93836,
+   "lon": 6.95997,
+   "name": "Cologne",
+   "osm": {
+    "class": "boundary",
+    "id": 62578,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The cathedral by the Rhine."
+  },
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Heidelberg, Baden-Württemberg, Germany",
+   "lat": 49.40936,
+   "lon": 8.69472,
+   "name": "Heidelberg",
+   "osm": {
+    "class": "boundary",
+    "id": 62487,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A castle above an old university town."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Rothenburg ob der Tauber, Ansbach (district), Bavaria, 91541, Germany",
+   "lat": 49.3658,
+   "lon": 10.16292,
+   "name": "Rothenburg ob der Tauber",
+   "osm": {
+    "class": "boundary",
+    "id": 287759,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A walled medieval town."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hamburg, Germany",
+   "lat": 53.55017,
+   "lon": 10.00132,
+   "name": "Hamburg",
+   "osm": {
+    "class": "boundary",
+    "id": 62782,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A harbor city with canals and warehouses."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Germany"
+ },
+ "primary_query": "best places to visit in germany for first time",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "germany-for-first-timers",
+ "source_hash": "5d85646e25eb96a5",
+ "suggested_page": "best-places-to-visit-in-germany-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Germany for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:46:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   47.2701114,
+   55.099161,
+   5.8663153,
+   15.0419309
+  ],
+  "region_query": "Germany",
+  "status": "verified"
+ }
+}

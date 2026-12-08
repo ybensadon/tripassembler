@@ -1,0 +1,166 @@
+{
+ "best_season": "May to October is the dry season for the Amazon and the Andes.",
+ "country": "Peru",
+ "country_codes": [
+  "pe"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for wildlife",
+ "criterion_noun": "a wildlife trip",
+ "destination": "Peru",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tambopata National Reserve, Manu National Park, Paracas, Colca Canyon, Pacaya-Samiria National Reserve and Iquitos. Tambopata National Reserve comes first: Macaw clay licks.",
+   "question": "What are the best places in Peru for wildlife?"
+  },
+  {
+   "answer": "May to October is the dry season for the Amazon and the Andes.",
+   "question": "When is the best time to visit Peru for wildlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,169 km (726 mi) apart, between Paracas and Iquitos. Tambopata National Reserve and Manu National Park are the closest pair, about 197 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Peru?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Peru plan made for a wildlife trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Peru for wildlife?"
+  }
+ ],
+ "h1": "Best Places in Peru for Wildlife",
+ "intro": "Peru's wildlife ranges from Amazon jungle to coastal islands and Andean condors.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Peru for Wildlife: Tambopata National Reserve, Manu National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/peru-for-wildlife",
+ "places": [
+  {
+   "area": "Madre de Dios",
+   "geocoded_as": "Province of Tambopata, Madre de Dios, Peru",
+   "lat": -12.24369,
+   "lon": -69.67034,
+   "name": "Tambopata National Reserve",
+   "osm": {
+    "class": "boundary",
+    "id": 1891290,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Macaw clay licks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Manu National Park, 17001, Peru",
+   "lat": -12.26087,
+   "lon": -71.48418,
+   "name": "Manu National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 11256967,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Remote rainforest."
+  },
+  {
+   "area": "Ica",
+   "geocoded_as": "Paracas, Province of Pisco, Ica, 11550, Peru",
+   "lat": -13.8341,
+   "lon": -76.24886,
+   "name": "Paracas",
+   "osm": {
+    "class": "place",
+    "id": 258308774,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Sea lions on the Ballestas Islands."
+  },
+  {
+   "area": "Junín",
+   "geocoded_as": "Colca, Province of Huancayo, Junín, Peru",
+   "lat": -12.31783,
+   "lon": -75.22313,
+   "name": "Colca Canyon",
+   "osm": {
+    "class": "boundary",
+    "id": 1948289,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Condors in flight."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Pacaya Samiria National Reserve, Peru",
+   "lat": -5.30894,
+   "lon": -74.96317,
+   "name": "Pacaya-Samiria National Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 548647,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Pink river dolphins."
+  },
+  {
+   "area": "Loreto",
+   "geocoded_as": "Iquitos, Province of Maynas, Loreto, 16002, Peru",
+   "lat": -3.74937,
+   "lon": -73.24441,
+   "name": "Iquitos",
+   "osm": {
+    "class": "place",
+    "id": 27434277,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A river city gateway to the jungle."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "Peru"
+ },
+ "primary_query": "best places in peru to see wildlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "peru-for-wildlife",
+ "source_hash": "0efb6b788ed8dd16",
+ "suggested_page": "best-places-to-visit-in-peru-for-wildlife",
+ "supporting_queries": [],
+ "title": "Best Places in Peru for Wildlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:57:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -20.1984472,
+   -0.0392818,
+   -84.6356535,
+   -68.6519906
+  ],
+  "region_query": "Peru",
+  "status": "verified"
+ }
+}

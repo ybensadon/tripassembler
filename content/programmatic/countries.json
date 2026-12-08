@@ -1,0 +1,995 @@
+{
+ "_note": "Country data for the programmatic hubs and Related links. cc is the ISO code used by the geocoder; region groups countries for 'same trip style in the region'; neighbours are nearby countries. A new country in a topic file should get a row here (data only, no code).",
+ "countries": {
+  "Albania": {
+   "cc": "al",
+   "region": "Southeast Europe",
+   "neighbours": [
+    "Montenegro",
+    "Kosovo",
+    "North Macedonia",
+    "Greece"
+   ]
+  },
+  "Andorra": {
+   "cc": "ad",
+   "region": "Southern Europe",
+   "neighbours": [
+    "Spain",
+    "France"
+   ]
+  },
+  "Argentina": {
+   "cc": "ar",
+   "region": "South America",
+   "neighbours": [
+    "Chile",
+    "Bolivia",
+    "Brazil",
+    "Uruguay",
+    "Paraguay"
+   ]
+  },
+  "Armenia": {
+   "cc": "am",
+   "region": "Caucasus",
+   "neighbours": [
+    "Georgia",
+    "Turkey",
+    "Iran",
+    "Azerbaijan"
+   ]
+  },
+  "Australia": {
+   "cc": "au",
+   "region": "Oceania",
+   "neighbours": [
+    "New Zealand"
+   ]
+  },
+  "Austria": {
+   "cc": "at",
+   "region": "Central Europe",
+   "neighbours": [
+    "Germany",
+    "Czech Republic",
+    "Slovakia",
+    "Hungary",
+    "Slovenia",
+    "Italy",
+    "Switzerland",
+    "Liechtenstein"
+   ]
+  },
+  "Bahamas": {
+   "cc": "bs",
+   "region": "Caribbean",
+   "neighbours": [
+    "United States",
+    "Jamaica"
+   ]
+  },
+  "Belgium": {
+   "cc": "be",
+   "region": "Western Europe",
+   "neighbours": [
+    "Netherlands",
+    "France",
+    "Germany",
+    "Luxembourg"
+   ]
+  },
+  "Belize": {
+   "cc": "bz",
+   "region": "Central America",
+   "neighbours": [
+    "Mexico",
+    "Guatemala",
+    "Honduras"
+   ]
+  },
+  "Bhutan": {
+   "cc": "bt",
+   "region": "South Asia",
+   "neighbours": [
+    "India",
+    "Nepal",
+    "China"
+   ]
+  },
+  "Bolivia": {
+   "cc": "bo",
+   "region": "South America",
+   "neighbours": [
+    "Peru",
+    "Chile",
+    "Argentina",
+    "Brazil",
+    "Paraguay"
+   ]
+  },
+  "Bosnia and Herzegovina": {
+   "cc": "ba",
+   "region": "Southeast Europe",
+   "neighbours": [
+    "Croatia",
+    "Serbia",
+    "Montenegro"
+   ]
+  },
+  "Botswana": {
+   "cc": "bw",
+   "region": "Southern Africa",
+   "neighbours": [
+    "Namibia",
+    "South Africa",
+    "Zimbabwe",
+    "Zambia"
+   ]
+  },
+  "Brazil": {
+   "cc": "br",
+   "region": "South America",
+   "neighbours": [
+    "Argentina",
+    "Uruguay",
+    "Paraguay",
+    "Bolivia",
+    "Peru",
+    "Colombia",
+    "Venezuela"
+   ]
+  },
+  "Bulgaria": {
+   "cc": "bg",
+   "region": "Southeast Europe",
+   "neighbours": [
+    "Romania",
+    "Serbia",
+    "North Macedonia",
+    "Greece",
+    "Turkey"
+   ]
+  },
+  "Cambodia": {
+   "cc": "kh",
+   "region": "Southeast Asia",
+   "neighbours": [
+    "Thailand",
+    "Laos",
+    "Vietnam"
+   ]
+  },
+  "Canada": {
+   "cc": "ca",
+   "region": "North America",
+   "neighbours": [
+    "United States"
+   ]
+  },
+  "Chile": {
+   "cc": "cl",
+   "region": "South America",
+   "neighbours": [
+    "Argentina",
+    "Peru",
+    "Bolivia"
+   ]
+  },
+  "China": {
+   "cc": "cn",
+   "region": "East Asia",
+   "neighbours": [
+    "Hong Kong",
+    "Mongolia",
+    "Vietnam",
+    "Laos",
+    "Nepal",
+    "Kyrgyzstan",
+    "Kazakhstan",
+    "Tajikistan",
+    "Bhutan",
+    "India"
+   ]
+  },
+  "Colombia": {
+   "cc": "co",
+   "region": "South America",
+   "neighbours": [
+    "Panama",
+    "Ecuador",
+    "Peru",
+    "Brazil",
+    "Venezuela"
+   ]
+  },
+  "Costa Rica": {
+   "cc": "cr",
+   "region": "Central America",
+   "neighbours": [
+    "Panama",
+    "Nicaragua"
+   ]
+  },
+  "Croatia": {
+   "cc": "hr",
+   "region": "Southeast Europe",
+   "neighbours": [
+    "Slovenia",
+    "Bosnia and Herzegovina",
+    "Montenegro",
+    "Serbia",
+    "Hungary"
+   ]
+  },
+  "Cyprus": {
+   "cc": "cy",
+   "region": "Southern Europe",
+   "neighbours": [
+    "Greece",
+    "Turkey"
+   ]
+  },
+  "Czech Republic": {
+   "cc": "cz",
+   "region": "Central Europe",
+   "neighbours": [
+    "Germany",
+    "Poland",
+    "Slovakia",
+    "Austria"
+   ]
+  },
+  "Denmark": {
+   "cc": "dk",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Germany",
+    "Sweden",
+    "Norway"
+   ]
+  },
+  "Ecuador": {
+   "cc": "ec",
+   "region": "South America",
+   "neighbours": [
+    "Colombia",
+    "Peru"
+   ]
+  },
+  "Egypt": {
+   "cc": "eg",
+   "region": "North Africa",
+   "neighbours": [
+    "Jordan",
+    "Israel"
+   ]
+  },
+  "El Salvador": {
+   "cc": "sv",
+   "region": "Central America",
+   "neighbours": [
+    "Guatemala",
+    "Honduras"
+   ]
+  },
+  "Estonia": {
+   "cc": "ee",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Latvia",
+    "Finland"
+   ]
+  },
+  "Ethiopia": {
+   "cc": "et",
+   "region": "East Africa",
+   "neighbours": [
+    "Kenya"
+   ]
+  },
+  "Faroe Islands": {
+   "cc": "fo",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Iceland",
+    "Norway",
+    "Denmark"
+   ]
+  },
+  "Fiji": {
+   "cc": "fj",
+   "region": "Oceania",
+   "neighbours": [
+    "New Zealand",
+    "Australia"
+   ]
+  },
+  "Finland": {
+   "cc": "fi",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Sweden",
+    "Norway",
+    "Estonia"
+   ]
+  },
+  "France": {
+   "cc": "fr",
+   "region": "Western Europe",
+   "neighbours": [
+    "Belgium",
+    "Germany",
+    "Switzerland",
+    "Italy",
+    "Spain",
+    "Andorra",
+    "United Kingdom"
+   ]
+  },
+  "Georgia": {
+   "cc": "ge",
+   "region": "Caucasus",
+   "neighbours": [
+    "Armenia",
+    "Turkey",
+    "Azerbaijan"
+   ]
+  },
+  "Germany": {
+   "cc": "de",
+   "region": "Central Europe",
+   "neighbours": [
+    "Denmark",
+    "Netherlands",
+    "Belgium",
+    "France",
+    "Switzerland",
+    "Austria",
+    "Czech Republic",
+    "Poland"
+   ]
+  },
+  "Greece": {
+   "cc": "gr",
+   "region": "Southern Europe",
+   "neighbours": [
+    "Albania",
+    "North Macedonia",
+    "Bulgaria",
+    "Turkey",
+    "Cyprus"
+   ]
+  },
+  "Greenland": {
+   "cc": "gl",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Iceland",
+    "Canada",
+    "Denmark"
+   ]
+  },
+  "Guatemala": {
+   "cc": "gt",
+   "region": "Central America",
+   "neighbours": [
+    "Mexico",
+    "Belize",
+    "Honduras",
+    "El Salvador"
+   ]
+  },
+  "Honduras": {
+   "cc": "hn",
+   "region": "Central America",
+   "neighbours": [
+    "Guatemala",
+    "El Salvador",
+    "Nicaragua",
+    "Belize"
+   ]
+  },
+  "Hong Kong": {
+   "cc": "hk",
+   "region": "East Asia",
+   "neighbours": [
+    "China",
+    "Taiwan"
+   ]
+  },
+  "Hungary": {
+   "cc": "hu",
+   "region": "Central Europe",
+   "neighbours": [
+    "Austria",
+    "Slovakia",
+    "Romania",
+    "Serbia",
+    "Croatia",
+    "Slovenia"
+   ]
+  },
+  "Iceland": {
+   "cc": "is",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Faroe Islands",
+    "Greenland",
+    "Norway"
+   ]
+  },
+  "India": {
+   "cc": "in",
+   "region": "South Asia",
+   "neighbours": [
+    "Nepal",
+    "Bhutan",
+    "Sri Lanka",
+    "China"
+   ]
+  },
+  "Indonesia": {
+   "cc": "id",
+   "region": "Southeast Asia",
+   "neighbours": [
+    "Malaysia",
+    "Singapore",
+    "Philippines"
+   ]
+  },
+  "Ireland": {
+   "cc": "ie",
+   "region": "Western Europe",
+   "neighbours": [
+    "United Kingdom"
+   ]
+  },
+  "Israel": {
+   "cc": "il",
+   "region": "Middle East",
+   "neighbours": [
+    "Jordan",
+    "Egypt"
+   ]
+  },
+  "Italy": {
+   "cc": "it",
+   "region": "Southern Europe",
+   "neighbours": [
+    "France",
+    "Switzerland",
+    "Austria",
+    "Slovenia",
+    "Malta"
+   ]
+  },
+  "Jamaica": {
+   "cc": "jm",
+   "region": "Caribbean",
+   "neighbours": [
+    "Bahamas"
+   ]
+  },
+  "Japan": {
+   "cc": "jp",
+   "region": "East Asia",
+   "neighbours": [
+    "South Korea",
+    "Taiwan"
+   ]
+  },
+  "Jordan": {
+   "cc": "jo",
+   "region": "Middle East",
+   "neighbours": [
+    "Israel",
+    "Egypt"
+   ]
+  },
+  "Kazakhstan": {
+   "cc": "kz",
+   "region": "Central Asia",
+   "neighbours": [
+    "Kyrgyzstan",
+    "Uzbekistan",
+    "China",
+    "Mongolia"
+   ]
+  },
+  "Kenya": {
+   "cc": "ke",
+   "region": "East Africa",
+   "neighbours": [
+    "Tanzania",
+    "Uganda",
+    "Ethiopia"
+   ]
+  },
+  "Kosovo": {
+   "cc": "xk",
+   "region": "Southeast Europe",
+   "neighbours": [
+    "Albania",
+    "North Macedonia",
+    "Serbia",
+    "Montenegro"
+   ]
+  },
+  "Kyrgyzstan": {
+   "cc": "kg",
+   "region": "Central Asia",
+   "neighbours": [
+    "Kazakhstan",
+    "Uzbekistan",
+    "Tajikistan",
+    "China"
+   ]
+  },
+  "Laos": {
+   "cc": "la",
+   "region": "Southeast Asia",
+   "neighbours": [
+    "Thailand",
+    "Vietnam",
+    "Cambodia",
+    "China"
+   ]
+  },
+  "Latvia": {
+   "cc": "lv",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Estonia",
+    "Lithuania"
+   ]
+  },
+  "Liechtenstein": {
+   "cc": "li",
+   "region": "Central Europe",
+   "neighbours": [
+    "Switzerland",
+    "Austria"
+   ]
+  },
+  "Lithuania": {
+   "cc": "lt",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Latvia",
+    "Poland"
+   ]
+  },
+  "Madagascar": {
+   "cc": "mg",
+   "region": "Indian Ocean",
+   "neighbours": [
+    "Mauritius",
+    "Seychelles"
+   ]
+  },
+  "Malaysia": {
+   "cc": "my",
+   "region": "Southeast Asia",
+   "neighbours": [
+    "Singapore",
+    "Thailand",
+    "Indonesia"
+   ]
+  },
+  "Maldives": {
+   "cc": "mv",
+   "region": "Indian Ocean",
+   "neighbours": [
+    "Sri Lanka",
+    "India"
+   ]
+  },
+  "Malta": {
+   "cc": "mt",
+   "region": "Southern Europe",
+   "neighbours": [
+    "Italy"
+   ]
+  },
+  "Mauritius": {
+   "cc": "mu",
+   "region": "Indian Ocean",
+   "neighbours": [
+    "Madagascar",
+    "Seychelles"
+   ]
+  },
+  "Mexico": {
+   "cc": "mx",
+   "region": "North America",
+   "neighbours": [
+    "United States",
+    "Guatemala",
+    "Belize"
+   ]
+  },
+  "Moldova": {
+   "cc": "md",
+   "region": "Eastern Europe",
+   "neighbours": [
+    "Romania"
+   ]
+  },
+  "Mongolia": {
+   "cc": "mn",
+   "region": "East Asia",
+   "neighbours": [
+    "China",
+    "Kazakhstan"
+   ]
+  },
+  "Montenegro": {
+   "cc": "me",
+   "region": "Southeast Europe",
+   "neighbours": [
+    "Croatia",
+    "Bosnia and Herzegovina",
+    "Serbia",
+    "Kosovo",
+    "Albania"
+   ]
+  },
+  "Morocco": {
+   "cc": "ma",
+   "region": "North Africa",
+   "neighbours": [
+    "Spain",
+    "Portugal"
+   ]
+  },
+  "Namibia": {
+   "cc": "na",
+   "region": "Southern Africa",
+   "neighbours": [
+    "Botswana",
+    "South Africa"
+   ]
+  },
+  "Nepal": {
+   "cc": "np",
+   "region": "South Asia",
+   "neighbours": [
+    "India",
+    "China",
+    "Bhutan"
+   ]
+  },
+  "Netherlands": {
+   "cc": "nl",
+   "region": "Western Europe",
+   "neighbours": [
+    "Belgium",
+    "Germany"
+   ]
+  },
+  "New Zealand": {
+   "cc": "nz",
+   "region": "Oceania",
+   "neighbours": [
+    "Australia",
+    "Fiji"
+   ]
+  },
+  "North Macedonia": {
+   "cc": "mk",
+   "region": "Southeast Europe",
+   "neighbours": [
+    "Albania",
+    "Kosovo",
+    "Serbia",
+    "Bulgaria",
+    "Greece"
+   ]
+  },
+  "Norway": {
+   "cc": "no",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Sweden",
+    "Finland",
+    "Denmark"
+   ]
+  },
+  "Oman": {
+   "cc": "om",
+   "region": "Middle East",
+   "neighbours": [
+    "United Arab Emirates"
+   ]
+  },
+  "Panama": {
+   "cc": "pa",
+   "region": "Central America",
+   "neighbours": [
+    "Costa Rica",
+    "Colombia"
+   ]
+  },
+  "Peru": {
+   "cc": "pe",
+   "region": "South America",
+   "neighbours": [
+    "Ecuador",
+    "Colombia",
+    "Brazil",
+    "Bolivia",
+    "Chile"
+   ]
+  },
+  "Philippines": {
+   "cc": "ph",
+   "region": "Southeast Asia",
+   "neighbours": [
+    "Indonesia",
+    "Malaysia",
+    "Taiwan"
+   ]
+  },
+  "Poland": {
+   "cc": "pl",
+   "region": "Central Europe",
+   "neighbours": [
+    "Germany",
+    "Czech Republic",
+    "Slovakia",
+    "Lithuania"
+   ]
+  },
+  "Portugal": {
+   "cc": "pt",
+   "region": "Southern Europe",
+   "neighbours": [
+    "Spain",
+    "Morocco"
+   ]
+  },
+  "Romania": {
+   "cc": "ro",
+   "region": "Southeast Europe",
+   "neighbours": [
+    "Moldova",
+    "Hungary",
+    "Serbia",
+    "Bulgaria"
+   ]
+  },
+  "Senegal": {
+   "cc": "sn",
+   "region": "West Africa",
+   "neighbours": []
+  },
+  "Serbia": {
+   "cc": "rs",
+   "region": "Southeast Europe",
+   "neighbours": [
+    "Hungary",
+    "Romania",
+    "Bulgaria",
+    "North Macedonia",
+    "Kosovo",
+    "Montenegro",
+    "Bosnia and Herzegovina",
+    "Croatia"
+   ]
+  },
+  "Seychelles": {
+   "cc": "sc",
+   "region": "Indian Ocean",
+   "neighbours": [
+    "Mauritius",
+    "Madagascar",
+    "Maldives"
+   ]
+  },
+  "Singapore": {
+   "cc": "sg",
+   "region": "Southeast Asia",
+   "neighbours": [
+    "Malaysia",
+    "Indonesia"
+   ]
+  },
+  "Slovakia": {
+   "cc": "sk",
+   "region": "Central Europe",
+   "neighbours": [
+    "Czech Republic",
+    "Poland",
+    "Hungary",
+    "Austria"
+   ]
+  },
+  "Slovenia": {
+   "cc": "si",
+   "region": "Central Europe",
+   "neighbours": [
+    "Italy",
+    "Austria",
+    "Hungary",
+    "Croatia"
+   ]
+  },
+  "South Africa": {
+   "cc": "za",
+   "region": "Southern Africa",
+   "neighbours": [
+    "Namibia",
+    "Botswana",
+    "Zimbabwe"
+   ]
+  },
+  "South Korea": {
+   "cc": "kr",
+   "region": "East Asia",
+   "neighbours": [
+    "Japan",
+    "China"
+   ]
+  },
+  "Spain": {
+   "cc": "es",
+   "region": "Southern Europe",
+   "neighbours": [
+    "Portugal",
+    "France",
+    "Andorra",
+    "Morocco"
+   ]
+  },
+  "Sri Lanka": {
+   "cc": "lk",
+   "region": "South Asia",
+   "neighbours": [
+    "India",
+    "Maldives"
+   ]
+  },
+  "Sweden": {
+   "cc": "se",
+   "region": "Northern Europe",
+   "neighbours": [
+    "Norway",
+    "Finland",
+    "Denmark"
+   ]
+  },
+  "Switzerland": {
+   "cc": "ch",
+   "region": "Central Europe",
+   "neighbours": [
+    "France",
+    "Germany",
+    "Austria",
+    "Liechtenstein",
+    "Italy"
+   ]
+  },
+  "Taiwan": {
+   "cc": "tw",
+   "region": "East Asia",
+   "neighbours": [
+    "Japan",
+    "Hong Kong",
+    "Philippines",
+    "China"
+   ]
+  },
+  "Tajikistan": {
+   "cc": "tj",
+   "region": "Central Asia",
+   "neighbours": [
+    "Kyrgyzstan",
+    "Uzbekistan",
+    "China"
+   ]
+  },
+  "Tanzania": {
+   "cc": "tz",
+   "region": "East Africa",
+   "neighbours": [
+    "Kenya",
+    "Uganda"
+   ]
+  },
+  "Thailand": {
+   "cc": "th",
+   "region": "Southeast Asia",
+   "neighbours": [
+    "Laos",
+    "Cambodia",
+    "Malaysia",
+    "Myanmar"
+   ]
+  },
+  "Turkey": {
+   "cc": "tr",
+   "region": "Middle East",
+   "neighbours": [
+    "Greece",
+    "Bulgaria",
+    "Georgia",
+    "Armenia",
+    "Cyprus"
+   ]
+  },
+  "Turkmenistan": {
+   "cc": "tm",
+   "region": "Central Asia",
+   "neighbours": [
+    "Uzbekistan",
+    "Kazakhstan"
+   ]
+  },
+  "Uganda": {
+   "cc": "ug",
+   "region": "East Africa",
+   "neighbours": [
+    "Kenya",
+    "Tanzania"
+   ]
+  },
+  "United Arab Emirates": {
+   "cc": "ae",
+   "region": "Middle East",
+   "neighbours": [
+    "Oman"
+   ]
+  },
+  "United Kingdom": {
+   "cc": "gb",
+   "region": "Western Europe",
+   "neighbours": [
+    "Ireland",
+    "France"
+   ]
+  },
+  "United States": {
+   "cc": "us",
+   "region": "North America",
+   "neighbours": [
+    "Canada",
+    "Mexico"
+   ]
+  },
+  "Uzbekistan": {
+   "cc": "uz",
+   "region": "Central Asia",
+   "neighbours": [
+    "Kazakhstan",
+    "Kyrgyzstan",
+    "Tajikistan",
+    "Turkmenistan"
+   ]
+  },
+  "Vietnam": {
+   "cc": "vn",
+   "region": "Southeast Asia",
+   "neighbours": [
+    "Laos",
+    "Cambodia",
+    "China"
+   ]
+  },
+  "Zimbabwe": {
+   "cc": "zw",
+   "region": "Southern Africa",
+   "neighbours": [
+    "Botswana",
+    "South Africa",
+    "Zambia"
+   ]
+  },
+  "Multi-country": {
+   "cc": "",
+   "region": "",
+   "neighbours": [],
+   "label": "Multi-country regions"
+  }
+ }
+}

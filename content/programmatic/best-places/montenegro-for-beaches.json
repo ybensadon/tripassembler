@@ -1,0 +1,166 @@
+{
+ "best_season": "June and September for warm water and fewer crowds.",
+ "country": "Montenegro",
+ "country_codes": [
+  "me"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Montenegro",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Budva, Sveti Stefan, Petrovac, Ulcinj, Herceg Novi and Kotor. Budva comes first: Beaches near the old town.",
+   "question": "What are the best places in Montenegro for beaches?"
+  },
+  {
+   "answer": "June and September for warm water and fewer crowds.",
+   "question": "When is the best time to visit Montenegro for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 80 km (50 mi) apart, between Ulcinj and Herceg Novi. Budva and Sveti Stefan are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Montenegro?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Montenegro plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Montenegro for beaches?"
+  }
+ ],
+ "h1": "Best Places in Montenegro for Beaches",
+ "intro": "Montenegro's short coast packs sandy bays, pebble coves and old towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Montenegro for Beaches: Budva, Sveti Stefan, Petrovac and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/montenegro-for-beaches",
+ "places": [
+  {
+   "area": "Budva Municipality",
+   "geocoded_as": "Budva, Budva Municipality, Montenegro",
+   "lat": 42.28857,
+   "lon": 18.84195,
+   "name": "Budva",
+   "osm": {
+    "class": "boundary",
+    "id": 18019999,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Beaches near the old town."
+  },
+  {
+   "area": "Budva Municipality",
+   "geocoded_as": "Sveti Stefan, Budva Municipality, 85315, Montenegro",
+   "lat": 42.2559,
+   "lon": 18.89118,
+   "name": "Sveti Stefan",
+   "osm": {
+    "class": "boundary",
+    "id": 14861567,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An island village with pink sand."
+  },
+  {
+   "area": "Budva Municipality",
+   "geocoded_as": "Petrovac na Moru, Budva Municipality, Montenegro",
+   "lat": 42.20684,
+   "lon": 18.94282,
+   "name": "Petrovac",
+   "osm": {
+    "class": "place",
+    "id": 224470365,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A small bay with a promenade."
+  },
+  {
+   "area": "Ulcinj Municipality",
+   "geocoded_as": "Ulcinj - Ulqin, Ulcinj Municipality, 85360, Montenegro",
+   "lat": 41.92601,
+   "lon": 19.20556,
+   "name": "Ulcinj",
+   "osm": {
+    "class": "boundary",
+    "id": 18019974,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Long sandy beaches."
+  },
+  {
+   "area": "Herceg Novi Municipality",
+   "geocoded_as": "Herceg Novi, Herceg Novi Municipality, 85340, Montenegro",
+   "lat": 42.45176,
+   "lon": 18.53675,
+   "name": "Herceg Novi",
+   "osm": {
+    "class": "boundary",
+    "id": 2187904,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Coves at the bay entrance."
+  },
+  {
+   "area": "Kotor Municipality",
+   "geocoded_as": "Kotor, Kotor Municipality, 85339, Montenegro",
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "osm": {
+    "class": "boundary",
+    "id": 18452118,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The bay of Kotor."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Montenegro"
+ },
+ "primary_query": "best places to visit in montenegro for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "montenegro-for-beaches",
+ "source_hash": "408bdc29d3e9db0f",
+ "suggested_page": "best-places-to-visit-in-montenegro-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Montenegro for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.6849866,
+   43.5585061,
+   18.4195781,
+   20.3529276
+  ],
+  "region_query": "Montenegro",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "best_season": "May to September for river days; autumn for markets and walnuts.",
+ "country": "France",
+ "country_codes": [
+  "fr"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Dordogne",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Sarlat-la-Canéda, La Roque-Gageac, Beynac-et-Cazenac, Lascaux IV and Domme. Sarlat-la-Canéda comes first: a golden-stone medieval town with a big Saturday market.",
+   "question": "What are the best places to visit in the Dordogne?"
+  },
+  {
+   "answer": "May to September for river days; autumn for markets and walnuts.",
+   "question": "When is the best time to visit Dordogne?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 29 km (18 mi) apart, between Lascaux IV and Domme. La Roque-Gageac and Beynac-et-Cazenac are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Dordogne?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Dordogne plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Dordogne?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Dordogne",
+ "intro": "The Dordogne is river valleys, cliff villages and prehistoric caves, with canoes for the slow way between them.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Dordogne: Sarlat-la-Canéda, La Roque-Gageac and more, with why each fits, a map and when to go.",
+ "path": "/best-places/dordogne",
+ "places": [
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine, Metropolitan France, 24200, France",
+   "lat": 44.88794,
+   "lon": 1.21613,
+   "name": "Sarlat-la-Canéda",
+   "osm": {
+    "class": "boundary",
+    "id": 1839460,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A golden-stone medieval town with a big Saturday market."
+  },
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "La Roque-Gageac, Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine, Metropolitan France, 24250, France",
+   "lat": 44.82554,
+   "lon": 1.1835,
+   "name": "La Roque-Gageac",
+   "osm": {
+    "class": "boundary",
+    "id": 1844309,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A village built into a cliff above the river."
+  },
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "Beynac, Beynac-et-Cazenac, Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine, Metropolitan France, 24220, France",
+   "lat": 44.8397,
+   "lon": 1.14421,
+   "name": "Beynac-et-Cazenac",
+   "osm": {
+    "class": "place",
+    "id": 1404125816,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A castle on a rock with views over the valley."
+  },
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "Montignac-Lascaux, Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine, Metropolitan France, 24290, France",
+   "lat": 45.06387,
+   "lon": 1.16523,
+   "name": "Lascaux IV",
+   "osm": {
+    "class": "boundary",
+    "id": 1735470,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The replica cave of the famous prehistoric paintings."
+  },
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "Domme, Sarlat-la-Canéda, Dordogne, Nouvelle-Aquitaine, Metropolitan France, 24250, France",
+   "lat": 44.80227,
+   "lon": 1.214,
+   "name": "Domme",
+   "osm": {
+    "class": "boundary",
+    "id": 3244961,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A hilltop bastide town with a wide river view."
+  }
+ ],
+ "plan": {
+  "where": "Dordogne, France"
+ },
+ "primary_query": "best places to visit in dordogne",
+ "query_source": "autocomplete",
+ "region": "Dordogne",
+ "rejected_candidates": [
+  {
+   "name": "Rocamadour",
+   "reason": "outside region bbox"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "dordogne",
+ "source_hash": "97d7dd7240d26fe6",
+ "suggested_page": "best-places-to-visit-in-dordogne",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Dordogne | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:44:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   44.5710473,
+   45.7148006,
+   -0.0419107,
+   1.4481424
+  ],
+  "region_query": "Dordogne",
+  "status": "verified"
+ }
+}

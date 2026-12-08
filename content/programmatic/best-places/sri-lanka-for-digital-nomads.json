@@ -1,0 +1,166 @@
+{
+ "best_season": "December to April for the south coast; May to September for the east.",
+ "country": "Sri Lanka",
+ "country_codes": [
+  "lk"
+ ],
+ "criterion": "digital-nomads",
+ "criterion_label": "for digital nomads",
+ "criterion_noun": "remote work",
+ "destination": "Sri Lanka",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Weligama, Colombo, Ella, Mirissa, Hiriketiya and Kandy. Weligama comes first: a surf town with coworking cafés.",
+   "question": "What are the best places in Sri Lanka for digital nomads?"
+  },
+  {
+   "answer": "December to April for the south coast; May to September for the east.",
+   "question": "When is the best time to visit Sri Lanka for digital nomads?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 151 km (94 mi) apart, between Mirissa and Kandy. Weligama and Mirissa are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sri Lanka?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sri Lanka plan made for remote work, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sri Lanka for digital nomads?"
+  }
+ ],
+ "h1": "Best Places in Sri Lanka for Digital Nomads",
+ "intro": "Sri Lanka is growing as a remote-work base, with surf towns, hill cafés and low costs.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Sri Lanka for Digital Nomads: Weligama, Colombo, Ella and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sri-lanka-for-digital-nomads",
+ "places": [
+  {
+   "area": "Southern Province",
+   "geocoded_as": "Weligama, Matara District, Southern Province, Sri Lanka",
+   "lat": 5.97513,
+   "lon": 80.42914,
+   "name": "Weligama",
+   "osm": {
+    "class": "boundary",
+    "id": 5840987,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A surf town with coworking cafés."
+  },
+  {
+   "area": "Western Province",
+   "geocoded_as": "Colombo, Colombo District, Western Province, Sri Lanka",
+   "lat": 6.93886,
+   "lon": 79.8542,
+   "name": "Colombo",
+   "osm": {
+    "class": "boundary",
+    "id": 16132,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The capital, with the fastest internet."
+  },
+  {
+   "area": "Uva Province",
+   "geocoded_as": "Ella, Badulla District, Uva Province, 90090, Sri Lanka",
+   "lat": 6.87361,
+   "lon": 81.04899,
+   "name": "Ella",
+   "osm": {
+    "class": "place",
+    "id": 41626831,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Hill views and slow days."
+  },
+  {
+   "area": "Southern Province",
+   "geocoded_as": "Mirissa, Matara District, Southern Province, 81740, Sri Lanka",
+   "lat": 5.94936,
+   "lon": 80.45581,
+   "name": "Mirissa",
+   "osm": {
+    "class": "place",
+    "id": 50769618,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A beach base with cafés."
+  },
+  {
+   "area": "Southern Province",
+   "geocoded_as": "Hiriketiya Surf Spot, Dikwella, Matara District, Southern Province, Sri Lanka",
+   "lat": 5.96154,
+   "lon": 80.70776,
+   "name": "Hiriketiya",
+   "osm": {
+    "class": "boundary",
+    "id": 1181982750,
+    "kind": "maritime",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A small surf bay."
+  },
+  {
+   "area": "Central Province",
+   "geocoded_as": "Kandy, Kandy District, Central Province, 20000, Sri Lanka",
+   "lat": 7.29312,
+   "lon": 80.63504,
+   "name": "Kandy",
+   "osm": {
+    "class": "place",
+    "id": 2908772560,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A lakeside city in the hills."
+  }
+ ],
+ "plan": {
+  "interests": "remote work, coworking, longer stays",
+  "where": "Sri Lanka"
+ },
+ "primary_query": "best places in sri lanka for digital nomads",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "sri-lanka-for-digital-nomads",
+ "source_hash": "d5047de76f302038",
+ "suggested_page": "best-places-to-visit-in-sri-lanka-for-digital-nomads",
+ "supporting_queries": [],
+ "title": "Best Places in Sri Lanka for Digital Nomads | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:55:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   5.719,
+   10.035,
+   79.421989,
+   82.0810141
+  ],
+  "region_query": "Sri Lanka",
+  "status": "verified"
+ }
+}

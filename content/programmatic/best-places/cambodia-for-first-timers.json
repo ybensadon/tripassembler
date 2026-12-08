@@ -1,0 +1,166 @@
+{
+ "best_season": "November to March is dry and a little cooler.",
+ "country": "Cambodia",
+ "country_codes": [
+  "kh"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Cambodia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Siem Reap, Phnom Penh, Battambang, Kampot, Koh Rong and Kep. Siem Reap comes first: the base for Angkor Wat.",
+   "question": "What are the best places to visit in Cambodia for first timers?"
+  },
+  {
+   "answer": "November to March is dry and a little cooler.",
+   "question": "When is the best time to visit Cambodia for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 332 km (206 mi) apart, between Siem Reap and Kep. Kampot and Kep are the closest pair, about 29 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cambodia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cambodia plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cambodia for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Cambodia for First Timers",
+ "intro": "A first trip to Cambodia usually links Angkor, Phnom Penh and a quiet coast.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Cambodia for First Timers: Siem Reap, Phnom Penh, Battambang and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cambodia-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Siem Reap, 123456, Cambodia",
+   "lat": 13.36176,
+   "lon": 103.85903,
+   "name": "Siem Reap",
+   "osm": {
+    "class": "place",
+    "id": 257838557,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The base for Angkor Wat."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Phnom Penh, Cambodia",
+   "lat": 11.57304,
+   "lon": 104.85781,
+   "name": "Phnom Penh",
+   "osm": {
+    "class": "boundary",
+    "id": 2199033,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The palace, museums and river views."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Battambang, Cambodia",
+   "lat": 12.92568,
+   "lon": 103.23171,
+   "name": "Battambang",
+   "osm": {
+    "class": "boundary",
+    "id": 6608542,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Countryside and a bamboo train."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kampot, Cambodia",
+   "lat": 10.63148,
+   "lon": 104.13264,
+   "name": "Kampot",
+   "osm": {
+    "class": "boundary",
+    "id": 2200183,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A riverside town with pepper farms."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Koh Rong, Sok San Village, Koh Rong, Khaet Preah Sihanouk, 180405, Cambodia",
+   "lat": 10.71568,
+   "lon": 103.24734,
+   "name": "Koh Rong",
+   "osm": {
+    "class": "place",
+    "id": 11598432,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Island beaches and simple bungalows a ferry ride from Sihanoukville."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kep, Cambodia",
+   "lat": 10.40215,
+   "lon": 104.26506,
+   "name": "Kep",
+   "osm": {
+    "class": "boundary",
+    "id": 2200024,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Crab and sunsets."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Cambodia"
+ },
+ "primary_query": "best places to visit in cambodia for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "cambodia-for-first-timers",
+ "source_hash": "1939a3f085de93a3",
+ "suggested_page": "best-places-to-visit-in-cambodia-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Cambodia for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:21+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   9.4110961,
+   14.6903133,
+   102.3338282,
+   107.6312364
+  ],
+  "region_query": "Cambodia",
+  "status": "verified"
+ }
+}

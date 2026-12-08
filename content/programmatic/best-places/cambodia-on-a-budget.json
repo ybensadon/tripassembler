@@ -1,0 +1,167 @@
+{
+ "best_season": "November to March is dry and a little cooler.",
+ "country": "Cambodia",
+ "country_codes": [
+  "kh"
+ ],
+ "criterion": "budget",
+ "criterion_label": "on a budget",
+ "criterion_noun": "a budget trip",
+ "destination": "Cambodia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Siem Reap, Phnom Penh, Kampot, Kep, Battambang and Koh Rong. Siem Reap comes first: the Angkor temples and low-cost guesthouses.",
+   "question": "What are the best places to visit in Cambodia on a budget?"
+  },
+  {
+   "answer": "November to March is dry and a little cooler.",
+   "question": "When is the best time to visit Cambodia on a budget?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 332 km (206 mi) apart, between Siem Reap and Kep. Kampot and Kep are the closest pair, about 29 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cambodia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cambodia plan made for a budget trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cambodia on a budget?"
+  }
+ ],
+ "h1": "Best Places to Visit in Cambodia on a Budget",
+ "intro": "Cambodia is easy on the wallet, with cheap guesthouses, street food and buses between towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Cambodia on a Budget: Siem Reap, Phnom Penh, Kampot and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cambodia-on-a-budget",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Siem Reap, 123456, Cambodia",
+   "lat": 13.36176,
+   "lon": 103.85903,
+   "name": "Siem Reap",
+   "osm": {
+    "class": "place",
+    "id": 257838557,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The Angkor temples and low-cost guesthouses."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Phnom Penh, Cambodia",
+   "lat": 11.57304,
+   "lon": 104.85781,
+   "name": "Phnom Penh",
+   "osm": {
+    "class": "boundary",
+    "id": 2199033,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Markets, river views and cheap street food."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kampot, Cambodia",
+   "lat": 10.63148,
+   "lon": 104.13264,
+   "name": "Kampot",
+   "osm": {
+    "class": "boundary",
+    "id": 2200183,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Riverside bungalows and pepper farms."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kep, Cambodia",
+   "lat": 10.40215,
+   "lon": 104.26506,
+   "name": "Kep",
+   "osm": {
+    "class": "boundary",
+    "id": 2200024,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A crab market and quiet seaside."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Battambang, Cambodia",
+   "lat": 12.92568,
+   "lon": 103.23171,
+   "name": "Battambang",
+   "osm": {
+    "class": "boundary",
+    "id": 6608542,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A bamboo train and laid-back cafés."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Koh Rong, Sok San Village, Koh Rong, Khaet Preah Sihanouk, 180405, Cambodia",
+   "lat": 10.71568,
+   "lon": 103.24734,
+   "name": "Koh Rong",
+   "osm": {
+    "class": "place",
+    "id": 11598432,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Island beaches with simple huts."
+  }
+ ],
+ "plan": {
+  "budget": "Budget",
+  "interests": "backpacking",
+  "where": "Cambodia"
+ },
+ "primary_query": "best places in cambodia for backpackers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "cambodia-on-a-budget",
+ "source_hash": "cb615164cfbea3c9",
+ "suggested_page": "best-places-to-visit-in-cambodia-on-a-budget",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Cambodia on a Budget | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:21+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   9.4110961,
+   14.6903133,
+   102.3338282,
+   107.6312364
+  ],
+  "region_query": "Cambodia",
+  "status": "verified"
+ }
+}

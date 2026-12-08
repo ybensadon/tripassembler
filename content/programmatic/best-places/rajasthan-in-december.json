@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cool and dry, with warm days and chilly nights in the desert.",
+ "country": "India",
+ "country_codes": [
+  "in"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Rajasthan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Jaipur, Udaipur, Jaisalmer, Jodhpur, Pushkar and Ranthambore National Park. Jaipur comes first: the Pink City and the Amber Fort.",
+   "question": "What are the best places to visit in Rajasthan in December?"
+  },
+  {
+   "answer": "December is cool and dry, with warm days and chilly nights in the desert.",
+   "question": "What is Rajasthan like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 576 km (358 mi) apart, between Jaisalmer and Ranthambore National Park. Jaipur and Ranthambore National Park are the closest pair, about 118 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Rajasthan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Rajasthan plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Rajasthan in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Rajasthan in December",
+ "intro": "December is a comfortable month for Rajasthan's forts, palaces and desert camps.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Rajasthan in December: Jaipur, Udaipur, Jaisalmer and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/rajasthan-in-december",
+ "places": [
+  {
+   "area": "Rajasthan",
+   "geocoded_as": "Jaipur, Jaipur Municipal Corporation, Jaipur Tehsil, Jaipur, Rajasthan, 302001, India",
+   "lat": 26.91546,
+   "lon": 75.81898,
+   "name": "Jaipur",
+   "osm": {
+    "class": "place",
+    "id": 315734346,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The Pink City and the Amber Fort."
+  },
+  {
+   "area": "Rajasthan",
+   "geocoded_as": "Udaipur, Girwa Tehsil, Udaipur, Rajasthan, 313001, India",
+   "lat": 24.57872,
+   "lon": 73.68626,
+   "name": "Udaipur",
+   "osm": {
+    "class": "place",
+    "id": 2409551371,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Lake palaces and rooftop dinners."
+  },
+  {
+   "area": "Rajasthan",
+   "geocoded_as": "Jaisalmer, Rajasthan, India",
+   "lat": 27.02642,
+   "lon": 70.77751,
+   "name": "Jaisalmer",
+   "osm": {
+    "class": "boundary",
+    "id": 1798847,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A golden fort and desert camps."
+  },
+  {
+   "area": "Rajasthan",
+   "geocoded_as": "Jodhpur, Jodhpur Tehsil, Jodhpur, Rajasthan, India",
+   "lat": 26.29677,
+   "lon": 73.03514,
+   "name": "Jodhpur",
+   "osm": {
+    "class": "place",
+    "id": 31725312,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "The blue city under a huge fort."
+  },
+  {
+   "area": "Rajasthan",
+   "geocoded_as": "Pushkar, Pushkar Tehsil, Ajmer, Rajasthan, 305022, India",
+   "lat": 26.48765,
+   "lon": 74.55785,
+   "name": "Pushkar",
+   "osm": {
+    "class": "place",
+    "id": 82799646,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A holy lake and a small town."
+  },
+  {
+   "area": "Rajasthan",
+   "geocoded_as": "Ranthambore Fort, Sawai Madhopur, Sawai Madhopur Tehsil, Sawai Madhopur, Rajasthan, 322021, India",
+   "lat": 26.01857,
+   "lon": 76.45598,
+   "name": "Ranthambore National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 254041053,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Tiger safaris in cool mornings."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Rajasthan, India"
+ },
+ "primary_query": "best places to visit in rajasthan in december",
+ "query_source": "autocomplete",
+ "region": "Rajasthan",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "rajasthan-in-december",
+ "source_hash": "c9c2f1deefa18afc",
+ "suggested_page": "best-places-to-visit-in-rajasthan-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Rajasthan in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:46:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   23.0586612,
+   30.198253,
+   69.4844368,
+   78.2720089
+  ],
+  "region_query": "Rajasthan",
+  "status": "verified"
+ }
+}

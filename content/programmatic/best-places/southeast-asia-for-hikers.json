@@ -1,0 +1,167 @@
+{
+ "best_season": "November to March is dry in much of mainland Southeast Asia.",
+ "country": "Multi-country",
+ "country_codes": [
+  "th",
+  "vn",
+  "la",
+  "id",
+  "my",
+  "ph",
+  "kh"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Southeast Asia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Mount Rinjani, Sapa, Mount Kinabalu, Mount Bromo, Banaue and Doi Inthanon. Mount Rinjani comes first: a crater lake climb on Lombok.",
+   "question": "What are the best places in Southeast Asia for hikers?"
+  },
+  {
+   "answer": "November to March is dry in much of mainland Southeast Asia.",
+   "question": "When is the best time to visit Southeast Asia for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,683 km (2,289 mi) apart, between Mount Rinjani and Sapa. Mount Kinabalu and Mount Bromo are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Southeast Asia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Southeast Asia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Southeast Asia for hikers?"
+  }
+ ],
+ "h1": "Best Places in Southeast Asia for Hikers",
+ "intro": "Southeast Asia's hikes go from volcanoes to rice terraces and jungle.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Southeast Asia for Hikers: Mount Rinjani, Sapa, Mount Kinabalu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/southeast-asia-for-hikers",
+ "places": [
+  {
+   "area": "West Nusa Tenggara",
+   "geocoded_as": "Rinjani, Lombok Timur, West Nusa Tenggara, Indonesia",
+   "lat": -8.41173,
+   "lon": 116.45811,
+   "name": "Mount Rinjani",
+   "osm": {
+    "class": "natural",
+    "id": 1070187538,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A crater lake climb on Lombok."
+  },
+  {
+   "area": "Lào Cai Province",
+   "geocoded_as": "Sa Pa, Xã Tả Van, Lào Cai Province, Vietnam",
+   "lat": 22.31539,
+   "lon": 103.83998,
+   "name": "Sapa",
+   "osm": {
+    "class": "boundary",
+    "id": 7097141,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Rice terraces and villages."
+  },
+  {
+   "area": "West Java",
+   "geocoded_as": "Kinabalu, Sukamahi, Megamendung, Bogor, West Java, 16770, Indonesia",
+   "lat": -6.6698,
+   "lon": 106.87255,
+   "name": "Mount Kinabalu",
+   "osm": {
+    "class": "place",
+    "id": 1361856675,
+    "kind": "neighbourhood",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Borneo's high summit."
+  },
+  {
+   "area": "West Java",
+   "geocoded_as": "Bromo, Sukamahi, Megamendung, Bogor, West Java, 16770, Indonesia",
+   "lat": -6.66061,
+   "lon": 106.86503,
+   "name": "Mount Bromo",
+   "osm": {
+    "class": "place",
+    "id": 1361856671,
+    "kind": "neighbourhood",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A sunrise crater."
+  },
+  {
+   "area": "Ifugao",
+   "geocoded_as": "Banaue, Ifugao, Cordillera Administrative Region, 3601, Philippines",
+   "lat": 16.91177,
+   "lon": 121.06138,
+   "name": "Banaue",
+   "osm": {
+    "class": "boundary",
+    "id": 3488171,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Rice terrace walks."
+  },
+  {
+   "area": "Mae Chaem District",
+   "geocoded_as": "Doi Inthanon, Tha Pha, Mae Chaem District, Chiang Mai Province, Thailand",
+   "lat": 18.58848,
+   "lon": 98.48746,
+   "name": "Doi Inthanon",
+   "osm": {
+    "class": "natural",
+    "id": 259288817,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Thailand's highest peak."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Southeast Asia"
+ },
+ "primary_query": "best places to hike in southeast asia",
+ "query_source": "autocomplete",
+ "region": "Southeast Asia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "southeast-asia-for-hikers",
+ "source_hash": "4473cf79f8ab0e7d",
+ "suggested_page": "best-places-to-visit-in-southeast-asia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Southeast Asia for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:52:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

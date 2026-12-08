@@ -1,0 +1,166 @@
+{
+ "best_season": "April to June and September to October for mild weather.",
+ "country": "China",
+ "country_codes": [
+  "cn"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "China",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tiger Leaping Gorge, Zhangjiajie, Huangshan, Jiuzhaigou, Mutianyu and Emeishan. Tiger Leaping Gorge comes first: a deep gorge trail.",
+   "question": "What are the best places in China for hikers?"
+  },
+  {
+   "answer": "April to June and September to October for mild weather.",
+   "question": "When is the best time to visit China for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,108 km (1,310 mi) apart, between Tiger Leaping Gorge and Mutianyu. Tiger Leaping Gorge and Emeishan are the closest pair, about 407 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in China?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom China plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to China for hikers?"
+  }
+ ],
+ "h1": "Best Places in China for Hikers",
+ "intro": "China's hiking runs from the Great Wall to karst peaks and Himalayan gorges.",
+ "kind": "best-places",
+ "meta_description": "Best Places in China for Hikers: Tiger Leaping Gorge, Zhangjiajie, Huangshan and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/china-for-hikers",
+ "places": [
+  {
+   "area": "Yunnan",
+   "geocoded_as": "Tiger Leaping Gorge, Donghuan Line, 坟坪子, 永胜, Hutiaoxia, Shangri-La, Diqing, Yunnan, China",
+   "lat": 27.2044,
+   "lon": 100.12064,
+   "name": "Tiger Leaping Gorge",
+   "osm": {
+    "class": "tourism",
+    "id": 774523525,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A deep gorge trail."
+  },
+  {
+   "area": "Hunan",
+   "geocoded_as": "Zhangjiajie, Hunan, China",
+   "lat": 29.37383,
+   "lon": 110.53014,
+   "name": "Zhangjiajie",
+   "osm": {
+    "class": "boundary",
+    "id": 3152588,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Sandstone pillar forests."
+  },
+  {
+   "area": "Anhui",
+   "geocoded_as": "Huangshan, Anhui, China",
+   "lat": 29.71726,
+   "lon": 118.33248,
+   "name": "Huangshan",
+   "osm": {
+    "class": "boundary",
+    "id": 2992498,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Granite peaks and pines."
+  },
+  {
+   "area": "Sichuan",
+   "geocoded_as": "Jiuzhaigou County, Ngawa Tibetan and Qiang Autonomous Prefecture, Sichuan, 623400, China",
+   "lat": 33.30716,
+   "lon": 103.9326,
+   "name": "Jiuzhaigou",
+   "osm": {
+    "class": "boundary",
+    "id": 2111958,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lakes and waterfalls."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mutianyu Great Wall, Bohai, Huairou District, Beijing, 101405, China",
+   "lat": 40.43452,
+   "lon": 116.56058,
+   "name": "Mutianyu",
+   "osm": {
+    "class": "leisure",
+    "id": 756859585,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A restored Great Wall section."
+  },
+  {
+   "area": "Sichuan",
+   "geocoded_as": "Mount Emei, Emeishan, Emeishan City, Leshan, Sichuan, China",
+   "lat": 29.52267,
+   "lon": 103.33686,
+   "name": "Emeishan",
+   "osm": {
+    "class": "natural",
+    "id": 3011851595,
+    "kind": "mountain_range",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A sacred mountain."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "China"
+ },
+ "primary_query": "best places to hike in china",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "china-for-hikers",
+ "source_hash": "6e675b5c554284f2",
+ "suggested_page": "best-places-to-visit-in-china-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in China for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   8.6650385,
+   53.5608154,
+   73.4997347,
+   134.7734492
+  ],
+  "region_query": "China",
+  "status": "verified"
+ }
+}

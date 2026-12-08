@@ -1,0 +1,354 @@
+{
+ "best_season": "June to September, when all park roads are open.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "West Yellowstone, Gallatin County, Montana, United States",
+  "label": "Yellowstone",
+  "lat": 44.66321,
+  "lon": -111.10121,
+  "name": "Yellowstone",
+  "osm": {
+   "id": 142450,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Salt Lake City, good stops are Ogden, Brigham City, Pocatello, Idaho Falls and Rexburg. Ogden comes first: an old railroad town.",
+   "question": "Where should I stop on the drive from Salt Lake City to Yellowstone?"
+  },
+  {
+   "answer": "The most direct road route is about 516 km (320 mi), roughly 5 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 536 km (333 mi) and 6 h 15 min of driving.",
+   "question": "How long is the drive from Salt Lake City to Yellowstone?"
+  },
+  {
+   "answer": "On this route, Pocatello is the stop closest to halfway, about 276 km (171 mi) from Salt Lake City by road.",
+   "question": "What is halfway between Salt Lake City and Yellowstone?"
+  },
+  {
+   "answer": "June to September, when all park roads are open.",
+   "question": "When is the best time to drive from Salt Lake City to Yellowstone?"
+  },
+  {
+   "answer": "Yes. Start from Salt Lake City, set Yellowstone as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Salt Lake City to Yellowstone road trip?"
+  }
+ ],
+ "h1": "Best Road Trip from Salt Lake City to Yellowstone",
+ "intro": "The drive from Salt Lake City to Yellowstone runs north through Utah and Idaho farm valleys.",
+ "kind": "between",
+ "meta_description": "Best Road Trip from Salt Lake City to Yellowstone: Ogden, Brigham City, Pocatello and more. About 536 km with every stop, each leg mapped with drive times.",
+ "path": "/between/salt-lake-city-and-yellowstone",
+ "plan": {
+  "interests": "Road trip with stops: Ogden, Brigham City, Pocatello, Idaho Falls",
+  "origin": "Salt Lake City",
+  "travel_mode": "drive",
+  "where": "Yellowstone"
+ },
+ "primary_query": "best road trip from salt lake city to yellowstone",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Logan",
+   "reason": "detour 4052 km off the A-to-B route (limit 128 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 515590,
+  "direct_duration_s": 20153,
+  "distance_m": 535552,
+  "duration_s": 22478,
+  "geometry": [
+   [
+    -111.8864,
+    40.7596
+   ],
+   [
+    -111.924,
+    40.8092
+   ],
+   [
+    -111.8913,
+    40.9683
+   ],
+   [
+    -112.025,
+    41.1266
+   ],
+   [
+    -111.9739,
+    41.2228
+   ],
+   [
+    -112.0128,
+    41.2318
+   ],
+   [
+    -112.0571,
+    41.4297
+   ],
+   [
+    -112.0581,
+    41.508
+   ],
+   [
+    -112.0155,
+    41.5112
+   ],
+   [
+    -112.0609,
+    41.513
+   ],
+   [
+    -112.084,
+    41.6127
+   ],
+   [
+    -112.1922,
+    41.7081
+   ],
+   [
+    -112.172,
+    41.9344
+   ],
+   [
+    -112.2386,
+    42.2189
+   ],
+   [
+    -112.1693,
+    42.5025
+   ],
+   [
+    -112.2307,
+    42.7827
+   ],
+   [
+    -112.3594,
+    42.7971
+   ],
+   [
+    -112.4506,
+    42.8621
+   ],
+   [
+    -112.385,
+    43.1736
+   ],
+   [
+    -112.1631,
+    43.4086
+   ],
+   [
+    -112.036,
+    43.4887
+   ],
+   [
+    -111.7837,
+    43.8261
+   ],
+   [
+    -111.694,
+    43.9593
+   ],
+   [
+    -111.4564,
+    44.0678
+   ],
+   [
+    -111.4234,
+    44.1656
+   ],
+   [
+    -111.4696,
+    44.2711
+   ],
+   [
+    -111.3282,
+    44.5119
+   ],
+   [
+    -111.3092,
+    44.6611
+   ],
+   [
+    -111.2406,
+    44.6877
+   ],
+   [
+    -111.102,
+    44.6632
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 60886,
+    "duration_s": 2801,
+    "from": "Salt Lake City",
+    "to": "Ogden"
+   },
+   {
+    "distance_m": 39753,
+    "duration_s": 1826,
+    "from": "Ogden",
+    "to": "Brigham City"
+   },
+   {
+    "distance_m": 175254,
+    "duration_s": 6472,
+    "from": "Brigham City",
+    "to": "Pocatello"
+   },
+   {
+    "distance_m": 84191,
+    "duration_s": 3336,
+    "from": "Pocatello",
+    "to": "Idaho Falls"
+   },
+   {
+    "distance_m": 45788,
+    "duration_s": 2146,
+    "from": "Idaho Falls",
+    "to": "Rexburg"
+   },
+   {
+    "distance_m": 129680,
+    "duration_s": 5897,
+    "from": "Rexburg",
+    "to": "Yellowstone"
+   }
+  ]
+ },
+ "selection_tier": "deferred",
+ "slug": "salt-lake-city-and-yellowstone",
+ "source_hash": "f4fead3fd22ff9ff",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Salt Lake City, Salt Lake County, Utah, United States",
+  "label": "Salt Lake City",
+  "lat": 40.75962,
+  "lon": -111.8868,
+  "name": "Salt Lake City",
+  "osm": {
+   "id": 198770,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Utah",
+   "detour_m": 4297,
+   "geocoded_as": "Ogden, Weber County, Utah, United States",
+   "lat": 41.223,
+   "lon": -111.97385,
+   "name": "Ogden",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 198889,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An old railroad town."
+  },
+  {
+   "area": "Utah",
+   "detour_m": 7415,
+   "geocoded_as": "Brigham City, Box Elder County, Utah, United States",
+   "lat": 41.51104,
+   "lon": -112.0155,
+   "name": "Brigham City",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 198812,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Fruit stands and a historic main street."
+  },
+  {
+   "area": "Idaho",
+   "detour_m": 4145,
+   "geocoded_as": "Pocatello, Bannock County, Idaho, United States",
+   "lat": 42.86203,
+   "lon": -112.45063,
+   "name": "Pocatello",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 121319,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city on the Oregon Trail."
+  },
+  {
+   "area": "Idaho",
+   "detour_m": 2916,
+   "geocoded_as": "Idaho Falls, Bonneville County, Idaho, United States",
+   "lat": 43.48879,
+   "lon": -112.03628,
+   "name": "Idaho Falls",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 121455,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A riverside walk by the falls."
+  },
+  {
+   "area": "Idaho",
+   "detour_m": 1189,
+   "geocoded_as": "Rexburg, Madison County, Idaho, 83460, United States",
+   "lat": 43.82608,
+   "lon": -111.78373,
+   "name": "Rexburg",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 121293,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A farm town before the mountains."
+  }
+ ],
+ "suggested_page": "salt-lake-city-to-yellowstone-road-trip",
+ "supporting_queries": [],
+ "title": "Best Road Trip from Salt Lake City to Yellowstone | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:18:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:19:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

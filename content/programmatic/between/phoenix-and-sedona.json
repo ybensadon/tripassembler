@@ -1,0 +1,394 @@
+{
+ "best_season": "March to May and September to November.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Sedona, Coconino County, Arizona, United States",
+  "label": "Sedona",
+  "lat": 34.86886,
+  "lon": -111.76144,
+  "name": "Sedona",
+  "osm": {
+   "id": 10693662,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Phoenix, good stops are Cave Creek, Rock Springs, Camp Verde and Montezuma Castle National Monument. Cave Creek comes first: a western-style town just north of Phoenix.",
+   "question": "Where should I stop on the drive from Phoenix to Sedona?"
+  },
+  {
+   "answer": "The most direct road route is about 186 km (116 mi), roughly 2 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 231 km (143 mi) and 3 h 25 min of driving.",
+   "question": "How long is the drive from Phoenix to Sedona?"
+  },
+  {
+   "answer": "On this route, Rock Springs is the stop closest to halfway, about 106 km (66 mi) from Phoenix by road.",
+   "question": "What is halfway between Phoenix and Sedona?"
+  },
+  {
+   "answer": "March to May and September to November.",
+   "question": "When is the best time to drive from Phoenix to Sedona?"
+  },
+  {
+   "answer": "Yes. Start from Phoenix, set Sedona as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Phoenix to Sedona road trip?"
+  }
+ ],
+ "h1": "Phoenix to Sedona Road Trip Stops",
+ "intro": "The drive from Phoenix to Sedona climbs from desert into red rock country.",
+ "kind": "between",
+ "meta_description": "Phoenix to Sedona Road Trip Stops: Cave Creek, Rock Springs, Camp Verde and more. About 231 km with every stop, each leg mapped with drive times.",
+ "path": "/between/phoenix-and-sedona",
+ "plan": {
+  "interests": "Road trip with stops: Cave Creek, Rock Springs, Camp Verde, Montezuma Castle National Monument",
+  "origin": "Phoenix",
+  "travel_mode": "drive",
+  "where": "Sedona"
+ },
+ "primary_query": "road trip stops phoenix to sedona",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Cottonwood",
+   "reason": "detour 4521 km off the A-to-B route (limit 46 km)"
+  },
+  {
+   "name": "Jerome",
+   "reason": "detour 2454 km off the A-to-B route (limit 46 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 186339,
+  "direct_duration_s": 8149,
+  "distance_m": 230862,
+  "duration_s": 12230,
+  "geometry": [
+   [
+    -112.0741,
+    33.4482
+   ],
+   [
+    -112.0826,
+    33.4482
+   ],
+   [
+    -112.0824,
+    33.4604
+   ],
+   [
+    -112.0374,
+    33.4626
+   ],
+   [
+    -112.038,
+    33.5607
+   ],
+   [
+    -112.0107,
+    33.5792
+   ],
+   [
+    -111.999,
+    33.6695
+   ],
+   [
+    -111.9777,
+    33.6727
+   ],
+   [
+    -111.9693,
+    33.6953
+   ],
+   [
+    -111.9783,
+    33.7481
+   ],
+   [
+    -111.9904,
+    33.7559
+   ],
+   [
+    -111.9508,
+    33.8333
+   ],
+   [
+    -111.9638,
+    33.7993
+   ],
+   [
+    -112.1354,
+    33.8012
+   ],
+   [
+    -112.1474,
+    33.8885
+   ],
+   [
+    -112.1269,
+    33.9714
+   ],
+   [
+    -112.1456,
+    34.0495
+   ],
+   [
+    -112.1428,
+    34.0638
+   ],
+   [
+    -112.1271,
+    34.0736
+   ],
+   [
+    -112.1439,
+    34.087
+   ],
+   [
+    -112.1502,
+    34.1291
+   ],
+   [
+    -112.1311,
+    34.1935
+   ],
+   [
+    -112.1107,
+    34.219
+   ],
+   [
+    -112.1114,
+    34.2683
+   ],
+   [
+    -112.1277,
+    34.3035
+   ],
+   [
+    -112.1156,
+    34.3644
+   ],
+   [
+    -112.0618,
+    34.4203
+   ],
+   [
+    -112.0341,
+    34.4309
+   ],
+   [
+    -112.0201,
+    34.4782
+   ],
+   [
+    -111.9789,
+    34.5318
+   ],
+   [
+    -111.9118,
+    34.538
+   ],
+   [
+    -111.9033,
+    34.5591
+   ],
+   [
+    -111.8552,
+    34.5569
+   ],
+   [
+    -111.8543,
+    34.5636
+   ],
+   [
+    -111.8584,
+    34.605
+   ],
+   [
+    -111.8433,
+    34.6163
+   ],
+   [
+    -111.8393,
+    34.6114
+   ],
+   [
+    -111.8615,
+    34.61
+   ],
+   [
+    -111.7427,
+    34.69
+   ],
+   [
+    -111.7782,
+    34.7145
+   ],
+   [
+    -111.7629,
+    34.7889
+   ],
+   [
+    -111.7648,
+    34.8117
+   ],
+   [
+    -111.7786,
+    34.8268
+   ],
+   [
+    -111.7614,
+    34.8689
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 52988,
+    "duration_s": 2947,
+    "from": "Phoenix",
+    "to": "Cave Creek"
+   },
+   {
+    "distance_m": 53288,
+    "duration_s": 2807,
+    "from": "Cave Creek",
+    "to": "Rock Springs"
+   },
+   {
+    "distance_m": 73838,
+    "duration_s": 3210,
+    "from": "Rock Springs",
+    "to": "Camp Verde"
+   },
+   {
+    "distance_m": 8171,
+    "duration_s": 715,
+    "from": "Camp Verde",
+    "to": "Montezuma Castle National Monument"
+   },
+   {
+    "distance_m": 42576,
+    "duration_s": 2551,
+    "from": "Montezuma Castle National Monument",
+    "to": "Sedona"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "phoenix-and-sedona",
+ "source_hash": "59edfb654bde40fb",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Phoenix, Maricopa County, Arizona, United States",
+  "label": "Phoenix",
+  "lat": 33.44844,
+  "lon": -112.07414,
+  "name": "Phoenix",
+  "osm": {
+   "id": 111257,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Arizona",
+   "detour_m": 30865,
+   "geocoded_as": "Cave Creek, Maricopa County, Arizona, United States",
+   "lat": 33.83333,
+   "lon": -111.95083,
+   "name": "Cave Creek",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 3974563,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A western-style town just north of Phoenix."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 3167,
+   "geocoded_as": "Black Canyon City, Yavapai County, Arizona, 85324, United States",
+   "lat": 34.07297,
+   "lon": -112.12657,
+   "name": "Rock Springs",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 16350984,
+    "kind": "census",
+    "type": "relation"
+   },
+   "why": "Famous pies in Black Canyon City."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 6449,
+   "geocoded_as": "Camp Verde, Yavapai County, Arizona, 86322, United States",
+   "lat": 34.56364,
+   "lon": -111.85432,
+   "name": "Camp Verde",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 10993802,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town with a historic fort."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 8069,
+   "geocoded_as": "Montezuma Castle, Montezuma Castle Road, Yavapai County, Arizona, 86322, United States",
+   "lat": 34.61243,
+   "lon": -111.84166,
+   "name": "Montezuma Castle National Monument",
+   "order": 4,
+   "osm": {
+    "class": "historic",
+    "id": 4810860522,
+    "kind": "archaeological_site",
+    "type": "node"
+   },
+   "why": "Cliff dwellings."
+  }
+ ],
+ "suggested_page": "phoenix-to-sedona-road-trip",
+ "supporting_queries": [
+  "is the drive from phoenix to sedona scenic"
+ ],
+ "title": "Phoenix to Sedona Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:09:47+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:09:55+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "Year-round; Carnival in February or March is the biggest party.",
+ "country": "Brazil",
+ "country_codes": [
+  "br"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Brazil",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Rio de Janeiro, São Paulo, Salvador, Florianópolis, Recife and Belo Horizonte. Rio de Janeiro comes first: Lapa's samba bars.",
+   "question": "What are the best places in Brazil for nightlife?"
+  },
+  {
+   "answer": "Year-round; Carnival in February or March is the biggest party.",
+   "question": "When is the best time to visit Brazil for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,605 km (1,619 mi) apart, between Florianópolis and Recife. Rio de Janeiro and São Paulo are the closest pair, about 331 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Brazil?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Brazil plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Brazil for nightlife?"
+  }
+ ],
+ "h1": "Best Places in Brazil for Nightlife",
+ "intro": "Brazil's nightlife is legendary, from samba bars to beach parties.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Brazil for Nightlife: Rio de Janeiro, São Paulo, Salvador and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/brazil-for-nightlife",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -22.93815,
+   "lon": -43.46384,
+   "name": "Rio de Janeiro",
+   "osm": {
+    "class": "boundary",
+    "id": 2697338,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Lapa's samba bars."
+  },
+  {
+   "area": "",
+   "geocoded_as": "São Paulo, Southeast Region, Brazil",
+   "lat": -23.55065,
+   "lon": -46.63338,
+   "name": "São Paulo",
+   "osm": {
+    "class": "boundary",
+    "id": 298285,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Clubs and late-night bars."
+  },
+  {
+   "area": "Bahia",
+   "geocoded_as": "Salvador, Bahia, Northeast Region, Brazil",
+   "lat": -12.98225,
+   "lon": -38.48128,
+   "name": "Salvador",
+   "osm": {
+    "class": "boundary",
+    "id": 362362,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Live music in Pelourinho."
+  },
+  {
+   "area": "Santa Catarina",
+   "geocoded_as": "Florianópolis, Santa Catarina, South Region, Brazil",
+   "lat": -27.5973,
+   "lon": -48.54961,
+   "name": "Florianópolis",
+   "osm": {
+    "class": "boundary",
+    "id": 296561,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Beach clubs and island bars, busiest in the summer season."
+  },
+  {
+   "area": "Pernambuco",
+   "geocoded_as": "Recife, Pernambuco, Northeast Region, Brazil",
+   "lat": -8.05849,
+   "lon": -34.88482,
+   "name": "Recife",
+   "osm": {
+    "class": "boundary",
+    "id": 303585,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Frevo and street parties."
+  },
+  {
+   "area": "Minas Gerais",
+   "geocoded_as": "Belo Horizonte, Minas Gerais, Southeast Region, Brazil",
+   "lat": -19.92273,
+   "lon": -43.94509,
+   "name": "Belo Horizonte",
+   "osm": {
+    "class": "boundary",
+    "id": 368782,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A famous bar culture."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Brazil"
+ },
+ "primary_query": "best places in brazil for nightlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "brazil-for-nightlife",
+ "source_hash": "32c54789c57c0fda",
+ "suggested_page": "best-places-to-visit-in-brazil-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in Brazil for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:57:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -33.8694284,
+   5.2695808,
+   -73.9830625,
+   -28.6289646
+  ],
+  "region_query": "Brazil",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "best_season": "April to May and September to October for lower prices and good weather.",
+ "country": "South Africa",
+ "country_codes": [
+  "za"
+ ],
+ "criterion": "budget",
+ "criterion_label": "on a budget",
+ "criterion_noun": "a budget trip",
+ "destination": "South Africa",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Cape Town, Jeffreys Bay, Coffee Bay, Durban, Drakensberg and Wilderness. Cape Town comes first: Free hikes and beaches.",
+   "question": "What are the best places to visit in South Africa on a budget?"
+  },
+  {
+   "answer": "April to May and September to October for lower prices and good weather.",
+   "question": "When is the best time to visit South Africa on a budget?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,271 km (790 mi) apart, between Cape Town and Durban. Durban and Drakensberg are the closest pair, about 149 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in South Africa?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom South Africa plan made for a budget trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to South Africa on a budget?"
+  }
+ ],
+ "h1": "Best Places to Visit in South Africa on a Budget",
+ "intro": "South Africa can be good value with hostels, self-drive routes and free hikes.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in South Africa on a Budget: Cape Town, Jeffreys Bay and more, with why each fits, a map and when to go.",
+ "path": "/best-places/south-africa-on-a-budget",
+ "places": [
+  {
+   "area": "Western Cape",
+   "geocoded_as": "Cape Town, City of Cape Town, Western Cape, 8001, South Africa",
+   "lat": -33.92883,
+   "lon": 18.41722,
+   "name": "Cape Town",
+   "osm": {
+    "class": "place",
+    "id": 32675806,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Free hikes and beaches."
+  },
+  {
+   "area": "Eastern Cape",
+   "geocoded_as": "Jeffreys Bay, Kouga Local Municipality, Sarah Baartman District Municipality, Eastern Cape, 6630, South Africa",
+   "lat": -34.05111,
+   "lon": 24.92222,
+   "name": "Jeffreys Bay",
+   "osm": {
+    "class": "place",
+    "id": 25928779,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A surf town with cheap stays."
+  },
+  {
+   "area": "Eastern Cape",
+   "geocoded_as": "Coffee Bay, King Sabata Dalindyebo Local Municipality, O.R. Tambo District Municipality, Eastern Cape, South Africa",
+   "lat": -31.9852,
+   "lon": 29.14697,
+   "name": "Coffee Bay",
+   "osm": {
+    "class": "place",
+    "id": 262704715,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Wild coast backpackers."
+  },
+  {
+   "area": "KwaZulu-Natal",
+   "geocoded_as": "Durban, eThekwini Metropolitan Municipality, KwaZulu-Natal, 4057, South Africa",
+   "lat": -29.86181,
+   "lon": 31.00991,
+   "name": "Durban",
+   "osm": {
+    "class": "place",
+    "id": 27564996,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Beaches and curry."
+  },
+  {
+   "area": "KwaZulu-Natal",
+   "geocoded_as": "uKhahlamba / Drakensberg Park, uMgungundlovu District Municipality, KwaZulu-Natal, 3801, South Africa",
+   "lat": -29.41473,
+   "lon": 29.5574,
+   "name": "Drakensberg",
+   "osm": {
+    "class": "leisure",
+    "id": 1443024,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Hikes and camping."
+  },
+  {
+   "area": "Western Cape",
+   "geocoded_as": "Wilderness, George, Western Cape, 6560, South Africa",
+   "lat": -33.99324,
+   "lon": 22.57863,
+   "name": "Wilderness",
+   "osm": {
+    "class": "place",
+    "id": 26308367,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A Garden Route village."
+  }
+ ],
+ "plan": {
+  "budget": "Budget",
+  "interests": "backpacking",
+  "where": "South Africa"
+ },
+ "primary_query": "best places to visit in south africa on a budget",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "south-africa-on-a-budget",
+ "source_hash": "1725d436984ab915",
+ "suggested_page": "best-places-to-visit-in-south-africa-on-a-budget",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in South Africa on a Budget | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:12+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -47.1788335,
+   -22.1250301,
+   16.3335213,
+   38.2898954
+  ],
+  "region_query": "South Africa",
+  "status": "verified"
+ }
+}

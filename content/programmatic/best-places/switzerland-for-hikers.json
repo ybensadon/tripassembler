@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September.",
+ "country": "Switzerland",
+ "country_codes": [
+  "ch"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Switzerland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Grindelwald, Zermatt, Lauterbrunnen, Engadine, Appenzell and Oeschinensee. Grindelwald comes first: Trails beneath the Eiger with lifts to high paths.",
+   "question": "What are the best places to visit in Switzerland for hiking?"
+  },
+  {
+   "answer": "June to September.",
+   "question": "When is the best time to visit Switzerland for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 193 km (120 mi) apart, between Zermatt and Appenzell. Grindelwald and Lauterbrunnen are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Switzerland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Switzerland plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Switzerland for hiking?"
+  }
+ ],
+ "h1": "Best Places to Visit in Switzerland for Hiking",
+ "intro": "Switzerland's hikes are well marked, with lifts and huts along the way.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Switzerland for Hiking: Grindelwald, Zermatt, Lauterbrunnen and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/switzerland-for-hikers",
+ "places": [
+  {
+   "area": "Bern",
+   "geocoded_as": "Grindelwald, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, 3818, Switzerland",
+   "lat": 46.62427,
+   "lon": 8.03675,
+   "name": "Grindelwald",
+   "osm": {
+    "class": "boundary",
+    "id": 1682457,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Trails beneath the Eiger with lifts to high paths."
+  },
+  {
+   "area": "Valais/Wallis",
+   "geocoded_as": "Zermatt, Visp, Oberwallis, Valais/Wallis, 3920, Switzerland",
+   "lat": 46.02121,
+   "lon": 7.74925,
+   "name": "Zermatt",
+   "osm": {
+    "class": "boundary",
+    "id": 1685406,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Matterhorn paths."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Lauterbrunnen, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, Switzerland",
+   "lat": 46.5939,
+   "lon": 7.9078,
+   "name": "Lauterbrunnen",
+   "osm": {
+    "class": "boundary",
+    "id": 1682529,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Waterfall trails."
+  },
+  {
+   "area": "Grisons",
+   "geocoded_as": "Sils im Engadin/Segl, Maloja, Grisons, Switzerland",
+   "lat": 46.42868,
+   "lon": 9.76375,
+   "name": "Engadine",
+   "osm": {
+    "class": "boundary",
+    "id": 1684169,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lake trails and high valleys around St. Moritz."
+  },
+  {
+   "area": "Appenzell Innerrhoden",
+   "geocoded_as": "Appenzell, Appenzell Innerrhoden, 9050, Switzerland",
+   "lat": 47.32995,
+   "lon": 9.40993,
+   "name": "Appenzell",
+   "osm": {
+    "class": "place",
+    "id": 240102374,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Green hills and mountain inns on easy routes."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Oeschinen Lake, Kandersteg, Frutigen-Niedersimmental administrative district, Oberland administrative region, Bern, 3718, Switzerland",
+   "lat": 46.4985,
+   "lon": 7.72684,
+   "name": "Oeschinensee",
+   "osm": {
+    "class": "water",
+    "id": 4806832,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "An alpine lake above Kandersteg, reached by gondola and trail."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Switzerland"
+ },
+ "primary_query": "best places to visit in switzerland for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "switzerland-for-hikers",
+ "source_hash": "d69a21d660177dc3",
+ "suggested_page": "best-places-to-visit-in-switzerland-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Switzerland for Hiking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.8179585,
+   47.8084543,
+   5.955902,
+   10.4921713
+  ],
+  "region_query": "Switzerland",
+  "status": "verified"
+ }
+}

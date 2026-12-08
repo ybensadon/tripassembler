@@ -1,0 +1,166 @@
+{
+ "best_season": "Spring and autumn for markets and street food; winter for hot stews.",
+ "country": "South Korea",
+ "country_codes": [
+  "kr"
+ ],
+ "criterion": "food",
+ "criterion_label": "for foodies",
+ "criterion_noun": "food lovers",
+ "destination": "South Korea",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Seoul, Busan, Jeonju, Jeju Island, Gwangju and Daegu. Seoul comes first: Gwangjang Market and late-night barbecue.",
+   "question": "What are the best places in South Korea for foodies?"
+  },
+  {
+   "answer": "Spring and autumn for markets and street food; winter for hot stews.",
+   "question": "When is the best time to visit South Korea for foodies?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 456 km (283 mi) apart, between Seoul and Jeju Island. Jeonju and Gwangju are the closest pair, about 80 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in South Korea?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom South Korea plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to South Korea for foodies?"
+  }
+ ],
+ "h1": "Best Places in South Korea for Foodies",
+ "intro": "South Korea is a food lover's trip, from markets to barbecue streets and seaside fish halls.",
+ "kind": "best-places",
+ "meta_description": "Best Places in South Korea for Foodies: Seoul, Busan, Jeonju and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/south-korea-for-foodies",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Seoul, South Korea",
+   "lat": 37.56668,
+   "lon": 126.97829,
+   "name": "Seoul",
+   "osm": {
+    "class": "boundary",
+    "id": 2297418,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Gwangjang Market and late-night barbecue."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Busan, South Korea",
+   "lat": 35.17995,
+   "lon": 129.07524,
+   "name": "Busan",
+   "osm": {
+    "class": "boundary",
+    "id": 2396450,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The Jagalchi fish market and pork soup."
+  },
+  {
+   "area": "Jeonbuk-do",
+   "geocoded_as": "Jeonju-si, Jeonbuk-do, South Korea",
+   "lat": 35.82376,
+   "lon": 127.14728,
+   "name": "Jeonju",
+   "osm": {
+    "class": "boundary",
+    "id": 7619919,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The home of bibimbap and a hanok village."
+  },
+  {
+   "area": "Jeju",
+   "geocoded_as": "Jeju, South Korea",
+   "lat": 33.48877,
+   "lon": 126.49871,
+   "name": "Jeju Island",
+   "osm": {
+    "class": "boundary",
+    "id": 2398560,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Black pork and fresh seafood."
+  },
+  {
+   "area": "Jeonnam-Gwangju Special Metropolitan City",
+   "geocoded_as": "Gwangju, Jeonnam-Gwangju Special Metropolitan City, South Korea",
+   "lat": 35.15581,
+   "lon": 126.83064,
+   "name": "Gwangju",
+   "osm": {
+    "class": "boundary",
+    "id": 2399220,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Generous side dishes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Daegu, South Korea",
+   "lat": 35.8713,
+   "lon": 128.6018,
+   "name": "Daegu",
+   "osm": {
+    "class": "boundary",
+    "id": 2395674,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Famous for spicy dishes and markets."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "South Korea"
+ },
+ "primary_query": "best places in south korea for food",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "south-korea-for-foodies",
+ "source_hash": "6f52316be0c1f213",
+ "suggested_page": "best-places-to-visit-in-south-korea-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places in South Korea for Foodies | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   32.9104556,
+   38.61772,
+   124.3727348,
+   132.1236111
+  ],
+  "region_query": "South Korea",
+  "status": "verified"
+ }
+}

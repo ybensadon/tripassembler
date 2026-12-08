@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for warm sea; the Atlantic stays breezy and cool.",
+ "country": "Morocco",
+ "country_codes": [
+  "ma"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for a beach holiday",
+ "criterion_noun": "a beach trip",
+ "destination": "Morocco",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Essaouira, Taghazout, Agadir, Legzira, Asilah and Dakhla. Essaouira comes first: a wide windy bay below the old town walls.",
+   "question": "Where to go in Morocco for a beach holiday?"
+  },
+  {
+   "answer": "June to September for warm sea; the Atlantic stays breezy and cool.",
+   "question": "When is the best time to visit Morocco for a beach holiday?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,626 km (1,010 mi) apart, between Asilah and Dakhla. Taghazout and Agadir are the closest pair, about 20 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Morocco?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Morocco plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Morocco for a beach holiday?"
+  }
+ ],
+ "h1": "Where to Go in Morocco for a Beach Holiday",
+ "intro": "Morocco has long Atlantic beaches and a few Mediterranean ones, with surf towns and quiet coves.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Morocco for a Beach Holiday: Essaouira, Taghazout, Agadir and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/morocco-for-beaches",
+ "places": [
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Essaouira, Pachalik d'Essaouira باشوية الصويرة, Essaouira Province, Marrakech-Safi, Morocco",
+   "lat": 31.51183,
+   "lon": -9.76209,
+   "name": "Essaouira",
+   "osm": {
+    "class": "boundary",
+    "id": 2821038,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A wide windy bay below the old town walls."
+  },
+  {
+   "area": "Souss-Massa",
+   "geocoded_as": "Taghazout ⵜⴰⵖⴰⵣⵓⵜ تغازوت, caïdat de Taghazout, cercle d'Agadir-Atlantique, Agadir Ida-Outanane Prefecture, Souss-Massa, 80022, Morocco",
+   "lat": 30.58467,
+   "lon": -9.6785,
+   "name": "Taghazout",
+   "osm": {
+    "class": "boundary",
+    "id": 2758264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A relaxed surf village."
+  },
+  {
+   "area": "Souss-Massa",
+   "geocoded_as": "Agadir, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Agadir Ida-Outanane Prefecture, Souss-Massa, Morocco",
+   "lat": 30.42052,
+   "lon": -9.58385,
+   "name": "Agadir",
+   "osm": {
+    "class": "boundary",
+    "id": 2529624,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A long city beach with a promenade."
+  },
+  {
+   "area": "Guelmim-Oued Noun",
+   "geocoded_as": "Legzira, Mirleft, caïdat de Mirleft قيادة ميرلفت, Cercle d'Ifni دائرة إفني, Sidi Ifni Province, Guelmim-Oued Noun, Morocco",
+   "lat": 29.44646,
+   "lon": -10.11562,
+   "name": "Legzira",
+   "osm": {
+    "class": "place",
+    "id": 1712886491,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Red cliffs and sandy coves."
+  },
+  {
+   "area": "Tangier-Tetouan-Al Hoceima",
+   "geocoded_as": "Asilah, Prefecture of Tangier - Assilah, Tangier-Tetouan-Al Hoceima, Morocco",
+   "lat": 35.45557,
+   "lon": -5.92169,
+   "name": "Asilah",
+   "osm": {
+    "class": "boundary",
+    "id": 4778595,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A whitewashed town with nearby beaches."
+  },
+  {
+   "area": "Dakhla-Oued Ed-Dahab",
+   "geocoded_as": "Dakhla, Pachalik de Dakhla باشوية الداخلة, Dakhla-Oued Ed-Dahab, Morocco",
+   "lat": 23.69407,
+   "lon": -15.94313,
+   "name": "Dakhla",
+   "osm": {
+    "class": "boundary",
+    "id": 3594851,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A lagoon beach in the far south."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Morocco"
+ },
+ "primary_query": "where to go in morocco for a beach holiday",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "morocco-for-beaches",
+ "source_hash": "07c2a334f00c01e8",
+ "suggested_page": "best-places-to-visit-in-morocco-for-beaches",
+ "supporting_queries": [],
+ "title": "Where to Go in Morocco for a Beach Holiday | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:48:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   20.667252,
+   35.996545,
+   -17.3190239,
+   -0.998429
+  ],
+  "region_query": "Morocco",
+  "status": "verified"
+ }
+}

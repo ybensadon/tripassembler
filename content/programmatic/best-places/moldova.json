@@ -1,0 +1,165 @@
+{
+ "best_season": "May to October; September is harvest time.",
+ "country": "Moldova",
+ "country_codes": [
+  "md"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Moldova",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Chișinău, Orheiul Vechi, Cricova, Soroca, Milestii Mici and Saharna. Chișinău comes first: Parks and a lively market.",
+   "question": "What are the best places to visit in Moldova?"
+  },
+  {
+   "answer": "May to October; September is harvest time.",
+   "question": "When is the best time to visit Moldova?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 144 km (89 mi) apart, between Soroca and Milestii Mici. Chișinău and Cricova are the closest pair, about 13 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Moldova?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Moldova plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Moldova?"
+  }
+ ],
+ "h1": "Best Places to Visit in Moldova",
+ "intro": "Moldova is wine country, with big cellars, cave monasteries and a small capital.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Moldova: Chișinău, Orheiul Vechi, Cricova and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/moldova",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Chișinău, Buiucani Sector, Chișinău Municipality, Moldova",
+   "lat": 47.02451,
+   "lon": 28.83229,
+   "name": "Chișinău",
+   "osm": {
+    "class": "boundary",
+    "id": 1748490,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Parks and a lively market."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Orheiul Vechi, Brănești-Criuleni, Mașcăuți, Orhei District, MD-4830, Moldova",
+   "lat": 47.30571,
+   "lon": 28.97487,
+   "name": "Orheiul Vechi",
+   "osm": {
+    "class": "tourism",
+    "id": 394553269,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A cave monastery above a river bend."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cricova, Chișinău Municipality, MD-2084, Moldova",
+   "lat": 47.13695,
+   "lon": 28.86181,
+   "name": "Cricova",
+   "osm": {
+    "class": "boundary",
+    "id": 1782039,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Huge underground wine cellars."
+  },
+  {
+   "area": "Soroca District",
+   "geocoded_as": "Soroca, Soroca District, Moldova",
+   "lat": 48.15427,
+   "lon": 28.28835,
+   "name": "Soroca",
+   "osm": {
+    "class": "place",
+    "id": 243320566,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A fortress on the Dniester."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Milestii Mici, Ialoveni District, Moldova",
+   "lat": 46.90701,
+   "lon": 28.8041,
+   "name": "Milestii Mici",
+   "osm": {
+    "class": "boundary",
+    "id": 13014026,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "More wine cellars."
+  },
+  {
+   "area": "Rezina District",
+   "geocoded_as": "Saharna, Saharna Nouă, Rezina District, MD-5431, Moldova",
+   "lat": 47.69133,
+   "lon": 28.97436,
+   "name": "Saharna",
+   "osm": {
+    "class": "boundary",
+    "id": 18967258,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A monastery and a waterfall."
+  }
+ ],
+ "plan": {
+  "where": "Moldova"
+ },
+ "primary_query": "best places to visit in moldova",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "moldova",
+ "source_hash": "9584fb2832e3e3d0",
+ "suggested_page": "best-places-to-visit-in-moldova",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Moldova | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:44:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.4671885,
+   48.4920527,
+   26.6164054,
+   30.1637143
+  ],
+  "region_query": "Moldova",
+  "status": "verified"
+ }
+}

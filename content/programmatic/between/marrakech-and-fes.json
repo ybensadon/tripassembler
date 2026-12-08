@@ -1,0 +1,404 @@
+{
+ "best_season": "March to May and September to November.",
+ "country": "Morocco",
+ "country_codes": [
+  "ma"
+ ],
+ "end": {
+  "country_code": "ma",
+  "geocoded_as": "Fez, Pachalik du Fes باشوية فاس, Fez Prefecture, Fez-Meknes, Morocco",
+  "label": "Fes",
+  "lat": 34.03465,
+  "lon": -5.01619,
+  "name": "Fes",
+  "osm": {
+   "id": 2799557,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Marrakech, good stops are Ouzoud Falls, Beni Mellal, Khenifra, Ifrane and Imouzzer Kandar. Ouzoud Falls comes first: Waterfalls in a gorge, often with monkeys nearby.",
+   "question": "What are the best stops between Marrakech and Fes?"
+  },
+  {
+   "answer": "The most direct road route is about 527 km (327 mi), roughly 5 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 548 km (340 mi) and 9 h 50 min of driving.",
+   "question": "How long is the drive from Marrakech to Fes?"
+  },
+  {
+   "answer": "On this route, Beni Mellal is the stop closest to halfway, about 253 km (157 mi) from Marrakech by road.",
+   "question": "What is halfway between Marrakech and Fes?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Marrakech to Fes into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Marrakech to Fes road trip?"
+  },
+  {
+   "answer": "March to May and September to November.",
+   "question": "When is the best time to drive from Marrakech to Fes?"
+  }
+ ],
+ "h1": "Where to Stop Between Fes and Marrakech",
+ "intro": "The drive from Marrakech to Fes crosses the Middle Atlas with cedar forests.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Fes and Marrakech: Ouzoud Falls, Beni Mellal, Khenifra and more. About 548 km with every stop, each leg mapped with drive times.",
+ "path": "/between/marrakech-and-fes",
+ "plan": {
+  "interests": "Road trip with stops: Ouzoud Falls, Beni Mellal, Khenifra, Ifrane",
+  "origin": "Marrakech",
+  "travel_mode": "drive",
+  "where": "Fes"
+ },
+ "primary_query": "where to stop between fes and marrakech",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Azrou",
+   "reason": "detour 546 km off the A-to-B route (limit 131 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 526774,
+  "direct_duration_s": 21212,
+  "distance_m": 547901,
+  "duration_s": 35499,
+  "geometry": [
+   [
+    -7.9883,
+    31.6249
+   ],
+   [
+    -7.9929,
+    31.6442
+   ],
+   [
+    -7.858,
+    31.6426
+   ],
+   [
+    -7.6643,
+    31.7103
+   ],
+   [
+    -7.559,
+    31.8091
+   ],
+   [
+    -7.4278,
+    31.8623
+   ],
+   [
+    -7.0405,
+    31.7886
+   ],
+   [
+    -7.0257,
+    31.8329
+   ],
+   [
+    -6.9904,
+    31.8347
+   ],
+   [
+    -6.9234,
+    31.8872
+   ],
+   [
+    -6.8111,
+    31.8872
+   ],
+   [
+    -6.7386,
+    31.9118
+   ],
+   [
+    -6.769,
+    31.9567
+   ],
+   [
+    -6.7196,
+    32.015
+   ],
+   [
+    -6.6771,
+    32.0412
+   ],
+   [
+    -6.6697,
+    32.0692
+   ],
+   [
+    -6.7127,
+    32.0996
+   ],
+   [
+    -6.7133,
+    32.1233
+   ],
+   [
+    -6.7799,
+    32.1523
+   ],
+   [
+    -6.8104,
+    32.2111
+   ],
+   [
+    -6.4523,
+    32.2818
+   ],
+   [
+    -6.3534,
+    32.334
+   ],
+   [
+    -6.2668,
+    32.5827
+   ],
+   [
+    -6.0066,
+    32.6012
+   ],
+   [
+    -5.773,
+    32.7382
+   ],
+   [
+    -5.6864,
+    32.745
+   ],
+   [
+    -5.6145,
+    32.8328
+   ],
+   [
+    -5.6385,
+    32.8949
+   ],
+   [
+    -5.6715,
+    32.9045
+   ],
+   [
+    -5.6696,
+    32.9357
+   ],
+   [
+    -5.4906,
+    33.2977
+   ],
+   [
+    -5.3684,
+    33.382
+   ],
+   [
+    -5.171,
+    33.4494
+   ],
+   [
+    -5.1074,
+    33.5277
+   ],
+   [
+    -5.0814,
+    33.6206
+   ],
+   [
+    -5.0313,
+    33.6747
+   ],
+   [
+    -5.0105,
+    33.7335
+   ],
+   [
+    -4.9838,
+    33.806
+   ],
+   [
+    -4.9845,
+    33.8957
+   ],
+   [
+    -5.0709,
+    33.9457
+   ],
+   [
+    -5.0334,
+    33.9575
+   ],
+   [
+    -5.0157,
+    34.0347
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 160250,
+    "duration_s": 10991,
+    "from": "Marrakech",
+    "to": "Ouzoud Falls"
+   },
+   {
+    "distance_m": 92329,
+    "duration_s": 6362,
+    "from": "Ouzoud Falls",
+    "to": "Beni Mellal"
+   },
+   {
+    "distance_m": 124388,
+    "duration_s": 7487,
+    "from": "Beni Mellal",
+    "to": "Khenifra"
+   },
+   {
+    "distance_m": 99046,
+    "duration_s": 6344,
+    "from": "Khenifra",
+    "to": "Ifrane"
+   },
+   {
+    "distance_m": 26530,
+    "duration_s": 1787,
+    "from": "Ifrane",
+    "to": "Imouzzer Kandar"
+   },
+   {
+    "distance_m": 45358,
+    "duration_s": 2529,
+    "from": "Imouzzer Kandar",
+    "to": "Fes"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "marrakech-and-fes",
+ "source_hash": "0bbde8515f0588b6",
+ "start": {
+  "country_code": "ma",
+  "geocoded_as": "Marrakesh, Pachalik de Marrakech, Marrakesh Prefecture, Marrakech-Safi, Morocco",
+  "label": "Marrakech",
+  "lat": 31.62583,
+  "lon": -7.98916,
+  "name": "Marrakech",
+  "osm": {
+   "id": 2799538,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Béni Mellal-Khénifra",
+   "detour_m": 16260,
+   "geocoded_as": "Ouzoud Falls, RR304, Ouzoud, Aït Taguella آيت تڭلا, caïdat de Tanant, cercle de Bzou, Azilal Province, Béni Mellal-Khénifra, Morocco",
+   "lat": 32.01535,
+   "lon": -6.71923,
+   "name": "Ouzoud Falls",
+   "order": 1,
+   "osm": {
+    "class": "tourism",
+    "id": 621580700,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "why": "Waterfalls in a gorge, often with monkeys nearby."
+  },
+  {
+   "area": "Béni Mellal-Khénifra",
+   "detour_m": 0,
+   "geocoded_as": "Beni Mellal, Pachalik de Beni Mellal, Beni Mellal Province, Béni Mellal-Khénifra, Morocco",
+   "lat": 32.33419,
+   "lon": -6.35334,
+   "name": "Beni Mellal",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 2882613,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town below the mountains, useful for a meal break."
+  },
+  {
+   "area": "Béni Mellal-Khénifra",
+   "detour_m": 0,
+   "geocoded_as": "Khenifra, Pachalik de Khenifra, Khénifra Province, Béni Mellal-Khénifra, Morocco",
+   "lat": 32.93577,
+   "lon": -5.66965,
+   "name": "Khenifra",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2875670,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the Oum Er-Rbia river, for a fuel and tea stop."
+  },
+  {
+   "area": "Fez-Meknes",
+   "detour_m": 69788,
+   "geocoded_as": "Ifrane, Pachalik d'Ifrane ⵜⴰⴱⴰⵛⴰⵏⵜ ⵏ ⵉⴼⵔⴰⵏ باشوية إفران, Ifrane Province, Fez-Meknes, 53002, Morocco",
+   "lat": 33.52761,
+   "lon": -5.10741,
+   "name": "Ifrane",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2819511,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A mountain town."
+  },
+  {
+   "area": "Fez-Meknes",
+   "detour_m": 62056,
+   "geocoded_as": "Imouzzer Kandar, pachalik Imouzzer Kandar, Sefrou Province, Fez-Meknes, 31252, Morocco",
+   "lat": 33.73342,
+   "lon": -5.01049,
+   "name": "Imouzzer Kandar",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2808815,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A village near Fes, a last stop before the city."
+  }
+ ],
+ "suggested_page": "marrakech-to-fes-road-trip",
+ "supporting_queries": [
+  "marrakech to fes road trip"
+ ],
+ "title": "Where to Stop Between Fes and Marrakech | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:25:56+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:26:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

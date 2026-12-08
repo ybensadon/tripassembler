@@ -1,0 +1,166 @@
+{
+ "best_season": "Year-round; October to April is dry and comfortable in most food cities.",
+ "country": "Mexico",
+ "country_codes": [
+  "mx"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Mexico",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Oaxaca, Mexico City, Puebla, Mérida, Guadalajara and Ensenada. Oaxaca comes first: Moles, markets and mezcal.",
+   "question": "What are the best places to visit in Mexico for food?"
+  },
+  {
+   "answer": "Year-round; October to April is dry and comfortable in most food cities.",
+   "question": "When is the best time to visit Mexico for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,936 km (1,825 mi) apart, between Mérida and Ensenada. Mexico City and Puebla are the closest pair, about 133 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mexico?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mexico plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mexico for food?"
+  }
+ ],
+ "h1": "Best Places to Visit in Mexico for Food",
+ "intro": "Mexico is one of the world's great food trips, with each region cooking its own way.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Mexico for Food: Oaxaca, Mexico City, Puebla and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/mexico-for-foodies",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Oaxaca, Mexico",
+   "lat": 17.0,
+   "lon": -96.5,
+   "name": "Oaxaca",
+   "osm": {
+    "class": "boundary",
+    "id": 2529822,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Moles, markets and mezcal."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mexico City, Mexico",
+   "lat": 19.32077,
+   "lon": -99.15147,
+   "name": "Mexico City",
+   "osm": {
+    "class": "boundary",
+    "id": 1376330,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Tacos, markets and fine dining."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Puebla, Mexico",
+   "lat": 18.83333,
+   "lon": -98.0,
+   "name": "Puebla",
+   "osm": {
+    "class": "boundary",
+    "id": 1376491,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Mole poblano and sweets."
+  },
+  {
+   "area": "Yucatán",
+   "geocoded_as": "Mérida, Yucatán, 97000, Mexico",
+   "lat": 20.96708,
+   "lon": -89.62374,
+   "name": "Mérida",
+   "osm": {
+    "class": "place",
+    "id": 269908858,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Yucatán dishes like cochinita pibil."
+  },
+  {
+   "area": "Jalisco",
+   "geocoded_as": "Guadalajara, Región Centro, Jalisco, Mexico",
+   "lat": 20.67845,
+   "lon": -103.33569,
+   "name": "Guadalajara",
+   "osm": {
+    "class": "boundary",
+    "id": 5605820,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Birria and tortas ahogadas."
+  },
+  {
+   "area": "Baja California",
+   "geocoded_as": "Ensenada, Municipio de Ensenada, Baja California, Mexico",
+   "lat": 31.86589,
+   "lon": -116.60298,
+   "name": "Ensenada",
+   "osm": {
+    "class": "boundary",
+    "id": 4717393,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Fish tacos and Baja wine."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Mexico"
+ },
+ "primary_query": "best places to visit in mexico for food",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "mexico-for-foodies",
+ "source_hash": "d46bbd136a7f25fc",
+ "suggested_page": "best-places-to-visit-in-mexico-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Mexico for Food | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   14.3811832,
+   32.7187133,
+   -118.599188,
+   -86.493266
+  ],
+  "region_query": "Mexico",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "best_season": "October to March, after the rains, when the highlands are green and dry; check current travel advice.",
+ "country": "Ethiopia",
+ "country_codes": [
+  "et"
+ ],
+ "criterion": "general",
+ "criterion_label": ": best places to visit",
+ "criterion_noun": "a first look",
+ "destination": "Ethiopia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Lalibela, Gondar, Simien Mountains National Park, Addis Ababa and Bahir Dar. Lalibela comes first: Churches carved down into solid rock.",
+   "question": "Where to go in ethiopia: best places to visit?"
+  },
+  {
+   "answer": "October to March, after the rains, when the highlands are green and dry; check current travel advice.",
+   "question": "When is the best time to visit Ethiopia : best places to visit?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 477 km (297 mi) apart, between Simien Mountains National Park and Addis Ababa. Gondar and Simien Mountains National Park are the closest pair, about 99 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ethiopia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ethiopia plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ethiopia : best places to visit?"
+  }
+ ],
+ "h1": "Where to Go in Ethiopia: Best Places to Visit",
+ "intro": "Ethiopia has rock-cut churches, ancient capitals and high mountain parks; current travel advice matters when planning a route.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Ethiopia: Best Places to Visit: Lalibela, Gondar and more, with why each fits, a map and when to go.",
+ "path": "/best-places/ethiopia",
+ "places": [
+  {
+   "area": "Amhara Region",
+   "geocoded_as": "Lalibela, North Wollo Zone, Amhara Region, 6500, Ethiopia",
+   "lat": 12.03606,
+   "lon": 39.04568,
+   "name": "Lalibela",
+   "osm": {
+    "class": "place",
+    "id": 71464974,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Churches carved down into solid rock."
+  },
+  {
+   "area": "Amhara Region",
+   "geocoded_as": "Gonder, North Gondar, Amhara Region, 6200, Ethiopia",
+   "lat": 12.61037,
+   "lon": 37.46677,
+   "name": "Gondar",
+   "osm": {
+    "class": "place",
+    "id": 71556493,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Castles of an old royal city."
+  },
+  {
+   "area": "Amhara Region",
+   "geocoded_as": "Simien Mountains National Park, North Gondar, Amhara Region, Ethiopia",
+   "lat": 13.24588,
+   "lon": 38.09995,
+   "name": "Simien Mountains National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 3308134,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "High cliffs, valleys and gelada monkeys."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Addis Ababa, Ethiopia",
+   "lat": 9.0,
+   "lon": 38.75,
+   "name": "Addis Ababa",
+   "osm": {
+    "class": "boundary",
+    "id": 1707699,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Museums and markets in the capital."
+  },
+  {
+   "area": "Amhara Region",
+   "geocoded_as": "Bahir Dar Special Zone, Amhara Region, Ethiopia",
+   "lat": 11.59497,
+   "lon": 37.38823,
+   "name": "Bahir Dar",
+   "osm": {
+    "class": "boundary",
+    "id": 13422216,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Lake Tana monasteries and the Blue Nile falls nearby."
+  }
+ ],
+ "plan": {
+  "where": "Ethiopia"
+ },
+ "primary_query": "where to go in ethiopia",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Aksum",
+   "reason": "name mismatch: Axum, Central Tigray, Tigray, Ethiopia"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "ethiopia",
+ "source_hash": "1444d93b802fa630",
+ "suggested_page": "best-places-to-visit-in-ethiopia",
+ "supporting_queries": [],
+ "title": "Where to Go in Ethiopia: Best Places to Visit | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:45:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   3.397448,
+   14.8943383,
+   32.9975838,
+   47.9823797
+  ],
+  "region_query": "Ethiopia",
+  "status": "verified"
+ }
+}

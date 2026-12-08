@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for warm water on the Mediterranean; July and August on the Atlantic.",
+ "country": "France",
+ "country_codes": [
+  "fr"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "France",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Nice, Biarritz, Île de Ré, Saint-Tropez, Porto-Vecchio and Étretat. Nice comes first: Pebble beaches along the Promenade des Anglais.",
+   "question": "What are the best places in France for beaches?"
+  },
+  {
+   "answer": "June to September for warm water on the Mediterranean; July and August on the Atlantic.",
+   "question": "When is the best time to visit France for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,144 km (711 mi) apart, between Porto-Vecchio and Étretat. Nice and Saint-Tropez are the closest pair, about 70 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in France?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom France plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to France for beaches?"
+  }
+ ],
+ "h1": "Best Places in France for Beaches",
+ "intro": "France's beaches run from Riviera coves to Atlantic surf and island bays.",
+ "kind": "best-places",
+ "meta_description": "Best Places in France for Beaches: Nice, Biarritz, Île de Ré and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/france-for-beaches",
+ "places": [
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, France",
+   "lat": 43.70094,
+   "lon": 7.26839,
+   "name": "Nice",
+   "osm": {
+    "class": "boundary",
+    "id": 170100,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Pebble beaches along the Promenade des Anglais."
+  },
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "Biarritz, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, Metropolitan France, 64200, France",
+   "lat": 43.48325,
+   "lon": -1.55928,
+   "name": "Biarritz",
+   "osm": {
+    "class": "boundary",
+    "id": 166717,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Surf beaches in the Basque Country."
+  },
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "Isle of Ré, Le Bois-Plage-en-Ré, La Rochelle, Charente-Maritime, Nouvelle-Aquitaine, Metropolitan France, 17580, France",
+   "lat": 46.20054,
+   "lon": -1.40028,
+   "name": "Île de Ré",
+   "osm": {
+    "class": "place",
+    "id": 3066508,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Sandy beaches and bike paths."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Saint-Tropez, Draguignan, Var, Provence-Alpes-Côte d'Azur, Metropolitan France, 83990, France",
+   "lat": 43.27272,
+   "lon": 6.64052,
+   "name": "Saint-Tropez",
+   "osm": {
+    "class": "boundary",
+    "id": 970823,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Famous beaches and coves."
+  },
+  {
+   "area": "Corsica",
+   "geocoded_as": "Porto-Vecchio, Sartène, South Corsica, Corsica, Metropolitan France, 20137, France",
+   "lat": 41.59114,
+   "lon": 9.27945,
+   "name": "Porto-Vecchio",
+   "osm": {
+    "class": "boundary",
+    "id": 89326,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Turquoise water in Corsica."
+  },
+  {
+   "area": "Normandy",
+   "geocoded_as": "Étretat, Le Havre, Seine-Maritime, Normandy, Metropolitan France, 76790, France",
+   "lat": 49.70746,
+   "lon": 0.20319,
+   "name": "Étretat",
+   "osm": {
+    "class": "boundary",
+    "id": 2673357,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "White cliffs and a pebble bay."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "France"
+ },
+ "primary_query": "best places to visit in france for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "france-for-beaches",
+ "source_hash": "fee8e22541c944c7",
+ "suggested_page": "best-places-to-visit-in-france-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in France for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:51+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -50.2187169,
+   51.3055721,
+   -178.3873749,
+   172.3057152
+  ],
+  "region_query": "France",
+  "status": "verified"
+ }
+}

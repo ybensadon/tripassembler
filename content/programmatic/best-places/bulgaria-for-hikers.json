@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for the high mountains; spring and autumn for lower trails.",
+ "country": "Bulgaria",
+ "country_codes": [
+  "bg"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Bulgaria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Seven Rila Lakes, Rila Monastery, Pirin National Park, Vitosha, Rhodope Mountains and Central Balkan National Park. Seven Rila Lakes comes first: Glacial lakes in a high cirque.",
+   "question": "What are the best places in Bulgaria for hikers?"
+  },
+  {
+   "answer": "June to September for the high mountains; spring and autumn for lower trails.",
+   "question": "When is the best time to visit Bulgaria for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 183 km (114 mi) apart, between Vitosha and Rhodope Mountains. Seven Rila Lakes and Rila Monastery are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bulgaria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bulgaria plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bulgaria for hikers?"
+  }
+ ],
+ "h1": "Best Places in Bulgaria for Hikers",
+ "intro": "Bulgaria's mountains are wild and quiet, with glacial lakes, ridges and huts.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Bulgaria for Hikers: Seven Rila Lakes, Rila Monastery and more, with why each fits, a map and when to go.",
+ "path": "/best-places/bulgaria-for-hikers",
+ "places": [
+  {
+   "area": "Kyustendil",
+   "geocoded_as": "Seven Rila Lakes, 37-ма, Govedartsi, Sapareva Bania, Kyustendil, Bulgaria",
+   "lat": 42.20225,
+   "lon": 23.31723,
+   "name": "Seven Rila Lakes",
+   "osm": {
+    "class": "tourism",
+    "id": 6698043496,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Glacial lakes in a high cirque."
+  },
+  {
+   "area": "Kyustendil",
+   "geocoded_as": "Rila Monastery, 107, Rila, Kyustendil, 2643, Bulgaria",
+   "lat": 42.1333,
+   "lon": 23.34019,
+   "name": "Rila Monastery",
+   "osm": {
+    "class": "amenity",
+    "id": 432365600,
+    "kind": "monastery",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Trails from a famous monastery."
+  },
+  {
+   "area": "Blagoevgrad",
+   "geocoded_as": "Pirin, Blagoevgrad, Bulgaria",
+   "lat": 41.6475,
+   "lon": 23.46019,
+   "name": "Pirin National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 2515485,
+    "kind": "natural",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Rocky peaks above Bansko."
+  },
+  {
+   "area": "Pernik",
+   "geocoded_as": "Vitosha, Pernik, 2346, Bulgaria",
+   "lat": 42.56,
+   "lon": 23.28,
+   "name": "Vitosha",
+   "osm": {
+    "class": "natural",
+    "id": 4938045021,
+    "kind": "mountain_range",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Trails close to Sofia."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Rhodope Mountains, Bulgaria",
+   "lat": 41.53132,
+   "lon": 25.0156,
+   "name": "Rhodope Mountains",
+   "osm": {
+    "class": "natural",
+    "id": 18431612,
+    "kind": "mountain_range",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Gorges and villages."
+  },
+  {
+   "area": "Lovech",
+   "geocoded_as": "Central Balkan National Park, Apriltsi, Lovech, Bulgaria",
+   "lat": 42.73885,
+   "lon": 24.87491,
+   "name": "Central Balkan National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 1404501,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Long ridges and waterfalls."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Bulgaria"
+ },
+ "primary_query": "best places to hike in bulgaria",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "bulgaria-for-hikers",
+ "source_hash": "66cc589bed78bb6a",
+ "suggested_page": "best-places-to-visit-in-bulgaria-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Bulgaria for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.2353678,
+   44.2162232,
+   22.3571459,
+   28.8875409
+  ],
+  "region_query": "Bulgaria",
+  "status": "verified"
+ }
+}

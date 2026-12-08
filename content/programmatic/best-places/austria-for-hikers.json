@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September.",
+ "country": "Austria",
+ "country_codes": [
+  "at"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Austria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Hallstatt, Zell am See, Grossglockner, Zillertal, Ötztal and Dachstein. Hallstatt comes first: Lake trails and the salt mine path above the village.",
+   "question": "What are the best places to visit in Austria for hiking?"
+  },
+  {
+   "answer": "June to September.",
+   "question": "When is the best time to visit Austria for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 216 km (134 mi) apart, between Ötztal and Dachstein. Hallstatt and Dachstein are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Austria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Austria plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Austria for hiking?"
+  }
+ ],
+ "h1": "Best Places to Visit in Austria for Hiking",
+ "intro": "Austria's hiking ranges from lake walks to glacier routes.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Austria for Hiking: Hallstatt, Zell am See, Grossglockner and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/austria-for-hikers",
+ "places": [
+  {
+   "area": "Upper Austria",
+   "geocoded_as": "Hallstatt, Bezirk Gmunden, Upper Austria, Austria",
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "osm": {
+    "class": "boundary",
+    "id": 546245,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Lake trails and the salt mine path above the village."
+  },
+  {
+   "area": "Salzburg",
+   "geocoded_as": "Zell am See, Bezirk Zell am See, Salzburg, 5700, Austria",
+   "lat": 47.32396,
+   "lon": 12.79632,
+   "name": "Zell am See",
+   "osm": {
+    "class": "boundary",
+    "id": 945962,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Lakes and peaks."
+  },
+  {
+   "area": "Carinthia",
+   "geocoded_as": "Großglockner, Heiligenblut am Großglockner, Bezirk Spittal an der Drau, Carinthia, 9844, Austria",
+   "lat": 47.07455,
+   "lon": 12.69388,
+   "name": "Grossglockner",
+   "osm": {
+    "class": "natural",
+    "id": 26863041,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The highest peak."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Zillertal, Kaltenbach, Bezirk Schwaz, Tyrol, Austria",
+   "lat": 47.28168,
+   "lon": 11.88206,
+   "name": "Zillertal",
+   "osm": {
+    "class": "natural",
+    "id": 199265512,
+    "kind": "valley",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Valley trails and huts in the Tyrol."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Ötztal, Bezirk Imst, Tyrol, Austria",
+   "lat": 47.10035,
+   "lon": 10.9511,
+   "name": "Ötztal",
+   "osm": {
+    "class": "natural",
+    "id": 925622633,
+    "kind": "valley",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Glacier views and high alpine routes."
+  },
+  {
+   "area": "Upper Austria",
+   "geocoded_as": "Dachstein Mountains, Bezirk Gmunden, Upper Austria, Austria",
+   "lat": 47.52262,
+   "lon": 13.74803,
+   "name": "Dachstein",
+   "osm": {
+    "class": "place",
+    "id": 2133305,
+    "kind": "region",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Karst plateau trails and caves."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Austria"
+ },
+ "primary_query": "best places to visit in austria for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "austria-for-hikers",
+ "source_hash": "1a3c77f2e4e0cd76",
+ "suggested_page": "best-places-to-visit-in-austria-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Austria for Hiking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   46.3722987,
+   49.0205249,
+   9.5307327,
+   17.160776
+  ],
+  "region_query": "Austria",
+  "status": "verified"
+ }
+}

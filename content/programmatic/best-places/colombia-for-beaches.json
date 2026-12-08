@@ -1,0 +1,166 @@
+{
+ "best_season": "December to April is the driest time on the Caribbean coast.",
+ "country": "Colombia",
+ "country_codes": [
+  "co"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Colombia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tayrona National Park, Rosario Islands, San Andrés, Palomino, Capurganá and Providencia. Tayrona National Park comes first: Jungle-backed beaches.",
+   "question": "What are the best places in Colombia for beaches?"
+  },
+  {
+   "answer": "December to April is the driest time on the Caribbean coast.",
+   "question": "When is the best time to visit Colombia for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,253 km (779 mi) apart, between Tayrona National Park and Providencia. San Andrés and Providencia are the closest pair, about 92 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Colombia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Colombia plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Colombia for beaches?"
+  }
+ ],
+ "h1": "Best Places in Colombia for Beaches",
+ "intro": "Colombia's best beaches are on the Caribbean, from jungle bays to islands.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Colombia for Beaches: Tayrona National Park, Rosario Islands and more, with why each fits, a map and when to go.",
+ "path": "/best-places/colombia-for-beaches",
+ "places": [
+  {
+   "area": "Bogota, Capital District",
+   "geocoded_as": "Tayrona, UPZs de Bogotá, Localidad Usaquén, Bogota, Bogota, Capital District, RAP (Especial) Central, Colombia",
+   "lat": 4.71777,
+   "lon": -74.03626,
+   "name": "Tayrona National Park",
+   "osm": {
+    "class": "landuse",
+    "id": 187995714,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "Jungle-backed beaches."
+  },
+  {
+   "area": "RAP Caribe",
+   "geocoded_as": "Rosario islands, Sendero Bosque Seco Tropical, El Pueblito, RAP Caribe, Colombia",
+   "lat": 10.20047,
+   "lon": -75.76356,
+   "name": "Rosario Islands",
+   "osm": {
+    "class": "tourism",
+    "id": 5849449388,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Island day trips from Cartagena."
+  },
+  {
+   "area": "Archipelago of San Andrés, Providencia and Santa Catalina",
+   "geocoded_as": "San Andrés, Archipelago of San Andrés, Providencia and Santa Catalina, 880001, Colombia",
+   "lat": 12.58301,
+   "lon": -81.69757,
+   "name": "San Andrés",
+   "osm": {
+    "class": "place",
+    "id": 306381625,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Turquoise water."
+  },
+  {
+   "area": "La Guajira",
+   "geocoded_as": "Palomino, Dibulla, La Guajira, RAP Caribe, 446009, Colombia",
+   "lat": 11.24489,
+   "lon": -73.55981,
+   "name": "Palomino",
+   "osm": {
+    "class": "place",
+    "id": 703378831,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A quiet beach village."
+  },
+  {
+   "area": "Chocó",
+   "geocoded_as": "Capurganá, Acandí, Darién, Chocó, RAP Pacífico, 278017, Colombia",
+   "lat": 8.6366,
+   "lon": -77.34719,
+   "name": "Capurganá",
+   "osm": {
+    "class": "place",
+    "id": 703260210,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Remote beaches near Panama."
+  },
+  {
+   "area": "Archipelago of San Andrés, Providencia and Santa Catalina",
+   "geocoded_as": "Providence Island, Rocky Point, Archipelago of San Andrés, Providencia and Santa Catalina, Colombia",
+   "lat": 13.35312,
+   "lon": -81.37499,
+   "name": "Providencia",
+   "osm": {
+    "class": "place",
+    "id": 1853402,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A small Caribbean island with reefs and a laid-back pace."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Colombia"
+ },
+ "primary_query": "best places to visit in colombia for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "colombia-for-beaches",
+ "source_hash": "89e3821aaa3946a4",
+ "suggested_page": "best-places-to-visit-in-colombia-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Colombia for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:02:10+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -4.2280906,
+   16.0495518,
+   -82.1243611,
+   -66.8511118
+  ],
+  "region_query": "Colombia",
+  "status": "verified"
+ }
+}

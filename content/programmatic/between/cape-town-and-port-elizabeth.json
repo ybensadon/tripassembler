@@ -1,0 +1,389 @@
+{
+ "best_season": "October to April.",
+ "country": "South Africa",
+ "country_codes": [
+  "za"
+ ],
+ "end": {
+  "country_code": "za",
+  "geocoded_as": "Gqeberha, Nelson Mandela Bay Metropolitan Municipality, Eastern Cape, 6006, South Africa",
+  "label": "Port Elizabeth",
+  "lat": -33.96186,
+  "lon": 25.61867,
+  "name": "Port Elizabeth",
+  "osm": {
+   "id": 25470100,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Cape Town, good stops are Hermanus, Swellendam, Mossel Bay, Wilderness, Knysna and Plettenberg Bay. Hermanus comes first: Shore-based whale watching in season.",
+   "question": "What are the best stops between Cape Town and Port Elizabeth?"
+  },
+  {
+   "answer": "The most direct road route is about 752 km (467 mi), roughly 9 h of driving without traffic or breaks. With every stop on this page it becomes about 810 km (503 mi) and 10 h 15 min of driving.",
+   "question": "How long is the drive from Cape Town to Port Elizabeth?"
+  },
+  {
+   "answer": "On this route, Mossel Bay is the stop closest to halfway, about 436 km (271 mi) from Cape Town by road.",
+   "question": "What is halfway between Cape Town and Port Elizabeth?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Cape Town to Port Elizabeth into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Cape Town to Port Elizabeth road trip?"
+  },
+  {
+   "answer": "October to April.",
+   "question": "When is the best time to drive from Cape Town to Port Elizabeth?"
+  }
+ ],
+ "h1": "Towns Between Cape Town and Port Elizabeth",
+ "intro": "The Garden Route links Cape Town and Port Elizabeth with lagoons and forests.",
+ "kind": "between",
+ "meta_description": "Towns Between Cape Town and Port Elizabeth: Hermanus, Swellendam, Mossel Bay and more. About 810 km with every stop, each leg mapped with drive times.",
+ "path": "/between/cape-town-and-port-elizabeth",
+ "plan": {
+  "interests": "Road trip with stops: Hermanus, Swellendam, Mossel Bay, Wilderness",
+  "origin": "Cape Town",
+  "travel_mode": "drive",
+  "where": "Port Elizabeth"
+ },
+ "primary_query": "towns between cape town and port elizabeth",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 751613,
+  "direct_duration_s": 32458,
+  "distance_m": 810196,
+  "duration_s": 36904,
+  "geometry": [
+   [
+    18.4171,
+    -33.9287
+   ],
+   [
+    18.7951,
+    -34.0592
+   ],
+   [
+    18.9296,
+    -34.151
+   ],
+   [
+    19.1891,
+    -34.2178
+   ],
+   [
+    19.1353,
+    -34.3954
+   ],
+   [
+    19.2365,
+    -34.4175
+   ],
+   [
+    19.3755,
+    -34.4042
+   ],
+   [
+    19.4786,
+    -34.4424
+   ],
+   [
+    19.5897,
+    -34.4122
+   ],
+   [
+    19.7452,
+    -34.3261
+   ],
+   [
+    19.8024,
+    -34.1688
+   ],
+   [
+    19.9634,
+    -34.158
+   ],
+   [
+    20.0979,
+    -34.0864
+   ],
+   [
+    20.353,
+    -34.1075
+   ],
+   [
+    20.442,
+    -34.021
+   ],
+   [
+    20.8728,
+    -34.1184
+   ],
+   [
+    21.0035,
+    -34.0835
+   ],
+   [
+    21.1112,
+    -34.1255
+   ],
+   [
+    21.2424,
+    -34.0882
+   ],
+   [
+    21.3188,
+    -34.17
+   ],
+   [
+    21.5607,
+    -34.2132
+   ],
+   [
+    22.1536,
+    -34.1831
+   ],
+   [
+    22.0974,
+    -34.146
+   ],
+   [
+    22.1684,
+    -34.0676
+   ],
+   [
+    22.5787,
+    -33.9936
+   ],
+   [
+    23.0486,
+    -34.0355
+   ],
+   [
+    23.3695,
+    -34.0528
+   ],
+   [
+    23.4957,
+    -33.9345
+   ],
+   [
+    24.2091,
+    -33.9954
+   ],
+   [
+    24.5072,
+    -34.0551
+   ],
+   [
+    24.6976,
+    -33.9937
+   ],
+   [
+    24.8608,
+    -34.0274
+   ],
+   [
+    25.1365,
+    -33.892
+   ],
+   [
+    25.6187,
+    -33.9618
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 119101,
+    "duration_s": 5815,
+    "from": "Cape Town",
+    "to": "Hermanus"
+   },
+   {
+    "distance_m": 143603,
+    "duration_s": 6527,
+    "from": "Hermanus",
+    "to": "Swellendam"
+   },
+   {
+    "distance_m": 173333,
+    "duration_s": 7374,
+    "from": "Swellendam",
+    "to": "Mossel Bay"
+   },
+   {
+    "distance_m": 62345,
+    "duration_s": 2979,
+    "from": "Mossel Bay",
+    "to": "Wilderness"
+   },
+   {
+    "distance_m": 47441,
+    "duration_s": 2627,
+    "from": "Wilderness",
+    "to": "Knysna"
+   },
+   {
+    "distance_m": 32451,
+    "duration_s": 1911,
+    "from": "Knysna",
+    "to": "Plettenberg Bay"
+   },
+   {
+    "distance_m": 231921,
+    "duration_s": 9671,
+    "from": "Plettenberg Bay",
+    "to": "Port Elizabeth"
+   }
+  ]
+ },
+ "selection_tier": "deferred",
+ "slug": "cape-town-and-port-elizabeth",
+ "source_hash": "26570acd732ef061",
+ "start": {
+  "country_code": "za",
+  "geocoded_as": "Cape Town, City of Cape Town, Western Cape, 8001, South Africa",
+  "label": "Cape Town",
+  "lat": -33.92883,
+  "lon": 18.41722,
+  "name": "Cape Town",
+  "osm": {
+   "id": 32675806,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Western Cape",
+   "detour_m": 43007,
+   "geocoded_as": "Hermanus, Overstrand Local Municipality, Overberg District Municipality, Western Cape, 7200, South Africa",
+   "lat": -34.4175,
+   "lon": 19.23611,
+   "name": "Hermanus",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 29162331,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "Shore-based whale watching in season."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 1949,
+   "geocoded_as": "Swellendam, Swellendam Local Municipality, Overberg District Municipality, Western Cape, 6470, South Africa",
+   "lat": -34.02111,
+   "lon": 20.44194,
+   "name": "Swellendam",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 50485644,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A historic town."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 10802,
+   "geocoded_as": "Mossel Bay, George, Western Cape, 6500, South Africa",
+   "lat": -34.1832,
+   "lon": 22.15362,
+   "name": "Mossel Bay",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 2504777790,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A beach town with a maritime museum and coastal trails."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 1278,
+   "geocoded_as": "Wilderness, George, Western Cape, 6560, South Africa",
+   "lat": -33.99324,
+   "lon": 22.57863,
+   "name": "Wilderness",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 26308367,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "Lagoons, beaches and forest trails."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 0,
+   "geocoded_as": "Knysna, George, Western Cape, 6570, South Africa",
+   "lat": -34.03573,
+   "lon": 23.04848,
+   "name": "Knysna",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 1490089707,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A lagoon town with oysters and forest walks."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 1547,
+   "geocoded_as": "Plettenberg Bay, George, Western Cape, 6600, South Africa",
+   "lat": -34.05278,
+   "lon": 23.36944,
+   "name": "Plettenberg Bay",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 25928781,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "Beaches and the Robberg peninsula walk."
+  }
+ ],
+ "suggested_page": "cape-town-to-port-elizabeth-road-trip",
+ "supporting_queries": [
+  "cape town to port elizabeth road trip map"
+ ],
+ "title": "Towns Between Cape Town and Port Elizabeth | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:13:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:14:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

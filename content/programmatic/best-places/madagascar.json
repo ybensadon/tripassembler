@@ -1,0 +1,165 @@
+{
+ "best_season": "April to November is the dry season.",
+ "country": "Madagascar",
+ "country_codes": [
+  "mg"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Madagascar",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Avenue of the Baobabs, Andasibe, Nosy Be, Isalo National Park, Ranomafana and Antananarivo. Avenue of the Baobabs comes first: Tall baobabs at sunset.",
+   "question": "What are the best places to visit in Madagascar?"
+  },
+  {
+   "answer": "April to November is the dry season.",
+   "question": "When is the best time to visit Madagascar?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 888 km (552 mi) apart, between Nosy Be and Ranomafana. Andasibe and Antananarivo are the closest pair, about 94 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Madagascar?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Madagascar plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Madagascar?"
+  }
+ ],
+ "h1": "Best Places to Visit in Madagascar",
+ "intro": "Madagascar is all about lemurs, baobabs and unusual landscapes.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Madagascar: Avenue of the Baobabs, Andasibe, Nosy Be and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/madagascar",
+ "places": [
+  {
+   "area": "Menabe",
+   "geocoded_as": "Avenue of the Baobabs, Allée des Baobabs, Bekonzay, Morondava, Menabe, Province de Toliara, Madagascar",
+   "lat": -20.25033,
+   "lon": 44.41927,
+   "name": "Avenue of the Baobabs",
+   "osm": {
+    "class": "tourism",
+    "id": 724521813,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Tall baobabs at sunset."
+  },
+  {
+   "area": "Alaotra-Mangoro",
+   "geocoded_as": "Relais de Mantadia, Vahimatsina~ circuit, Andasibe, Moramanga, Alaotra-Mangoro, Toamasina Province, Madagascar",
+   "lat": -18.91847,
+   "lon": 48.41474,
+   "name": "Andasibe",
+   "osm": {
+    "class": "tourism",
+    "id": 1549031058,
+    "kind": "hotel",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Forest lemurs close to the capital."
+  },
+  {
+   "area": "Diana Region",
+   "geocoded_as": "Nosy Be, Diana Region, Antsiranana Province, Madagascar",
+   "lat": -13.31193,
+   "lon": 48.25344,
+   "name": "Nosy Be",
+   "osm": {
+    "class": "place",
+    "id": 8099596,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An island off the northwest coast with white-sand beaches, snorkelling and boat trips to smaller islets."
+  },
+  {
+   "area": "Menabe",
+   "geocoded_as": "Isalo, Miandrivazo, Menabe, Province de Toliara, Madagascar",
+   "lat": -19.73729,
+   "lon": 45.43949,
+   "name": "Isalo National Park",
+   "osm": {
+    "class": "place",
+    "id": 2545241944,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Canyons and natural pools."
+  },
+  {
+   "area": "Vatovavy",
+   "geocoded_as": "Ranomafana, Ifanadiana, Vatovavy, Province de Fianarantsoa, Madagascar",
+   "lat": -21.25947,
+   "lon": 47.45467,
+   "name": "Ranomafana",
+   "osm": {
+    "class": "boundary",
+    "id": 8256304,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Rainforest walks."
+  },
+  {
+   "area": "Analamanga",
+   "geocoded_as": "Antananarivo, Analamanga, Province d’Antananarivo, 101, Madagascar",
+   "lat": -18.91001,
+   "lon": 47.52558,
+   "name": "Antananarivo",
+   "osm": {
+    "class": "place",
+    "id": 27565116,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "The busy hill capital."
+  }
+ ],
+ "plan": {
+  "where": "Madagascar"
+ },
+ "primary_query": "best places to visit in madagascar",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "madagascar",
+ "source_hash": "bcc31e7798040a5e",
+ "suggested_page": "best-places-to-visit-in-madagascar",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Madagascar | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:43:11+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -25.784021,
+   -11.732889,
+   42.9680076,
+   50.6727307
+  ],
+  "region_query": "Madagascar",
+  "status": "verified"
+ }
+}

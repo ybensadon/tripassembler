@@ -1,0 +1,166 @@
+{
+ "best_season": "December to May is the dry season.",
+ "country": "Philippines",
+ "country_codes": [
+  "ph"
+ ],
+ "criterion": "digital-nomads",
+ "criterion_label": "for digital nomads",
+ "criterion_noun": "remote work",
+ "destination": "Philippines",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Siargao, Cebu City, Makati, Dumaguete, El Nido and Baguio. Siargao comes first: Surf town cafés and coworking.",
+   "question": "What are the best places in the Philippines for digital nomads?"
+  },
+  {
+   "answer": "December to May is the dry season.",
+   "question": "When is the best time to visit Philippines for digital nomads?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 934 km (580 mi) apart, between Siargao and Baguio. Cebu City and Dumaguete are the closest pair, about 142 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Philippines?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Philippines plan made for remote work, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Philippines for digital nomads?"
+  }
+ ],
+ "h1": "Best Places in the Philippines for Digital Nomads",
+ "intro": "The Philippines draws remote workers with English-speaking cities and island bases.",
+ "kind": "best-places",
+ "meta_description": "Best Places in the Philippines for Digital Nomads: Siargao, Cebu City, Makati and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/philippines-for-digital-nomads",
+ "places": [
+  {
+   "area": "Surigao del Norte",
+   "geocoded_as": "Siargao, Surigao del Norte, Caraga, Philippines",
+   "lat": 9.90376,
+   "lon": 126.05074,
+   "name": "Siargao",
+   "osm": {
+    "class": "place",
+    "id": 4480162,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Surf town cafés and coworking."
+  },
+  {
+   "area": "Cebu",
+   "geocoded_as": "Cebu, Central Visayas, Philippines",
+   "lat": 10.47,
+   "lon": 123.83,
+   "name": "Cebu City",
+   "osm": {
+    "class": "boundary",
+    "id": 1506936,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A big city with fast internet."
+  },
+  {
+   "area": "Metro Manila",
+   "geocoded_as": "Makati, Southern Manila District, Metro Manila, Philippines",
+   "lat": 14.55679,
+   "lon": 121.02112,
+   "name": "Makati",
+   "osm": {
+    "class": "boundary",
+    "id": 103716,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Manila's business district and coworking."
+  },
+  {
+   "area": "Negros Oriental",
+   "geocoded_as": "Dumaguete, Negros Oriental, Negros Island Region, 6200, Philippines",
+   "lat": 9.30548,
+   "lon": 123.30804,
+   "name": "Dumaguete",
+   "osm": {
+    "class": "boundary",
+    "id": 15051886,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A calm university town."
+  },
+  {
+   "area": "Palawan",
+   "geocoded_as": "El Nido, Palawan, Mimaropa, 5313, Philippines",
+   "lat": 11.18004,
+   "lon": 119.3905,
+   "name": "El Nido",
+   "osm": {
+    "class": "boundary",
+    "id": 16029725,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Island weekends."
+  },
+  {
+   "area": "Cordillera Administrative Region",
+   "geocoded_as": "Baguio, Cordillera Administrative Region, 2600, Philippines",
+   "lat": 16.41199,
+   "lon": 120.59339,
+   "name": "Baguio",
+   "osm": {
+    "class": "boundary",
+    "id": 13946201,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A cool mountain city."
+  }
+ ],
+ "plan": {
+  "interests": "remote work, coworking, longer stays",
+  "where": "Philippines"
+ },
+ "primary_query": "best places in philippines for digital nomads",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "philippines-for-digital-nomads",
+ "source_hash": "23e729792ded7630",
+ "suggested_page": "best-places-to-visit-in-philippines-for-digital-nomads",
+ "supporting_queries": [],
+ "title": "Best Places in the Philippines for Digital Nomads | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:57:51+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   4.3833333,
+   21.321928,
+   114.1003696,
+   126.803083
+  ],
+  "region_query": "Philippines",
+  "status": "verified"
+ }
+}

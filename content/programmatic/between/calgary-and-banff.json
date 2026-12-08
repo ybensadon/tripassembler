@@ -1,0 +1,362 @@
+{
+ "best_season": "June to September for open trails; December to March for skiing.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "end": {
+  "country_code": "ca",
+  "geocoded_as": "Banff, Alberta, Canada",
+  "label": "Banff",
+  "lat": 51.17508,
+  "lon": -115.57208,
+  "name": "Banff",
+  "osm": {
+   "id": 8452792,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Calgary, good stops are Cochrane, Morley, Lac des Arcs and Canmore. Cochrane comes first: a ranch town with famous ice cream.",
+   "question": "Where should I stop on the drive from Calgary to Banff?"
+  },
+  {
+   "answer": "The most direct road route is about 130 km (80 mi), roughly 1 h 45 min of driving without traffic or breaks. With every stop on this page it becomes about 145 km (90 mi) and 2 h 20 min of driving.",
+   "question": "How long is the drive from Calgary to Banff?"
+  },
+  {
+   "answer": "On this route, Morley is the stop closest to halfway, about 69 km (43 mi) from Calgary by road.",
+   "question": "What is halfway between Calgary and Banff?"
+  },
+  {
+   "answer": "Cochrane: A ranch town with famous ice cream. Morley: Rolling foothills with the first mountain views. Lac des Arcs: A lake beside the highway.",
+   "question": "What is there to see between Calgary and Banff?"
+  },
+  {
+   "answer": "June to September for open trails; December to March for skiing.",
+   "question": "When is the best time to drive from Calgary to Banff?"
+  },
+  {
+   "answer": "Yes. Start from Calgary, set Banff as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Calgary to Banff road trip?"
+  }
+ ],
+ "h1": "Calgary to Banff Road Trip",
+ "intro": "The short drive from Calgary to Banff climbs from prairie into the Rockies.",
+ "kind": "between",
+ "meta_description": "Calgary to Banff Road Trip: Cochrane, Morley, Lac des Arcs and more. About 145 km with every stop, each leg mapped with drive times.",
+ "path": "/between/calgary-and-banff",
+ "plan": {
+  "interests": "Road trip with stops: Cochrane, Morley, Lac des Arcs, Canmore",
+  "origin": "Calgary",
+  "travel_mode": "drive",
+  "where": "Banff"
+ },
+ "primary_query": "calgary to banff road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Kananaskis",
+   "reason": "detour 97 km off the A-to-B route (limit 40 km)"
+  },
+  {
+   "name": "Bow Valley Parkway",
+   "reason": "detour 47 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 129519,
+  "direct_duration_s": 6294,
+  "distance_m": 145276,
+  "duration_s": 8353,
+  "geometry": [
+   [
+    -114.0581,
+    51.0456
+   ],
+   [
+    -114.1121,
+    51.0444
+   ],
+   [
+    -114.1185,
+    51.0747
+   ],
+   [
+    -114.1379,
+    51.0914
+   ],
+   [
+    -114.3029,
+    51.1676
+   ],
+   [
+    -114.417,
+    51.1977
+   ],
+   [
+    -114.4711,
+    51.1874
+   ],
+   [
+    -114.5611,
+    51.2279
+   ],
+   [
+    -114.7051,
+    51.2272
+   ],
+   [
+    -114.8221,
+    51.1909
+   ],
+   [
+    -114.8504,
+    51.1699
+   ],
+   [
+    -114.8433,
+    51.1489
+   ],
+   [
+    -114.959,
+    51.1283
+   ],
+   [
+    -115.0497,
+    51.0924
+   ],
+   [
+    -115.0619,
+    51.0757
+   ],
+   [
+    -115.0883,
+    51.0667
+   ],
+   [
+    -115.1194,
+    51.0697
+   ],
+   [
+    -115.1625,
+    51.0508
+   ],
+   [
+    -115.158,
+    51.0547
+   ],
+   [
+    -115.1815,
+    51.0476
+   ],
+   [
+    -115.1998,
+    51.0551
+   ],
+   [
+    -115.2386,
+    51.0408
+   ],
+   [
+    -115.2716,
+    51.039
+   ],
+   [
+    -115.318,
+    51.0578
+   ],
+   [
+    -115.3478,
+    51.0961
+   ],
+   [
+    -115.3434,
+    51.0903
+   ],
+   [
+    -115.3606,
+    51.0897
+   ],
+   [
+    -115.3671,
+    51.1109
+   ],
+   [
+    -115.4436,
+    51.1636
+   ],
+   [
+    -115.4668,
+    51.1702
+   ],
+   [
+    -115.5001,
+    51.1993
+   ],
+   [
+    -115.5366,
+    51.2087
+   ],
+   [
+    -115.5493,
+    51.1969
+   ],
+   [
+    -115.5835,
+    51.1884
+   ],
+   [
+    -115.5719,
+    51.1751
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 37705,
+    "duration_s": 2364,
+    "from": "Calgary",
+    "to": "Cochrane"
+   },
+   {
+    "distance_m": 31544,
+    "duration_s": 1764,
+    "from": "Cochrane",
+    "to": "Morley"
+   },
+   {
+    "distance_m": 29785,
+    "duration_s": 1442,
+    "from": "Morley",
+    "to": "Lac des Arcs"
+   },
+   {
+    "distance_m": 20021,
+    "duration_s": 1071,
+    "from": "Lac des Arcs",
+    "to": "Canmore"
+   },
+   {
+    "distance_m": 26221,
+    "duration_s": 1712,
+    "from": "Canmore",
+    "to": "Banff"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "calgary-and-banff",
+ "source_hash": "0166b9d53d594ff7",
+ "start": {
+  "country_code": "ca",
+  "geocoded_as": "Calgary, Alberta, Canada",
+  "label": "Calgary",
+  "lat": 51.04561,
+  "lon": -114.05754,
+  "name": "Calgary",
+  "osm": {
+   "id": 3227127,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Alberta",
+   "detour_m": 10574,
+   "geocoded_as": "Town of Cochrane, Alberta, Canada",
+   "lat": 51.18746,
+   "lon": -114.47107,
+   "name": "Cochrane",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 3303764,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A ranch town with famous ice cream."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 5333,
+   "geocoded_as": "Mînî Thnî, Municipal District of Bighorn, Alberta, Canada",
+   "lat": 51.17003,
+   "lon": -114.84967,
+   "name": "Morley",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 51973063,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "Rolling foothills with the first mountain views."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 1650,
+   "geocoded_as": "Lac Des Arcs, Municipal District of Bighorn, Alberta, Canada",
+   "lat": 51.05452,
+   "lon": -115.15795,
+   "name": "Lac des Arcs",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 663828029,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A lake beside the highway."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 3533,
+   "geocoded_as": "Canmore, Town of Canmore, Alberta, T1W 3L8, Canada",
+   "lat": 51.08982,
+   "lon": -115.36058,
+   "name": "Canmore",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 1644583266,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A mountain town below the Three Sisters."
+  }
+ ],
+ "suggested_page": "calgary-to-banff-road-trip",
+ "supporting_queries": [
+  "best places to stop between calgary and banff"
+ ],
+ "title": "Calgary to Banff Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:50:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:50:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

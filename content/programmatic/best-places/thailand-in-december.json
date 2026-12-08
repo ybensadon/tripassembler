@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cool and dry in most of Thailand, a busy month for the beaches.",
+ "country": "Thailand",
+ "country_codes": [
+  "th"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Thailand",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Phuket, Krabi, Chiang Mai, Bangkok, Ko Lanta and Pai. Phuket comes first: Calm Andaman beaches in the dry season.",
+   "question": "What are the best places to visit in Thailand in December?"
+  },
+  {
+   "answer": "December is cool and dry in most of Thailand, a busy month for the beaches.",
+   "question": "What is Thailand like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,314 km (816 mi) apart, between Ko Lanta and Pai. Krabi and Ko Lanta are the closest pair, about 62 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Thailand?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Thailand plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Thailand in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Thailand in December",
+ "intro": "December brings dry weather to Thailand's Andaman coast and cool nights in the north.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Thailand in December: Phuket, Krabi, Chiang Mai and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/thailand-in-december",
+ "places": [
+  {
+   "area": "Phuket Province",
+   "geocoded_as": "Phuket Province, Thailand",
+   "lat": 7.9366,
+   "lon": 98.35293,
+   "name": "Phuket",
+   "osm": {
+    "class": "boundary",
+    "id": 2934604,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Calm Andaman beaches in the dry season."
+  },
+  {
+   "area": "Krabi Province",
+   "geocoded_as": "Krabi Province, Thailand",
+   "lat": 8.11117,
+   "lon": 99.10973,
+   "name": "Krabi",
+   "osm": {
+    "class": "boundary",
+    "id": 1908779,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Limestone cliffs and island hopping."
+  },
+  {
+   "area": "Mueang Chiang Mai District",
+   "geocoded_as": "Chiang Mai City Municipality, Fa Ham, Mueang Chiang Mai District, Chiang Mai Province, Thailand",
+   "lat": 18.78828,
+   "lon": 98.98588,
+   "name": "Chiang Mai",
+   "osm": {
+    "class": "boundary",
+    "id": 18271830,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Cool mornings and temple walks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bangkok, Thailand",
+   "lat": 13.75249,
+   "lon": 100.49351,
+   "name": "Bangkok",
+   "osm": {
+    "class": "boundary",
+    "id": 92277,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Mild weather for markets and boat rides."
+  },
+  {
+   "area": "Ko Lanta District",
+   "geocoded_as": "Ko Lanta Yai, Haad Khlong Khong, Sala Dan, Ko Lanta District, Krabi Province, Thailand",
+   "lat": 7.55984,
+   "lon": 99.05729,
+   "name": "Ko Lanta",
+   "osm": {
+    "class": "place",
+    "id": 51250144,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A quieter island with long beaches."
+  },
+  {
+   "area": "Pai District",
+   "geocoded_as": "Pai, Pai District, Mae Hong Son Province, 58130, Thailand",
+   "lat": 19.35811,
+   "lon": 98.44058,
+   "name": "Pai",
+   "osm": {
+    "class": "place",
+    "id": 262585787,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A cool mountain town."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Thailand"
+ },
+ "primary_query": "best places to visit in thailand in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "thailand-in-december",
+ "source_hash": "ed049b449e1c7e3e",
+ "suggested_page": "best-places-to-visit-in-thailand-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Thailand in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:48:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   5.612851,
+   20.4648135,
+   97.3438072,
+   105.636812
+  ],
+  "region_query": "Thailand",
+  "status": "verified"
+ }
+}

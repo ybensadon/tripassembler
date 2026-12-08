@@ -1,0 +1,433 @@
+{
+ "best_season": "May to September.",
+ "country": "Poland",
+ "country_codes": [
+  "pl"
+ ],
+ "end": {
+  "country_code": "pl",
+  "geocoded_as": "Warsaw, Masovian Voivodeship, Poland",
+  "label": "Warsaw",
+  "lat": 52.23337,
+  "lon": 21.07115,
+  "name": "Warsaw",
+  "osm": {
+   "id": 336074,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Gdańsk, good stops are Malbork, Elbląg, Grudziądz, Ostróda, Toruń and Płock. Malbork comes first: a huge brick castle of the Teutonic Knights.",
+   "question": "What are the best stops between Gdańsk and Warsaw?"
+  },
+  {
+   "answer": "The most direct road route is about 348 km (216 mi), roughly 4 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 740 km (460 mi) and 11 h 35 min of driving.",
+   "question": "How long is the drive from Gdańsk to Warsaw?"
+  },
+  {
+   "answer": "On this route, Ostróda is the stop closest to halfway, about 381 km (237 mi) from Gdańsk by road.",
+   "question": "What is halfway between Gdańsk and Warsaw?"
+  },
+  {
+   "answer": "Malbork: A huge brick castle of the Teutonic Knights. Elbląg: A canal where boats are carried over hills. Grudziądz: Granaries along the river.",
+   "question": "What is there to see between Gdańsk and Warsaw?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to drive from Gdańsk to Warsaw?"
+  },
+  {
+   "answer": "Yes. Start from Gdańsk, set Warsaw as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Gdańsk to Warsaw road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Warsaw and Gdansk",
+ "intro": "The drive from Gdańsk to Warsaw passes a castle and Gothic towns.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Warsaw and Gdansk: Malbork, Elbląg, Grudziądz and more. About 740 km with every stop, each leg mapped with drive times.",
+ "path": "/between/gdansk-and-warsaw",
+ "plan": {
+  "interests": "Road trip with stops: Malbork, Elbląg, Grudziądz, Ostróda",
+  "origin": "Gdańsk",
+  "travel_mode": "drive",
+  "where": "Warsaw"
+ },
+ "primary_query": "where to stop between warsaw and gdansk",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 348210,
+  "direct_duration_s": 14833,
+  "distance_m": 739958,
+  "duration_s": 41792,
+  "geometry": [
+   [
+    18.6129,
+    54.3705
+   ],
+   [
+    18.6787,
+    54.3783
+   ],
+   [
+    18.7028,
+    54.3171
+   ],
+   [
+    19.1265,
+    54.1968
+   ],
+   [
+    19.0403,
+    54.1274
+   ],
+   [
+    19.0367,
+    54.0359
+   ],
+   [
+    19.2079,
+    54.0559
+   ],
+   [
+    19.4409,
+    54.199
+   ],
+   [
+    19.3751,
+    54.1665
+   ],
+   [
+    19.246,
+    54.165
+   ],
+   [
+    18.7349,
+    54.3202
+   ],
+   [
+    18.5846,
+    54.291
+   ],
+   [
+    18.6923,
+    54.1054
+   ],
+   [
+    18.627,
+    53.8801
+   ],
+   [
+    18.6423,
+    53.6392
+   ],
+   [
+    18.5996,
+    53.5249
+   ],
+   [
+    18.6212,
+    53.4637
+   ],
+   [
+    18.6914,
+    53.4256
+   ],
+   [
+    18.7604,
+    53.4722
+   ],
+   [
+    18.7998,
+    53.5037
+   ],
+   [
+    19.0963,
+    53.5196
+   ],
+   [
+    19.1639,
+    53.5805
+   ],
+   [
+    19.2677,
+    53.6077
+   ],
+   [
+    19.5741,
+    53.5948
+   ],
+   [
+    19.7992,
+    53.6706
+   ],
+   [
+    19.909,
+    53.6533
+   ],
+   [
+    19.9629,
+    53.7029
+   ],
+   [
+    19.7434,
+    53.5111
+   ],
+   [
+    19.6279,
+    53.478
+   ],
+   [
+    19.5796,
+    53.3443
+   ],
+   [
+    19.4876,
+    53.2862
+   ],
+   [
+    18.9457,
+    53.171
+   ],
+   [
+    18.6863,
+    53.0282
+   ],
+   [
+    18.5965,
+    53.0146
+   ],
+   [
+    18.6631,
+    52.9902
+   ],
+   [
+    18.9642,
+    52.6182
+   ],
+   [
+    19.173,
+    52.6481
+   ],
+   [
+    19.2572,
+    52.6168
+   ],
+   [
+    19.3906,
+    52.6125
+   ],
+   [
+    19.5908,
+    52.54
+   ],
+   [
+    19.7136,
+    52.5353
+   ],
+   [
+    20.1796,
+    52.3921
+   ],
+   [
+    20.5862,
+    52.4524
+   ],
+   [
+    21.0715,
+    52.2337
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 68651,
+    "duration_s": 3766,
+    "from": "Gdańsk",
+    "to": "Malbork"
+   },
+   {
+    "distance_m": 38021,
+    "duration_s": 2702,
+    "from": "Malbork",
+    "to": "Elbląg"
+   },
+   {
+    "distance_m": 174969,
+    "duration_s": 6964,
+    "from": "Elbląg",
+    "to": "Grudziądz"
+   },
+   {
+    "distance_m": 99833,
+    "duration_s": 6436,
+    "from": "Grudziądz",
+    "to": "Ostróda"
+   },
+   {
+    "distance_m": 133958,
+    "duration_s": 8092,
+    "from": "Ostróda",
+    "to": "Toruń"
+   },
+   {
+    "distance_m": 113090,
+    "duration_s": 6874,
+    "from": "Toruń",
+    "to": "Płock"
+   },
+   {
+    "distance_m": 111436,
+    "duration_s": 6958,
+    "from": "Płock",
+    "to": "Warsaw"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "gdansk-and-warsaw",
+ "source_hash": "b2fe7617c81f135b",
+ "start": {
+  "country_code": "pl",
+  "geocoded_as": "Gdansk, Gdańsk, Pomeranian Voivodeship, Poland",
+  "label": "Gdańsk",
+  "lat": 54.37069,
+  "lon": 18.61298,
+  "name": "Gdańsk",
+  "osm": {
+   "id": 2597485,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Pomeranian Voivodeship",
+   "detour_m": 34171,
+   "geocoded_as": "Malbork, Malbork County, Pomeranian Voivodeship, 82-200, Poland",
+   "lat": 54.03584,
+   "lon": 19.03685,
+   "name": "Malbork",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 2603052,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A huge brick castle of the Teutonic Knights."
+  },
+  {
+   "area": "Warmian-Masurian Voivodeship",
+   "detour_m": 10534,
+   "geocoded_as": "Elbląg, Warmian-Masurian Voivodeship, Poland",
+   "lat": 54.1989,
+   "lon": 19.44109,
+   "name": "Elbląg",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 2675360,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A canal where boats are carried over hills."
+  },
+  {
+   "area": "Kuyavian-Pomeranian Voivodeship",
+   "detour_m": 68254,
+   "geocoded_as": "Grudziądz, Kuyavian-Pomeranian Voivodeship, Poland",
+   "lat": 53.47251,
+   "lon": 18.76189,
+   "name": "Grudziądz",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2723261,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Granaries along the river."
+  },
+  {
+   "area": "Warmian-Masurian Voivodeship",
+   "detour_m": 1466,
+   "geocoded_as": "Ostróda, Ostróda County, Warmian-Masurian Voivodeship, Poland",
+   "lat": 53.70281,
+   "lon": 19.96286,
+   "name": "Ostróda",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2986357,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Lakes for a break."
+  },
+  {
+   "area": "Kuyavian-Pomeranian Voivodeship",
+   "detour_m": 65609,
+   "geocoded_as": "Toruń, Kuyavian-Pomeranian Voivodeship, Poland",
+   "lat": 53.01454,
+   "lon": 18.59658,
+   "name": "Toruń",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2633746,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Gingerbread and a Gothic old town."
+  },
+  {
+   "area": "Masovian Voivodeship",
+   "detour_m": 37242,
+   "geocoded_as": "Płock, Masovian Voivodeship, Poland",
+   "lat": 52.53535,
+   "lon": 19.71363,
+   "name": "Płock",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 2989159,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A cathedral above the Vistula."
+  }
+ ],
+ "suggested_page": "gdansk-to-warsaw-road-trip",
+ "supporting_queries": [
+  "what to see between warsaw and gdansk"
+ ],
+ "title": "Where to Stop Between Warsaw and Gdansk | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:44:35+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:44:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

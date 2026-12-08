@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for the high mountains; May and October for the lowlands.",
+ "country": "Georgia",
+ "country_codes": [
+  "ge"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Georgia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kazbegi, Svaneti, Tusheti, Borjomi, Martvili Canyon and Vashlovani National Park. Kazbegi comes first: Mount Kazbek and valley walks.",
+   "question": "What are the best places in Georgia for nature lovers?"
+  },
+  {
+   "answer": "June to September for the high mountains; May and October for the lowlands.",
+   "question": "When is the best time to visit Georgia for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 258 km (160 mi) apart, between Tusheti and Martvili Canyon. Kazbegi and Vashlovani National Park are the closest pair, about 63 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Georgia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Georgia plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Georgia for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Georgia for Nature Lovers",
+ "intro": "Georgia's nature is big for a small country, with Caucasus peaks, canyons and forests.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Georgia for Nature Lovers: Kazbegi, Svaneti, Tusheti and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/georgia-for-nature-lovers",
+ "places": [
+  {
+   "area": "Mtskheta-Mtianeti",
+   "geocoded_as": "Stepantsminda, Kazbegi Municipality, Mtskheta-Mtianeti, 4700, Georgia",
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Kazbegi",
+   "osm": {
+    "class": "place",
+    "id": 15904860,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Mount Kazbek and valley walks."
+  },
+  {
+   "area": "Samegrelo-Upper Svaneti",
+   "geocoded_as": "Mestia, Mestia Municipality, Samegrelo-Upper Svaneti, Georgia",
+   "lat": 43.04376,
+   "lon": 42.72445,
+   "name": "Svaneti",
+   "osm": {
+    "class": "place",
+    "id": 628347610,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Glaciers and tower villages."
+  },
+  {
+   "area": "Kakheti",
+   "geocoded_as": "Tusheti, Kakheti, Georgia",
+   "lat": 42.39846,
+   "lon": 45.51728,
+   "name": "Tusheti",
+   "osm": {
+    "class": "place",
+    "id": 21055058,
+    "kind": "region",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Remote mountain valleys."
+  },
+  {
+   "area": "Samtskhe-Javakheti",
+   "geocoded_as": "Borjomi, Borjomi Municipality, Samtskhe-Javakheti, Georgia",
+   "lat": 41.84124,
+   "lon": 43.38387,
+   "name": "Borjomi",
+   "osm": {
+    "class": "boundary",
+    "id": 17409709,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Forest parks and mineral springs."
+  },
+  {
+   "area": "Samegrelo-Upper Svaneti",
+   "geocoded_as": "Martvili, Martvili Municipality, Samegrelo-Upper Svaneti, Georgia",
+   "lat": 42.41442,
+   "lon": 42.38017,
+   "name": "Martvili Canyon",
+   "osm": {
+    "class": "place",
+    "id": 30594343,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Boat rides through a canyon."
+  },
+  {
+   "area": "Leningor District",
+   "geocoded_as": "Vashlovani, Leningor, Leningor District, South Ossetia, Georgia",
+   "lat": 42.1031,
+   "lon": 44.47251,
+   "name": "Vashlovani National Park",
+   "osm": {
+    "class": "place",
+    "id": 1796703631,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Semi-desert badlands."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Georgia"
+ },
+ "primary_query": "best places to visit in georgia for nature",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "georgia-for-nature-lovers",
+ "source_hash": "6f0b994c585d6824",
+ "suggested_page": "best-places-to-visit-in-georgia-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Georgia for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.0551284,
+   43.5864294,
+   39.8844803,
+   46.7365373
+  ],
+  "region_query": "Georgia",
+  "status": "verified"
+ }
+}

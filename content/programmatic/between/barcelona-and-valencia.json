@@ -1,0 +1,449 @@
+{
+ "best_season": "May to October.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "end": {
+  "country_code": "es",
+  "geocoded_as": "Valencia, Comarca de València, Valencia, Valencian Community, Spain",
+  "label": "Valencia",
+  "lat": 39.46971,
+  "lon": -0.37634,
+  "name": "Valencia",
+  "osm": {
+   "id": 344953,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Barcelona, good stops are Sitges, Tarragona, Ebro Delta, Peñíscola, Castellón de la Plana and Sagunto. Sitges comes first: a beach town with an old quarter.",
+   "question": "What are the best stops between Barcelona and Valencia?"
+  },
+  {
+   "answer": "The most direct road route is about 351 km (218 mi), roughly 4 h of driving without traffic or breaks. With every stop on this page it becomes about 398 km (247 mi) and 5 h 55 min of driving.",
+   "question": "How long is the drive from Barcelona to Valencia?"
+  },
+  {
+   "answer": "On this route, Ebro Delta is the stop closest to halfway, about 202 km (125 mi) from Barcelona by road.",
+   "question": "What is halfway between Barcelona and Valencia?"
+  },
+  {
+   "answer": "Sitges: A beach town with an old quarter. Tarragona: Roman ruins, including an amphitheater by the sea. Ebro Delta: Rice fields and birds.",
+   "question": "What is there to see between Barcelona and Valencia?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from Barcelona to Valencia?"
+  },
+  {
+   "answer": "Yes. Start from Barcelona, set Valencia as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Barcelona to Valencia road trip?"
+  }
+ ],
+ "h1": "Places to Stop Between Barcelona and Valencia",
+ "intro": "The coast road from Barcelona to Valencia passes Roman ruins, deltas and castle towns.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Barcelona and Valencia: Sitges, Tarragona, Ebro Delta and more. About 398 km with every stop, each leg mapped with drive times.",
+ "path": "/between/barcelona-and-valencia",
+ "plan": {
+  "interests": "Road trip with stops: Sitges, Tarragona, Ebro Delta, Peñíscola",
+  "origin": "Barcelona",
+  "travel_mode": "drive",
+  "where": "Valencia"
+ },
+ "primary_query": "places to stop between barcelona and valencia",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 350745,
+  "direct_duration_s": 14527,
+  "distance_m": 398150,
+  "duration_s": 21265,
+  "geometry": [
+   [
+    2.177,
+    41.3826
+   ],
+   [
+    2.1571,
+    41.3529
+   ],
+   [
+    2.058,
+    41.3321
+   ],
+   [
+    1.9654,
+    41.2689
+   ],
+   [
+    1.858,
+    41.244
+   ],
+   [
+    1.8075,
+    41.2492
+   ],
+   [
+    1.8105,
+    41.2349
+   ],
+   [
+    1.7979,
+    41.2523
+   ],
+   [
+    1.7659,
+    41.242
+   ],
+   [
+    1.7315,
+    41.2571
+   ],
+   [
+    1.685,
+    41.2419
+   ],
+   [
+    1.6568,
+    41.2084
+   ],
+   [
+    1.5608,
+    41.2075
+   ],
+   [
+    1.5322,
+    41.1934
+   ],
+   [
+    1.5084,
+    41.2034
+   ],
+   [
+    1.3413,
+    41.1373
+   ],
+   [
+    1.296,
+    41.149
+   ],
+   [
+    1.2545,
+    41.1176
+   ],
+   [
+    1.2339,
+    41.1464
+   ],
+   [
+    1.1939,
+    41.1428
+   ],
+   [
+    0.9147,
+    41.0317
+   ],
+   [
+    0.9067,
+    40.9951
+   ],
+   [
+    0.7892,
+    40.8765
+   ],
+   [
+    0.5998,
+    40.7544
+   ],
+   [
+    0.583,
+    40.6635
+   ],
+   [
+    0.5991,
+    40.6223
+   ],
+   [
+    0.6437,
+    40.6235
+   ],
+   [
+    0.5761,
+    40.6225
+   ],
+   [
+    0.5037,
+    40.5202
+   ],
+   [
+    0.357,
+    40.3946
+   ],
+   [
+    0.4074,
+    40.3578
+   ],
+   [
+    0.3581,
+    40.3937
+   ],
+   [
+    0.3782,
+    40.4048
+   ],
+   [
+    0.2708,
+    40.3403
+   ],
+   [
+    0.2292,
+    40.2907
+   ],
+   [
+    0.2281,
+    40.249
+   ],
+   [
+    0.1773,
+    40.207
+   ],
+   [
+    0.1187,
+    40.0705
+   ],
+   [
+    0.05,
+    40.0622
+   ],
+   [
+    -0.0301,
+    40.0277
+   ],
+   [
+    -0.0371,
+    39.9859
+   ],
+   [
+    -0.1442,
+    39.8707
+   ],
+   [
+    -0.2049,
+    39.832
+   ],
+   [
+    -0.2786,
+    39.6793
+   ],
+   [
+    -0.3008,
+    39.6279
+   ],
+   [
+    -0.2987,
+    39.5473
+   ],
+   [
+    -0.3276,
+    39.4962
+   ],
+   [
+    -0.3763,
+    39.4692
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 41494,
+    "duration_s": 2464,
+    "from": "Barcelona",
+    "to": "Sitges"
+   },
+   {
+    "distance_m": 60396,
+    "duration_s": 2907,
+    "from": "Sitges",
+    "to": "Tarragona"
+   },
+   {
+    "distance_m": 99638,
+    "duration_s": 4893,
+    "from": "Tarragona",
+    "to": "Ebro Delta"
+   },
+   {
+    "distance_m": 47464,
+    "duration_s": 3195,
+    "from": "Ebro Delta",
+    "to": "Peñíscola"
+   },
+   {
+    "distance_m": 75946,
+    "duration_s": 3686,
+    "from": "Peñíscola",
+    "to": "Castellón de la Plana"
+   },
+   {
+    "distance_m": 44715,
+    "duration_s": 2456,
+    "from": "Castellón de la Plana",
+    "to": "Sagunto"
+   },
+   {
+    "distance_m": 28498,
+    "duration_s": 1664,
+    "from": "Sagunto",
+    "to": "Valencia"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "barcelona-and-valencia",
+ "source_hash": "56e60c2172a7f74e",
+ "start": {
+  "country_code": "es",
+  "geocoded_as": "Barcelona, Barcelonès, Barcelona, Catalonia, Spain",
+  "label": "Barcelona",
+  "lat": 41.38258,
+  "lon": 2.17707,
+  "name": "Barcelona",
+  "osm": {
+   "id": 347950,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Catalonia",
+   "detour_m": 4746,
+   "geocoded_as": "Sitges, Garraf, Barcelona, Catalonia, Spain",
+   "lat": 41.23536,
+   "lon": 1.81141,
+   "name": "Sitges",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 342217,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A beach town with an old quarter."
+  },
+  {
+   "area": "Catalonia",
+   "detour_m": 5958,
+   "geocoded_as": "Tarragona, Tarragonès, Tarragona, Catalonia, Spain",
+   "lat": 41.11724,
+   "lon": 1.25461,
+   "name": "Tarragona",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 339887,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Roman ruins, including an amphitheater by the sea."
+  },
+  {
+   "area": "Catalonia",
+   "detour_m": 16371,
+   "geocoded_as": "Ebro Delta Natural Park, la Ràpita, Montsià, Tarragona, Catalonia, 43540, Spain",
+   "lat": 40.57222,
+   "lon": 0.64302,
+   "name": "Ebro Delta",
+   "order": 3,
+   "osm": {
+    "class": "leisure",
+    "id": 2622191,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "why": "Rice fields and birds."
+  },
+  {
+   "area": "Valencian Community",
+   "detour_m": 19506,
+   "geocoded_as": "Peníscola, el Baix Maestrat, Castelló / Castellón, Valencian Community, Spain",
+   "lat": 40.35778,
+   "lon": 0.40738,
+   "name": "Peñíscola",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 343063,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A castle on the sea."
+  },
+  {
+   "area": "Valencian Community",
+   "detour_m": 5641,
+   "geocoded_as": "Castelló de la Plana, la Plana Alta, Castelló / Castellón, Valencian Community, Spain",
+   "lat": 39.98603,
+   "lon": -0.03774,
+   "name": "Castellón de la Plana",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 344858,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal city for a break before Valencia."
+  },
+  {
+   "area": "Valencian Community",
+   "detour_m": 2247,
+   "geocoded_as": "Sagunto, el Camp de Morvedre, Valencia, Valencian Community, Spain",
+   "lat": 39.67929,
+   "lon": -0.27865,
+   "name": "Sagunto",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 348833,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Roman theater."
+  }
+ ],
+ "suggested_page": "barcelona-to-valencia-road-trip",
+ "supporting_queries": [
+  "what to see between barcelona and valencia"
+ ],
+ "title": "Places to Stop Between Barcelona and Valencia | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:20:25+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:20:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

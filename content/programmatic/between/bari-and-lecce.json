@@ -1,0 +1,382 @@
+{
+ "best_season": "April to June and September to October.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "end": {
+  "country_code": "it",
+  "geocoded_as": "Lecce, Apulia, Italy",
+  "label": "Lecce",
+  "lat": 40.15222,
+  "lon": 18.22606,
+  "name": "Lecce",
+  "osm": {
+   "id": 40094,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Bari, good stops are Polignano a Mare, Monopoli, Ostuni, Brindisi and Torre Guaceto. Polignano a Mare comes first: Cliffs and a beach in a cove.",
+   "question": "Where should I stop on the drive from Bari to Lecce?"
+  },
+  {
+   "answer": "The most direct road route is about 180 km (112 mi), roughly 2 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 227 km (141 mi) and 3 h 45 min of driving.",
+   "question": "How long is the drive from Bari to Lecce?"
+  },
+  {
+   "answer": "On this route, Brindisi is the stop closest to halfway, about 111 km (69 mi) from Bari by road.",
+   "question": "What is halfway between Bari and Lecce?"
+  },
+  {
+   "answer": "April to June and September to October.",
+   "question": "When is the best time to drive from Bari to Lecce?"
+  },
+  {
+   "answer": "Yes. Start from Bari, set Lecce as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Bari to Lecce road trip?"
+  }
+ ],
+ "h1": "Bari to Lecce Road Trip",
+ "intro": "The coast road from Bari to Lecce passes clifftop towns.",
+ "kind": "between",
+ "meta_description": "Bari to Lecce Road Trip: Polignano a Mare, Monopoli, Ostuni and more. About 227 km with every stop, each leg mapped with drive times.",
+ "path": "/between/bari-and-lecce",
+ "plan": {
+  "interests": "Road trip with stops: Polignano a Mare, Monopoli, Ostuni, Brindisi",
+  "origin": "Bari",
+  "travel_mode": "drive",
+  "where": "Lecce"
+ },
+ "primary_query": "bari to lecce road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "San Cataldo",
+   "reason": "detour 1195 km off the A-to-B route (limit 45 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 180208,
+  "direct_duration_s": 8790,
+  "distance_m": 226767,
+  "duration_s": 13525,
+  "geometry": [
+   [
+    16.862,
+    41.1261
+   ],
+   [
+    16.9499,
+    41.0926
+   ],
+   [
+    17.0499,
+    41.0769
+   ],
+   [
+    17.0763,
+    41.0492
+   ],
+   [
+    17.0969,
+    41.0494
+   ],
+   [
+    17.1681,
+    41.0255
+   ],
+   [
+    17.2114,
+    40.9862
+   ],
+   [
+    17.2226,
+    40.9945
+   ],
+   [
+    17.2597,
+    40.9731
+   ],
+   [
+    17.2611,
+    40.9532
+   ],
+   [
+    17.2823,
+    40.9401
+   ],
+   [
+    17.2993,
+    40.9521
+   ],
+   [
+    17.2896,
+    40.9353
+   ],
+   [
+    17.3162,
+    40.9214
+   ],
+   [
+    17.3667,
+    40.8425
+   ],
+   [
+    17.4614,
+    40.831
+   ],
+   [
+    17.5836,
+    40.7859
+   ],
+   [
+    17.5797,
+    40.7278
+   ],
+   [
+    17.6622,
+    40.702
+   ],
+   [
+    17.7036,
+    40.6611
+   ],
+   [
+    17.6831,
+    40.6318
+   ],
+   [
+    17.6895,
+    40.6345
+   ],
+   [
+    17.7015,
+    40.6534
+   ],
+   [
+    17.7557,
+    40.691
+   ],
+   [
+    17.7644,
+    40.7176
+   ],
+   [
+    17.8467,
+    40.677
+   ],
+   [
+    17.7875,
+    40.7115
+   ],
+   [
+    17.7644,
+    40.7183
+   ],
+   [
+    17.9084,
+    40.6513
+   ],
+   [
+    17.9253,
+    40.622
+   ],
+   [
+    17.9574,
+    40.6157
+   ],
+   [
+    18.0527,
+    40.4682
+   ],
+   [
+    18.1228,
+    40.3879
+   ],
+   [
+    18.1883,
+    40.3413
+   ],
+   [
+    18.204,
+    40.2753
+   ],
+   [
+    18.2708,
+    40.1646
+   ],
+   [
+    18.226,
+    40.1523
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 38233,
+    "duration_s": 2289,
+    "from": "Bari",
+    "to": "Polignano a Mare"
+   },
+   {
+    "distance_m": 11389,
+    "duration_s": 826,
+    "from": "Polignano a Mare",
+    "to": "Monopoli"
+   },
+   {
+    "distance_m": 42523,
+    "duration_s": 2273,
+    "from": "Monopoli",
+    "to": "Ostuni"
+   },
+   {
+    "distance_m": 18867,
+    "duration_s": 1889,
+    "from": "Ostuni",
+    "to": "Brindisi"
+   },
+   {
+    "distance_m": 28894,
+    "duration_s": 1789,
+    "from": "Brindisi",
+    "to": "Torre Guaceto"
+   },
+   {
+    "distance_m": 86861,
+    "duration_s": 4460,
+    "from": "Torre Guaceto",
+    "to": "Lecce"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "bari-and-lecce",
+ "source_hash": "038f63b430bf4de0",
+ "start": {
+  "country_code": "it",
+  "geocoded_as": "Bari, Apulia, Italy",
+  "label": "Bari",
+  "lat": 41.12578,
+  "lon": 16.86203,
+  "name": "Bari",
+  "osm": {
+   "id": 41038,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Apulia",
+   "detour_m": 1543,
+   "geocoded_as": "Polignano a Mare, Bari, Apulia, 70044, Italy",
+   "lat": 40.99445,
+   "lon": 17.22249,
+   "name": "Polignano a Mare",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 40908,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Cliffs and a beach in a cove."
+  },
+  {
+   "area": "Apulia",
+   "detour_m": 4538,
+   "geocoded_as": "Monopoli, Bari, Apulia, Italy",
+   "lat": 40.95224,
+   "lon": 17.29995,
+   "name": "Monopoli",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 40804,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A harbor with an old town."
+  },
+  {
+   "area": "Apulia",
+   "detour_m": 10428,
+   "geocoded_as": "Ostuni, Brindisi, Apulia, 72017, Italy",
+   "lat": 40.72778,
+   "lon": 17.57968,
+   "name": "Ostuni",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 40666,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A white city on a hill."
+  },
+  {
+   "area": "Apulia",
+   "detour_m": 27317,
+   "geocoded_as": "Brindisi, Apulia, Italy",
+   "lat": 40.63586,
+   "lon": 17.6885,
+   "name": "Brindisi",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 40485,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A port with Roman columns."
+  },
+  {
+   "area": "Apulia",
+   "detour_m": 18501,
+   "geocoded_as": "Torre Guaceto, Carovigno, Brindisi, Apulia, Italy",
+   "lat": 40.71575,
+   "lon": 17.79334,
+   "name": "Torre Guaceto",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 1588946180,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "why": "A coastal nature reserve."
+  }
+ ],
+ "suggested_page": "bari-to-lecce-road-trip",
+ "supporting_queries": [],
+ "title": "Bari to Lecce Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:41:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:41:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

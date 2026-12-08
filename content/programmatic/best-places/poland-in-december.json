@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cold with snow possible and festive markets in the cities.",
+ "country": "Poland",
+ "country_codes": [
+  "pl"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Poland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Krakow, Wroclaw, Gdansk, Warsaw, Zakopane and Torun. Krakow comes first: a Christmas market in the main square.",
+   "question": "What are the best places to visit in Poland in December?"
+  },
+  {
+   "answer": "December is cold with snow possible and festive markets in the cities.",
+   "question": "What is Poland like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 576 km (358 mi) apart, between Gdansk and Zakopane. Krakow and Zakopane are the closest pair, about 85 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Poland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Poland plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Poland in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Poland in December",
+ "intro": "Poland in December means Christmas markets, snowy mountains and warm food.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Poland in December: Krakow, Wroclaw, Gdansk and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/poland-in-december",
+ "places": [
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Kraków, Lesser Poland Voivodeship, Poland",
+   "lat": 50.06195,
+   "lon": 19.93686,
+   "name": "Krakow",
+   "osm": {
+    "class": "boundary",
+    "id": 449696,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A Christmas market in the main square."
+  },
+  {
+   "area": "Lower Silesian Voivodeship",
+   "geocoded_as": "Wrocław, Lower Silesian Voivodeship, Poland",
+   "lat": 51.12631,
+   "lon": 16.9782,
+   "name": "Wroclaw",
+   "osm": {
+    "class": "boundary",
+    "id": 2805690,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Lights and little gnome statues."
+  },
+  {
+   "area": "Pomeranian Voivodeship",
+   "geocoded_as": "Gdańsk, Pomeranian Voivodeship, Poland",
+   "lat": 54.4288,
+   "lon": 18.79833,
+   "name": "Gdansk",
+   "osm": {
+    "class": "boundary",
+    "id": 2723259,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A Hanseatic old town market."
+  },
+  {
+   "area": "Masovian Voivodeship",
+   "geocoded_as": "Warsaw, Masovian Voivodeship, Poland",
+   "lat": 52.23337,
+   "lon": 21.07115,
+   "name": "Warsaw",
+   "osm": {
+    "class": "boundary",
+    "id": 336074,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Royal Route lights."
+  },
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Zakopane, Tatra County, Lesser Poland Voivodeship, Poland",
+   "lat": 49.29691,
+   "lon": 19.95048,
+   "name": "Zakopane",
+   "osm": {
+    "class": "boundary",
+    "id": 2431742,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Snow in the Tatras."
+  },
+  {
+   "area": "Kuyavian-Pomeranian Voivodeship",
+   "geocoded_as": "Toruń, Kuyavian-Pomeranian Voivodeship, Poland",
+   "lat": 53.01454,
+   "lon": 18.59658,
+   "name": "Torun",
+   "osm": {
+    "class": "boundary",
+    "id": 2633746,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Gingerbread and Gothic streets."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Poland"
+ },
+ "primary_query": "best places to visit in poland in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "poland-in-december",
+ "source_hash": "cad6bc921a8b7bf5",
+ "suggested_page": "best-places-to-visit-in-poland-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Poland in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:50:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   49.0020468,
+   55.03605,
+   14.0696389,
+   24.145783
+  ],
+  "region_query": "Poland",
+  "status": "verified"
+ }
+}

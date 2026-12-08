@@ -1,0 +1,383 @@
+{
+ "best_season": "May to October.",
+ "country": "Bolivia",
+ "country_codes": [
+  "bo"
+ ],
+ "end": {
+  "country_code": "bo",
+  "geocoded_as": "Uyuni, Antonio Quijarro, Potosí, Bolivia",
+  "label": "Uyuni",
+  "lat": -20.46284,
+  "lon": -66.82391,
+  "name": "Uyuni",
+  "osm": {
+   "id": 795493613,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from La Paz, good stops are El Alto, Patacamaya, Oruro, Challapata, Pampa Aullagas and Colchani. El Alto comes first: a city above La Paz.",
+   "question": "Where should I stop on the drive from La Paz to Uyuni?"
+  },
+  {
+   "answer": "The most direct road route is about 539 km (335 mi), roughly 8 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 749 km (466 mi) and 12 h 30 min of driving.",
+   "question": "How long is the drive from La Paz to Uyuni?"
+  },
+  {
+   "answer": "On this route, Oruro is the stop closest to halfway, about 339 km (211 mi) from La Paz by road.",
+   "question": "What is halfway between La Paz and Uyuni?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from La Paz to Uyuni?"
+  },
+  {
+   "answer": "Yes. Start from La Paz, set Uyuni as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my La Paz to Uyuni road trip?"
+  }
+ ],
+ "h1": "Drive from La Paz to Uyuni: Stops Along the Way",
+ "intro": "The drive from La Paz to Uyuni crosses the altiplano.",
+ "kind": "between",
+ "meta_description": "Drive from La Paz to Uyuni: Stops Along the Way: El Alto, Patacamaya, Oruro and more. About 749 km with every stop, each leg mapped with drive times.",
+ "path": "/between/la-paz-and-uyuni",
+ "plan": {
+  "interests": "Road trip with stops: El Alto, Patacamaya, Oruro, Challapata",
+  "origin": "La Paz",
+  "travel_mode": "drive",
+  "where": "Uyuni"
+ },
+ "primary_query": "drive from la paz to uyuni",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 539007,
+  "direct_duration_s": 30666,
+  "distance_m": 749411,
+  "duration_s": 44979,
+  "geometry": [
+   [
+    -68.1338,
+    -16.4954
+   ],
+   [
+    -68.1622,
+    -16.5049
+   ],
+   [
+    -68.18,
+    -16.7956
+   ],
+   [
+    -67.9205,
+    -17.2325
+   ],
+   [
+    -67.5812,
+    -17.3936
+   ],
+   [
+    -67.2311,
+    -17.6281
+   ],
+   [
+    -67.1188,
+    -17.9261
+   ],
+   [
+    -67.1477,
+    -18.0314
+   ],
+   [
+    -67.5767,
+    -18.32
+   ],
+   [
+    -67.6081,
+    -18.5083
+   ],
+   [
+    -67.5711,
+    -18.6336
+   ],
+   [
+    -67.6669,
+    -18.6646
+   ],
+   [
+    -67.5711,
+    -18.6336
+   ],
+   [
+    -67.4936,
+    -18.8728
+   ],
+   [
+    -67.3519,
+    -18.8532
+   ],
+   [
+    -67.267,
+    -18.8999
+   ],
+   [
+    -67.2531,
+    -18.9681
+   ],
+   [
+    -67.0487,
+    -19.2081
+   ],
+   [
+    -66.9434,
+    -19.2317
+   ],
+   [
+    -66.7799,
+    -19.1696
+   ],
+   [
+    -66.7753,
+    -18.9021
+   ],
+   [
+    -66.7802,
+    -19.1694
+   ],
+   [
+    -66.9434,
+    -19.2317
+   ],
+   [
+    -67.0617,
+    -19.196
+   ],
+   [
+    -66.9457,
+    -19.2309
+   ],
+   [
+    -66.8666,
+    -19.3504
+   ],
+   [
+    -66.9092,
+    -19.4572
+   ],
+   [
+    -66.7732,
+    -19.6701
+   ],
+   [
+    -66.868,
+    -19.8693
+   ],
+   [
+    -66.8701,
+    -20.0505
+   ],
+   [
+    -66.9488,
+    -20.1642
+   ],
+   [
+    -66.9379,
+    -20.3006
+   ],
+   [
+    -66.824,
+    -20.4628
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 6402,
+    "duration_s": 592,
+    "from": "La Paz",
+    "to": "El Alto"
+   },
+   {
+    "distance_m": 91201,
+    "duration_s": 5542,
+    "from": "El Alto",
+    "to": "Patacamaya"
+   },
+   {
+    "distance_m": 241400,
+    "duration_s": 14375,
+    "from": "Patacamaya",
+    "to": "Oruro"
+   },
+   {
+    "distance_m": 172420,
+    "duration_s": 10371,
+    "from": "Oruro",
+    "to": "Challapata"
+   },
+   {
+    "distance_m": 62496,
+    "duration_s": 3521,
+    "from": "Challapata",
+    "to": "Pampa Aullagas"
+   },
+   {
+    "distance_m": 152803,
+    "duration_s": 9269,
+    "from": "Pampa Aullagas",
+    "to": "Colchani"
+   },
+   {
+    "distance_m": 22690,
+    "duration_s": 1310,
+    "from": "Colchani",
+    "to": "Uyuni"
+   }
+  ]
+ },
+ "selection_tier": "deferred",
+ "slug": "la-paz-and-uyuni",
+ "source_hash": "cb12b132f3cfb3a2",
+ "start": {
+  "country_code": "bo",
+  "geocoded_as": "La Paz, Provincia Pedro Domingo Murillo, La Paz, Bolivia",
+  "label": "La Paz",
+  "lat": -16.49555,
+  "lon": -68.13362,
+  "name": "La Paz",
+  "osm": {
+   "id": 4499870,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "La Paz",
+   "detour_m": 167,
+   "geocoded_as": "El Alto, Provincia Pedro Domingo Murillo, La Paz, Bolivia",
+   "lat": -16.50482,
+   "lon": -68.16243,
+   "name": "El Alto",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 568203308,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A city above La Paz."
+  },
+  {
+   "area": "La Paz",
+   "detour_m": 1195,
+   "geocoded_as": "Patacamaya, Provincia Aroma, La Paz, Bolivia",
+   "lat": -17.23267,
+   "lon": -67.92025,
+   "name": "Patacamaya",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 795493682,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A town for a break on the altiplano."
+  },
+  {
+   "area": "",
+   "detour_m": 82201,
+   "geocoded_as": "Oruro, Bolivia",
+   "lat": -18.66667,
+   "lon": -67.66667,
+   "name": "Oruro",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 395910,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city known for its carnival."
+  },
+  {
+   "area": "Oruro",
+   "detour_m": 825,
+   "geocoded_as": "Challapata, Municipio Challapata, Municipio Eduardo Abaroa, Oruro, Bolivia",
+   "lat": -18.90216,
+   "lon": -66.77505,
+   "name": "Challapata",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 795493512,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A town for fuel and food."
+  },
+  {
+   "area": "Oruro",
+   "detour_m": 39400,
+   "geocoded_as": "Pampa Aullagas, Municipio Aullagas, Ladislao Cabrera, Oruro, Bolivia",
+   "lat": -19.19621,
+   "lon": -67.06176,
+   "name": "Pampa Aullagas",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 796779567,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A volcano on the altiplano."
+  },
+  {
+   "area": "Potosí",
+   "detour_m": 1468,
+   "geocoded_as": "Colchani, Uyuni, Antonio Quijarro, Potosí, Bolivia",
+   "lat": -20.30061,
+   "lon": -66.93782,
+   "name": "Colchani",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 419564767,
+    "kind": "village",
+    "type": "way"
+   },
+   "why": "Salt flats and salt works."
+  }
+ ],
+ "suggested_page": "la-paz-to-uyuni-road-trip",
+ "supporting_queries": [],
+ "title": "Drive from La Paz to Uyuni: Stops Along the Way | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:45:25+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:45:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
