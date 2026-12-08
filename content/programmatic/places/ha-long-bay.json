@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 52672,
+   "drive_s": 3194,
+   "iata": "HPH",
+   "lat": 20.81743,
+   "lon": 106.72432,
+   "name": "Cat Bi International Airport",
+   "size": "large",
+   "straight_km": 37.1
+  },
+  {
+   "drive_m": 55321,
+   "drive_s": 4006,
+   "iata": "VDO",
+   "lat": 21.12069,
+   "lon": 107.41539,
+   "name": "Van Don International Airport",
+   "size": "medium",
+   "straight_km": 43.1
+  },
+  {
+   "drive_m": 182119,
+   "drive_s": 8401,
+   "iata": "HAN",
+   "lat": 21.2212,
+   "lon": 105.807,
+   "name": "Noi Bai International Airport",
+   "size": "large",
+   "straight_km": 135.4
+  }
+ ],
+ "area": "",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 20.90844,
+ "lon": 107.06828,
+ "mentions": [
+  {
+   "best_season": "Spring and autumn suit the north. The south is driest from December to April.",
+   "h1": "Best Places to Visit in Vietnam for Nature Lovers",
+   "item": "Ha Long Bay",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-for-nature-lovers",
+   "role": "list",
+   "why": "Limestone islands rising from the sea, seen by boat."
+  },
+  {
+   "best_season": "February to April is mild and mostly dry across much of the country, which suits children.",
+   "h1": "Best Places to Visit in Vietnam with Kids",
+   "item": "Ha Long Bay",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-with-kids",
+   "role": "list",
+   "why": "Overnight cruises with kayaking and caves feel like an adventure without long walks."
+  },
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Drive from Hanoi to Ha Long Bay: Stops Along the Way",
+   "item": "Ha Long Bay",
+   "kind": "between",
+   "path": "/between/hanoi-and-ha-long-bay",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Ha Long Bay",
+ "osm": [
+  "node:2707025319",
+  "relation:19272141"
+ ],
+ "path": "/places/ha-long-bay",
+ "slug": "ha-long-bay",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 158587,
+   "drive_s": 6822,
+   "lat": 21.02833,
+   "lon": 105.85404,
+   "name": "Hanoi",
+   "straight_km": 126.8
+  },
+  {
+   "drive_m": 174510,
+   "drive_s": 7756,
+   "lat": 20.25725,
+   "lon": 105.97189,
+   "name": "Ninh Binh",
+   "straight_km": 135.2
+  }
+ ]
+}

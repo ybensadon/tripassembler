@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 16732,
+   "drive_s": 1633,
+   "iata": "EDI",
+   "lat": 55.95014,
+   "lon": -3.37229,
+   "name": "Edinburgh Airport",
+   "size": "large",
+   "straight_km": 11.5
+  },
+  {
+   "drive_m": 96325,
+   "drive_s": 4886,
+   "iata": "DND",
+   "lat": 56.4525,
+   "lon": -3.02583,
+   "name": "Dundee Airport",
+   "size": "medium",
+   "straight_km": 56.4
+  },
+  {
+   "drive_m": 92338,
+   "drive_s": 4833,
+   "iata": "GLA",
+   "lat": 55.8719,
+   "lon": -4.43306,
+   "name": "Glasgow Airport",
+   "size": "large",
+   "straight_km": 78.1
+  }
+ ],
+ "area": "",
+ "country": "United Kingdom",
+ "kind": "places",
+ "lat": 55.95335,
+ "lon": -3.18837,
+ "mentions": [
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places to Stop Between Edinburgh and Isle of Skye",
+   "item": "Edinburgh",
+   "kind": "between",
+   "path": "/between/edinburgh-and-isle-of-skye",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "London to Edinburgh Road Trip",
+   "item": "Edinburgh",
+   "kind": "between",
+   "path": "/between/london-and-edinburgh",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Edinburgh",
+ "osm": [
+  "relation:1920901"
+ ],
+ "path": "/places/edinburgh",
+ "slug": "edinburgh",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:09+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 74515,
+   "drive_s": 3992,
+   "lat": 55.86115,
+   "lon": -4.25017,
+   "name": "Glasgow",
+   "straight_km": 67.0
+  },
+  {
+   "drive_m": 252237,
+   "drive_s": 12268,
+   "lat": 57.47901,
+   "lon": -4.22574,
+   "name": "Inverness",
+   "straight_km": 181.1
+  }
+ ]
+}

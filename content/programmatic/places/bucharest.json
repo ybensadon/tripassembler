@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 9082,
+   "drive_s": 889,
+   "iata": "BBU",
+   "lat": 44.50313,
+   "lon": 26.10294,
+   "name": "Bucharest Băneasa Aurel Vlaicu International Airport",
+   "size": "large",
+   "straight_km": 7.4
+  },
+  {
+   "drive_m": 18795,
+   "drive_s": 1708,
+   "iata": "OTP",
+   "lat": 44.57179,
+   "lon": 26.10328,
+   "name": "Bucharest Henri Coandă International Airport",
+   "size": "large",
+   "straight_km": 15.1
+  },
+  {
+   "drive_m": 195510,
+   "drive_s": 12159,
+   "iata": "GHV",
+   "lat": 45.70558,
+   "lon": 25.52287,
+   "name": "Brașov-Ghimbav International Airport",
+   "size": "large",
+   "straight_km": 148.3
+  }
+ ],
+ "area": "",
+ "country": "Romania",
+ "kind": "places",
+ "lat": 44.43614,
+ "lon": 26.10268,
+ "mentions": [
+  {
+   "best_season": "Year-round; summer brings open-air clubs and festivals.",
+   "h1": "Best Places in Eastern Europe for Nightlife",
+   "item": "Bucharest",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-for-nightlife",
+   "role": "list",
+   "why": "Old town clubs and bars packed into a few lively streets."
+  },
+  {
+   "best_season": "May to October; December for snow.",
+   "h1": "Where to Stop Between Bucharest and Brasov",
+   "item": "Bucharest",
+   "kind": "between",
+   "path": "/between/bucharest-and-brasov",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Bucharest",
+ "osm": [
+  "relation:377733"
+ ],
+ "path": "/places/bucharest",
+ "slug": "bucharest",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 180879,
+   "drive_s": 9773,
+   "lat": 45.65251,
+   "lon": 25.61057,
+   "name": "Brașov",
+   "straight_km": 140.7
+  }
+ ]
+}

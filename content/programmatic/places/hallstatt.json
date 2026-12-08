@@ -1,0 +1,139 @@
+{
+ "airports": [
+  {
+   "drive_m": 84035,
+   "drive_s": 4571,
+   "iata": "SZG",
+   "lat": 47.7933,
+   "lon": 13.0043,
+   "name": "Salzburg Airport",
+   "size": "large",
+   "straight_km": 53.0
+  },
+  {
+   "drive_m": 119751,
+   "drive_s": 6465,
+   "iata": "LNZ",
+   "lat": 48.23536,
+   "lon": 14.18813,
+   "name": "Linz-Hörsching Airport",
+   "size": "large",
+   "straight_km": 89.4
+  },
+  {
+   "drive_m": 215289,
+   "drive_s": 10147,
+   "iata": "KLU",
+   "lat": 46.6425,
+   "lon": 14.3377,
+   "name": "Klagenfurt Airport",
+   "size": "large",
+   "straight_km": 113.9
+  }
+ ],
+ "area": "Upper Austria",
+ "country": "Austria",
+ "kind": "places",
+ "lat": 47.53479,
+ "lon": 13.59889,
+ "mentions": [
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Austria for Hiking",
+   "item": "Hallstatt",
+   "kind": "best-places",
+   "path": "/best-places/austria-for-hikers",
+   "role": "list",
+   "why": "Lake trails and the salt mine path above the village."
+  },
+  {
+   "best_season": "December brings Christmas markets and the start of the ski season.",
+   "h1": "Best Places to Visit in Austria in December",
+   "item": "Hallstatt",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-december",
+   "role": "list",
+   "why": "A lake village in winter quiet."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Austria in Summer",
+   "item": "Hallstatt",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-summer",
+   "role": "list",
+   "why": "A lake village between mountains, best early or late in the day."
+  },
+  {
+   "best_season": "December to March. December brings Christmas markets, January and February the best snow.",
+   "h1": "Best Places to Visit in Austria in Winter",
+   "item": "Hallstatt",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-winter",
+   "role": "list",
+   "why": "A lakeside village that looks its best under snow."
+  },
+  {
+   "best_season": "June to September or winter for snow.",
+   "h1": "Best Places in Austria with Kids",
+   "item": "Hallstatt",
+   "kind": "best-places",
+   "path": "/best-places/austria-with-kids",
+   "role": "list",
+   "why": "A salt mine tour with slides inside."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Things to See Between Salzburg and Hallstatt",
+   "item": "Hallstatt",
+   "kind": "between",
+   "path": "/between/salzburg-and-hallstatt",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Hallstatt",
+ "osm": [
+  "relation:546245"
+ ],
+ "path": "/places/hallstatt",
+ "slug": "hallstatt",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:37+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 81288,
+   "drive_s": 4666,
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "straight_km": 50.7
+  },
+  {
+   "drive_m": 225926,
+   "drive_s": 10527,
+   "lat": 46.36842,
+   "lon": 14.11006,
+   "name": "Lake Bled",
+   "straight_km": 135.4
+  },
+  {
+   "drive_m": 212863,
+   "drive_s": 9394,
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "straight_km": 165.2
+  }
+ ]
+}

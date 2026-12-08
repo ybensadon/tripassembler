@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 6703,
+   "drive_s": 642,
+   "iata": "WLG",
+   "lat": -41.32684,
+   "lon": 174.80686,
+   "name": "Wellington International Airport",
+   "size": "large",
+   "straight_km": 4.9
+  },
+  {
+   "drive_m": 136206,
+   "drive_s": 14693,
+   "iata": "BHE",
+   "lat": -41.5183,
+   "lon": 173.87,
+   "name": "Woodbourne Airport",
+   "size": "medium",
+   "straight_km": 79.9
+  },
+  {
+   "drive_m": 147291,
+   "drive_s": 7090,
+   "iata": "PMR",
+   "lat": -40.3206,
+   "lon": 175.617,
+   "name": "Palmerston North Airport",
+   "size": "medium",
+   "straight_km": 128.8
+  }
+ ],
+ "area": "",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -41.2888,
+ "lon": 174.77721,
+ "mentions": [
+  {
+   "best_season": "December to March is summer, with long days for beaches, lakes and walks.",
+   "h1": "Best Places to Visit in New Zealand with Kids",
+   "item": "Wellington",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-with-kids",
+   "role": "list",
+   "why": "The Te Papa museum and a cable car up to the botanic garden."
+  },
+  {
+   "best_season": "November to April for warm, long days.",
+   "h1": "Best Stops Between Auckland and Wellington",
+   "item": "Wellington",
+   "kind": "between",
+   "path": "/between/auckland-and-wellington",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Wellington",
+ "osm": [
+  "node:204648"
+ ],
+ "path": "/places/wellington",
+ "slug": "wellington",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

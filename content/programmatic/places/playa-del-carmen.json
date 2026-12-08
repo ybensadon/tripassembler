@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 35324,
+   "drive_s": 15418,
+   "iata": "CZM",
+   "lat": 20.51492,
+   "lon": -86.92854,
+   "name": "Cozumel International Airport",
+   "size": "large",
+   "straight_km": 21.6
+  },
+  {
+   "drive_m": 54411,
+   "drive_s": 2741,
+   "iata": "CUN",
+   "lat": 21.04082,
+   "lon": -86.87347,
+   "name": "Cancún International Airport",
+   "size": "large",
+   "straight_km": 48.9
+  },
+  {
+   "drive_m": 107530,
+   "drive_s": 5868,
+   "iata": "TQO",
+   "lat": 20.1721,
+   "lon": -87.66027,
+   "name": "Felipe Carrillo Puerto International Airport Tulum",
+   "size": "large",
+   "straight_km": 80.2
+  }
+ ],
+ "area": "Quintana Roo",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 20.64628,
+ "lon": -87.08079,
+ "mentions": [
+  {
+   "best_season": "November to April is the dry season for most of the country.",
+   "h1": "Best Places to Visit in Mexico with Kids",
+   "item": "Playa del Carmen",
+   "kind": "best-places",
+   "path": "/best-places/mexico-with-kids",
+   "role": "list",
+   "why": "Easy beaches and day trips to cenotes and eco parks."
+  },
+  {
+   "best_season": "December to April.",
+   "h1": "Things to Do Between Cancun and Tulum",
+   "item": "Playa del Carmen",
+   "kind": "between",
+   "path": "/between/cancun-and-tulum",
+   "role": "stop",
+   "why": "A beach town with ferries to Cozumel."
+  }
+ ],
+ "name": "Playa del Carmen",
+ "osm": [
+  "relation:6329645"
+ ],
+ "path": "/places/playa-del-carmen",
+ "slug": "playa-del-carmen",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 65457,
+   "drive_s": 3356,
+   "lat": 21.15275,
+   "lon": -86.84258,
+   "name": "Cancún",
+   "straight_km": 61.5
+  },
+  {
+   "drive_m": 96844,
+   "drive_s": 4791,
+   "lat": 20.42965,
+   "lon": -87.65293,
+   "name": "Tulum",
+   "straight_km": 64.3
+  }
+ ]
+}

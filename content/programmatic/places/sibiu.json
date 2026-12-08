@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 5842,
+   "drive_s": 594,
+   "iata": "SBZ",
+   "lat": 45.78584,
+   "lon": 24.08667,
+   "name": "Sibiu International Airport",
+   "size": "large",
+   "straight_km": 5.2
+  },
+  {
+   "drive_m": 109945,
+   "drive_s": 7365,
+   "iata": "TGM",
+   "lat": 46.4677,
+   "lon": 24.4125,
+   "name": "Târgu Mureş Transilvania International Airport",
+   "size": "medium",
+   "straight_km": 77.2
+  },
+  {
+   "drive_m": 137291,
+   "drive_s": 10190,
+   "iata": "GHV",
+   "lat": 45.70558,
+   "lon": 25.52287,
+   "name": "Brașov-Ghimbav International Airport",
+   "size": "large",
+   "straight_km": 106.9
+  }
+ ],
+ "area": "",
+ "country": "Romania",
+ "kind": "places",
+ "lat": 45.79739,
+ "lon": 24.15192,
+ "mentions": [
+  {
+   "best_season": "December is cold, with Christmas markets across the region.",
+   "h1": "Best Places to Visit in Eastern Europe in December",
+   "item": "Sibiu",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-in-december",
+   "role": "list",
+   "why": "A market in the big square."
+  },
+  {
+   "best_season": "December to February for snow in the Carpathians and Christmas markets.",
+   "h1": "Best Places to Visit in Romania in Winter",
+   "item": "Sibiu",
+   "kind": "best-places",
+   "path": "/best-places/romania-in-winter",
+   "role": "list",
+   "why": "One of the best Christmas markets in the region."
+  }
+ ],
+ "name": "Sibiu",
+ "osm": [
+  "relation:9846497"
+ ],
+ "path": "/places/sibiu",
+ "slug": "sibiu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 144352,
+   "drive_s": 9436,
+   "lat": 45.65251,
+   "lon": 25.61057,
+   "name": "Brașov",
+   "straight_km": 114.4
+  }
+ ]
+}

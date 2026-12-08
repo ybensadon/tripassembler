@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 10975,
+   "drive_s": 912,
+   "iata": "NAN",
+   "lat": -17.76182,
+   "lon": 177.43784,
+   "name": "Nadi International Airport",
+   "size": "large",
+   "straight_km": 6.5
+  },
+  {
+   "drive_m": 210313,
+   "drive_s": 12187,
+   "iata": "SUV",
+   "lat": -18.04423,
+   "lon": 178.56149,
+   "name": "Nausori International Airport",
+   "size": "large",
+   "straight_km": 128.8
+  }
+ ],
+ "area": "Western",
+ "country": "Fiji",
+ "kind": "places",
+ "lat": -17.77532,
+ "lon": 177.37776,
+ "mentions": [
+  {
+   "best_season": "May to October, the drier and cooler season.",
+   "h1": "Best Places to Visit in Fiji for First Timers",
+   "item": "Denarau Island",
+   "kind": "best-places",
+   "path": "/best-places/fiji-for-first-timers",
+   "role": "list",
+   "why": "Resorts and the marina where island ferries leave."
+  },
+  {
+   "best_season": "May to October for drier weather and fewer showers.",
+   "h1": "Best Places to Visit in Fiji with Kids",
+   "item": "Denarau Island",
+   "kind": "best-places",
+   "path": "/best-places/fiji-with-kids",
+   "role": "list",
+   "why": "A short transfer from Nadi and plenty of pools."
+  }
+ ],
+ "name": "Denarau Island",
+ "osm": [
+  "relation:15444637"
+ ],
+ "path": "/places/denarau-island",
+ "slug": "denarau-island",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

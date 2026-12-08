@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 6,
+   "drive_s": 1,
+   "iata": "CUK",
+   "lat": 17.73502,
+   "lon": -88.03286,
+   "name": "Caye Caulker Airport",
+   "size": "medium",
+   "straight_km": 1.2
+  },
+  {
+   "drive_m": 6,
+   "drive_s": 1,
+   "iata": "CYC",
+   "lat": 17.68379,
+   "lon": -88.04498,
+   "name": "Caye Chapel Airport",
+   "size": "medium",
+   "straight_km": 6.9
+  },
+  {
+   "drive_m": 7929,
+   "drive_s": 1033,
+   "iata": "SPR",
+   "lat": 17.9139,
+   "lon": -87.9711,
+   "name": "John Greif II Airport",
+   "size": "medium",
+   "straight_km": 19.8
+  }
+ ],
+ "area": "Belize District",
+ "country": "Belize",
+ "kind": "places",
+ "lat": 17.7432,
+ "lon": -88.02503,
+ "mentions": [
+  {
+   "best_season": "Late November to April, the dry season.",
+   "h1": "Where to Go in Belize for Beaches",
+   "item": "Caye Caulker",
+   "kind": "best-places",
+   "path": "/best-places/belize-for-beaches",
+   "role": "list",
+   "why": "A barefoot island pace and The Split for swimming."
+  },
+  {
+   "best_season": "The dry season, roughly February to May, for clear water.",
+   "h1": "Best Places in Belize for Water Sports",
+   "item": "Caye Caulker",
+   "kind": "best-places",
+   "path": "/best-places/belize-for-water-sports",
+   "role": "list",
+   "why": "A small island with water sports."
+  }
+ ],
+ "name": "Caye Caulker",
+ "osm": [
+  "relation:11520785"
+ ],
+ "path": "/places/caye-caulker",
+ "slug": "caye-caulker",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:15+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

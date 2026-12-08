@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 137472,
+   "drive_s": 6504,
+   "iata": "HPH",
+   "lat": 20.81743,
+   "lon": 106.72432,
+   "name": "Cat Bi International Airport",
+   "size": "large",
+   "straight_km": 100.1
+  },
+  {
+   "drive_m": 121497,
+   "drive_s": 5974,
+   "iata": "HAN",
+   "lat": 21.2212,
+   "lon": 105.807,
+   "name": "Noi Bai International Airport",
+   "size": "large",
+   "straight_km": 108.5
+  },
+  {
+   "drive_m": 197128,
+   "drive_s": 9898,
+   "iata": "VII",
+   "lat": 18.7376,
+   "lon": 105.671,
+   "name": "Vinh Airport",
+   "size": "medium",
+   "straight_km": 171.9
+  }
+ ],
+ "area": "Ninh Bình Province",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 20.25725,
+ "lon": 105.97189,
+ "mentions": [
+  {
+   "best_season": "Spring and autumn suit the north. The south is driest from December to April.",
+   "h1": "Best Places to Visit in Vietnam for Nature Lovers",
+   "item": "Ninh Bình",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-for-nature-lovers",
+   "role": "list",
+   "why": "Boat rides through karst landscapes and rice fields."
+  },
+  {
+   "best_season": "February to April is mild and mostly dry across much of the country, which suits children.",
+   "h1": "Best Places to Visit in Vietnam with Kids",
+   "item": "Ninh Binh",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-with-kids",
+   "role": "list",
+   "why": "Rowing boats through limestone karsts and flat cycling paths between rice fields."
+  },
+  {
+   "best_season": "February to April is the driest stretch along most of the route.",
+   "h1": "Vietnam Road Trip: Hanoi to Ho Chi Minh City",
+   "item": "Ninh Binh",
+   "kind": "between",
+   "path": "/between/hanoi-and-ho-chi-minh-city",
+   "role": "stop",
+   "why": "Limestone karsts and river boat rides."
+  },
+  {
+   "best_season": "February to April and September to November.",
+   "h1": "What to See Between Hanoi and Ninh Binh",
+   "item": "Ninh Binh",
+   "kind": "between",
+   "path": "/between/hanoi-and-ninh-binh",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Ninh Binh",
+ "osm": [
+  "relation:19539208"
+ ],
+ "path": "/places/ninh-binh",
+ "slug": "ninh-binh",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 94335,
+   "drive_s": 4543,
+   "lat": 21.02833,
+   "lon": 105.85404,
+   "name": "Hanoi",
+   "straight_km": 86.6
+  },
+  {
+   "drive_m": 177730,
+   "drive_s": 7889,
+   "lat": 20.94544,
+   "lon": 107.10731,
+   "name": "Ha Long Bay",
+   "straight_km": 140.8
+  }
+ ]
+}

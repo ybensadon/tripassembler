@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 53739,
+   "drive_s": 3016,
+   "iata": "PRM",
+   "lat": 37.1493,
+   "lon": -8.58396,
+   "name": "Portimão Airport",
+   "size": "medium",
+   "straight_km": 35.4
+  },
+  {
+   "drive_m": 121135,
+   "drive_s": 6375,
+   "iata": "FAO",
+   "lat": 37.01591,
+   "lon": -7.97094,
+   "name": "Faro - Gago Coutinho International Airport",
+   "size": "large",
+   "straight_km": 86.2
+  },
+  {
+   "drive_m": 342153,
+   "drive_s": 13988,
+   "iata": "CAT",
+   "lat": 38.725,
+   "lon": -9.35523,
+   "name": "Cascais Airport",
+   "size": "medium",
+   "straight_km": 194.4
+  }
+ ],
+ "area": "Faro",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 37.00783,
+ "lon": -8.94192,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm days and quiet beaches.",
+   "h1": "Best Places in the Algarve for Couples",
+   "item": "Sagres",
+   "kind": "best-places",
+   "path": "/best-places/algarve-for-couples",
+   "role": "list",
+   "why": "Wild cliffs at the southwest tip."
+  },
+  {
+   "best_season": "October to May.",
+   "h1": "Best Places in the Algarve for Hikers",
+   "item": "Sagres",
+   "kind": "best-places",
+   "path": "/best-places/algarve-for-hikers",
+   "role": "list",
+   "why": "Coastal walks to the cape at the southwest tip."
+  }
+ ],
+ "name": "Sagres",
+ "osm": [
+  "relation:6431749"
+ ],
+ "path": "/places/sagres",
+ "slug": "sagres",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 33364,
+   "drive_s": 2145,
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "straight_km": 26.1
+  },
+  {
+   "drive_m": 117370,
+   "drive_s": 5453,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "straight_km": 89.4
+  },
+  {
+   "drive_m": 117370,
+   "drive_s": 5453,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Algarve",
+   "straight_km": 89.4
+  }
+ ]
+}

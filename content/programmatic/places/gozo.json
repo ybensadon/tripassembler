@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 41161,
+   "drive_s": 4516,
+   "iata": "MLA",
+   "lat": 35.84593,
+   "lon": 14.49155,
+   "name": "Malta International Airport",
+   "size": "large",
+   "straight_km": 30.7
+  },
+  {
+   "drive_m": 170196,
+   "drive_s": 13611,
+   "iata": "CIY",
+   "lat": 36.99583,
+   "lon": 14.60889,
+   "name": "Comiso Airport",
+   "size": "medium",
+   "straight_km": 110.1
+  },
+  {
+   "drive_m": 499524,
+   "drive_s": 180914,
+   "iata": "LMP",
+   "lat": 35.4979,
+   "lon": 12.6181,
+   "name": "Lampedusa Airport",
+   "size": "medium",
+   "straight_km": 160.1
+  }
+ ],
+ "area": "",
+ "country": "Malta",
+ "kind": "places",
+ "lat": 36.04678,
+ "lon": 14.25826,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October for a warm sea and fewer crowds.",
+   "h1": "Best Places to Visit in Malta for Couples",
+   "item": "Gozo",
+   "kind": "best-places",
+   "path": "/best-places/malta-for-couples",
+   "role": "list",
+   "why": "A slower island with coves, cliffs and countryside."
+  },
+  {
+   "best_season": "June to October for warm, clear water.",
+   "h1": "Best Places in Malta for Water Sports",
+   "item": "Gozo",
+   "kind": "best-places",
+   "path": "/best-places/malta-for-water-sports",
+   "role": "list",
+   "why": "Diving around the island's caves and reefs."
+  }
+ ],
+ "name": "Gozo",
+ "osm": [
+  "relation:9353903"
+ ],
+ "path": "/places/gozo",
+ "slug": "gozo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

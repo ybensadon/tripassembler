@@ -1,0 +1,122 @@
+{
+ "airports": [
+  {
+   "drive_m": 87994,
+   "drive_s": 7264,
+   "iata": "HRI",
+   "lat": 6.28388,
+   "lon": 81.12416,
+   "name": "Mattala Rajapaksa International Airport",
+   "size": "medium",
+   "straight_km": 66.1
+  },
+  {
+   "drive_m": 168188,
+   "drive_s": 11600,
+   "iata": "BTC",
+   "lat": 7.70507,
+   "lon": 81.67716,
+   "name": "Batticaloa International Airport",
+   "size": "medium",
+   "straight_km": 115.5
+  },
+  {
+   "drive_m": 191376,
+   "drive_s": 11076,
+   "iata": "KCT",
+   "lat": 5.99368,
+   "lon": 80.3203,
+   "name": "Koggala Airport",
+   "size": "medium",
+   "straight_km": 126.7
+  }
+ ],
+ "area": "Uva Province",
+ "country": "Sri Lanka",
+ "kind": "places",
+ "lat": 6.87361,
+ "lon": 81.04899,
+ "mentions": [
+  {
+   "best_season": "December to April for the south and hill country.",
+   "h1": "Best Places in Sri Lanka for Couples",
+   "item": "Ella",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-couples",
+   "role": "list",
+   "why": "Tea hill views, Nine Arch Bridge and sunrise hikes."
+  },
+  {
+   "best_season": "December to April for the south coast; May to September for the east.",
+   "h1": "Best Places in Sri Lanka for Digital Nomads",
+   "item": "Ella",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-digital-nomads",
+   "role": "list",
+   "why": "Hill views and slow days."
+  },
+  {
+   "best_season": "December to April for the south and west; May to September for the east coast.",
+   "h1": "Best Places in Sri Lanka for Solo Travelers",
+   "item": "Ella",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-solo-travelers",
+   "role": "list",
+   "why": "Hill walks and a social backpacker scene."
+  },
+  {
+   "best_season": "December to April for the south and west.",
+   "h1": "Best Places to Visit in Sri Lanka for Families",
+   "item": "Ella",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-with-kids",
+   "role": "list",
+   "why": "Train rides and short walks."
+  },
+  {
+   "best_season": "January to April for drier weather in the hills.",
+   "h1": "Places to Stop Between Kandy and Ella",
+   "item": "Ella",
+   "kind": "between",
+   "path": "/between/kandy-and-ella",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Ella",
+ "osm": [
+  "node:41626831"
+ ],
+ "path": "/places/ella",
+ "slug": "ella",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 133661,
+   "drive_s": 9634,
+   "lat": 7.29312,
+   "lon": 80.63504,
+   "name": "Kandy",
+   "straight_km": 65.3
+  },
+  {
+   "drive_m": 206228,
+   "drive_s": 13154,
+   "lat": 6.93886,
+   "lon": 79.8542,
+   "name": "Colombo",
+   "straight_km": 132.1
+  }
+ ]
+}

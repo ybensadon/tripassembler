@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 45918,
+   "drive_s": 2702,
+   "iata": "AKJ",
+   "lat": 43.6708,
+   "lon": 142.44701,
+   "name": "Asahikawa Airport",
+   "size": "medium",
+   "straight_km": 36.9
+  },
+  {
+   "drive_m": 129829,
+   "drive_s": 6262,
+   "iata": "CTS",
+   "lat": 42.77475,
+   "lon": 141.69041,
+   "name": "New Chitose Airport",
+   "size": "large",
+   "straight_km": 84.6
+  },
+  {
+   "drive_m": 115033,
+   "drive_s": 6067,
+   "iata": "OKD",
+   "lat": 43.11745,
+   "lon": 141.38134,
+   "name": "Sapporo Okadama Airport",
+   "size": "medium",
+   "straight_km": 85.0
+  }
+ ],
+ "area": "Hokkaido Region",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 43.34231,
+ "lon": 142.3835,
+ "mentions": [
+  {
+   "best_season": "December to March, with the deepest powder in January and February.",
+   "h1": "Best Places in Hokkaido for Skiing",
+   "item": "Furano",
+   "kind": "best-places",
+   "path": "/best-places/hokkaido-for-skiing",
+   "role": "list",
+   "why": "A quieter town with long runs."
+  },
+  {
+   "best_season": "December to March, with the deepest snow from January to February.",
+   "h1": "Best Places to Visit in Hokkaido in Winter",
+   "item": "Furano",
+   "kind": "best-places",
+   "path": "/best-places/hokkaido-in-winter",
+   "role": "list",
+   "why": "Skiing with a relaxed town feel in central Hokkaido."
+  }
+ ],
+ "name": "Furano",
+ "osm": [
+  "relation:4064385"
+ ],
+ "path": "/places/furano",
+ "slug": "furano",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

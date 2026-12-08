@@ -1,0 +1,58 @@
+{
+ "airports": [
+  {
+   "drive_m": 4036,
+   "drive_s": 1233,
+   "iata": "FEN",
+   "lat": -3.85453,
+   "lon": -32.42302,
+   "name": "Fernando de Noronha Airport",
+   "size": "medium",
+   "straight_km": 0.4
+  }
+ ],
+ "area": "Pernambuco",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -3.85375,
+ "lon": -32.4198,
+ "mentions": [
+  {
+   "best_season": "September to March for most of the coast. The northeast stays warm year-round.",
+   "h1": "Best Places to Visit in Brazil for Beaches",
+   "item": "Fernando de Noronha",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-beaches",
+   "role": "list",
+   "why": "A protected island chain with clear water and sea turtles."
+  },
+  {
+   "best_season": "Depends on the region; the Pantanal is best from July to October.",
+   "h1": "Best Places in Brazil for Nature Lovers",
+   "item": "Fernando de Noronha",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nature-lovers",
+   "role": "list",
+   "why": "Island marine life."
+  }
+ ],
+ "name": "Fernando de Noronha",
+ "osm": [
+  "relation:303650"
+ ],
+ "path": "/places/fernando-de-noronha",
+ "slug": "fernando-de-noronha",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

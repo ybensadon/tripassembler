@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 14015,
+   "drive_s": 949,
+   "iata": "INV",
+   "lat": 57.5425,
+   "lon": -4.0475,
+   "name": "Inverness Airport",
+   "size": "medium",
+   "straight_km": 12.8
+  },
+  {
+   "drive_m": 163424,
+   "drive_s": 8482,
+   "iata": "ABZ",
+   "lat": 57.2019,
+   "lon": -2.19778,
+   "name": "Aberdeen International Airport",
+   "size": "large",
+   "straight_km": 125.5
+  },
+  {
+   "drive_m": 170970,
+   "drive_s": 9038,
+   "iata": "WIC",
+   "lat": 58.4589,
+   "lon": -3.09306,
+   "name": "Wick John O'Groats Airport",
+   "size": "medium",
+   "straight_km": 127.8
+  }
+ ],
+ "area": "Scotland",
+ "country": "United Kingdom",
+ "kind": "places",
+ "lat": 57.47901,
+ "lon": -4.22574,
+ "mentions": [
+  {
+   "best_season": "May to September for longer days and open roads.",
+   "h1": "Best Places to Visit in the Scottish Highlands",
+   "item": "Inverness",
+   "kind": "best-places",
+   "path": "/best-places/scottish-highlands",
+   "role": "list",
+   "why": "A base on the River Ness."
+  },
+  {
+   "best_season": "May to September for long days in the Highlands.",
+   "h1": "Places to Stop Between Glasgow and Inverness",
+   "item": "Inverness",
+   "kind": "between",
+   "path": "/between/glasgow-and-inverness",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Inverness",
+ "osm": [
+  "node:21063119"
+ ],
+ "path": "/places/inverness",
+ "slug": "inverness",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 182567,
+   "drive_s": 9549,
+   "lat": 57.41305,
+   "lon": -6.19445,
+   "name": "Isle of Skye",
+   "straight_km": 118.0
+  },
+  {
+   "drive_m": 272176,
+   "drive_s": 12547,
+   "lat": 55.86115,
+   "lon": -4.25017,
+   "name": "Glasgow",
+   "straight_km": 179.9
+  },
+  {
+   "drive_m": 252114,
+   "drive_s": 12247,
+   "lat": 55.95335,
+   "lon": -3.18837,
+   "name": "Edinburgh",
+   "straight_km": 181.1
+  }
+ ]
+}

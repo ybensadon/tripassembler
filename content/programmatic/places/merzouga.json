@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 121002,
+   "drive_s": 7541,
+   "iata": "ERH",
+   "lat": 31.9475,
+   "lon": -4.39833,
+   "name": "Moulay Ali Cherif Airport",
+   "size": "medium",
+   "straight_km": 101.0
+  },
+  {
+   "drive_m": 2096765,
+   "drive_s": 172419,
+   "iata": "CBH",
+   "lat": 31.6457,
+   "lon": -2.26986,
+   "name": "Béchar Boudghene Ben Ali Lotfi Airport",
+   "size": "medium",
+   "straight_km": 176.4
+  },
+  {
+   "drive_m": 300446,
+   "drive_s": 21433,
+   "iata": "OZG",
+   "lat": 30.26579,
+   "lon": -5.86081,
+   "name": "Zagora Airport",
+   "size": "large",
+   "straight_km": 199.5
+  }
+ ],
+ "area": "Drâa-Tafilalet",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 31.09992,
+ "lon": -4.01409,
+ "mentions": [
+  {
+   "best_season": "December is cool, with sunny days in the south and cold nights in the desert and mountains.",
+   "h1": "Best Places to Visit in Morocco in December",
+   "item": "Merzouga",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-december",
+   "role": "list",
+   "why": "Desert camps under clear skies."
+  },
+  {
+   "best_season": "January is the coolest month, with sunny days in the south and snow in the High Atlas.",
+   "h1": "Best Places to Visit in Morocco in January",
+   "item": "Merzouga",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-january",
+   "role": "list",
+   "why": "Cold, clear desert nights."
+  },
+  {
+   "best_season": "March to May and October to November for comfortable temperatures.",
+   "h1": "Best Places to Visit in Morocco with Kids",
+   "item": "Merzouga",
+   "kind": "best-places",
+   "path": "/best-places/morocco-with-kids",
+   "role": "list",
+   "why": "Camel rides and a night under the stars in the dunes."
+  },
+  {
+   "best_season": "March to May and October to November, avoiding summer heat.",
+   "h1": "Where to Stop Between Marrakech and Merzouga",
+   "item": "Merzouga",
+   "kind": "between",
+   "path": "/between/marrakech-and-merzouga",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Merzouga",
+ "osm": [
+  "node:3901504169"
+ ],
+ "path": "/places/merzouga",
+ "slug": "merzouga",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

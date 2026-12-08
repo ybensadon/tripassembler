@@ -1,0 +1,130 @@
+{
+ "airports": [
+  {
+   "drive_m": 66171,
+   "drive_s": 3253,
+   "iata": "ZRH",
+   "lat": 47.45806,
+   "lon": 8.54806,
+   "name": "Zürich Airport",
+   "size": "large",
+   "straight_km": 48.7
+  },
+  {
+   "drive_m": 123765,
+   "drive_s": 5451,
+   "iata": "BRN",
+   "lat": 46.91274,
+   "lon": 7.49882,
+   "name": "Bern Airport",
+   "size": "medium",
+   "straight_km": 63.1
+  },
+  {
+   "drive_m": 104968,
+   "drive_s": 4754,
+   "iata": "BSL",
+   "lat": 47.60068,
+   "lon": 7.52112,
+   "name": "EuroAirport Basel–Mulhouse–Freiburg",
+   "size": "large",
+   "straight_km": 85.0
+  }
+ ],
+ "area": "",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 47.05214,
+ "lon": 8.30581,
+ "mentions": [
+  {
+   "best_season": "June to September for mountains; December to March for snow.",
+   "h1": "Best Places to Visit in Switzerland for First Timers",
+   "item": "Lucerne",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-for-first-timers",
+   "role": "list",
+   "why": "A lake city with a covered bridge."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Switzerland in Summer",
+   "item": "Lucerne",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-in-summer",
+   "role": "list",
+   "why": "Lake cruises and mountain trips to Pilatus or Rigi."
+  },
+  {
+   "best_season": "December to March for snow; Christmas markets run through December.",
+   "h1": "Best Places to Visit in Switzerland in Winter for Non Skiers",
+   "item": "Lucerne",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-in-winter-for-non-skiers",
+   "role": "list",
+   "why": "A compact old town, lake cruises and a Christmas market in December."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Things to See Between Lucerne and Interlaken",
+   "item": "Lucerne",
+   "kind": "between",
+   "path": "/between/lucerne-and-interlaken",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Zurich to Zermatt Road Trip",
+   "item": "Lucerne",
+   "kind": "between",
+   "path": "/between/zurich-and-zermatt",
+   "role": "stop",
+   "why": "A covered bridge."
+  }
+ ],
+ "name": "Lucerne",
+ "osm": [
+  "relation:1682891"
+ ],
+ "path": "/places/lucerne",
+ "slug": "lucerne",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:15+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 51497,
+   "drive_s": 2426,
+   "lat": 47.37445,
+   "lon": 8.54104,
+   "name": "Zurich",
+   "straight_km": 40.0
+  },
+  {
+   "drive_m": 69848,
+   "drive_s": 4139,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 53.1
+  },
+  {
+   "drive_m": 189088,
+   "drive_s": 10995,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 116.7
+  }
+ ]
+}

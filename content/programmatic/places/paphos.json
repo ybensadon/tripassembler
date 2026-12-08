@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 9737,
+   "drive_s": 1144,
+   "iata": "PFO",
+   "lat": 34.718,
+   "lon": 32.4857,
+   "name": "Paphos International Airport",
+   "size": "large",
+   "straight_km": 8.5
+  },
+  {
+   "drive_m": 179244,
+   "drive_s": 9542,
+   "iata": "ECN",
+   "lat": 35.15306,
+   "lon": 33.50735,
+   "name": "Ercan International Airport",
+   "size": "large",
+   "straight_km": 107.4
+  },
+  {
+   "drive_m": 133932,
+   "drive_s": 6484,
+   "iata": "LCA",
+   "lat": 34.8751,
+   "lon": 33.6249,
+   "name": "Larnaca International Airport",
+   "size": "large",
+   "straight_km": 110.3
+  }
+ ],
+ "area": "Cyprus",
+ "country": "Cyprus",
+ "kind": "places",
+ "lat": 34.7744,
+ "lon": 32.42316,
+ "mentions": [
+  {
+   "best_season": "June to September for swimming. May and October are warm and quieter.",
+   "h1": "Where to Go in Cyprus for a Beach Holiday",
+   "item": "Paphos",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-beaches",
+   "role": "list",
+   "why": "Coral Bay and small town beaches near the harbor."
+  },
+  {
+   "best_season": "April to June and September to October for warm days without the summer peak.",
+   "h1": "Best Places to Visit in Cyprus for Couples",
+   "item": "Paphos",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-couples",
+   "role": "list",
+   "why": "Harbor sunsets and ancient mosaics."
+  },
+  {
+   "best_season": "May to October for open-air clubs and beach bars.",
+   "h1": "Best Places in Cyprus for Nightlife",
+   "item": "Paphos",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-nightlife",
+   "role": "list",
+   "why": "Bar Street and seafront clubs."
+  },
+  {
+   "best_season": "December is mild by the coast, with rain on some days and snow possible on the Troodos peaks.",
+   "h1": "Best Places to Visit in Cyprus in December",
+   "item": "Paphos",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-in-december",
+   "role": "list",
+   "why": "Mild days by the harbor and ancient mosaics."
+  },
+  {
+   "best_season": "May, June and September for warm days without peak heat.",
+   "h1": "Best Places to Visit in Cyprus with Kids",
+   "item": "Paphos",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-with-kids",
+   "role": "list",
+   "why": "Mosaics and a harbor."
+  }
+ ],
+ "name": "Paphos",
+ "osm": [
+  "relation:533386"
+ ],
+ "path": "/places/paphos",
+ "slug": "paphos",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

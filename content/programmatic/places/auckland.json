@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 20327,
+   "drive_s": 1580,
+   "iata": "AKL",
+   "lat": -37.01199,
+   "lon": 174.78633,
+   "name": "Auckland International Airport",
+   "size": "large",
+   "straight_km": 17.9
+  },
+  {
+   "drive_m": 138427,
+   "drive_s": 6213,
+   "iata": "HLZ",
+   "lat": -37.86696,
+   "lon": 175.33195,
+   "name": "Hamilton International Airport",
+   "size": "medium",
+   "straight_km": 123.5
+  },
+  {
+   "drive_m": 163278,
+   "drive_s": 8336,
+   "iata": "WRE",
+   "lat": -35.76925,
+   "lon": 174.36371,
+   "name": "Whangarei Airport",
+   "size": "medium",
+   "straight_km": 125.6
+  }
+ ],
+ "area": "",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -36.85209,
+ "lon": 174.76318,
+ "mentions": [
+  {
+   "best_season": "December to March for summer.",
+   "h1": "Best Places to Visit in New Zealand for First Timers",
+   "item": "Auckland",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-first-timers",
+   "role": "list",
+   "why": "A harbor city with ferries, volcanic cones and beaches."
+  },
+  {
+   "best_season": "November to April for warm, long days.",
+   "h1": "Best Stops Between Auckland and Wellington",
+   "item": "Auckland",
+   "kind": "between",
+   "path": "/between/auckland-and-wellington",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Auckland",
+ "osm": [
+  "node:292806332"
+ ],
+ "path": "/places/auckland",
+ "slug": "auckland",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

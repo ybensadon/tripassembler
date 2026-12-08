@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 4674,
+   "drive_s": 427,
+   "iata": "OMO",
+   "lat": 43.28249,
+   "lon": 17.8461,
+   "name": "Mostar International Airport",
+   "size": "large",
+   "straight_km": 4.5
+  },
+  {
+   "drive_m": 135243,
+   "drive_s": 8557,
+   "iata": "SJJ",
+   "lat": 43.8246,
+   "lon": 18.3315,
+   "name": "Sarajevo International Airport",
+   "size": "large",
+   "straight_km": 72.4
+  },
+  {
+   "drive_m": 157532,
+   "drive_s": 10477,
+   "iata": "DBV",
+   "lat": 42.56225,
+   "lon": 18.26554,
+   "name": "Dubrovnik Ruđer Bošković Airport",
+   "size": "large",
+   "straight_km": 83.1
+  }
+ ],
+ "area": "Federation of Bosnia and Herzegovina",
+ "country": "Bosnia and Herzegovina",
+ "kind": "places",
+ "lat": 43.25759,
+ "lon": 17.89044,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October for mild weather.",
+   "h1": "Best Places to Visit in Bosnia and Herzegovina",
+   "item": "Blagaj",
+   "kind": "best-places",
+   "path": "/best-places/bosnia-and-herzegovina",
+   "role": "list",
+   "why": "A dervish house at the source of a river."
+  },
+  {
+   "best_season": "April to October, with spring and autumn the most comfortable.",
+   "h1": "Where to Stop Between Sarajevo and Mostar",
+   "item": "Blagaj",
+   "kind": "between",
+   "path": "/between/sarajevo-and-mostar",
+   "role": "stop",
+   "why": "A Dervish house at a spring below cliffs."
+  }
+ ],
+ "name": "Blagaj",
+ "osm": [
+  "node:311844401"
+ ],
+ "path": "/places/blagaj",
+ "slug": "blagaj",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 139718,
+   "drive_s": 8912,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 69.7
+  },
+  {
+   "drive_m": 136817,
+   "drive_s": 8619,
+   "lat": 43.85707,
+   "lon": 18.41261,
+   "name": "Sarajevo",
+   "straight_km": 78.8
+  },
+  {
+   "drive_m": 180178,
+   "drive_s": 13215,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 117.2
+  }
+ ]
+}

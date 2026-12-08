@@ -1,0 +1,130 @@
+{
+ "airports": [
+  {
+   "drive_m": 51027,
+   "drive_s": 2736,
+   "iata": "BRN",
+   "lat": 46.91274,
+   "lon": 7.49882,
+   "name": "Bern Airport",
+   "size": "medium",
+   "straight_km": 37.3
+  },
+  {
+   "drive_m": 133423,
+   "drive_s": 6959,
+   "iata": "ZRH",
+   "lat": 47.45806,
+   "lon": 8.54806,
+   "name": "Zürich Airport",
+   "size": "large",
+   "straight_km": 100.5
+  },
+  {
+   "drive_m": 157423,
+   "drive_s": 7175,
+   "iata": "BSL",
+   "lat": 47.60068,
+   "lon": 7.52112,
+   "name": "EuroAirport Basel–Mulhouse–Freiburg",
+   "size": "large",
+   "straight_km": 104.9
+  }
+ ],
+ "area": "Bern",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 46.68552,
+ "lon": 7.85851,
+ "mentions": [
+  {
+   "best_season": "June to September for mountains; December to March for snow.",
+   "h1": "Best Places to Visit in Switzerland for First Timers",
+   "item": "Interlaken",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-for-first-timers",
+   "role": "list",
+   "why": "A base for the Jungfrau region."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Switzerland in Summer",
+   "item": "Interlaken",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-in-summer",
+   "role": "list",
+   "why": "Lakes and peaks."
+  },
+  {
+   "best_season": "December to March for snow; Christmas markets run through December.",
+   "h1": "Best Places to Visit in Switzerland in Winter for Non Skiers",
+   "item": "Interlaken",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-in-winter-for-non-skiers",
+   "role": "list",
+   "why": "A base for the Jungfraujoch railway and winter boat trips on the lakes."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Things to See Between Lucerne and Interlaken",
+   "item": "Interlaken",
+   "kind": "between",
+   "path": "/between/lucerne-and-interlaken",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Zurich to Zermatt Road Trip",
+   "item": "Interlaken",
+   "kind": "between",
+   "path": "/between/zurich-and-zermatt",
+   "role": "stop",
+   "why": "Lakes and mountain trips."
+  }
+ ],
+ "name": "Interlaken",
+ "osm": [
+  "relation:1682493"
+ ],
+ "path": "/places/interlaken",
+ "slug": "interlaken",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:06+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 69344,
+   "drive_s": 4115,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 53.1
+  },
+  {
+   "drive_m": 152237,
+   "drive_s": 9722,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 69.0
+  },
+  {
+   "drive_m": 118749,
+   "drive_s": 6132,
+   "lat": 47.37445,
+   "lon": 8.54104,
+   "name": "Zurich",
+   "straight_km": 92.4
+  }
+ ]
+}

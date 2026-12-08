@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 53968,
+   "drive_s": 4729,
+   "iata": "GIG",
+   "lat": -22.81,
+   "lon": -43.25056,
+   "name": "Rio de Janeiro Galeão – Tom Jobim International Airport",
+   "size": "large",
+   "straight_km": 26.1
+  },
+  {
+   "drive_m": 62943,
+   "drive_s": 5272,
+   "iata": "SDU",
+   "lat": -22.9104,
+   "lon": -43.16282,
+   "name": "Santos Dumont Airport",
+   "size": "large",
+   "straight_km": 31.0
+  },
+  {
+   "drive_m": 203108,
+   "drive_s": 12537,
+   "iata": "JDF",
+   "lat": -21.79148,
+   "lon": -43.38607,
+   "name": "Francisco de Assis Airport",
+   "size": "medium",
+   "straight_km": 127.8
+  }
+ ],
+ "area": "",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -22.93815,
+ "lon": -43.46384,
+ "mentions": [
+  {
+   "best_season": "Year-round; the south is cooler from June to August and the northeast is sunny most months.",
+   "h1": "Best Places in Brazil for Digital Nomads",
+   "item": "Rio de Janeiro",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-digital-nomads",
+   "role": "list",
+   "why": "Beach neighborhoods with plenty of cafés and coworking."
+  },
+  {
+   "best_season": "September to November and March to May avoid the busiest peaks and much of the heat.",
+   "h1": "Best Places to Visit in Brazil for First Timers",
+   "item": "Rio de Janeiro",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-first-timers",
+   "role": "list",
+   "why": "Sugarloaf, Christ the Redeemer and beach life in one city."
+  },
+  {
+   "best_season": "Year-round; Carnival in February or March is the biggest party.",
+   "h1": "Best Places in Brazil for Nightlife",
+   "item": "Rio de Janeiro",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nightlife",
+   "role": "list",
+   "why": "Lapa's samba bars."
+  }
+ ],
+ "name": "Rio de Janeiro",
+ "osm": [
+  "relation:2697338"
+ ],
+ "path": "/places/rio-de-janeiro",
+ "slug": "rio-de-janeiro",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

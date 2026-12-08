@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 18063,
+   "drive_s": 1352,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 12.3
+  },
+  {
+   "drive_m": 152413,
+   "drive_s": 19006,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 125.4
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.6399,
+ "lon": 115.1436,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season for most islands.",
+   "h1": "Best Places in Indonesia for Solo Travelers",
+   "item": "Canggu",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-solo-travelers",
+   "role": "list",
+   "why": "Surf breaks, co-working cafés and hostels that make it easy to meet people."
+  },
+  {
+   "best_season": "Year-round; plan around the wet seasons, which vary across the region.",
+   "h1": "Best Places in Southeast Asia for Digital Nomads",
+   "item": "Canggu",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-digital-nomads",
+   "role": "list",
+   "why": "Surf in the morning and work in cafés."
+  }
+ ],
+ "name": "Canggu",
+ "osm": [
+  "relation:17840125"
+ ],
+ "path": "/places/canggu",
+ "slug": "canggu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:09+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

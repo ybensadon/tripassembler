@@ -1,0 +1,88 @@
+{
+ "airports": [
+  {
+   "drive_m": 173199,
+   "drive_s": 13847,
+   "iata": "NYK",
+   "lat": -0.06235,
+   "lon": 37.0413,
+   "name": "Nanyuki Civil Airport",
+   "size": "medium",
+   "straight_km": 111.2
+  },
+  {
+   "drive_m": 165981,
+   "drive_s": 14225,
+   "iata": "EDL",
+   "lat": 0.40446,
+   "lon": 35.2389,
+   "name": "Eldoret International Airport",
+   "size": "large",
+   "straight_km": 127.4
+  },
+  {
+   "drive_m": 156705,
+   "drive_s": 11913,
+   "iata": "WIL",
+   "lat": -1.32172,
+   "lon": 36.8148,
+   "name": "Nairobi Wilson Airport",
+   "size": "medium",
+   "straight_km": 133.6
+  }
+ ],
+ "area": "Nakuru",
+ "country": "Kenya",
+ "kind": "places",
+ "lat": -0.36466,
+ "lon": 36.0884,
+ "mentions": [
+  {
+   "best_season": "July to October for the migration; January to February is also dry.",
+   "h1": "Best Places to Visit in Kenya for Safari",
+   "item": "Lake Nakuru National Park",
+   "kind": "best-places",
+   "path": "/best-places/kenya-for-wildlife",
+   "role": "list",
+   "why": "Rhinos and lakeshore birds."
+  },
+  {
+   "best_season": "June to October for dry weather. Shoulder months can mean quieter parks.",
+   "h1": "Best Places to Visit in Kenya on a Budget",
+   "item": "Lake Nakuru National Park",
+   "kind": "best-places",
+   "path": "/best-places/kenya-on-a-budget",
+   "role": "list",
+   "why": "A compact lake park known for rhino and flamingos."
+  }
+ ],
+ "name": "Lake Nakuru National Park",
+ "osm": [
+  "way:16867395",
+  "way:83903601"
+ ],
+ "path": "/places/lake-nakuru-national-park",
+ "slug": "lake-nakuru-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 152281,
+   "drive_s": 11515,
+   "lat": -1.289,
+   "lon": 36.81728,
+   "name": "Nairobi",
+   "straight_km": 130.9
+  }
+ ]
+}

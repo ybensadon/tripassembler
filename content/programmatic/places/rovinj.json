@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 45202,
+   "drive_s": 5889,
+   "iata": "PUY",
+   "lat": 44.8935,
+   "lon": 13.9222,
+   "name": "Pula Airport",
+   "size": "large",
+   "straight_km": 30.9
+  },
+  {
+   "drive_m": 115019,
+   "drive_s": 6330,
+   "iata": "RJK",
+   "lat": 45.21638,
+   "lon": 14.57085,
+   "name": "Rijeka Airport",
+   "size": "large",
+   "straight_km": 74.9
+  },
+  {
+   "drive_m": 147343,
+   "drive_s": 7821,
+   "iata": "TRS",
+   "lat": 45.82786,
+   "lon": 13.46667,
+   "name": "Trieste Airport",
+   "size": "large",
+   "straight_km": 83.9
+  }
+ ],
+ "area": "Istria County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 45.08258,
+ "lon": 13.63435,
+ "mentions": [
+  {
+   "best_season": "June to September for swimming. Late May and early October are quieter and still warm.",
+   "h1": "Best Places to Visit in Croatia for Beaches",
+   "item": "Rovinj",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-beaches",
+   "role": "list",
+   "why": "Rocky Istrian coves and a pretty old town."
+  },
+  {
+   "best_season": "May, June and September.",
+   "h1": "Best Places in Croatia for Couples",
+   "item": "Rovinj",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-couples",
+   "role": "list",
+   "why": "A romantic harbor."
+  },
+  {
+   "best_season": "May to September for the coast; autumn for truffles and wine.",
+   "h1": "Best Places to Visit in Istria",
+   "item": "Rovinj",
+   "kind": "best-places",
+   "path": "/best-places/istria",
+   "role": "list",
+   "why": "A harbor old town and sunsets."
+  }
+ ],
+ "name": "Rovinj",
+ "osm": [
+  "relation:15977741"
+ ],
+ "path": "/places/rovinj",
+ "slug": "rovinj",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 266579,
+   "drive_s": 12412,
+   "lat": 45.43719,
+   "lon": 12.33459,
+   "name": "Venice",
+   "straight_km": 109.1
+  },
+  {
+   "drive_m": 188029,
+   "drive_s": 8726,
+   "lat": 46.05003,
+   "lon": 14.50693,
+   "name": "Ljubljana",
+   "straight_km": 127.2
+  },
+  {
+   "drive_m": 235843,
+   "drive_s": 10362,
+   "lat": 46.36842,
+   "lon": 14.11006,
+   "name": "Lake Bled",
+   "straight_km": 147.7
+  }
+ ]
+}

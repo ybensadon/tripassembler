@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 43342,
+   "drive_s": 2647,
+   "iata": "HKG",
+   "lat": 22.31184,
+   "lon": 113.91486,
+   "name": "Hong Kong International Airport",
+   "size": "large",
+   "straight_km": 24.1
+  },
+  {
+   "drive_m": 80612,
+   "drive_s": 4385,
+   "iata": "SZX",
+   "lat": 22.63947,
+   "lon": 113.80326,
+   "name": "Shenzhen Bao'an International Airport",
+   "size": "large",
+   "straight_km": 53.6
+  },
+  {
+   "drive_m": 95800,
+   "drive_s": 5834,
+   "iata": "MFM",
+   "lat": 22.1496,
+   "lon": 113.592,
+   "name": "Macau International Airport",
+   "size": "large",
+   "straight_km": 58.7
+  }
+ ],
+ "area": "Hong Kong",
+ "country": "Hong Kong",
+ "kind": "places",
+ "lat": 22.27604,
+ "lon": 114.14546,
+ "mentions": [
+  {
+   "best_season": "October to December for clear, mild days.",
+   "h1": "Best Places to Visit in Hong Kong for First Timers",
+   "item": "Victoria Peak",
+   "kind": "best-places",
+   "path": "/best-places/hong-kong-for-first-timers",
+   "role": "list",
+   "why": "The classic view over the harbor, reached by the Peak Tram or on foot."
+  },
+  {
+   "best_season": "October to December for mild weather. Summer is hot and humid, so plan indoor breaks.",
+   "h1": "Best Places to Visit in Hong Kong with Family",
+   "item": "Victoria Peak",
+   "kind": "best-places",
+   "path": "/best-places/hong-kong-with-kids",
+   "role": "list",
+   "why": "The steep Peak Tram ride is half the fun."
+  }
+ ],
+ "name": "Victoria Peak",
+ "osm": [
+  "node:26412171"
+ ],
+ "path": "/places/victoria-peak",
+ "slug": "victoria-peak",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

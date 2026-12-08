@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 130748,
+   "drive_s": 38183,
+   "iata": "PQC",
+   "lat": 10.16978,
+   "lon": 103.99353,
+   "name": "Phú Quốc International Airport",
+   "size": "large",
+   "straight_km": 53.5
+  },
+  {
+   "drive_m": 87254,
+   "drive_s": 4751,
+   "iata": "KOS",
+   "lat": 10.57056,
+   "lon": 103.63207,
+   "name": "Sihanouk International Airport",
+   "size": "large",
+   "straight_km": 55.1
+  },
+  {
+   "drive_m": 200935,
+   "drive_s": 12094,
+   "iata": "DSY",
+   "lat": 10.91424,
+   "lon": 103.22665,
+   "name": "Dara Sakor International Airport",
+   "size": "large",
+   "straight_km": 103.8
+  }
+ ],
+ "area": "",
+ "country": "Cambodia",
+ "kind": "places",
+ "lat": 10.63148,
+ "lon": 104.13264,
+ "mentions": [
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia for First Timers",
+   "item": "Kampot",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-for-first-timers",
+   "role": "list",
+   "why": "A riverside town with pepper farms."
+  },
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia on a Budget",
+   "item": "Kampot",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-on-a-budget",
+   "role": "list",
+   "why": "Riverside bungalows and pepper farms."
+  }
+ ],
+ "name": "Kampot",
+ "osm": [
+  "relation:2200183"
+ ],
+ "path": "/places/kampot",
+ "slug": "kampot",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 146295,
+   "drive_s": 7285,
+   "lat": 11.57304,
+   "lon": 104.85781,
+   "name": "Phnom Penh",
+   "straight_km": 131.2
+  }
+ ]
+}

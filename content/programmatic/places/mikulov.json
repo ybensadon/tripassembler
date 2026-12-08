@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 51144,
+   "drive_s": 3278,
+   "iata": "BRQ",
+   "lat": 49.15128,
+   "lon": 16.69397,
+   "name": "Brno-Tuřany Airport",
+   "size": "medium",
+   "straight_km": 38.5
+  },
+  {
+   "drive_m": 98711,
+   "drive_s": 4645,
+   "iata": "VIE",
+   "lat": 48.1103,
+   "lon": 16.5697,
+   "name": "Vienna International Airport",
+   "size": "large",
+   "straight_km": 77.6
+  },
+  {
+   "drive_m": 118801,
+   "drive_s": 5746,
+   "iata": "BTS",
+   "lat": 48.1702,
+   "lon": 17.2127,
+   "name": "M. R. Štefánik Airport",
+   "size": "large",
+   "straight_km": 82.5
+  }
+ ],
+ "area": "South Moravian Region",
+ "country": "Czech Republic",
+ "kind": "places",
+ "lat": 48.80686,
+ "lon": 16.63839,
+ "mentions": [
+  {
+   "best_season": "May to September for gardens and wine towns.",
+   "h1": "Stops Between Prague and Budapest",
+   "item": "Mikulov",
+   "kind": "between",
+   "path": "/between/prague-and-budapest",
+   "role": "stop",
+   "why": "A wine town under a hilltop castle."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Places to Stop Between Prague and Vienna",
+   "item": "Mikulov",
+   "kind": "between",
+   "path": "/between/vienna-and-prague",
+   "role": "stop",
+   "why": "A castle and vineyards."
+  }
+ ],
+ "name": "Mikulov",
+ "osm": [
+  "relation:442519"
+ ],
+ "path": "/places/mikulov",
+ "slug": "mikulov",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 89162,
+   "drive_s": 4174,
+   "lat": 48.20835,
+   "lon": 16.3725,
+   "name": "Vienna",
+   "straight_km": 69.4
+  }
+ ]
+}

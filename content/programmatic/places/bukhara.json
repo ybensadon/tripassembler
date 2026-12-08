@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 9730,
+   "drive_s": 902,
+   "iata": "BHK",
+   "lat": 39.77532,
+   "lon": 64.48228,
+   "name": "Bukhara International Airport",
+   "size": "large",
+   "straight_km": 5.7
+  },
+  {
+   "drive_m": 93952,
+   "drive_s": 5327,
+   "iata": "NVI",
+   "lat": 40.1176,
+   "lon": 65.17266,
+   "name": "Navoi International Airport",
+   "size": "medium",
+   "straight_km": 74.9
+  },
+  {
+   "drive_m": 150928,
+   "drive_s": 6959,
+   "iata": "CRZ",
+   "lat": 38.93066,
+   "lon": 63.56398,
+   "name": "Türkmenabat International Airport",
+   "size": "large",
+   "straight_km": 119.1
+  }
+ ],
+ "area": "Bukhara Region",
+ "country": "Uzbekistan",
+ "kind": "places",
+ "lat": 39.77598,
+ "lon": 64.41515,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather in the cities and open mountain roads.",
+   "h1": "Best Places to Visit in Central Asia",
+   "item": "Bukhara",
+   "kind": "best-places",
+   "path": "/best-places/central-asia",
+   "role": "list",
+   "why": "An old town of domes, bazaars and quiet courtyards."
+  },
+  {
+   "best_season": "April to May and September to October, avoiding the desert heat.",
+   "h1": "Road Trip Bukhara to Khiva",
+   "item": "Bukhara",
+   "kind": "between",
+   "path": "/between/bukhara-and-khiva",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Bukhara",
+ "osm": [
+  "relation:13070474"
+ ],
+ "path": "/places/bukhara",
+ "slug": "bukhara",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

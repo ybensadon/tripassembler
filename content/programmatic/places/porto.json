@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 16783,
+   "drive_s": 1181,
+   "iata": "OPO",
+   "lat": 41.2481,
+   "lon": -8.68139,
+   "name": "Francisco de Sá Carneiro Airport",
+   "size": "large",
+   "straight_km": 12.4
+  },
+  {
+   "drive_m": 93628,
+   "drive_s": 4053,
+   "iata": "VRL",
+   "lat": 41.2743,
+   "lon": -7.72047,
+   "name": "Vila Real Airport",
+   "size": "medium",
+   "straight_km": 75.7
+  },
+  {
+   "drive_m": 128039,
+   "drive_s": 5794,
+   "iata": "VSE",
+   "lat": 40.7255,
+   "lon": -7.88899,
+   "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+   "size": "medium",
+   "straight_km": 76.8
+  }
+ ],
+ "area": "",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 41.15022,
+ "lon": -8.61035,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in Portugal for First Timers",
+   "item": "Porto",
+   "kind": "best-places",
+   "path": "/best-places/portugal-for-first-timers",
+   "role": "list",
+   "why": "Riverside port lodges and tiled churches."
+  },
+  {
+   "best_season": "April to October for warm, mostly dry days.",
+   "h1": "Lisbon to Porto Road Trip Stops",
+   "item": "Porto",
+   "kind": "between",
+   "path": "/between/lisbon-and-porto",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "May to October; September for the harvest.",
+   "h1": "Where to Stop Between Porto and Douro Valley",
+   "item": "Porto",
+   "kind": "between",
+   "path": "/between/porto-and-douro-valley",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Porto and Santiago de Compostela",
+   "item": "Porto",
+   "kind": "between",
+   "path": "/between/santiago-de-compostela-and-porto",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Porto",
+ "osm": [
+  "relation:3372453"
+ ],
+ "path": "/places/porto",
+ "slug": "porto",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 124421,
+   "drive_s": 5776,
+   "lat": 41.19105,
+   "lon": -7.546,
+   "name": "Douro Valley",
+   "straight_km": 89.2
+  },
+  {
+   "drive_m": 234764,
+   "drive_s": 9615,
+   "lat": 42.90646,
+   "lon": -8.5193,
+   "name": "Santiago de Compostela",
+   "straight_km": 195.4
+  }
+ ]
+}

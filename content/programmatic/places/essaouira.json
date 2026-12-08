@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 20218,
+   "drive_s": 1591,
+   "iata": "ESU",
+   "lat": 31.3975,
+   "lon": -9.68167,
+   "name": "Essaouira-Mogador Airport",
+   "size": "medium",
+   "straight_km": 14.8
+  },
+  {
+   "drive_m": 209782,
+   "drive_s": 13319,
+   "iata": "AGA",
+   "lat": 30.32248,
+   "lon": -9.412,
+   "name": "Al Massira Airport",
+   "size": "large",
+   "straight_km": 136.4
+  },
+  {
+   "drive_m": 184723,
+   "drive_s": 9757,
+   "iata": "RAK",
+   "lat": 31.60481,
+   "lon": -8.03579,
+   "name": "Marrakesh Menara Airport",
+   "size": "large",
+   "straight_km": 163.9
+  }
+ ],
+ "area": "Marrakech-Safi",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 31.51183,
+ "lon": -9.76209,
+ "mentions": [
+  {
+   "best_season": "June to September for warm sea; the Atlantic stays breezy and cool.",
+   "h1": "Where to Go in Morocco for a Beach Holiday",
+   "item": "Essaouira",
+   "kind": "best-places",
+   "path": "/best-places/morocco-for-beaches",
+   "role": "list",
+   "why": "A wide windy bay below the old town walls."
+  },
+  {
+   "best_season": "September to April for Atlantic swells; summer for steady kite winds.",
+   "h1": "Best Places in Morocco for Water Sports",
+   "item": "Essaouira",
+   "kind": "best-places",
+   "path": "/best-places/morocco-for-water-sports",
+   "role": "list",
+   "why": "Kitesurfing and windsurfing."
+  },
+  {
+   "best_season": "December is cool, with sunny days in the south and cold nights in the desert and mountains.",
+   "h1": "Best Places to Visit in Morocco in December",
+   "item": "Essaouira",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-december",
+   "role": "list",
+   "why": "A breezy port town."
+  },
+  {
+   "best_season": "March to May and October to November for comfortable temperatures.",
+   "h1": "Best Places to Visit in Morocco with Kids",
+   "item": "Essaouira",
+   "kind": "best-places",
+   "path": "/best-places/morocco-with-kids",
+   "role": "list",
+   "why": "A breezy, walkable medina and a wide beach."
+  }
+ ],
+ "name": "Essaouira",
+ "osm": [
+  "relation:2821038"
+ ],
+ "path": "/places/essaouira",
+ "slug": "essaouira",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:06+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 183988,
+   "drive_s": 9781,
+   "lat": 31.62583,
+   "lon": -7.98916,
+   "name": "Marrakech",
+   "straight_km": 168.4
+  }
+ ]
+}

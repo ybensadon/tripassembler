@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 120034,
+   "drive_s": 5148,
+   "iata": "BJZ",
+   "lat": 38.8913,
+   "lon": -6.82133,
+   "name": "Badajoz Airport",
+   "size": "medium",
+   "straight_km": 100.9
+  },
+  {
+   "drive_m": 133987,
+   "drive_s": 5970,
+   "iata": "LIS",
+   "lat": 38.7813,
+   "lon": -9.13592,
+   "name": "Lisbon Humberto Delgado Airport",
+   "size": "large",
+   "straight_km": 109.0
+  },
+  {
+   "drive_m": 147622,
+   "drive_s": 6430,
+   "iata": "CAT",
+   "lat": 38.725,
+   "lon": -9.35523,
+   "name": "Cascais Airport",
+   "size": "medium",
+   "straight_km": 126.7
+  }
+ ],
+ "area": "",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 38.57077,
+ "lon": -7.90928,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in Portugal for First Timers",
+   "item": "Évora",
+   "kind": "best-places",
+   "path": "/best-places/portugal-for-first-timers",
+   "role": "list",
+   "why": "A walled Alentejo town with a Roman temple."
+  },
+  {
+   "best_season": "March to June and September to November.",
+   "h1": "Where to Stop Between Lisbon and Evora",
+   "item": "Évora",
+   "kind": "between",
+   "path": "/between/lisbon-and-evora",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Évora",
+ "osm": [
+  "relation:5402589"
+ ],
+ "path": "/places/evora",
+ "slug": "evora",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:19:00+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 134123,
+   "drive_s": 5936,
+   "lat": 38.70775,
+   "lon": -9.13659,
+   "name": "Lisbon",
+   "straight_km": 107.7
+  },
+  {
+   "drive_m": 157626,
+   "drive_s": 6944,
+   "lat": 38.83554,
+   "lon": -9.35224,
+   "name": "Sintra",
+   "straight_km": 128.6
+  },
+  {
+   "drive_m": 225434,
+   "drive_s": 10546,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "straight_km": 172.9
+  }
+ ]
+}

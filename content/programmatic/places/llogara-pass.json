@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 208821,
+   "drive_s": 20182,
+   "iata": "CFU",
+   "lat": 39.60145,
+   "lon": 19.91218,
+   "name": "Corfu Ioannis Kapodistrias International Airport",
+   "size": "large",
+   "straight_km": 73.8
+  },
+  {
+   "drive_m": 180663,
+   "drive_s": 15696,
+   "iata": "IOA",
+   "lat": 39.6964,
+   "lon": 20.8225,
+   "name": "Ioannina King Pyrrhus National Airport",
+   "size": "medium",
+   "straight_km": 120.8
+  },
+  {
+   "drive_m": 189388,
+   "drive_s": 10543,
+   "iata": "TIA",
+   "lat": 41.4147,
+   "lon": 19.7206,
+   "name": "Tirana International Airport Mother Teresa",
+   "size": "large",
+   "straight_km": 134.2
+  }
+ ],
+ "area": "Vlorë County",
+ "country": "Albania",
+ "kind": "places",
+ "lat": 40.21302,
+ "lon": 19.5753,
+ "mentions": [
+  {
+   "best_season": "June to September for the mountains.",
+   "h1": "Best Places in Albania for Hikers",
+   "item": "Llogara National Park",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-hikers",
+   "role": "list",
+   "why": "Coastal views from forested passes above the Riviera."
+  },
+  {
+   "best_season": "June and September for warm sea with fewer crowds than August.",
+   "h1": "Best Places to Visit on the Albanian Riviera",
+   "item": "Llogara Pass",
+   "kind": "best-places",
+   "path": "/best-places/albanian-riviera",
+   "role": "list",
+   "why": "A mountain pass with views down the coast."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tirana to Saranda Road Trip",
+   "item": "Llogara Pass",
+   "kind": "between",
+   "path": "/between/tirana-and-saranda",
+   "role": "stop",
+   "why": "Views over the Riviera from a mountain pass."
+  }
+ ],
+ "name": "Llogara Pass",
+ "osm": [
+  "way:359638411"
+ ],
+ "path": "/places/llogara-pass",
+ "slug": "llogara-pass",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 87518,
+   "drive_s": 7830,
+   "lat": 39.87522,
+   "lon": 20.00653,
+   "name": "Sarandë",
+   "straight_km": 52.5
+  },
+  {
+   "drive_m": 138534,
+   "drive_s": 8543,
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "straight_km": 63.3
+  },
+  {
+   "drive_m": 2246881,
+   "drive_s": 100787,
+   "lat": 40.15222,
+   "lon": 18.22606,
+   "name": "Lecce",
+   "straight_km": 114.8
+  }
+ ]
+}

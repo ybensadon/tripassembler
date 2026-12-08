@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 40747,
+   "drive_s": 2646,
+   "iata": "SAW",
+   "lat": 40.8986,
+   "lon": 29.3092,
+   "name": "Istanbul Sabiha Gökçen International Airport",
+   "size": "large",
+   "straight_km": 30.5
+  },
+  {
+   "drive_m": 49022,
+   "drive_s": 2601,
+   "iata": "IST",
+   "lat": 41.27487,
+   "lon": 28.73214,
+   "name": "İstanbul Airport",
+   "size": "large",
+   "straight_km": 36.2
+  },
+  {
+   "drive_m": 108553,
+   "drive_s": 5305,
+   "iata": "TEQ",
+   "lat": 41.1382,
+   "lon": 27.9191,
+   "name": "Tekirdağ Çorlu Airport",
+   "size": "medium",
+   "straight_km": 89.8
+  }
+ ],
+ "area": "Marmara Region",
+ "country": "Turkey",
+ "kind": "places",
+ "lat": 41.00638,
+ "lon": 28.97587,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm days without the peak heat.",
+   "h1": "Best Places to Visit in Turkey for Couples",
+   "item": "Istanbul",
+   "kind": "best-places",
+   "path": "/best-places/turkey-for-couples",
+   "role": "list",
+   "why": "Bosphorus ferries and rooftop views at dusk."
+  },
+  {
+   "best_season": "December to February is cold inland with snow, and mild on the south coast.",
+   "h1": "Best Places to Visit in Turkey in Winter",
+   "item": "Istanbul",
+   "kind": "best-places",
+   "path": "/best-places/turkey-in-winter",
+   "role": "list",
+   "why": "Museums and quiet bazaars."
+  },
+  {
+   "best_season": "May, June and September bring warm sea water without the peak summer heat.",
+   "h1": "Best Places to Visit in Turkey with Kids",
+   "item": "Istanbul",
+   "kind": "best-places",
+   "path": "/best-places/turkey-with-kids",
+   "role": "list",
+   "why": "Ferries across the Bosphorus, the Grand Bazaar and parks along the water."
+  },
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Where to Stop Between Istanbul and Cappadocia",
+   "item": "Istanbul",
+   "kind": "between",
+   "path": "/between/istanbul-and-cappadocia",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Istanbul to Izmir Road Trip",
+   "item": "Istanbul",
+   "kind": "between",
+   "path": "/between/istanbul-and-izmir",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Istanbul",
+ "osm": [
+  "node:1882099475"
+ ],
+ "path": "/places/istanbul",
+ "slug": "istanbul",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 11882,
+   "drive_s": 1001,
+   "iata": "SJJ",
+   "lat": 43.8246,
+   "lon": 18.3315,
+   "name": "Sarajevo International Airport",
+   "size": "large",
+   "straight_km": 7.4
+  },
+  {
+   "drive_m": 108353,
+   "drive_s": 8359,
+   "iata": "TZL",
+   "lat": 44.45986,
+   "lon": 18.72363,
+   "name": "Tuzla International Airport",
+   "size": "large",
+   "straight_km": 71.5
+  },
+  {
+   "drive_m": 132271,
+   "drive_s": 8229,
+   "iata": "OMO",
+   "lat": 43.28249,
+   "lon": 17.8461,
+   "name": "Mostar International Airport",
+   "size": "large",
+   "straight_km": 78.5
+  }
+ ],
+ "area": "Federation of Bosnia and Herzegovina",
+ "country": "Bosnia and Herzegovina",
+ "kind": "places",
+ "lat": 43.85707,
+ "lon": 18.41261,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October for mild weather.",
+   "h1": "Best Places to Visit in Bosnia and Herzegovina",
+   "item": "Sarajevo",
+   "kind": "best-places",
+   "path": "/best-places/bosnia-and-herzegovina",
+   "role": "list",
+   "why": "Bascarsija's old bazaar and layers of history."
+  },
+  {
+   "best_season": "May to October for clear mountain roads.",
+   "h1": "Where to Stop Between Belgrade and Sarajevo",
+   "item": "Sarajevo",
+   "kind": "between",
+   "path": "/between/belgrade-and-sarajevo",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to October, with spring and autumn the most comfortable.",
+   "h1": "Where to Stop Between Sarajevo and Mostar",
+   "item": "Sarajevo",
+   "kind": "between",
+   "path": "/between/sarajevo-and-mostar",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Sarajevo",
+ "osm": [
+  "relation:15445108"
+ ],
+ "path": "/places/sarajevo",
+ "slug": "sarajevo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:09+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 125199,
+   "drive_s": 7822,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 75.1
+  },
+  {
+   "drive_m": 269584,
+   "drive_s": 16740,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 136.8
+  },
+  {
+   "drive_m": 310221,
+   "drive_s": 21062,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 161.9
+  }
+ ]
+}

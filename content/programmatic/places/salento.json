@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 41420,
+   "drive_s": 2920,
+   "iata": "PEI",
+   "lat": 4.81267,
+   "lon": -75.7395,
+   "name": "Matecaña International Airport",
+   "size": "medium",
+   "straight_km": 27.1
+  },
+  {
+   "drive_m": 39016,
+   "drive_s": 2930,
+   "iata": "AXM",
+   "lat": 4.45278,
+   "lon": -75.7664,
+   "name": "El Eden Airport",
+   "size": "medium",
+   "straight_km": 29.9
+  },
+  {
+   "drive_m": 93092,
+   "drive_s": 5770,
+   "iata": "MZL",
+   "lat": 5.0296,
+   "lon": -75.4647,
+   "name": "La Nubia Airport",
+   "size": "medium",
+   "straight_km": 45.1
+  }
+ ],
+ "area": "Quindío",
+ "country": "Colombia",
+ "kind": "places",
+ "lat": 4.6373,
+ "lon": -75.5698,
+ "mentions": [
+  {
+   "best_season": "December to March is the driest time in much of the country.",
+   "h1": "Best Places to Visit in Colombia for First Timers",
+   "item": "Salento",
+   "kind": "best-places",
+   "path": "/best-places/colombia-for-first-timers",
+   "role": "list",
+   "why": "Coffee country tours and the wax palms of the Cocora Valley."
+  },
+  {
+   "best_season": "January is dry season in much of the country.",
+   "h1": "Best Places to Visit in Colombia in January",
+   "item": "Salento",
+   "kind": "best-places",
+   "path": "/best-places/colombia-in-january",
+   "role": "list",
+   "why": "Coffee country and wax palm valleys."
+  }
+ ],
+ "name": "Salento",
+ "osm": [
+  "relation:1356246"
+ ],
+ "path": "/places/salento",
+ "slug": "salento",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:44+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 291629,
+   "drive_s": 18972,
+   "lat": 4.65338,
+   "lon": -74.08363,
+   "name": "Bogotá",
+   "straight_km": 164.7
+  },
+  {
+   "drive_m": 274089,
+   "drive_s": 13903,
+   "lat": 6.26973,
+   "lon": -75.60256,
+   "name": "Medellín",
+   "straight_km": 181.6
+  }
+ ]
+}

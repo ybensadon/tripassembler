@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 64482,
+   "drive_s": 3910,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 52.7
+  },
+  {
+   "drive_m": 177675,
+   "drive_s": 20171,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 105.3
+  }
+ ],
+ "area": "West Nusa Tenggara",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.35034,
+ "lon": 116.03626,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season for most islands.",
+   "h1": "Best Places in Indonesia for Solo Travelers",
+   "item": "Gili Trawangan",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-solo-travelers",
+   "role": "list",
+   "why": "A small island with diving and social bars."
+  },
+  {
+   "best_season": "April to October is the dry season in most of Indonesia.",
+   "h1": "Best Places in Indonesia for Water Sports",
+   "item": "Gili Trawangan",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-water-sports",
+   "role": "list",
+   "why": "Easy snorkeling and turtles."
+  }
+ ],
+ "name": "Gili Trawangan",
+ "osm": [
+  "way:34890127"
+ ],
+ "path": "/places/gili-trawangan",
+ "slug": "gili-trawangan",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

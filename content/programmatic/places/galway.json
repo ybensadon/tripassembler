@@ -1,0 +1,122 @@
+{
+ "airports": [
+  {
+   "drive_m": 84512,
+   "drive_s": 4047,
+   "iata": "SNN",
+   "lat": 52.702,
+   "lon": -8.92482,
+   "name": "Shannon Airport",
+   "size": "large",
+   "straight_km": 64.2
+  },
+  {
+   "drive_m": 88647,
+   "drive_s": 4702,
+   "iata": "NOC",
+   "lat": 53.91044,
+   "lon": -8.817,
+   "name": "Ireland West Airport Knock",
+   "size": "large",
+   "straight_km": 72.4
+  },
+  {
+   "drive_m": 194753,
+   "drive_s": 9482,
+   "iata": "KIR",
+   "lat": 52.1809,
+   "lon": -9.52378,
+   "name": "Kerry Airport",
+   "size": "medium",
+   "straight_km": 125.7
+  }
+ ],
+ "area": "Connacht",
+ "country": "Ireland",
+ "kind": "places",
+ "lat": 53.27441,
+ "lon": -9.04906,
+ "mentions": [
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Best Places to Visit in Ireland for First Timers",
+   "item": "Galway",
+   "kind": "best-places",
+   "path": "/best-places/ireland-for-first-timers",
+   "role": "list",
+   "why": "Music and a lively center."
+  },
+  {
+   "best_season": "December is cold and short on daylight, with Christmas markets and cozy pubs.",
+   "h1": "Best Places to Visit in Ireland in December",
+   "item": "Galway",
+   "kind": "best-places",
+   "path": "/best-places/ireland-in-december",
+   "role": "list",
+   "why": "A Christmas market and traditional music."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places in Ireland with Kids",
+   "item": "Galway",
+   "kind": "best-places",
+   "path": "/best-places/ireland-with-kids",
+   "role": "list",
+   "why": "Street performers."
+  },
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Drive from Dublin to Galway: Best Stops",
+   "item": "Galway",
+   "kind": "between",
+   "path": "/between/dublin-and-galway",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Galway and Dingle",
+   "item": "Galway",
+   "kind": "between",
+   "path": "/between/galway-and-dingle",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Galway",
+ "osm": [
+  "relation:1390623"
+ ],
+ "path": "/places/galway",
+ "slug": "galway",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 247341,
+   "drive_s": 12180,
+   "lat": 52.14078,
+   "lon": -10.26872,
+   "name": "Dingle",
+   "straight_km": 150.5
+  },
+  {
+   "drive_m": 208126,
+   "drive_s": 8917,
+   "lat": 53.34938,
+   "lon": -6.26056,
+   "name": "Dublin",
+   "straight_km": 185.4
+  }
+ ]
+}

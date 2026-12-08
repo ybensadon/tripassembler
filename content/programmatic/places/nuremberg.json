@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 7510,
+   "drive_s": 808,
+   "iata": "NUE",
+   "lat": 49.4987,
+   "lon": 11.07806,
+   "name": "Nuremberg Airport",
+   "size": "large",
+   "straight_km": 5.0
+  },
+  {
+   "drive_m": 160550,
+   "drive_s": 5970,
+   "iata": "MUC",
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "name": "Munich Airport",
+   "size": "large",
+   "straight_km": 132.8
+  },
+  {
+   "drive_m": 222417,
+   "drive_s": 9070,
+   "iata": "KLV",
+   "lat": 50.203,
+   "lon": 12.915,
+   "name": "Karlovy Vary Airport",
+   "size": "medium",
+   "straight_km": 155.9
+  }
+ ],
+ "area": "Bavaria",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 49.45387,
+ "lon": 11.0773,
+ "mentions": [
+  {
+   "best_season": "April to October for longer opening hours; memorial sites are open most of the year.",
+   "h1": "Where to Go in Germany for WW2 History",
+   "item": "Nuremberg",
+   "kind": "best-places",
+   "path": "/best-places/germany-for-history-lovers",
+   "role": "list",
+   "why": "The Nazi Party Rally Grounds documentation centre and Courtroom 600 of the Nuremberg trials."
+  },
+  {
+   "best_season": "May to October, plus December for Christmas markets.",
+   "h1": "Best Stops Between Munich and Berlin",
+   "item": "Nuremberg",
+   "kind": "between",
+   "path": "/between/munich-and-berlin",
+   "role": "stop",
+   "why": "Castle and old town."
+  }
+ ],
+ "name": "Nuremberg",
+ "osm": [
+  "relation:62780"
+ ],
+ "path": "/places/nuremberg",
+ "slug": "nuremberg",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 170611,
+   "drive_s": 6694,
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "straight_km": 150.9
+  },
+  {
+   "drive_m": 222055,
+   "drive_s": 8315,
+   "lat": 50.11064,
+   "lon": 8.68209,
+   "name": "Frankfurt",
+   "straight_km": 186.8
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "airports": [
+  {
+   "drive_m": 89420,
+   "drive_s": 5226,
+   "iata": "IPH",
+   "lat": 4.56733,
+   "lon": 101.09164,
+   "name": "Sultan Azlan Shah Airport",
+   "size": "large",
+   "straight_km": 33.2
+  },
+  {
+   "drive_m": 197656,
+   "drive_s": 9336,
+   "iata": "SZB",
+   "lat": 3.13058,
+   "lon": 101.549,
+   "name": "Sultan Abdul Aziz Shah International Airport",
+   "size": "large",
+   "straight_km": 150.3
+  },
+  {
+   "drive_m": 240145,
+   "drive_s": 11982,
+   "iata": "PEN",
+   "lat": 5.2963,
+   "lon": 100.27618,
+   "name": "Penang International Airport",
+   "size": "large",
+   "straight_km": 152.5
+  }
+ ],
+ "area": "Pahang",
+ "country": "Malaysia",
+ "kind": "places",
+ "lat": 4.47108,
+ "lon": 101.37517,
+ "mentions": [
+  {
+   "best_season": "Depends on the coast; the west is driest from November to April.",
+   "h1": "Best Places in Malaysia for Couples",
+   "item": "Cameron Highlands",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-couples",
+   "role": "list",
+   "why": "Tea hills and cool air for slow walks and colonial-style stays."
+  },
+  {
+   "best_season": "December to February is drier on the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia for First Timers",
+   "item": "Cameron Highlands",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-first-timers",
+   "role": "list",
+   "why": "Tea hills and cool air."
+  },
+  {
+   "best_season": "March to October for Borneo and east coast islands.",
+   "h1": "Best Places in Malaysia for Nature Lovers",
+   "item": "Cameron Highlands",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-nature-lovers",
+   "role": "list",
+   "why": "Mossy forest boardwalks and tea estates."
+  },
+  {
+   "best_season": "December is dry on the west coast and in Borneo's Sabah lowlands, while the east coast of the peninsula has its monsoon.",
+   "h1": "Best Places to Visit in Malaysia in December",
+   "item": "Cameron Highlands",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-in-december",
+   "role": "list",
+   "why": "Cool tea hills away from the heat."
+  },
+  {
+   "best_season": "December to February for the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia with Kids",
+   "item": "Cameron Highlands",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-with-kids",
+   "role": "list",
+   "why": "Strawberry farms and cool air."
+  }
+ ],
+ "name": "Cameron Highlands",
+ "osm": [
+  "relation:10744325"
+ ],
+ "path": "/places/cameron-highlands",
+ "slug": "cameron-highlands",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 203594,
+   "drive_s": 9513,
+   "lat": 3.1517,
+   "lon": 101.69424,
+   "name": "Kuala Lumpur",
+   "straight_km": 150.9
+  },
+  {
+   "drive_m": 247260,
+   "drive_s": 12128,
+   "lat": 5.41416,
+   "lon": 100.32874,
+   "name": "Penang",
+   "straight_km": 156.3
+  }
+ ]
+}

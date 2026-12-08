@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 6871,
+   "drive_s": 705,
+   "iata": "EOH",
+   "lat": 6.21969,
+   "lon": -75.5906,
+   "name": "Enrique Olaya Herrera Airport",
+   "size": "medium",
+   "straight_km": 5.7
+  },
+  {
+   "drive_m": 34850,
+   "drive_s": 2869,
+   "iata": "MDE",
+   "lat": 6.16454,
+   "lon": -75.4231,
+   "name": "Jose Maria Córdova International Airport",
+   "size": "large",
+   "straight_km": 23.0
+  },
+  {
+   "drive_m": 231715,
+   "drive_s": 15031,
+   "iata": "UIB",
+   "lat": 5.69076,
+   "lon": -76.6412,
+   "name": "El Caraño Airport",
+   "size": "medium",
+   "straight_km": 131.7
+  }
+ ],
+ "area": "Antioquia",
+ "country": "Colombia",
+ "kind": "places",
+ "lat": 6.26973,
+ "lon": -75.60256,
+ "mentions": [
+  {
+   "best_season": "December to March is the driest time in much of the country.",
+   "h1": "Best Places to Visit in Colombia for First Timers",
+   "item": "Medellín",
+   "kind": "best-places",
+   "path": "/best-places/colombia-for-first-timers",
+   "role": "list",
+   "why": "A city of spring weather."
+  },
+  {
+   "best_season": "December starts the dry season in much of Colombia, with holiday lights and festivals.",
+   "h1": "Best Places to Visit in Colombia in December",
+   "item": "Medellín",
+   "kind": "best-places",
+   "path": "/best-places/colombia-in-december",
+   "role": "list",
+   "why": "Famous river lights in December."
+  },
+  {
+   "best_season": "January is dry season in much of the country.",
+   "h1": "Best Places to Visit in Colombia in January",
+   "item": "Medellín",
+   "kind": "best-places",
+   "path": "/best-places/colombia-in-january",
+   "role": "list",
+   "why": "Spring-like weather and lively neighborhoods."
+  },
+  {
+   "best_season": "December to March.",
+   "h1": "Where to Stop Between Bogota and Medellin",
+   "item": "Medellín",
+   "kind": "between",
+   "path": "/between/bogota-and-medellin",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "December to March.",
+   "h1": "Where to Stop Between Medellin and Cartagena",
+   "item": "Medellín",
+   "kind": "between",
+   "path": "/between/medellin-and-cartagena",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Medellín",
+ "osm": [
+  "relation:1343264"
+ ],
+ "path": "/places/medellin",
+ "slug": "medellin",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

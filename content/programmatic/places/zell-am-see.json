@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 77720,
+   "drive_s": 4612,
+   "iata": "SZG",
+   "lat": 47.7933,
+   "lon": 13.0043,
+   "name": "Salzburg Airport",
+   "size": "large",
+   "straight_km": 54.5
+  },
+  {
+   "drive_m": 147680,
+   "drive_s": 8308,
+   "iata": "INN",
+   "lat": 47.26028,
+   "lon": 11.34389,
+   "name": "Innsbruck Airport",
+   "size": "large",
+   "straight_km": 109.8
+  },
+  {
+   "drive_m": 220793,
+   "drive_s": 9456,
+   "iata": "MUC",
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "name": "Munich Airport",
+   "size": "large",
+   "straight_km": 137.1
+  }
+ ],
+ "area": "Salzburg",
+ "country": "Austria",
+ "kind": "places",
+ "lat": 47.32396,
+ "lon": 12.79632,
+ "mentions": [
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Austria for Hiking",
+   "item": "Zell am See",
+   "kind": "best-places",
+   "path": "/best-places/austria-for-hikers",
+   "role": "list",
+   "why": "Lakes and peaks."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Austria in Summer",
+   "item": "Zell am See",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-summer",
+   "role": "list",
+   "why": "Lakes and peaks."
+  },
+  {
+   "best_season": "December to March. December brings Christmas markets, January and February the best snow.",
+   "h1": "Best Places to Visit in Austria in Winter",
+   "item": "Zell am See",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-winter",
+   "role": "list",
+   "why": "A frozen lake and skiing on the glacier nearby."
+  },
+  {
+   "best_season": "June to September or winter for snow.",
+   "h1": "Best Places in Austria with Kids",
+   "item": "Zell am See",
+   "kind": "best-places",
+   "path": "/best-places/austria-with-kids",
+   "role": "list",
+   "why": "Lakes for swimming and boat rides."
+  }
+ ],
+ "name": "Zell am See",
+ "osm": [
+  "relation:945962"
+ ],
+ "path": "/places/zell-am-see",
+ "slug": "zell-am-see",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 97295,
+   "drive_s": 4920,
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "straight_km": 56.0
+  },
+  {
+   "drive_m": 113288,
+   "drive_s": 6558,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 64.8
+  },
+  {
+   "drive_m": 141202,
+   "drive_s": 8138,
+   "lat": 47.26543,
+   "lon": 11.39277,
+   "name": "Innsbruck",
+   "straight_km": 106.0
+  }
+ ]
+}

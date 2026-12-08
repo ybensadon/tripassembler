@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 4832,
+   "drive_s": 392,
+   "iata": "KRN",
+   "lat": 67.822,
+   "lon": 20.3368,
+   "name": "Kiruna Airport",
+   "size": "large",
+   "straight_km": 3.3
+  },
+  {
+   "drive_m": 112487,
+   "drive_s": 5441,
+   "iata": "GEV",
+   "lat": 67.1324,
+   "lon": 20.8146,
+   "name": "Gällivare Airport",
+   "size": "medium",
+   "straight_km": 82.6
+  },
+  {
+   "drive_m": 238790,
+   "drive_s": 12670,
+   "iata": "ENF",
+   "lat": 68.3626,
+   "lon": 23.4243,
+   "name": "Enontekio Airport",
+   "size": "medium",
+   "straight_km": 141.3
+  }
+ ],
+ "area": "Norrbotten County",
+ "country": "Sweden",
+ "kind": "places",
+ "lat": 67.84961,
+ "lon": 20.30625,
+ "mentions": [
+  {
+   "best_season": "December is dark and cold, with Lucia celebrations and Christmas markets.",
+   "h1": "Best Places to Visit in Sweden in December",
+   "item": "Kiruna",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-december",
+   "role": "list",
+   "why": "Northern lights and snow."
+  },
+  {
+   "best_season": "June to August brings long days and the midsummer festival.",
+   "h1": "Best Places to Visit in Sweden in Summer",
+   "item": "Kiruna",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-summer",
+   "role": "list",
+   "why": "The midnight sun."
+  },
+  {
+   "best_season": "December to March for snow, northern lights and Christmas markets.",
+   "h1": "Best Places to Visit in Sweden in Winter",
+   "item": "Kiruna",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-winter",
+   "role": "list",
+   "why": "Northern lights and dog sledding."
+  }
+ ],
+ "name": "Kiruna",
+ "osm": [
+  "node:12245954798"
+ ],
+ "path": "/places/kiruna",
+ "slug": "kiruna",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:42+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

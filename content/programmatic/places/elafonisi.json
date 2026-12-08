@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 91366,
+   "drive_s": 6485,
+   "iata": "CHQ",
+   "lat": 35.53121,
+   "lon": 24.15067,
+   "name": "Chania International Airport",
+   "size": "large",
+   "straight_km": 63.2
+  },
+  {
+   "drive_m": 211306,
+   "drive_s": 12962,
+   "iata": "HER",
+   "lat": 35.3397,
+   "lon": 25.1803,
+   "name": "Heraklion International Nikos Kazantzakis Airport",
+   "size": "large",
+   "straight_km": 149.8
+  },
+  {
+   "drive_m": 343184,
+   "drive_s": 21191,
+   "iata": "JTR",
+   "lat": 36.40004,
+   "lon": 25.47864,
+   "name": "Santorini International Airport",
+   "size": "large",
+   "straight_km": 215.9
+  }
+ ],
+ "area": "Region of Crete",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 35.26945,
+ "lon": 23.53164,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October for warm seas and quieter villages.",
+   "h1": "Best Places to Visit in Crete for Couples",
+   "item": "Elafonisi",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-couples",
+   "role": "list",
+   "why": "Pink-tinged sand and warm, shallow water."
+  },
+  {
+   "best_season": "June and September have warm water and less heat than midsummer.",
+   "h1": "Where to Go in Crete for Families",
+   "item": "Elafonisi",
+   "kind": "best-places",
+   "path": "/best-places/crete-with-kids",
+   "role": "list",
+   "why": "Pinkish sand and very shallow lagoon water for small children."
+  }
+ ],
+ "name": "Elafonisi",
+ "osm": [
+  "relation:863415"
+ ],
+ "path": "/places/elafonisi",
+ "slug": "elafonisi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

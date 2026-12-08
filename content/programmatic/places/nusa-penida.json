@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 83782,
+   "drive_s": 7480,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 40.4
+  },
+  {
+   "drive_m": 129177,
+   "drive_s": 21131,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 81.7
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.74559,
+ "lon": 115.53468,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season, with clear evenings for sunsets.",
+   "h1": "Best Places to Visit in Bali for Couples",
+   "item": "Nusa Penida",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-couples",
+   "role": "list",
+   "why": "Dramatic cliffs and empty viewpoints for a day trip."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali for First Timers",
+   "item": "Nusa Penida",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-first-timers",
+   "role": "list",
+   "why": "Dramatic island viewpoints."
+  }
+ ],
+ "name": "Nusa Penida",
+ "osm": [
+  "relation:3236970"
+ ],
+ "path": "/places/nusa-penida",
+ "slug": "nusa-penida",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:25+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 133935,
+   "drive_s": 5814,
+   "iata": "DUB",
+   "lat": 53.42871,
+   "lon": -6.26212,
+   "name": "Dublin Airport",
+   "size": "large",
+   "straight_km": 108.9
+  },
+  {
+   "drive_m": 158234,
+   "drive_s": 7665,
+   "iata": "SNN",
+   "lat": 52.702,
+   "lon": -8.92482,
+   "name": "Shannon Airport",
+   "size": "large",
+   "straight_km": 113.0
+  },
+  {
+   "drive_m": 152837,
+   "drive_s": 7028,
+   "iata": "ORK",
+   "lat": 51.8413,
+   "lon": -8.49111,
+   "name": "Cork International Airport",
+   "size": "large",
+   "straight_km": 123.4
+  }
+ ],
+ "area": "Leinster",
+ "country": "Ireland",
+ "kind": "places",
+ "lat": 52.65063,
+ "lon": -7.25144,
+ "mentions": [
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Best Places to Visit in Ireland for First Timers",
+   "item": "Kilkenny",
+   "kind": "best-places",
+   "path": "/best-places/ireland-for-first-timers",
+   "role": "list",
+   "why": "A medieval town."
+  },
+  {
+   "best_season": "December is cold and short on daylight, with Christmas markets and cozy pubs.",
+   "h1": "Best Places to Visit in Ireland in December",
+   "item": "Kilkenny",
+   "kind": "best-places",
+   "path": "/best-places/ireland-in-december",
+   "role": "list",
+   "why": "A medieval town with a castle."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places in Ireland with Kids",
+   "item": "Kilkenny",
+   "kind": "best-places",
+   "path": "/best-places/ireland-with-kids",
+   "role": "list",
+   "why": "A castle and a compact medieval town to explore."
+  }
+ ],
+ "name": "Kilkenny",
+ "osm": [
+  "relation:5361973"
+ ],
+ "path": "/places/kilkenny",
+ "slug": "kilkenny",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 124489,
+   "drive_s": 5795,
+   "lat": 53.34938,
+   "lon": -6.26056,
+   "name": "Dublin",
+   "straight_km": 102.1
+  },
+  {
+   "drive_m": 170239,
+   "drive_s": 9288,
+   "lat": 53.27441,
+   "lon": -9.04906,
+   "name": "Galway",
+   "straight_km": 138.9
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 180824,
+   "drive_s": 9721,
+   "iata": "LUG",
+   "lat": 46.0043,
+   "lon": 8.91058,
+   "name": "Lugano Airport",
+   "size": "medium",
+   "straight_km": 80.8
+  },
+  {
+   "drive_m": 146475,
+   "drive_s": 9988,
+   "iata": "BGY",
+   "lat": 45.66936,
+   "lon": 9.70885,
+   "name": "Il Caravaggio International Airport",
+   "size": "large",
+   "straight_km": 84.5
+  },
+  {
+   "drive_m": 164154,
+   "drive_s": 9894,
+   "iata": "LIN",
+   "lat": 45.4451,
+   "lon": 9.27674,
+   "name": "Milano Linate Airport",
+   "size": "large",
+   "straight_km": 115.7
+  }
+ ],
+ "area": "Grisons",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 46.42868,
+ "lon": 9.76375,
+ "mentions": [
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Switzerland for Hiking",
+   "item": "Engadine",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-for-hikers",
+   "role": "list",
+   "why": "Lake trails and high valleys around St. Moritz."
+  },
+  {
+   "best_season": "June to September for alpine scenery.",
+   "h1": "Best Places in Switzerland for Nature Lovers",
+   "item": "Engadine",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-for-nature-lovers",
+   "role": "list",
+   "why": "Wide valley lakes."
+  }
+ ],
+ "name": "Engadine",
+ "osm": [
+  "relation:1684169"
+ ],
+ "path": "/places/engadine",
+ "slug": "engadine",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:27+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 137358,
+   "drive_s": 9086,
+   "lat": 45.93959,
+   "lon": 9.14936,
+   "name": "Lake Como",
+   "straight_km": 72.1
+  },
+  {
+   "drive_m": 160774,
+   "drive_s": 10249,
+   "lat": 45.46419,
+   "lon": 9.18963,
+   "name": "Milan",
+   "straight_km": 116.1
+  },
+  {
+   "drive_m": 226263,
+   "drive_s": 10862,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 131.0
+  }
+ ]
+}

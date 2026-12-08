@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 5181,
+   "drive_s": 539,
+   "iata": "DAD",
+   "lat": 16.0439,
+   "lon": 108.199,
+   "name": "Da Nang International Airport",
+   "size": "large",
+   "straight_km": 3.8
+  },
+  {
+   "drive_m": 84792,
+   "drive_s": 4708,
+   "iata": "HUI",
+   "lat": 16.40058,
+   "lon": 107.70409,
+   "name": "Phu Bai International Airport",
+   "size": "large",
+   "straight_km": 66.7
+  },
+  {
+   "drive_m": 344174,
+   "drive_s": 16287,
+   "iata": "PXU",
+   "lat": 14.0045,
+   "lon": 108.017,
+   "name": "Pleiku Airport",
+   "size": "medium",
+   "straight_km": 230.6
+  }
+ ],
+ "area": "",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 16.0685,
+ "lon": 108.22402,
+ "mentions": [
+  {
+   "best_season": "Year-round; plan around the wet seasons, which vary across the region.",
+   "h1": "Best Places in Southeast Asia for Digital Nomads",
+   "item": "Da Nang",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-digital-nomads",
+   "role": "list",
+   "why": "A beach city with good internet."
+  },
+  {
+   "best_season": "February to August for the central coast; November to April for the south.",
+   "h1": "Best Places in Vietnam for Beaches",
+   "item": "Da Nang",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-for-beaches",
+   "role": "list",
+   "why": "My Khe Beach, long and sandy, right by the city."
+  },
+  {
+   "best_season": "February to April is mild and mostly dry across much of the country, which suits children.",
+   "h1": "Best Places to Visit in Vietnam with Kids",
+   "item": "Da Nang",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-with-kids",
+   "role": "list",
+   "why": "A city beach with lifeguards, plus the Marble Mountains caves to explore."
+  },
+  {
+   "best_season": "February to August for drier weather.",
+   "h1": "Where to Stop Between Hue and Hoi An",
+   "item": "Da Nang",
+   "kind": "between",
+   "path": "/between/hue-and-hoi-an",
+   "role": "stop",
+   "why": "A city beach and the Dragon Bridge."
+  }
+ ],
+ "name": "Da Nang",
+ "osm": [
+  "relation:1891418"
+ ],
+ "path": "/places/da-nang",
+ "slug": "da-nang",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 31577,
+   "drive_s": 1730,
+   "lat": 15.87959,
+   "lon": 108.33194,
+   "name": "Hoi An",
+   "straight_km": 24.0
+  },
+  {
+   "drive_m": 97233,
+   "drive_s": 5736,
+   "lat": 16.55305,
+   "lon": 107.69004,
+   "name": "Hue",
+   "straight_km": 78.4
+  }
+ ]
+}

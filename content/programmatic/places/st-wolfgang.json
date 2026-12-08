@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 64823,
+   "drive_s": 3584,
+   "iata": "SZG",
+   "lat": 47.7933,
+   "lon": 13.0043,
+   "name": "Salzburg Airport",
+   "size": "large",
+   "straight_km": 37.6
+  },
+  {
+   "drive_m": 108807,
+   "drive_s": 5580,
+   "iata": "LNZ",
+   "lat": 48.23536,
+   "lon": 14.18813,
+   "name": "Linz-Hörsching Airport",
+   "size": "large",
+   "straight_km": 74.3
+  },
+  {
+   "drive_m": 236852,
+   "drive_s": 11164,
+   "iata": "KLU",
+   "lat": 46.6425,
+   "lon": 14.3377,
+   "name": "Klagenfurt Airport",
+   "size": "large",
+   "straight_km": 138.3
+  }
+ ],
+ "area": "Upper Austria",
+ "country": "Austria",
+ "kind": "places",
+ "lat": 47.74975,
+ "lon": 13.50269,
+ "mentions": [
+  {
+   "best_season": "December brings Christmas markets and the start of the ski season.",
+   "h1": "Best Places to Visit in Austria in December",
+   "item": "St. Wolfgang",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-december",
+   "role": "list",
+   "why": "A lake village Christmas market."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Things to See Between Salzburg and Hallstatt",
+   "item": "St. Wolfgang",
+   "kind": "between",
+   "path": "/between/salzburg-and-hallstatt",
+   "role": "stop",
+   "why": "A lake church and a rack railway up the Schafberg."
+  },
+  {
+   "best_season": "May to October for the Wachau and lake country.",
+   "h1": "Places to Stop Between Vienna and Salzburg",
+   "item": "St. Wolfgang im Salzkammergut",
+   "kind": "between",
+   "path": "/between/vienna-and-salzburg",
+   "role": "stop",
+   "why": "A lake village with a cog railway nearby."
+  }
+ ],
+ "name": "St. Wolfgang",
+ "osm": [
+  "relation:66033"
+ ],
+ "path": "/places/st-wolfgang",
+ "slug": "st-wolfgang",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 35140,
+   "drive_s": 2639,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 25.0
+  },
+  {
+   "drive_m": 51407,
+   "drive_s": 3307,
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "straight_km": 34.5
+  },
+  {
+   "drive_m": 198706,
+   "drive_s": 8663,
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "straight_km": 149.9
+  }
+ ]
+}

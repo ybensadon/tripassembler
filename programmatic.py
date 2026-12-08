@@ -14,6 +14,7 @@ the hub links and the sibling lists.
 from __future__ import annotations
 
 import json
+import math
 import os
 import re
 
@@ -734,3 +735,148 @@ def related(page):
                 have.add(path)
     return out
 
+
+# ---- Place pages: /places/<slug> -------------------------------------------------------
+# Built by scripts/programmatic/build_places.py from the verified list and route pages, reusing
+# their build-time coordinates. Getting-there data is precomputed; nothing is geocoded or routed here.
+
+PLACES_DIR = os.path.join(DATA_DIR, "places")
+PLACES_PATH = "/places"
+PLACES_LABEL = "Places to visit"
+PLACE_MIN_MENTIONS = 2
+PLACE_MIN_BLURBS = 2
+PLACE_MIN_NEARBY = 2
+PLACE_NEARBY_KM = 150.0
+PLACE_NEARBY_CAP = 6
+_place_cache = {"stamp": None, "places": None, "derived": None}
+
+
+def _place_stamp():
+    parts = []
+    if os.path.isdir(PLACES_DIR):
+        for name in sorted(os.listdir(PLACES_DIR)):
+            if name.endswith(".json"):
+                try:
+                    st = os.stat(os.path.join(PLACES_DIR, name))
+                except OSError:
+                    continue
+                parts.append((name, st.st_mtime_ns, st.st_size))
+    return (tuple(parts), _stamp())
+
+
+def load_places():
+    """{slug: place}, cached until a place or page data file changes."""
+    stamp = _place_stamp()
+    if _place_cache["stamp"] == stamp and _place_cache["places"] is not None:
+        return _place_cache["places"]
+    out = {}
+    if os.path.isdir(PLACES_DIR):
+        for name in sorted(os.listdir(PLACES_DIR)):
+            slug = name[:-5]
+            if not name.endswith(".json") or not SLUG_RE.match(slug):
+                continue
+            try:
+                with open(os.path.join(PLACES_DIR, name), encoding="utf-8") as handle:
+                    place = json.load(handle)
+            except (OSError, ValueError):
+                continue
+            if isinstance(place, dict) and place.get("kind") == "places" and place.get("slug") == slug \
+                    and _coord_ok(place):
+                out[slug] = place
+    _place_cache.update(stamp=stamp, places=out, derived=None)
+    return out
+
+
+def _km(a, b):
+    lat1, lon1, lat2, lon2 = map(math.radians, (a["lat"], a["lon"], b["lat"], b["lon"]))
+    h = math.sin((lat2 - lat1) / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin((lon2 - lon1) / 2) ** 2
+    return 6371.0 * 2 * math.asin(min(1.0, math.sqrt(h)))
+
+
+def live_mentions(place):
+    """The place's mentions on list and route pages that are live (verified) right now."""
+    live = {page["path"]: page for page in pages()}
+    return [m for m in place.get("mentions") or [] if m.get("path") in live]
+
+
+def _base_problems(place):
+    found = []
+    mentions = live_mentions(place)
+    if len(mentions) < PLACE_MIN_MENTIONS:
+        found.append(f"mentioned on fewer than {PLACE_MIN_MENTIONS} live pages")
+    if len([m for m in mentions if m.get("why")]) < PLACE_MIN_BLURBS:
+        found.append(f"fewer than {PLACE_MIN_BLURBS} descriptions")
+    if not any(a.get("drive_s") for a in place.get("airports") or []) and not place.get("towns"):
+        found.append("no road time from an airport or nearby town")
+    return found
+
+
+def _derived():
+    places = load_places()
+    if _place_cache["derived"] is not None:
+        return _place_cache["derived"]
+    base = {slug: _base_problems(p) for slug, p in places.items()}
+    good = {slug for slug in places if not base[slug]}
+
+    def near(slug, pool):
+        place = places[slug]
+        found = sorted(((round(_km(place, places[o]), 1), places[o]) for o in pool if o != slug),
+                       key=lambda pair: (pair[0], pair[1]["slug"]))
+        return [(d, o) for d, o in found if d <= PLACE_NEARBY_KM][:PLACE_NEARBY_CAP]
+
+    # A thin place is never linked, so it cannot count as a neighbour; drop places until every
+    # remaining one still has enough indexable neighbours.
+    while True:
+        lonely = {slug for slug in good if len(near(slug, good)) < PLACE_MIN_NEARBY}
+        if not lonely:
+            break
+        good -= lonely
+    nearby, problems_by = {}, {}
+    for slug in places:
+        nearby[slug] = near(slug, good)
+        found = list(base[slug])
+        if slug not in good and not found:
+            found.append(f"fewer than {PLACE_MIN_NEARBY} nearby places")
+        problems_by[slug] = found
+    by_item = {}
+    for slug, place in places.items():
+        if problems_by[slug]:
+            continue
+        for m in live_mentions(place):
+            by_item[(m["path"], slugify(m.get("item") or place["name"]))] = place
+    derived = {"problems": problems_by, "nearby": nearby, "by_item": by_item}
+    _place_cache["derived"] = derived
+    return derived
+
+
+def place_problems(place):
+    """Reasons a place page is thin (noindex, out of the sitemap, never linked). Empty means indexable."""
+    return list(_derived()["problems"].get(place.get("slug"), ["unknown place"]))
+
+
+def place_indexable(place):
+    return bool(place) and not place_problems(place)
+
+
+def places(indexable_only=True):
+    found = sorted(load_places().values(), key=lambda p: (p.get("country") or "", p["name"].lower()))
+    return [p for p in found if place_indexable(p)] if indexable_only else found
+
+
+def get_place(slug):
+    return load_places().get(slug)
+
+
+def nearby_places(place):
+    """[(km in a straight line, place)] for indexable places within PLACE_NEARBY_KM, nearest first."""
+    return list(_derived()["nearby"].get(place.get("slug")) or [])
+
+
+def place_link(page, item):
+    """Path of the indexable place page for a list place, route stop or endpoint on page, or ''."""
+    place = _derived()["by_item"].get((page.get("path"), slugify((item or {}).get("name"))))
+    return place["path"] if place else ""
+
+
+def place_breadcrumbs(place):
+    return [("Home", "/"), (PLACES_LABEL, PLACES_PATH), (place["name"], "")]

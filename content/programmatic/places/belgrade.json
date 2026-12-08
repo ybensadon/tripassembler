@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 13903,
+   "drive_s": 1027,
+   "iata": "BEG",
+   "lat": 44.8184,
+   "lon": 20.3091,
+   "name": "Belgrade Nikola Tesla Airport",
+   "size": "large",
+   "straight_km": 10.8
+  },
+  {
+   "drive_m": 160105,
+   "drive_s": 7821,
+   "iata": "KVO",
+   "lat": 43.81752,
+   "lon": 20.58666,
+   "name": "Morava Airport",
+   "size": "medium",
+   "straight_km": 111.5
+  },
+  {
+   "drive_m": 178121,
+   "drive_s": 12385,
+   "iata": "TSR",
+   "lat": 45.8099,
+   "lon": 21.3379,
+   "name": "Timișoara Traian Vuia International Airport",
+   "size": "large",
+   "straight_km": 130.8
+  }
+ ],
+ "area": "City of Belgrade",
+ "country": "Serbia",
+ "kind": "places",
+ "lat": 44.81533,
+ "lon": 20.44566,
+ "mentions": [
+  {
+   "best_season": "Year-round; summer brings open-air clubs and festivals.",
+   "h1": "Best Places in Eastern Europe for Nightlife",
+   "item": "Belgrade",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-for-nightlife",
+   "role": "list",
+   "why": "Floating clubs on the rivers."
+  },
+  {
+   "best_season": "May to June and September for warm days and festivals.",
+   "h1": "Best Places to Visit in Serbia",
+   "item": "Belgrade",
+   "kind": "best-places",
+   "path": "/best-places/serbia",
+   "role": "list",
+   "why": "The fortress, nightlife and river views."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Drive from Belgrade to Novi Sad: Stops Along the Way",
+   "item": "Belgrade",
+   "kind": "between",
+   "path": "/between/belgrade-and-novi-sad",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October for clear mountain roads.",
+   "h1": "Where to Stop Between Belgrade and Sarajevo",
+   "item": "Belgrade",
+   "kind": "between",
+   "path": "/between/belgrade-and-sarajevo",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Belgrade",
+ "osm": [
+  "relation:2728438"
+ ],
+ "path": "/places/belgrade",
+ "slug": "belgrade",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 92946,
+   "drive_s": 4083,
+   "lat": 45.25513,
+   "lon": 19.84518,
+   "name": "Novi Sad",
+   "straight_km": 68.0
+  },
+  {
+   "drive_m": 294966,
+   "drive_s": 15375,
+   "lat": 43.85707,
+   "lon": 18.41261,
+   "name": "Sarajevo",
+   "straight_km": 193.6
+  }
+ ]
+}

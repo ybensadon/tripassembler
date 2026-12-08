@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 15833,
+   "drive_s": 1251,
+   "iata": "BRC",
+   "lat": -41.1512,
+   "lon": -71.1575,
+   "name": "Teniente Luis Candelaria International Airport",
+   "size": "large",
+   "straight_km": 12.9
+  },
+  {
+   "drive_m": 239850,
+   "drive_s": 12537,
+   "iata": "CPC",
+   "lat": -40.0754,
+   "lon": -71.1373,
+   "name": "Aviador C. Campos Airport",
+   "size": "medium",
+   "straight_km": 118.6
+  },
+  {
+   "drive_m": 330886,
+   "drive_s": 17384,
+   "iata": "PMC",
+   "lat": -41.44309,
+   "lon": -73.09407,
+   "name": "El Tepual International Airport",
+   "size": "large",
+   "straight_km": 153.0
+  }
+ ],
+ "area": "Río Negro",
+ "country": "Argentina",
+ "kind": "places",
+ "lat": -41.13348,
+ "lon": -71.31015,
+ "mentions": [
+  {
+   "best_season": "Year-round in Buenos Aires; October to April for Patagonia and the lakes.",
+   "h1": "Best Places in Argentina for Digital Nomads",
+   "item": "Bariloche",
+   "kind": "best-places",
+   "path": "/best-places/argentina-for-digital-nomads",
+   "role": "list",
+   "why": "Lakes and mountain trails."
+  },
+  {
+   "best_season": "November to March for Patagonia; April to October for the northwest.",
+   "h1": "Best Places in Argentina for Hikers",
+   "item": "Bariloche",
+   "kind": "best-places",
+   "path": "/best-places/argentina-for-hikers",
+   "role": "list",
+   "why": "Lakes and refugios."
+  },
+  {
+   "best_season": "December is early summer, good for Patagonia and the lakes, hot in the north.",
+   "h1": "Best Places to Visit in Argentina in December",
+   "item": "Bariloche",
+   "kind": "best-places",
+   "path": "/best-places/argentina-in-december",
+   "role": "list",
+   "why": "Lakes and mountain walks."
+  }
+ ],
+ "name": "Bariloche",
+ "osm": [
+  "relation:3405247"
+ ],
+ "path": "/places/bariloche",
+ "slug": "bariloche",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

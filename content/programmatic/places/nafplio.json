@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 137759,
+   "drive_s": 7086,
+   "iata": "KLX",
+   "lat": 37.0683,
+   "lon": 22.0255,
+   "name": "Kalamata Airport",
+   "size": "medium",
+   "straight_km": 88.5
+  },
+  {
+   "drive_m": 170409,
+   "drive_s": 8278,
+   "iata": "ATH",
+   "lat": 37.9364,
+   "lon": 23.9445,
+   "name": "Athens Eleftherios Venizelos International Airport",
+   "size": "large",
+   "straight_km": 108.2
+  },
+  {
+   "drive_m": 227771,
+   "drive_s": 10981,
+   "iata": "GPA",
+   "lat": 38.1511,
+   "lon": 21.4256,
+   "name": "Patras Araxos Agamemnon Airport",
+   "size": "medium",
+   "straight_km": 137.6
+  }
+ ],
+ "area": "Peloponnese Region",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 37.56592,
+ "lon": 22.80688,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm days without the heat.",
+   "h1": "Best Places to Visit in the Peloponnese",
+   "item": "Nafplio",
+   "kind": "best-places",
+   "path": "/best-places/peloponnese",
+   "role": "list",
+   "why": "An elegant harbor town under a hilltop fortress."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Athens and Nafplio",
+   "item": "Nafplio",
+   "kind": "between",
+   "path": "/between/athens-and-nafplio",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Nafplio",
+ "osm": [
+  "node:161668036"
+ ],
+ "path": "/places/nafplio",
+ "slug": "nafplio",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:53+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 140304,
+   "drive_s": 7538,
+   "lat": 37.97556,
+   "lon": 23.73483,
+   "name": "Athens",
+   "straight_km": 93.4
+  },
+  {
+   "drive_m": 251851,
+   "drive_s": 15511,
+   "lat": 38.48115,
+   "lon": 22.50055,
+   "name": "Delphi",
+   "straight_km": 105.2
+  }
+ ]
+}

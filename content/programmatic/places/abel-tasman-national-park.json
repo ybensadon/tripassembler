@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 125336,
+   "drive_s": 6740,
+   "iata": "NSN",
+   "lat": -41.29671,
+   "lon": 173.22432,
+   "name": "Nelson Airport",
+   "size": "medium",
+   "straight_km": 50.0
+  },
+  {
+   "drive_m": 238427,
+   "drive_s": 12974,
+   "iata": "BHE",
+   "lat": -41.5183,
+   "lon": 173.87,
+   "name": "Woodbourne Airport",
+   "size": "medium",
+   "straight_km": 102.7
+  },
+  {
+   "drive_m": 310090,
+   "drive_s": 15646,
+   "iata": "WSZ",
+   "lat": -41.73711,
+   "lon": 171.57903,
+   "name": "Westport Airport",
+   "size": "medium",
+   "straight_km": 149.6
+  }
+ ],
+ "area": "Tasman",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -40.88983,
+ "lon": 172.97043,
+ "mentions": [
+  {
+   "best_season": "November to April for alpine tracks.",
+   "h1": "Best Places in New Zealand for Hikers",
+   "item": "Abel Tasman National Park",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-hikers",
+   "role": "list",
+   "why": "Coastal track walks."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places in New Zealand for Nature Lovers",
+   "item": "Abel Tasman National Park",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-nature-lovers",
+   "role": "list",
+   "why": "Golden beaches on a coastal track."
+  },
+  {
+   "best_season": "December to March is summer, with long days for beaches, lakes and walks.",
+   "h1": "Best Places to Visit in New Zealand with Kids",
+   "item": "Abel Tasman National Park",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-with-kids",
+   "role": "list",
+   "why": "Golden beaches and water taxis, so little legs walk only short sections."
+  }
+ ],
+ "name": "Abel Tasman National Park",
+ "osm": [
+  "relation:8497759"
+ ],
+ "path": "/places/abel-tasman-national-park",
+ "slug": "abel-tasman-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 338882,
+   "drive_s": 27023,
+   "lat": -41.2888,
+   "lon": 174.77721,
+   "name": "Wellington",
+   "straight_km": 157.8
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 34022,
+   "drive_s": 1976,
+   "iata": "FSZ",
+   "lat": 34.79502,
+   "lon": 138.19098,
+   "name": "Mount Fuji Shizuoka Airport",
+   "size": "large",
+   "straight_km": 26.6
+  },
+  {
+   "drive_m": 145632,
+   "drive_s": 39366,
+   "iata": "OIM",
+   "lat": 34.782,
+   "lon": 139.36,
+   "name": "Oshima Airport",
+   "size": "medium",
+   "straight_km": 91.7
+  },
+  {
+   "drive_m": 176634,
+   "drive_s": 7853,
+   "iata": "NKM",
+   "lat": 35.25576,
+   "lon": 136.92409,
+   "name": "Nagoya Airport / JASDF Komaki Air Base",
+   "size": "medium",
+   "straight_km": 136.3
+  }
+ ],
+ "area": "Shizuoka Prefecture",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 34.9752,
+ "lon": 138.38317,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November for blossoms or autumn color.",
+   "h1": "Places to Stop Between Tokyo and Kyoto",
+   "item": "Shizuoka",
+   "kind": "between",
+   "path": "/between/tokyo-and-kyoto",
+   "role": "stop",
+   "why": "Tea fields and Fuji views."
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Places to Stop Between Tokyo and Osaka",
+   "item": "Shizuoka",
+   "kind": "between",
+   "path": "/between/tokyo-and-osaka",
+   "role": "stop",
+   "why": "Tea fields and views of Mount Fuji."
+  }
+ ],
+ "name": "Shizuoka",
+ "osm": [
+  "relation:4674742"
+ ],
+ "path": "/places/shizuoka",
+ "slug": "shizuoka",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 179092,
+   "drive_s": 8038,
+   "lat": 35.67686,
+   "lon": 139.76389,
+   "name": "Tokyo",
+   "straight_km": 147.6
+  },
+  {
+   "drive_m": 306879,
+   "drive_s": 13526,
+   "lat": 36.13962,
+   "lon": 137.25103,
+   "name": "Takayama",
+   "straight_km": 165.1
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 28685,
+   "drive_s": 1727,
+   "iata": "LJU",
+   "lat": 46.2237,
+   "lon": 14.4576,
+   "name": "Ljubljana Jože Pučnik Airport",
+   "size": "large",
+   "straight_km": 19.7
+  },
+  {
+   "drive_m": 88294,
+   "drive_s": 4907,
+   "iata": "KLU",
+   "lat": 46.6425,
+   "lon": 14.3377,
+   "name": "Klagenfurt Airport",
+   "size": "large",
+   "straight_km": 67.1
+  },
+  {
+   "drive_m": 124432,
+   "drive_s": 5351,
+   "iata": "TRS",
+   "lat": 45.82786,
+   "lon": 13.46667,
+   "name": "Trieste Airport",
+   "size": "large",
+   "straight_km": 84.1
+  }
+ ],
+ "area": "",
+ "country": "Slovenia",
+ "kind": "places",
+ "lat": 46.05003,
+ "lon": 14.50693,
+ "mentions": [
+  {
+   "best_season": "May to October for mountain views. December brings Advent markets.",
+   "h1": "Things to See Between Ljubljana and Lake Bled",
+   "item": "Ljubljana",
+   "kind": "between",
+   "path": "/between/ljubljana-and-lake-bled",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zagreb and Ljubljana",
+   "item": "Ljubljana",
+   "kind": "between",
+   "path": "/between/zagreb-and-ljubljana",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Ljubljana",
+ "osm": [
+  "node:6968827"
+ ],
+ "path": "/places/ljubljana",
+ "slug": "ljubljana",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 55367,
+   "drive_s": 2580,
+   "lat": 46.36842,
+   "lon": 14.11006,
+   "name": "Lake Bled",
+   "straight_km": 46.8
+  },
+  {
+   "drive_m": 138680,
+   "drive_s": 6277,
+   "lat": 45.8131,
+   "lon": 15.97728,
+   "name": "Zagreb",
+   "straight_km": 116.7
+  },
+  {
+   "drive_m": 272169,
+   "drive_s": 12348,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 179.0
+  }
+ ]
+}

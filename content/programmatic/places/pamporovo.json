@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 80661,
+   "drive_s": 6854,
+   "iata": "PDV",
+   "lat": 42.0678,
+   "lon": 24.8508,
+   "name": "Plovdiv International Airport",
+   "size": "large",
+   "straight_km": 49.1
+  },
+  {
+   "drive_m": 164136,
+   "drive_s": 11910,
+   "iata": "KVA",
+   "lat": 40.9133,
+   "lon": 24.6192,
+   "name": "Kavala Alexander the Great International Airport",
+   "size": "large",
+   "straight_km": 81.6
+  },
+  {
+   "drive_m": 206427,
+   "drive_s": 14267,
+   "iata": "AXD",
+   "lat": 40.8559,
+   "lon": 25.9563,
+   "name": "Alexandroupoli Democritus Airport",
+   "size": "medium",
+   "straight_km": 138.6
+  }
+ ],
+ "area": "Smolyan",
+ "country": "Bulgaria",
+ "kind": "places",
+ "lat": 41.64619,
+ "lon": 24.67356,
+ "mentions": [
+  {
+   "best_season": "Mid December to March, with the most reliable snow in January and February.",
+   "h1": "Best Places in Bulgaria for Skiing",
+   "item": "Pamporovo",
+   "kind": "best-places",
+   "path": "/best-places/bulgaria-for-skiing",
+   "role": "list",
+   "why": "Gentle slopes in the Rhodopes."
+  },
+  {
+   "best_season": "December to March for skiing; December for festive Sofia.",
+   "h1": "Best Places to Visit in Bulgaria in Winter",
+   "item": "Pamporovo",
+   "kind": "best-places",
+   "path": "/best-places/bulgaria-in-winter",
+   "role": "list",
+   "why": "Family ski slopes."
+  }
+ ],
+ "name": "Pamporovo",
+ "osm": [
+  "way:98508528"
+ ],
+ "path": "/places/pamporovo",
+ "slug": "pamporovo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 325154,
+   "drive_s": 18355,
+   "lat": 40.64032,
+   "lon": 22.93527,
+   "name": "Thessaloniki",
+   "straight_km": 183.6
+  }
+ ]
+}

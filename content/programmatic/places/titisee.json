@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 79238,
+   "drive_s": 5563,
+   "iata": "BSL",
+   "lat": 47.60068,
+   "lon": 7.52112,
+   "name": "EuroAirport Basel–Mulhouse–Freiburg",
+   "size": "large",
+   "straight_km": 56.9
+  },
+  {
+   "drive_m": 89280,
+   "drive_s": 5952,
+   "iata": "ZRH",
+   "lat": 47.45806,
+   "lon": 8.54806,
+   "name": "Zürich Airport",
+   "size": "large",
+   "straight_km": 57.0
+  },
+  {
+   "drive_m": 119592,
+   "drive_s": 6382,
+   "iata": "SXB",
+   "lat": 48.5383,
+   "lon": 7.62823,
+   "name": "Strasbourg Airport",
+   "size": "large",
+   "straight_km": 81.4
+  }
+ ],
+ "area": "Baden-Württemberg",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 47.89321,
+ "lon": 8.14624,
+ "mentions": [
+  {
+   "best_season": "May to October for walking; December for Christmas markets.",
+   "h1": "Best Places to Visit in the Black Forest",
+   "item": "Titisee",
+   "kind": "best-places",
+   "path": "/best-places/black-forest",
+   "role": "list",
+   "why": "A lake for swimming, boats and lakeside walks."
+  },
+  {
+   "best_season": "May to October for trails, with autumn colors in October.",
+   "h1": "Best Places to Hike in Black Forest",
+   "item": "Titisee",
+   "kind": "best-places",
+   "path": "/best-places/black-forest-for-hikers",
+   "role": "list",
+   "why": "A lake with gentle loops and easy paths up into the hills."
+  }
+ ],
+ "name": "Titisee",
+ "osm": [
+  "way:4866726"
+ ],
+ "path": "/places/titisee",
+ "slug": "titisee",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:04+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 99208,
+   "drive_s": 6213,
+   "lat": 47.37445,
+   "lon": 8.54104,
+   "name": "Zurich",
+   "straight_km": 64.8
+  },
+  {
+   "drive_m": 133506,
+   "drive_s": 8024,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 94.3
+  },
+  {
+   "drive_m": 202543,
+   "drive_s": 10939,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 136.0
+  }
+ ]
+}

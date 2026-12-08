@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 46830,
+   "drive_s": 3040,
+   "iata": "ITM",
+   "lat": 34.78085,
+   "lon": 135.44083,
+   "name": "Osaka Itami International Airport",
+   "size": "large",
+   "straight_km": 34.7
+  },
+  {
+   "drive_m": 77624,
+   "drive_s": 5175,
+   "iata": "UKB",
+   "lat": 34.6328,
+   "lon": 135.224,
+   "name": "Kobe Airport",
+   "size": "large",
+   "straight_km": 59.6
+  },
+  {
+   "drive_m": 90422,
+   "drive_s": 6272,
+   "iata": "KIX",
+   "lat": 34.4273,
+   "lon": 135.244,
+   "name": "Kansai International Airport",
+   "size": "large",
+   "straight_km": 71.9
+  }
+ ],
+ "area": "Kyoto Prefecture",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 34.88512,
+ "lon": 135.79957,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Things to Do Between Nara and Kyoto",
+   "item": "Uji",
+   "kind": "between",
+   "path": "/between/kyoto-and-nara",
+   "role": "stop",
+   "why": "Green tea and the Byodo-in temple."
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Things to See Between Kyoto and Osaka",
+   "item": "Uji",
+   "kind": "between",
+   "path": "/between/kyoto-and-osaka",
+   "role": "stop",
+   "why": "Tea and a temple."
+  }
+ ],
+ "name": "Uji",
+ "osm": [
+  "relation:358602"
+ ],
+ "path": "/places/uji",
+ "slug": "uji",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 26028,
+   "drive_s": 1946,
+   "lat": 34.68454,
+   "lon": 135.80484,
+   "name": "Nara",
+   "straight_km": 22.3
+  },
+  {
+   "drive_m": 39619,
+   "drive_s": 3021,
+   "lat": 34.69376,
+   "lon": 135.50145,
+   "name": "Osaka",
+   "straight_km": 34.6
+  },
+  {
+   "drive_m": 251614,
+   "drive_s": 12956,
+   "lat": 36.13962,
+   "lon": 137.25103,
+   "name": "Takayama",
+   "straight_km": 191.6
+  }
+ ]
+}

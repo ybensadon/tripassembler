@@ -1,0 +1,76 @@
+{
+ "airports": [
+  {
+   "drive_m": 20714,
+   "drive_s": 1561,
+   "iata": "CPT",
+   "lat": -33.97403,
+   "lon": 18.60433,
+   "name": "Cape Town International Airport",
+   "size": "large",
+   "straight_km": 18.0
+  }
+ ],
+ "area": "Western Cape",
+ "country": "South Africa",
+ "kind": "places",
+ "lat": -33.92883,
+ "lon": 18.41722,
+ "mentions": [
+  {
+   "best_season": "October to April for the Cape; May to September for safaris.",
+   "h1": "Best Places in South Africa for Couples",
+   "item": "Cape Town",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-for-couples",
+   "role": "list",
+   "why": "Sunsets on Table Mountain."
+  },
+  {
+   "best_season": "January is summer: hot and dry in the Western Cape, green and rainy in the north.",
+   "h1": "Best Places to Visit in South Africa in January",
+   "item": "Cape Town",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-in-january",
+   "role": "list",
+   "why": "Beaches, Table Mountain and long evenings."
+  },
+  {
+   "best_season": "April to May and September to October for lower prices and good weather.",
+   "h1": "Best Places to Visit in South Africa on a Budget",
+   "item": "Cape Town",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-on-a-budget",
+   "role": "list",
+   "why": "Free hikes and beaches."
+  },
+  {
+   "best_season": "October to April.",
+   "h1": "Towns Between Cape Town and Port Elizabeth",
+   "item": "Cape Town",
+   "kind": "between",
+   "path": "/between/cape-town-and-port-elizabeth",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Cape Town",
+ "osm": [
+  "node:32675806"
+ ],
+ "path": "/places/cape-town",
+ "slug": "cape-town",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

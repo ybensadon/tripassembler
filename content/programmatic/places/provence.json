@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 97036,
+   "drive_s": 4864,
+   "iata": "MRS",
+   "lat": 43.43809,
+   "lon": 5.2125,
+   "name": "Marseille Provence Airport",
+   "size": "large",
+   "straight_km": 76.4
+  },
+  {
+   "drive_m": 116699,
+   "drive_s": 7376,
+   "iata": "TLN",
+   "lat": 43.0973,
+   "lon": 6.14603,
+   "name": "Toulon-Hyères Airport",
+   "size": "medium",
+   "straight_km": 83.4
+  },
+  {
+   "drive_m": 118640,
+   "drive_s": 5846,
+   "iata": "AVN",
+   "lat": 43.9073,
+   "lon": 4.90183,
+   "name": "Avignon Caumont airport",
+   "size": "medium",
+   "straight_km": 87.1
+  }
+ ],
+ "area": "Provence-Alpes-Côte d'Azur",
+ "country": "France",
+ "kind": "places",
+ "lat": 43.83793,
+ "lon": 5.98399,
+ "mentions": [
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places to Visit in France in Summer",
+   "item": "Provence",
+   "kind": "best-places",
+   "path": "/best-places/france-in-summer",
+   "role": "list",
+   "why": "Lavender fields around Valensole in early summer."
+  },
+  {
+   "best_season": "June and July for lavender; May and September for warm, quieter days.",
+   "h1": "Nicest Towns in Provence",
+   "item": "Valensole",
+   "kind": "best-places",
+   "path": "/best-places/provence",
+   "role": "list",
+   "why": "Lavender fields in early summer."
+  }
+ ],
+ "name": "Provence",
+ "osm": [
+  "relation:1373073"
+ ],
+ "path": "/places/provence",
+ "slug": "provence",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 99874,
+   "drive_s": 4769,
+   "lat": 43.2964,
+   "lon": 5.37779,
+   "name": "Marseille",
+   "straight_km": 77.5
+  },
+  {
+   "drive_m": 160010,
+   "drive_s": 9356,
+   "lat": 43.70094,
+   "lon": 7.26839,
+   "name": "Nice",
+   "straight_km": 104.3
+  }
+ ]
+}

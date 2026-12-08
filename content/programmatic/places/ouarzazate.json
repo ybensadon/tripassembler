@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 2375,
+   "drive_s": 310,
+   "iata": "OZZ",
+   "lat": 30.9391,
+   "lon": -6.90943,
+   "name": "Ouarzazate International Airport",
+   "size": "large",
+   "straight_km": 2.1
+  },
+  {
+   "drive_m": 168656,
+   "drive_s": 11863,
+   "iata": "OZG",
+   "lat": 30.26579,
+   "lon": -5.86081,
+   "name": "Zagora Airport",
+   "size": "large",
+   "straight_km": 124.1
+  },
+  {
+   "drive_m": 199090,
+   "drive_s": 13652,
+   "iata": "RAK",
+   "lat": 31.60481,
+   "lon": -8.03579,
+   "name": "Marrakesh Menara Airport",
+   "size": "large",
+   "straight_km": 131.2
+  }
+ ],
+ "area": "Drâa-Tafilalet",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 30.92019,
+ "lon": -6.91092,
+ "mentions": [
+  {
+   "best_season": "December is cool, with sunny days in the south and cold nights in the desert and mountains.",
+   "h1": "Best Places to Visit in Morocco in December",
+   "item": "Ouarzazate",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-december",
+   "role": "list",
+   "why": "Kasbahs and film studios."
+  },
+  {
+   "best_season": "March to May and October to November, avoiding summer heat.",
+   "h1": "Where to Stop Between Marrakech and Merzouga",
+   "item": "Ouarzazate",
+   "kind": "between",
+   "path": "/between/marrakech-and-merzouga",
+   "role": "stop",
+   "why": "The film studios town."
+  }
+ ],
+ "name": "Ouarzazate",
+ "osm": [
+  "relation:2887639"
+ ],
+ "path": "/places/ouarzazate",
+ "slug": "ouarzazate",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 193064,
+   "drive_s": 13326,
+   "lat": 31.62583,
+   "lon": -7.98916,
+   "name": "Marrakech",
+   "straight_km": 129.1
+  }
+ ]
+}

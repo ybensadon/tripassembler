@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 128669,
+   "drive_s": 6792,
+   "iata": "INV",
+   "lat": 57.5425,
+   "lon": -4.0475,
+   "name": "Inverness Airport",
+   "size": "medium",
+   "straight_km": 92.9
+  },
+  {
+   "drive_m": 171884,
+   "drive_s": 13138,
+   "iata": "BEB",
+   "lat": 57.4811,
+   "lon": -7.36278,
+   "name": "Benbecula Airport",
+   "size": "medium",
+   "straight_km": 113.1
+  },
+  {
+   "drive_m": 200434,
+   "drive_s": 14572,
+   "iata": "SYY",
+   "lat": 58.2156,
+   "lon": -6.33111,
+   "name": "Stornoway Airport",
+   "size": "medium",
+   "straight_km": 115.3
+  }
+ ],
+ "area": "Scotland",
+ "country": "United Kingdom",
+ "kind": "places",
+ "lat": 57.2741,
+ "lon": -5.51592,
+ "mentions": [
+  {
+   "best_season": "May to September for longer days and open roads.",
+   "h1": "Best Places to Visit in the Scottish Highlands",
+   "item": "Eilean Donan Castle",
+   "kind": "best-places",
+   "path": "/best-places/scottish-highlands",
+   "role": "list",
+   "why": "A castle on an island in a loch."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places to Stop Between Edinburgh and Isle of Skye",
+   "item": "Eilean Donan Castle",
+   "kind": "between",
+   "path": "/between/edinburgh-and-isle-of-skye",
+   "role": "stop",
+   "why": "A castle in a loch."
+  }
+ ],
+ "name": "Eilean Donan Castle",
+ "osm": [
+  "way:201511514"
+ ],
+ "path": "/places/eilean-donan-castle",
+ "slug": "eilean-donan-castle",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:11+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 69336,
+   "drive_s": 3743,
+   "lat": 57.41305,
+   "lon": -6.19445,
+   "name": "Isle of Skye",
+   "straight_km": 43.5
+  },
+  {
+   "drive_m": 113593,
+   "drive_s": 5908,
+   "lat": 57.47901,
+   "lon": -4.22574,
+   "name": "Inverness",
+   "straight_km": 80.6
+  },
+  {
+   "drive_m": 277820,
+   "drive_s": 14077,
+   "lat": 55.86115,
+   "lon": -4.25017,
+   "name": "Glasgow",
+   "straight_km": 175.2
+  }
+ ]
+}

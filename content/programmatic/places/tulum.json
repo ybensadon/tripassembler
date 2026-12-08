@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 74181,
+   "drive_s": 4486,
+   "iata": "TQO",
+   "lat": 20.1721,
+   "lon": -87.66027,
+   "name": "Felipe Carrillo Puerto International Airport Tulum",
+   "size": "large",
+   "straight_km": 28.6
+  },
+  {
+   "drive_m": 111753,
+   "drive_s": 19046,
+   "iata": "CZM",
+   "lat": 20.51492,
+   "lon": -86.92854,
+   "name": "Cozumel International Airport",
+   "size": "large",
+   "straight_km": 76.1
+  },
+  {
+   "drive_m": 149561,
+   "drive_s": 7392,
+   "iata": "CUN",
+   "lat": 21.04082,
+   "lon": -86.87347,
+   "name": "Cancún International Airport",
+   "size": "large",
+   "straight_km": 105.8
+  }
+ ],
+ "area": "Quintana Roo",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 20.42965,
+ "lon": -87.65293,
+ "mentions": [
+  {
+   "best_season": "November to April is dry season on most coasts.",
+   "h1": "Best Places in Mexico for Beaches",
+   "item": "Tulum",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-beaches",
+   "role": "list",
+   "why": "Beaches next to Maya ruins."
+  },
+  {
+   "best_season": "December to April.",
+   "h1": "Things to Do Between Cancun and Tulum",
+   "item": "Tulum",
+   "kind": "between",
+   "path": "/between/cancun-and-tulum",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Tulum",
+ "osm": [
+  "relation:5961574"
+ ],
+ "path": "/places/tulum",
+ "slug": "tulum",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:15+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 142240,
+   "drive_s": 7292,
+   "lat": 21.15275,
+   "lon": -86.84258,
+   "name": "Cancún",
+   "straight_km": 116.5
+  }
+ ]
+}

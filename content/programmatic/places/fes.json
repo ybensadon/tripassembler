@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 14154,
+   "drive_s": 1157,
+   "iata": "FEZ",
+   "lat": 33.9273,
+   "lon": -4.97796,
+   "name": "Fes Saïss International Airport",
+   "size": "large",
+   "straight_km": 12.4
+  },
+  {
+   "drive_m": 198901,
+   "drive_s": 8551,
+   "iata": "RBA",
+   "lat": 34.0515,
+   "lon": -6.75152,
+   "name": "Rabat-Salé Airport",
+   "size": "large",
+   "straight_km": 159.9
+  },
+  {
+   "drive_m": 257236,
+   "drive_s": 14442,
+   "iata": "AHU",
+   "lat": 35.1771,
+   "lon": -3.83952,
+   "name": "Cherif Al Idrissi Airport",
+   "size": "medium",
+   "straight_km": 166.5
+  }
+ ],
+ "area": "Fez-Meknes",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 34.03465,
+ "lon": -5.01619,
+ "mentions": [
+  {
+   "best_season": "December is cool, with sunny days in the south and cold nights in the desert and mountains.",
+   "h1": "Best Places to Visit in Morocco in December",
+   "item": "Fes",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-december",
+   "role": "list",
+   "why": "The old medina without summer heat."
+  },
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Where to Stop Between Fes and Marrakech",
+   "item": "Fes",
+   "kind": "between",
+   "path": "/between/marrakech-and-fes",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Fes",
+ "osm": [
+  "relation:2799557"
+ ],
+ "path": "/places/fes",
+ "slug": "fes",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:32+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

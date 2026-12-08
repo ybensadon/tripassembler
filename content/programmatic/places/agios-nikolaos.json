@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 48245,
+   "drive_s": 3638,
+   "iata": "CHQ",
+   "lat": 35.53121,
+   "lon": 24.15067,
+   "name": "Chania International Airport",
+   "size": "large",
+   "straight_km": 21.1
+  },
+  {
+   "drive_m": 105166,
+   "drive_s": 6244,
+   "iata": "HER",
+   "lat": 35.3397,
+   "lon": 25.1803,
+   "name": "Heraklion International Nikos Kazantzakis Airport",
+   "size": "large",
+   "straight_km": 83.2
+  },
+  {
+   "drive_m": 237044,
+   "drive_s": 14473,
+   "iata": "JTR",
+   "lat": 36.40004,
+   "lon": 25.47864,
+   "name": "Santorini International Airport",
+   "size": "large",
+   "straight_km": 158.7
+  }
+ ],
+ "area": "Region of Crete",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 35.36586,
+ "lon": 24.26389,
+ "mentions": [
+  {
+   "best_season": "June to September for the beach towns.",
+   "h1": "Where to Go in Crete for Nightlife",
+   "item": "Agios Nikolaos",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-nightlife",
+   "role": "list",
+   "why": "Bars around a small lake and harbor, with a calmer evening scene."
+  },
+  {
+   "best_season": "June and September have warm water and less heat than midsummer.",
+   "h1": "Where to Go in Crete for Families",
+   "item": "Agios Nikolaos",
+   "kind": "best-places",
+   "path": "/best-places/crete-with-kids",
+   "role": "list",
+   "why": "A small lake in town and calm beaches nearby."
+  }
+ ],
+ "name": "Agios Nikolaos",
+ "osm": [
+  "node:5212702529"
+ ],
+ "path": "/places/agios-nikolaos",
+ "slug": "agios-nikolaos",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

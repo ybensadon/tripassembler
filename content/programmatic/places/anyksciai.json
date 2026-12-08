@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 98610,
+   "drive_s": 5762,
+   "iata": "KUN",
+   "lat": 54.96397,
+   "lon": 24.08582,
+   "name": "Kaunas International Airport",
+   "size": "large",
+   "straight_km": 89.9
+  },
+  {
+   "drive_m": 120206,
+   "drive_s": 5748,
+   "iata": "VNO",
+   "lat": 54.6341,
+   "lon": 25.2858,
+   "name": "Vilnius International Airport",
+   "size": "large",
+   "straight_km": 99.8
+  },
+  {
+   "drive_m": 202286,
+   "drive_s": 11315,
+   "iata": "RIX",
+   "lat": 56.92075,
+   "lon": 23.97071,
+   "name": "Riga International Airport",
+   "size": "large",
+   "straight_km": 170.2
+  }
+ ],
+ "area": "Utena County",
+ "country": "Lithuania",
+ "kind": "places",
+ "lat": 55.52579,
+ "lon": 25.10612,
+ "mentions": [
+  {
+   "best_season": "December to February for snow and festive markets. Days are short, so plan sights around the light.",
+   "h1": "Best Places to Visit in Lithuania in Winter",
+   "item": "Anykščiai",
+   "kind": "best-places",
+   "path": "/best-places/lithuania-in-winter",
+   "role": "list",
+   "why": "A treetop walking path above snowy forest."
+  },
+  {
+   "best_season": "May to September for long days and open palace gardens.",
+   "h1": "Riga to Vilnius Road Trip with Sightseeing Stops",
+   "item": "Anykščiai",
+   "kind": "between",
+   "path": "/between/riga-and-vilnius",
+   "role": "stop",
+   "why": "A treetop walk and pine forest."
+  }
+ ],
+ "name": "Anykščiai",
+ "osm": [
+  "relation:4649102"
+ ],
+ "path": "/places/anyksciai",
+ "slug": "anyksciai",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 111299,
+   "drive_s": 5373,
+   "lat": 54.68705,
+   "lon": 25.28291,
+   "name": "Vilnius",
+   "straight_km": 93.9
+  },
+  {
+   "drive_m": 200402,
+   "drive_s": 11433,
+   "lat": 56.9494,
+   "lon": 24.10518,
+   "name": "Riga",
+   "straight_km": 169.9
+  }
+ ]
+}

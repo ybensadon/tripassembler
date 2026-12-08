@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 156870,
+   "drive_s": 12023,
+   "iata": "BWA",
+   "lat": 27.50464,
+   "lon": 83.41038,
+   "name": "Gautam Buddha International Airport",
+   "size": "large",
+   "straight_km": 69.5
+  },
+  {
+   "drive_m": 215314,
+   "drive_s": 14929,
+   "iata": "PKR",
+   "lat": 28.20062,
+   "lon": 83.9812,
+   "name": "Pokhara Domestic Airport",
+   "size": "medium",
+   "straight_km": 103.8
+  },
+  {
+   "drive_m": 221856,
+   "drive_s": 15267,
+   "iata": "PHH",
+   "lat": 28.1838,
+   "lon": 84.0147,
+   "name": "Pokhara International Airport",
+   "size": "large",
+   "straight_km": 106.6
+  }
+ ],
+ "area": "Lumbini Province",
+ "country": "Nepal",
+ "kind": "places",
+ "lat": 27.98071,
+ "lon": 82.95319,
+ "mentions": [
+  {
+   "best_season": "October to November and March to April for clear skies and trekking.",
+   "h1": "Best Places in Nepal for Solo Travelers",
+   "item": "Lumbini",
+   "kind": "best-places",
+   "path": "/best-places/nepal-for-solo-travelers",
+   "role": "list",
+   "why": "Monasteries and quiet gardens."
+  },
+  {
+   "best_season": "December to February is dry and clear, cold in the mountains and mild in the lowlands.",
+   "h1": "Best Places to Visit in Nepal in Winter",
+   "item": "Lumbini",
+   "kind": "best-places",
+   "path": "/best-places/nepal-in-winter",
+   "role": "list",
+   "why": "The birthplace of the Buddha."
+  }
+ ],
+ "name": "Lumbini",
+ "osm": [
+  "relation:10493722"
+ ],
+ "path": "/places/lumbini",
+ "slug": "lumbini",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 217023,
+   "drive_s": 15028,
+   "lat": 28.20954,
+   "lon": 83.9914,
+   "name": "Pokhara",
+   "straight_km": 105.0
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 99652,
+   "drive_s": 6581,
+   "iata": "CCJ",
+   "lat": 11.136,
+   "lon": 75.95515,
+   "name": "Calicut International Airport",
+   "size": "large",
+   "straight_km": 67.1
+  },
+  {
+   "drive_m": 89406,
+   "drive_s": 5847,
+   "iata": "CNN",
+   "lat": 11.91634,
+   "lon": 75.54498,
+   "name": "Kannur International Airport",
+   "size": "large",
+   "straight_km": 67.2
+  },
+  {
+   "drive_m": 124831,
+   "drive_s": 5895,
+   "iata": "MYQ",
+   "lat": 12.22975,
+   "lon": 76.65368,
+   "name": "Mysore Airport",
+   "size": "medium",
+   "straight_km": 81.0
+  }
+ ],
+ "area": "Kerala",
+ "country": "India",
+ "kind": "places",
+ "lat": 11.71513,
+ "lon": 76.12712,
+ "mentions": [
+  {
+   "best_season": "October to March is dry and comfortable.",
+   "h1": "Best Places in Kerala for Solo Travelers",
+   "item": "Wayanad",
+   "kind": "best-places",
+   "path": "/best-places/kerala-for-solo-travelers",
+   "role": "list",
+   "why": "Hills and homestays."
+  },
+  {
+   "best_season": "October to March is dry and the best time for travel.",
+   "h1": "Best Places to Visit in Kerala on a Budget",
+   "item": "Wayanad",
+   "kind": "best-places",
+   "path": "/best-places/kerala-on-a-budget",
+   "role": "list",
+   "why": "Hills, waterfalls and homestays."
+  }
+ ],
+ "name": "Wayanad",
+ "osm": [
+  "relation:2018203"
+ ],
+ "path": "/places/wayanad",
+ "slug": "wayanad",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 257699,
+   "drive_s": 16374,
+   "lat": 9.9679,
+   "lon": 76.24444,
+   "name": "Kochi",
+   "straight_km": 194.7
+  }
+ ]
+}

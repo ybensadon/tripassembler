@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 45853,
+   "drive_s": 2721,
+   "iata": "HKG",
+   "lat": 22.31184,
+   "lon": 113.91486,
+   "name": "Hong Kong International Airport",
+   "size": "large",
+   "straight_km": 26.7
+  },
+  {
+   "drive_m": 98311,
+   "drive_s": 5908,
+   "iata": "MFM",
+   "lat": 22.1496,
+   "lon": 113.592,
+   "name": "Macau International Airport",
+   "size": "large",
+   "straight_km": 57.8
+  },
+  {
+   "drive_m": 83123,
+   "drive_s": 4459,
+   "iata": "SZX",
+   "lat": 22.63947,
+   "lon": 113.80326,
+   "name": "Shenzhen Bao'an International Airport",
+   "size": "large",
+   "straight_km": 59.6
+  }
+ ],
+ "area": "New Territories",
+ "country": "Hong Kong",
+ "kind": "places",
+ "lat": 22.20945,
+ "lon": 114.14973,
+ "mentions": [
+  {
+   "best_season": "October to December for clear, mild days.",
+   "h1": "Best Places to Visit in Hong Kong for First Timers",
+   "item": "Lamma Island",
+   "kind": "best-places",
+   "path": "/best-places/hong-kong-for-first-timers",
+   "role": "list",
+   "why": "A car-free island with seafood restaurants and a coastal trail."
+  },
+  {
+   "best_season": "October to December for clear, cooler days.",
+   "h1": "Best Places in Hong Kong for Foodies",
+   "item": "Lamma Island",
+   "kind": "best-places",
+   "path": "/best-places/hong-kong-for-foodies",
+   "role": "list",
+   "why": "Island seafood restaurants."
+  }
+ ],
+ "name": "Lamma Island",
+ "osm": [
+  "relation:12926172"
+ ],
+ "path": "/places/lamma-island",
+ "slug": "lamma-island",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

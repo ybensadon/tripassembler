@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 138533,
+   "drive_s": 13497,
+   "iata": "DYU",
+   "lat": 38.54375,
+   "lon": 68.82298,
+   "name": "Dushanbe International Airport",
+   "size": "large",
+   "straight_km": 71.8
+  },
+  {
+   "drive_m": 248755,
+   "drive_s": 18938,
+   "iata": "OMN",
+   "lat": 40.01402,
+   "lon": 68.41103,
+   "name": "Zomin Airport",
+   "size": "medium",
+   "straight_km": 103.4
+  },
+  {
+   "drive_m": 215276,
+   "drive_s": 16977,
+   "iata": "SKD",
+   "lat": 39.70184,
+   "lon": 66.98147,
+   "name": "Samarkand International Airport",
+   "size": "large",
+   "straight_km": 137.7
+  }
+ ],
+ "area": "Sughd Region",
+ "country": "Tajikistan",
+ "kind": "places",
+ "lat": 39.08458,
+ "lon": 68.37101,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather in the cities and open mountain roads.",
+   "h1": "Best Places to Visit in Central Asia",
+   "item": "Iskanderkul",
+   "kind": "best-places",
+   "path": "/best-places/central-asia",
+   "role": "list",
+   "why": "A turquoise lake in the Fann Mountains."
+  },
+  {
+   "best_season": "July is hot on the plains and in the cities, so the mountains and high lakes are the best places to be.",
+   "h1": "Best Places to Visit in Central Asia in July",
+   "item": "Iskanderkul",
+   "kind": "best-places",
+   "path": "/best-places/central-asia-in-july",
+   "role": "list",
+   "why": "A cool mountain lake."
+  },
+  {
+   "best_season": "June to September for mountain roads.",
+   "h1": "Best Places to Visit in Tajikistan",
+   "item": "Iskanderkul",
+   "kind": "best-places",
+   "path": "/best-places/tajikistan",
+   "role": "list",
+   "why": "A turquoise mountain lake."
+  }
+ ],
+ "name": "Iskanderkul",
+ "osm": [
+  "node:2339598386"
+ ],
+ "path": "/places/iskanderkul",
+ "slug": "iskanderkul",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 210202,
+   "drive_s": 16620,
+   "lat": 39.655,
+   "lon": 66.9757,
+   "name": "Samarkand",
+   "straight_km": 135.7
+  }
+ ]
+}

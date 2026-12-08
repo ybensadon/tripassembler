@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 282023,
+   "drive_s": 13594,
+   "iata": "ZQN",
+   "lat": -45.0192,
+   "lon": 168.74638,
+   "name": "Queenstown Airport",
+   "size": "large",
+   "straight_km": 82.3
+  },
+  {
+   "drive_m": 347873,
+   "drive_s": 17821,
+   "iata": "WKA",
+   "lat": -44.72209,
+   "lon": 169.24629,
+   "name": "Wanaka Airport",
+   "size": "medium",
+   "straight_km": 109.5
+  },
+  {
+   "drive_m": 278584,
+   "drive_s": 14025,
+   "iata": "IVC",
+   "lat": -46.4124,
+   "lon": 168.313,
+   "name": "Invercargill Airport",
+   "size": "medium",
+   "straight_km": 202.4
+  }
+ ],
+ "area": "Southland",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -44.61902,
+ "lon": 167.86876,
+ "mentions": [
+  {
+   "best_season": "December to March for summer.",
+   "h1": "Best Places to Visit in New Zealand for First Timers",
+   "item": "Milford Sound",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-first-timers",
+   "role": "list",
+   "why": "Fjord cruises past waterfalls and steep cliffs."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places in New Zealand for Nature Lovers",
+   "item": "Milford Sound",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-nature-lovers",
+   "role": "list",
+   "why": "Fjords with waterfalls, seals and dolphins."
+  },
+  {
+   "best_season": "November to April, when the Milford Road is less likely to close for snow.",
+   "h1": "Places to Stop Between Queenstown and Milford Sound",
+   "item": "Milford Sound",
+   "kind": "between",
+   "path": "/between/queenstown-and-milford-sound",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Milford Sound",
+ "osm": [
+  "relation:10706231"
+ ],
+ "path": "/places/milford-sound",
+ "slug": "milford-sound",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 288012,
+   "drive_s": 14006,
+   "lat": -45.03219,
+   "lon": 168.661,
+   "name": "Queenstown",
+   "straight_km": 77.6
+  }
+ ]
+}

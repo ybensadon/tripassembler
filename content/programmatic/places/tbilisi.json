@@ -1,0 +1,148 @@
+{
+ "airports": [
+  {
+   "drive_m": 17500,
+   "drive_s": 1466,
+   "iata": "TBS",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "name": "Tbilisi International Airport",
+   "size": "large",
+   "straight_km": 13.0
+  },
+  {
+   "drive_m": 195517,
+   "drive_s": 11342,
+   "iata": "LWN",
+   "lat": 40.7504,
+   "lon": 43.8593,
+   "name": "Shirak International Airport",
+   "size": "large",
+   "straight_km": 131.2
+  },
+  {
+   "drive_m": 249282,
+   "drive_s": 16016,
+   "iata": "GNJ",
+   "lat": 40.73869,
+   "lon": 46.32038,
+   "name": "Ganja International Airport",
+   "size": "large",
+   "straight_km": 165.6
+  }
+ ],
+ "area": "",
+ "country": "Georgia",
+ "kind": "places",
+ "lat": 41.69346,
+ "lon": 44.80145,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October.",
+   "h1": "Best Places in Georgia for Couples",
+   "item": "Tbilisi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-couples",
+   "role": "list",
+   "why": "Sulfur baths and old streets."
+  },
+  {
+   "best_season": "December is cold, with ski season starting in the Caucasus and mild days in Tbilisi.",
+   "h1": "Best Places to Visit in Georgia in December",
+   "item": "Tbilisi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-in-december",
+   "role": "list",
+   "why": "Sulfur baths and a lively old town."
+  },
+  {
+   "best_season": "December to March for skiing.",
+   "h1": "Best Places to Visit in Georgia in Winter",
+   "item": "Tbilisi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-in-winter",
+   "role": "list",
+   "why": "Baths and old streets."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Visit Between Tbilisi and Batumi",
+   "item": "Tbilisi",
+   "kind": "between",
+   "path": "/between/tbilisi-and-batumi",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "June to September; snow can close the pass in winter.",
+   "h1": "Stops Between Tbilisi and Kazbegi",
+   "item": "Tbilisi",
+   "kind": "between",
+   "path": "/between/tbilisi-and-kazbegi",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tbilisi to Kutaisi Road Trip",
+   "item": "Tbilisi",
+   "kind": "between",
+   "path": "/between/tbilisi-and-kutaisi",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tbilisi to Yerevan Road Trip",
+   "item": "Tbilisi",
+   "kind": "between",
+   "path": "/between/tbilisi-and-yerevan",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Tbilisi",
+ "osm": [
+  "relation:1996871"
+ ],
+ "path": "/places/tbilisi",
+ "slug": "tbilisi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 152633,
+   "drive_s": 9110,
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Kazbegi",
+   "straight_km": 108.1
+  },
+  {
+   "drive_m": 274385,
+   "drive_s": 16189,
+   "lat": 40.17771,
+   "lon": 44.51262,
+   "name": "Yerevan",
+   "straight_km": 170.3
+  },
+  {
+   "drive_m": 222557,
+   "drive_s": 10910,
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "straight_km": 187.6
+  }
+ ]
+}

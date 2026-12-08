@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 60031,
+   "drive_s": 3370,
+   "iata": "PFO",
+   "lat": 34.718,
+   "lon": 32.4857,
+   "name": "Paphos International Airport",
+   "size": "large",
+   "straight_km": 50.2
+  },
+  {
+   "drive_m": 69369,
+   "drive_s": 3550,
+   "iata": "LCA",
+   "lat": 34.8751,
+   "lon": 33.6249,
+   "name": "Larnaca International Airport",
+   "size": "large",
+   "straight_km": 58.0
+  },
+  {
+   "drive_m": 114682,
+   "drive_s": 6608,
+   "iata": "ECN",
+   "lat": 35.15306,
+   "lon": 33.50735,
+   "name": "Ercan International Airport",
+   "size": "large",
+   "straight_km": 67.6
+  }
+ ],
+ "area": "Cyprus",
+ "country": "Cyprus",
+ "kind": "places",
+ "lat": 34.68529,
+ "lon": 33.03327,
+ "mentions": [
+  {
+   "best_season": "June to September for swimming. May and October are warm and quieter.",
+   "h1": "Where to Go in Cyprus for a Beach Holiday",
+   "item": "Limassol",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-beaches",
+   "role": "list",
+   "why": "A long seafront with beaches on both sides of the city."
+  },
+  {
+   "best_season": "May to October for open-air clubs and beach bars.",
+   "h1": "Best Places in Cyprus for Nightlife",
+   "item": "Limassol",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-nightlife",
+   "role": "list",
+   "why": "Bars by the marina."
+  },
+  {
+   "best_season": "December is mild by the coast, with rain on some days and snow possible on the Troodos peaks.",
+   "h1": "Best Places to Visit in Cyprus in December",
+   "item": "Limassol",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-in-december",
+   "role": "list",
+   "why": "A seaside promenade and old town."
+  },
+  {
+   "best_season": "May, June and September for warm days without peak heat.",
+   "h1": "Best Places to Visit in Cyprus with Kids",
+   "item": "Limassol",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-with-kids",
+   "role": "list",
+   "why": "A seafront and a castle."
+  }
+ ],
+ "name": "Limassol",
+ "osm": [
+  "node:9331795"
+ ],
+ "path": "/places/limassol",
+ "slug": "limassol",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:44+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

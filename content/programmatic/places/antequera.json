@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 60814,
+   "drive_s": 3114,
+   "iata": "AGP",
+   "lat": 36.67823,
+   "lon": -4.50021,
+   "name": "Málaga-Costa del Sol Airport",
+   "size": "large",
+   "straight_km": 38.2
+  },
+  {
+   "drive_m": 91850,
+   "drive_s": 4292,
+   "iata": "GRX",
+   "lat": 37.1887,
+   "lon": -3.77736,
+   "name": "F.G.L. Airport Granada-Jaén Airport",
+   "size": "medium",
+   "straight_km": 71.9
+  },
+  {
+   "drive_m": 117692,
+   "drive_s": 5501,
+   "iata": "ODB",
+   "lat": 37.842,
+   "lon": -4.84888,
+   "name": "Córdoba Airport",
+   "size": "medium",
+   "straight_km": 95.1
+  }
+ ],
+ "area": "Andalusia",
+ "country": "Spain",
+ "kind": "places",
+ "lat": 37.01837,
+ "lon": -4.55966,
+ "mentions": [
+  {
+   "best_season": "March to June and September to November.",
+   "h1": "Stops Between Granada and Malaga",
+   "item": "Antequera",
+   "kind": "between",
+   "path": "/between/granada-and-malaga",
+   "role": "stop",
+   "why": "Prehistoric dolmens."
+  },
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Stops Between Seville and Granada",
+   "item": "Antequera",
+   "kind": "between",
+   "path": "/between/seville-and-granada",
+   "role": "stop",
+   "why": "Prehistoric dolmens on the UNESCO list."
+  }
+ ],
+ "name": "Antequera",
+ "osm": [
+  "relation:346011"
+ ],
+ "path": "/places/antequera",
+ "slug": "antequera",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 52310,
+   "drive_s": 2821,
+   "lat": 36.76479,
+   "lon": -4.4422,
+   "name": "Málaga",
+   "straight_km": 30.1
+  },
+  {
+   "drive_m": 87307,
+   "drive_s": 5510,
+   "lat": 36.74213,
+   "lon": -5.16659,
+   "name": "Ronda",
+   "straight_km": 62.1
+  },
+  {
+   "drive_m": 104101,
+   "drive_s": 5210,
+   "lat": 37.1735,
+   "lon": -3.59953,
+   "name": "Granada",
+   "straight_km": 86.9
+  }
+ ]
+}

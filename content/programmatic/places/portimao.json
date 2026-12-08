@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 6053,
+   "drive_s": 686,
+   "iata": "PRM",
+   "lat": 37.1493,
+   "lon": -8.58396,
+   "name": "Portimão Airport",
+   "size": "medium",
+   "straight_km": 4.4
+  },
+  {
+   "drive_m": 74462,
+   "drive_s": 4138,
+   "iata": "FAO",
+   "lat": 37.01591,
+   "lon": -7.97094,
+   "name": "Faro - Gago Coutinho International Airport",
+   "size": "large",
+   "straight_km": 52.0
+  },
+  {
+   "drive_m": 281844,
+   "drive_s": 11291,
+   "iata": "LIS",
+   "lat": 38.7813,
+   "lon": -9.13592,
+   "name": "Lisbon Humberto Delgado Airport",
+   "size": "large",
+   "straight_km": 190.2
+  }
+ ],
+ "area": "Faro",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 37.13758,
+ "lon": -8.53684,
+ "mentions": [
+  {
+   "best_season": "June to September for beach bars and clubs.",
+   "h1": "Best Places in the Algarve for Nightlife",
+   "item": "Portimão",
+   "kind": "best-places",
+   "path": "/best-places/algarve-for-nightlife",
+   "role": "list",
+   "why": "Praia da Rocha's seafront."
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Where to Stop Between Faro and Lagos",
+   "item": "Portimão",
+   "kind": "between",
+   "path": "/between/faro-and-lagos",
+   "role": "stop",
+   "why": "Beaches and sardine grills."
+  }
+ ],
+ "name": "Portimão",
+ "osm": [
+  "relation:5404106"
+ ],
+ "path": "/places/portimao",
+ "slug": "portimao",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:11+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 70697,
+   "drive_s": 3216,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "straight_km": 55.1
+  },
+  {
+   "drive_m": 70697,
+   "drive_s": 3216,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Algarve",
+   "straight_km": 55.1
+  },
+  {
+   "drive_m": 230248,
+   "drive_s": 10753,
+   "lat": 38.57077,
+   "lon": -7.90928,
+   "name": "Évora",
+   "straight_km": 168.6
+  }
+ ]
+}

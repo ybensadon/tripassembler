@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 34667,
+   "drive_s": 3017,
+   "iata": "LGK",
+   "lat": 6.32973,
+   "lon": 99.7287,
+   "name": "Langkawi International Airport",
+   "size": "large",
+   "straight_km": 50.3
+  },
+  {
+   "drive_m": 228911,
+   "drive_s": 19417,
+   "iata": "TST",
+   "lat": 7.50874,
+   "lon": 99.6166,
+   "name": "Trang Airport",
+   "size": "medium",
+   "straight_km": 118.7
+  },
+  {
+   "drive_m": 138629,
+   "drive_s": 14925,
+   "iata": "AOR",
+   "lat": 6.18967,
+   "lon": 100.398,
+   "name": "Sultan Abdul Halim Airport",
+   "size": "medium",
+   "straight_km": 125.5
+  }
+ ],
+ "area": "Mueang Satun District",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 6.48759,
+ "lon": 99.30247,
+ "mentions": [
+  {
+   "best_season": "November to April for the Andaman coast; the Gulf islands are best from February to September.",
+   "h1": "Best Places in Thailand for Beaches",
+   "item": "Ko Lipe",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-beaches",
+   "role": "list",
+   "why": "Clear water and coral close to shore."
+  },
+  {
+   "best_season": "November to February is cool and dry.",
+   "h1": "Best Places in Thailand for Couples",
+   "item": "Ko Lipe",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-couples",
+   "role": "list",
+   "why": "Clear water and small beaches for slow days."
+  }
+ ],
+ "name": "Ko Lipe",
+ "osm": [
+  "relation:15406584"
+ ],
+ "path": "/places/ko-lipe",
+ "slug": "ko-lipe",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:25+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 228911,
+   "drive_s": 19417,
+   "lat": 7.55984,
+   "lon": 99.05729,
+   "name": "Ko Lanta",
+   "straight_km": 122.3
+  },
+  {
+   "drive_m": 243310,
+   "drive_s": 19349,
+   "lat": 5.41416,
+   "lon": 100.32874,
+   "name": "Penang",
+   "straight_km": 164.7
+  },
+  {
+   "drive_m": 228911,
+   "drive_s": 19417,
+   "lat": 8.11117,
+   "lon": 99.10973,
+   "name": "Krabi",
+   "straight_km": 181.8
+  }
+ ]
+}

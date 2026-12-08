@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 16351,
+   "drive_s": 1200,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 11.9
+  },
+  {
+   "drive_m": 142900,
+   "drive_s": 18587,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 112.1
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.69465,
+ "lon": 115.26058,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places in Bali for Beaches",
+   "item": "Sanur",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-beaches",
+   "role": "list",
+   "why": "Calm water for families."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali for First Timers",
+   "item": "Sanur",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-first-timers",
+   "role": "list",
+   "why": "A calm beach town."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali with Kids",
+   "item": "Sanur",
+   "kind": "best-places",
+   "path": "/best-places/bali-with-kids",
+   "role": "list",
+   "why": "Calm, reef-protected water and a flat beach path for bikes."
+  }
+ ],
+ "name": "Sanur",
+ "osm": [
+  "relation:20447277"
+ ],
+ "path": "/places/sanur",
+ "slug": "sanur",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

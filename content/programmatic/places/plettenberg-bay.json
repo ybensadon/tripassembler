@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 103113,
+   "drive_s": 5883,
+   "iata": "GRJ",
+   "lat": -34.0056,
+   "lon": 22.3789,
+   "name": "George Airport",
+   "size": "large",
+   "straight_km": 91.4
+  },
+  {
+   "drive_m": 244634,
+   "drive_s": 10558,
+   "iata": "PLZ",
+   "lat": -33.98971,
+   "lon": 25.61735,
+   "name": "Chief Dawid Stuurman International Airport",
+   "size": "large",
+   "straight_km": 207.3
+  }
+ ],
+ "area": "Western Cape",
+ "country": "South Africa",
+ "kind": "places",
+ "lat": -34.05278,
+ "lon": 23.36944,
+ "mentions": [
+  {
+   "best_season": "October to April for the Cape; May to September for safaris.",
+   "h1": "Best Places in South Africa for Couples",
+   "item": "Plettenberg Bay",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-for-couples",
+   "role": "list",
+   "why": "A Garden Route beach."
+  },
+  {
+   "best_season": "October to April.",
+   "h1": "Towns Between Cape Town and Port Elizabeth",
+   "item": "Plettenberg Bay",
+   "kind": "between",
+   "path": "/between/cape-town-and-port-elizabeth",
+   "role": "stop",
+   "why": "Beaches and the Robberg peninsula walk."
+  }
+ ],
+ "name": "Plettenberg Bay",
+ "osm": [
+  "node:25928781"
+ ],
+ "path": "/places/plettenberg-bay",
+ "slug": "plettenberg-bay",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

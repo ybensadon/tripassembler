@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 186754,
+   "drive_s": 10017,
+   "iata": "RKV",
+   "lat": 64.12873,
+   "lon": -21.93759,
+   "name": "Reykjavík Domestic Airport",
+   "size": "medium",
+   "straight_km": 164.3
+  },
+  {
+   "drive_m": 225826,
+   "drive_s": 12152,
+   "iata": "KEF",
+   "lat": 63.985,
+   "lon": -22.6056,
+   "name": "Keflavik International Airport",
+   "size": "large",
+   "straight_km": 188.2
+  },
+  {
+   "drive_m": 260954,
+   "drive_s": 13368,
+   "iata": "HFN",
+   "lat": 64.2956,
+   "lon": -15.2272,
+   "name": "Hornafjörður Airport",
+   "size": "medium",
+   "straight_km": 209.2
+  }
+ ],
+ "area": "Mýrdalshreppur",
+ "country": "Iceland",
+ "kind": "places",
+ "lat": 63.41882,
+ "lon": -19.00547,
+ "mentions": [
+  {
+   "best_season": "December has only a few hours of daylight, long nights for the aurora and snowy roads in the north.",
+   "h1": "Best Places to Visit in Iceland in December",
+   "item": "Vík",
+   "kind": "best-places",
+   "path": "/best-places/iceland-in-december",
+   "role": "list",
+   "why": "Black sand beach and sea stacks."
+  },
+  {
+   "best_season": "May to September for long days. Winter needs careful driving.",
+   "h1": "Places to Stop Between Reykjavik and Vik",
+   "item": "Vík",
+   "kind": "between",
+   "path": "/between/reykjavik-and-vik",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Vík",
+ "osm": [
+  "node:59861511"
+ ],
+ "path": "/places/vik",
+ "slug": "vik",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 187418,
+   "drive_s": 10070,
+   "lat": 64.14598,
+   "lon": -21.94224,
+   "name": "Reykjavik",
+   "straight_km": 165.4
+  }
+ ]
+}

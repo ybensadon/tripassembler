@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 29026,
+   "drive_s": 2158,
+   "iata": "USM",
+   "lat": 9.54779,
+   "lon": 100.062,
+   "name": "Samui International Airport",
+   "size": "large",
+   "straight_km": 8.9
+  },
+  {
+   "drive_m": 130850,
+   "drive_s": 11891,
+   "iata": "URT",
+   "lat": 9.1326,
+   "lon": 99.1356,
+   "name": "Surat Thani Airport",
+   "size": "medium",
+   "straight_km": 102.9
+  },
+  {
+   "drive_m": 141138,
+   "drive_s": 12126,
+   "iata": "NST",
+   "lat": 8.53962,
+   "lon": 99.9447,
+   "name": "Nakhon Si Thammarat Airport",
+   "size": "medium",
+   "straight_km": 107.1
+  }
+ ],
+ "area": "Surat Thani Province",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 9.50139,
+ "lon": 99.99562,
+ "mentions": [
+  {
+   "best_season": "November to April for the Andaman coast; the Gulf islands are best from February to September.",
+   "h1": "Best Places in Thailand for Beaches",
+   "item": "Ko Samui",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-beaches",
+   "role": "list",
+   "why": "Long sandy beaches."
+  },
+  {
+   "best_season": "November to February is cool and dry.",
+   "h1": "Best Places in Thailand for Couples",
+   "item": "Ko Samui",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-couples",
+   "role": "list",
+   "why": "Beach villas and resort stays on a well-connected island."
+  },
+  {
+   "best_season": "November to February.",
+   "h1": "Best Places to Visit in Thailand for First Timers",
+   "item": "Ko Samui",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-first-timers",
+   "role": "list",
+   "why": "Island life with easy flights and many beaches."
+  }
+ ],
+ "name": "Ko Samui",
+ "osm": [
+  "relation:16507025"
+ ],
+ "path": "/places/ko-samui",
+ "slug": "ko-samui",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 245970,
+   "drive_s": 18488,
+   "lat": 8.11117,
+   "lon": 99.10973,
+   "name": "Krabi",
+   "straight_km": 182.7
+  }
+ ]
+}

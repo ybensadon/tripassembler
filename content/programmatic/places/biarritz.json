@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 4807,
+   "drive_s": 590,
+   "iata": "BIQ",
+   "lat": 43.46837,
+   "lon": -1.52322,
+   "name": "Biarritz Pays Basque airport",
+   "size": "medium",
+   "straight_km": 3.3
+  },
+  {
+   "drive_m": 34630,
+   "drive_s": 1995,
+   "iata": "EAS",
+   "lat": 43.3565,
+   "lon": -1.79061,
+   "name": "San Sebastián Airport",
+   "size": "medium",
+   "straight_km": 23.4
+  },
+  {
+   "drive_m": 111678,
+   "drive_s": 5612,
+   "iata": "PNA",
+   "lat": 42.77,
+   "lon": -1.64633,
+   "name": "Pamplona Airport",
+   "size": "medium",
+   "straight_km": 79.6
+  }
+ ],
+ "area": "Nouvelle-Aquitaine",
+ "country": "France",
+ "kind": "places",
+ "lat": 43.48325,
+ "lon": -1.55928,
+ "mentions": [
+  {
+   "best_season": "June to September for warm water on the Mediterranean; July and August on the Atlantic.",
+   "h1": "Best Places in France for Beaches",
+   "item": "Biarritz",
+   "kind": "best-places",
+   "path": "/best-places/france-for-beaches",
+   "role": "list",
+   "why": "Surf beaches in the Basque Country."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places to Visit in France in Summer",
+   "item": "Biarritz",
+   "kind": "best-places",
+   "path": "/best-places/france-in-summer",
+   "role": "list",
+   "why": "Surf beaches and a seaside town."
+  }
+ ],
+ "name": "Biarritz",
+ "osm": [
+  "relation:166717"
+ ],
+ "path": "/places/biarritz",
+ "slug": "biarritz",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 15190,
+   "drive_s": 1064,
+   "iata": "IGU",
+   "lat": -25.59417,
+   "lon": -54.48944,
+   "name": "Cataratas International Airport",
+   "size": "large",
+   "straight_km": 11.8
+  },
+  {
+   "drive_m": 30866,
+   "drive_s": 2297,
+   "iata": "IGR",
+   "lat": -25.7373,
+   "lon": -54.4734,
+   "name": "Cataratas Del Iguazú International Airport",
+   "size": "medium",
+   "straight_km": 25.5
+  },
+  {
+   "drive_m": 32306,
+   "drive_s": 2542,
+   "iata": "AGT",
+   "lat": -25.4555,
+   "lon": -54.8436,
+   "name": "Guaraní International Airport",
+   "size": "large",
+   "straight_km": 27.4
+  }
+ ],
+ "area": "Paraná",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -25.5304,
+ "lon": -54.58307,
+ "mentions": [
+  {
+   "best_season": "September to November and March to May avoid the busiest peaks and much of the heat.",
+   "h1": "Best Places to Visit in Brazil for First Timers",
+   "item": "Foz do Iguaçu",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-first-timers",
+   "role": "list",
+   "why": "The Iguaçu Falls from walkways and viewpoints."
+  },
+  {
+   "best_season": "Depends on the region; the Pantanal is best from July to October.",
+   "h1": "Best Places in Brazil for Nature Lovers",
+   "item": "Iguaçu Falls",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nature-lovers",
+   "role": "list",
+   "why": "Huge waterfalls."
+  }
+ ],
+ "name": "Foz do Iguaçu",
+ "osm": [
+  "relation:297473"
+ ],
+ "path": "/places/foz-do-iguacu",
+ "slug": "foz-do-iguacu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 19955,
+   "drive_s": 1605,
+   "iata": "MEX",
+   "lat": 19.43582,
+   "lon": -99.07033,
+   "name": "Mexico City Benito Juárez International Airport",
+   "size": "large",
+   "straight_km": 15.4
+  },
+  {
+   "drive_m": 73356,
+   "drive_s": 4197,
+   "iata": "TLC",
+   "lat": 19.3369,
+   "lon": -99.56583,
+   "name": "Adolfo López Mateos International Airport",
+   "size": "large",
+   "straight_km": 43.5
+  },
+  {
+   "drive_m": 63129,
+   "drive_s": 3954,
+   "iata": "NLU",
+   "lat": 19.74382,
+   "lon": -99.01507,
+   "name": "Felipe Ángeles International Airport",
+   "size": "large",
+   "straight_km": 49.2
+  }
+ ],
+ "area": "",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 19.32077,
+ "lon": -99.15147,
+ "mentions": [
+  {
+   "best_season": "Year-round; October to April is dry and comfortable in most food cities.",
+   "h1": "Best Places to Visit in Mexico for Food",
+   "item": "Mexico City",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-foodies",
+   "role": "list",
+   "why": "Tacos, markets and fine dining."
+  },
+  {
+   "best_season": "November to April is the dry season for most of the country.",
+   "h1": "Best Places to Visit in Mexico with Kids",
+   "item": "Mexico City",
+   "kind": "best-places",
+   "path": "/best-places/mexico-with-kids",
+   "role": "list",
+   "why": "Chapultepec Park, big museums and boat rides in Xochimilco."
+  },
+  {
+   "best_season": "October to May for dry weather.",
+   "h1": "Where to Stop Between Mexico City and Oaxaca",
+   "item": "Mexico City",
+   "kind": "between",
+   "path": "/between/mexico-city-and-oaxaca",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Mexico City",
+ "osm": [
+  "relation:1376330"
+ ],
+ "path": "/places/mexico-city",
+ "slug": "mexico-city",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

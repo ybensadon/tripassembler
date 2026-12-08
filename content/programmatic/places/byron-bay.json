@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 35474,
+   "drive_s": 2106,
+   "iata": "BNK",
+   "lat": -28.83324,
+   "lon": 153.56147,
+   "name": "Ballina Byron Gateway Airport",
+   "size": "medium",
+   "straight_km": 21.3
+  },
+  {
+   "drive_m": 48219,
+   "drive_s": 2978,
+   "iata": "LSY",
+   "lat": -28.83069,
+   "lon": 153.25842,
+   "name": "Lismore Airport",
+   "size": "medium",
+   "straight_km": 40.5
+  },
+  {
+   "drive_m": 68113,
+   "drive_s": 3286,
+   "iata": "OOL",
+   "lat": -28.16596,
+   "lon": 153.50664,
+   "name": "Gold Coast Airport",
+   "size": "large",
+   "straight_km": 54.7
+  }
+ ],
+ "area": "New South Wales",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -28.64833,
+ "lon": 153.61778,
+ "mentions": [
+  {
+   "best_season": "September to November and March to May are comfortable in most places.",
+   "h1": "Best Places to Visit in Australia for First Timers",
+   "item": "Byron Bay",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-first-timers",
+   "role": "list",
+   "why": "Beaches, a lighthouse walk and a relaxed town."
+  },
+  {
+   "best_season": "Spring and autumn for the south; May to October for the north.",
+   "h1": "Best Places in Australia for Solo Travelers",
+   "item": "Byron Bay",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-solo-travelers",
+   "role": "list",
+   "why": "A social beach town."
+  }
+ ],
+ "name": "Byron Bay",
+ "osm": [
+  "relation:6069744"
+ ],
+ "path": "/places/byron-bay",
+ "slug": "byron-bay",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:00+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 165230,
+   "drive_s": 7485,
+   "lat": -27.46896,
+   "lon": 153.0235,
+   "name": "Brisbane",
+   "straight_km": 143.5
+  }
+ ]
+}

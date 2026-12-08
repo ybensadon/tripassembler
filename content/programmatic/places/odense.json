@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 11123,
+   "drive_s": 917,
+   "iata": "ODE",
+   "lat": 55.47531,
+   "lon": 10.32721,
+   "name": "Odense Hans Christian Andersen Airport",
+   "size": "large",
+   "straight_km": 9.2
+  },
+  {
+   "drive_m": 165462,
+   "drive_s": 6704,
+   "iata": "SGD",
+   "lat": 54.9644,
+   "lon": 9.79173,
+   "name": "Sønderborg Airport",
+   "size": "medium",
+   "straight_km": 61.3
+  },
+  {
+   "drive_m": 102384,
+   "drive_s": 5086,
+   "iata": "BLL",
+   "lat": 55.74034,
+   "lon": 9.15702,
+   "name": "Billund Airport",
+   "size": "large",
+   "straight_km": 86.0
+  }
+ ],
+ "area": "Region of Southern Denmark",
+ "country": "Denmark",
+ "kind": "places",
+ "lat": 55.39972,
+ "lon": 10.38521,
+ "mentions": [
+  {
+   "best_season": "Year-round in the cities; summer for festivals.",
+   "h1": "Best Places in Denmark for Nightlife",
+   "item": "Odense",
+   "kind": "best-places",
+   "path": "/best-places/denmark-for-nightlife",
+   "role": "list",
+   "why": "Lively student bars."
+  },
+  {
+   "best_season": "December to February. Days are short, and December brings Christmas markets.",
+   "h1": "Best Places to Visit in Denmark in Winter",
+   "item": "Odense",
+   "kind": "best-places",
+   "path": "/best-places/denmark-in-winter",
+   "role": "list",
+   "why": "Hans Christian Andersen's hometown, with winter markets."
+  }
+ ],
+ "name": "Odense",
+ "osm": [
+  "node:26559274"
+ ],
+ "path": "/places/odense",
+ "slug": "odense",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 162812,
+   "drive_s": 7188,
+   "lat": 55.6761,
+   "lon": 12.56861,
+   "name": "Copenhagen",
+   "straight_km": 140.8
+  }
+ ]
+}

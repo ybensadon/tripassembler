@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 20504,
+   "drive_s": 1774,
+   "iata": "HEL",
+   "lat": 60.31836,
+   "lon": 24.96334,
+   "name": "Helsinki Vantaa Airport",
+   "size": "large",
+   "straight_km": 16.9
+  },
+  {
+   "drive_m": 92676,
+   "drive_s": 8940,
+   "iata": "TLL",
+   "lat": 59.41325,
+   "lon": 24.83264,
+   "name": "Lennart Meri Tallinn Airport",
+   "size": "large",
+   "straight_km": 84.0
+  },
+  {
+   "drive_m": 170703,
+   "drive_s": 7440,
+   "iata": "TKU",
+   "lat": 60.5141,
+   "lon": 22.2628,
+   "name": "Turku Airport",
+   "size": "large",
+   "straight_km": 152.5
+  }
+ ],
+ "area": "Uusimaa",
+ "country": "Finland",
+ "kind": "places",
+ "lat": 60.16662,
+ "lon": 24.94354,
+ "mentions": [
+  {
+   "best_season": "June to August, with very long days and the midnight sun in Lapland.",
+   "h1": "Best Places to Visit in Finland in Summer",
+   "item": "Helsinki",
+   "kind": "best-places",
+   "path": "/best-places/finland-in-summer",
+   "role": "list",
+   "why": "Island ferries, harbor saunas and design shops under long evening light."
+  },
+  {
+   "best_season": "December to March for snow. The darkest weeks give the best chances of northern lights.",
+   "h1": "Best Places to Visit in Finland in Winter",
+   "item": "Helsinki",
+   "kind": "best-places",
+   "path": "/best-places/finland-in-winter",
+   "role": "list",
+   "why": "Ice-swimming saunas, Christmas markets and a frozen sea in the coldest weeks."
+  }
+ ],
+ "name": "Helsinki",
+ "osm": [
+  "relation:34914"
+ ],
+ "path": "/places/helsinki",
+ "slug": "helsinki",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 87908,
+   "drive_s": 8158,
+   "lat": 59.43724,
+   "lon": 24.75727,
+   "name": "Tallinn",
+   "straight_km": 81.8
+  }
+ ]
+}

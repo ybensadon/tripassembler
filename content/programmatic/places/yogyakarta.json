@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 9565,
+   "drive_s": 795,
+   "iata": "JOG",
+   "lat": -7.78818,
+   "lon": 110.432,
+   "name": "Adisutjipto International Airport",
+   "size": "medium",
+   "straight_km": 7.2
+  },
+  {
+   "drive_m": 44629,
+   "drive_s": 2609,
+   "iata": "YIA",
+   "lat": -7.90534,
+   "lon": 110.05726,
+   "name": "Yogyakarta International Airport",
+   "size": "large",
+   "straight_km": 36.3
+  },
+  {
+   "drive_m": 63508,
+   "drive_s": 3119,
+   "iata": "SOC",
+   "lat": -7.51604,
+   "lon": 110.75749,
+   "name": "Adisoemarmo International Airport",
+   "size": "large",
+   "straight_km": 53.0
+  }
+ ],
+ "area": "Special Region of Yogyakarta",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -7.79535,
+ "lon": 110.36728,
+ "mentions": [
+  {
+   "best_season": "April to October is dry season for most islands.",
+   "h1": "Best Places in Indonesia for Couples",
+   "item": "Yogyakarta",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-couples",
+   "role": "list",
+   "why": "Borobudur sunrise."
+  },
+  {
+   "best_season": "April to October is the dry season for most islands.",
+   "h1": "Best Places in Indonesia for Solo Travelers",
+   "item": "Yogyakarta",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-solo-travelers",
+   "role": "list",
+   "why": "Temples, art and a student city."
+  }
+ ],
+ "name": "Yogyakarta",
+ "osm": [
+  "relation:5616105"
+ ],
+ "path": "/places/yogyakarta",
+ "slug": "yogyakarta",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:53+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

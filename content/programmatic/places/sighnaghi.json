@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 98913,
+   "drive_s": 5499,
+   "iata": "TBS",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "name": "Tbilisi International Airport",
+   "size": "large",
+   "straight_km": 80.6
+  },
+  {
+   "drive_m": 321316,
+   "drive_s": 16047,
+   "iata": "GNJ",
+   "lat": 40.73869,
+   "lon": 46.32038,
+   "name": "Ganja International Airport",
+   "size": "large",
+   "straight_km": 103.4
+  },
+  {
+   "drive_m": 252313,
+   "drive_s": 12643,
+   "iata": "GBB",
+   "lat": 40.80862,
+   "lon": 47.72539,
+   "name": "Gabala International Airport",
+   "size": "medium",
+   "straight_km": 175.6
+  }
+ ],
+ "area": "Kakheti",
+ "country": "Georgia",
+ "kind": "places",
+ "lat": 41.61899,
+ "lon": 45.92281,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October.",
+   "h1": "Best Places in Georgia for Couples",
+   "item": "Sighnaghi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-couples",
+   "role": "list",
+   "why": "The town of love in wine country."
+  },
+  {
+   "best_season": "December is cold, with ski season starting in the Caucasus and mild days in Tbilisi.",
+   "h1": "Best Places to Visit in Georgia in December",
+   "item": "Sighnaghi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-in-december",
+   "role": "list",
+   "why": "A hill town in wine country."
+  },
+  {
+   "best_season": "December to March for skiing.",
+   "h1": "Best Places to Visit in Georgia in Winter",
+   "item": "Sighnaghi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-in-winter",
+   "role": "list",
+   "why": "Wine cellars and views over the Alazani Valley."
+  }
+ ],
+ "name": "Sighnaghi",
+ "osm": [
+  "relation:16768135"
+ ],
+ "path": "/places/sighnaghi",
+ "slug": "sighnaghi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 109168,
+   "drive_s": 5943,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 93.5
+  },
+  {
+   "drive_m": 257826,
+   "drive_s": 14535,
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Kazbegi",
+   "straight_km": 156.6
+  },
+  {
+   "drive_m": 373967,
+   "drive_s": 21343,
+   "lat": 40.17771,
+   "lon": 44.51262,
+   "name": "Yerevan",
+   "straight_km": 199.3
+  }
+ ]
+}

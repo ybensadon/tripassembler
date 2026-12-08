@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 20737,
+   "drive_s": 1440,
+   "iata": "NQY",
+   "lat": 50.4406,
+   "lon": -4.99541,
+   "name": "Cornwall Airport Newquay",
+   "size": "medium",
+   "straight_km": 11.8
+  },
+  {
+   "drive_m": 137299,
+   "drive_s": 6374,
+   "iata": "EXT",
+   "lat": 50.73426,
+   "lon": -3.41398,
+   "name": "Exeter International Airport",
+   "size": "medium",
+   "straight_km": 109.5
+  },
+  {
+   "drive_m": 326539,
+   "drive_s": 14375,
+   "iata": "CWL",
+   "lat": 51.3967,
+   "lon": -3.34333,
+   "name": "Cardiff International Airport",
+   "size": "large",
+   "straight_km": 146.7
+  }
+ ],
+ "area": "England",
+ "country": "United Kingdom",
+ "kind": "places",
+ "lat": 50.54038,
+ "lon": -4.93699,
+ "mentions": [
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places in Cornwall for Couples",
+   "item": "Padstow",
+   "kind": "best-places",
+   "path": "/best-places/cornwall-for-couples",
+   "role": "list",
+   "why": "Food and harbor."
+  },
+  {
+   "best_season": "Spring and autumn, when many beaches lift their summer dog bans.",
+   "h1": "Best Places in Cornwall with Pets",
+   "item": "Padstow",
+   "kind": "best-places",
+   "path": "/best-places/cornwall-with-pets",
+   "role": "list",
+   "why": "The Camel Trail and harbor pubs."
+  }
+ ],
+ "name": "Padstow",
+ "osm": [
+  "relation:3520296"
+ ],
+ "path": "/places/padstow",
+ "slug": "padstow",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

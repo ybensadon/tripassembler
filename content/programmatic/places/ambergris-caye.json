@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 2146,
+   "drive_s": 260,
+   "iata": "SPR",
+   "lat": 17.9139,
+   "lon": -87.9711,
+   "name": "John Greif II Airport",
+   "size": "medium",
+   "straight_km": 1.7
+  },
+  {
+   "drive_m": 7189,
+   "drive_s": 1041,
+   "iata": "CUK",
+   "lat": 17.73502,
+   "lon": -88.03286,
+   "name": "Caye Caulker Airport",
+   "size": "medium",
+   "straight_km": 19.4
+  },
+  {
+   "drive_m": 7189,
+   "drive_s": 1041,
+   "iata": "CYC",
+   "lat": 17.68379,
+   "lon": -88.04498,
+   "name": "Caye Chapel Airport",
+   "size": "medium",
+   "straight_km": 25.2
+  }
+ ],
+ "area": "Belize District",
+ "country": "Belize",
+ "kind": "places",
+ "lat": 17.90263,
+ "lon": -87.98179,
+ "mentions": [
+  {
+   "best_season": "Late November to April, the dry season.",
+   "h1": "Where to Go in Belize for Beaches",
+   "item": "Ambergris Caye",
+   "kind": "best-places",
+   "path": "/best-places/belize-for-beaches",
+   "role": "list",
+   "why": "An island base with San Pedro's beach bars and the Hol Chan reserve nearby."
+  },
+  {
+   "best_season": "The dry season, roughly February to May, for clear water.",
+   "h1": "Best Places in Belize for Water Sports",
+   "item": "Ambergris Caye",
+   "kind": "best-places",
+   "path": "/best-places/belize-for-water-sports",
+   "role": "list",
+   "why": "Snorkel trips to the reef."
+  }
+ ],
+ "name": "Ambergris Caye",
+ "osm": [
+  "relation:12026435"
+ ],
+ "path": "/places/ambergris-caye",
+ "slug": "ambergris-caye",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

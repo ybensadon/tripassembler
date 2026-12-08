@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 136691,
+   "drive_s": 10414,
+   "iata": "LPB",
+   "lat": -16.51027,
+   "lon": -68.18942,
+   "name": "El Alto International Airport",
+   "size": "large",
+   "straight_km": 95.6
+  },
+  {
+   "drive_m": 290146,
+   "drive_s": 19726,
+   "iata": "JUL",
+   "lat": -15.46769,
+   "lon": -70.15653,
+   "name": "Inca Manco Capac International Airport",
+   "size": "large",
+   "straight_km": 164.9
+  }
+ ],
+ "area": "La Paz",
+ "country": "Bolivia",
+ "kind": "places",
+ "lat": -15.77281,
+ "lon": -68.64993,
+ "mentions": [
+  {
+   "best_season": "May to September is the dry season in the central Andes; December to March for Patagonia.",
+   "h1": "Best Places in the Andes for Hikers",
+   "item": "Sorata",
+   "kind": "best-places",
+   "path": "/best-places/andes-for-hikers",
+   "role": "list",
+   "why": "A Bolivian mountain town with long treks."
+  },
+  {
+   "best_season": "May to October, the dry season. Plan a few easy days at altitude first.",
+   "h1": "Best Places to Hike in Bolivia",
+   "item": "Sorata",
+   "kind": "best-places",
+   "path": "/best-places/bolivia-for-hikers",
+   "role": "list",
+   "why": "A valley town base for treks into the Illampu range."
+  }
+ ],
+ "name": "Sorata",
+ "osm": [
+  "way:517109684"
+ ],
+ "path": "/places/sorata",
+ "slug": "sorata",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 141777,
+   "drive_s": 10803,
+   "lat": -16.49555,
+   "lon": -68.13362,
+   "name": "La Paz",
+   "straight_km": 97.5
+  }
+ ]
+}

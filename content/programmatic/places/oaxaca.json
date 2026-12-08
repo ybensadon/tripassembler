@@ -1,0 +1,97 @@
+{
+ "airports": [
+  {
+   "drive_m": 35647,
+   "drive_s": 2583,
+   "iata": "OAX",
+   "lat": 16.99877,
+   "lon": -96.72609,
+   "name": "Xoxocotlán International Airport",
+   "size": "large",
+   "straight_km": 24.0
+  },
+  {
+   "drive_m": 292319,
+   "drive_s": 15456,
+   "iata": "HUX",
+   "lat": 15.77544,
+   "lon": -96.26046,
+   "name": "Bahías de Huatulco International Airport",
+   "size": "large",
+   "straight_km": 138.5
+  },
+  {
+   "drive_m": 220896,
+   "drive_s": 11878,
+   "iata": "PXM",
+   "lat": 15.87681,
+   "lon": -97.0891,
+   "name": "Puerto Escondido International Airport",
+   "size": "medium",
+   "straight_km": 139.8
+  }
+ ],
+ "area": "",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 17.0,
+ "lon": -96.5,
+ "mentions": [
+  {
+   "best_season": "Year-round; October to April is dry and comfortable in most food cities.",
+   "h1": "Best Places to Visit in Mexico for Food",
+   "item": "Oaxaca",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-foodies",
+   "role": "list",
+   "why": "Moles, markets and mezcal."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places to Visit in Mexico on a Budget",
+   "item": "Oaxaca",
+   "kind": "best-places",
+   "path": "/best-places/mexico-on-a-budget",
+   "role": "list",
+   "why": "Markets and cheap food."
+  },
+  {
+   "best_season": "November to April is the dry season for most of the country.",
+   "h1": "Best Places to Visit in Mexico with Kids",
+   "item": "Oaxaca",
+   "kind": "best-places",
+   "path": "/best-places/mexico-with-kids",
+   "role": "list",
+   "why": "Markets, hot chocolate and a gentle pace."
+  },
+  {
+   "best_season": "October to May for dry weather.",
+   "h1": "Where to Stop Between Mexico City and Oaxaca",
+   "item": "Oaxaca",
+   "kind": "between",
+   "path": "/between/mexico-city-and-oaxaca",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Oaxaca",
+ "osm": [
+  "relation:2529822",
+  "relation:5999647"
+ ],
+ "path": "/places/oaxaca",
+ "slug": "oaxaca",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:00+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

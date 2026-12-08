@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 30785,
+   "drive_s": 2304,
+   "iata": "BSZ",
+   "lat": 43.0613,
+   "lon": 74.4776,
+   "name": "Manas International Airport",
+   "size": "large",
+   "straight_km": 23.0
+  },
+  {
+   "drive_m": 232121,
+   "drive_s": 13581,
+   "iata": "IKU",
+   "lat": 42.58558,
+   "lon": 76.70118,
+   "name": "Issyk-Kul International Airport",
+   "size": "large",
+   "straight_km": 174.3
+  },
+  {
+   "drive_m": 252952,
+   "drive_s": 13225,
+   "iata": "ALA",
+   "lat": 43.35427,
+   "lon": 77.04283,
+   "name": "Almaty International Airport",
+   "size": "large",
+   "straight_km": 205.0
+  }
+ ],
+ "area": "",
+ "country": "Kyrgyzstan",
+ "kind": "places",
+ "lat": 42.87614,
+ "lon": 74.60367,
+ "mentions": [
+  {
+   "best_season": "June to September for open mountain roads and yurt camps.",
+   "h1": "Best Places to Visit in Kyrgyzstan",
+   "item": "Bishkek",
+   "kind": "best-places",
+   "path": "/best-places/kyrgyzstan",
+   "role": "list",
+   "why": "Green parks and bazaars."
+  },
+  {
+   "best_season": "December to March for snow. Mid-winter is the heart of the ski season around Karakol.",
+   "h1": "Best Places to Visit in Kyrgyzstan in Winter",
+   "item": "Bishkek",
+   "kind": "best-places",
+   "path": "/best-places/kyrgyzstan-in-winter",
+   "role": "list",
+   "why": "A practical city start with bazaars and wide Soviet-era boulevards."
+  }
+ ],
+ "name": "Bishkek",
+ "osm": [
+  "relation:8493930"
+ ],
+ "path": "/places/bishkek",
+ "slug": "bishkek",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

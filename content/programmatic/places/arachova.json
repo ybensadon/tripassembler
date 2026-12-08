@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 157220,
+   "drive_s": 9664,
+   "iata": "VOL",
+   "lat": 39.2196,
+   "lon": 22.7943,
+   "name": "Nea Anchialos National Airport",
+   "size": "medium",
+   "straight_km": 84.2
+  },
+  {
+   "drive_m": 185020,
+   "drive_s": 12330,
+   "iata": "GPA",
+   "lat": 38.1511,
+   "lon": 21.4256,
+   "name": "Patras Araxos Agamemnon Airport",
+   "size": "medium",
+   "straight_km": 107.5
+  },
+  {
+   "drive_m": 222477,
+   "drive_s": 41842,
+   "iata": "JSI",
+   "lat": 39.1771,
+   "lon": 23.5037,
+   "name": "Skiathos Island National Airport",
+   "size": "medium",
+   "straight_km": 111.1
+  }
+ ],
+ "area": "Central Greece",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 38.48007,
+ "lon": 22.5842,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Places to Stop Between Athens and Delphi",
+   "item": "Arachova",
+   "kind": "between",
+   "path": "/between/athens-and-delphi",
+   "role": "stop",
+   "why": "A mountain village."
+  },
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Stops Between Athens and Meteora",
+   "item": "Arachova",
+   "kind": "between",
+   "path": "/between/athens-and-meteora",
+   "role": "stop",
+   "why": "A mountain village near Delphi."
+  }
+ ],
+ "name": "Arachova",
+ "osm": [
+  "node:301016652"
+ ],
+ "path": "/places/arachova",
+ "slug": "arachova",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:00+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 241222,
+   "drive_s": 14681,
+   "lat": 37.56592,
+   "lon": 22.80688,
+   "name": "Nafplio",
+   "straight_km": 103.5
+  },
+  {
+   "drive_m": 166380,
+   "drive_s": 9280,
+   "lat": 37.97556,
+   "lon": 23.73483,
+   "name": "Athens",
+   "straight_km": 115.1
+  },
+  {
+   "drive_m": 209724,
+   "drive_s": 11585,
+   "lat": 39.70702,
+   "lon": 21.62794,
+   "name": "Meteora",
+   "straight_km": 159.4
+  }
+ ]
+}

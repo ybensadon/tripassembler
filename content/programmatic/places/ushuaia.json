@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 6378,
+   "drive_s": 874,
+   "iata": "USH",
+   "lat": -54.8433,
+   "lon": -68.2958,
+   "name": "Ushuaia - Malvinas Argentinas International Airport",
+   "size": "medium",
+   "straight_km": 4.1
+  },
+  {
+   "drive_m": 213716,
+   "drive_s": 10593,
+   "iata": "RGA",
+   "lat": -53.7777,
+   "lon": -67.7494,
+   "name": "Gobernador Ramón Trejo Noel International Airport",
+   "size": "medium",
+   "straight_km": 120.1
+  }
+ ],
+ "area": "Tierra del Fuego",
+ "country": "Argentina",
+ "kind": "places",
+ "lat": -54.80731,
+ "lon": -68.30841,
+ "mentions": [
+  {
+   "best_season": "November to March for Patagonia; April to October for the northwest.",
+   "h1": "Best Places in Argentina for Hikers",
+   "item": "Ushuaia",
+   "kind": "best-places",
+   "path": "/best-places/argentina-for-hikers",
+   "role": "list",
+   "why": "Tierra del Fuego trails."
+  },
+  {
+   "best_season": "December is early summer, good for Patagonia and the lakes, hot in the north.",
+   "h1": "Best Places to Visit in Argentina in December",
+   "item": "Ushuaia",
+   "kind": "best-places",
+   "path": "/best-places/argentina-in-december",
+   "role": "list",
+   "why": "Boats on the Beagle Channel."
+  }
+ ],
+ "name": "Ushuaia",
+ "osm": [
+  "relation:11347693"
+ ],
+ "path": "/places/ushuaia",
+ "slug": "ushuaia",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

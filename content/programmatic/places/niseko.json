@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 106687,
+   "drive_s": 5880,
+   "iata": "OKD",
+   "lat": 43.11745,
+   "lon": 141.38134,
+   "name": "Sapporo Okadama Airport",
+   "size": "medium",
+   "straight_km": 66.3
+  },
+  {
+   "drive_m": 119592,
+   "drive_s": 6374,
+   "iata": "CTS",
+   "lat": 42.77475,
+   "lon": 141.69041,
+   "name": "New Chitose Airport",
+   "size": "large",
+   "straight_km": 81.9
+  },
+  {
+   "drive_m": 178604,
+   "drive_s": 8340,
+   "iata": "HKD",
+   "lat": 41.77,
+   "lon": 140.82201,
+   "name": "Hakodate Airport",
+   "size": "large",
+   "straight_km": 115.6
+  }
+ ],
+ "area": "Hokkaido Region",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 42.80494,
+ "lon": 140.68805,
+ "mentions": [
+  {
+   "best_season": "December to March, with the deepest powder in January and February.",
+   "h1": "Best Places in Hokkaido for Skiing",
+   "item": "Niseko",
+   "kind": "best-places",
+   "path": "/best-places/hokkaido-for-skiing",
+   "role": "list",
+   "why": "Deep powder and a big international ski village."
+  },
+  {
+   "best_season": "December to March, with the deepest snow from January to February.",
+   "h1": "Best Places to Visit in Hokkaido in Winter",
+   "item": "Niseko",
+   "kind": "best-places",
+   "path": "/best-places/hokkaido-in-winter",
+   "role": "list",
+   "why": "Famous powder snow and views of Mount Yotei."
+  }
+ ],
+ "name": "Niseko",
+ "osm": [
+  "relation:4087840"
+ ],
+ "path": "/places/niseko",
+ "slug": "niseko",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

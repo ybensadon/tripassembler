@@ -1,0 +1,114 @@
+{
+ "airports": [
+  {
+   "drive_m": 7441,
+   "drive_s": 812,
+   "iata": "RAK",
+   "lat": 31.60481,
+   "lon": -8.03579,
+   "name": "Marrakesh Menara Airport",
+   "size": "large",
+   "straight_km": 5.0
+  },
+  {
+   "drive_m": 194629,
+   "drive_s": 13686,
+   "iata": "OZZ",
+   "lat": 30.9391,
+   "lon": -6.90943,
+   "name": "Ouarzazate International Airport",
+   "size": "large",
+   "straight_km": 127.9
+  },
+  {
+   "drive_m": 186904,
+   "drive_s": 10320,
+   "iata": "ESU",
+   "lat": 31.3975,
+   "lon": -9.68167,
+   "name": "Essaouira-Mogador Airport",
+   "size": "medium",
+   "straight_km": 162.4
+  }
+ ],
+ "area": "Marrakech-Safi",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 31.62583,
+ "lon": -7.98916,
+ "mentions": [
+  {
+   "best_season": "December is cool, with sunny days in the south and cold nights in the desert and mountains.",
+   "h1": "Best Places to Visit in Morocco in December",
+   "item": "Marrakech",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-december",
+   "role": "list",
+   "why": "Souks and gardens in pleasant weather."
+  },
+  {
+   "best_season": "January is the coolest month, with sunny days in the south and snow in the High Atlas.",
+   "h1": "Best Places to Visit in Morocco in January",
+   "item": "Marrakech",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-january",
+   "role": "list",
+   "why": "Sunny days in the medina."
+  },
+  {
+   "best_season": "March to May and October to November for comfortable temperatures.",
+   "h1": "Best Places to Visit in Morocco with Kids",
+   "item": "Marrakech",
+   "kind": "best-places",
+   "path": "/best-places/morocco-with-kids",
+   "role": "list",
+   "why": "Jemaa el-Fnaa's storytellers and calm garden breaks."
+  },
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Casablanca to Marrakech Road Trip",
+   "item": "Marrakech",
+   "kind": "between",
+   "path": "/between/casablanca-and-marrakech",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Where to Stop Between Fes and Marrakech",
+   "item": "Marrakech",
+   "kind": "between",
+   "path": "/between/marrakech-and-fes",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and October to November, avoiding summer heat.",
+   "h1": "Where to Stop Between Marrakech and Merzouga",
+   "item": "Marrakech",
+   "kind": "between",
+   "path": "/between/marrakech-and-merzouga",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Marrakech",
+ "osm": [
+  "relation:2799538"
+ ],
+ "path": "/places/marrakech",
+ "slug": "marrakech",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:42+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

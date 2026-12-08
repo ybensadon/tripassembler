@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 35743,
+   "drive_s": 1937,
+   "iata": "UIH",
+   "lat": 13.955,
+   "lon": 109.042,
+   "name": "Phu Cat Airport",
+   "size": "medium",
+   "straight_km": 29.0
+  },
+  {
+   "drive_m": 103124,
+   "drive_s": 5062,
+   "iata": "TBB",
+   "lat": 13.0496,
+   "lon": 109.334,
+   "name": "Dong Tac Airport",
+   "size": "medium",
+   "straight_km": 80.9
+  },
+  {
+   "drive_m": 173080,
+   "drive_s": 9879,
+   "iata": "PXU",
+   "lat": 14.0045,
+   "lon": 108.017,
+   "name": "Pleiku Airport",
+   "size": "medium",
+   "straight_km": 133.7
+  }
+ ],
+ "area": "Gia Lai Province",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 13.77006,
+ "lon": 109.23178,
+ "mentions": [
+  {
+   "best_season": "February to August for the central coast; November to April for the south.",
+   "h1": "Best Places in Vietnam for Beaches",
+   "item": "Quy Nhon",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-for-beaches",
+   "role": "list",
+   "why": "Quiet beaches and fishing villages."
+  },
+  {
+   "best_season": "February to April is the driest stretch along most of the route.",
+   "h1": "Vietnam Road Trip: Hanoi to Ho Chi Minh City",
+   "item": "Quy Nhon",
+   "kind": "between",
+   "path": "/between/hanoi-and-ho-chi-minh-city",
+   "role": "stop",
+   "why": "Quiet beaches on the central coast."
+  }
+ ],
+ "name": "Quy Nhon",
+ "osm": [
+  "relation:19372380"
+ ],
+ "path": "/places/quy-nhon",
+ "slug": "quy-nhon",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

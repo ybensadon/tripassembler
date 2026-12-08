@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 245186,
+   "drive_s": 19378,
+   "iata": "IKG",
+   "lat": 42.5081,
+   "lon": 78.4078,
+   "name": "Karakol International Airport",
+   "size": "medium",
+   "straight_km": 54.1
+  },
+  {
+   "drive_m": 274585,
+   "drive_s": 19382,
+   "iata": "ALA",
+   "lat": 43.35427,
+   "lon": 77.04283,
+   "name": "Almaty International Airport",
+   "size": "large",
+   "straight_km": 111.8
+  },
+  {
+   "drive_m": 370524,
+   "drive_s": 28506,
+   "iata": "IKU",
+   "lat": 42.58558,
+   "lon": 76.70118,
+   "name": "Issyk-Kul International Airport",
+   "size": "large",
+   "straight_km": 140.2
+  }
+ ],
+ "area": "Almaty Region",
+ "country": "Kazakhstan",
+ "kind": "places",
+ "lat": 42.99125,
+ "lon": 78.32792,
+ "mentions": [
+  {
+   "best_season": "July is hot on the plains and in the cities, so the mountains and high lakes are the best places to be.",
+   "h1": "Best Places to Visit in Central Asia in July",
+   "item": "Kolsai Lakes",
+   "kind": "best-places",
+   "path": "/best-places/central-asia-in-july",
+   "role": "list",
+   "why": "Forested lakes in the Tian Shan."
+  },
+  {
+   "best_season": "Late May to September for mountain trails. Spring brings flowers to the steppe.",
+   "h1": "Where to Go in Kazakhstan for Nature",
+   "item": "Kolsai Lakes",
+   "kind": "best-places",
+   "path": "/best-places/kazakhstan-for-nature-lovers",
+   "role": "list",
+   "why": "Forested mountain lakes linked by a hiking trail."
+  }
+ ],
+ "name": "Kolsai Lakes",
+ "osm": [
+  "node:5043328221"
+ ],
+ "path": "/places/kolsai-lakes",
+ "slug": "kolsai-lakes",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:32+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

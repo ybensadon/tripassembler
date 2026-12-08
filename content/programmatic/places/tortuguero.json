@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 62212,
+   "drive_s": 6756,
+   "iata": "NOB",
+   "lat": 9.97649,
+   "lon": -85.653,
+   "name": "Nosara Airport",
+   "size": "medium",
+   "straight_km": 47.5
+  },
+  {
+   "drive_m": 91989,
+   "drive_s": 6211,
+   "iata": "LIR",
+   "lat": 10.5933,
+   "lon": -85.5444,
+   "name": "Daniel Oduber Quirós International Airport",
+   "size": "large",
+   "straight_km": 53.9
+  },
+  {
+   "drive_m": 189743,
+   "drive_s": 11200,
+   "iata": "FON",
+   "lat": 10.46931,
+   "lon": -84.57907,
+   "name": "La Fortuna Arenal Airport",
+   "size": "medium",
+   "straight_km": 82.4
+  }
+ ],
+ "area": "Nicoya",
+ "country": "Costa Rica",
+ "kind": "places",
+ "lat": 10.18665,
+ "lon": -85.27557,
+ "mentions": [
+  {
+   "best_season": "December to April is the dry season.",
+   "h1": "Best Places to Visit in Costa Rica for First Timers",
+   "item": "Tortuguero",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-first-timers",
+   "role": "list",
+   "why": "Turtles and canals."
+  },
+  {
+   "best_season": "December to April for dry trails.",
+   "h1": "Best Places in Costa Rica for Nature Lovers",
+   "item": "Tortuguero",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-nature-lovers",
+   "role": "list",
+   "why": "Turtle nesting beaches and canal boat trips through rainforest."
+  },
+  {
+   "best_season": "December to April is dry; June to August also works with afternoon showers.",
+   "h1": "Best Places to Visit in Costa Rica with Kids",
+   "item": "Tortuguero",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-with-kids",
+   "role": "list",
+   "why": "Turtle tours and boat rides through jungle canals."
+  }
+ ],
+ "name": "Tortuguero",
+ "osm": [
+  "node:3291550110"
+ ],
+ "path": "/places/tortuguero",
+ "slug": "tortuguero",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

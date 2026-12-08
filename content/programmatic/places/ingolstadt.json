@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 70872,
+   "drive_s": 2785,
+   "iata": "MUC",
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "name": "Munich Airport",
+   "size": "large",
+   "straight_km": 52.7
+  },
+  {
+   "drive_m": 104109,
+   "drive_s": 4245,
+   "iata": "NUE",
+   "lat": 49.4987,
+   "lon": 11.07806,
+   "name": "Nuremberg Airport",
+   "size": "large",
+   "straight_km": 85.6
+  },
+  {
+   "drive_m": 189524,
+   "drive_s": 7226,
+   "iata": "FMM",
+   "lat": 47.98809,
+   "lon": 10.23825,
+   "name": "Memmingen Allgau Airport",
+   "size": "large",
+   "straight_km": 122.9
+  }
+ ],
+ "area": "Bavaria",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 48.76302,
+ "lon": 11.42504,
+ "mentions": [
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Frankfurt and Munich",
+   "item": "Ingolstadt",
+   "kind": "between",
+   "path": "/between/frankfurt-and-munich",
+   "role": "stop",
+   "why": "An old town and car museum."
+  },
+  {
+   "best_season": "May to October, plus December for Christmas markets.",
+   "h1": "Best Stops Between Munich and Berlin",
+   "item": "Ingolstadt",
+   "kind": "between",
+   "path": "/between/munich-and-berlin",
+   "role": "stop",
+   "why": "An old town on the Danube."
+  }
+ ],
+ "name": "Ingolstadt",
+ "osm": [
+  "relation:62381"
+ ],
+ "path": "/places/ingolstadt",
+ "slug": "ingolstadt",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 80933,
+   "drive_s": 3509,
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "straight_km": 70.5
+  },
+  {
+   "drive_m": 227177,
+   "drive_s": 8530,
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "straight_km": 161.0
+  },
+  {
+   "drive_m": 247171,
+   "drive_s": 9849,
+   "lat": 47.26543,
+   "lon": 11.39277,
+   "name": "Innsbruck",
+   "straight_km": 166.5
+  }
+ ]
+}

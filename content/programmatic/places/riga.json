@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 19885,
+   "drive_s": 1565,
+   "iata": "RIX",
+   "lat": 56.92075,
+   "lon": 23.97071,
+   "name": "Riga International Airport",
+   "size": "large",
+   "straight_km": 8.8
+  },
+  {
+   "drive_m": 185975,
+   "drive_s": 10612,
+   "iata": "EPU",
+   "lat": 58.419,
+   "lon": 24.4728,
+   "name": "Pärnu Airport",
+   "size": "medium",
+   "straight_km": 164.9
+  },
+  {
+   "drive_m": 341922,
+   "drive_s": 23817,
+   "iata": "URE",
+   "lat": 58.2299,
+   "lon": 22.5095,
+   "name": "Kuressaare Airport",
+   "size": "medium",
+   "straight_km": 171.2
+  }
+ ],
+ "area": "",
+ "country": "Latvia",
+ "kind": "places",
+ "lat": 56.9494,
+ "lon": 24.10518,
+ "mentions": [
+  {
+   "best_season": "Year-round; summer brings open-air clubs and festivals.",
+   "h1": "Best Places in Eastern Europe for Nightlife",
+   "item": "Riga",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-for-nightlife",
+   "role": "list",
+   "why": "Late bars in the medieval center."
+  },
+  {
+   "best_season": "May to September for long days and open palace gardens.",
+   "h1": "Riga to Vilnius Road Trip with Sightseeing Stops",
+   "item": "Riga",
+   "kind": "between",
+   "path": "/between/riga-and-vilnius",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "June to August for beach stops and long evenings.",
+   "h1": "Where to Stop Between Tallinn and Riga",
+   "item": "Riga",
+   "kind": "between",
+   "path": "/between/tallinn-and-riga",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Riga",
+ "osm": [
+  "relation:13048688"
+ ],
+ "path": "/places/riga",
+ "slug": "riga",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

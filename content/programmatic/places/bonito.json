@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 283174,
+   "drive_s": 14355,
+   "iata": "PMG",
+   "lat": -22.5496,
+   "lon": -55.7026,
+   "name": "Ponta Porã Airport",
+   "size": "medium",
+   "straight_km": 177.9
+  },
+  {
+   "drive_m": 253898,
+   "drive_s": 12059,
+   "iata": "CGR",
+   "lat": -20.47,
+   "lon": -54.67399,
+   "name": "Campo Grande Airport",
+   "size": "medium",
+   "straight_km": 202.4
+  }
+ ],
+ "area": "Mato Grosso do Sul",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -21.12648,
+ "lon": -56.49022,
+ "mentions": [
+  {
+   "best_season": "September to November and March to May avoid the busiest peaks and much of the heat.",
+   "h1": "Best Places to Visit in Brazil for First Timers",
+   "item": "Bonito",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-first-timers",
+   "role": "list",
+   "why": "Clear rivers for snorkeling and caves."
+  },
+  {
+   "best_season": "Depends on the region; the Pantanal is best from July to October.",
+   "h1": "Best Places in Brazil for Nature Lovers",
+   "item": "Bonito",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nature-lovers",
+   "role": "list",
+   "why": "Clear rivers for snorkelling among fish, plus caves and waterfalls."
+  }
+ ],
+ "name": "Bonito",
+ "osm": [
+  "relation:334027"
+ ],
+ "path": "/places/bonito",
+ "slug": "bonito",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

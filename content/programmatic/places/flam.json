@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 168517,
+   "drive_s": 10843,
+   "iata": "BGO",
+   "lat": 60.2934,
+   "lon": 5.21814,
+   "name": "Bergen Airport, Flesland",
+   "size": "large",
+   "straight_km": 121.3
+  },
+  {
+   "drive_m": 232084,
+   "drive_s": 14720,
+   "iata": "FRO",
+   "lat": 61.5836,
+   "lon": 5.02472,
+   "name": "Florø Airport",
+   "size": "medium",
+   "straight_km": 137.6
+  },
+  {
+   "drive_m": 268768,
+   "drive_s": 17342,
+   "iata": "SRP",
+   "lat": 59.7919,
+   "lon": 5.34085,
+   "name": "Stord Airport, Sørstokken",
+   "size": "medium",
+   "straight_km": 153.9
+  }
+ ],
+ "area": "Vestland",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 60.86245,
+ "lon": 7.11374,
+ "mentions": [
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places to Visit in Norway in Summer",
+   "item": "Flåm",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-summer",
+   "role": "list",
+   "why": "Railway and fjords."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Things to See Between Bergen and Flam",
+   "item": "Flåm",
+   "kind": "between",
+   "path": "/between/bergen-and-flam",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Flåm",
+ "osm": [
+  "node:298018688"
+ ],
+ "path": "/places/flam",
+ "slug": "flam",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 164575,
+   "drive_s": 10095,
+   "lat": 60.39431,
+   "lon": 5.32592,
+   "name": "Bergen",
+   "straight_km": 110.5
+  }
+ ]
+}

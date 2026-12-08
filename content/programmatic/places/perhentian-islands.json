@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 66546,
+   "drive_s": 4559,
+   "iata": "KBR",
+   "lat": 6.16685,
+   "lon": 102.293,
+   "name": "Sultan Ismail Petra Airport",
+   "size": "medium",
+   "straight_km": 59.0
+  },
+  {
+   "drive_m": 81786,
+   "drive_s": 4840,
+   "iata": "TGG",
+   "lat": 5.38264,
+   "lon": 103.103,
+   "name": "Sultan Mahmud Airport",
+   "size": "medium",
+   "straight_km": 69.4
+  },
+  {
+   "drive_m": 144430,
+   "drive_s": 9080,
+   "iata": "NAW",
+   "lat": 6.51992,
+   "lon": 101.743,
+   "name": "Narathiwat Airport",
+   "size": "medium",
+   "straight_km": 131.3
+  }
+ ],
+ "area": "Terengganu",
+ "country": "Malaysia",
+ "kind": "places",
+ "lat": 5.90289,
+ "lon": 102.75575,
+ "mentions": [
+  {
+   "best_season": "November to April for the west; March to October for the east.",
+   "h1": "Best Places in Malaysia for Beaches",
+   "item": "Perhentian Islands",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-beaches",
+   "role": "list",
+   "why": "Clear water and snorkeling."
+  },
+  {
+   "best_season": "Depends on the coast; the west is driest from November to April.",
+   "h1": "Best Places in Malaysia for Couples",
+   "item": "Perhentian Islands",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-couples",
+   "role": "list",
+   "why": "Clear water for snorkelling and simple beach stays."
+  },
+  {
+   "best_season": "March to October for Borneo and east coast islands.",
+   "h1": "Best Places in Malaysia for Nature Lovers",
+   "item": "Perhentian Islands",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-nature-lovers",
+   "role": "list",
+   "why": "Reefs for snorkelling with turtles and reef fish."
+  }
+ ],
+ "name": "Perhentian Islands",
+ "osm": [
+  "relation:5641990"
+ ],
+ "path": "/places/perhentian-islands",
+ "slug": "perhentian-islands",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 9549,
+   "drive_s": 817,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 6.5
+  },
+  {
+   "drive_m": 157436,
+   "drive_s": 19159,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 122.4
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.68986,
+ "lon": 115.16678,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places in Bali for Beaches",
+   "item": "Seminyak",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-beaches",
+   "role": "list",
+   "why": "Sunset beach bars."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali for First Timers",
+   "item": "Seminyak",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-first-timers",
+   "role": "list",
+   "why": "Beach clubs and restaurants."
+  }
+ ],
+ "name": "Seminyak",
+ "osm": [
+  "relation:7760995"
+ ],
+ "path": "/places/seminyak",
+ "slug": "seminyak",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

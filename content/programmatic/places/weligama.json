@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 14749,
+   "drive_s": 1031,
+   "iata": "KCT",
+   "lat": 5.99368,
+   "lon": 80.3203,
+   "name": "Koggala Airport",
+   "size": "medium",
+   "straight_km": 12.2
+  },
+  {
+   "drive_m": 98528,
+   "drive_s": 5859,
+   "iata": "HRI",
+   "lat": 6.28388,
+   "lon": 81.12416,
+   "name": "Mattala Rajapaksa International Airport",
+   "size": "medium",
+   "straight_km": 84.2
+  },
+  {
+   "drive_m": 132248,
+   "drive_s": 6866,
+   "iata": "RML",
+   "lat": 6.82164,
+   "lon": 79.88586,
+   "name": "Colombo Ratmalana International Airport",
+   "size": "large",
+   "straight_km": 111.6
+  }
+ ],
+ "area": "Southern Province",
+ "country": "Sri Lanka",
+ "kind": "places",
+ "lat": 5.97513,
+ "lon": 80.42914,
+ "mentions": [
+  {
+   "best_season": "December to April for the south coast; May to September for the east.",
+   "h1": "Best Places in Sri Lanka for Digital Nomads",
+   "item": "Weligama",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-digital-nomads",
+   "role": "list",
+   "why": "A surf town with coworking cafés."
+  },
+  {
+   "best_season": "November to April for the west and south; May to September for the east.",
+   "h1": "Where to Go in Sri Lanka for Surfing and Water Sports",
+   "item": "Weligama",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-water-sports",
+   "role": "list",
+   "why": "Beginner surf on a wide, gentle bay."
+  }
+ ],
+ "name": "Weligama",
+ "osm": [
+  "relation:5840987"
+ ],
+ "path": "/places/weligama",
+ "slug": "weligama",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 175410,
+   "drive_s": 10198,
+   "lat": 6.87361,
+   "lon": 81.04899,
+   "name": "Ella",
+   "straight_km": 121.1
+  },
+  {
+   "drive_m": 147492,
+   "drive_s": 7413,
+   "lat": 6.93886,
+   "lon": 79.8542,
+   "name": "Colombo",
+   "straight_km": 124.6
+  },
+  {
+   "drive_m": 239562,
+   "drive_s": 13346,
+   "lat": 7.29312,
+   "lon": 80.63504,
+   "name": "Kandy",
+   "straight_km": 148.3
+  }
+ ]
+}

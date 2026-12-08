@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 107326,
+   "drive_s": 7224,
+   "iata": "HGN",
+   "lat": 19.3013,
+   "lon": 97.9758,
+   "name": "Mae Hong Son Airport",
+   "size": "medium",
+   "straight_km": 49.2
+  },
+  {
+   "drive_m": 132289,
+   "drive_s": 8823,
+   "iata": "CNX",
+   "lat": 18.7668,
+   "lon": 98.9626,
+   "name": "Chiang Mai International Airport",
+   "size": "large",
+   "straight_km": 85.6
+  },
+  {
+   "drive_m": 405316,
+   "drive_s": 23155,
+   "iata": "LIW",
+   "lat": 19.6915,
+   "lon": 97.2148,
+   "name": "Loikaw Airport",
+   "size": "medium",
+   "straight_km": 133.7
+  }
+ ],
+ "area": "Pai District",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 19.35811,
+ "lon": 98.44058,
+ "mentions": [
+  {
+   "best_season": "November to February is cool and dry.",
+   "h1": "Best Places in Thailand for Couples",
+   "item": "Pai",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-couples",
+   "role": "list",
+   "why": "A mountain valley."
+  },
+  {
+   "best_season": "December is cool and dry in most of Thailand, a busy month for the beaches.",
+   "h1": "Best Places to Visit in Thailand in December",
+   "item": "Pai",
+   "kind": "best-places",
+   "path": "/best-places/thailand-in-december",
+   "role": "list",
+   "why": "A cool mountain town."
+  },
+  {
+   "best_season": "November to February for cool, dry weather.",
+   "h1": "Places to Stop Between Chiang Mai and Pai",
+   "item": "Pai",
+   "kind": "between",
+   "path": "/between/chiang-mai-and-pai",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Pai",
+ "osm": [
+  "node:262585787"
+ ],
+ "path": "/places/pai",
+ "slug": "pai",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 129417,
+   "drive_s": 8270,
+   "lat": 18.78828,
+   "lon": 98.98588,
+   "name": "Chiang Mai",
+   "straight_km": 85.4
+  }
+ ]
+}

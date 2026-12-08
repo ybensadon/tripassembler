@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 8856,
+   "drive_s": 652,
+   "iata": "LXR",
+   "lat": 25.67102,
+   "lon": 32.70645,
+   "name": "Luxor International Airport",
+   "size": "large",
+   "straight_km": 6.9
+  },
+  {
+   "drive_m": 199218,
+   "drive_s": 9943,
+   "iata": "HMB",
+   "lat": 26.34251,
+   "lon": 31.74302,
+   "name": "Suhaj International Airport",
+   "size": "large",
+   "straight_km": 115.0
+  },
+  {
+   "drive_m": 217922,
+   "drive_s": 10336,
+   "iata": "ASW",
+   "lat": 23.96108,
+   "lon": 32.82038,
+   "name": "Aswan International Airport",
+   "size": "large",
+   "straight_km": 194.4
+  }
+ ],
+ "area": "",
+ "country": "Egypt",
+ "kind": "places",
+ "lat": 25.7021,
+ "lon": 32.64719,
+ "mentions": [
+  {
+   "best_season": "October to April, when days are warm rather than hot.",
+   "h1": "Best Places in Egypt for History Lovers",
+   "item": "Luxor",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-history-lovers",
+   "role": "list",
+   "why": "Karnak Temple and the Valley of the Kings."
+  },
+  {
+   "best_season": "October to April for cooler days.",
+   "h1": "Stops Between Cairo and Luxor",
+   "item": "Luxor",
+   "kind": "between",
+   "path": "/between/cairo-and-luxor",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "October to April.",
+   "h1": "Luxor to Aswan Road Trip",
+   "item": "Luxor",
+   "kind": "between",
+   "path": "/between/luxor-and-aswan",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Luxor",
+ "osm": [
+  "node:1667671370"
+ ],
+ "path": "/places/luxor",
+ "slug": "luxor",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 214548,
+   "drive_s": 9344,
+   "lat": 24.09107,
+   "lon": 32.89731,
+   "name": "Aswan",
+   "straight_km": 180.9
+  }
+ ]
+}

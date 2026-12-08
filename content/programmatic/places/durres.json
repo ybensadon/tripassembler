@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 37041,
+   "drive_s": 2215,
+   "iata": "TIA",
+   "lat": 41.4147,
+   "lon": 19.7206,
+   "name": "Tirana International Airport Mother Teresa",
+   "size": "large",
+   "straight_km": 25.5
+  },
+  {
+   "drive_m": 166445,
+   "drive_s": 11439,
+   "iata": "OHD",
+   "lat": 41.18,
+   "lon": 20.7423,
+   "name": "Ohrid St. Paul the Apostle Airport",
+   "size": "large",
+   "straight_km": 109.4
+  },
+  {
+   "drive_m": 174064,
+   "drive_s": 13150,
+   "iata": "TGD",
+   "lat": 42.3594,
+   "lon": 19.2519,
+   "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+   "size": "large",
+   "straight_km": 117.4
+  }
+ ],
+ "area": "Durrës County",
+ "country": "Albania",
+ "kind": "places",
+ "lat": 41.31325,
+ "lon": 19.44623,
+ "mentions": [
+  {
+   "best_season": "June to September for beach clubs; Tirana is lively all year.",
+   "h1": "Best Places in Albania for Nightlife",
+   "item": "Durrës",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-nightlife",
+   "role": "list",
+   "why": "Beach bars near the capital."
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Where to Stop Between Tirana and Berat",
+   "item": "Durrës",
+   "kind": "between",
+   "path": "/between/tirana-and-berat",
+   "role": "stop",
+   "why": "Roman amphitheater."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tirana to Saranda Road Trip",
+   "item": "Durrës",
+   "kind": "between",
+   "path": "/between/tirana-and-saranda",
+   "role": "stop",
+   "why": "An amphitheater."
+  }
+ ],
+ "name": "Durrës",
+ "osm": [
+  "relation:1249871"
+ ],
+ "path": "/places/durres",
+ "slug": "durres",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 39029,
+   "drive_s": 2448,
+   "lat": 41.32838,
+   "lon": 19.81798,
+   "name": "Tirana",
+   "straight_km": 31.1
+  },
+  {
+   "drive_m": 92400,
+   "drive_s": 5372,
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "straight_km": 80.4
+  },
+  {
+   "drive_m": 211784,
+   "drive_s": 16037,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 135.7
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 57672,
+   "drive_s": 3757,
+   "iata": "WJU",
+   "lat": 37.43711,
+   "lon": 127.96005,
+   "name": "Wonju Airport / Hoengseong Air Base (K-38/K-46)",
+   "size": "medium",
+   "straight_km": 38.7
+  },
+  {
+   "drive_m": 120542,
+   "drive_s": 6543,
+   "iata": "YNY",
+   "lat": 38.06048,
+   "lon": 128.66982,
+   "name": "Yangyang International Airport",
+   "size": "large",
+   "straight_km": 80.6
+  },
+  {
+   "drive_m": 148006,
+   "drive_s": 8566,
+   "iata": "CJJ",
+   "lat": 36.71556,
+   "lon": 127.50029,
+   "name": "Cheongju International Airport",
+   "size": "large",
+   "straight_km": 107.4
+  }
+ ],
+ "area": "Pyeongchang-gun",
+ "country": "South Korea",
+ "kind": "places",
+ "lat": 37.3705,
+ "lon": 128.3903,
+ "mentions": [
+  {
+   "best_season": "December is cold and dry, with ski season starting and winter lights in the cities.",
+   "h1": "Best Places to Visit in South Korea in December",
+   "item": "Pyeongchang",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-december",
+   "role": "list",
+   "why": "Ski slopes and snowy mountain resorts that hosted the Winter Olympics."
+  },
+  {
+   "best_season": "December to February is cold and dry with snow in the mountains.",
+   "h1": "Best Places to Visit in South Korea in Winter",
+   "item": "Pyeongchang",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-winter",
+   "role": "list",
+   "why": "Ski slopes and the Olympic venues in the snowy mountains."
+  }
+ ],
+ "name": "Pyeongchang",
+ "osm": [
+  "relation:2529085"
+ ],
+ "path": "/places/pyeongchang",
+ "slug": "pyeongchang",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 162196,
+   "drive_s": 8574,
+   "lat": 37.56668,
+   "lon": 126.97829,
+   "name": "Seoul",
+   "straight_km": 126.5
+  }
+ ]
+}

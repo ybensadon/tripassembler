@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 15291,
+   "drive_s": 1225,
+   "iata": "VCE",
+   "lat": 45.5053,
+   "lon": 12.3519,
+   "name": "Venice Marco Polo Airport",
+   "size": "large",
+   "straight_km": 7.7
+  },
+  {
+   "drive_m": 29953,
+   "drive_s": 2526,
+   "iata": "TSF",
+   "lat": 45.6484,
+   "lon": 12.1944,
+   "name": "Treviso Airport",
+   "size": "large",
+   "straight_km": 25.9
+  },
+  {
+   "drive_m": 130521,
+   "drive_s": 5478,
+   "iata": "TRS",
+   "lat": 45.82786,
+   "lon": 13.46667,
+   "name": "Trieste Airport",
+   "size": "large",
+   "straight_km": 98.2
+  }
+ ],
+ "area": "",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 45.43719,
+ "lon": 12.33459,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Places to Stop Between Florence and Venice",
+   "item": "Venice",
+   "kind": "between",
+   "path": "/between/florence-and-venice",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Milan to Venice Road Trip",
+   "item": "Venice",
+   "kind": "between",
+   "path": "/between/milan-and-venice",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "What to See Between Verona and Venice",
+   "item": "Venice",
+   "kind": "between",
+   "path": "/between/venice-and-verona",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Venice",
+ "osm": [
+  "relation:44741"
+ ],
+ "path": "/places/venice",
+ "slug": "venice",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 123832,
+   "drive_s": 5334,
+   "lat": 45.4425,
+   "lon": 10.98574,
+   "name": "Verona",
+   "straight_km": 105.2
+  },
+  {
+   "drive_m": 293150,
+   "drive_s": 11425,
+   "lat": 46.36842,
+   "lon": 14.11006,
+   "name": "Lake Bled",
+   "straight_km": 172.0
+  },
+  {
+   "drive_m": 245336,
+   "drive_s": 9788,
+   "lat": 46.05003,
+   "lon": 14.50693,
+   "name": "Ljubljana",
+   "straight_km": 181.8
+  }
+ ]
+}

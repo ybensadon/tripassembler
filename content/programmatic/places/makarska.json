@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 34118,
+   "drive_s": 5227,
+   "iata": "BWK",
+   "lat": 43.28445,
+   "lon": 16.67836,
+   "name": "Brač Airport",
+   "size": "medium",
+   "straight_km": 27.7
+  },
+  {
+   "drive_m": 97897,
+   "drive_s": 5138,
+   "iata": "SPU",
+   "lat": 43.5389,
+   "lon": 16.298,
+   "name": "Split Saint Jerome Airport",
+   "size": "large",
+   "straight_km": 64.4
+  },
+  {
+   "drive_m": 124450,
+   "drive_s": 6085,
+   "iata": "OMO",
+   "lat": 43.28249,
+   "lon": 17.8461,
+   "name": "Mostar International Airport",
+   "size": "large",
+   "straight_km": 66.9
+  }
+ ],
+ "area": "Split-Dalmatia County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 43.29398,
+ "lon": 17.02024,
+ "mentions": [
+  {
+   "best_season": "June to September for swimming. Late May and early October are quieter and still warm.",
+   "h1": "Best Places to Visit in Croatia for Beaches",
+   "item": "Makarska",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-beaches",
+   "role": "list",
+   "why": "A long pebble beach below the Biokovo mountains."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Stop Between Split and Dubrovnik",
+   "item": "Makarska",
+   "kind": "between",
+   "path": "/between/split-and-dubrovnik",
+   "role": "stop",
+   "why": "Beaches below mountains."
+  }
+ ],
+ "name": "Makarska",
+ "osm": [
+  "relation:15666353"
+ ],
+ "path": "/places/makarska",
+ "slug": "makarska",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 84898,
+   "drive_s": 4392,
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "straight_km": 52.8
+  },
+  {
+   "drive_m": 127380,
+   "drive_s": 6283,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 63.9
+  },
+  {
+   "drive_m": 185847,
+   "drive_s": 10318,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 113.0
+  }
+ ]
+}

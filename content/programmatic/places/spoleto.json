@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 56820,
+   "drive_s": 3333,
+   "iata": "PEG",
+   "lat": 43.0959,
+   "lon": 12.5132,
+   "name": "Perugia San Francesco d'Assisi – Umbria International Airport",
+   "size": "large",
+   "straight_km": 44.2
+  },
+  {
+   "drive_m": 143544,
+   "drive_s": 6940,
+   "iata": "CIA",
+   "lat": 41.79877,
+   "lon": 12.59533,
+   "name": "Ciampino–G. B. Pastine International Airport",
+   "size": "large",
+   "straight_km": 104.7
+  },
+  {
+   "drive_m": 144470,
+   "drive_s": 7285,
+   "iata": "AOI",
+   "lat": 43.6163,
+   "lon": 13.3623,
+   "name": "Marche Airport",
+   "size": "medium",
+   "straight_km": 110.4
+  }
+ ],
+ "area": "Umbria",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 42.7343,
+ "lon": 12.7382,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Best Places to Visit in Umbria",
+   "item": "Spoleto",
+   "kind": "best-places",
+   "path": "/best-places/umbria",
+   "role": "list",
+   "why": "A bridge and festival town."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "What to See Between Assisi and Rome",
+   "item": "Spoleto",
+   "kind": "between",
+   "path": "/between/rome-and-assisi",
+   "role": "stop",
+   "why": "A tall aqueduct bridge."
+  }
+ ],
+ "name": "Spoleto",
+ "osm": [
+  "relation:42105"
+ ],
+ "path": "/places/spoleto",
+ "slug": "spoleto",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 48066,
+   "drive_s": 2958,
+   "lat": 43.0712,
+   "lon": 12.61467,
+   "name": "Assisi",
+   "straight_km": 38.8
+  },
+  {
+   "drive_m": 131007,
+   "drive_s": 6978,
+   "lat": 41.89332,
+   "lon": 12.48293,
+   "name": "Rome",
+   "straight_km": 95.8
+  },
+  {
+   "drive_m": 163796,
+   "drive_s": 9129,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Siena",
+   "straight_km": 114.1
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 132663,
+   "drive_s": 6738,
+   "iata": "GLA",
+   "lat": 55.8719,
+   "lon": -4.43306,
+   "name": "Glasgow Airport",
+   "size": "large",
+   "straight_km": 99.2
+  },
+  {
+   "drive_m": 160662,
+   "drive_s": 17589,
+   "iata": "TRE",
+   "lat": 56.4992,
+   "lon": -6.86917,
+   "name": "Tiree Airport",
+   "size": "medium",
+   "straight_km": 110.1
+  },
+  {
+   "drive_m": 146594,
+   "drive_s": 8297,
+   "iata": "INV",
+   "lat": 57.5425,
+   "lon": -4.0475,
+   "name": "Inverness Airport",
+   "size": "medium",
+   "straight_km": 114.8
+  }
+ ],
+ "area": "Scotland",
+ "country": "United Kingdom",
+ "kind": "places",
+ "lat": 56.68276,
+ "lon": -5.10146,
+ "mentions": [
+  {
+   "best_season": "May to September for longer days and open roads.",
+   "h1": "Best Places to Visit in the Scottish Highlands",
+   "item": "Glencoe",
+   "kind": "best-places",
+   "path": "/best-places/scottish-highlands",
+   "role": "list",
+   "why": "A dramatic glen for walks."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places to Stop Between Edinburgh and Isle of Skye",
+   "item": "Glencoe",
+   "kind": "between",
+   "path": "/between/edinburgh-and-isle-of-skye",
+   "role": "stop",
+   "why": "A dramatic glen."
+  },
+  {
+   "best_season": "May to September for long days in the Highlands.",
+   "h1": "Places to Stop Between Glasgow and Inverness",
+   "item": "Glencoe",
+   "kind": "between",
+   "path": "/between/glasgow-and-inverness",
+   "role": "stop",
+   "why": "Dramatic mountain valley."
+  }
+ ],
+ "name": "Glencoe",
+ "osm": [
+  "node:25706756"
+ ],
+ "path": "/places/glencoe",
+ "slug": "glencoe",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 131518,
+   "drive_s": 7413,
+   "lat": 57.47901,
+   "lon": -4.22574,
+   "name": "Inverness",
+   "straight_km": 103.1
+  },
+  {
+   "drive_m": 200363,
+   "drive_s": 10499,
+   "lat": 57.41305,
+   "lon": -6.19445,
+   "name": "Isle of Skye",
+   "straight_km": 104.7
+  },
+  {
+   "drive_m": 146711,
+   "drive_s": 7339,
+   "lat": 55.86115,
+   "lon": -4.25017,
+   "name": "Glasgow",
+   "straight_km": 105.4
+  }
+ ]
+}

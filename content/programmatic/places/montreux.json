@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 93059,
+   "drive_s": 4753,
+   "iata": "GVA",
+   "lat": 46.2381,
+   "lon": 6.10895,
+   "name": "Geneva International Airport",
+   "size": "large",
+   "straight_km": 65.4
+  },
+  {
+   "drive_m": 94468,
+   "drive_s": 4615,
+   "iata": "BRN",
+   "lat": 46.91274,
+   "lon": 7.49882,
+   "name": "Bern Airport",
+   "size": "medium",
+   "straight_km": 69.8
+  },
+  {
+   "drive_m": 131294,
+   "drive_s": 5679,
+   "iata": "NCY",
+   "lat": 45.92895,
+   "lon": 6.0987,
+   "name": "Annecy Meythet airport",
+   "size": "medium",
+   "straight_km": 84.0
+  }
+ ],
+ "area": "Vaud",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 46.43108,
+ "lon": 6.91299,
+ "mentions": [
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Switzerland in Summer",
+   "item": "Montreux",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-in-summer",
+   "role": "list",
+   "why": "Lake Geneva walks and Chillon Castle."
+  },
+  {
+   "best_season": "December to March for snow; Christmas markets run through December.",
+   "h1": "Best Places to Visit in Switzerland in Winter for Non Skiers",
+   "item": "Montreux",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-in-winter-for-non-skiers",
+   "role": "list",
+   "why": "A lakeside Christmas market and Chillon Castle on the shore of Lake Geneva."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Things to Do Between Zermatt and Geneva",
+   "item": "Montreux",
+   "kind": "between",
+   "path": "/between/geneva-and-zermatt",
+   "role": "stop",
+   "why": "A lake castle at Chillon."
+  }
+ ],
+ "name": "Montreux",
+ "osm": [
+  "relation:1685062"
+ ],
+ "path": "/places/montreux",
+ "slug": "montreux",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 94462,
+   "drive_s": 4272,
+   "lat": 46.20176,
+   "lon": 6.1466,
+   "name": "Geneva",
+   "straight_km": 64.1
+  },
+  {
+   "drive_m": 147524,
+   "drive_s": 6580,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 77.6
+  },
+  {
+   "drive_m": 139391,
+   "drive_s": 6802,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 77.8
+  }
+ ]
+}

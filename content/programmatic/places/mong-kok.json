@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 31805,
+   "drive_s": 1803,
+   "iata": "HKG",
+   "lat": 22.31184,
+   "lon": 113.91486,
+   "name": "Hong Kong International Airport",
+   "size": "large",
+   "straight_km": 26.2
+  },
+  {
+   "drive_m": 69075,
+   "drive_s": 3540,
+   "iata": "SZX",
+   "lat": 22.63947,
+   "lon": 113.80326,
+   "name": "Shenzhen Bao'an International Airport",
+   "size": "large",
+   "straight_km": 51.7
+  },
+  {
+   "drive_m": 84264,
+   "drive_s": 4990,
+   "iata": "MFM",
+   "lat": 22.1496,
+   "lon": 113.592,
+   "name": "Macau International Airport",
+   "size": "large",
+   "straight_km": 62.4
+  }
+ ],
+ "area": "Kowloon",
+ "country": "Hong Kong",
+ "kind": "places",
+ "lat": 22.32042,
+ "lon": 114.16981,
+ "mentions": [
+  {
+   "best_season": "October to December for clear, mild days.",
+   "h1": "Best Places to Visit in Hong Kong for First Timers",
+   "item": "Mong Kok",
+   "kind": "best-places",
+   "path": "/best-places/hong-kong-for-first-timers",
+   "role": "list",
+   "why": "Street markets and neon signs for a night walk."
+  },
+  {
+   "best_season": "October to December for clear, cooler days.",
+   "h1": "Best Places in Hong Kong for Foodies",
+   "item": "Mong Kok",
+   "kind": "best-places",
+   "path": "/best-places/hong-kong-for-foodies",
+   "role": "list",
+   "why": "Night market bites."
+  }
+ ],
+ "name": "Mong Kok",
+ "osm": [
+  "node:1295654855"
+ ],
+ "path": "/places/mong-kok",
+ "slug": "mong-kok",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

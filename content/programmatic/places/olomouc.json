@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 79651,
+   "drive_s": 3684,
+   "iata": "OSR",
+   "lat": 49.6963,
+   "lon": 18.1111,
+   "name": "Leoš Janáček Airport Ostrava",
+   "size": "large",
+   "straight_km": 63.0
+  },
+  {
+   "drive_m": 78817,
+   "drive_s": 4084,
+   "iata": "BRQ",
+   "lat": 49.15128,
+   "lon": 16.69397,
+   "name": "Brno-Tuřany Airport",
+   "size": "medium",
+   "straight_km": 63.7
+  },
+  {
+   "drive_m": 142564,
+   "drive_s": 7033,
+   "iata": "PED",
+   "lat": 50.01505,
+   "lon": 15.73981,
+   "name": "Pardubice Airport",
+   "size": "large",
+   "straight_km": 118.1
+  }
+ ],
+ "area": "Olomouc Region",
+ "country": "Czech Republic",
+ "kind": "places",
+ "lat": 49.59406,
+ "lon": 17.25114,
+ "mentions": [
+  {
+   "best_season": "December is cold, with Christmas markets from late November and snow in the mountains.",
+   "h1": "Best Places to Visit in the Czech Republic in December",
+   "item": "Olomouc",
+   "kind": "best-places",
+   "path": "/best-places/czech-republic-in-december",
+   "role": "list",
+   "why": "A baroque square with a market and fewer crowds."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Krakow and Prague",
+   "item": "Olomouc",
+   "kind": "between",
+   "path": "/between/krakow-and-prague",
+   "role": "stop",
+   "why": "A baroque square."
+  }
+ ],
+ "name": "Olomouc",
+ "osm": [
+  "relation:437057"
+ ],
+ "path": "/places/olomouc",
+ "slug": "olomouc",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 211678,
+   "drive_s": 9458,
+   "lat": 48.20835,
+   "lon": 16.3725,
+   "name": "Vienna",
+   "straight_km": 166.9
+  }
+ ]
+}

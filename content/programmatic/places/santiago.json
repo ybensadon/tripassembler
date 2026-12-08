@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 23374,
+   "drive_s": 1715,
+   "iata": "SCL",
+   "lat": -33.39025,
+   "lon": -70.7947,
+   "name": "Comodoro Arturo Merino Benítez International Airport",
+   "size": "large",
+   "straight_km": 14.3
+  },
+  {
+   "drive_m": 359780,
+   "drive_s": 19115,
+   "iata": "MDZ",
+   "lat": -32.8317,
+   "lon": -68.7929,
+   "name": "Governor Francisco Gabrielli International Airport",
+   "size": "large",
+   "straight_km": 185.7
+  },
+  {
+   "drive_m": 529510,
+   "drive_s": 25727,
+   "iata": "AFA",
+   "lat": -34.5883,
+   "lon": -68.4039,
+   "name": "Suboficial Ay Santiago Germano Airport",
+   "size": "medium",
+   "straight_km": 243.4
+  }
+ ],
+ "area": "Santiago Metropolitan Region",
+ "country": "Chile",
+ "kind": "places",
+ "lat": -33.4377,
+ "lon": -70.65107,
+ "mentions": [
+  {
+   "best_season": "Year-round in Santiago; October to April for the coast and the south.",
+   "h1": "Best Places in Chile for Digital Nomads",
+   "item": "Santiago",
+   "kind": "best-places",
+   "path": "/best-places/chile-for-digital-nomads",
+   "role": "list",
+   "why": "Coworking spaces and fast internet below the Andes."
+  },
+  {
+   "best_season": "December is early summer, with long days in Patagonia and warm weather in the center.",
+   "h1": "Best Places to Visit in Chile in December",
+   "item": "Santiago",
+   "kind": "best-places",
+   "path": "/best-places/chile-in-december",
+   "role": "list",
+   "why": "A capital below the Andes."
+  },
+  {
+   "best_season": "November to March; the pass can close after snow in winter.",
+   "h1": "Santiago to Mendoza Road Trip",
+   "item": "Santiago",
+   "kind": "between",
+   "path": "/between/santiago-and-mendoza",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Santiago",
+ "osm": [
+  "node:50016356"
+ ],
+ "path": "/places/santiago",
+ "slug": "santiago",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 13839,
+   "drive_s": 960,
+   "iata": "JAI",
+   "lat": 26.8242,
+   "lon": 75.8122,
+   "name": "Jaipur International Airport",
+   "size": "large",
+   "straight_km": 10.2
+  },
+  {
+   "drive_m": 110398,
+   "drive_s": 5542,
+   "iata": "KQH",
+   "lat": 26.59101,
+   "lon": 74.81296,
+   "name": "Kishangarh Airport Ajmer",
+   "size": "medium",
+   "straight_km": 106.2
+  },
+  {
+   "drive_m": 238063,
+   "drive_s": 10539,
+   "iata": "AGR",
+   "lat": 27.15798,
+   "lon": 77.96103,
+   "name": "Agra Airport / Agra Air Force Station",
+   "size": "medium",
+   "straight_km": 213.9
+  }
+ ],
+ "area": "Rajasthan",
+ "country": "India",
+ "kind": "places",
+ "lat": 26.91546,
+ "lon": 75.81898,
+ "mentions": [
+  {
+   "best_season": "December is cool and dry, with warm days and chilly nights in the desert.",
+   "h1": "Best Places to Visit in Rajasthan in December",
+   "item": "Jaipur",
+   "kind": "best-places",
+   "path": "/best-places/rajasthan-in-december",
+   "role": "list",
+   "why": "The Pink City and the Amber Fort."
+  },
+  {
+   "best_season": "December is cool and dry, with warm days for forts and chilly nights for campfires.",
+   "h1": "Best Places to Visit in Rajasthan with Kids in December",
+   "item": "Jaipur",
+   "kind": "best-places",
+   "path": "/best-places/rajasthan-with-kids-in-december",
+   "role": "list",
+   "why": "Forts, elephants painted on walls and a big observatory."
+  },
+  {
+   "best_season": "October to March.",
+   "h1": "Stops Between Delhi and Jaipur",
+   "item": "Jaipur",
+   "kind": "between",
+   "path": "/between/delhi-and-jaipur",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "October to March, when days are warm and nights cool.",
+   "h1": "Where to Stop Between Jaipur and Udaipur",
+   "item": "Jaipur",
+   "kind": "between",
+   "path": "/between/jaipur-and-udaipur",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Jaipur",
+ "osm": [
+  "node:315734346"
+ ],
+ "path": "/places/jaipur",
+ "slug": "jaipur",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 29981,
+   "drive_s": 2550,
+   "iata": "CGM",
+   "lat": 9.25389,
+   "lon": 124.70911,
+   "name": "Camiguin Airport",
+   "size": "medium",
+   "straight_km": 9.1
+  },
+  {
+   "drive_m": 145332,
+   "drive_s": 17669,
+   "iata": "CGY",
+   "lat": 8.6122,
+   "lon": 124.4565,
+   "name": "Laguindingan International Airport",
+   "size": "large",
+   "straight_km": 69.1
+  },
+  {
+   "drive_m": 134939,
+   "drive_s": 16817,
+   "iata": "BXU",
+   "lat": 8.9515,
+   "lon": 125.4788,
+   "name": "Bancasi Airport",
+   "size": "medium",
+   "straight_km": 86.3
+  }
+ ],
+ "area": "",
+ "country": "Philippines",
+ "kind": "places",
+ "lat": 9.17398,
+ "lon": 124.7257,
+ "mentions": [
+  {
+   "best_season": "December to May, the dry season in most of the country.",
+   "h1": "Best Places to Visit in Philippines for Beaches",
+   "item": "Camiguin",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-beaches",
+   "role": "list",
+   "why": "A white sandbar island off a volcanic coast."
+  },
+  {
+   "best_season": "December to May for dry weather. Batanes is best in spring.",
+   "h1": "Best Places to Visit in Philippines for Couples",
+   "item": "Camiguin",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-couples",
+   "role": "list",
+   "why": "Hot springs, waterfalls and a sandbar for sunset."
+  }
+ ],
+ "name": "Camiguin",
+ "osm": [
+  "relation:1552824"
+ ],
+ "path": "/places/camiguin",
+ "slug": "camiguin",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:06+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

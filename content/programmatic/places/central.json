@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 37109,
+   "drive_s": 2076,
+   "iata": "HKG",
+   "lat": 22.31184,
+   "lon": 113.91486,
+   "name": "Hong Kong International Airport",
+   "size": "large",
+   "straight_km": 25.3
+  },
+  {
+   "drive_m": 74379,
+   "drive_s": 3813,
+   "iata": "SZX",
+   "lat": 22.63947,
+   "lon": 113.80326,
+   "name": "Shenzhen Bao'an International Airport",
+   "size": "large",
+   "straight_km": 54.0
+  },
+  {
+   "drive_m": 89568,
+   "drive_s": 5262,
+   "iata": "MFM",
+   "lat": 22.1496,
+   "lon": 113.592,
+   "name": "Macau International Airport",
+   "size": "large",
+   "straight_km": 60.1
+  }
+ ],
+ "area": "Hong Kong",
+ "country": "Hong Kong",
+ "kind": "places",
+ "lat": 22.28183,
+ "lon": 114.15828,
+ "mentions": [
+  {
+   "best_season": "October to December for clear, mild days.",
+   "h1": "Best Places to Visit in Hong Kong for First Timers",
+   "item": "Central",
+   "kind": "best-places",
+   "path": "/best-places/hong-kong-for-first-timers",
+   "role": "list",
+   "why": "Hillside escalators, old markets and bars in the city's busy core."
+  },
+  {
+   "best_season": "October to December for clear, cooler days.",
+   "h1": "Best Places in Hong Kong for Foodies",
+   "item": "Central",
+   "kind": "best-places",
+   "path": "/best-places/hong-kong-for-foodies",
+   "role": "list",
+   "why": "Dim sum and noodle shops."
+  }
+ ],
+ "name": "Central",
+ "osm": [
+  "node:26412835"
+ ],
+ "path": "/places/central",
+ "slug": "central",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

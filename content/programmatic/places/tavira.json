@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 42606,
+   "drive_s": 2932,
+   "iata": "FAO",
+   "lat": 37.01591,
+   "lon": -7.97094,
+   "name": "Faro - Gago Coutinho International Airport",
+   "size": "large",
+   "straight_km": 31.0
+  },
+  {
+   "drive_m": 95304,
+   "drive_s": 3988,
+   "iata": "PRM",
+   "lat": 37.1493,
+   "lon": -8.58396,
+   "name": "Portimão Airport",
+   "size": "medium",
+   "straight_km": 82.8
+  },
+  {
+   "drive_m": 261764,
+   "drive_s": 11258,
+   "iata": "XRY",
+   "lat": 36.7446,
+   "lon": -6.06011,
+   "name": "Jerez Airport",
+   "size": "medium",
+   "straight_km": 147.5
+  }
+ ],
+ "area": "Faro",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 37.12625,
+ "lon": -7.64991,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm days and quiet beaches.",
+   "h1": "Best Places in the Algarve for Couples",
+   "item": "Tavira",
+   "kind": "best-places",
+   "path": "/best-places/algarve-for-couples",
+   "role": "list",
+   "why": "A quiet river town with old bridges and island beaches."
+  },
+  {
+   "best_season": "June to September for beach bars and clubs.",
+   "h1": "Best Places in the Algarve for Nightlife",
+   "item": "Tavira",
+   "kind": "best-places",
+   "path": "/best-places/algarve-for-nightlife",
+   "role": "list",
+   "why": "Quieter evenings by the river."
+  }
+ ],
+ "name": "Tavira",
+ "osm": [
+  "relation:5404224"
+ ],
+ "path": "/places/tavira",
+ "slug": "tavira",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 37193,
+   "drive_s": 1946,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "straight_km": 28.1
+  },
+  {
+   "drive_m": 37193,
+   "drive_s": 1946,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Algarve",
+   "straight_km": 28.1
+  },
+  {
+   "drive_m": 108134,
+   "drive_s": 4658,
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "straight_km": 90.7
+  }
+ ]
+}

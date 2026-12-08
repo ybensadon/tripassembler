@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 110096,
+   "drive_s": 37052,
+   "iata": "PQC",
+   "lat": 10.16978,
+   "lon": 103.99353,
+   "name": "Phú Quốc International Airport",
+   "size": "large",
+   "straight_km": 39.4
+  },
+  {
+   "drive_m": 107854,
+   "drive_s": 5632,
+   "iata": "KOS",
+   "lat": 10.57056,
+   "lon": 103.63207,
+   "name": "Sihanouk International Airport",
+   "size": "large",
+   "straight_km": 71.7
+  },
+  {
+   "drive_m": 127922,
+   "drive_s": 7811,
+   "iata": "VKG",
+   "lat": 9.95803,
+   "lon": 105.13238,
+   "name": "Rach Gia Airport",
+   "size": "medium",
+   "straight_km": 107.0
+  }
+ ],
+ "area": "",
+ "country": "Cambodia",
+ "kind": "places",
+ "lat": 10.40215,
+ "lon": 104.26506,
+ "mentions": [
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia for First Timers",
+   "item": "Kep",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-for-first-timers",
+   "role": "list",
+   "why": "Crab and sunsets."
+  },
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia on a Budget",
+   "item": "Kep",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-on-a-budget",
+   "role": "list",
+   "why": "A crab market and quiet seaside."
+  }
+ ],
+ "name": "Kep",
+ "osm": [
+  "relation:2200024"
+ ],
+ "path": "/places/kep",
+ "slug": "kep",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:16+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 164728,
+   "drive_s": 8056,
+   "lat": 11.57304,
+   "lon": 104.85781,
+   "name": "Phnom Penh",
+   "straight_km": 145.4
+  }
+ ]
+}

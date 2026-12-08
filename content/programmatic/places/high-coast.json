@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 45881,
+   "drive_s": 2795,
+   "iata": "KRF",
+   "lat": 63.0486,
+   "lon": 17.7689,
+   "name": "Kramfors-Sollefteå Höga Kusten Airport",
+   "size": "medium",
+   "straight_km": 29.2
+  },
+  {
+   "drive_m": 52454,
+   "drive_s": 2957,
+   "iata": "SDL",
+   "lat": 62.5281,
+   "lon": 17.4439,
+   "name": "Sundsvall-Härnösand Airport",
+   "size": "medium",
+   "straight_km": 39.2
+  },
+  {
+   "drive_m": 106290,
+   "drive_s": 5642,
+   "iata": "OER",
+   "lat": 63.4083,
+   "lon": 18.99,
+   "name": "Örnsköldsvik Airport",
+   "size": "medium",
+   "straight_km": 86.0
+  }
+ ],
+ "area": "Västernorrland County",
+ "country": "Sweden",
+ "kind": "places",
+ "lat": 62.79797,
+ "lon": 17.9384,
+ "mentions": [
+  {
+   "best_season": "July to September for the north; May to September for the south.",
+   "h1": "Best Places in Sweden for Hikers",
+   "item": "High Coast",
+   "kind": "best-places",
+   "path": "/best-places/sweden-for-hikers",
+   "role": "list",
+   "why": "Coastal cliffs and forests."
+  },
+  {
+   "best_season": "June to August for long days; winter for northern lights.",
+   "h1": "Best Places in Sweden for Nature Lovers",
+   "item": "High Coast",
+   "kind": "best-places",
+   "path": "/best-places/sweden-for-nature-lovers",
+   "role": "list",
+   "why": "Coastal cliffs, forests and islands on a UNESCO-listed uplifted coastline."
+  }
+ ],
+ "name": "High Coast",
+ "osm": [
+  "node:5402129723"
+ ],
+ "path": "/places/high-coast",
+ "slug": "high-coast",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:27+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

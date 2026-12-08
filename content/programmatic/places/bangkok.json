@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 28078,
+   "drive_s": 2341,
+   "iata": "DMK",
+   "lat": 13.9126,
+   "lon": 100.607,
+   "name": "Don Mueang International Airport",
+   "size": "large",
+   "straight_km": 21.6
+  },
+  {
+   "drive_m": 39688,
+   "drive_s": 3148,
+   "iata": "BKK",
+   "lat": 13.6811,
+   "lon": 100.747,
+   "name": "Suvarnabhumi Airport",
+   "size": "large",
+   "straight_km": 28.5
+  },
+  {
+   "drive_m": 179129,
+   "drive_s": 8924,
+   "iata": "UTP",
+   "lat": 12.6799,
+   "lon": 101.005,
+   "name": "U-Tapao–Rayong–Pattaya International Airport",
+   "size": "large",
+   "straight_km": 131.5
+  }
+ ],
+ "area": "",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 13.75249,
+ "lon": 100.49351,
+ "mentions": [
+  {
+   "best_season": "November to February.",
+   "h1": "Best Places to Visit in Thailand for First Timers",
+   "item": "Bangkok",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-first-timers",
+   "role": "list",
+   "why": "Temples and markets."
+  },
+  {
+   "best_season": "December is cool and dry in most of Thailand, a busy month for the beaches.",
+   "h1": "Best Places to Visit in Thailand in December",
+   "item": "Bangkok",
+   "kind": "best-places",
+   "path": "/best-places/thailand-in-december",
+   "role": "list",
+   "why": "Mild weather for markets and boat rides."
+  },
+  {
+   "best_season": "November to February.",
+   "h1": "Places to Stop Between Bangkok and Chiang Mai",
+   "item": "Bangkok",
+   "kind": "between",
+   "path": "/between/bangkok-and-chiang-mai",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places to Stop Between Bangkok and Phuket",
+   "item": "Bangkok",
+   "kind": "between",
+   "path": "/between/bangkok-and-phuket",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Bangkok",
+ "osm": [
+  "relation:92277"
+ ],
+ "path": "/places/bangkok",
+ "slug": "bangkok",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

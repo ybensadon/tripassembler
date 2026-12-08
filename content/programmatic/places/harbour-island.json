@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 14152,
+   "drive_s": 2786,
+   "iata": "ELH",
+   "lat": 25.47582,
+   "lon": -76.68078,
+   "name": "North Eleuthera Airport",
+   "size": "medium",
+   "straight_km": 5.4
+  },
+  {
+   "drive_m": 56407,
+   "drive_s": 5710,
+   "iata": "GHB",
+   "lat": 25.2847,
+   "lon": -76.331,
+   "name": "Governor's Harbour Airport",
+   "size": "medium",
+   "straight_km": 38.7
+  },
+  {
+   "drive_m": 112141,
+   "drive_s": 10040,
+   "iata": "RSD",
+   "lat": 24.89165,
+   "lon": -76.1776,
+   "name": "Rock Sound International Airport",
+   "size": "medium",
+   "straight_km": 81.7
+  }
+ ],
+ "area": "",
+ "country": "Bahamas",
+ "kind": "places",
+ "lat": 25.49974,
+ "lon": -76.63383,
+ "mentions": [
+  {
+   "best_season": "December to April is dry and warm. Summer is hotter, with storm risk later in the season.",
+   "h1": "Best Places to Visit in Bahamas for Couples",
+   "item": "Harbour Island",
+   "kind": "best-places",
+   "path": "/best-places/bahamas-for-couples",
+   "role": "list",
+   "why": "A pink-sand beach and pastel cottages, with golf carts instead of cars."
+  },
+  {
+   "best_season": "December to April for warm, dry days and calmer seas.",
+   "h1": "Best Places to Visit in Bahamas with Kids",
+   "item": "Harbour Island",
+   "kind": "best-places",
+   "path": "/best-places/bahamas-with-kids",
+   "role": "list",
+   "why": "Gentle surf on the pink beach and golf-cart rides around town."
+  }
+ ],
+ "name": "Harbour Island",
+ "osm": [
+  "relation:3776655"
+ ],
+ "path": "/places/harbour-island",
+ "slug": "harbour-island",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

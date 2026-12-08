@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 16537,
+   "drive_s": 1083,
+   "iata": "SYD",
+   "lat": -33.9461,
+   "lon": 151.177,
+   "name": "Sydney Kingsford Smith International Airport",
+   "size": "large",
+   "straight_km": 9.0
+  },
+  {
+   "drive_m": 65873,
+   "drive_s": 3941,
+   "iata": "WSI",
+   "lat": -33.88346,
+   "lon": 150.71298,
+   "name": "Western Sydney International (Nancy-Bird Walton) Airport",
+   "size": "large",
+   "straight_km": 45.8
+  },
+  {
+   "drive_m": 177066,
+   "drive_s": 8685,
+   "iata": "NTL",
+   "lat": -32.79611,
+   "lon": 151.83503,
+   "name": "Newcastle Airport",
+   "size": "large",
+   "straight_km": 132.8
+  }
+ ],
+ "area": "New South Wales",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -33.86984,
+ "lon": 151.20828,
+ "mentions": [
+  {
+   "best_season": "September to November and March to May are comfortable in most places.",
+   "h1": "Best Places to Visit in Australia for First Timers",
+   "item": "Sydney",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-first-timers",
+   "role": "list",
+   "why": "The harbor and beaches."
+  },
+  {
+   "best_season": "Spring and autumn for the south; May to October for the north.",
+   "h1": "Best Places in Australia for Solo Travelers",
+   "item": "Sydney",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-solo-travelers",
+   "role": "list",
+   "why": "Beaches and city walks."
+  },
+  {
+   "best_season": "September to April for warm coastal weather.",
+   "h1": "Stops Between Sydney and Melbourne",
+   "item": "Sydney",
+   "kind": "between",
+   "path": "/between/sydney-and-melbourne",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Sydney",
+ "osm": [
+  "relation:5750005"
+ ],
+ "path": "/places/sydney",
+ "slug": "sydney",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 70958,
+   "drive_s": 4138,
+   "iata": "BDS",
+   "lat": 40.6576,
+   "lon": 17.947,
+   "name": "Brindisi Airport",
+   "size": "large",
+   "straight_km": 61.0
+  },
+  {
+   "drive_m": 188412,
+   "drive_s": 24084,
+   "iata": "CFU",
+   "lat": 39.60145,
+   "lon": 19.91218,
+   "name": "Corfu Ioannis Kapodistrias International Airport",
+   "size": "large",
+   "straight_km": 156.4
+  },
+  {
+   "drive_m": 381441,
+   "drive_s": 20704,
+   "iata": "CRV",
+   "lat": 38.9972,
+   "lon": 17.0802,
+   "name": "Crotone Sant'Anna Pythagoras Airport",
+   "size": "medium",
+   "straight_km": 161.7
+  }
+ ],
+ "area": "",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 40.15222,
+ "lon": 18.22606,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Bari to Lecce Road Trip",
+   "item": "Lecce",
+   "kind": "between",
+   "path": "/between/bari-and-lecce",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Matera and Lecce",
+   "item": "Lecce",
+   "kind": "between",
+   "path": "/between/matera-and-lecce",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Lecce",
+ "osm": [
+  "relation:40094"
+ ],
+ "path": "/places/lecce",
+ "slug": "lecce",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 211479,
+   "drive_s": 11579,
+   "lat": 40.44764,
+   "lon": 16.47357,
+   "name": "Matera",
+   "straight_km": 152.2
+  },
+  {
+   "drive_m": 2307210,
+   "drive_s": 104640,
+   "lat": 39.87522,
+   "lon": 20.00653,
+   "name": "Sarandë",
+   "straight_km": 154.7
+  },
+  {
+   "drive_m": 180208,
+   "drive_s": 8790,
+   "lat": 41.12578,
+   "lon": 16.86203,
+   "name": "Bari",
+   "straight_km": 158.0
+  }
+ ]
+}

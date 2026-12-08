@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 54720,
+   "drive_s": 3318,
+   "iata": "SPU",
+   "lat": 43.5389,
+   "lon": 16.298,
+   "name": "Split Saint Jerome Airport",
+   "size": "large",
+   "straight_km": 39.1
+  },
+  {
+   "drive_m": 75052,
+   "drive_s": 3338,
+   "iata": "ZAD",
+   "lat": 44.09699,
+   "lon": 15.35356,
+   "name": "Zadar Airport",
+   "size": "large",
+   "straight_km": 59.2
+  },
+  {
+   "drive_m": 163944,
+   "drive_s": 10968,
+   "iata": "BWK",
+   "lat": 43.28445,
+   "lon": 16.67836,
+   "name": "Brač Airport",
+   "size": "medium",
+   "straight_km": 80.6
+  }
+ ],
+ "area": "Šibenik-Knin County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 43.73406,
+ "lon": 15.89448,
+ "mentions": [
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zadar and Split",
+   "item": "Šibenik",
+   "kind": "between",
+   "path": "/between/zadar-and-split",
+   "role": "stop",
+   "why": "A stone cathedral and fortresses."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zagreb and Split",
+   "item": "Šibenik",
+   "kind": "between",
+   "path": "/between/zagreb-and-split",
+   "role": "stop",
+   "why": "A stone cathedral on the UNESCO list."
+  }
+ ],
+ "name": "Šibenik",
+ "osm": [
+  "relation:8820767"
+ ],
+ "path": "/places/sibenik",
+ "slug": "sibenik",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:19:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 83040,
+   "drive_s": 4028,
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "straight_km": 50.4
+  },
+  {
+   "drive_m": 87898,
+   "drive_s": 4095,
+   "lat": 44.11686,
+   "lon": 15.23533,
+   "name": "Zadar",
+   "straight_km": 67.8
+  },
+  {
+   "drive_m": 219893,
+   "drive_s": 9387,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 160.2
+  }
+ ]
+}

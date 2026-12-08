@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 63851,
+   "drive_s": 4136,
+   "iata": "SNN",
+   "lat": 52.702,
+   "lon": -8.92482,
+   "name": "Shannon Airport",
+   "size": "large",
+   "straight_km": 45.1
+  },
+  {
+   "drive_m": 174091,
+   "drive_s": 9571,
+   "iata": "KIR",
+   "lat": 52.1809,
+   "lon": -9.52378,
+   "name": "Kerry Airport",
+   "size": "medium",
+   "straight_km": 86.7
+  },
+  {
+   "drive_m": 157989,
+   "drive_s": 8540,
+   "iata": "NOC",
+   "lat": 53.91044,
+   "lon": -8.817,
+   "name": "Ireland West Airport Knock",
+   "size": "large",
+   "straight_km": 113.6
+  }
+ ],
+ "area": "West Clare Municipal District",
+ "country": "Ireland",
+ "kind": "places",
+ "lat": 52.95955,
+ "lon": -9.44401,
+ "mentions": [
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Best Places to Visit in Ireland for First Timers",
+   "item": "Cliffs of Moher",
+   "kind": "best-places",
+   "path": "/best-places/ireland-for-first-timers",
+   "role": "list",
+   "why": "Dramatic sea cliffs."
+  },
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Best Places in Ireland for Nature Lovers",
+   "item": "Cliffs of Moher",
+   "kind": "best-places",
+   "path": "/best-places/ireland-for-nature-lovers",
+   "role": "list",
+   "why": "Sea cliffs and coastal paths above the Atlantic."
+  },
+  {
+   "best_season": "December is cold and short on daylight, with Christmas markets and cozy pubs.",
+   "h1": "Best Places to Visit in Ireland in December",
+   "item": "Cliffs of Moher",
+   "kind": "best-places",
+   "path": "/best-places/ireland-in-december",
+   "role": "list",
+   "why": "Wild winter views."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Galway and Dingle",
+   "item": "Cliffs of Moher",
+   "kind": "between",
+   "path": "/between/galway-and-dingle",
+   "role": "stop",
+   "why": "Sea cliffs and coastal paths."
+  }
+ ],
+ "name": "Cliffs of Moher",
+ "osm": [
+  "way:228848010"
+ ],
+ "path": "/places/cliffs-of-moher",
+ "slug": "cliffs-of-moher",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 79135,
+   "drive_s": 5222,
+   "lat": 53.27441,
+   "lon": -9.04906,
+   "name": "Galway",
+   "straight_km": 43.8
+  },
+  {
+   "drive_m": 226680,
+   "drive_s": 12269,
+   "lat": 52.14078,
+   "lon": -10.26872,
+   "name": "Dingle",
+   "straight_km": 106.8
+  }
+ ]
+}

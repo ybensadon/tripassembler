@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 3184,
+   "drive_s": 448,
+   "iata": "PLJ",
+   "lat": 16.53696,
+   "lon": -88.36151,
+   "name": "Placencia Airport",
+   "size": "medium",
+   "straight_km": 2.4
+  },
+  {
+   "drive_m": 84965,
+   "drive_s": 6267,
+   "iata": "DGA",
+   "lat": 16.98251,
+   "lon": -88.23099,
+   "name": "Dangriga Airport",
+   "size": "medium",
+   "straight_km": 53.9
+  },
+  {
+   "drive_m": 345779,
+   "drive_s": 28899,
+   "iata": "PBR",
+   "lat": 15.7309,
+   "lon": -88.5838,
+   "name": "Puerto Barrios Airport",
+   "size": "medium",
+   "straight_km": 90.3
+  }
+ ],
+ "area": "Stann Creek",
+ "country": "Belize",
+ "kind": "places",
+ "lat": 16.51561,
+ "lon": -88.36718,
+ "mentions": [
+  {
+   "best_season": "Late November to April, the dry season.",
+   "h1": "Where to Go in Belize for Beaches",
+   "item": "Placencia",
+   "kind": "best-places",
+   "path": "/best-places/belize-for-beaches",
+   "role": "list",
+   "why": "A long, sandy peninsula with a laid-back village on the mainland."
+  },
+  {
+   "best_season": "The dry season, roughly February to May, for clear water.",
+   "h1": "Best Places in Belize for Water Sports",
+   "item": "Placencia",
+   "kind": "best-places",
+   "path": "/best-places/belize-for-water-sports",
+   "role": "list",
+   "why": "A beach town for kayaking."
+  }
+ ],
+ "name": "Placencia",
+ "osm": [
+  "relation:11520908"
+ ],
+ "path": "/places/placencia",
+ "slug": "placencia",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

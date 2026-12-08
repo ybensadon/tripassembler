@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 18950,
+   "drive_s": 1410,
+   "iata": "TIV",
+   "lat": 42.4047,
+   "lon": 18.7233,
+   "name": "Tivat Airport",
+   "size": "medium",
+   "straight_km": 16.2
+  },
+  {
+   "drive_m": 63614,
+   "drive_s": 5071,
+   "iata": "TGD",
+   "lat": 42.3594,
+   "lon": 19.2519,
+   "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+   "size": "large",
+   "straight_km": 34.6
+  },
+  {
+   "drive_m": 74399,
+   "drive_s": 6585,
+   "iata": "DBV",
+   "lat": 42.56225,
+   "lon": 18.26554,
+   "name": "Dubrovnik Ruđer Bošković Airport",
+   "size": "large",
+   "straight_km": 56.3
+  }
+ ],
+ "area": "Budva Municipality",
+ "country": "Montenegro",
+ "kind": "places",
+ "lat": 42.28857,
+ "lon": 18.84195,
+ "mentions": [
+  {
+   "best_season": "June and September for warm water and fewer crowds.",
+   "h1": "Best Places in Montenegro for Beaches",
+   "item": "Budva",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-beaches",
+   "role": "list",
+   "why": "Beaches near the old town."
+  },
+  {
+   "best_season": "May, June and September for warm days and fewer crowds.",
+   "h1": "Best Places in Montenegro for Couples",
+   "item": "Budva",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-couples",
+   "role": "list",
+   "why": "Old town and beaches."
+  },
+  {
+   "best_season": "June to September for beach clubs and open-air bars.",
+   "h1": "Best Places in Montenegro for Nightlife",
+   "item": "Budva",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-nightlife",
+   "role": "list",
+   "why": "The main party town with beach clubs."
+  },
+  {
+   "best_season": "May to October for coastal swimming and open mountain roads.",
+   "h1": "Tirana to Kotor Road Trip",
+   "item": "Budva",
+   "kind": "between",
+   "path": "/between/tirana-and-kotor",
+   "role": "stop",
+   "why": "An old town on the coast."
+  }
+ ],
+ "name": "Budva",
+ "osm": [
+  "relation:18019999"
+ ],
+ "path": "/places/budva",
+ "slug": "budva",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 21847,
+   "drive_s": 1734,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 16.2
+  },
+  {
+   "drive_m": 91994,
+   "drive_s": 7594,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 73.3
+  },
+  {
+   "drive_m": 177048,
+   "drive_s": 14178,
+   "lat": 41.32838,
+   "lon": 19.81798,
+   "name": "Tirana",
+   "straight_km": 134.0
+  }
+ ]
+}

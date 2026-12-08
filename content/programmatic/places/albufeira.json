@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 49573,
+   "drive_s": 3252,
+   "iata": "FAO",
+   "lat": 37.01591,
+   "lon": -7.97094,
+   "name": "Faro - Gago Coutinho International Airport",
+   "size": "large",
+   "straight_km": 26.3
+  },
+  {
+   "drive_m": 40779,
+   "drive_s": 2068,
+   "iata": "PRM",
+   "lat": 37.1493,
+   "lon": -8.58396,
+   "name": "Portimão Airport",
+   "size": "medium",
+   "straight_km": 30.2
+  },
+  {
+   "drive_m": 320210,
+   "drive_s": 13557,
+   "iata": "XRY",
+   "lat": 36.7446,
+   "lon": -6.06011,
+   "name": "Jerez Airport",
+   "size": "medium",
+   "straight_km": 198.6
+  }
+ ],
+ "area": "Faro",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 37.08824,
+ "lon": -8.25263,
+ "mentions": [
+  {
+   "best_season": "June to September for beach bars and clubs.",
+   "h1": "Best Places in the Algarve for Nightlife",
+   "item": "Albufeira",
+   "kind": "best-places",
+   "path": "/best-places/algarve-for-nightlife",
+   "role": "list",
+   "why": "The Strip and the old town bars."
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Where to Stop Between Faro and Lagos",
+   "item": "Albufeira",
+   "kind": "between",
+   "path": "/between/faro-and-lagos",
+   "role": "stop",
+   "why": "Beaches and an old town."
+  }
+ ],
+ "name": "Albufeira",
+ "osm": [
+  "relation:5404101"
+ ],
+ "path": "/places/albufeira",
+ "slug": "albufeira",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 45808,
+   "drive_s": 2330,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "straight_km": 29.3
+  },
+  {
+   "drive_m": 45808,
+   "drive_s": 2330,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Algarve",
+   "straight_km": 29.3
+  },
+  {
+   "drive_m": 53609,
+   "drive_s": 2738,
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "straight_km": 37.3
+  }
+ ]
+}

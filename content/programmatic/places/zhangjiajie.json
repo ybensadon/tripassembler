@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 43634,
+   "drive_s": 2754,
+   "iata": "DYG",
+   "lat": 29.10475,
+   "lon": 110.44279,
+   "name": "Zhangjiajie Hehua International Airport",
+   "size": "large",
+   "straight_km": 31.1
+  },
+  {
+   "drive_m": 164924,
+   "drive_s": 8097,
+   "iata": "CGD",
+   "lat": 28.9189,
+   "lon": 111.64,
+   "name": "Changde Taohuayuan Airport",
+   "size": "medium",
+   "straight_km": 119.1
+  },
+  {
+   "drive_m": 272104,
+   "drive_s": 12114,
+   "iata": "ENH",
+   "lat": 30.3203,
+   "lon": 109.485,
+   "name": "Enshi Xujiaping Airport",
+   "size": "medium",
+   "straight_km": 145.7
+  }
+ ],
+ "area": "Hunan",
+ "country": "China",
+ "kind": "places",
+ "lat": 29.37383,
+ "lon": 110.53014,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Best Places in China for Hikers",
+   "item": "Zhangjiajie",
+   "kind": "best-places",
+   "path": "/best-places/china-for-hikers",
+   "role": "list",
+   "why": "Sandstone pillar forests."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Best Places in China for Nature Lovers",
+   "item": "Zhangjiajie",
+   "kind": "best-places",
+   "path": "/best-places/china-for-nature-lovers",
+   "role": "list",
+   "why": "Sandstone pillars."
+  }
+ ],
+ "name": "Zhangjiajie",
+ "osm": [
+  "relation:3152588"
+ ],
+ "path": "/places/zhangjiajie",
+ "slug": "zhangjiajie",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

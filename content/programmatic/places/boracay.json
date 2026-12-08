@@ -1,0 +1,72 @@
+{
+ "airports": [
+  {
+   "iata": "MPH",
+   "lat": 11.9245,
+   "lon": 121.954,
+   "name": "Godofredo P. Ramos Airport",
+   "size": "medium",
+   "straight_km": 6.0
+  },
+  {
+   "iata": "TBH",
+   "lat": 12.311,
+   "lon": 122.085,
+   "name": "Tugdan Airport",
+   "size": "medium",
+   "straight_km": 41.9
+  },
+  {
+   "iata": "KLO",
+   "lat": 11.6794,
+   "lon": 122.376,
+   "name": "Kalibo International Airport",
+   "size": "large",
+   "straight_km": 58.9
+  }
+ ],
+ "area": "Aklan",
+ "country": "Philippines",
+ "kind": "places",
+ "lat": 11.96937,
+ "lon": 121.92273,
+ "mentions": [
+  {
+   "best_season": "December to May, the dry season in most of the country.",
+   "h1": "Best Places to Visit in Philippines for Beaches",
+   "item": "Boracay",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-beaches",
+   "role": "list",
+   "why": "The powdery sand of White Beach."
+  },
+  {
+   "best_season": "December to May for beach towns.",
+   "h1": "Best Places in the Philippines for Nightlife",
+   "item": "Boracay",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-nightlife",
+   "role": "list",
+   "why": "Beach parties and bars along White Beach."
+  }
+ ],
+ "name": "Boracay",
+ "osm": [
+  "relation:958902"
+ ],
+ "path": "/places/boracay",
+ "slug": "boracay",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

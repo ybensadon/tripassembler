@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 127811,
+   "drive_s": 9567,
+   "iata": "FON",
+   "lat": 10.46931,
+   "lon": -84.57907,
+   "name": "La Fortuna Arenal Airport",
+   "size": "medium",
+   "straight_km": 32.4
+  },
+  {
+   "drive_m": 132277,
+   "drive_s": 11892,
+   "iata": "SJO",
+   "lat": 9.99386,
+   "lon": -84.2088,
+   "name": "Juan Santamaría International Airport",
+   "size": "large",
+   "straight_km": 74.0
+  },
+  {
+   "drive_m": 146027,
+   "drive_s": 12418,
+   "iata": "SYQ",
+   "lat": 9.95705,
+   "lon": -84.1398,
+   "name": "Tobías Bolaños International Airport",
+   "size": "medium",
+   "straight_km": 82.6
+  }
+ ],
+ "area": "",
+ "country": "Costa Rica",
+ "kind": "places",
+ "lat": 10.29115,
+ "lon": -84.81364,
+ "mentions": [
+  {
+   "best_season": "December to April is the dry season.",
+   "h1": "Best Places to Visit in Costa Rica for First Timers",
+   "item": "Monteverde",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-first-timers",
+   "role": "list",
+   "why": "Cloud forest walks."
+  },
+  {
+   "best_season": "December to April is the dry season.",
+   "h1": "Best Places in Costa Rica for Hikers",
+   "item": "Monteverde",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-hikers",
+   "role": "list",
+   "why": "Cloud forest walks."
+  },
+  {
+   "best_season": "December to April for dry trails.",
+   "h1": "Best Places in Costa Rica for Nature Lovers",
+   "item": "Monteverde",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-nature-lovers",
+   "role": "list",
+   "why": "Cloud forest reserves with hanging bridges and night walks."
+  },
+  {
+   "best_season": "December is the start of the dry season on the Pacific side, though the Caribbean coast can stay wet.",
+   "h1": "Best Places to Visit in Costa Rica in December",
+   "item": "Monteverde",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-in-december",
+   "role": "list",
+   "why": "Cloud forest and hanging bridges."
+  },
+  {
+   "best_season": "December to April is dry; June to August also works with afternoon showers.",
+   "h1": "Best Places to Visit in Costa Rica with Kids",
+   "item": "Monteverde",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-with-kids",
+   "role": "list",
+   "why": "Hanging bridges in the forest."
+  }
+ ],
+ "name": "Monteverde",
+ "osm": [
+  "relation:6150825"
+ ],
+ "path": "/places/monteverde",
+ "slug": "monteverde",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

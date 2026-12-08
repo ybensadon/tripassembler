@@ -1,0 +1,67 @@
+{
+ "airports": [
+  {
+   "drive_m": 200668,
+   "drive_s": 13273,
+   "iata": "FTE",
+   "lat": -50.28027,
+   "lon": -72.0534,
+   "name": "El Calafate - Commander Armando Tola International Airport",
+   "size": "medium",
+   "straight_km": 121.2
+  }
+ ],
+ "area": "Santa Cruz",
+ "country": "Argentina",
+ "kind": "places",
+ "lat": -49.33196,
+ "lon": -72.88604,
+ "mentions": [
+  {
+   "best_season": "May to September is the dry season in the central Andes; December to March for Patagonia.",
+   "h1": "Best Places in the Andes for Hikers",
+   "item": "El Chaltén",
+   "kind": "best-places",
+   "path": "/best-places/andes-for-hikers",
+   "role": "list",
+   "why": "Day hikes to Fitz Roy and Cerro Torre."
+  },
+  {
+   "best_season": "November to March for Patagonia; April to October for the northwest.",
+   "h1": "Best Places in Argentina for Hikers",
+   "item": "El Chaltén",
+   "kind": "best-places",
+   "path": "/best-places/argentina-for-hikers",
+   "role": "list",
+   "why": "Trails to Fitz Roy."
+  },
+  {
+   "best_season": "December is early summer, good for Patagonia and the lakes, hot in the north.",
+   "h1": "Best Places to Visit in Argentina in December",
+   "item": "El Chaltén",
+   "kind": "best-places",
+   "path": "/best-places/argentina-in-december",
+   "role": "list",
+   "why": "Trails to Fitz Roy."
+  }
+ ],
+ "name": "El Chaltén",
+ "osm": [
+  "relation:10312049"
+ ],
+ "path": "/places/el-chalten",
+ "slug": "el-chalten",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:06+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

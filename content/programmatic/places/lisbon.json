@@ -1,0 +1,130 @@
+{
+ "airports": [
+  {
+   "drive_m": 13526,
+   "drive_s": 1067,
+   "iata": "LIS",
+   "lat": 38.7813,
+   "lon": -9.13592,
+   "name": "Lisbon Humberto Delgado Airport",
+   "size": "large",
+   "straight_km": 8.2
+  },
+  {
+   "drive_m": 22875,
+   "drive_s": 1246,
+   "iata": "CAT",
+   "lat": 38.725,
+   "lon": -9.35523,
+   "name": "Cascais Airport",
+   "size": "medium",
+   "straight_km": 19.1
+  },
+  {
+   "drive_m": 282728,
+   "drive_s": 11308,
+   "iata": "PRM",
+   "lat": 37.1493,
+   "lon": -8.58396,
+   "name": "Portimão Airport",
+   "size": "medium",
+   "straight_km": 179.9
+  }
+ ],
+ "area": "",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 38.70775,
+ "lon": -9.13659,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in Portugal for First Timers",
+   "item": "Lisbon",
+   "kind": "best-places",
+   "path": "/best-places/portugal-for-first-timers",
+   "role": "list",
+   "why": "Trams, viewpoints and pastel de nata in hilly old neighborhoods."
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Places to Stop Between Lisbon and Algarve",
+   "item": "Lisbon",
+   "kind": "between",
+   "path": "/between/lisbon-and-algarve",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "March to June and September to November.",
+   "h1": "Where to Stop Between Lisbon and Evora",
+   "item": "Lisbon",
+   "kind": "between",
+   "path": "/between/lisbon-and-evora",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to October for warm, mostly dry days.",
+   "h1": "Lisbon to Porto Road Trip Stops",
+   "item": "Lisbon",
+   "kind": "between",
+   "path": "/between/lisbon-and-porto",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Lisbon to Sintra Road Trip",
+   "item": "Lisbon",
+   "kind": "between",
+   "path": "/between/lisbon-and-sintra",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Lisbon",
+ "osm": [
+  "relation:5400890"
+ ],
+ "path": "/places/lisbon",
+ "slug": "lisbon",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:13+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 32879,
+   "drive_s": 1761,
+   "lat": 38.83554,
+   "lon": -9.35224,
+   "name": "Sintra",
+   "straight_km": 23.5
+  },
+  {
+   "drive_m": 132360,
+   "drive_s": 5800,
+   "lat": 38.57077,
+   "lon": -7.90928,
+   "name": "Évora",
+   "straight_km": 107.7
+  },
+  {
+   "drive_m": 295558,
+   "drive_s": 11979,
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "straight_km": 183.0
+  }
+ ]
+}

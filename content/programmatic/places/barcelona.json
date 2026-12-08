@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 14982,
+   "drive_s": 1233,
+   "iata": "BCN",
+   "lat": 41.2971,
+   "lon": 2.07846,
+   "name": "Josep Tarradellas Barcelona-El Prat Airport",
+   "size": "large",
+   "straight_km": 12.6
+  },
+  {
+   "drive_m": 98312,
+   "drive_s": 4632,
+   "iata": "GRO",
+   "lat": 41.90464,
+   "lon": 2.76177,
+   "name": "Girona-Costa Brava Airport",
+   "size": "large",
+   "straight_km": 75.7
+  },
+  {
+   "drive_m": 102838,
+   "drive_s": 5641,
+   "iata": "REU",
+   "lat": 41.14751,
+   "lon": 1.16835,
+   "name": "Reus Airport",
+   "size": "large",
+   "straight_km": 88.3
+  }
+ ],
+ "area": "Catalonia",
+ "country": "Spain",
+ "kind": "places",
+ "lat": 41.38258,
+ "lon": 2.17707,
+ "mentions": [
+  {
+   "best_season": "May, June and September for beaches and city walks.",
+   "h1": "Best Places to Visit in Catalonia",
+   "item": "Barcelona",
+   "kind": "best-places",
+   "path": "/best-places/catalonia",
+   "role": "list",
+   "why": "Gaudi buildings, food markets and beaches."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Stop Between Barcelona and Valencia",
+   "item": "Barcelona",
+   "kind": "between",
+   "path": "/between/barcelona-and-valencia",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Places to Stop Between Madrid and Barcelona",
+   "item": "Barcelona",
+   "kind": "between",
+   "path": "/between/madrid-and-barcelona",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Barcelona",
+ "osm": [
+  "relation:347950"
+ ],
+ "path": "/places/barcelona",
+ "slug": "barcelona",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:38+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

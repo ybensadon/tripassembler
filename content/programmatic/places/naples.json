@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 9770,
+   "drive_s": 1014,
+   "iata": "NAP",
+   "lat": 40.886,
+   "lon": 14.2908,
+   "name": "Naples International Airport",
+   "size": "large",
+   "straight_km": 6.6
+  },
+  {
+   "drive_m": 76408,
+   "drive_s": 4195,
+   "iata": "QSR",
+   "lat": 40.6204,
+   "lon": 14.9113,
+   "name": "Salerno Costa d'Amalfi Airport",
+   "size": "medium",
+   "straight_km": 60.8
+  },
+  {
+   "drive_m": 176769,
+   "drive_s": 10008,
+   "iata": "FOG",
+   "lat": 41.4336,
+   "lon": 15.53457,
+   "name": "Foggia Gino Lisa Airport",
+   "size": "medium",
+   "straight_km": 126.5
+  }
+ ],
+ "area": "",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 40.83588,
+ "lon": 14.24877,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Naples to Amalfi Road Trip",
+   "item": "Naples",
+   "kind": "between",
+   "path": "/between/naples-and-amalfi",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Stops Between Rome and Naples",
+   "item": "Naples",
+   "kind": "between",
+   "path": "/between/rome-and-naples",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Naples",
+ "osm": [
+  "relation:40767"
+ ],
+ "path": "/places/naples",
+ "slug": "naples",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 64400,
+   "drive_s": 4095,
+   "lat": 40.63367,
+   "lon": 14.60261,
+   "name": "Amalfi",
+   "straight_km": 37.3
+  },
+  {
+   "drive_m": 224448,
+   "drive_s": 9398,
+   "lat": 41.89332,
+   "lon": 12.48293,
+   "name": "Rome",
+   "straight_km": 188.5
+  },
+  {
+   "drive_m": 242236,
+   "drive_s": 12780,
+   "lat": 40.44764,
+   "lon": 16.47357,
+   "name": "Matera",
+   "straight_km": 192.6
+  }
+ ]
+}

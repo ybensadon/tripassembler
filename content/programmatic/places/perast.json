@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 20573,
+   "drive_s": 1865,
+   "iata": "TIV",
+   "lat": 42.4047,
+   "lon": 18.7233,
+   "name": "Tivat Airport",
+   "size": "medium",
+   "straight_km": 9.3
+  },
+  {
+   "drive_m": 61024,
+   "drive_s": 5671,
+   "iata": "DBV",
+   "lat": 42.56225,
+   "lon": 18.26554,
+   "name": "Dubrovnik Ruđer Bošković Airport",
+   "size": "large",
+   "straight_km": 36.5
+  },
+  {
+   "drive_m": 88959,
+   "drive_s": 7021,
+   "iata": "TGD",
+   "lat": 42.3594,
+   "lon": 19.2519,
+   "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+   "size": "large",
+   "straight_km": 47.5
+  }
+ ],
+ "area": "Kotor Municipality",
+ "country": "Montenegro",
+ "kind": "places",
+ "lat": 42.48627,
+ "lon": 18.69886,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm days and fewer crowds.",
+   "h1": "Best Places in Montenegro for Couples",
+   "item": "Perast",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-couples",
+   "role": "list",
+   "why": "A tiny baroque town."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Dubrovnik and Kotor",
+   "item": "Perast",
+   "kind": "between",
+   "path": "/between/dubrovnik-and-kotor",
+   "role": "stop",
+   "why": "A baroque village."
+  }
+ ],
+ "name": "Perast",
+ "osm": [
+  "node:48069998"
+ ],
+ "path": "/places/perast",
+ "slug": "perast",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 78619,
+   "drive_s": 6680,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 52.7
+  },
+  {
+   "drive_m": 173067,
+   "drive_s": 12220,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 119.8
+  },
+  {
+   "drive_m": 296605,
+   "drive_s": 19795,
+   "lat": 43.85707,
+   "lon": 18.41261,
+   "name": "Sarajevo",
+   "straight_km": 154.2
+  }
+ ]
+}

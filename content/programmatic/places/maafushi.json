@@ -1,0 +1,74 @@
+{
+ "airports": [
+  {
+   "drive_m": 5277,
+   "drive_s": 690,
+   "iata": "MLE",
+   "lat": 4.19183,
+   "lon": 73.5291,
+   "name": "Velana International Airport",
+   "size": "large",
+   "straight_km": 28.2
+  },
+  {
+   "iata": "VAM",
+   "lat": 3.47175,
+   "lon": 72.83263,
+   "name": "Villa International Airport Maamigili",
+   "size": "medium",
+   "straight_km": 89.7
+  },
+  {
+   "iata": "NMF",
+   "lat": 5.81741,
+   "lon": 73.4684,
+   "name": "Maafaru International Airport",
+   "size": "medium",
+   "straight_km": 208.6
+  }
+ ],
+ "area": "Malé Atoll",
+ "country": "Maldives",
+ "kind": "places",
+ "lat": 3.94116,
+ "lon": 73.49001,
+ "mentions": [
+  {
+   "best_season": "November to April is the dry season with calm water and good visibility.",
+   "h1": "Best Places in the Maldives for Water Sports",
+   "item": "Maafushi",
+   "kind": "best-places",
+   "path": "/best-places/maldives-for-water-sports",
+   "role": "list",
+   "why": "Budget-friendly snorkel and dive trips."
+  },
+  {
+   "best_season": "November to April is dry; May to October can be cheaper with more rain.",
+   "h1": "Where to Go in the Maldives on a Budget",
+   "item": "Maafushi",
+   "kind": "best-places",
+   "path": "/best-places/maldives-on-a-budget",
+   "role": "list",
+   "why": "Many guesthouses and day trips."
+  }
+ ],
+ "name": "Maafushi",
+ "osm": [
+  "relation:9328389"
+ ],
+ "path": "/places/maafushi",
+ "slug": "maafushi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

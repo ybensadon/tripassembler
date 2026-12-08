@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 9123,
+   "drive_s": 1137,
+   "iata": "FLR",
+   "lat": 43.80856,
+   "lon": 11.20282,
+   "name": "Florence Airport, Peretola",
+   "size": "large",
+   "straight_km": 6.0
+  },
+  {
+   "drive_m": 84895,
+   "drive_s": 5462,
+   "iata": "PSA",
+   "lat": 43.6839,
+   "lon": 10.3927,
+   "name": "Pisa International Airport",
+   "size": "large",
+   "straight_km": 70.0
+  },
+  {
+   "drive_m": 113060,
+   "drive_s": 7001,
+   "iata": "FRL",
+   "lat": 44.1948,
+   "lon": 12.0701,
+   "name": "Forlì-Luigi Ridolfi International Airport",
+   "size": "medium",
+   "straight_km": 80.5
+  }
+ ],
+ "area": "",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 43.7698,
+ "lon": 11.25564,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Road Trip from Florence to Cinque Terre",
+   "item": "Florence",
+   "kind": "between",
+   "path": "/between/florence-and-cinque-terre",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Stops Between Florence and Siena",
+   "item": "Florence",
+   "kind": "between",
+   "path": "/between/florence-and-siena",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Places to Stop Between Florence and Venice",
+   "item": "Florence",
+   "kind": "between",
+   "path": "/between/florence-and-venice",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Places to Stop Between Rome and Florence",
+   "item": "Florence",
+   "kind": "between",
+   "path": "/between/rome-and-florence",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Florence",
+ "osm": [
+  "relation:42602"
+ ],
+ "path": "/places/florence",
+ "slug": "florence",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 59344,
+   "drive_s": 3781,
+   "lat": 43.4678,
+   "lon": 11.04321,
+   "name": "San Gimignano",
+   "straight_km": 37.7
+  },
+  {
+   "drive_m": 98331,
+   "drive_s": 6045,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Siena",
+   "straight_km": 69.2
+  },
+  {
+   "drive_m": 98331,
+   "drive_s": 6045,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Tuscany",
+   "straight_km": 69.2
+  }
+ ]
+}

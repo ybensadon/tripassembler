@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 35966,
+   "drive_s": 2120,
+   "iata": "KPO",
+   "lat": 35.98795,
+   "lon": 129.42038,
+   "name": "Pohang Airport (G-815/K-3)",
+   "size": "medium",
+   "straight_km": 22.9
+  },
+  {
+   "drive_m": 34417,
+   "drive_s": 2616,
+   "iata": "USN",
+   "lat": 35.5935,
+   "lon": 129.35201,
+   "name": "Ulsan Airport",
+   "size": "medium",
+   "straight_km": 31.3
+  },
+  {
+   "drive_m": 71865,
+   "drive_s": 4011,
+   "iata": "TAE",
+   "lat": 35.89439,
+   "lon": 128.65699,
+   "name": "Daegu International Airport",
+   "size": "large",
+   "straight_km": 51.3
+  }
+ ],
+ "area": "North Gyeongsang",
+ "country": "South Korea",
+ "kind": "places",
+ "lat": 35.85567,
+ "lon": 129.22488,
+ "mentions": [
+  {
+   "best_season": "April to June and September to November.",
+   "h1": "Best Places to Visit in South Korea for First Timers",
+   "item": "Gyeongju",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-first-timers",
+   "role": "list",
+   "why": "Old Silla capital."
+  },
+  {
+   "best_season": "December is cold and dry, with ski season starting and winter lights in the cities.",
+   "h1": "Best Places to Visit in South Korea in December",
+   "item": "Gyeongju",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-december",
+   "role": "list",
+   "why": "Royal tombs under frost."
+  },
+  {
+   "best_season": "April to May and October to November for mild weather.",
+   "h1": "Stops Between Seoul and Busan",
+   "item": "Gyeongju",
+   "kind": "between",
+   "path": "/between/seoul-and-busan",
+   "role": "stop",
+   "why": "The Silla capital with royal tombs and temples."
+  }
+ ],
+ "name": "Gyeongju",
+ "osm": [
+  "relation:7740688"
+ ],
+ "path": "/places/gyeongju",
+ "slug": "gyeongju",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 84989,
+   "drive_s": 4245,
+   "lat": 35.17995,
+   "lon": 129.07524,
+   "name": "Busan",
+   "straight_km": 76.3
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 16820,
+   "drive_s": 1443,
+   "iata": "ORY",
+   "lat": 48.7295,
+   "lon": 2.35896,
+   "name": "Paris-Orly Airport",
+   "size": "large",
+   "straight_km": 13.8
+  },
+  {
+   "drive_m": 28444,
+   "drive_s": 2270,
+   "iata": "CDG",
+   "lat": 49.00896,
+   "lon": 2.55412,
+   "name": "Charles de Gaulle International Airport",
+   "size": "large",
+   "straight_km": 22.9
+  },
+  {
+   "drive_m": 86370,
+   "drive_s": 4760,
+   "iata": "BVA",
+   "lat": 49.4544,
+   "lon": 2.11278,
+   "name": "Beauvais-Tillé airport",
+   "size": "large",
+   "straight_km": 69.0
+  }
+ ],
+ "area": "Ile-de-France",
+ "country": "France",
+ "kind": "places",
+ "lat": 48.8535,
+ "lon": 2.34839,
+ "mentions": [
+  {
+   "best_season": "Year-round; autumn for harvest food and wine.",
+   "h1": "Best Places to Visit in France for Food",
+   "item": "Paris",
+   "kind": "best-places",
+   "path": "/best-places/france-for-foodies",
+   "role": "list",
+   "why": "Bakeries and bistros."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Paris and Mont Saint Michel",
+   "item": "Paris",
+   "kind": "between",
+   "path": "/between/paris-and-mont-saint-michel",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places to Stop Between Paris and Normandy",
+   "item": "Paris",
+   "kind": "between",
+   "path": "/between/paris-and-normandy",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Paris",
+ "osm": [
+  "relation:71525"
+ ],
+ "path": "/places/paris",
+ "slug": "paris",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

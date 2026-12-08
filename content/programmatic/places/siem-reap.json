@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 50527,
+   "drive_s": 3681,
+   "iata": "SAI",
+   "lat": 13.36974,
+   "lon": 104.22383,
+   "name": "Siem Reap-Angkor International Airport",
+   "size": "large",
+   "straight_km": 39.5
+  },
+  {
+   "drive_m": 174299,
+   "drive_s": 7865,
+   "iata": "BBM",
+   "lat": 13.0956,
+   "lon": 103.224,
+   "name": "Battambang Airport",
+   "size": "medium",
+   "straight_km": 74.8
+  },
+  {
+   "drive_m": 237082,
+   "drive_s": 12033,
+   "iata": "PXR",
+   "lat": 14.8683,
+   "lon": 103.498,
+   "name": "Surin Airport",
+   "size": "medium",
+   "straight_km": 172.0
+  }
+ ],
+ "area": "",
+ "country": "Cambodia",
+ "kind": "places",
+ "lat": 13.36176,
+ "lon": 103.85903,
+ "mentions": [
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia for First Timers",
+   "item": "Siem Reap",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-for-first-timers",
+   "role": "list",
+   "why": "The base for Angkor Wat."
+  },
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia on a Budget",
+   "item": "Siem Reap",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-on-a-budget",
+   "role": "list",
+   "why": "The Angkor temples and low-cost guesthouses."
+  },
+  {
+   "best_season": "November to March is dry in much of mainland Southeast Asia; Bali is driest from April to October.",
+   "h1": "Best Places in Southeast Asia for Solo Travelers",
+   "item": "Siem Reap",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-solo-travelers",
+   "role": "list",
+   "why": "Angkor temples and a lively Pub Street."
+  },
+  {
+   "best_season": "November to March, the dry season.",
+   "h1": "Where to Stop Between Siem Reap and Phnom Penh",
+   "item": "Siem Reap",
+   "kind": "between",
+   "path": "/between/siem-reap-and-phnom-penh",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Siem Reap",
+ "osm": [
+  "node:257838557"
+ ],
+ "path": "/places/siem-reap",
+ "slug": "siem-reap",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

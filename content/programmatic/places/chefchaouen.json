@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 66454,
+   "drive_s": 4701,
+   "iata": "TTU",
+   "lat": 35.5943,
+   "lon": -5.32002,
+   "name": "Sania Ramel Airport",
+   "size": "large",
+   "straight_km": 47.3
+  },
+  {
+   "drive_m": 123183,
+   "drive_s": 7717,
+   "iata": "TNG",
+   "lat": 35.73174,
+   "lon": -5.92146,
+   "name": "Tangier Ibn Battuta Airport",
+   "size": "large",
+   "straight_km": 85.5
+  },
+  {
+   "drive_m": 106017,
+   "drive_s": 6816,
+   "iata": "GIB",
+   "lat": 36.15168,
+   "lon": -5.34978,
+   "name": "Gibraltar Airport",
+   "size": "large",
+   "straight_km": 109.3
+  }
+ ],
+ "area": "Tangier-Tetouan-Al Hoceima",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 35.17008,
+ "lon": -5.27666,
+ "mentions": [
+  {
+   "best_season": "January is the coolest month, with sunny days in the south and snow in the High Atlas.",
+   "h1": "Best Places to Visit in Morocco in January",
+   "item": "Chefchaouen",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-january",
+   "role": "list",
+   "why": "The blue town without crowds."
+  },
+  {
+   "best_season": "March to May and October to November for comfortable temperatures.",
+   "h1": "Best Places to Visit in Morocco with Kids",
+   "item": "Chefchaouen",
+   "kind": "best-places",
+   "path": "/best-places/morocco-with-kids",
+   "role": "list",
+   "why": "Blue lanes that are fun to explore on foot."
+  }
+ ],
+ "name": "Chefchaouen",
+ "osm": [
+  "relation:4666456"
+ ],
+ "path": "/places/chefchaouen",
+ "slug": "chefchaouen",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 195530,
+   "drive_s": 14114,
+   "lat": 34.03465,
+   "lon": -5.01619,
+   "name": "Fes",
+   "straight_km": 128.5
+  },
+  {
+   "drive_m": 105879,
+   "drive_s": 6811,
+   "lat": 36.74213,
+   "lon": -5.16659,
+   "name": "Ronda",
+   "straight_km": 175.1
+  },
+  {
+   "drive_m": 106837,
+   "drive_s": 7015,
+   "lat": 36.76479,
+   "lon": -4.4422,
+   "name": "Málaga",
+   "straight_km": 192.6
+  }
+ ]
+}

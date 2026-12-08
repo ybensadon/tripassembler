@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 5384,
+   "drive_s": 531,
+   "iata": "SPU",
+   "lat": 43.5389,
+   "lon": 16.298,
+   "name": "Split Saint Jerome Airport",
+   "size": "large",
+   "straight_km": 4.6
+  },
+  {
+   "drive_m": 135942,
+   "drive_s": 10560,
+   "iata": "BWK",
+   "lat": 43.28445,
+   "lon": 16.67836,
+   "name": "Brač Airport",
+   "size": "medium",
+   "straight_km": 43.2
+  },
+  {
+   "drive_m": 116489,
+   "drive_s": 5502,
+   "iata": "ZAD",
+   "lat": 44.09699,
+   "lon": 15.35356,
+   "name": "Zadar Airport",
+   "size": "large",
+   "straight_km": 96.6
+  }
+ ],
+ "area": "Split-Dalmatia County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 43.51641,
+ "lon": 16.24972,
+ "mentions": [
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zadar and Split",
+   "item": "Trogir",
+   "kind": "between",
+   "path": "/between/zadar-and-split",
+   "role": "stop",
+   "why": "A walled island town."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zagreb and Split",
+   "item": "Trogir",
+   "kind": "between",
+   "path": "/between/zagreb-and-split",
+   "role": "stop",
+   "why": "An island town with a walled old core."
+  }
+ ],
+ "name": "Trogir",
+ "osm": [
+  "relation:10479832"
+ ],
+ "path": "/places/trogir",
+ "slug": "trogir",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:11+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 28078,
+   "drive_s": 2058,
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "straight_km": 15.4
+  },
+  {
+   "drive_m": 129335,
+   "drive_s": 6259,
+   "lat": 44.11686,
+   "lon": 15.23533,
+   "name": "Zadar",
+   "straight_km": 105.3
+  },
+  {
+   "drive_m": 191891,
+   "drive_s": 8979,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 127.3
+  }
+ ]
+}

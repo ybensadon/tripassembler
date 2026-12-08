@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 5603,
+   "drive_s": 674,
+   "iata": "CJU",
+   "lat": 33.51206,
+   "lon": 126.49255,
+   "name": "Jeju International Airport",
+   "size": "large",
+   "straight_km": 2.7
+  },
+  {
+   "drive_m": 221391,
+   "drive_s": 16910,
+   "iata": "MWX",
+   "lat": 34.99141,
+   "lon": 126.38281,
+   "name": "Muan International Airport",
+   "size": "large",
+   "straight_km": 167.4
+  },
+  {
+   "drive_m": 252712,
+   "drive_s": 18743,
+   "iata": "RSU",
+   "lat": 34.8423,
+   "lon": 127.617,
+   "name": "Yeosu Airport",
+   "size": "medium",
+   "straight_km": 182.3
+  }
+ ],
+ "area": "Jeju",
+ "country": "South Korea",
+ "kind": "places",
+ "lat": 33.48877,
+ "lon": 126.49871,
+ "mentions": [
+  {
+   "best_season": "April to June and September to November.",
+   "h1": "Best Places to Visit in South Korea for First Timers",
+   "item": "Jeju Island",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-first-timers",
+   "role": "list",
+   "why": "A volcanic island with crater hikes, lava tubes and coastal paths."
+  },
+  {
+   "best_season": "Spring and autumn for markets and street food; winter for hot stews.",
+   "h1": "Best Places in South Korea for Foodies",
+   "item": "Jeju Island",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-foodies",
+   "role": "list",
+   "why": "Black pork and fresh seafood."
+  },
+  {
+   "best_season": "December is cold and dry, with ski season starting and winter lights in the cities.",
+   "h1": "Best Places to Visit in South Korea in December",
+   "item": "Jeju Island",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-december",
+   "role": "list",
+   "why": "Milder weather and tangerine farms."
+  },
+  {
+   "best_season": "December to February is cold and dry with snow in the mountains.",
+   "h1": "Best Places to Visit in South Korea in Winter",
+   "item": "Jeju Island",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-winter",
+   "role": "list",
+   "why": "Snow on Hallasan."
+  }
+ ],
+ "name": "Jeju Island",
+ "osm": [
+  "relation:2398560"
+ ],
+ "path": "/places/jeju-island",
+ "slug": "jeju-island",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

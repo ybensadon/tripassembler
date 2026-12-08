@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 32404,
+   "drive_s": 2500,
+   "iata": "ECN",
+   "lat": 35.15306,
+   "lon": 33.50735,
+   "name": "Ercan International Airport",
+   "size": "large",
+   "straight_km": 13.3
+  },
+  {
+   "drive_m": 52389,
+   "drive_s": 2840,
+   "iata": "LCA",
+   "lat": 34.8751,
+   "lon": 33.6249,
+   "name": "Larnaca International Airport",
+   "size": "large",
+   "straight_km": 40.9
+  },
+  {
+   "drive_m": 142259,
+   "drive_s": 7282,
+   "iata": "PFO",
+   "lat": 34.718,
+   "lon": 32.4857,
+   "name": "Paphos International Airport",
+   "size": "large",
+   "straight_km": 94.8
+  }
+ ],
+ "area": "Cyprus",
+ "country": "Cyprus",
+ "kind": "places",
+ "lat": 35.17465,
+ "lon": 33.36388,
+ "mentions": [
+  {
+   "best_season": "May to October for open-air clubs and beach bars.",
+   "h1": "Best Places in Cyprus for Nightlife",
+   "item": "Nicosia",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-nightlife",
+   "role": "list",
+   "why": "Old town bars and live music inside the Venetian walls."
+  },
+  {
+   "best_season": "December is mild by the coast, with rain on some days and snow possible on the Troodos peaks.",
+   "h1": "Best Places to Visit in Cyprus in December",
+   "item": "Nicosia",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-in-december",
+   "role": "list",
+   "why": "Old walls and a lively center."
+  }
+ ],
+ "name": "Nicosia",
+ "osm": [
+  "node:1893015330"
+ ],
+ "path": "/places/nicosia",
+ "slug": "nicosia",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

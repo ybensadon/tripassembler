@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 138175,
+   "drive_s": 6661,
+   "iata": "PHH",
+   "lat": 28.1838,
+   "lon": 84.0147,
+   "name": "Pokhara International Airport",
+   "size": "large",
+   "straight_km": 76.3
+  },
+  {
+   "drive_m": 138754,
+   "drive_s": 6625,
+   "iata": "PKR",
+   "lat": 28.20062,
+   "lon": 83.9812,
+   "name": "Pokhara Domestic Airport",
+   "size": "medium",
+   "straight_km": 79.7
+  },
+  {
+   "drive_m": 157684,
+   "drive_s": 9232,
+   "iata": "KTM",
+   "lat": 27.6966,
+   "lon": 85.3591,
+   "name": "Tribhuvan International Airport",
+   "size": "large",
+   "straight_km": 89.6
+  }
+ ],
+ "area": "Bagamati Province",
+ "country": "Nepal",
+ "kind": "places",
+ "lat": 27.61809,
+ "lon": 84.45362,
+ "mentions": [
+  {
+   "best_season": "October to November and March to April.",
+   "h1": "Best Places in Nepal for Couples",
+   "item": "Chitwan National Park",
+   "kind": "best-places",
+   "path": "/best-places/nepal-for-couples",
+   "role": "list",
+   "why": "Jungle lodges, jeep safaris and canoe trips in search of rhinos."
+  },
+  {
+   "best_season": "October to November and March to April for clear skies and trekking.",
+   "h1": "Best Places in Nepal for Solo Travelers",
+   "item": "Chitwan National Park",
+   "kind": "best-places",
+   "path": "/best-places/nepal-for-solo-travelers",
+   "role": "list",
+   "why": "Group jungle safaris."
+  },
+  {
+   "best_season": "December is dry and clear, cold at altitude and mild in the lowlands.",
+   "h1": "Best Places to Visit in Nepal in December",
+   "item": "Chitwan National Park",
+   "kind": "best-places",
+   "path": "/best-places/nepal-in-december",
+   "role": "list",
+   "why": "Jungle safaris in mild weather."
+  },
+  {
+   "best_season": "December to February is dry and clear, cold in the mountains and mild in the lowlands.",
+   "h1": "Best Places to Visit in Nepal in Winter",
+   "item": "Chitwan National Park",
+   "kind": "best-places",
+   "path": "/best-places/nepal-in-winter",
+   "role": "list",
+   "why": "Jungle safaris in cool weather."
+  }
+ ],
+ "name": "Chitwan National Park",
+ "osm": [
+  "relation:4589410"
+ ],
+ "path": "/places/chitwan-national-park",
+ "slug": "chitwan-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 137521,
+   "drive_s": 6596,
+   "lat": 28.20954,
+   "lon": 83.9914,
+   "name": "Pokhara",
+   "straight_km": 79.9
+  },
+  {
+   "drive_m": 155402,
+   "drive_s": 9205,
+   "lat": 27.70832,
+   "lon": 85.32058,
+   "name": "Kathmandu",
+   "straight_km": 86.0
+  }
+ ]
+}

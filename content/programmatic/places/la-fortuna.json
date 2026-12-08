@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 8707,
+   "drive_s": 709,
+   "iata": "FON",
+   "lat": 10.46931,
+   "lon": -84.57907,
+   "name": "La Fortuna Arenal Airport",
+   "size": "medium",
+   "straight_km": 7.2
+  },
+  {
+   "drive_m": 123897,
+   "drive_s": 9065,
+   "iata": "SJO",
+   "lat": 9.99386,
+   "lon": -84.2088,
+   "name": "Juan Santamaría International Airport",
+   "size": "large",
+   "straight_km": 71.4
+  },
+  {
+   "drive_m": 138946,
+   "drive_s": 9912,
+   "iata": "SYQ",
+   "lat": 9.95705,
+   "lon": -84.1398,
+   "name": "Tobías Bolaños International Airport",
+   "size": "medium",
+   "straight_km": 79.5
+  }
+ ],
+ "area": "Alajuela Province",
+ "country": "Costa Rica",
+ "kind": "places",
+ "lat": 10.47168,
+ "lon": -84.64444,
+ "mentions": [
+  {
+   "best_season": "December to April is the dry season.",
+   "h1": "Best Places to Visit in Costa Rica for First Timers",
+   "item": "La Fortuna",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-first-timers",
+   "role": "list",
+   "why": "Arenal Volcano and hot springs."
+  },
+  {
+   "best_season": "December to April for dry trails.",
+   "h1": "Best Places in Costa Rica for Nature Lovers",
+   "item": "Arenal",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-nature-lovers",
+   "role": "list",
+   "why": "Volcano and lake."
+  },
+  {
+   "best_season": "December is the start of the dry season on the Pacific side, though the Caribbean coast can stay wet.",
+   "h1": "Best Places to Visit in Costa Rica in December",
+   "item": "Arenal",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-in-december",
+   "role": "list",
+   "why": "Hot springs below the volcano."
+  },
+  {
+   "best_season": "December to April is dry; June to August also works with afternoon showers.",
+   "h1": "Best Places to Visit in Costa Rica with Kids",
+   "item": "La Fortuna",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-with-kids",
+   "role": "list",
+   "why": "Hot springs and an easy volcano view."
+  }
+ ],
+ "name": "La Fortuna",
+ "osm": [
+  "relation:6362231"
+ ],
+ "path": "/places/la-fortuna",
+ "slug": "la-fortuna",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:37+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,86 @@
+{
+ "airports": [
+  {
+   "drive_m": 6415,
+   "drive_s": 596,
+   "iata": "CUZ",
+   "lat": -13.5357,
+   "lon": -71.9388,
+   "name": "Alejandro Velasco Astete International Airport",
+   "size": "large",
+   "straight_km": 4.8
+  },
+  {
+   "drive_m": 657475,
+   "drive_s": 40472,
+   "iata": "AYP",
+   "lat": -13.1548,
+   "lon": -74.2044,
+   "name": "Air Force Colonel Alfredo Mendivil Duarte Airport",
+   "size": "medium",
+   "straight_km": 244.2
+  }
+ ],
+ "area": "",
+ "country": "Peru",
+ "kind": "places",
+ "lat": -13.51709,
+ "lon": -71.97854,
+ "mentions": [
+  {
+   "best_season": "May to September is the dry season in the central Andes; December to March for Patagonia.",
+   "h1": "Best Places in the Andes for Hikers",
+   "item": "Cusco",
+   "kind": "best-places",
+   "path": "/best-places/andes-for-hikers",
+   "role": "list",
+   "why": "The start of trails toward Machu Picchu and Rainbow Mountain."
+  },
+  {
+   "best_season": "December is the start of the rainy season in the Andes, while the coast is warm and dry.",
+   "h1": "Best Places to Visit in Peru in December",
+   "item": "Cusco",
+   "kind": "best-places",
+   "path": "/best-places/peru-in-december",
+   "role": "list",
+   "why": "Christmas celebrations in the main square."
+  },
+  {
+   "best_season": "April to October, the dry season; the last stretch from Hidroeléctrica is on foot or by train.",
+   "h1": "Drive from Cusco to Machu Picchu: Stops Along the Way",
+   "item": "Cusco",
+   "kind": "between",
+   "path": "/between/cusco-and-machu-picchu",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October, the dry season in the Andes.",
+   "h1": "Where to Stop Between Lima and Cusco",
+   "item": "Cusco",
+   "kind": "between",
+   "path": "/between/lima-and-cusco",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Cusco",
+ "osm": [
+  "node:59115290"
+ ],
+ "path": "/places/cusco",
+ "slug": "cusco",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:00+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

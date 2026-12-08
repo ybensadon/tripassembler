@@ -1,0 +1,58 @@
+{
+ "airports": [
+  {
+   "drive_m": 161298,
+   "drive_s": 26287,
+   "iata": "BMU",
+   "lat": -8.53718,
+   "lon": 118.685,
+   "name": "Sultan Muhammad Salahuddin Airport",
+   "size": "medium",
+   "straight_km": 131.1
+  }
+ ],
+ "area": "East Nusa Tenggara",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.48993,
+ "lon": 119.87646,
+ "mentions": [
+  {
+   "best_season": "April to October is dry season for most islands.",
+   "h1": "Best Places in Indonesia for Couples",
+   "item": "Labuan Bajo",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-couples",
+   "role": "list",
+   "why": "Boat trips to Komodo and pink-sand beaches."
+  },
+  {
+   "best_season": "April to October is the dry season for most islands.",
+   "h1": "Best Places in Indonesia for Solo Travelers",
+   "item": "Labuan Bajo",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-solo-travelers",
+   "role": "list",
+   "why": "Group boat trips to Komodo."
+  }
+ ],
+ "name": "Labuan Bajo",
+ "osm": [
+  "node:14110180681"
+ ],
+ "path": "/places/labuan-bajo",
+ "slug": "labuan-bajo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:38+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

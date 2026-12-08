@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 77582,
+   "drive_s": 36609,
+   "iata": "OIM",
+   "lat": 34.782,
+   "lon": 139.36,
+   "name": "Oshima Airport",
+   "size": "medium",
+   "straight_km": 55.1
+  },
+  {
+   "drive_m": 95534,
+   "drive_s": 5508,
+   "iata": "HND",
+   "lat": 35.54968,
+   "lon": 139.78696,
+   "name": "Tokyo Haneda International Airport",
+   "size": "large",
+   "straight_km": 71.0
+  },
+  {
+   "drive_m": 127940,
+   "drive_s": 7036,
+   "iata": "FSZ",
+   "lat": 34.79502,
+   "lon": 138.19098,
+   "name": "Mount Fuji Shizuoka Airport",
+   "size": "large",
+   "straight_km": 96.6
+  }
+ ],
+ "area": "Ashigarashimo County",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 35.23237,
+ "lon": 139.10688,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November for blossoms or autumn color.",
+   "h1": "Places to Stop Between Tokyo and Kyoto",
+   "item": "Hakone",
+   "kind": "between",
+   "path": "/between/tokyo-and-kyoto",
+   "role": "stop",
+   "why": "Hot springs and Fuji views."
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Places to Stop Between Tokyo and Osaka",
+   "item": "Hakone",
+   "kind": "between",
+   "path": "/between/tokyo-and-osaka",
+   "role": "stop",
+   "why": "Hot springs and lake views."
+  }
+ ],
+ "name": "Hakone",
+ "osm": [
+  "relation:2689439"
+ ],
+ "path": "/places/hakone",
+ "slug": "hakone",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:16+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 85538,
+   "drive_s": 4890,
+   "lat": 35.67686,
+   "lon": 139.76389,
+   "name": "Tokyo",
+   "straight_km": 77.4
+  },
+  {
+   "drive_m": 224580,
+   "drive_s": 11862,
+   "lat": 36.71976,
+   "lon": 139.69814,
+   "name": "Nikko",
+   "straight_km": 173.7
+  },
+  {
+   "drive_m": 273109,
+   "drive_s": 15628,
+   "lat": 36.13962,
+   "lon": 137.25103,
+   "name": "Takayama",
+   "straight_km": 195.6
+  }
+ ]
+}

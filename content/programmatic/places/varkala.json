@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 41500,
+   "drive_s": 2908,
+   "iata": "TRV",
+   "lat": 8.48189,
+   "lon": 76.92003,
+   "name": "Thiruvananthapuram International Airport",
+   "size": "large",
+   "straight_km": 35.3
+  },
+  {
+   "drive_m": 202051,
+   "drive_s": 12014,
+   "iata": "COK",
+   "lat": 10.15105,
+   "lon": 76.40084,
+   "name": "Cochin International Airport",
+   "size": "large",
+   "straight_km": 161.5
+  },
+  {
+   "drive_m": 255422,
+   "drive_s": 15556,
+   "iata": "IXM",
+   "lat": 9.83451,
+   "lon": 78.0934,
+   "name": "Madurai Airport",
+   "size": "medium",
+   "straight_km": 193.7
+  }
+ ],
+ "area": "Kerala",
+ "country": "India",
+ "kind": "places",
+ "lat": 8.73404,
+ "lon": 76.72529,
+ "mentions": [
+  {
+   "best_season": "October to March is dry and comfortable.",
+   "h1": "Best Places in Kerala for Solo Travelers",
+   "item": "Varkala",
+   "kind": "best-places",
+   "path": "/best-places/kerala-for-solo-travelers",
+   "role": "list",
+   "why": "Cliff cafés and yoga."
+  },
+  {
+   "best_season": "October to March is dry and the best time for travel.",
+   "h1": "Best Places to Visit in Kerala on a Budget",
+   "item": "Varkala",
+   "kind": "best-places",
+   "path": "/best-places/kerala-on-a-budget",
+   "role": "list",
+   "why": "Cliff-top guesthouses and a beach."
+  },
+  {
+   "best_season": "October to March is dry and less humid than the monsoon months.",
+   "h1": "Best Places to Visit in Kerala with Kids",
+   "item": "Varkala",
+   "kind": "best-places",
+   "path": "/best-places/kerala-with-kids",
+   "role": "list",
+   "why": "Cliff-top cafés above a sandy beach."
+  }
+ ],
+ "name": "Varkala",
+ "osm": [
+  "node:1185039574"
+ ],
+ "path": "/places/varkala",
+ "slug": "varkala",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 165419,
+   "drive_s": 10243,
+   "lat": 9.9679,
+   "lon": 76.24444,
+   "name": "Kochi",
+   "straight_km": 147.0
+  },
+  {
+   "drive_m": 232163,
+   "drive_s": 15086,
+   "lat": 10.087,
+   "lon": 77.06009,
+   "name": "Munnar",
+   "straight_km": 154.9
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 8137,
+   "drive_s": 578,
+   "iata": "KTM",
+   "lat": 27.6966,
+   "lon": 85.3591,
+   "name": "Tribhuvan International Airport",
+   "size": "large",
+   "straight_km": 4.0
+  },
+  {
+   "drive_m": 227713,
+   "drive_s": 10157,
+   "iata": "JKR",
+   "lat": 26.7088,
+   "lon": 85.9224,
+   "name": "Janakpur Airport",
+   "size": "medium",
+   "straight_km": 126.1
+  },
+  {
+   "drive_m": 359384,
+   "drive_s": 27564,
+   "iata": "LUA",
+   "lat": 27.68677,
+   "lon": 86.72948,
+   "name": "Tenzing-Hillary Airport",
+   "size": "medium",
+   "straight_km": 138.7
+  }
+ ],
+ "area": "Bagamati Province",
+ "country": "Nepal",
+ "kind": "places",
+ "lat": 27.70832,
+ "lon": 85.32058,
+ "mentions": [
+  {
+   "best_season": "October to November and March to April for clear skies and trekking.",
+   "h1": "Best Places in Nepal for Solo Travelers",
+   "item": "Kathmandu",
+   "kind": "best-places",
+   "path": "/best-places/nepal-for-solo-travelers",
+   "role": "list",
+   "why": "Thamel hostels and an easy start."
+  },
+  {
+   "best_season": "December is dry and clear, cold at altitude and mild in the lowlands.",
+   "h1": "Best Places to Visit in Nepal in December",
+   "item": "Kathmandu",
+   "kind": "best-places",
+   "path": "/best-places/nepal-in-december",
+   "role": "list",
+   "why": "Temples and squares."
+  },
+  {
+   "best_season": "December to February is dry and clear, cold in the mountains and mild in the lowlands.",
+   "h1": "Best Places to Visit in Nepal in Winter",
+   "item": "Kathmandu",
+   "kind": "best-places",
+   "path": "/best-places/nepal-in-winter",
+   "role": "list",
+   "why": "Temples and squares."
+  },
+  {
+   "best_season": "October to November and March to May for clear views.",
+   "h1": "Where to Stop Between Kathmandu and Pokhara",
+   "item": "Kathmandu",
+   "kind": "between",
+   "path": "/between/kathmandu-and-pokhara",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Kathmandu",
+ "osm": [
+  "relation:12394677"
+ ],
+ "path": "/places/kathmandu",
+ "slug": "kathmandu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 199717,
+   "drive_s": 10547,
+   "lat": 28.20954,
+   "lon": 83.9914,
+   "name": "Pokhara",
+   "straight_km": 141.9
+  }
+ ]
+}

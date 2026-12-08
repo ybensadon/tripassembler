@@ -1,0 +1,94 @@
+{
+ "airports": [
+  {
+   "drive_m": 80062,
+   "drive_s": 6784,
+   "iata": "CTM",
+   "lat": 18.50499,
+   "lon": -88.32802,
+   "name": "Chetumal International Airport",
+   "size": "medium",
+   "straight_km": 57.2
+  },
+  {
+   "drive_m": 95065,
+   "drive_s": 7736,
+   "iata": "CZH",
+   "lat": 18.3822,
+   "lon": -88.4119,
+   "name": "Corozal Airport",
+   "size": "medium",
+   "straight_km": 65.7
+  },
+  {
+   "iata": "SPR",
+   "lat": 17.9139,
+   "lon": -87.9711,
+   "name": "John Greif II Airport",
+   "size": "medium",
+   "straight_km": 132.9
+  }
+ ],
+ "area": "Quintana Roo",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 18.94079,
+ "lon": -88.61643,
+ "mentions": [
+  {
+   "best_season": "November to April is dry season on most coasts.",
+   "h1": "Best Places in Mexico for Beaches",
+   "item": "Bacalar",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-beaches",
+   "role": "list",
+   "why": "A lagoon of seven colors."
+  },
+  {
+   "best_season": "November to April for dry weather; winter for whales and butterflies.",
+   "h1": "Best Places in Mexico for Nature Lovers",
+   "item": "Bacalar",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-nature-lovers",
+   "role": "list",
+   "why": "A lagoon of many colors."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places to Visit in Mexico on a Budget",
+   "item": "Bacalar",
+   "kind": "best-places",
+   "path": "/best-places/mexico-on-a-budget",
+   "role": "list",
+   "why": "A lagoon of blue water with affordable stays."
+  }
+ ],
+ "name": "Bacalar",
+ "osm": [
+  "relation:5961441"
+ ],
+ "path": "/places/bacalar",
+ "slug": "bacalar",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 287026,
+   "drive_s": 16235,
+   "lat": 20.42965,
+   "lon": -87.65293,
+   "name": "Tulum",
+   "straight_km": 193.9
+  }
+ ]
+}

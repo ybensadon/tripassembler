@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 6673,
+   "drive_s": 567,
+   "iata": "BKI",
+   "lat": 5.93274,
+   "lon": 116.04932,
+   "name": "Kota Kinabalu International Airport",
+   "size": "large",
+   "straight_km": 5.7
+  },
+  {
+   "drive_m": 167341,
+   "drive_s": 20132,
+   "iata": "LBU",
+   "lat": 5.30167,
+   "lon": 115.24833,
+   "name": "Labuan Airport",
+   "size": "medium",
+   "straight_km": 118.2
+  },
+  {
+   "drive_m": 294721,
+   "drive_s": 18319,
+   "iata": "BWN",
+   "lat": 4.9442,
+   "lon": 114.928,
+   "name": "Brunei International Airport",
+   "size": "large",
+   "straight_km": 171.1
+  }
+ ],
+ "area": "Sabah",
+ "country": "Malaysia",
+ "kind": "places",
+ "lat": 5.97801,
+ "lon": 116.0729,
+ "mentions": [
+  {
+   "best_season": "December to February is drier on the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia for First Timers",
+   "item": "Kota Kinabalu",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-first-timers",
+   "role": "list",
+   "why": "The start of Borneo trips."
+  },
+  {
+   "best_season": "March to October for Borneo and east coast islands.",
+   "h1": "Best Places in Malaysia for Nature Lovers",
+   "item": "Mount Kinabalu",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-nature-lovers",
+   "role": "list",
+   "why": "Borneo's highest peak."
+  },
+  {
+   "best_season": "December is dry on the west coast and in Borneo's Sabah lowlands, while the east coast of the peninsula has its monsoon.",
+   "h1": "Best Places to Visit in Malaysia in December",
+   "item": "Kota Kinabalu",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-in-december",
+   "role": "list",
+   "why": "A base for islands and Mount Kinabalu in Sabah."
+  }
+ ],
+ "name": "Kota Kinabalu",
+ "osm": [
+  "node:303545829"
+ ],
+ "path": "/places/kota-kinabalu",
+ "slug": "kota-kinabalu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

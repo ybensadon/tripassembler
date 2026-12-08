@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 9370,
+   "drive_s": 1323,
+   "iata": "CPH",
+   "lat": 55.6179,
+   "lon": 12.656,
+   "name": "Copenhagen Kastrup Airport",
+   "size": "large",
+   "straight_km": 8.5
+  },
+  {
+   "drive_m": 40496,
+   "drive_s": 2282,
+   "iata": "RKE",
+   "lat": 55.5856,
+   "lon": 12.1314,
+   "name": "Copenhagen Roskilde Airport",
+   "size": "medium",
+   "straight_km": 29.2
+  },
+  {
+   "drive_m": 62190,
+   "drive_s": 3330,
+   "iata": "MMX",
+   "lat": 55.53556,
+   "lon": 13.37633,
+   "name": "Malmö Sturup Airport",
+   "size": "large",
+   "straight_km": 53.1
+  }
+ ],
+ "area": "Capital Region of Denmark",
+ "country": "Denmark",
+ "kind": "places",
+ "lat": 55.6761,
+ "lon": 12.56861,
+ "mentions": [
+  {
+   "best_season": "Year-round in the cities; summer for festivals.",
+   "h1": "Best Places in Denmark for Nightlife",
+   "item": "Copenhagen",
+   "kind": "best-places",
+   "path": "/best-places/denmark-for-nightlife",
+   "role": "list",
+   "why": "Bars in Vesterbro and Nørrebro."
+  },
+  {
+   "best_season": "December to February. Days are short, and December brings Christmas markets.",
+   "h1": "Best Places to Visit in Denmark in Winter",
+   "item": "Copenhagen",
+   "kind": "best-places",
+   "path": "/best-places/denmark-in-winter",
+   "role": "list",
+   "why": "Tivoli at Christmas and harbor saunas."
+  },
+  {
+   "best_season": "May to September for long days and lake views.",
+   "h1": "Where to Stop Between Stockholm and Copenhagen",
+   "item": "Copenhagen",
+   "kind": "between",
+   "path": "/between/stockholm-and-copenhagen",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Copenhagen",
+ "osm": [
+  "node:13707878"
+ ],
+ "path": "/places/copenhagen",
+ "slug": "copenhagen",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}
