@@ -1,0 +1,193 @@
+{
+ "areas": [
+  {
+   "area": "England",
+   "geocoded_as": "Mayfair, City of Westminster, Greater London, England, W1K 3DN, United Kingdom",
+   "lat": 51.51109,
+   "lon": -0.14706,
+   "name": "Mayfair",
+   "osm": {
+    "class": "place",
+    "id": 26745366,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Elegant streets between Hyde Park and Green Park, with grand hotels, galleries and quiet squares."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Covent Garden, City of Westminster, Greater London, England, WC2E 8RF, United Kingdom",
+   "lat": 51.51174,
+   "lon": -0.12268,
+   "name": "Covent Garden",
+   "osm": {
+    "class": "place",
+    "id": 2290086954,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The theatre district, a short walk from the Strand, the river and Soho's restaurants."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Marylebone, City of Westminster, Greater London, England, W1U 4RQ, United Kingdom",
+   "lat": 51.51964,
+   "lon": -0.15196,
+   "name": "Marylebone",
+   "osm": {
+    "class": "place",
+    "id": 27467066,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A village-like high street with bookshops and restaurants, close to Regent's Park."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Notting Hill, Royal Borough of Kensington and Chelsea, Greater London, England, W11 2PA, United Kingdom",
+   "lat": 51.511,
+   "lon": -0.20553,
+   "name": "Notting Hill",
+   "osm": {
+    "class": "place",
+    "id": 2268352172,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Pastel streets, Portobello Road and small hotels, a calmer base west of the centre."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 9PZ, United Kingdom",
+   "lat": 51.50653,
+   "lon": -0.11342,
+   "name": "South Bank",
+   "osm": {
+    "class": "place",
+    "id": 450524790,
+    "kind": "quarter",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Along the Thames from the London Eye to Tate Modern, with river walks and theatres."
+  }
+ ],
+ "best_season": "May to September for long evenings in the parks. December brings lights and markets; spring and autumn are quieter.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "London",
+ "faqs": [
+  {
+   "answer": "For couples, start with Mayfair: Elegant streets between Hyde Park and Green Park, with grand hotels, galleries and quiet squares. Other good areas are Covent Garden, Marylebone, Notting Hill and South Bank.",
+   "question": "What is the best area to stay in London for couples?"
+  },
+  {
+   "answer": "Our London trips include The Savoy (Covent Garden), Four Seasons Hotel London at Park Lane (Mayfair) and Claridge's (Mayfair). Each one links to its official site, where you can check current rates and rooms.",
+   "question": "Which hotels in London appear in TripAssembler trips?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 6 km (4 mi) apart, between Notting Hill and South Bank. Covent Garden and South Bank are the closest pair, about 1 km apart.",
+   "question": "How far apart are these areas in London?"
+  },
+  {
+   "answer": "May to September for long evenings in the parks. December brings lights and markets; spring and autumn are quieter.",
+   "question": "When is the best time to visit London?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom London plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to London?"
+  }
+ ],
+ "h1": "Where to Stay in London for Couples",
+ "hotels": [
+  {
+   "area": "Covent Garden",
+   "name": "The Savoy",
+   "source": {
+    "path": "/pages/london-river-park-mayfair-luxury.html",
+    "title": "London Luxury: River at the Savoy, Park or Mayfair",
+    "trip": "london-river-park-mayfair-luxury"
+   },
+   "trip_area": "Strand",
+   "url": "https://www.thesavoy.com/"
+  },
+  {
+   "area": "Mayfair",
+   "name": "Four Seasons Hotel London at Park Lane",
+   "source": {
+    "path": "/pages/london-river-park-mayfair-luxury.html",
+    "title": "London Luxury: River at the Savoy, Park or Mayfair",
+    "trip": "london-river-park-mayfair-luxury"
+   },
+   "trip_area": "Park Lane",
+   "url": "https://www.fourseasons.com/london/"
+  },
+  {
+   "area": "Mayfair",
+   "name": "Claridge's",
+   "source": {
+    "path": "/pages/london-river-park-mayfair-luxury.html",
+    "title": "London Luxury: River at the Savoy, Park or Mayfair",
+    "trip": "london-river-park-mayfair-luxury"
+   },
+   "trip_area": "Brook Street, Mayfair",
+   "url": "https://www.claridges.co.uk/"
+  }
+ ],
+ "intro": "London is huge, so for a couple the right area matters more than the hotel. These neighbourhoods are central, walkable and good for evenings out together.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in London for Couples: Mayfair, Covent Garden, Marylebone and more, with why each area fits, a map and example hotels.",
+ "path": "/where-to-stay/london-for-couples",
+ "plan": {
+  "interests": "romantic",
+  "where": "London, United Kingdom",
+  "who": "Couple"
+ },
+ "primary_query": "where to stay in london for couples",
+ "query_source": "starter",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "london-for-couples",
+ "source_hash": "eea6b23894f85a79",
+ "suggested_page": "where-to-stay-in-london-for-couples",
+ "supporting_queries": [],
+ "title": "Where to Stay in London for Couples | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:09:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   51.2867601,
+   51.6918741,
+   -0.5103751,
+   0.3340155
+  ],
+  "region_query": "Greater London",
+  "status": "verified"
+ }
+}

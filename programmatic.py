@@ -1,6 +1,7 @@
-"""Programmatic SEO pages: "best places to visit in X for Y" and "stops between A and B".
+"""Programmatic SEO pages: "best places to visit in X for Y", "stops between A and B" and
+"where to stay in X for Y".
 
-Every page is a JSON file under content/programmatic/{best-places,between}/<slug>.json,
+Every page is a JSON file under content/programmatic/{best-places,between,where-to-stay}/<slug>.json,
 built on the box by a content script. Place names and coordinates come from
 OpenStreetMap Nominatim and road legs from OSRM at build time; nothing here calls
 a geocoder or router at request time.
@@ -18,9 +19,10 @@ import re
 
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(ROOT_DIR, "content", "programmatic")
-KINDS = ("best-places", "between")
+KINDS = ("best-places", "between", "where-to-stay")
 MIN_PLACES = 4
 MIN_STOPS = 4
+MIN_AREAS = 4
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 _cache = {"stamp": None, "pages": None}
@@ -85,6 +87,15 @@ def problems(page):
                 break
         if "OSRM" not in ((verification.get("router") or {}).get("provider") or ""):
             found.append("no router provenance")
+    elif page.get("kind") == "where-to-stay":
+        areas = [p for p in page.get("areas") or [] if _coord_ok(p) and (p.get("osm") or {}).get("id")]
+        if len(areas) < MIN_AREAS:
+            found.append(f"fewer than {MIN_AREAS} geocoded areas")
+        for hotel in page.get("hotels") or []:
+            source = (hotel.get("source") or {}).get("path") or ""
+            if not str(hotel.get("url") or "").startswith("https://") or not source.startswith("/pages/"):
+                found.append("example hotel without an official link or a source trip")
+                break
     else:
         found.append("unknown page kind")
     # Keep order, drop repeats.
@@ -183,8 +194,9 @@ COUNTRIES_PATH = os.path.join(ROOT_DIR, "content", "programmatic", "countries.js
 HUB_PAGE_SIZE = 30
 HUB_MIN_CHILDREN = 2  # a hub with fewer indexable children is thin: noindex and left out of links
 RELATED_CAP = 12
-INDEX_LABEL = {"best-places": "Best places to visit", "between": "Road trip stops"}
-INDEX_PATH = {"best-places": "/best-places", "between": "/between"}
+RELATED_MIN = 8  # where-to-stay pages fill up to this many from the remaining ranked candidates
+INDEX_LABEL = {"best-places": "Best places to visit", "between": "Road trip stops", "where-to-stay": "Where to stay"}
+INDEX_PATH = {"best-places": "/best-places", "between": "/between", "where-to-stay": "/where-to-stay"}
 
 # criteria value -> (hub slug after "for-", heading tail). Unknown values fall back to the slug.
 CRITERIA = {
@@ -372,6 +384,30 @@ def _derive():
                    members, crumb=label)
         hub["country"] = country
         hubs[("between", slug)] = hub
+    # Where-to-stay hubs: one per country and one per trip style.
+    stays = pages("where-to-stay")
+    sgroups = {}
+    for page in stays:
+        sgroups.setdefault(page.get("country") or "Multi-country", []).append(page)
+    for country, members in sgroups.items():
+        slug = slugify(country)
+        label = country_label(country)
+        hub = _hub("where-to-stay", "country", slug, f"Where to Stay in {label}: Every Guide", f"Where to stay in {label}",
+                   members, crumb=label)
+        hub["country"] = country
+        hubs[("where-to-stay", slug)] = hub
+    scrit = {}
+    for page in stays:
+        for part in criterion_parts(page):
+            info = criterion_hub(part)
+            if info:
+                scrit.setdefault(info, []).append(page)
+    for (slug, tail), members in scrit.items():
+        low = tail[0].lower() + tail[1:] if tail.split(" ")[0] in ("for", "with", "in", "on") else tail
+        hub = _hub("where-to-stay", "criterion", slug, f"Where to Stay {tail} | By Destination", f"Where to stay {low}",
+                   members, crumb=tail[0].upper() + tail[1:])
+        hub["tail"] = tail
+        hubs[("where-to-stay", slug)] = hub
     derived = {"hubs": hubs}
     _cache["derived"] = derived
     _cache["derived_stamp"] = (_cache["stamp"], _countries_cache.get("stamp"))
@@ -391,6 +427,8 @@ def hub_for_page(page):
     """Parent country hub for a page, or None when that hub is thin (or is the page itself)."""
     if page.get("kind") == "best-places":
         hub = get_hub("best-places", slugify(page.get("country") or "Multi-country"))
+    elif page.get("kind") == "where-to-stay":
+        hub = get_hub("where-to-stay", slugify(page.get("country") or "Multi-country"))
     else:
         hub = get_hub("between", slugify(page.get("country") or ""))
     if not hub or not hub["indexable"]:
@@ -438,6 +476,152 @@ def _route_points(route):
     return [route.get("start") or {}, route.get("end") or {}] + list(route.get("stops") or [])
 
 
+TRIPS_DIR = os.path.join(ROOT_DIR, "content", "trips")
+_trips_cache = {"stamp": None, "data": None}
+
+
+def trips():
+    """Public curated trips as [{slug, title, location, path}], for linking stay pages to the trip pages they draw on."""
+    try:
+        names = sorted(n for n in os.listdir(TRIPS_DIR) if n.endswith(".json"))
+    except OSError:
+        names = []
+    stamp = tuple(names)
+    if _trips_cache["stamp"] == stamp and _trips_cache["data"] is not None:
+        return _trips_cache["data"]
+    hidden = set()
+    for name, key in (("private.json", "private"), ("gone.json", "gone")):
+        try:
+            with open(os.path.join(ROOT_DIR, "content", name), encoding="utf-8") as handle:
+                hidden |= set((json.load(handle) or {}).get(key) or [])
+        except (OSError, ValueError):
+            pass
+    out = []
+    for name in names:
+        try:
+            with open(os.path.join(TRIPS_DIR, name), encoding="utf-8") as handle:
+                trip = json.load(handle)
+        except (OSError, ValueError):
+            continue
+        slug = trip.get("slug") or name[:-5]
+        if slug in hidden or not SLUG_RE.match(slug):
+            continue
+        out.append({"slug": slug, "title": trip.get("title") or slug, "location": trip.get("location") or "",
+                    "path": f"/pages/{slug}.html"})
+    _trips_cache.update(stamp=stamp, data=out)
+    return out
+
+
+def stay_trip_links(page):
+    """Trip pages a stay page draws on: hotel source trips first, then other trips for the same destination."""
+    out = []
+    for hotel in page.get("hotels") or []:
+        source = hotel.get("source") or {}
+        if source.get("path") and (source["path"], source.get("title") or "") not in out:
+            out.append((source["path"], source.get("title") or source["path"]))
+    dest = slugify(page.get("destination"))
+    for trip in trips():
+        if dest and slugify(trip["location"].split(",")[0]) == dest and (trip["path"], trip["title"]) not in out:
+            out.append((trip["path"], trip["title"]))
+    return out
+
+
+def _related_stay(page, add):
+    """Related candidates for a where-to-stay page (see related())."""
+    country = page.get("country")
+    dest = slugify(page.get("destination"))
+    codes = set(page.get("country_codes") or [])
+    areas = list(page.get("areas") or [])
+    parts = set(criterion_parts(page))
+    near = _neighbours(country)
+    region = _region(country)
+    for other in pages("where-to-stay"):
+        if other["path"] != page["path"] and slugify(other.get("destination")) == dest:
+            add(950, other["path"], other["h1"], "same-destination")
+    for other in pages("best-places"):
+        if not codes & set(other.get("country_codes") or []):
+            continue
+        bbox = (other.get("verification") or {}).get("region_bbox")
+        is_country_list = other.get("destination") == other.get("country")
+        if slugify(other.get("destination")) == dest:
+            add(900, other["path"], other["h1"], "same-destination")
+        elif not is_country_list and any(_in_bbox(a, bbox) for a in areas):
+            add(850, other["path"], other["h1"], "best-places")
+        elif is_country_list and other.get("country") == country:
+            add(650, other["path"], other["h1"], "best-places")
+    for route in pages("between"):
+        if not codes & set(route.get("country_codes") or []):
+            continue
+        ends = [route.get("start") or {}, route.get("end") or {}]
+        if any(_near(a, e, 25.0) for a in areas for e in ends):
+            add(800, route["path"], route["h1"], "route")
+        elif any(_near(a, s, 25.0) for a in areas for s in route.get("stops") or []):
+            add(750, route["path"], route["h1"], "route")
+    bh = get_hub("best-places", slugify(country or ""))
+    if bh and bh["indexable"]:
+        path, label = hub_link(bh)
+        add(700, path, label, "country-hub")
+    for other in pages("where-to-stay"):
+        if other["path"] == page["path"] or not parts & set(criterion_parts(other)):
+            continue
+        oc = other.get("country")
+        if oc == country:
+            add(600, other["path"], other["h1"], "same-criterion")
+        elif oc in near or country in _neighbours(oc):
+            add(500, other["path"], other["h1"], "same-criterion")
+        elif region and _region(oc) == region:
+            add(400, other["path"], other["h1"], "same-criterion")
+    for path, title in stay_trip_links(page):
+        add(870, path, title, "trips")
+    # Last resort for sparse countries: the same trip style elsewhere (used only to reach RELATED_MIN).
+    for part in parts:
+        info = criterion_hub(part)
+        if not info:
+            continue
+        for hub_kind, score in (("where-to-stay", 200), ("best-places", 190)):
+            hub = get_hub(hub_kind, info[0])
+            if hub and hub["indexable"]:
+                path, label = hub_link(hub)
+                add(score, path, label, "style")
+    for other in pages("where-to-stay"):
+        if other["path"] != page["path"] and parts & set(criterion_parts(other)):
+            add(180, other["path"], other["h1"], "style")
+    for other in pages("best-places"):
+        if parts & set(criterion_parts(other)):
+            add(170, other["path"], other["h1"], "style")
+    for other in pages("best-places"):
+        oc = other.get("country")
+        if oc == country:
+            add(600, other["path"], other["h1"], "best-places")
+        elif oc in near or country in _neighbours(oc):
+            add(320, other["path"], other["h1"], "nearby")
+        elif region and _region(oc) == region:
+            add(260, other["path"], other["h1"], "nearby")
+    for other in pages("where-to-stay"):
+        oc = other.get("country")
+        if other["path"] == page["path"]:
+            continue
+        if oc == country:
+            add(600, other["path"], other["h1"], "same-criterion")
+        elif oc in near or country in _neighbours(oc):
+            add(300, other["path"], other["h1"], "nearby")
+        elif region and _region(oc) == region:
+            add(240, other["path"], other["h1"], "nearby")
+    for route in pages("between"):
+        if codes & set(route.get("country_codes") or []):
+            add(300, route["path"], route["h1"], "route")
+    for other in pages("best-places"):
+        if not parts & set(criterion_parts(other)):
+            continue
+        oc = other.get("country")
+        if oc == country:
+            add(550, other["path"], other["h1"], "criterion-lists")
+        elif oc in near or country in _neighbours(oc):
+            add(450, other["path"], other["h1"], "criterion-lists")
+        elif region and _region(oc) == region:
+            add(350, other["path"], other["h1"], "criterion-lists")
+
+
 def related(page):
     """Ranked, capped Related links for a page: [(path, label)]. Only indexable targets."""
     kind = page["kind"]
@@ -455,7 +639,9 @@ def related(page):
         path, label = hub_link(hub)
         add(1000, path, label, "hub")
     country = page.get("country")
-    if kind == "best-places":
+    if kind == "where-to-stay":
+        _related_stay(page, add)
+    elif kind == "best-places":
         dest = slugify(page.get("destination"))
         bbox = (page.get("verification") or {}).get("region_bbox")
         codes = set(page.get("country_codes") or [])
@@ -485,6 +671,13 @@ def related(page):
                 add(500, other["path"], other["h1"], "same-criterion")
             elif region and _region(oc) == region:
                 add(400, other["path"], other["h1"], "same-criterion")
+        for stay in pages("where-to-stay"):
+            if not codes & set(stay.get("country_codes") or []):
+                continue
+            if slugify(stay.get("destination")) == dest or any(_in_bbox(a, bbox) for a in stay.get("areas") or []):
+                add(880, stay["path"], stay["h1"], "stay")
+            elif stay.get("country") == country:
+                add(450, stay["path"], stay["h1"], "stay")
     else:
         ends = [page.get("start") or {}, page.get("end") or {}]
         stops = list(page.get("stops") or [])
@@ -513,7 +706,15 @@ def related(page):
             if bh and bh["indexable"]:
                 path, label = hub_link(bh)
                 add(700, path, label, "country-hub")
-    caps = {"hub": 1, "same-destination": 5, "route": 4, "same-criterion": 5, "best-places": 5, "country-hub": 2}
+        for stay in pages("where-to-stay"):
+            if not codes & set(stay.get("country_codes") or []):
+                continue
+            if any(_near(a, e, 25.0) for a in stay.get("areas") or [] for e in ends):
+                add(550, stay["path"], stay["h1"], "stay")
+    caps = {"hub": 1, "same-destination": 5, "route": 4, "same-criterion": 5, "best-places": 5, "country-hub": 2,
+            "stay": 2, "criterion-lists": 4, "style": 0}
+    if kind == "where-to-stay":
+        caps.update({"best-places": 4, "route": 3, "country-hub": 1, "same-criterion": 4, "trips": 3, "nearby": 4})
     used = {}
     out = []
     for score, group, path, label in sorted(scored, key=lambda s: (-s[0], s[3].lower())):
@@ -523,5 +724,13 @@ def related(page):
         out.append((path, label))
         if len(out) >= RELATED_CAP:
             break
+    if kind == "where-to-stay" and len(out) < RELATED_MIN:
+        have = {path for path, _label in out}
+        for score, group, path, label in sorted(scored, key=lambda s: (-s[0], s[3].lower())):
+            if len(out) >= RELATED_MIN:
+                break
+            if path not in have:
+                out.append((path, label))
+                have.add(path)
     return out
 

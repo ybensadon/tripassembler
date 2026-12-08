@@ -1,0 +1,175 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Oviedo, Asturias, Spain",
+   "lat": 43.35335,
+   "lon": -5.87951,
+   "name": "Oviedo",
+   "osm": {
+    "class": "boundary",
+    "id": 346397,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The compact old capital, with pre-Romanesque churches, cider houses and good train and bus links."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gijón, Asturias, Spain",
+   "lat": 43.54494,
+   "lon": -5.66275,
+   "name": "Gijón",
+   "osm": {
+    "class": "boundary",
+    "id": 345576,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A seaside city with a town beach, a lively old fishing quarter and cider bars."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cangas de Onís, Asturias, Spain",
+   "lat": 43.31361,
+   "lon": -5.06585,
+   "name": "Cangas de Onís",
+   "osm": {
+    "class": "boundary",
+    "id": 339505,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The gateway to the Picos de Europa and Covadonga, with its Roman-style bridge."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Llanes, Asturias, Spain",
+   "lat": 43.42112,
+   "lon": -4.75308,
+   "name": "Llanes",
+   "osm": {
+    "class": "boundary",
+    "id": 341201,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A harbour town on the east coast near small cove beaches and coastal walks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cudillero, Asturias, Spain",
+   "lat": 43.54336,
+   "lon": -6.19363,
+   "name": "Cudillero",
+   "osm": {
+    "class": "boundary",
+    "id": 345579,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A fishing village of coloured houses stacked around a tiny port."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ribadesella, Asturias, Spain",
+   "lat": 43.44566,
+   "lon": -5.08355,
+   "name": "Ribadesella",
+   "osm": {
+    "class": "boundary",
+    "id": 342192,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A river-mouth town with a beach and the Tito Bustillo cave."
+  }
+ ],
+ "best_season": "June to September for the warmest weather. Expect rain at any time of year; it is why the region is so green.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Asturias",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Oviedo: the compact old capital, with pre-Romanesque churches, cider houses and good train and bus links. Other good areas are Gijón, Cangas de Onís, Llanes, Cudillero and Ribadesella.",
+   "question": "What is the best area to stay in Asturias for first timers?"
+  },
+  {
+   "answer": "The areas on this page are Oviedo, Gijón, Cangas de Onís, Llanes, Cudillero and Ribadesella. Each one is on the map above with a note on why it fits a first visit.",
+   "question": "Where to stay in Asturias?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 117 km (73 mi) apart, between Llanes and Cudillero. Cangas de Onís and Ribadesella are the closest pair, about 15 km apart.",
+   "question": "How far apart are these areas in Asturias?"
+  },
+  {
+   "answer": "June to September for the warmest weather. Expect rain at any time of year; it is why the region is so green.",
+   "question": "When is the best time to visit Asturias?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Asturias plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Asturias?"
+  }
+ ],
+ "h1": "Where to Stay in Asturias, Spain on a First Visit",
+ "hotels": [],
+ "intro": "Asturias mixes green mountains, fishing villages and two lively cities. A first trip works well with one city night and one base near the Picos de Europa or the coast.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Asturias, Spain on a First Visit: Oviedo, Gijón, Cangas de Onís and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/asturias-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Asturias, Spain"
+ },
+ "primary_query": "where to stay in asturias spain",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "asturias-for-first-timers",
+ "source_hash": "03f25095248561f7",
+ "suggested_page": "where-to-stay-in-asturias-for-first-timers",
+ "supporting_queries": [
+  "where to stay in asturias"
+ ],
+ "title": "Where to Stay in Asturias, Spain on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:07:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   42.8825428,
+   43.6665324,
+   -7.1831688,
+   -4.5105944
+  ],
+  "region_query": "Asturias",
+  "status": "verified"
+ }
+}

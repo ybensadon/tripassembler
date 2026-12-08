@@ -1,0 +1,169 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Dushanbe, Tajikistan",
+   "lat": 38.5767,
+   "lon": 68.78543,
+   "name": "Dushanbe",
+   "osm": {
+    "class": "boundary",
+    "id": 7328360,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with tree-lined avenues, hotels and the transport for every route into the mountains."
+  },
+  {
+   "area": "Sughd Region",
+   "geocoded_as": "Khujand, Sughd Region, Tajikistan",
+   "lat": 40.28422,
+   "lon": 69.61912,
+   "name": "Khujand",
+   "osm": {
+    "class": "boundary",
+    "id": 15520796,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The northern city on the Syr Darya, with a big bazaar, near the border with Uzbekistan."
+  },
+  {
+   "area": "Sughd Region",
+   "geocoded_as": "Panjakent, Panjakent District, Sughd Region, 735500, Tajikistan",
+   "lat": 39.49617,
+   "lon": 67.61415,
+   "name": "Panjakent",
+   "osm": {
+    "class": "place",
+    "id": 32554991,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A town near the ruins of ancient Sogdian Panjakent, the base for the Seven Lakes."
+  },
+  {
+   "area": "Sughd Region",
+   "geocoded_as": "Campsite Iskanderkul, Ayni District, Sughd Region, Tajikistan",
+   "lat": 39.08458,
+   "lon": 68.37101,
+   "name": "Iskanderkul",
+   "osm": {
+    "class": "tourism",
+    "id": 2339598386,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A turquoise mountain lake in the Fann Mountains with a few guesthouses and camps on its shore."
+  },
+  {
+   "area": "Gorno-Badakhshan Autonomous Region",
+   "geocoded_as": "Khorugh, Shughnon District, Gorno-Badakhshan Autonomous Region, Tajikistan",
+   "lat": 37.49092,
+   "lon": 71.54892,
+   "name": "Khorog",
+   "osm": {
+    "class": "place",
+    "id": 1367629514,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "The main town on the Pamir Highway, with guesthouses and a botanical garden above the river."
+  },
+  {
+   "area": "Gorno-Badakhshan Autonomous Region",
+   "geocoded_as": "Murghob, Murghob District, Gorno-Badakhshan Autonomous Region, Tajikistan",
+   "lat": 38.17096,
+   "lon": 73.96688,
+   "name": "Murghob",
+   "osm": {
+    "class": "place",
+    "id": 1367637722,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A high-plateau town on the eastern Pamir Highway, with simple homestays."
+  }
+ ],
+ "best_season": "June to September for the mountains and the Pamir Highway. Spring and autumn suit Dushanbe and the lowland towns.",
+ "country": "Tajikistan",
+ "country_codes": [
+  "tj"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Tajikistan",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Dushanbe: the capital, with tree-lined avenues, hotels and the transport for every route into the mountains. Other good areas are Khujand, Panjakent, Iskanderkul, Khorog and Murghob.",
+   "question": "What is the best area to stay in Tajikistan for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 570 km (354 mi) apart, between Panjakent and Murghob. Dushanbe and Iskanderkul are the closest pair, about 67 km apart.",
+   "question": "How far apart are these areas in Tajikistan?"
+  },
+  {
+   "answer": "June to September for the mountains and the Pamir Highway. Spring and autumn suit Dushanbe and the lowland towns.",
+   "question": "When is the best time to visit Tajikistan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Tajikistan plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Tajikistan?"
+  }
+ ],
+ "h1": "Where to Stay in Tajikistan on a First Visit",
+ "hotels": [],
+ "intro": "Tajikistan is mountains almost everywhere. A first trip starts in Dushanbe and then heads to the Fann Mountains or along the Pamir Highway, staying in homestays.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Tajikistan on a First Visit: Dushanbe, Khujand, Panjakent and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/tajikistan-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Tajikistan"
+ },
+ "primary_query": "where to stay in tajikistan",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "tajikistan-for-first-timers",
+ "source_hash": "fa1a8520af008d6c",
+ "suggested_page": "where-to-stay-in-tajikistan-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Tajikistan on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:10:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   36.6711153,
+   41.0450935,
+   67.3332775,
+   75.1539563
+  ],
+  "region_query": "Tajikistan",
+  "status": "verified"
+ }
+}

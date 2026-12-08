@@ -1,0 +1,139 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Qyteti Historik, Prizren, Municipality of Prizren, District of Prizren, Kosovo",
+   "lat": 42.20908,
+   "lon": 20.74025,
+   "name": "Old town",
+   "osm": {
+    "class": "place",
+    "id": 909184571,
+    "kind": "suburb",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "The historic centre around Shadërvan square and the stone bridge, with guesthouses a few steps from the mosques and cafés."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Marash, Prizren, Municipality of Prizren, District of Prizren, 20080, Kosovo",
+   "lat": 42.21219,
+   "lon": 20.74514,
+   "name": "Marash",
+   "osm": {
+    "class": "place",
+    "id": 1839800317,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A leafy riverside quarter upstream from the centre, quieter at night and still a short walk in."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ortakoll, Prizren, Municipality of Prizren, District of Prizren, 20080, Kosovo",
+   "lat": 42.22252,
+   "lon": 20.7324,
+   "name": "Ortakoll",
+   "osm": {
+    "class": "place",
+    "id": 1839800316,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A residential area across the river with newer hotels and easier parking."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Prevallë, Municipality of Prizren, District of Prizren, Kosovo",
+   "lat": 42.1761,
+   "lon": 20.96188,
+   "name": "Prevalla",
+   "osm": {
+    "class": "place",
+    "id": 4538364543,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A mountain village in the Sharr range above Prizren, for cooler nights and hiking."
+  }
+ ],
+ "best_season": "May to September. Dokufest, the documentary film festival, fills the town in August.",
+ "country": "Kosovo",
+ "country_codes": [
+  "xk"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Prizren",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Old town: the historic centre around Shadërvan square and the stone bridge, with guesthouses a few steps from the mosques and cafés. Other good areas are Marash, Ortakoll and Prevalla.",
+   "question": "What is the best area to stay in Prizren for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 20 km (12 mi) apart, between Ortakoll and Prevalla. Old town and Marash are the closest pair, about 1 km apart.",
+   "question": "How far apart are these areas in Prizren?"
+  },
+  {
+   "answer": "May to September. Dokufest, the documentary film festival, fills the town in August.",
+   "question": "When is the best time to visit Prizren?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Prizren plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Prizren?"
+  }
+ ],
+ "h1": "Where to Stay in Prizren, Kosovo on a First Visit",
+ "hotels": [],
+ "intro": "Prizren is small and walkable, an Ottoman-era old town along the Bistrica river under a hilltop fortress. Stay close to the stone bridge and everything is on foot.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Prizren, Kosovo on a First Visit: Old town, Marash, Ortakoll and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/prizren-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Prizren, Kosovo"
+ },
+ "primary_query": "where to stay in prizren kosovo",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "prizren-for-first-timers",
+ "source_hash": "5ef6afb66ccf2aec",
+ "suggested_page": "where-to-stay-in-prizren-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Prizren, Kosovo on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 4,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:10:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   41.8576408,
+   42.6079846,
+   20.4801683,
+   20.9860158
+  ],
+  "region_query": "District of Prizren",
+  "status": "verified"
+ }
+}

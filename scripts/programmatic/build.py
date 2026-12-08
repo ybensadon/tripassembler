@@ -1,4 +1,4 @@
-"""Build the programmatic pages (/best-places/<slug>, /between/<slug>) from topic files.
+"""Build the programmatic pages (/best-places/<slug>, /between/<slug>, /where-to-stay/<slug>) from topic files.
 
 Daily batch: append topic blocks to a file in content/programmatic/topics/ (or add a new
 *.txt file there), then run from the repo root:
@@ -7,9 +7,14 @@ Daily batch: append topic blocks to a file in content/programmatic/topics/ (or a
 
 The script geocodes new or changed topics with OpenStreetMap Nominatim (1 request per
 second at most, identifying User-Agent, cached), routes between pages with the public
-OSRM demo server (gentle, cached), writes content/programmatic/{best-places,between}/*.json,
+OSRM demo server (gentle, cached), writes content/programmatic/{best-places,between,where-to-stay}/*.json,
 writes content/programmatic/build-report.json and refreshes content/page_dates.json.
 Unchanged topics are not fetched again. Nothing here runs on the web server.
+
+Where-to-stay topics (key "where-to-stay-in-<location>-<criterion>") list areas the same way as
+best-places topics; areas are geocoded inside the destination's bounding box. Their example hotels
+("hotels: Name @ Area | ...") must already exist in a public content/trips/*.json trip with an
+official link; anything else is dropped and counted in the report.
 
 Options: --only KEY [KEY ...] rebuild just these topics; --offline never touch the network
 (cache misses count as "no geocoder result"); --cache DIR (default $TA_PG_CACHE or
@@ -23,6 +28,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
 DATA = os.path.join(REPO, 'content', 'programmatic')
 TOPICS = os.path.join(DATA, 'topics')
+TRIPS = os.path.join(REPO, 'content', 'trips')
+STAY_PREFIX = 'where-to-stay-in-'
 REPORT = os.path.join(DATA, 'build-report.json')
 BUILD_VERSION = 2
 UA = 'TripAssembler-content-build/1.0 (+https://www.tripassembler.com/contact)'
@@ -31,6 +38,7 @@ OSRM_URL = 'https://router.project-osrm.org/route/v1/driving/'
 NOM_GAP, OSRM_GAP = 1.1, 1.5
 MIN_PLACES = 4
 MIN_STOPS = 4
+MIN_AREAS = 4
 MAX_STOPS = 6
 MAX_DETOUR_SHARE = 0.25
 MAX_DETOUR_FLOOR_M = 40000
@@ -256,15 +264,18 @@ def parse_topics(folder=TOPICS):
                 cur[k.strip()] = v.strip()
         if cur: cur['_raw'] = '\n'.join(raw).strip(); pages.append(cur)
     for p in pages:
-        p['template'] = 'between' if p['key'].endswith('-road-trip') else 'best-places'
+        if p['key'].startswith(STAY_PREFIX):
+            p['template'] = 'where-to-stay'
+        else:
+            p['template'] = 'between' if p['key'].endswith('-road-trip') else 'best-places'
         need = ['query', 'country', 'h1', 'cc', 'season', 'intro'] + (['a', 'b'] if p['template'] == 'between' else ['destination', 'criteria'])
         miss = [f for f in need if not p.get(f)]
         if miss: raise SystemExit(f"{p['_file']}: topic {p['key']} is missing {', '.join(miss)}")
     return pages
 
 
-def source_hash(topic):
-    return hashlib.sha256((str(BUILD_VERSION) + '\n' + topic['_raw']).encode('utf-8')).hexdigest()[:16]
+def source_hash(topic, extra=''):
+    return hashlib.sha256((str(BUILD_VERSION) + '\n' + topic['_raw'] + extra).encode('utf-8')).hexdigest()[:16]
 
 
 def endpoint(text):
@@ -350,6 +361,73 @@ def verify_between(net, t):
                          'direct_distance_m': round(d0), 'direct_duration_s': round(t0), 'geometry': geom,
                          'fetched_at': full['fetched_at']}
     return {'template': 'between', 'ends': ends, 'stops': stops, 'rejected': rejected, 'route': route, 'reasons': reasons}
+
+
+def verify_stay(net, t):
+    """Areas for a where-to-stay page: geocoded like best-places items, inside the destination's box."""
+    v = verify_best_places(net, dict(t, region=t.get('region') or t['destination']))
+    v['template'] = 'where-to-stay'
+    return v
+
+
+# ---- example hotels for where-to-stay pages (existing TripAssembler trip data only) ----
+
+def load_trip_hotels(folder=TRIPS):
+    """{normalised hotel name: [(trip, hotel)]} from public curated trips."""
+    hidden = set()
+    for name, key in (('private.json', 'private'), ('gone.json', 'gone')):
+        try:
+            hidden |= set(json.load(open(os.path.join(REPO, 'content', name), encoding='utf-8')).get(key) or [])
+        except (OSError, ValueError):
+            pass
+    out = {}
+    if not os.path.isdir(folder):
+        return out
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith('.json'):
+            continue
+        try:
+            trip = json.load(open(os.path.join(folder, name), encoding='utf-8'))
+        except ValueError:
+            continue
+        slug = trip.get('slug') or name[:-5]
+        if slug in hidden:
+            continue
+        trip['slug'] = slug
+        for hotel in trip.get('hotels') or []:
+            if hotel.get('name'):
+                out.setdefault(norm(hotel['name']), []).append((trip, hotel))
+    return out
+
+
+def stay_hotels(t, index):
+    """Hotels named in the topic that exist in TripAssembler trip data for this destination with an official link."""
+    kept, rejected, seen = [], [], set()
+    dest = norm(t['destination'])
+    for raw in [x.strip() for x in (t.get('hotels') or '').split(' | ') if x.strip()]:
+        name, _sep, at = raw.partition(' @ ')
+        name, at = name.strip(), at.strip()
+        found, why = None, 'not in any public TripAssembler trip'
+        for trip, hotel in index.get(norm(name), []):
+            where = norm(trip.get('location') or '') + ' ' + norm(hotel.get('area') or '')
+            if dest not in where:
+                why = 'trip is for another destination'
+                continue
+            url = str(hotel.get('url') or '')
+            if hotel.get('url_kind') != 'official' or not url.startswith('https://'):
+                why = 'no official hotel link in the trip data'
+                continue
+            found = (trip, hotel)
+            break
+        if not found or norm(name) in seen:
+            rejected.append({'name': name, 'reason': why if not found else 'listed twice'})
+            continue
+        seen.add(norm(name))
+        trip, hotel = found
+        kept.append({'name': hotel['name'], 'trip_area': hotel.get('area') or '', 'url': hotel['url'], 'area': at,
+                     'source': {'trip': trip['slug'], 'title': trip.get('title') or trip['slug'],
+                                'path': '/pages/' + trip['slug'] + '.html'}})
+    return kept, rejected
 
 
 # ---- page JSON ----
@@ -567,12 +645,86 @@ def page_between(t, v):
     }
 
 
+def page_stay(t, v, hotels, hotel_rejected):
+    places = v['places']
+    slug = t['key'][len(STAY_PREFIX):]
+    dest = t['destination']; country = t['country']
+    noun, label, plan = crit_info(t['criteria'])
+    noun = t.get('noun') or noun
+    label = t.get('label') or label
+    h1 = t['h1']
+    where = dest if dest == country or not country or country == 'Multi-country' else f"{dest}, {country}"
+    plan = dict(plan, where=where)
+    areas = []
+    for i, p in enumerate(places, start=1):
+        areas.append({'rank': i, 'name': p['name'], 'why': p['why'], 'lat': p['lat'], 'lon': p['lon'],
+                      'area': p['area'] if p['area'] and p['area'] not in (p['name'], dest) else '',
+                      'osm': {'type': p['osm_type'], 'id': p['osm_id'], 'class': p['osm_class'], 'kind': p['osm_kind']},
+                      'geocoded_as': p['display_name']})
+    names = [a['name'] for a in areas]
+    hotels = [dict(h, area=h['area'] if h['area'] in names else '') for h in hotels]
+    reasons = []
+    if len(areas) < MIN_AREAS:
+        reasons.append(f"only {len(areas)} areas matched by the geocoder (minimum {MIN_AREAS})")
+    status = 'unverified' if reasons else 'verified'
+    proper = [dest, country, t.get('region') or ''] + names
+    tail = (' ' + label) if label else ''
+    faqs = []
+    if names:
+        others = f" Other good areas are {series(names[1:])}." if len(names) > 1 else ''
+        faqs.append({'question': f"What is the best area to stay in {dest}{tail}?",
+                     'answer': f"For {noun}, start with {names[0]}: {lead(areas[0]['why'])}{others}"})
+    used = {f['question'].lower() for f in faqs}
+    for sq in t.get('also_list', [])[:1]:
+        q = sentence_case(sq, proper) + '?'
+        if q.lower() in used:
+            continue
+        faqs.append({'question': q, 'answer': f"The areas on this page are {series(names[:6])}. Each one is on the map above with a note on why it fits {noun}."})
+        used.add(q.lower())
+    if hotels:
+        bits = [f"{h['name']} ({h['area'] or h['trip_area']})" for h in hotels]
+        faqs.append({'question': f"Which hotels in {dest} appear in TripAssembler trips?",
+                     'answer': f"Our {dest} trips include {series(bits)}. Each one links to its official site, where you can check current rates and rooms."})
+    if len(areas) >= 2:
+        pairs = [(hav((x['lat'], x['lon']), (y['lat'], y['lon'])), x['name'], y['name']) for x, y in combinations(areas, 2)]
+        far = max(pairs); near = min(pairs)
+        faqs.append({'question': f"How far apart are these areas in {dest}?",
+                     'answer': f"As the crow flies, the areas on this page are at most {round(far[0]):,} km ({round(far[0] / 1.609344):,} mi) apart, between {far[1]} and {far[2]}. {near[1]} and {near[2]} are the closest pair, about {max(1, round(near[0])):,} km apart."})
+    faqs.append({'question': f"When is the best time to visit {dest}?", 'answer': t['season']})
+    faqs.append({'question': f"Can TripAssembler plan a trip to {dest}?",
+                 'answer': f"Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom {dest} plan made for {noun}, with places to stay and each day laid out."})
+    title = f"{h1} | TripAssembler"
+    end = "with why each area fits, a map and example hotels." if hotels else "with why each area fits, a map and when to go."
+    desc = trim_desc([f"{h1}: {', '.join(names[:3])} and more,", end])
+    if not desc.endswith('.'):
+        desc = trim_desc([f"{h1}: {', '.join(names[:2])} and more,", "with why each fits and a map."])
+    stamps = [p.get('fetched_at') for p in places]
+    return slug, {
+        'kind': 'where-to-stay', 'slug': slug, 'path': f"/where-to-stay/{slug}", 'suggested_page': t['key'],
+        'primary_query': t['query'], 'supporting_queries': t.get('also_list', []), 'query_source': t.get('source', 'autocomplete'),
+        'selection_tier': t.get('tier', ''), 'title': title, 'h1': h1, 'meta_description': desc,
+        'intro': t['intro'], 'best_season': t['season'], 'destination': dest, 'country': country,
+        'country_codes': t['cc'].split(','), 'criterion': t['criteria'], 'criterion_label': label,
+        'criterion_noun': noun, 'plan': plan, 'areas': areas, 'hotels': hotels,
+        'rejected_candidates': v['rejected'], 'rejected_hotels': hotel_rejected, 'faqs': faqs[:6],
+        'source_hash': '',
+        'verification': {'status': status, 'reasons': reasons, 'min_areas': MIN_AREAS, 'area_count': len(areas),
+                         'checks': ['geocoder result in an allowed country code', "inside the destination's bounding box from the geocoder",
+                                    'result is a place, park or natural feature', 'result name matches the candidate',
+                                    'example hotels come from TripAssembler trip data with an official link'],
+                         'region_query': v['region_query'], 'region_bbox': v['region_bbox'],
+                         'geocoder': dict(NOMINATIM, fetched_at=latest(*stamps)),
+                         'hotels_source': 'TripAssembler trip pages (content/trips), official links only'},
+    }
+
+
 def gate_bucket(reason):
     r = reason.lower()
     if 'endpoint' in r: return 'endpoint not geocoded'
     if 'road route' in r or 'route via' in r or 'legs' in r: return 'no road route'
     if 'stops matched' in r: return 'fewer than 4 stops near the route'
     if 'places matched' in r: return 'fewer than 4 places matched'
+    if 'areas matched' in r: return 'fewer than 4 areas matched'
     return reason
 
 
@@ -597,15 +749,26 @@ def main(argv=None):
     net = Net(_cache_dir(args.cache), args.offline)
     only = set(args.only or [])
     out_files = {}
-    report = {'pages': {}, 'gate_drops': {}, 'item_drops': {}}
+    report = {'pages': {}, 'gate_drops': {}, 'item_drops': {}, 'hotel_drops': {}}
+    hotel_index = load_trip_hotels()
     not_written = []
     built = kept = 0
     try:
         for n, t in enumerate(topics, start=1):
             kind = t['template']
             existing = None
-            guess_slug = t['key'].replace('best-places-to-visit-in-', '') if kind == 'best-places' else None
-            h = source_hash(t)
+            hotels = hotel_rejected = None
+            if kind == 'best-places':
+                guess_slug = t['key'].replace('best-places-to-visit-in-', '')
+            elif kind == 'where-to-stay':
+                guess_slug = t['key'][len(STAY_PREFIX):]
+            else:
+                guess_slug = None
+            if kind == 'where-to-stay':
+                hotels, hotel_rejected = stay_hotels(t, hotel_index)
+                h = source_hash(t, json.dumps([hotels, hotel_rejected], sort_keys=True, ensure_ascii=False))
+            else:
+                h = source_hash(t)
             # Reuse the committed page when its topic text has not changed.
             for cand in ([guess_slug] if guess_slug else []) + [p for p in _between_slugs(t)]:
                 path = os.path.join(DATA, kind, cand + '.json')
@@ -619,24 +782,29 @@ def main(argv=None):
                 fresh = False
             if fresh:
                 net.misses = 0
-                v = verify_best_places(net, t) if kind == 'best-places' else verify_between(net, t)
-                slug, page = (page_best_places if kind == 'best-places' else page_between)(t, v)
+                if kind == 'where-to-stay':
+                    v = verify_stay(net, t)
+                    slug, page = page_stay(t, v, hotels, hotel_rejected)
+                    page['source_hash'] = h
+                else:
+                    v = verify_best_places(net, t) if kind == 'best-places' else verify_between(net, t)
+                    slug, page = (page_best_places if kind == 'best-places' else page_between)(t, v)
                 if net.misses:  # some lookups were not answered: build again next run
                     page['source_hash'] = 'incomplete'
                 built += 1
                 st = page['verification']['status']
-                print(f"[{n}/{len(topics)}] {kind} {slug}: {st} ({len(page.get('places') or page.get('stops') or [])} kept, {len(page['rejected_candidates'])} dropped)", flush=True)
+                print(f"[{n}/{len(topics)}] {kind} {slug}: {st} ({len(page.get('places') or page.get('stops') or page.get('areas') or [])} kept, {len(page['rejected_candidates'])} dropped)", flush=True)
             else:
                 slug, page = existing['slug'], existing
                 kept += 1
-            if page['verification']['status'] != 'verified' and not (page.get('places') or page.get('stops')):
+            if page['verification']['status'] != 'verified' and not (page.get('places') or page.get('stops') or page.get('areas')):
                 # Nothing survived the gate: no page at all (not even a noindex one), just the report.
                 not_written.append({'path': page['path'], 'reasons': page['verification']['reasons']})
                 continue
             out_files[(kind, slug)] = page
     finally:
         net.save()
-    for kind in ('best-places', 'between'):
+    for kind in ('best-places', 'between', 'where-to-stay'):
         folder = os.path.join(DATA, kind)
         os.makedirs(folder, exist_ok=True)
         wanted = {slug for (k, slug) in out_files if k == kind}
@@ -657,6 +825,8 @@ def main(argv=None):
         for rej in page.get('rejected_candidates') or []:
             b = item_bucket(rej['reason'])
             report['item_drops'][b] = report['item_drops'].get(b, 0) + 1
+        for rej in page.get('rejected_hotels') or []:
+            report['hotel_drops'][rej['reason']] = report['hotel_drops'].get(rej['reason'], 0) + 1
     report['totals'] = {'topics': len(topics), 'rebuilt': built, 'reused': kept,
                         'network_fetches': net.fetches}
     for item in not_written:
@@ -665,6 +835,7 @@ def main(argv=None):
     report['not_written'] = sorted(i['path'] for i in not_written)
     report['gate_drops'] = {k: sorted(set(v)) for k, v in sorted(report['gate_drops'].items())}
     report['item_drops'] = dict(sorted(report['item_drops'].items()))
+    report['hotel_drops'] = dict(sorted(report['hotel_drops'].items()))
     # Hubs, breadcrumbs and Related links need every page country in countries.json.
     try:
         known = set(json.load(open(os.path.join(DATA, 'countries.json'), encoding='utf-8')).get('countries') or {})

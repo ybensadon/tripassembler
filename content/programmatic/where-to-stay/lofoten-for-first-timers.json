@@ -1,0 +1,154 @@
+{
+ "areas": [
+  {
+   "area": "Nordland",
+   "geocoded_as": "Reine, Moskenes, Nordland, 8390, Norway",
+   "lat": 67.93247,
+   "lon": 13.08877,
+   "name": "Reine",
+   "osm": {
+    "class": "place",
+    "id": 249162202,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The postcard village in the west, ringed by peaks, with rorbuer on the water and trailheads close by."
+  },
+  {
+   "area": "Nordland",
+   "geocoded_as": "Ballstad, Vestvågøy, Nordland, 8373, Norway",
+   "lat": 68.0743,
+   "lon": 13.54505,
+   "name": "Ballstad",
+   "osm": {
+    "class": "place",
+    "id": 274641547,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A fishing village on Vestvågøy with rorbuer around the harbour, central for the beaches and both ends of the islands."
+  },
+  {
+   "area": "Nordland",
+   "geocoded_as": "Svolvær, Vågan, Nordland, 8300, Norway",
+   "lat": 68.23217,
+   "lon": 14.5646,
+   "name": "Svolvær",
+   "osm": {
+    "class": "place",
+    "id": 31264147,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The largest town, with the most hotels and restaurants and the ferry and airport links. A practical eastern base."
+  },
+  {
+   "area": "Nordland",
+   "geocoded_as": "Henningsvær, Vågan, Nordland, 8312, Norway",
+   "lat": 68.15289,
+   "lon": 14.20072,
+   "name": "Henningsvær",
+   "osm": {
+    "class": "place",
+    "id": 249162242,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A fishing village spread over small islands south of Svolvær, with galleries, cafés and harbour-side stays."
+  },
+  {
+   "area": "Nordland",
+   "geocoded_as": "Leknes, Vestvågøy, Nordland, 8370, Norway",
+   "lat": 68.14746,
+   "lon": 13.61153,
+   "name": "Leknes",
+   "osm": {
+    "class": "place",
+    "id": 31264104,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The central town with an airport and shops, a short drive from beaches like Haukland and Uttakleiv."
+  }
+ ],
+ "best_season": "June to August for the midnight sun and hiking. September to March for northern lights, with short days in midwinter.",
+ "country": "Norway",
+ "country_codes": [
+  "no"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Lofoten",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Reine: the postcard village in the west, ringed by peaks, with rorbuer on the water and trailheads close by. Other good areas are Ballstad, Svolvær, Henningsvær and Leknes.",
+   "question": "What is the best area to stay in Lofoten for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 70 km (43 mi) apart, between Reine and Svolvær. Ballstad and Leknes are the closest pair, about 9 km apart.",
+   "question": "How far apart are these areas in Lofoten?"
+  },
+  {
+   "answer": "June to August for the midnight sun and hiking. September to March for northern lights, with short days in midwinter.",
+   "question": "When is the best time to visit Lofoten?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Lofoten plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Lofoten?"
+  }
+ ],
+ "h1": "Where to Stay in Lofoten on a First Visit",
+ "hotels": [],
+ "intro": "Lofoten is a chain of islands joined by bridges and tunnels, and most stays are in fishing cabins called rorbuer. Two bases, one east and one west, cover it well.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Lofoten on a First Visit: Reine, Ballstad, Svolvær and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/lofoten-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Lofoten, Norway"
+ },
+ "primary_query": "where to stay in lofoten",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "lofoten-for-first-timers",
+ "source_hash": "ef15ddbad49b72db",
+ "suggested_page": "where-to-stay-in-lofoten-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Lofoten on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:11:10+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   64.9394973,
+   69.5967006,
+   10.5780605,
+   18.1513549
+  ],
+  "region_query": "Nordland",
+  "status": "verified"
+ }
+}
