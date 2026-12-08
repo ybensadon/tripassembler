@@ -133,7 +133,7 @@ class HubTests(unittest.TestCase):
                 self.assertNotIn(path, thin_paths)
 
     def test_breadcrumbs_and_breadcrumb_list_on_pages_and_hubs(self):
-        paths = ["/best-places", "/between"] + sorted(p["path"] for p in programmatic.pages(verified_only=False))
+        paths = ["/best-places", "/between", "/where-to-stay"] + sorted(p["path"] for p in programmatic.pages(verified_only=False))
         for hub in listed_hubs():
             paths += programmatic.hub_paths(hub)
         for path in paths:
@@ -156,7 +156,8 @@ class HubTests(unittest.TestCase):
         self.assertEqual(crumbs[2][1], programmatic.hub_link(programmatic.hub_for_page(page))[0])
 
     def test_related_is_ranked_capped_and_contextual(self):
-        allowed = self.indexable_pages | self.indexable_hubs
+        # Curated trip pages count too: where-to-stay pages link the trips their hotels come from.
+        allowed = self.indexable_pages | self.indexable_hubs | {t["path"] for t in programmatic.trips()}
         for page in programmatic.pages(verified_only=False):
             links = programmatic.related(page)
             with self.subTest(path=page["path"]):
@@ -171,10 +172,16 @@ class HubTests(unittest.TestCase):
                     self.assertTrue(self._relevant(page, path), f"{page['path']} -> {path}")
 
     def _relevant(self, page, path):
+        if page["kind"] == "where-to-stay" and path in {p for p, _ in programmatic.stay_trip_links(page)}:
+            return True  # a trip page the stay page draws its hotels or destination from
         kind, slug = path.strip("/").split("/", 1)
         slug = slug.split("/", 1)[0]
         my_countries = set(programmatic.page_countries(page))
         hub = programmatic.get_hub(kind, slug)
+        if page["kind"] == "where-to-stay" and hub is not None and hub["type"] == "criterion":
+            # sparse countries fill up with their own trip style's hubs
+            return any(programmatic.criterion_hub(p) and programmatic.criterion_hub(p)[0] == hub["slug"]
+                       for p in programmatic.criterion_parts(page))
         if hub is not None and (hub.get("merged") is None or hub["merged"]["path"] == path) and hub["type"] == "country":
             if hub.get("country") in my_countries:
                 return True
@@ -183,6 +190,16 @@ class HubTests(unittest.TestCase):
             return False
         codes = set(page.get("country_codes") or [])
         other_codes = set(other.get("country_codes") or [])
+        if page["kind"] == "where-to-stay" and kind in ("best-places", "where-to-stay"):
+            if programmatic.slugify(other.get("destination")) == programmatic.slugify(page.get("destination")):
+                return True
+            if codes & other_codes:
+                return True
+            a, b = page.get("country"), other.get("country")
+            if set(programmatic.criterion_parts(page)) & set(programmatic.criterion_parts(other)):
+                return True  # same trip style (the last-resort fill for sparse countries)
+            return b in programmatic._neighbours(a) or a in programmatic._neighbours(b) or \
+                bool(programmatic._region(a) and programmatic._region(a) == programmatic._region(b))
         if page["kind"] == "best-places" and kind == "best-places":
             if programmatic.slugify(other.get("destination")) == programmatic.slugify(page.get("destination")):
                 return True
@@ -229,7 +246,7 @@ class HubTests(unittest.TestCase):
                 if not href.startswith("/") or href.startswith("//"):
                     continue
                 href = href.split("#", 1)[0].split("?", 1)[0]
-                if not href.startswith(("/best-places", "/between", "/destinations")) and href not in ("/",):
+                if not href.startswith(("/best-places", "/between", "/where-to-stay", "/destinations")) and href not in ("/",):
                     # Only the programmatic tree is walked past the first hop; other pages still count as found.
                     if depth[path] >= 1:
                         depth.setdefault(href, depth[path] + 1)
@@ -237,7 +254,7 @@ class HubTests(unittest.TestCase):
                 if href not in depth:
                     depth[href] = depth[path] + 1
                     queue.append(href)
-        targets = self.indexable_pages | self.indexable_hubs | {"/best-places", "/between"}
+        targets = self.indexable_pages | self.indexable_hubs | {"/best-places", "/between", "/where-to-stay"}
         missing = sorted(p for p in targets if depth.get(p, 99) > 3)
         self.assertEqual(missing, [], f"{len(missing)} indexable pages are more than 3 clicks from /")
 
@@ -256,7 +273,7 @@ class SitemapIndexTests(unittest.TestCase):
         self.assertIn("<sitemapindex", response.text)
         locs = re.findall(r"<sitemap><loc>([^<]+)</loc>", response.text)
         names = [loc.rsplit("/", 1)[-1] for loc in locs]
-        for name in ("landing.xml", "best-places.xml", "between.xml", "hubs.xml"):
+        for name in ("landing.xml", "best-places.xml", "between.xml", "where-to-stay.xml", "hubs.xml"):
             self.assertIn(name, names)
         self.assertEqual(len(re.findall(r"<lastmod>", response.text)), len(locs))
         seen = []
@@ -273,10 +290,15 @@ class SitemapIndexTests(unittest.TestCase):
     def test_child_sitemaps_hold_only_their_type_and_only_indexable_urls(self):
         best = self.client.get("/sitemaps/best-places.xml").text
         between = self.client.get("/sitemaps/between.xml").text
+        stay = self.client.get("/sitemaps/where-to-stay.xml").text
         hubs = self.client.get("/sitemaps/hubs.xml").text
+        by_kind = {"best-places": best, "between": between, "where-to-stay": stay}
         for page in programmatic.pages(verified_only=False):
             loc = f"<loc>{BASE}{page['path']}</loc>"
-            own = best if page["kind"] == "best-places" else between
+            own = by_kind[page["kind"]]
+            for other_kind, other in by_kind.items():
+                if other_kind != page["kind"]:
+                    self.assertNotIn(loc, other)
             with self.subTest(path=page["path"]):
                 if programmatic.is_verified(page):
                     self.assertIn(loc, own)

@@ -1,4 +1,4 @@
-"""Programmatic pages: /best-places/<slug> and /between/<slug>."""
+"""Programmatic pages: /best-places/<slug>, /between/<slug> and /where-to-stay/<slug>."""
 import html
 import httpx
 import json
@@ -85,14 +85,14 @@ class ProgrammaticDataTests(unittest.TestCase):
             geo = page["verification"]["geocoder"]
             self.assertIn("Nominatim", geo["provider"])
             self.assertTrue(geo["fetched_at"])
-            items = page.get("places") or page.get("stops")
+            items = page.get("places") or page.get("stops") or page.get("areas")
             for item in items:
                 with self.subTest(path=page["path"], place=item["name"]):
                     self.assertTrue(item["osm"]["id"])
                     self.assertIn(item["osm"]["type"], ("node", "way", "relation"))
                     self.assertTrue(-90 <= item["lat"] <= 90 and -180 <= item["lon"] <= 180)
             box = page["verification"].get("region_bbox")
-            if page["kind"] == "best-places" and box:
+            if page["kind"] in ("best-places", "where-to-stay") and box:
                 south, north, west, east = box
                 for item in items:
                     self.assertTrue(south - 0.06 <= item["lat"] <= north + 0.06, item["name"])
@@ -181,7 +181,8 @@ class ProgrammaticRouteTests(unittest.TestCase):
                     self.assertIn(entity["name"], visible)
                     self.assertIn(entity["acceptedAnswer"]["text"], visible)
                 items = next(node for node in nodes if node["@type"] == "ItemList")
-                expected = page.get("places") if page["kind"] == "best-places" else page.get("stops")
+                expected = {"best-places": page.get("places"), "between": page.get("stops"),
+                            "where-to-stay": page.get("areas")}[page["kind"]]
                 self.assertEqual(items["numberOfItems"], len(expected))
                 self.assertEqual([el["item"]["name"] for el in items["itemListElement"]], [p["name"] for p in expected])
                 for el in items["itemListElement"]:
@@ -264,12 +265,13 @@ class ProgrammaticRouteTests(unittest.TestCase):
 
     def test_no_collisions_with_existing_routes_slugs_or_redirects(self):
         ours = {"/best-places", "/best-places/{slug}", "/between", "/between/{slug}",
-                "/best-places/{slug}/page/{number:int}", "/between/{slug}/page/{number:int}"}
+                "/best-places/{slug}/page/{number:int}", "/between/{slug}/page/{number:int}",
+                "/where-to-stay", "/where-to-stay/{slug}", "/where-to-stay/{slug}/page/{number:int}"}
         for route in app.app.routes:
             path = getattr(route, "path", "")
             if path in ours:
                 continue
-            self.assertFalse(path.startswith(("/best-places", "/between")), path)
+            self.assertFalse(path.startswith(("/best-places", "/between", "/where-to-stay")), path)
         reserved = set(app.redirects()) | set(app.redirects().values()) | set(app.curated_slugs()) | set(app.legacy_slugs())
         for page in programmatic.load_pages().values():
             with self.subTest(path=page["path"]):
@@ -280,7 +282,7 @@ class ProgrammaticRouteTests(unittest.TestCase):
         for line in robots.splitlines():
             if line.lower().startswith("disallow:"):
                 rule = line.split(":", 1)[1].strip()
-                self.assertFalse("/best-places".startswith(rule) or "/between".startswith(rule), line)
+                self.assertFalse(any(p.startswith(rule) for p in ("/best-places", "/between", "/where-to-stay")), line)
 
     def test_hub_links_only_verified_pages(self):
         groups = app.destination_groups()
@@ -399,7 +401,7 @@ class NoRuntimeGeocodingTests(unittest.TestCase):
 
     def programmatic_paths(self):
         pages = programmatic.load_pages()
-        paths = ["/best-places", "/between"] + sorted(page["path"] for page in pages.values())
+        paths = ["/best-places", "/between", "/where-to-stay"] + sorted(page["path"] for page in pages.values())
         for hub in programmatic.hubs(indexable_only=False):
             if hub["children"] and hub.get("merged") is None:
                 paths += [p for p in programmatic.hub_paths(hub) if p not in paths]

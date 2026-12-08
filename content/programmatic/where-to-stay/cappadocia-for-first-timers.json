@@ -1,0 +1,160 @@
+{
+ "areas": [
+  {
+   "area": "Central Anatolia Region",
+   "geocoded_as": "Göreme, Nevşehir, Central Anatolia Region, 50180, Turkey",
+   "lat": 38.64209,
+   "lon": 34.82962,
+   "name": "Göreme",
+   "osm": {
+    "class": "boundary",
+    "id": 1774221,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The town in the middle of the valleys, where the balloons rise at dawn. Most cave hotels, tours and restaurants are here."
+  },
+  {
+   "area": "Central Anatolia Region",
+   "geocoded_as": "Uçhisar Beldesi, Nevşehir, Central Anatolia Region, Turkey",
+   "lat": 38.62938,
+   "lon": 34.80461,
+   "name": "Uçhisar",
+   "osm": {
+    "class": "boundary",
+    "id": 1774228,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A hilltop village around its rock castle, with quieter cave hotels and wide views over the valleys."
+  },
+  {
+   "area": "Central Anatolia Region",
+   "geocoded_as": "Ürgüp, Nevşehir, Central Anatolia Region, Turkey",
+   "lat": 38.59281,
+   "lon": 34.95946,
+   "name": "Ürgüp",
+   "osm": {
+    "class": "boundary",
+    "id": 281359,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A larger town with boutique cave hotels, wineries and more restaurants, a short drive from Göreme."
+  },
+  {
+   "area": "Central Anatolia Region",
+   "geocoded_as": "Ortahisar, Ortahisar Beldesi, Ürgüp, Nevşehir, Central Anatolia Region, 50650, Turkey",
+   "lat": 38.62146,
+   "lon": 34.86516,
+   "name": "Ortahisar",
+   "osm": {
+    "class": "place",
+    "id": 88129940,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A quiet village around its own rock castle, between Göreme and Ürgüp."
+  },
+  {
+   "area": "Central Anatolia Region",
+   "geocoded_as": "Avanos, Nevşehir, Central Anatolia Region, Turkey",
+   "lat": 38.87091,
+   "lon": 34.85367,
+   "name": "Avanos",
+   "osm": {
+    "class": "boundary",
+    "id": 281083,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A pottery town on the Kızılırmak river, calmer and often better value."
+  }
+ ],
+ "best_season": "April to June and September to October. Balloon flights run most of the year when the wind allows, and winters can bring snow.",
+ "country": "Turkey",
+ "country_codes": [
+  "tr"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Cappadocia",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Göreme: the town in the middle of the valleys, where the balloons rise at dawn. Most cave hotels, tours and restaurants are here. Other good areas are Uçhisar, Ürgüp, Ortahisar and Avanos.",
+   "question": "What is the best area to stay in Cappadocia for first timers?"
+  },
+  {
+   "answer": "The areas on this page are Göreme, Uçhisar, Ürgüp, Ortahisar and Avanos. Each one is on the map above with a note on why it fits a first visit.",
+   "question": "Where to stay in Cappadocia?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 32 km (20 mi) apart, between Ürgüp and Avanos. Göreme and Uçhisar are the closest pair, about 3 km apart.",
+   "question": "How far apart are these areas in Cappadocia?"
+  },
+  {
+   "answer": "April to June and September to October. Balloon flights run most of the year when the wind allows, and winters can bring snow.",
+   "question": "When is the best time to visit Cappadocia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cappadocia plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cappadocia?"
+  }
+ ],
+ "h1": "Where to Stay in Cappadocia for First Timers",
+ "hotels": [],
+ "intro": "Cappadocia's cave hotels are spread over a few small towns a short drive apart. Göreme is the classic first base, and the others trade convenience for quiet or views.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Cappadocia for First Timers: Göreme, Uçhisar, Ürgüp and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/cappadocia-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Cappadocia, Turkey"
+ },
+ "primary_query": "where to stay in cappadocia for first timers",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "cappadocia-for-first-timers",
+ "source_hash": "f9be0a40ac69ccfe",
+ "suggested_page": "where-to-stay-in-cappadocia-for-first-timers",
+ "supporting_queries": [
+  "where to stay in cappadocia"
+ ],
+ "title": "Where to Stay in Cappadocia for First Timers | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:07:36+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   38.2902503,
+   39.3836464,
+   34.2388048,
+   35.1664006
+  ],
+  "region_query": "Nevşehir",
+  "status": "verified"
+ }
+}

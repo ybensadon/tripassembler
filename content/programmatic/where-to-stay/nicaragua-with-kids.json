@@ -1,0 +1,155 @@
+{
+ "areas": [
+  {
+   "area": "Granada Department",
+   "geocoded_as": "Granada, Granada Department, 43000, Nicaragua",
+   "lat": 11.98,
+   "lon": -85.95,
+   "name": "Granada",
+   "osm": {
+    "class": "boundary",
+    "id": 5745675,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A colonial town on Lake Nicaragua with horse carriages, boat trips to the islets and easy streets to walk."
+  },
+  {
+   "area": "Rivas",
+   "geocoded_as": "San Juan del Sur, Rivas, 48600, Nicaragua",
+   "lat": 11.22,
+   "lon": -85.78,
+   "name": "San Juan del Sur",
+   "osm": {
+    "class": "boundary",
+    "id": 5743247,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A Pacific bay with surf schools and calmer beaches nearby, plus plenty of family-sized rentals."
+  },
+  {
+   "area": "Granada Department",
+   "geocoded_as": "Reserva Natural Laguna de Apoyo, El Guapinol, Diriá, Granada Department, 44200, Nicaragua",
+   "lat": 11.91317,
+   "lon": -86.03586,
+   "name": "Laguna de Apoyo",
+   "osm": {
+    "class": "boundary",
+    "id": 19370003,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A crater lake with warm, calm water and lakeside lodges, close to Granada."
+  },
+  {
+   "area": "",
+   "geocoded_as": "León, 21000, Nicaragua",
+   "lat": 12.4,
+   "lon": -86.87,
+   "name": "León",
+   "osm": {
+    "class": "boundary",
+    "id": 5721089,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A university city with churches to climb, museums and day trips to the volcanoes and the beach at Las Peñitas."
+  },
+  {
+   "area": "Rivas",
+   "geocoded_as": "Ometepe Island, Rivas, Nicaragua",
+   "lat": 11.49839,
+   "lon": -85.62554,
+   "name": "Ometepe",
+   "osm": {
+    "class": "place",
+    "id": 6409432,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An island of two volcanoes in Lake Nicaragua, with farm stays, swimming spots and short hikes."
+  }
+ ],
+ "best_season": "The dry season, roughly December to April, is the easiest with children. The green season from May brings afternoon rain.",
+ "country": "Nicaragua",
+ "country_codes": [
+  "ni"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Nicaragua",
+ "faqs": [
+  {
+   "answer": "For families with kids, start with Granada: a colonial town on Lake Nicaragua with horse carriages, boat trips to the islets and easy streets to walk. Other good areas are San Juan del Sur, Laguna de Apoyo, León and Ometepe.",
+   "question": "What is the best area to stay in Nicaragua with kids?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 177 km (110 mi) apart, between San Juan del Sur and León. Granada and Laguna de Apoyo are the closest pair, about 12 km apart.",
+   "question": "How far apart are these areas in Nicaragua?"
+  },
+  {
+   "answer": "The dry season, roughly December to April, is the easiest with children. The green season from May brings afternoon rain.",
+   "question": "When is the best time to visit Nicaragua?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Nicaragua plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Nicaragua?"
+  }
+ ],
+ "h1": "Best Places to Stay in Nicaragua for Families",
+ "hotels": [],
+ "intro": "Nicaragua suits families who like lakes, volcanoes and beaches. Pick two bases and keep the drives short between them.",
+ "kind": "where-to-stay",
+ "meta_description": "Best Places to Stay in Nicaragua for Families: Granada, San Juan del Sur, Laguna de Apoyo and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/nicaragua-with-kids",
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Nicaragua",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to stay in nicaragua for families",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "nicaragua-with-kids",
+ "source_hash": "1edea6b2e576161b",
+ "suggested_page": "where-to-stay-in-nicaragua-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Stay in Nicaragua for Families | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:07:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   10.7073945,
+   15.0902778,
+   -87.8958171,
+   -82.4767247
+  ],
+  "region_query": "Nicaragua",
+  "status": "verified"
+ }
+}

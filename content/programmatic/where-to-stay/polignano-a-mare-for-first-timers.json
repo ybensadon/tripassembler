@@ -1,0 +1,139 @@
+{
+ "areas": [
+  {
+   "area": "Apulia",
+   "geocoded_as": "Polignano a Mare, Bari, Apulia, 70044, Italy",
+   "lat": 40.99445,
+   "lon": 17.22249,
+   "name": "Old town",
+   "osm": {
+    "class": "boundary",
+    "id": 40908,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The historic centre on the cliffs, with whitewashed lanes, sea-view terraces and B&Bs above the water."
+  },
+  {
+   "area": "Apulia",
+   "geocoded_as": "Cala Monachile dal ponte, Ponte Lama Monachile, Centro storico, Polignano a Mare, Bari, Apulia, 70044, Italy",
+   "lat": 40.99556,
+   "lon": 17.21816,
+   "name": "Lama Monachile",
+   "osm": {
+    "class": "tourism",
+    "id": 3721531631,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The pebble cove under the old town, with stays a short walk from the swimming spot."
+  },
+  {
+   "area": "Apulia",
+   "geocoded_as": "San Vito, Polignano a Mare, Bari, Apulia, 70044, Italy",
+   "lat": 41.01305,
+   "lon": 17.19278,
+   "name": "San Vito",
+   "osm": {
+    "class": "place",
+    "id": 773317945,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A fishing hamlet north of town around an old abbey, quieter and by the water."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cala Paura, Rione Gelso, 70044, Italy",
+   "lat": 40.99896,
+   "lon": 17.21451,
+   "name": "Cala Paura",
+   "osm": {
+    "class": "natural",
+    "id": 614596463,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A small bay south of the centre, with apartments close to the sea and a calmer feel."
+  }
+ ],
+ "best_season": "May, June and September for swimming without the August crowds. July and August are the busiest.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Polignano a Mare",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Old town: the historic centre on the cliffs, with whitewashed lanes, sea-view terraces and B&Bs above the water. Other good areas are Lama Monachile, San Vito and Cala Paura.",
+   "question": "What is the best area to stay in Polignano a Mare for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 3 km (2 mi) apart, between Old town and San Vito. Old town and Lama Monachile are the closest pair, about 1 km apart.",
+   "question": "How far apart are these areas in Polignano a Mare?"
+  },
+  {
+   "answer": "May, June and September for swimming without the August crowds. July and August are the busiest.",
+   "question": "When is the best time to visit Polignano a Mare?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Polignano a Mare plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Polignano a Mare?"
+  }
+ ],
+ "h1": "Where to Stay in Polignano a Mare on a First Visit",
+ "hotels": [],
+ "intro": "Polignano a Mare is a small town on limestone cliffs over the Adriatic. Staying in or near the old town puts the cove, the viewpoints and the restaurants on foot.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Polignano a Mare on a First Visit: Old town, Lama Monachile, San Vito and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/polignano-a-mare-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Polignano a Mare, Italy"
+ },
+ "primary_query": "where to stay in polignano a mare",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "polignano-a-mare-for-first-timers",
+ "source_hash": "e0ec48912d856819",
+ "suggested_page": "where-to-stay-in-polignano-a-mare-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Polignano a Mare on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 4,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:10:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   40.895762,
+   41.0367715,
+   17.1404562,
+   17.2593045
+  ],
+  "region_query": "Polignano a Mare",
+  "status": "verified"
+ }
+}

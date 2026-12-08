@@ -21,7 +21,7 @@ CONTENT_DIR = os.path.join(ROOT_DIR, "content", "trips")
 LEGACY_DIR = os.path.join(ROOT_DIR, "legacy_pages")
 MANIFEST_PATH = os.path.join(ROOT_DIR, "content", "page_dates.json")
 PROGRAMMATIC_DIR = os.path.join(ROOT_DIR, "content", "programmatic")
-PROGRAMMATIC_KINDS = ("best-places", "between")
+PROGRAMMATIC_KINDS = ("best-places", "between", "where-to-stay")
 APP_PATH = os.path.join(ROOT_DIR, "app.py")
 TZ = ZoneInfo("America/Los_Angeles")
 

@@ -1,0 +1,390 @@
+# Stay batch 1 (Dec 8, 2026): /where-to-stay/{location}-{criterion} pages.
+# The first 18 topics are the intent=where-to-stay rows in queries-1000.csv (20 rows, deduped by
+# destination). Rows with no criterion ("where to stay in X") use first-timers. The last 4
+# (source: starter) are starter topics for destinations where TripAssembler trips already list
+# hotels with an official site, so the page can show example hotels from that data.
+# Format: "- Area {geocoder query} :: why it fits"; "hotels: Name @ Area | ..." names hotels that
+# must already exist in content/trips/*.json with an official link (others are dropped).
+
+== where-to-stay-in-kakheti-for-first-timers
+query: where to stay in kakheti
+source: autocomplete
+destination: Kakheti
+country: Georgia
+cc: ge
+region: Kakheti
+criteria: first-timers
+h1: Where to Stay in Kakheti on a First Visit
+season: May to October. The grape harvest, rtveli, runs from mid-September into October and is the busiest time in the wine villages.
+intro: Kakheti is Georgia's wine region, a long valley under the Greater Caucasus. Pick one base and day-trip to wineries, monasteries and hill towns.
+- Sighnaghi :: A walled hilltop town above the Alazani Valley with guesthouses, wine bars and wide views of the Caucasus. The easiest first base.
+- Telavi :: The region's main town, with the widest choice of hotels, a busy market and minibuses out to the villages and monasteries.
+- Tsinandali :: A village around the Chavchavadze estate and its gardens, a short ride from Telavi, with wine-focused hotels.
+- Kvareli :: At the foot of the mountains near Lake Ilia and wine tunnels cut into the hills. Quieter, with resort-style stays.
+- Gurjaani :: In the middle of the valley between Sighnaghi and Telavi, with family wineries and simple guesthouses.
+
+== where-to-stay-in-taiwan-for-first-timers
+query: where to stay in taiwan for first timers
+source: autocomplete
+destination: Taiwan
+country: Taiwan
+cc: tw
+region: Taiwan
+criteria: first-timers
+h1: Where to Stay in Taiwan for First Timers
+season: October to April is cooler and drier in the north. Summer is hot and humid, and typhoons are most likely from July to September.
+intro: Most first trips to Taiwan split the nights between Taipei and one or two other bases down the west coast or on the east side, linked by high-speed rail and trains.
+- Taipei :: The capital and the easiest landing: an MRT that goes everywhere, night markets, Taipei 101 and day trips to Jiufen and Beitou.
+- Tainan :: The old capital, full of temples, lanes and street food. A good second base on the high-speed rail line.
+- Taichung :: A central city on the high-speed rail, handy for Sun Moon Lake and the mountains.
+- Hualien {Hualien City} :: The east-coast base for Taroko Gorge, reached by train along the Pacific.
+- Kaohsiung :: A relaxed harbour city in the south with a waterfront, art districts and the ferry to Cijin.
+- Sun Moon Lake :: A mountain lake with lakeside hotels, cycle paths and boat crossings, for a night or two out of the cities.
+
+== where-to-stay-in-atacama-desert-for-first-timers
+query: where to stay in atacama desert
+source: autocomplete
+destination: Atacama Desert
+country: Chile
+cc: cl
+region: Antofagasta Region
+criteria: first-timers
+h1: Where to Stay in the Atacama Desert on a First Visit
+season: Clear skies most of the year. Nights are cold at altitude, and summer (January and February) can bring rain to the high plateau.
+intro: Almost every Atacama trip uses San Pedro as the base, because the tours to the geysers, lagoons and salt flats leave from there. A few villages make quieter alternatives.
+- San Pedro de Atacama :: The adobe village where nearly every tour starts, with the most lodges, hostels and restaurants. The natural first base.
+- Toconao :: A small oasis village south of San Pedro on the road to the lagoons, with a handful of simple places to stay.
+- Calama :: The city with the airport, roughly an hour and a half by road from San Pedro. Practical for a late arrival or an early flight.
+- Socaire :: A high village on the way to the altiplanic lagoons, with community-run lodging and quiet nights.
+- Peine :: A village on the edge of the Salar de Atacama near its salt lagoons, far from the busy tour circuit.
+
+== where-to-stay-in-prizren-for-first-timers
+query: where to stay in prizren kosovo
+source: autocomplete
+destination: Prizren
+country: Kosovo
+cc: xk
+region: District of Prizren
+criteria: first-timers
+h1: Where to Stay in Prizren, Kosovo on a First Visit
+season: May to September. Dokufest, the documentary film festival, fills the town in August.
+intro: Prizren is small and walkable, an Ottoman-era old town along the Bistrica river under a hilltop fortress. Stay close to the stone bridge and everything is on foot.
+- Old town {Qyteti Historik, Prizren} :: The historic centre around Shadërvan square and the stone bridge, with guesthouses a few steps from the mosques and cafés.
+- Marash {Marash, Prizren} :: A leafy riverside quarter upstream from the centre, quieter at night and still a short walk in.
+- Ortakoll {Ortakoll, Prizren} :: A residential area across the river with newer hotels and easier parking.
+- Prevalla {Prevallë} :: A mountain village in the Sharr range above Prizren, for cooler nights and hiking.
+
+== where-to-stay-in-lofoten-for-first-timers
+query: where to stay in lofoten
+source: autocomplete
+destination: Lofoten
+country: Norway
+cc: no
+region: Nordland
+criteria: first-timers
+h1: Where to Stay in Lofoten on a First Visit
+season: June to August for the midnight sun and hiking. September to March for northern lights, with short days in midwinter.
+intro: Lofoten is a chain of islands joined by bridges and tunnels, and most stays are in fishing cabins called rorbuer. Two bases, one east and one west, cover it well.
+- Reine :: The postcard village in the west, ringed by peaks, with rorbuer on the water and trailheads close by.
+- Ballstad :: A fishing village on Vestvågøy with rorbuer around the harbour, central for the beaches and both ends of the islands.
+- Svolvær :: The largest town, with the most hotels and restaurants and the ferry and airport links. A practical eastern base.
+- Henningsvær :: A fishing village spread over small islands south of Svolvær, with galleries, cafés and harbour-side stays.
+- Leknes :: The central town with an airport and shops, a short drive from beaches like Haukland and Uttakleiv.
+
+== where-to-stay-in-mongolia-for-first-timers
+query: where to stay in mongolia
+source: autocomplete
+destination: Mongolia
+country: Mongolia
+cc: mn
+region: Mongolia
+criteria: first-timers
+h1: Where to Stay in Mongolia on a First Visit
+season: June to September for the steppe and ger camps; Naadam festival is in July. Winters are very cold and many camps close.
+intro: A first Mongolia trip usually starts with a few nights in Ulaanbaatar, then moves to ger camps in the countryside. Distances are long, so pick one or two regions.
+- Ulaanbaatar :: The capital, with every kind of hotel, the museums and Gandan Monastery. Where every trip starts and ends.
+- Gorkhi-Terelj National Park :: Granite hills and forest a short drive from the capital, with many ger camps. The easiest first night in a ger.
+- Kharkhorin :: The site of the old imperial capital and Erdene Zuu Monastery in the Orkhon Valley, with ger camps nearby.
+- Khövsgöl Lake {Lake Khuvsgul} :: A huge clear lake in the far north, with lakeside ger camps, horse riding and reindeer herders.
+- Dalanzadgad :: The gateway town for the Gobi, close to the dunes, canyons and the flaming cliffs.
+
+== where-to-stay-in-ulaanbaatar-for-first-timers
+query: where to stay in ulaanbaatar
+source: autocomplete
+destination: Ulaanbaatar
+country: Mongolia
+cc: mn
+region: Ulaanbaatar
+criteria: first-timers
+h1: Where to Stay in Ulaanbaatar on a First Visit
+season: June to September. Winters are long and very cold, and smog can be heavy in the coldest months.
+intro: Ulaanbaatar is spread out and the traffic is slow, so staying near Sükhbaatar Square puts the museums, restaurants and tour pickups on foot.
+- Sükhbaatar District {Sükhbaatar, Ulaanbaatar} :: The centre around the main square, with most hotels, the National Museum and Peace Avenue on foot.
+- Chingeltei District {Chingeltei, Ulaanbaatar} :: Just northwest of the square, with mid-range hotels and a short walk to the centre.
+- Bayangol District {Bayangol, Ulaanbaatar} :: West of the centre near Gandan Monastery, with good-value hotels.
+- Khan-Uul District {Khan-Uul, Ulaanbaatar} :: South of the river around Zaisan, with newer hotels and towers, closer to the airport road.
+- Bayanzürkh District {Bayanzürkh, Ulaanbaatar} :: East of the centre, with apartments and hotels on the way out toward Terelj.
+
+== where-to-stay-in-cappadocia-for-first-timers
+query: where to stay in cappadocia for first timers
+also: where to stay in cappadocia
+source: autocomplete
+destination: Cappadocia
+country: Turkey
+cc: tr
+region: Nevşehir
+criteria: first-timers
+h1: Where to Stay in Cappadocia for First Timers
+season: April to June and September to October. Balloon flights run most of the year when the wind allows, and winters can bring snow.
+intro: Cappadocia's cave hotels are spread over a few small towns a short drive apart. Göreme is the classic first base, and the others trade convenience for quiet or views.
+- Göreme :: The town in the middle of the valleys, where the balloons rise at dawn. Most cave hotels, tours and restaurants are here.
+- Uçhisar :: A hilltop village around its rock castle, with quieter cave hotels and wide views over the valleys.
+- Ürgüp :: A larger town with boutique cave hotels, wineries and more restaurants, a short drive from Göreme.
+- Ortahisar :: A quiet village around its own rock castle, between Göreme and Ürgüp.
+- Avanos :: A pottery town on the Kızılırmak river, calmer and often better value.
+
+== where-to-stay-in-asturias-for-first-timers
+query: where to stay in asturias spain
+also: where to stay in asturias
+source: autocomplete
+destination: Asturias
+country: Spain
+cc: es
+region: Asturias
+criteria: first-timers
+h1: Where to Stay in Asturias, Spain on a First Visit
+season: June to September for the warmest weather. Expect rain at any time of year; it is why the region is so green.
+intro: Asturias mixes green mountains, fishing villages and two lively cities. A first trip works well with one city night and one base near the Picos de Europa or the coast.
+- Oviedo :: The compact old capital, with pre-Romanesque churches, cider houses and good train and bus links.
+- Gijón :: A seaside city with a town beach, a lively old fishing quarter and cider bars.
+- Cangas de Onís :: The gateway to the Picos de Europa and Covadonga, with its Roman-style bridge.
+- Llanes :: A harbour town on the east coast near small cove beaches and coastal walks.
+- Cudillero :: A fishing village of coloured houses stacked around a tiny port.
+- Ribadesella :: A river-mouth town with a beach and the Tito Bustillo cave.
+
+== where-to-stay-in-nicaragua-with-kids
+query: best places to stay in nicaragua for families
+source: autocomplete
+destination: Nicaragua
+country: Nicaragua
+cc: ni
+region: Nicaragua
+criteria: kids
+h1: Best Places to Stay in Nicaragua for Families
+season: The dry season, roughly December to April, is the easiest with children. The green season from May brings afternoon rain.
+intro: Nicaragua suits families who like lakes, volcanoes and beaches. Pick two bases and keep the drives short between them.
+- Granada :: A colonial town on Lake Nicaragua with horse carriages, boat trips to the islets and easy streets to walk.
+- San Juan del Sur :: A Pacific bay with surf schools and calmer beaches nearby, plus plenty of family-sized rentals.
+- Laguna de Apoyo :: A crater lake with warm, calm water and lakeside lodges, close to Granada.
+- León :: A university city with churches to climb, museums and day trips to the volcanoes and the beach at Las Peñitas.
+- Ometepe {Isla de Ometepe} :: An island of two volcanoes in Lake Nicaragua, with farm stays, swimming spots and short hikes.
+
+== where-to-stay-in-madagascar-for-first-timers
+query: where to stay in madagascar for first time
+source: autocomplete
+destination: Madagascar
+country: Madagascar
+cc: mg
+region: Madagascar
+criteria: first-timers
+h1: Where to Stay in Madagascar for First Time Visitors
+season: April to November is the dry season. The cyclone season runs from January to March, especially on the east coast.
+intro: Madagascar is big and its roads are slow, so a first trip picks a few bases along one route rather than trying to see the whole island.
+- Antananarivo :: The capital and arrival point, with hilltop hotels near the old town and the Rova.
+- Andasibe :: Rainforest a few hours east of the capital, with lodges by the reserves where indri lemurs live.
+- Morondava :: A west-coast town near the Avenue of the Baobabs, the base for that road and the Tsingy.
+- Ranomafana :: A town by a rainforest national park in the southern highlands, with lodges and night walks.
+- Ranohira {Ranohira} :: The village at the edge of Isalo National Park, with lodges among the sandstone.
+- Nosy Be :: An island off the northwest coast with beach hotels, a good place to end a trip.
+
+== where-to-stay-in-kosovo-for-first-timers
+query: where to stay in kosovo
+source: autocomplete
+destination: Kosovo
+country: Kosovo
+cc: xk
+region: Kosovo
+criteria: first-timers
+h1: Where to Stay in Kosovo on a First Visit
+season: May to September for warm weather and mountain walks. Winters are cold, with snow in the mountains.
+intro: Kosovo is small enough to see from two or three bases. Most first trips pair the capital with Prizren and a night near the mountains.
+- Pristina :: The capital, with cafés, museums and the most hotels. A practical arrival base.
+- Prizren :: An Ottoman-era old town under a fortress, the most atmospheric place to stay.
+- Peja :: A town at the mouth of the Rugova Gorge, the base for hiking and the Patriarchate monastery.
+- Gjakova :: A town with a restored old bazaar and a slower pace, between Peja and Prizren.
+- Brezovica :: A mountain resort in the Sharr range for skiing in winter and walks in summer.
+
+== where-to-stay-in-tajikistan-for-first-timers
+query: where to stay in tajikistan
+source: autocomplete
+destination: Tajikistan
+country: Tajikistan
+cc: tj
+region: Tajikistan
+criteria: first-timers
+h1: Where to Stay in Tajikistan on a First Visit
+season: June to September for the mountains and the Pamir Highway. Spring and autumn suit Dushanbe and the lowland towns.
+intro: Tajikistan is mountains almost everywhere. A first trip starts in Dushanbe and then heads to the Fann Mountains or along the Pamir Highway, staying in homestays.
+- Dushanbe :: The capital, with tree-lined avenues, hotels and the transport for every route into the mountains.
+- Khujand :: The northern city on the Syr Darya, with a big bazaar, near the border with Uzbekistan.
+- Panjakent :: A town near the ruins of ancient Sogdian Panjakent, the base for the Seven Lakes.
+- Iskanderkul :: A turquoise mountain lake in the Fann Mountains with a few guesthouses and camps on its shore.
+- Khorog {Khorugh} :: The main town on the Pamir Highway, with guesthouses and a botanical garden above the river.
+- Murghob :: A high-plateau town on the eastern Pamir Highway, with simple homestays.
+
+== where-to-stay-in-polignano-a-mare-for-first-timers
+query: where to stay in polignano a mare
+source: autocomplete
+destination: Polignano a Mare
+country: Italy
+cc: it
+region: Polignano a Mare
+criteria: first-timers
+h1: Where to Stay in Polignano a Mare on a First Visit
+season: May, June and September for swimming without the August crowds. July and August are the busiest.
+intro: Polignano a Mare is a small town on limestone cliffs over the Adriatic. Staying in or near the old town puts the cove, the viewpoints and the restaurants on foot.
+- Old town {Polignano a Mare} :: The historic centre on the cliffs, with whitewashed lanes, sea-view terraces and B&Bs above the water.
+- Lama Monachile {Cala Lama Monachile} :: The pebble cove under the old town, with stays a short walk from the swimming spot.
+- San Vito {San Vito, Polignano a Mare} :: A fishing hamlet north of town around an old abbey, quieter and by the water.
+- Cala Paura :: A small bay south of the centre, with apartments close to the sea and a calmer feel.
+
+== where-to-stay-in-crete-with-kids
+query: where to stay in crete for families
+source: autocomplete
+destination: Crete
+country: Greece
+cc: gr
+region: Crete
+criteria: kids
+h1: Where to Stay in Crete for Families
+season: May, June and September for warm sea without peak heat. July and August are hot and busy.
+intro: Crete is big, so families do best with one or two bases near sandy beaches and short drives to sights like Knossos or the old harbours.
+- Rethymno :: A long sandy town beach next to a walkable Venetian old town and fortress.
+- Platanias :: A beach resort west of Chania with shallow sand, family hotels and day trips to Balos.
+- Chania :: A Venetian harbour town with beaches a short drive away and plenty of apartments.
+- Georgioupoli :: A quieter resort with a long beach and a small lake with turtles nearby.
+- Elounda :: A calm bay in the east with resort hotels and boat trips to Spinalonga.
+
+== where-to-stay-in-cape-verde-with-kids
+query: best place to stay in cape verde for families
+source: autocomplete
+destination: Cape Verde
+country: Cape Verde
+cc: cv
+region: Cape Verde
+criteria: kids
+h1: Best Place to Stay in Cape Verde for Families
+season: Warm all year. November to June is the dry, sunny season; August to October can bring rain.
+intro: Cape Verde is a chain of islands, and families mostly choose between the sandy, resort islands and the greener islands for walks and towns.
+- Santa Maria {Santa Maria, Sal} :: The beach town on Sal, with a long sandy bay, a pier, resorts and short airport transfers.
+- Sal Rei {Sal Rei, Boa Vista} :: The small main town on Boa Vista, near wide beaches and dunes.
+- Mindelo :: A colourful port city on São Vicente with music, cafés and a town beach.
+- Tarrafal {Tarrafal} :: A sheltered bay at the north of Santiago, with calm water for swimming.
+- Ponta do Sol {Ponta do Sol, Santo Antão} :: A seaside village on Santo Antão, the island for valley walks.
+
+== where-to-stay-in-belgrade-for-first-timers
+query: where to stay in belgrade serbia
+source: autocomplete
+destination: Belgrade
+country: Serbia
+cc: rs
+region: Belgrade
+criteria: first-timers
+h1: Where to Stay in Belgrade, Serbia on a First Visit
+season: April to June and September to October. Summers are hot, and the river clubs are busiest then.
+intro: Belgrade sits where the Sava meets the Danube. A first visit is easiest from the old centre, with the fortress, Knez Mihailova and the cafés on foot.
+- Stari Grad {Stari Grad, Belgrade} :: The old centre around Knez Mihailova Street and Kalemegdan fortress, with the most hotels.
+- Dorćol {Dorćol, Belgrade} :: The old quarter running down to the Danube, with cafés, bars and apartments.
+- Vračar {Vračar, Belgrade} :: A leafy residential district around the Church of Saint Sava, with restaurants and calmer nights.
+- Savamala {Savamala, Belgrade} :: The riverside area on the Sava, near the main squares and the waterfront.
+- Zemun {Zemun, Belgrade} :: A former separate town on the Danube with a riverside promenade, fish restaurants and Gardoš tower.
+- Novi Beograd {New Belgrade} :: Across the Sava, with business hotels, big shopping centres and the river clubs.
+
+== where-to-stay-in-sapa-for-first-timers
+query: where to stay in sapa for first timers
+source: autocomplete
+destination: Sapa
+country: Vietnam
+cc: vn
+region: Lào Cai
+criteria: first-timers
+h1: Where to Stay in Sapa for First Timers
+season: March to May and September to November for clear views and terraces; September is harvest time. Winters can be cold and foggy.
+intro: Sapa is a mountain town among rice terraces in northern Vietnam. Most first visits mix a night or two in town with a homestay in one of the valley villages.
+- Sa Pa {Sa Pa} :: The town itself, with hotels, the market and every trek and bus leaving from here.
+- Ta Van {Tả Van} :: A valley village of homestays among the terraces, reached on foot or by road from town.
+- Cat Cat {Cát Cát} :: A village just below town by a waterfall, easy to reach on foot.
+- Lao Chai {Lao Chải, Sa Pa} :: A village on the trek down the Muong Hoa valley, with simple homestays.
+- Ban Ho {Bản Hồ} :: A quieter village further down the valley, with streams and a slower pace.
+
+== where-to-stay-in-amsterdam-for-first-timers
+query: where to stay in amsterdam for first timers
+source: starter
+destination: Amsterdam
+country: Netherlands
+cc: nl
+region: Amsterdam
+criteria: first-timers
+h1: Where to Stay in Amsterdam for First Timers
+season: April to May for tulips and spring light, and June to September for long evenings. Winters are grey but quieter.
+intro: Amsterdam is compact, and the best first base is inside or just outside the ring of canals, where the museums, cafés and canal walks are all on foot or a short tram ride.
+- Canal Ring {Grachtengordel-West} :: The 17th-century canals at the heart of the city, with canal-house hotels and the Nine Streets for shopping.
+- Jordaan :: A neighbourhood of narrow canals, brown cafés and markets, just west of the Canal Ring.
+- Museumkwartier :: Around the Rijksmuseum, the Van Gogh Museum and Vondelpark, calmer and close to the trams.
+- De Pijp :: A lively area south of the centre with the Albert Cuyp market and plenty of restaurants.
+- Oud-West :: A residential area by Vondelpark with cafés, the Foodhallen and good tram links.
+hotels: Pulitzer Amsterdam @ Canal Ring | Hotel Estheréa @ Canal Ring | The Hoxton, Amsterdam @ Canal Ring
+
+== where-to-stay-in-london-for-couples
+query: where to stay in london for couples
+source: starter
+destination: London
+country: United Kingdom
+cc: gb
+region: Greater London
+criteria: couples-romantic
+h1: Where to Stay in London for Couples
+season: May to September for long evenings in the parks. December brings lights and markets; spring and autumn are quieter.
+intro: London is huge, so for a couple the right area matters more than the hotel. These neighbourhoods are central, walkable and good for evenings out together.
+- Mayfair :: Elegant streets between Hyde Park and Green Park, with grand hotels, galleries and quiet squares.
+- Covent Garden :: The theatre district, a short walk from the Strand, the river and Soho's restaurants.
+- Marylebone :: A village-like high street with bookshops and restaurants, close to Regent's Park.
+- Notting Hill :: Pastel streets, Portobello Road and small hotels, a calmer base west of the centre.
+- South Bank :: Along the Thames from the London Eye to Tate Modern, with river walks and theatres.
+hotels: The Savoy @ Covent Garden | Four Seasons Hotel London at Park Lane @ Mayfair | Claridge's @ Mayfair
+
+== where-to-stay-in-kyoto-for-couples
+query: where to stay in kyoto for couples
+source: starter
+destination: Kyoto
+country: Japan
+cc: jp
+region: Kyoto
+criteria: couples-romantic
+h1: Where to Stay in Kyoto for Couples
+season: Late March to early April for cherry blossoms and November for autumn colour, both busy. Early mornings are the quiet time all year.
+intro: Kyoto rewards early starts and evening walks. For a couple, staying near the temples and old lanes means the city is yours before and after the day crowds.
+- Higashiyama {Higashiyama Ward, Kyoto} :: The temple district along the eastern hills, with stone lanes, Kiyomizu-dera and quiet evenings.
+- Gion :: The old geisha district by the Kamo River, with wooden teahouses and lantern-lit streets.
+- Nakagyo {Nakagyo Ward, Kyoto} :: The central area by the river and Nishiki Market, with ryokan and easy transport.
+- Arashiyama :: The western district of the bamboo grove and river, peaceful once the day visitors leave.
+- Kita {Kita Ward, Kyoto} :: The northern hills around Kinkaku-ji, green and secluded.
+hotels: Four Seasons Hotel Kyoto @ Higashiyama | Aman Kyoto @ Kita
+
+== where-to-stay-in-prague-for-couples
+query: where to stay in prague for couples
+source: starter
+destination: Prague
+country: Czech Republic
+cc: cz
+region: Prague
+criteria: couples-romantic
+h1: Where to Stay in Prague for Couples
+season: April to June and September to October. December brings the Christmas markets; summer is the busiest.
+intro: Prague's old districts sit on either side of the Vltava, joined by Charles Bridge. Staying close to the river makes early-morning and late-evening walks easy.
+- Malá Strana {Malá Strana, Prague} :: The baroque quarter under the castle, with cobbled lanes, gardens and quiet evenings.
+- Old Town {Staré Město, Prague} :: Around the Old Town Square and the river, with grand hotels and Charles Bridge a few steps away.
+- Hradčany :: The castle district at the top of the hill, with views over the roofs and peaceful nights.
+- Josefov :: The old Jewish quarter between the square and the river, with elegant streets.
+- Vinohrady :: A residential district of cafés, wine bars and parks, a short tram ride from the centre.
+hotels: Four Seasons Hotel Prague @ Old Town

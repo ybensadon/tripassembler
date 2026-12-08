@@ -1,0 +1,171 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Lesser Town, obvod Praha 1, Prague, Czechia",
+   "lat": 50.08646,
+   "lon": 14.40227,
+   "name": "Malá Strana",
+   "osm": {
+    "class": "boundary",
+    "id": 433401,
+    "kind": "cadastral",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The baroque quarter under the castle, with cobbled lanes, gardens and quiet evenings."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Old Town, obvod Praha 1, Prague, Czechia",
+   "lat": 50.08612,
+   "lon": 14.41878,
+   "name": "Old Town",
+   "osm": {
+    "class": "boundary",
+    "id": 428812,
+    "kind": "cadastral",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Around the Old Town Square and the river, with grand hotels and Charles Bridge a few steps away."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hradčany, obvod Praha 1, Prague, Czechia",
+   "lat": 50.08879,
+   "lon": 14.3916,
+   "name": "Hradčany",
+   "osm": {
+    "class": "boundary",
+    "id": 429456,
+    "kind": "cadastral",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The castle district at the top of the hill, with views over the roofs and peaceful nights."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jewish quarter, Josefov, obvod Praha 1, Prague, Czechia",
+   "lat": 50.08975,
+   "lon": 14.4181,
+   "name": "Josefov",
+   "osm": {
+    "class": "boundary",
+    "id": 428844,
+    "kind": "cadastral",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The old Jewish quarter between the square and the river, with elegant streets."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Vinohrady, obvod Praha 3, Prague, Czechia",
+   "lat": 50.07602,
+   "lon": 14.45819,
+   "name": "Vinohrady",
+   "osm": {
+    "class": "boundary",
+    "id": 428841,
+    "kind": "cadastral",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A residential district of cafés, wine bars and parks, a short tram ride from the centre."
+  }
+ ],
+ "best_season": "April to June and September to October. December brings the Christmas markets; summer is the busiest.",
+ "country": "Czech Republic",
+ "country_codes": [
+  "cz"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Prague",
+ "faqs": [
+  {
+   "answer": "For couples, start with Malá Strana: the baroque quarter under the castle, with cobbled lanes, gardens and quiet evenings. Other good areas are Old Town, Hradčany, Josefov and Vinohrady.",
+   "question": "What is the best area to stay in Prague for couples?"
+  },
+  {
+   "answer": "Our Prague trips include Four Seasons Hotel Prague (Old Town). Each one links to its official site, where you can check current rates and rooms.",
+   "question": "Which hotels in Prague appear in TripAssembler trips?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 5 km (3 mi) apart, between Hradčany and Vinohrady. Old Town and Josefov are the closest pair, about 1 km apart.",
+   "question": "How far apart are these areas in Prague?"
+  },
+  {
+   "answer": "April to June and September to October. December brings the Christmas markets; summer is the busiest.",
+   "question": "When is the best time to visit Prague?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Prague plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Prague?"
+  }
+ ],
+ "h1": "Where to Stay in Prague for Couples",
+ "hotels": [
+  {
+   "area": "Old Town",
+   "name": "Four Seasons Hotel Prague",
+   "source": {
+    "path": "/pages/prague-hotels-with-a-spa-pool.html",
+    "title": "Prague Hotel Spa Pools: Four Seasons, Mandarin, Alchymist",
+    "trip": "prague-hotels-with-a-spa-pool"
+   },
+   "trip_area": "Vltava, by Charles Bridge",
+   "url": "https://www.fourseasons.com/prague/"
+  }
+ ],
+ "intro": "Prague's old districts sit on either side of the Vltava, joined by Charles Bridge. Staying close to the river makes early-morning and late-evening walks easy.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Prague for Couples: Malá Strana, Old Town, Hradčany and more, with why each area fits, a map and example hotels.",
+ "path": "/where-to-stay/prague-for-couples",
+ "plan": {
+  "interests": "romantic",
+  "where": "Prague, Czech Republic",
+  "who": "Couple"
+ },
+ "primary_query": "where to stay in prague for couples",
+ "query_source": "starter",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "prague-for-couples",
+ "source_hash": "44965258c9c42678",
+ "suggested_page": "where-to-stay-in-prague-for-couples",
+ "supporting_queries": [],
+ "title": "Where to Stay in Prague for Couples | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:10:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   49.9419006,
+   50.1774302,
+   14.2244355,
+   14.7067867
+  ],
+  "region_query": "Prague",
+  "status": "verified"
+ }
+}

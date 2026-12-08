@@ -1,0 +1,154 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Sighnaghi, Signagi Municipality, Kakheti, Georgia",
+   "lat": 41.61899,
+   "lon": 45.92281,
+   "name": "Sighnaghi",
+   "osm": {
+    "class": "place",
+    "id": 16768135,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A walled hilltop town above the Alazani Valley with guesthouses, wine bars and wide views of the Caucasus. The easiest first base."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Telavi, Telavi Municipality, Kakheti, Georgia",
+   "lat": 41.91972,
+   "lon": 45.47032,
+   "name": "Telavi",
+   "osm": {
+    "class": "boundary",
+    "id": 8374133,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The region's main town, with the widest choice of hotels, a busy market and minibuses out to the villages and monasteries."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Tsinandali, Telavi Municipality, Kakheti, Georgia",
+   "lat": 41.89414,
+   "lon": 45.57254,
+   "name": "Tsinandali",
+   "osm": {
+    "class": "place",
+    "id": 61843057,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A village around the Chavchavadze estate and its gardens, a short ride from Telavi, with wine-focused hotels."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kvareli, Kvareli Municipality, Kakheti, 4800, Georgia",
+   "lat": 41.94822,
+   "lon": 45.81396,
+   "name": "Kvareli",
+   "osm": {
+    "class": "place",
+    "id": 31970772,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "At the foot of the mountains near Lake Ilia and wine tunnels cut into the hills. Quieter, with resort-style stays."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gurjaani, Gurjaani Municipality, Kakheti, Georgia",
+   "lat": 41.74638,
+   "lon": 45.79467,
+   "name": "Gurjaani",
+   "osm": {
+    "class": "place",
+    "id": 74688344,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "In the middle of the valley between Sighnaghi and Telavi, with family wineries and simple guesthouses."
+  }
+ ],
+ "best_season": "May to October. The grape harvest, rtveli, runs from mid-September into October and is the busiest time in the wine villages.",
+ "country": "Georgia",
+ "country_codes": [
+  "ge"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Kakheti",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Sighnaghi: a walled hilltop town above the Alazani Valley with guesthouses, wine bars and wide views of the Caucasus. The easiest first base. Other good areas are Telavi, Tsinandali, Kvareli and Gurjaani.",
+   "question": "What is the best area to stay in Kakheti for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 50 km (31 mi) apart, between Sighnaghi and Telavi. Telavi and Tsinandali are the closest pair, about 9 km apart.",
+   "question": "How far apart are these areas in Kakheti?"
+  },
+  {
+   "answer": "May to October. The grape harvest, rtveli, runs from mid-September into October and is the busiest time in the wine villages.",
+   "question": "When is the best time to visit Kakheti?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kakheti plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kakheti?"
+  }
+ ],
+ "h1": "Where to Stay in Kakheti on a First Visit",
+ "hotels": [],
+ "intro": "Kakheti is Georgia's wine region, a long valley under the Greater Caucasus. Pick one base and day-trip to wineries, monasteries and hill towns.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Kakheti on a First Visit: Sighnaghi, Telavi, Tsinandali and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/kakheti-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Kakheti, Georgia"
+ },
+ "primary_query": "where to stay in kakheti",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "kakheti-for-first-timers",
+ "source_hash": "c868e11ec1bba512",
+ "suggested_page": "where-to-stay-in-kakheti-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Kakheti on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:06:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   41.0551284,
+   42.5739678,
+   45.0258475,
+   46.7365373
+  ],
+  "region_query": "Kakheti",
+  "status": "verified"
+ }
+}

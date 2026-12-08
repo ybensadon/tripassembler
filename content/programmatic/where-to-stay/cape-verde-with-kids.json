@@ -1,0 +1,155 @@
+{
+ "areas": [
+  {
+   "area": "Sal",
+   "geocoded_as": "Santa Maria, Sal, 4111, Cape Verde",
+   "lat": 16.59869,
+   "lon": -22.90503,
+   "name": "Santa Maria",
+   "osm": {
+    "class": "landuse",
+    "id": 14592144,
+    "kind": "residential",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The beach town on Sal, with a long sandy bay, a pier, resorts and short airport transfers."
+  },
+  {
+   "area": "Boa Vista",
+   "geocoded_as": "Sal Rei, Boa Vista, 5110, Cape Verde",
+   "lat": 16.17597,
+   "lon": -22.91698,
+   "name": "Sal Rei",
+   "osm": {
+    "class": "place",
+    "id": 2444366506,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The small main town on Boa Vista, near wide beaches and dunes."
+  },
+  {
+   "area": "São Vicente",
+   "geocoded_as": "Mindelo, São Vicente, 2110, Cape Verde",
+   "lat": 16.88731,
+   "lon": -24.98641,
+   "name": "Mindelo",
+   "osm": {
+    "class": "place",
+    "id": 146154210,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A colourful port city on São Vicente with music, cafés and a town beach."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Tarrafal, 7110, Cape Verde",
+   "lat": 15.26645,
+   "lon": -23.72273,
+   "name": "Tarrafal",
+   "osm": {
+    "class": "boundary",
+    "id": 4021580,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A sheltered bay at the north of Santiago, with calm water for swimming."
+  },
+  {
+   "area": "Ribeira Grande",
+   "geocoded_as": "Ponta do Sol, Ribeira Grande, 1120, Cape Verde",
+   "lat": 17.20133,
+   "lon": -25.09105,
+   "name": "Ponta do Sol",
+   "osm": {
+    "class": "place",
+    "id": 1981553763,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A seaside village on Santo Antão, the island for valley walks."
+  }
+ ],
+ "best_season": "Warm all year. November to June is the dry, sunny season; August to October can bring rain.",
+ "country": "Cape Verde",
+ "country_codes": [
+  "cv"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Cape Verde",
+ "faqs": [
+  {
+   "answer": "For families with kids, start with Santa Maria: the beach town on Sal, with a long sandy bay, a pier, resorts and short airport transfers. Other good areas are Sal Rei, Mindelo, Tarrafal and Ponta do Sol.",
+   "question": "What is the best area to stay in Cape Verde with kids?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 260 km (162 mi) apart, between Tarrafal and Ponta do Sol. Mindelo and Ponta do Sol are the closest pair, about 37 km apart.",
+   "question": "How far apart are these areas in Cape Verde?"
+  },
+  {
+   "answer": "Warm all year. November to June is the dry, sunny season; August to October can bring rain.",
+   "question": "When is the best time to visit Cape Verde?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cape Verde plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cape Verde?"
+  }
+ ],
+ "h1": "Best Place to Stay in Cape Verde for Families",
+ "hotels": [],
+ "intro": "Cape Verde is a chain of islands, and families mostly choose between the sandy, resort islands and the greener islands for walks and towns.",
+ "kind": "where-to-stay",
+ "meta_description": "Best Place to Stay in Cape Verde for Families: Santa Maria, Sal Rei, Mindelo and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/cape-verde-with-kids",
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Cape Verde",
+  "who": "Family with kids"
+ },
+ "primary_query": "best place to stay in cape verde for families",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "cape-verde-with-kids",
+ "source_hash": "bd4ae941485f40b7",
+ "suggested_page": "where-to-stay-in-cape-verde-with-kids",
+ "supporting_queries": [],
+ "title": "Best Place to Stay in Cape Verde for Families | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:09:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   14.6066229,
+   17.407117,
+   -25.5731073,
+   -22.4547752
+  ],
+  "region_query": "Cape Verde",
+  "status": "verified"
+ }
+}

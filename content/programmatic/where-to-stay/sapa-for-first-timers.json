@@ -1,0 +1,154 @@
+{
+ "areas": [
+  {
+   "area": "Lào Cai Province",
+   "geocoded_as": "Sa Pa, Xã Tả Van, Lào Cai Province, Vietnam",
+   "lat": 22.31539,
+   "lon": 103.83998,
+   "name": "Sa Pa",
+   "osm": {
+    "class": "boundary",
+    "id": 7097141,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The town itself, with hotels, the market and every trek and bus leaving from here."
+  },
+  {
+   "area": "Lào Cai Province",
+   "geocoded_as": "Tả Van, Xã Tả Van, Lào Cai Province, 33300, Vietnam",
+   "lat": 22.30266,
+   "lon": 103.88858,
+   "name": "Ta Van",
+   "osm": {
+    "class": "place",
+    "id": 2587546398,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A valley village of homestays among the terraces, reached on foot or by road from town."
+  },
+  {
+   "area": "Lào Cai Province",
+   "geocoded_as": "Cat Cat Village, Xã Tả Van, Lào Cai Province, 31786, Vietnam",
+   "lat": 22.32853,
+   "lon": 103.83468,
+   "name": "Cat Cat",
+   "osm": {
+    "class": "place",
+    "id": 991996791,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A village just below town by a waterfall, easy to reach on foot."
+  },
+  {
+   "area": "Lào Cai Province",
+   "geocoded_as": "Lao Chai, Sa Pa Ward, Lào Cai Province, 31706, Vietnam",
+   "lat": 22.31002,
+   "lon": 103.87623,
+   "name": "Lao Chai",
+   "osm": {
+    "class": "place",
+    "id": 4414430368,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A village on the trek down the Muong Hoa valley, with simple homestays."
+  },
+  {
+   "area": "Lào Cai Province",
+   "geocoded_as": "Bản Hồ, Xã Bản Hồ, Lào Cai Province, Vietnam",
+   "lat": 22.26369,
+   "lon": 103.96805,
+   "name": "Ban Ho",
+   "osm": {
+    "class": "place",
+    "id": 2587552089,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A quieter village further down the valley, with streams and a slower pace."
+  }
+ ],
+ "best_season": "March to May and September to November for clear views and terraces; September is harvest time. Winters can be cold and foggy.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Sapa",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Sa Pa: the town itself, with hotels, the market and every trek and bus leaving from here. Other good areas are Ta Van, Cat Cat, Lao Chai and Ban Ho.",
+   "question": "What is the best area to stay in Sapa for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 16 km (10 mi) apart, between Cat Cat and Ban Ho. Ta Van and Lao Chai are the closest pair, about 2 km apart.",
+   "question": "How far apart are these areas in Sapa?"
+  },
+  {
+   "answer": "March to May and September to November for clear views and terraces; September is harvest time. Winters can be cold and foggy.",
+   "question": "When is the best time to visit Sapa?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sapa plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sapa?"
+  }
+ ],
+ "h1": "Where to Stay in Sapa for First Timers",
+ "hotels": [],
+ "intro": "Sapa is a mountain town among rice terraces in northern Vietnam. Most first visits mix a night or two in town with a homestay in one of the valley villages.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Sapa for First Timers: Sa Pa, Ta Van, Cat Cat and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/sapa-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Sapa, Vietnam"
+ },
+ "primary_query": "where to stay in sapa for first timers",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "sapa-for-first-timers",
+ "source_hash": "c8046bfca38e28ae",
+ "suggested_page": "where-to-stay-in-sapa-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Sapa for First Timers | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:10:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   21.3259198,
+   22.8449153,
+   103.5294336,
+   105.1003814
+  ],
+  "region_query": "Lào Cai",
+  "status": "verified"
+ }
+}

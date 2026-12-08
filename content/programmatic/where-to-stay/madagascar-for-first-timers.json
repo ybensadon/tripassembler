@@ -1,0 +1,169 @@
+{
+ "areas": [
+  {
+   "area": "Analamanga",
+   "geocoded_as": "Antananarivo, Analamanga, Province d’Antananarivo, 101, Madagascar",
+   "lat": -18.91001,
+   "lon": 47.52558,
+   "name": "Antananarivo",
+   "osm": {
+    "class": "place",
+    "id": 27565116,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The capital and arrival point, with hilltop hotels near the old town and the Rova."
+  },
+  {
+   "area": "Alaotra-Mangoro",
+   "geocoded_as": "Andasibe, Moramanga, Alaotra-Mangoro, Toamasina Province, Madagascar",
+   "lat": -18.92308,
+   "lon": 48.41779,
+   "name": "Andasibe",
+   "osm": {
+    "class": "place",
+    "id": 581142048,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Rainforest a few hours east of the capital, with lodges by the reserves where indri lemurs live."
+  },
+  {
+   "area": "Menabe",
+   "geocoded_as": "Morondava, Menabe, Province de Toliara, Madagascar",
+   "lat": -20.29508,
+   "lon": 44.27865,
+   "name": "Morondava",
+   "osm": {
+    "class": "place",
+    "id": 710305755,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A west-coast town near the Avenue of the Baobabs, the base for that road and the Tsingy."
+  },
+  {
+   "area": "Vatovavy",
+   "geocoded_as": "Ranomafana, Ifanadiana, Vatovavy, Province de Fianarantsoa, Madagascar",
+   "lat": -21.25947,
+   "lon": 47.45467,
+   "name": "Ranomafana",
+   "osm": {
+    "class": "boundary",
+    "id": 8256304,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A town by a rainforest national park in the southern highlands, with lodges and night walks."
+  },
+  {
+   "area": "Ihorombe",
+   "geocoded_as": "Ranohira, Ihosy, Ihorombe, Province de Fianarantsoa, Madagascar",
+   "lat": -22.55675,
+   "lon": 45.41412,
+   "name": "Ranohira",
+   "osm": {
+    "class": "place",
+    "id": 316844298,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The village at the edge of Isalo National Park, with lodges among the sandstone."
+  },
+  {
+   "area": "Diana Region",
+   "geocoded_as": "Nosy Be, Diana Region, Antsiranana Province, Madagascar",
+   "lat": -13.31193,
+   "lon": 48.25344,
+   "name": "Nosy Be",
+   "osm": {
+    "class": "place",
+    "id": 8099596,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "An island off the northwest coast with beach hotels, a good place to end a trip."
+  }
+ ],
+ "best_season": "April to November is the dry season. The cyclone season runs from January to March, especially on the east coast.",
+ "country": "Madagascar",
+ "country_codes": [
+  "mg"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Madagascar",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Antananarivo: the capital and arrival point, with hilltop hotels near the old town and the Rova. Other good areas are Andasibe, Morondava, Ranomafana, Ranohira and Nosy Be.",
+   "question": "What is the best area to stay in Madagascar for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 1,071 km (665 mi) apart, between Ranohira and Nosy Be. Antananarivo and Andasibe are the closest pair, about 94 km apart.",
+   "question": "How far apart are these areas in Madagascar?"
+  },
+  {
+   "answer": "April to November is the dry season. The cyclone season runs from January to March, especially on the east coast.",
+   "question": "When is the best time to visit Madagascar?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Madagascar plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Madagascar?"
+  }
+ ],
+ "h1": "Where to Stay in Madagascar for First Time Visitors",
+ "hotels": [],
+ "intro": "Madagascar is big and its roads are slow, so a first trip picks a few bases along one route rather than trying to see the whole island.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Madagascar for First Time Visitors: Antananarivo, Andasibe, Morondava and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/madagascar-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Madagascar"
+ },
+ "primary_query": "where to stay in madagascar for first time",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "madagascar-for-first-timers",
+ "source_hash": "e6e2047e9017edd4",
+ "suggested_page": "where-to-stay-in-madagascar-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Madagascar for First Time Visitors | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:07:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   -25.784021,
+   -11.732889,
+   42.9680076,
+   50.6727307
+  ],
+  "region_query": "Madagascar",
+  "status": "verified"
+ }
+}

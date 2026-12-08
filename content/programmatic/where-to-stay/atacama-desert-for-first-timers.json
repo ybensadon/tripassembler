@@ -1,0 +1,154 @@
+{
+ "areas": [
+  {
+   "area": "Antofagasta Region",
+   "geocoded_as": "San Pedro de Atacama, Provincia de El Loa, Antofagasta Region, Chile",
+   "lat": -23.35455,
+   "lon": -67.90266,
+   "name": "San Pedro de Atacama",
+   "osm": {
+    "class": "boundary",
+    "id": 1574063,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The adobe village where nearly every tour starts, with the most lodges, hostels and restaurants. The natural first base."
+  },
+  {
+   "area": "Antofagasta Region",
+   "geocoded_as": "Toconao, San Pedro de Atacama, Provincia de El Loa, Antofagasta Region, Chile",
+   "lat": -23.19052,
+   "lon": -68.00704,
+   "name": "Toconao",
+   "osm": {
+    "class": "place",
+    "id": 5909299333,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A small oasis village south of San Pedro on the road to the lagoons, with a handful of simple places to stay."
+  },
+  {
+   "area": "Antofagasta Region",
+   "geocoded_as": "Calama, Provincia de El Loa, Antofagasta Region, Chile",
+   "lat": -22.46239,
+   "lon": -68.92722,
+   "name": "Calama",
+   "osm": {
+    "class": "boundary",
+    "id": 1561886,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The city with the airport, roughly an hour and a half by road from San Pedro. Practical for a late arrival or an early flight."
+  },
+  {
+   "area": "Antofagasta Region",
+   "geocoded_as": "Socaire, San Pedro de Atacama, Provincia de El Loa, Antofagasta Region, Chile",
+   "lat": -23.59021,
+   "lon": -67.89027,
+   "name": "Socaire",
+   "osm": {
+    "class": "place",
+    "id": 214232625,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A high village on the way to the altiplanic lagoons, with community-run lodging and quiet nights."
+  },
+  {
+   "area": "Antofagasta Region",
+   "geocoded_as": "Peine, San Pedro de Atacama, Provincia de El Loa, Antofagasta Region, Chile",
+   "lat": -23.68361,
+   "lon": -68.06171,
+   "name": "Peine",
+   "osm": {
+    "class": "place",
+    "id": 214194420,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A village on the edge of the Salar de Atacama near its salt lagoons, far from the busy tour circuit."
+  }
+ ],
+ "best_season": "Clear skies most of the year. Nights are cold at altitude, and summer (January and February) can bring rain to the high plateau.",
+ "country": "Chile",
+ "country_codes": [
+  "cl"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Atacama Desert",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with San Pedro de Atacama: the adobe village where nearly every tour starts, with the most lodges, hostels and restaurants. The natural first base. Other good areas are Toconao, Calama, Socaire and Peine.",
+   "question": "What is the best area to stay in Atacama Desert for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 164 km (102 mi) apart, between Calama and Socaire. Socaire and Peine are the closest pair, about 20 km apart.",
+   "question": "How far apart are these areas in Atacama Desert?"
+  },
+  {
+   "answer": "Clear skies most of the year. Nights are cold at altitude, and summer (January and February) can bring rain to the high plateau.",
+   "question": "When is the best time to visit Atacama Desert?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Atacama Desert plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Atacama Desert?"
+  }
+ ],
+ "h1": "Where to Stay in the Atacama Desert on a First Visit",
+ "hotels": [],
+ "intro": "Almost every Atacama trip uses San Pedro as the base, because the tours to the geysers, lagoons and salt flats leave from there. A few villages make quieter alternatives.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in the Atacama Desert on a First Visit: San Pedro de Atacama, Toconao, Calama and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/atacama-desert-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Atacama Desert, Chile"
+ },
+ "primary_query": "where to stay in atacama desert",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "atacama-desert-for-first-timers",
+ "source_hash": "dfdb175c50b61192",
+ "suggested_page": "where-to-stay-in-atacama-desert-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in the Atacama Desert on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:06:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   -26.0610929,
+   -20.9343862,
+   -70.7371393,
+   -66.9905186
+  ],
+  "region_query": "Antofagasta Region",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "areas": [
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Rethymno, Municipality of Rethymnon, Rethymno Regional Unit, Region of Crete, 741 32, Greece",
+   "lat": 35.36765,
+   "lon": 24.47361,
+   "name": "Rethymno",
+   "osm": {
+    "class": "place",
+    "id": 31376614,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A long sandy town beach next to a walkable Venetian old town and fortress."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Plataniás, Municipality of Platanias, Chania Regional Unit, Region of Crete, 730 14, Greece",
+   "lat": 35.51689,
+   "lon": 23.91017,
+   "name": "Platanias",
+   "osm": {
+    "class": "place",
+    "id": 245782250,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A beach resort west of Chania with shallow sand, family hotels and day trips to Balos."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Chania, Municipality of Chania, Chania Regional Unit, Region of Crete, 731 35, Greece",
+   "lat": 35.51208,
+   "lon": 24.01915,
+   "name": "Chania",
+   "osm": {
+    "class": "place",
+    "id": 31376615,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A Venetian harbour town with beaches a short drive away and plenty of apartments."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Georgioupoli, Municipality of Apokoronas, Chania Regional Unit, Region of Crete, 730 07, Greece",
+   "lat": 35.36192,
+   "lon": 24.26138,
+   "name": "Georgioupoli",
+   "osm": {
+    "class": "place",
+    "id": 56178742,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A quieter resort with a long beach and a small lake with turtles nearby."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Kato Elounda, Agios Nikolaos Municipal Unit, Municipality of Agios Nikolaos, Lasithi Regional Unit, Region of Crete, 721 00, Greece",
+   "lat": 35.26449,
+   "lon": 25.71714,
+   "name": "Elounda",
+   "osm": {
+    "class": "place",
+    "id": 7634538211,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A calm bay in the east with resort hotels and boat trips to Spinalonga."
+  }
+ ],
+ "best_season": "May, June and September for warm sea without peak heat. July and August are hot and busy.",
+ "country": "Greece",
+ "country_codes": [
+  "gr"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Crete",
+ "faqs": [
+  {
+   "answer": "For families with kids, start with Rethymno: a long sandy town beach next to a walkable Venetian old town and fortress. Other good areas are Platanias, Chania, Georgioupoli and Elounda.",
+   "question": "What is the best area to stay in Crete with kids?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 166 km (103 mi) apart, between Platanias and Elounda. Platanias and Chania are the closest pair, about 10 km apart.",
+   "question": "How far apart are these areas in Crete?"
+  },
+  {
+   "answer": "May, June and September for warm sea without peak heat. July and August are hot and busy.",
+   "question": "When is the best time to visit Crete?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Crete plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Crete?"
+  }
+ ],
+ "h1": "Where to Stay in Crete for Families",
+ "hotels": [],
+ "intro": "Crete is big, so families do best with one or two bases near sandy beaches and short drives to sights like Knossos or the old harbours.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Crete for Families: Rethymno, Platanias, Chania and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/crete-with-kids",
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Crete, Greece",
+  "who": "Family with kids"
+ },
+ "primary_query": "where to stay in crete for families",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "crete-with-kids",
+ "source_hash": "50924b2875d55393",
+ "suggested_page": "where-to-stay-in-crete-with-kids",
+ "supporting_queries": [],
+ "title": "Where to Stay in Crete for Families | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:08:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   34.9212109,
+   35.6957793,
+   23.5144812,
+   26.3189698
+  ],
+  "region_query": "Crete",
+  "status": "verified"
+ }
+}
