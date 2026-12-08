@@ -1,0 +1,165 @@
+{
+ "best_season": "Spring and autumn for comfortable street-food walks.",
+ "country": "China",
+ "country_codes": [
+  "cn"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "China",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Chengdu, Guangzhou, Xi'an, Shanghai, Chongqing and Hangzhou. Chengdu comes first: Sichuan hot pot, mapo tofu and dan dan noodles at the source.",
+   "question": "What are the best places to visit in China for food?"
+  },
+  {
+   "answer": "Spring and autumn for comfortable street-food walks.",
+   "question": "When is the best time to visit China for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,660 km (1,031 mi) apart, between Chengdu and Shanghai. Shanghai and Hangzhou are the closest pair, about 163 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in China?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom China plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to China for food?"
+  }
+ ],
+ "h1": "Best Places to Visit in China for Food",
+ "intro": "China's regional cuisines are distinct enough to plan a trip around them, from Sichuan heat to Cantonese dim sum.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in China for Food: Chengdu, Guangzhou, Xi'an and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/china-for-foodies",
+ "places": [
+  {
+   "area": "Sichuan",
+   "geocoded_as": "Chengdu, Sichuan, China",
+   "lat": 30.65987,
+   "lon": 104.06332,
+   "name": "Chengdu",
+   "osm": {
+    "class": "boundary",
+    "id": 2110264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Sichuan hot pot, mapo tofu and dan dan noodles at the source."
+  },
+  {
+   "area": "Guangdong",
+   "geocoded_as": "Guangzhou City, Guangdong, China",
+   "lat": 23.12884,
+   "lon": 113.25896,
+   "name": "Guangzhou",
+   "osm": {
+    "class": "boundary",
+    "id": 3287346,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Morning dim sum and Cantonese roast meats."
+  },
+  {
+   "area": "Shaanxi",
+   "geocoded_as": "Xi'an, Shaanxi, China",
+   "lat": 34.261,
+   "lon": 108.94234,
+   "name": "Xi'an",
+   "osm": {
+    "class": "boundary",
+    "id": 3226004,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Muslim Quarter noodles, flatbreads and lamb skewers."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Shanghai, China",
+   "lat": 31.23127,
+   "lon": 121.47002,
+   "name": "Shanghai",
+   "osm": {
+    "class": "boundary",
+    "id": 913067,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Soup dumplings and slow-braised Shanghainese dishes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Chongqing, China",
+   "lat": 30.05518,
+   "lon": 107.87487,
+   "name": "Chongqing",
+   "osm": {
+    "class": "boundary",
+    "id": 913069,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The city most linked with fiery hot pot and spicy noodles."
+  },
+  {
+   "area": "Zhejiang",
+   "geocoded_as": "Hangzhou City, Zhejiang, China",
+   "lat": 30.24896,
+   "lon": 120.20523,
+   "name": "Hangzhou",
+   "osm": {
+    "class": "boundary",
+    "id": 3221112,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Longjing tea and lake fish by West Lake."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "China"
+ },
+ "primary_query": "best places to visit in china for food",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "china-for-foodies",
+ "suggested_page": "best-places-to-visit-in-china-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in China for Food | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:10:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   8.6650385,
+   53.5608154,
+   73.4997347,
+   134.7734492
+  ],
+  "region_query": "China",
+  "status": "verified"
+ }
+}

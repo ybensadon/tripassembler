@@ -1,0 +1,336 @@
+{
+ "best_season": "October to April for warm beach days.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "geocoded_as": "Margaret River, Western Australia, Australia",
+  "label": "Margaret River",
+  "lat": -33.95318,
+  "lon": 115.07694,
+  "name": "Margaret River",
+  "osm": {
+   "id": 11688665,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Perth, good stops are Mandurah, Bunbury, Busselton, Dunsborough and Yallingup. Mandurah comes first: Dolphins and canals on the estuary.",
+   "question": "What are the best stops between Perth and Margaret River?"
+  },
+  {
+   "answer": "The most direct road route is about 269 km (167 mi), roughly 3 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 309 km (192 mi) and 4 h 30 min of driving.",
+   "question": "How long is the drive from Perth to Margaret River?"
+  },
+  {
+   "answer": "On this route, Bunbury is the stop closest to halfway, about 178 km (110 mi) from Perth by road.",
+   "question": "What is halfway between Perth and Margaret River?"
+  },
+  {
+   "answer": "Mandurah: Dolphins and canals on the estuary. Bunbury: A dolphin center and harbor. Busselton: A very long timber jetty.",
+   "question": "What is there to see between Perth and Margaret River?"
+  },
+  {
+   "answer": "October to April for warm beach days.",
+   "question": "When is the best time to drive from Perth to Margaret River?"
+  },
+  {
+   "answer": "Yes. Start from Perth, set Margaret River as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Perth to Margaret River road trip?"
+  }
+ ],
+ "h1": "Places to Stop Between Perth and Margaret River",
+ "intro": "The coastal drive from Perth to Margaret River passes estuary towns, a long jetty and surf beaches.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Perth and Margaret River: Mandurah, Bunbury, Busselton and more. About 309 km with every stop, each leg mapped with drive times.",
+ "path": "/between/perth-and-margaret-river",
+ "plan": {
+  "interests": "Road trip with stops: Mandurah, Bunbury, Busselton, Dunsborough",
+  "origin": "Perth",
+  "travel_mode": "drive",
+  "where": "Margaret River"
+ },
+ "primary_query": "places to stop between perth and margaret river",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 268827,
+  "direct_duration_s": 11861,
+  "distance_m": 308670,
+  "duration_s": 16176,
+  "geometry": [
+   [
+    115.8606,
+    -31.9559
+   ],
+   [
+    115.8339,
+    -32.3678
+   ],
+   [
+    115.803,
+    -32.4498
+   ],
+   [
+    115.747,
+    -32.5284
+   ],
+   [
+    115.721,
+    -32.53
+   ],
+   [
+    115.816,
+    -32.5689
+   ],
+   [
+    115.8147,
+    -32.6262
+   ],
+   [
+    115.7515,
+    -32.7243
+   ],
+   [
+    115.7125,
+    -32.8883
+   ],
+   [
+    115.7355,
+    -33.0105
+   ],
+   [
+    115.7253,
+    -33.2629
+   ],
+   [
+    115.6953,
+    -33.3152
+   ],
+   [
+    115.6662,
+    -33.3334
+   ],
+   [
+    115.637,
+    -33.3268
+   ],
+   [
+    115.6411,
+    -33.3932
+   ],
+   [
+    115.5129,
+    -33.6014
+   ],
+   [
+    115.4207,
+    -33.6556
+   ],
+   [
+    115.3586,
+    -33.6642
+   ],
+   [
+    115.3487,
+    -33.6439
+   ],
+   [
+    115.2593,
+    -33.6615
+   ],
+   [
+    115.1065,
+    -33.6149
+   ],
+   [
+    115.0258,
+    -33.6394
+   ],
+   [
+    115.0385,
+    -33.831
+   ],
+   [
+    115.0179,
+    -33.8709
+   ],
+   [
+    115.0265,
+    -33.9131
+   ],
+   [
+    115.077,
+    -33.9536
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 71608,
+    "duration_s": 3482,
+    "from": "Perth",
+    "to": "Mandurah"
+   },
+   {
+    "distance_m": 106010,
+    "duration_s": 5176,
+    "from": "Mandurah",
+    "to": "Bunbury"
+   },
+   {
+    "distance_m": 54246,
+    "duration_s": 2778,
+    "from": "Bunbury",
+    "to": "Busselton"
+   },
+   {
+    "distance_m": 25405,
+    "duration_s": 1651,
+    "from": "Busselton",
+    "to": "Dunsborough"
+   },
+   {
+    "distance_m": 10405,
+    "duration_s": 648,
+    "from": "Dunsborough",
+    "to": "Yallingup"
+   },
+   {
+    "distance_m": 40996,
+    "duration_s": 2441,
+    "from": "Yallingup",
+    "to": "Margaret River"
+   }
+  ]
+ },
+ "selection_tier": "popular",
+ "slug": "perth-and-margaret-river",
+ "start": {
+  "geocoded_as": "Perth, Western Australia, 6000, Australia",
+  "label": "Perth",
+  "lat": -31.9559,
+  "lon": 115.86058,
+  "name": "Perth",
+  "osm": {
+   "id": 29277817,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Western Australia",
+   "detour_m": 9666,
+   "geocoded_as": "Mandurah, Western Australia, 6210, Australia",
+   "lat": -32.53025,
+   "lon": 115.72088,
+   "name": "Mandurah",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 32566858,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "Dolphins and canals on the estuary."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 0,
+   "geocoded_as": "Bunbury, Western Australia, 6230, Australia",
+   "lat": -33.32678,
+   "lon": 115.6367,
+   "name": "Bunbury",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 32566859,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A dolphin center and harbor."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 4602,
+   "geocoded_as": "Busselton, Western Australia, 6280, Australia",
+   "lat": -33.6445,
+   "lon": 115.34888,
+   "name": "Busselton",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 82448311,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A very long timber jetty."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 26605,
+   "geocoded_as": "Dunsborough, Western Australia, Australia",
+   "lat": -33.61466,
+   "lon": 115.10659,
+   "name": "Dunsborough",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11688719,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Calm bay beaches."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 29449,
+   "geocoded_as": "Yallingup, Western Australia, 6282, Australia",
+   "lat": -33.63953,
+   "lon": 115.02596,
+   "name": "Yallingup",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 11688717,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Surf breaks and coastal walks."
+  }
+ ],
+ "suggested_page": "perth-to-margaret-river-road-trip",
+ "supporting_queries": [
+  "what to see between perth and margaret river"
+ ],
+ "title": "Places to Stop Between Perth and Margaret River | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:22:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T06:22:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

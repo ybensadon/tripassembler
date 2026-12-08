@@ -1,0 +1,156 @@
+{
+ "best_season": "June to October and January to February are the drier safari months.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Kenya",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Diani Beach, Lamu, Amboseli National Park, Lake Naivasha and Watamu. Diani Beach comes first: a long white beach south of Mombasa.",
+   "question": "What are the best places to visit in Kenya for couples?"
+  },
+  {
+   "answer": "June to October and January to February are the drier safari months.",
+   "question": "When is the best time to visit Kenya for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 533 km (331 mi) apart, between Diani Beach and Lake Naivasha. Diani Beach and Watamu are the closest pair, about 118 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kenya?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kenya plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kenya for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Kenya for Couples",
+ "intro": "Kenya lets couples pair a safari with Indian Ocean beaches, with short flights linking the two.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Kenya for Couples: Diani Beach, Lamu, Amboseli National Park and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kenya-for-couples",
+ "places": [
+  {
+   "area": "Kwale",
+   "geocoded_as": "Diani Beach, Ukunda, Ukunda ward, Msambweni, Kwale, 80401, Kenya",
+   "lat": -4.31249,
+   "lon": 39.57936,
+   "name": "Diani Beach",
+   "osm": {
+    "class": "natural",
+    "id": 16249276,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A long white beach south of Mombasa."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lamu, Lamu West, Lamu, Kenya",
+   "lat": -2.2675,
+   "lon": 40.90104,
+   "name": "Lamu",
+   "osm": {
+    "class": "place",
+    "id": 301243213,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A car-free Swahili town and dhow sunsets."
+  },
+  {
+   "area": "Kajiado County",
+   "geocoded_as": "Amboseli National Park, Loitokitok, Kajiado County, Kenya",
+   "lat": -2.64114,
+   "lon": 37.23623,
+   "name": "Amboseli National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 19372831,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Elephants with Kilimanjaro rising behind them."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Lake Naivasha, Naivasha, Nakuru, 20117, Kenya",
+   "lat": -0.75864,
+   "lon": 36.35538,
+   "name": "Lake Naivasha",
+   "osm": {
+    "class": "water",
+    "id": 5609597,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Boat rides and walks among giraffes on Crescent Island."
+  },
+  {
+   "area": "Kilifi County",
+   "geocoded_as": "Watamu, Kilifi North, Kilifi County, Kenya",
+   "lat": -3.35,
+   "lon": 40.0166,
+   "name": "Watamu",
+   "osm": {
+    "class": "place",
+    "id": 678389611,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A marine park and quiet beaches on the north coast."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Kenya",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in kenya for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Maasai Mara National Reserve",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "less-popular",
+ "slug": "kenya-for-couples",
+ "suggested_page": "best-places-to-visit-in-kenya-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Kenya for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:11:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

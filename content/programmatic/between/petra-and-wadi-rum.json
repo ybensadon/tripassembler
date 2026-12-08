@@ -1,0 +1,341 @@
+{
+ "best_season": "March to May and September to November; desert nights get cold in winter.",
+ "country": "Jordan",
+ "country_codes": [
+  "jo"
+ ],
+ "end": {
+  "geocoded_as": "Wadi Rum Protected Area, Aqaba Sub-District, Aqaba Qasabah District, Aqaba, Jordan",
+  "label": "Wadi Rum",
+  "lat": 29.51752,
+  "lon": 35.38364,
+  "name": "Wadi Rum",
+  "osm": {
+   "id": 243200322,
+   "type": "way"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Petra, good stops are Little Petra, Humayma, Quweira and Diseh. Little Petra comes first: a smaller Nabataean site just north of Petra.",
+   "question": "What is there to see between Petra and Wadi Rum?"
+  },
+  {
+   "answer": "The most direct road route is about 122 km (76 mi), roughly 2 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 150 km (93 mi) and 3 h of driving.",
+   "question": "How long is the drive from Petra to Wadi Rum?"
+  },
+  {
+   "answer": "On this route, Humayma is the stop closest to halfway, about 75 km (47 mi) from Petra by road.",
+   "question": "What is halfway between Petra and Wadi Rum?"
+  },
+  {
+   "answer": "March to May and September to November; desert nights get cold in winter.",
+   "question": "When is the best time to drive from Petra to Wadi Rum?"
+  },
+  {
+   "answer": "Yes. Start from Petra, set Wadi Rum as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Petra to Wadi Rum road trip?"
+  }
+ ],
+ "h1": "What to See Between Petra and Wadi Rum",
+ "intro": "The road from Petra south to Wadi Rum drops off the plateau into desert, with a few quiet stops before the red sand.",
+ "kind": "between",
+ "meta_description": "What to See Between Petra and Wadi Rum: Little Petra, Humayma, Quweira and more. About 150 km with every stop, each leg mapped with drive times.",
+ "path": "/between/petra-and-wadi-rum",
+ "plan": {
+  "interests": "Road trip with stops: Little Petra, Humayma, Quweira, Diseh",
+  "origin": "Petra",
+  "travel_mode": "drive",
+  "where": "Wadi Rum"
+ },
+ "primary_query": "what to.see between petra and wadi rum",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Ras an-Naqab",
+   "reason": "name mismatch: Ras al Naqb, Mraighah Sub-District, Ma'an Qasabah District, "
+  }
+ ],
+ "route": {
+  "direct_distance_m": 122100,
+  "direct_duration_s": 8112,
+  "distance_m": 149658,
+  "duration_s": 10940,
+  "geometry": [
+   [
+    35.4282,
+    30.3579
+   ],
+   [
+    35.4514,
+    30.3609
+   ],
+   [
+    35.4588,
+    30.3779
+   ],
+   [
+    35.4518,
+    30.3754
+   ],
+   [
+    35.4588,
+    30.3779
+   ],
+   [
+    35.4523,
+    30.3436
+   ],
+   [
+    35.4675,
+    30.3419
+   ],
+   [
+    35.4797,
+    30.3206
+   ],
+   [
+    35.4653,
+    30.3123
+   ],
+   [
+    35.4492,
+    30.2709
+   ],
+   [
+    35.4703,
+    30.2467
+   ],
+   [
+    35.4618,
+    30.2389
+   ],
+   [
+    35.4731,
+    30.2128
+   ],
+   [
+    35.4277,
+    30.177
+   ],
+   [
+    35.4418,
+    30.1549
+   ],
+   [
+    35.432,
+    30.0857
+   ],
+   [
+    35.4437,
+    30.0505
+   ],
+   [
+    35.4654,
+    30.0326
+   ],
+   [
+    35.4784,
+    30.0043
+   ],
+   [
+    35.4056,
+    29.903
+   ],
+   [
+    35.3121,
+    29.8051
+   ],
+   [
+    35.281,
+    29.7223
+   ],
+   [
+    35.3259,
+    29.6983
+   ],
+   [
+    35.3908,
+    29.7011
+   ],
+   [
+    35.4325,
+    29.6757
+   ],
+   [
+    35.4662,
+    29.6743
+   ],
+   [
+    35.4806,
+    29.6611
+   ],
+   [
+    35.5145,
+    29.6536
+   ],
+   [
+    35.4806,
+    29.6611
+   ],
+   [
+    35.4662,
+    29.6743
+   ],
+   [
+    35.4325,
+    29.6757
+   ],
+   [
+    35.4383,
+    29.6647
+   ],
+   [
+    35.4184,
+    29.5688
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 5801,
+    "duration_s": 1403,
+    "from": "Petra",
+    "to": "Little Petra"
+   },
+   {
+    "distance_m": 69051,
+    "duration_s": 4108,
+    "from": "Little Petra",
+    "to": "Humayma"
+   },
+   {
+    "distance_m": 16432,
+    "duration_s": 793,
+    "from": "Humayma",
+    "to": "Quweira"
+   },
+   {
+    "distance_m": 36583,
+    "duration_s": 2691,
+    "from": "Quweira",
+    "to": "Diseh"
+   },
+   {
+    "distance_m": 21791,
+    "duration_s": 1946,
+    "from": "Diseh",
+    "to": "Wadi Rum"
+   }
+  ]
+ },
+ "selection_tier": "less-popular",
+ "slug": "petra-and-wadi-rum",
+ "start": {
+  "geocoded_as": "Petra, Wadi Araba Sub-District, Aqaba Qasabah District, Aqaba, Jordan",
+  "label": "Petra",
+  "lat": 30.34977,
+  "lon": 35.37648,
+  "name": "Petra",
+  "osm": {
+   "id": 424506592,
+   "type": "way"
+  }
+ },
+ "stops": [
+  {
+   "area": "Maan",
+   "detour_m": 6158,
+   "geocoded_as": "Little Petra, Al Bayḑā, Petra Sub-District, Petra District, Maan, 71882, Jordan",
+   "lat": 30.37511,
+   "lon": 35.45091,
+   "name": "Little Petra",
+   "order": 1,
+   "osm": {
+    "class": "historic",
+    "id": 546597034,
+    "kind": "archaeological_site",
+    "type": "node"
+   },
+   "why": "A smaller Nabataean site just north of Petra."
+  },
+  {
+   "area": "Aqaba",
+   "detour_m": 449,
+   "geocoded_as": "Al Humaymah al Jadidah/ New Humeima, Al Quairah Sub-District, Quairah District, Aqaba, Jordan",
+   "lat": 29.90289,
+   "lon": 35.40579,
+   "name": "Humayma",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 802538273,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "The ruins of a Nabataean and early Islamic settlement."
+  },
+  {
+   "area": "Aqaba",
+   "detour_m": 1994,
+   "geocoded_as": "Al Quweira, Al Quairah Sub-District, Quairah District, Aqaba, 76910, Jordan",
+   "lat": 29.80523,
+   "lon": 35.31186,
+   "name": "Quweira",
+   "order": 3,
+   "osm": {
+    "class": "landuse",
+    "id": 303611746,
+    "kind": "residential",
+    "type": "way"
+   },
+   "why": "A small desert town on the main road."
+  },
+  {
+   "area": "Aqaba",
+   "detour_m": 18957,
+   "geocoded_as": "Ad Dīsah, Diesah Sub-District, Quairah District, Aqaba, Jordan",
+   "lat": 29.65351,
+   "lon": 35.51434,
+   "name": "Diseh",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 3801090647,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "Desert camps on the edge of Wadi Rum."
+  }
+ ],
+ "suggested_page": "petra-to-wadi-rum-road-trip",
+ "supporting_queries": [],
+ "title": "What to See Between Petra and Wadi Rum | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:26:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T06:26:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

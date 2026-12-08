@@ -1,0 +1,155 @@
+{
+ "best_season": "June to September for the High Tatras. Spring and autumn suit the lower ranges.",
+ "country": "Slovakia",
+ "country_codes": [
+  "sk"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Slovakia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Štrbské Pleso, Malá Fatra National Park, Chopok, Červený Kláštor and Súľov Rocks. Štrbské Pleso comes first: an alpine lake and trailhead for High Tatras routes.",
+   "question": "What are the best places to hike in Slovakia?"
+  },
+  {
+   "answer": "June to September for the High Tatras. Spring and autumn suit the lower ranges.",
+   "question": "When is the best time to visit Slovakia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 137 km (85 mi) apart, between Červený Kláštor and Súľov Rocks. Malá Fatra National Park and Súľov Rocks are the closest pair, about 35 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Slovakia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Slovakia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Slovakia for hiking?"
+  }
+ ],
+ "h1": "Best Places to Hike in Slovakia",
+ "intro": "Slovakia has a lot of hiking for its size, from alpine lakes in the Tatras to ladder-and-chain gorges in the Slovak Paradise.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Hike in Slovakia: Štrbské Pleso, Malá Fatra National Park, Chopok and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/slovakia-for-hikers",
+ "places": [
+  {
+   "area": "Region of Prešov",
+   "geocoded_as": "Štrba - Štrbské pleso, Štrba, District of Poprad, Region of Prešov, 059 85, Slovakia",
+   "lat": 49.11919,
+   "lon": 20.06395,
+   "name": "Štrbské Pleso",
+   "osm": {
+    "class": "boundary",
+    "id": 5988018,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "An alpine lake and trailhead for High Tatras routes."
+  },
+  {
+   "area": "Region of Žilina",
+   "geocoded_as": "Malá Fatra National Park, District of Žilina, Region of Žilina, 027 51, Slovakia",
+   "lat": 49.19112,
+   "lon": 19.04141,
+   "name": "Malá Fatra National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6757022,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Ridge walks and the Jánošíkove diery gorges."
+  },
+  {
+   "area": "Region of Banská Bystrica",
+   "geocoded_as": "Chopok, Horná Lehota, District of Brezno, Region of Banská Bystrica, Slovakia",
+   "lat": 48.94301,
+   "lon": 19.59272,
+   "name": "Chopok",
+   "osm": {
+    "class": "natural",
+    "id": 245954616,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The high point of the Low Tatras ridge, reached by lift or on foot."
+  },
+  {
+   "area": "Region of Prešov",
+   "geocoded_as": "Červený Kláštor, District of Kežmarok, Region of Prešov, Slovakia",
+   "lat": 49.3989,
+   "lon": 20.41716,
+   "name": "Červený Kláštor",
+   "osm": {
+    "class": "boundary",
+    "id": 2275495,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Trails and the Dunajec gorge in Pieniny National Park."
+  },
+  {
+   "area": "Region of Trenčín",
+   "geocoded_as": "Súľovské skaly, District of Považská Bystrica, Region of Trenčín, Slovakia",
+   "lat": 49.1206,
+   "lon": 18.57449,
+   "name": "Súľov Rocks",
+   "osm": {
+    "class": "boundary",
+    "id": 18416915,
+    "kind": "geomorphological-unit",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Rock towers and an old castle ruin in a small reserve."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Slovakia"
+ },
+ "primary_query": "best places to hike in slovakia",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Slovenský raj National Park",
+   "reason": "name mismatch: Slovak Paradise National Park, District of Rožňava, Region o"
+  }
+ ],
+ "selection_tier": "less-popular",
+ "slug": "slovakia-for-hikers",
+ "suggested_page": "best-places-to-visit-in-slovakia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Hike in Slovakia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:12:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   47.7311798,
+   49.6138162,
+   16.8331891,
+   22.5657103
+  ],
+  "region_query": "Slovakia",
+  "status": "verified"
+ }
+}

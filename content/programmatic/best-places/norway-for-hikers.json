@@ -1,0 +1,180 @@
+{
+ "best_season": "Late June to early September for high trails, once the snow has melted.",
+ "country": "Norway",
+ "country_codes": [
+  "no"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Norway",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Preikestolen, Trolltunga, Reinebringen, Jotunheimen National Park, Åndalsnes, Senja and Kjerag. Preikestolen comes first: the famous flat-topped cliff above the Lysefjord.",
+   "question": "What are the best places in Norway for hiking?"
+  },
+  {
+   "answer": "Late June to early September for high trails, once the snow has melted.",
+   "question": "When is the best time to visit Norway for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,266 km (787 mi) apart, between Preikestolen and Senja. Preikestolen and Kjerag are the closest pair, about 24 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Norway?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Norway plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Norway for hiking?"
+  }
+ ],
+ "h1": "Best Places in Norway for Hiking",
+ "intro": "Norway's hikes are about big views: fjords from cliff edges, jagged island peaks and wide mountain plateaus.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Norway for Hiking: Preikestolen, Trolltunga, Reinebringen and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/norway-for-hikers",
+ "places": [
+  {
+   "area": "Rogaland",
+   "geocoded_as": "Pulpit Rock, Strand, Rogaland, Norway",
+   "lat": 58.98683,
+   "lon": 6.18897,
+   "name": "Preikestolen",
+   "osm": {
+    "class": "natural",
+    "id": 825261592,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "The famous flat-topped cliff above the Lysefjord."
+  },
+  {
+   "area": "Vestland",
+   "geocoded_as": "Troll tongue, Ullensvang, Vestland, Norway",
+   "lat": 60.13296,
+   "lon": 6.754,
+   "name": "Trolltunga",
+   "osm": {
+    "class": "tourism",
+    "id": 1377795111,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A long, demanding day to a rock ledge above a lake."
+  },
+  {
+   "area": "Nordland",
+   "geocoded_as": "Reinebringen, Moskenes, Nordland, 8390, Norway",
+   "lat": 67.92784,
+   "lon": 13.0714,
+   "name": "Reinebringen",
+   "osm": {
+    "class": "natural",
+    "id": 886650679,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Steep stone steps to the classic Lofoten view over Reine."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jotunheimen nasjonalpark, Norway",
+   "lat": 61.55292,
+   "lon": 8.53071,
+   "name": "Jotunheimen National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 269939,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Ridge walks like Besseggen between two lakes."
+  },
+  {
+   "area": "Møre og Romsdal",
+   "geocoded_as": "Åndalsnes, Rauma, Møre og Romsdal, 6310, Norway",
+   "lat": 62.56817,
+   "lon": 7.68676,
+   "name": "Åndalsnes",
+   "osm": {
+    "class": "place",
+    "id": 31264151,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The base for the Romsdalseggen ridge and the Rampestreken lookout."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Senja, Norway",
+   "lat": 69.30398,
+   "lon": 17.45908,
+   "name": "Senja",
+   "osm": {
+    "class": "place",
+    "id": 4106830,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Jagged peaks above the sea, with short, steep summit hikes."
+  },
+  {
+   "area": "Rogaland",
+   "geocoded_as": "Kjerag, Sandnes, Rogaland, Norway",
+   "lat": 59.02632,
+   "lon": 6.59568,
+   "name": "Kjerag",
+   "osm": {
+    "class": "natural",
+    "id": 2412156126,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A boulder wedged above a deep drop, with sweeping fjord views."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Norway"
+ },
+ "primary_query": "best places in norway for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "popular",
+ "slug": "norway-for-hikers",
+ "suggested_page": "best-places-to-visit-in-norway-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Norway for Hiking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:26:02+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -54.654,
+   81.0280176,
+   -9.6846279,
+   34.6889114
+  ],
+  "region_query": "Norway",
+  "status": "verified"
+ }
+}

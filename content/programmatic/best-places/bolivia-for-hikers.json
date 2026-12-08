@@ -1,0 +1,165 @@
+{
+ "best_season": "May to October, the dry season. Plan a few easy days at altitude first.",
+ "country": "Bolivia",
+ "country_codes": [
+  "bo"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Bolivia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Huayna Potosí, Isla del Sol, Sorata, Torotoro National Park, Amboró National Park and Coroico. Huayna Potosí comes first: a glaciated peak near La Paz, popular for a first high-altitude climb with a guide.",
+   "question": "What are the best places to hike in Bolivia?"
+  },
+  {
+   "answer": "May to October, the dry season. Plan a few easy days at altitude first.",
+   "question": "When is the best time to visit Bolivia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 575 km (357 mi) apart, between Isla del Sol and Amboró National Park. Huayna Potosí and Coroico are the closest pair, about 46 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bolivia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bolivia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bolivia for hiking?"
+  }
+ ],
+ "h1": "Best Places to Hike in Bolivia",
+ "intro": "Bolivia's trails start high, so a few slow days in La Paz before tackling the Andes make every hike more enjoyable.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Hike in Bolivia: Huayna Potosí, Isla del Sol, Sorata and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bolivia-for-hikers",
+ "places": [
+  {
+   "area": "La Paz",
+   "geocoded_as": "Huayna Potosí, Pucarani, Provincia Los Andes, La Paz, Bolivia",
+   "lat": -16.26244,
+   "lon": -68.15413,
+   "name": "Huayna Potosí",
+   "osm": {
+    "class": "natural",
+    "id": 582796952,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A glaciated peak near La Paz, popular for a first high-altitude climb with a guide."
+  },
+  {
+   "area": "La Paz",
+   "geocoded_as": "Isla del Sol, Challa Isla del Sol, Provincia Manco Kapac, La Paz, Bolivia",
+   "lat": -16.01796,
+   "lon": -69.17702,
+   "name": "Isla del Sol",
+   "osm": {
+    "class": "place",
+    "id": 220405134,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A walk across the island on Lake Titicaca past Inca ruins."
+  },
+  {
+   "area": "La Paz",
+   "geocoded_as": "Sorata, Provincia Larecaja, La Paz, Bolivia",
+   "lat": -15.77281,
+   "lon": -68.64993,
+   "name": "Sorata",
+   "osm": {
+    "class": "landuse",
+    "id": 517109684,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A valley town base for treks into the Illampu range."
+  },
+  {
+   "area": "Potosí",
+   "geocoded_as": "Torotoro National Park, Municipio Toro Toro, Provincia Charcas, Potosí, Bolivia",
+   "lat": -18.12874,
+   "lon": -65.77445,
+   "name": "Torotoro National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 9514127,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Canyons, caves and dinosaur footprints in a remote park."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "Amboró National Park, Santa Cruz, Bolivia",
+   "lat": -17.76136,
+   "lon": -64.08753,
+   "name": "Amboró National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 9576261,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Cloud-forest trails reached from Samaipata."
+  },
+  {
+   "area": "La Paz",
+   "geocoded_as": "Coroico, Municipio Coroico, Provincia Nor Yungas, La Paz, Bolivia",
+   "lat": -16.1886,
+   "lon": -67.72746,
+   "name": "Coroico",
+   "osm": {
+    "class": "place",
+    "id": 1518263561,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A Yungas town where mountain trails drop into warm, green valleys."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Bolivia"
+ },
+ "primary_query": "best places to hike in bolivia",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "bolivia-for-hikers",
+ "suggested_page": "best-places-to-visit-in-bolivia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Hike in Bolivia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:08:51+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -22.8982742,
+   -9.6689438,
+   -69.6450073,
+   -57.453
+  ],
+  "region_query": "Bolivia",
+  "status": "verified"
+ }
+}

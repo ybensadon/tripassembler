@@ -1,0 +1,180 @@
+{
+ "best_season": "June to October for dry-season game viewing. The southern Serengeti calving season falls early in the year.",
+ "country": "Tanzania",
+ "country_codes": [
+  "tz"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for safari",
+ "criterion_noun": "a safari",
+ "destination": "Tanzania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Serengeti National Park, Ngorongoro Conservation Area, Tarangire National Park, Lake Manyara National Park, Ruaha National Park, Nyerere National Park and Mahale Mountains National Park. Serengeti National Park comes first: Endless plains and the Great Migration, which moves through different areas over the year.",
+   "question": "Where to go in Tanzania for safari?"
+  },
+  {
+   "answer": "June to October for dry-season game viewing. The southern Serengeti calving season falls early in the year.",
+   "question": "When is the best time to visit Tanzania for safari?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 875 km (544 mi) apart, between Nyerere National Park and Mahale Mountains National Park. Tarangire National Park and Lake Manyara National Park are the closest pair, about 69 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Tanzania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Tanzania plan made for a safari, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Tanzania for safari?"
+  }
+ ],
+ "h1": "Where to Go in Tanzania for Safari",
+ "intro": "Tanzania's northern circuit links several very different parks by road, and the south adds remote reserves with far fewer vehicles.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Tanzania for Safari: Serengeti National Park, Ngorongoro Conservation Area and more, with why each fits, a map and when to go.",
+ "path": "/best-places/tanzania-for-wildlife",
+ "places": [
+  {
+   "area": "Lake Zone",
+   "geocoded_as": "Serengeti National Park, Lake Zone, 31611, Tanzania",
+   "lat": -2.37129,
+   "lon": 34.69838,
+   "name": "Serengeti National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 4475047,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Endless plains and the Great Migration, which moves through different areas over the year."
+  },
+  {
+   "area": "Arusha",
+   "geocoded_as": "Ngorongoro Conservation Area, Arusha, Northern Zone, Tanzania",
+   "lat": -3.07352,
+   "lon": 35.42058,
+   "name": "Ngorongoro Conservation Area",
+   "osm": {
+    "class": "boundary",
+    "id": 21319325,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A collapsed volcano with dense wildlife on the crater floor, seen in a single day."
+  },
+  {
+   "area": "Manyara Region",
+   "geocoded_as": "Tarangire National Park, Manyara Region, Northern Zone, Tanzania",
+   "lat": -4.12485,
+   "lon": 36.08568,
+   "name": "Tarangire National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 13531399,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Baobab country with big elephant groups along the river in the dry season."
+  },
+  {
+   "area": "Manyara Region",
+   "geocoded_as": "Lake Manyara National Park, Babati, Manyara Region, Northern Zone, Tanzania",
+   "lat": -3.58302,
+   "lon": 35.78124,
+   "name": "Lake Manyara National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 1424876576,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A compact park below the Rift Valley wall, good for a first, shorter game drive."
+  },
+  {
+   "area": "Southern Highlands Zone",
+   "geocoded_as": "Ruaha National Park, Southern Highlands Zone, Tanzania",
+   "lat": -7.80165,
+   "lon": 34.37301,
+   "name": "Ruaha National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 16672766,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A rugged, remote park in the south with river valleys and few other visitors."
+  },
+  {
+   "area": "Coastal Zone",
+   "geocoded_as": "Nyerere National Park, Coastal Zone, Tanzania",
+   "lat": -8.86614,
+   "lon": 37.1437,
+   "name": "Nyerere National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 14784881,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Boat safaris and walks along the Rufiji River, a contrast to the northern drives."
+  },
+  {
+   "area": "Kigoma Region",
+   "geocoded_as": "Mahale Mountains National Park Harbor, Kalilani, Uvinza, Kigoma Region, Western Zone, Tanzania",
+   "lat": -6.03505,
+   "lon": 29.74109,
+   "name": "Mahale Mountains National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 3131189005,
+    "kind": "marina",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "Chimpanzee treks in forest on the shore of Lake Tanganyika."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "Tanzania"
+ },
+ "primary_query": "where to go in tanzania for safari",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "tanzania-for-wildlife",
+ "suggested_page": "best-places-to-visit-in-tanzania-for-wildlife",
+ "supporting_queries": [],
+ "title": "Where to Go in Tanzania for Safari | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:05:30+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -11.761254,
+   -0.9854812,
+   29.3269773,
+   40.6584071
+  ],
+  "region_query": "Tanzania",
+  "status": "verified"
+ }
+}

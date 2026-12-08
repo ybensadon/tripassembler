@@ -1,0 +1,165 @@
+{
+ "best_season": "The dry months, roughly May to October, when animals gather near water. The green season brings birdlife and newborn animals.",
+ "country": "Botswana",
+ "country_codes": [
+  "bw"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for safari",
+ "criterion_noun": "a safari",
+ "destination": "Botswana",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Okavango Delta, Chobe National Park, Moremi Game Reserve, Makgadikgadi Pans National Park, Central Kalahari Game Reserve and Nxai Pan National Park. Okavango Delta comes first: Mokoro trips through reed channels and islands, with guided walks at a slower pace than a vehicle safari.",
+   "question": "What are the best places in Botswana for safari?"
+  },
+  {
+   "answer": "The dry months, roughly May to October, when animals gather near water. The green season brings birdlife and newborn animals.",
+   "question": "When is the best time to visit Botswana for safari?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 409 km (254 mi) apart, between Chobe National Park and Central Kalahari Game Reserve. Okavango Delta and Moremi Game Reserve are the closest pair, about 36 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Botswana?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Botswana plan made for a safari, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Botswana for safari?"
+  }
+ ],
+ "h1": "Best Places in Botswana for Safari",
+ "intro": "Botswana's safari areas run from the water channels of the Okavango Delta to bare salt pans, so each stop shows a different side of the wild.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Botswana for Safari: Okavango Delta, Chobe National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/botswana-for-wildlife",
+ "places": [
+  {
+   "area": "North-West District",
+   "geocoded_as": "Okavango Delta, North-West District, Botswana",
+   "lat": -19.154,
+   "lon": 22.98009,
+   "name": "Okavango Delta",
+   "osm": {
+    "class": "leisure",
+    "id": 349348,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Mokoro trips through reed channels and islands, with guided walks at a slower pace than a vehicle safari."
+  },
+  {
+   "area": "Chobe District",
+   "geocoded_as": "Chobe National Park, Chobe District, Botswana",
+   "lat": -18.55257,
+   "lon": 24.39961,
+   "name": "Chobe National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 3618382,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "River-front game drives and boat trips on the Chobe, known for large elephant herds in the dry months."
+  },
+  {
+   "area": "North-West District",
+   "geocoded_as": "NG/28 Moremi Game Reserve, North-West District, Botswana",
+   "lat": -19.29458,
+   "lon": 23.29389,
+   "name": "Moremi Game Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 13979637,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Where delta wetland meets dry land, so one area mixes water birds with lion, leopard and wild dog country."
+  },
+  {
+   "area": "Central District",
+   "geocoded_as": "Makgadikgadi Pans National Park, Central District, Botswana",
+   "lat": -20.51076,
+   "lon": 24.8106,
+   "name": "Makgadikgadi Pans National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 3841029,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Vast salt flats with a stark, open feel, and zebra on the move in the wet season."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Central Kalahari Game Reserve, Botswana",
+   "lat": -22.19213,
+   "lon": 23.81593,
+   "name": "Central Kalahari Game Reserve",
+   "osm": {
+    "class": "boundary",
+    "id": 3385545,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Remote desert grassland for travelers who want space, big skies and very few other vehicles."
+  },
+  {
+   "area": "North-West District",
+   "geocoded_as": "Nxai Pan National Park, North-West District, Botswana",
+   "lat": -19.91875,
+   "lon": 24.80145,
+   "name": "Nxai Pan National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 3841030,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Old baobabs and open plains that come alive with grazing herds after the rains."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "Botswana"
+ },
+ "primary_query": "best places in botswana for safari",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "botswana-for-wildlife",
+ "suggested_page": "best-places-to-visit-in-botswana-for-wildlife",
+ "supporting_queries": [],
+ "title": "Best Places in Botswana for Safari | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:04:44+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -26.9070073,
+   -17.778137,
+   19.9986486,
+   29.3783898
+  ],
+  "region_query": "Botswana",
+  "status": "verified"
+ }
+}

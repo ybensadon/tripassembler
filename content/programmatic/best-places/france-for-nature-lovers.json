@@ -1,0 +1,180 @@
+{
+ "best_season": "May to September for most of these, with the high mountains best from late June.",
+ "country": "France",
+ "country_codes": [
+  "fr"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "France",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Gorges du Verdon, Chamonix, Étretat, Calanques National Park, Dune du Pilat, Lake Annecy and Cirque de Gavarnie. Gorges du Verdon comes first: a deep turquoise canyon for kayaking and rim walks.",
+   "question": "What are the best places to visit in France for nature lovers?"
+  },
+  {
+   "answer": "May to September for most of these, with the high mountains best from late June.",
+   "question": "When is the best time to visit France for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 831 km (516 mi) apart, between Étretat and Calanques National Park. Chamonix and Lake Annecy are the closest pair, about 55 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in France?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom France plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to France for nature lovers?"
+  }
+ ],
+ "h1": "Best Places to Visit in France for Nature Lovers",
+ "intro": "France's nature ranges from Alpine glaciers to Atlantic dunes, so each stop looks nothing like the last.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in France for Nature Lovers: Gorges du Verdon, Chamonix and more, with why each fits, a map and when to go.",
+ "path": "/best-places/france-for-nature-lovers",
+ "places": [
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Verdon Gorge, La Palud-sur-Verdon, Castellane, Alpes-de-Haute-Provence, Provence-Alpes-Côte d'Azur, Metropolitan France, 04120, France",
+   "lat": 43.74966,
+   "lon": 6.32856,
+   "name": "Gorges du Verdon",
+   "osm": {
+    "class": "natural",
+    "id": 7193513219,
+    "kind": "gorge",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A deep turquoise canyon for kayaking and rim walks."
+  },
+  {
+   "area": "Auvergne-Rhône-Alpes",
+   "geocoded_as": "Chamonix-Mont-Blanc, Bonneville, Upper Savoy, Auvergne-Rhône-Alpes, Metropolitan France, 74400, France",
+   "lat": 45.9231,
+   "lon": 6.87,
+   "name": "Chamonix",
+   "osm": {
+    "class": "boundary",
+    "id": 104836,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Glaciers and trails under Mont Blanc."
+  },
+  {
+   "area": "Normandy",
+   "geocoded_as": "Étretat, Le Havre, Seine-Maritime, Normandy, Metropolitan France, 76790, France",
+   "lat": 49.70746,
+   "lon": 0.20319,
+   "name": "Étretat",
+   "osm": {
+    "class": "boundary",
+    "id": 2673357,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Chalk arches and cliff-top paths on the Normandy coast."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Parc national des Calanques (cœur), Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, Metropolitan France, France",
+   "lat": 43.15222,
+   "lon": 5.42913,
+   "name": "Calanques National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 3080199,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Limestone coves near Marseille, by foot or boat."
+  },
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "Dune du Pilat, La Teste-de-Buch, Arcachon, Gironde, Nouvelle-Aquitaine, Metropolitan France, France",
+   "lat": 44.58878,
+   "lon": -1.21417,
+   "name": "Dune du Pilat",
+   "osm": {
+    "class": "natural",
+    "id": 2244861,
+    "kind": "dune",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A huge sand dune to climb for wide ocean and forest views."
+  },
+  {
+   "area": "Auvergne-Rhône-Alpes",
+   "geocoded_as": "Lake Annecy, Saint-Jorioz, Annecy, Upper Savoy, Auvergne-Rhône-Alpes, Metropolitan France, 74410, France",
+   "lat": 45.84936,
+   "lon": 6.17131,
+   "name": "Lake Annecy",
+   "osm": {
+    "class": "water",
+    "id": 2390533,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Clear water and mountain cycling paths."
+  },
+  {
+   "area": "Occitania",
+   "geocoded_as": "Cirque de Gavarnie, Gavarnie, Gavarnie-Gèdre, Argelès-Gazost, Hautes Pyrenees, Occitania, Metropolitan France, 65120, France",
+   "lat": 42.69574,
+   "lon": -0.0103,
+   "name": "Cirque de Gavarnie",
+   "osm": {
+    "class": "place",
+    "id": 326228282,
+    "kind": "locality",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A vast mountain amphitheater and waterfall in the Pyrenees."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "France"
+ },
+ "primary_query": "best places to visit in france for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "popular",
+ "slug": "france-for-nature-lovers",
+ "suggested_page": "best-places-to-visit-in-france-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in France for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:13:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -50.2187169,
+   51.3055721,
+   -178.3873749,
+   172.3057152
+  ],
+  "region_query": "France",
+  "status": "verified"
+ }
+}

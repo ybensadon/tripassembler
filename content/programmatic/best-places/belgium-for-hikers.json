@@ -1,0 +1,165 @@
+{
+ "best_season": "Spring through autumn. The Ardennes are at their best in autumn color.",
+ "country": "Belgium",
+ "country_codes": [
+  "be"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Belgium",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Hautes Fagnes, La Roche-en-Ardenne, Bouillon, Durbuy, Han-sur-Lesse and Hoge Kempen National Park. Hautes Fagnes comes first: Boardwalks across high moorland near the German border.",
+   "question": "What are the best places to hike in Belgium?"
+  },
+  {
+   "answer": "Spring through autumn. The Ardennes are at their best in autumn color.",
+   "question": "When is the best time to visit Belgium for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 135 km (84 mi) apart, between Bouillon and Hoge Kempen National Park. La Roche-en-Ardenne and Durbuy are the closest pair, about 21 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Belgium?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Belgium plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Belgium for hiking?"
+  }
+ ],
+ "h1": "Best Places to Hike in Belgium",
+ "intro": "Belgium's best hiking is in the south, where the Ardennes bring wooded valleys, winding rivers and rocky ridges.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Hike in Belgium: Hautes Fagnes, La Roche-en-Ardenne, Bouillon and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/belgium-for-hikers",
+ "places": [
+  {
+   "area": "Liège",
+   "geocoded_as": "Parc naturel des Hautes-Fagnes – Eifel, Verviers, Liège, Wallonia, Belgium",
+   "lat": 50.39617,
+   "lon": 6.31582,
+   "name": "Hautes Fagnes",
+   "osm": {
+    "class": "boundary",
+    "id": 10601027,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Boardwalks across high moorland near the German border."
+  },
+  {
+   "area": "Luxembourg",
+   "geocoded_as": "La Roche-en-Ardenne, Marche-en-Famenne, Luxembourg, Wallonia, Belgium",
+   "lat": 50.18156,
+   "lon": 5.57595,
+   "name": "La Roche-en-Ardenne",
+   "osm": {
+    "class": "boundary",
+    "id": 2566321,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "River loops and forest climbs around a castle town."
+  },
+  {
+   "area": "Luxembourg",
+   "geocoded_as": "Bouillon, Neufchâteau, Luxembourg, Wallonia, Belgium",
+   "lat": 49.79498,
+   "lon": 5.06725,
+   "name": "Bouillon",
+   "osm": {
+    "class": "boundary",
+    "id": 2440951,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Trails along the Semois River below a hilltop castle."
+  },
+  {
+   "area": "Luxembourg",
+   "geocoded_as": "Durbuy, Marche-en-Famenne, Luxembourg, Wallonia, Belgium",
+   "lat": 50.36478,
+   "lon": 5.51089,
+   "name": "Durbuy",
+   "osm": {
+    "class": "boundary",
+    "id": 2450567,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A tiny town with forest walks in the Ourthe valley."
+  },
+  {
+   "area": "Namur",
+   "geocoded_as": "Han-sur-Lesse, Rochefort, Dinant, Namur, Wallonia, Belgium",
+   "lat": 50.12545,
+   "lon": 5.18774,
+   "name": "Han-sur-Lesse",
+   "osm": {
+    "class": "boundary",
+    "id": 3715236,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Caves and woodland paths in the Lesse valley."
+  },
+  {
+   "area": "Limburg",
+   "geocoded_as": "Hoge Kempen National Park, Tongeren, Limburg, Flanders, Belgium",
+   "lat": 50.9513,
+   "lon": 5.63208,
+   "name": "Hoge Kempen National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 12769028,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Heath, pine and old mining lakes in Flanders."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Belgium"
+ },
+ "primary_query": "best places to hike in belgium",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "belgium-for-hikers",
+ "suggested_page": "best-places-to-visit-in-belgium-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Hike in Belgium | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:08:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   49.4969821,
+   51.550781,
+   2.3889137,
+   6.408097
+  ],
+  "region_query": "Belgium",
+  "status": "verified"
+ }
+}

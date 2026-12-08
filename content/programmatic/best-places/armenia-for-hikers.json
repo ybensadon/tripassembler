@@ -1,0 +1,165 @@
+{
+ "best_season": "June to September for the mountains. Late spring is greenest in the valleys.",
+ "country": "Armenia",
+ "country_codes": [
+  "am"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Armenia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dilijan National Park, Mount Aragats, Garni, Tatev, Jermuk and Noravank. Dilijan National Park comes first: Forest trails linking the Haghartsin and Goshavank monasteries.",
+   "question": "What are the best places to hike in Armenia?"
+  },
+  {
+   "answer": "June to September for the mountains. Late spring is greenest in the valleys.",
+   "question": "When is the best time to visit Armenia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 216 km (134 mi) apart, between Mount Aragats and Tatev. Jermuk and Noravank are the closest pair, about 41 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Armenia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Armenia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Armenia for hiking?"
+  }
+ ],
+ "h1": "Best Places to Hike in Armenia",
+ "intro": "Armenia's hikes often end at a medieval monastery or a high lake, which makes even short trails feel rewarding.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Hike in Armenia: Dilijan National Park, Mount Aragats, Garni and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/armenia-for-hikers",
+ "places": [
+  {
+   "area": "Tavush Province",
+   "geocoded_as": "Dilijan National Park, Dilijan community, Tavush Province, 4004, Armenia",
+   "lat": 40.7367,
+   "lon": 45.09896,
+   "name": "Dilijan National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 7594000,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Forest trails linking the Haghartsin and Goshavank monasteries."
+  },
+  {
+   "area": "Shirak Province",
+   "geocoded_as": "Mount Aragats, Artik community, Shirak Province, Armenia",
+   "lat": 40.51375,
+   "lon": 44.18863,
+   "name": "Mount Aragats",
+   "osm": {
+    "class": "natural",
+    "id": 11242109293,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The country's highest peak, with a crater rim walk and alpine lakes."
+  },
+  {
+   "area": "Kotayk Province",
+   "geocoded_as": "Garni, Garni community, Kotayk Province, 2215, Armenia",
+   "lat": 40.11748,
+   "lon": 44.73406,
+   "name": "Garni",
+   "osm": {
+    "class": "boundary",
+    "id": 7857352,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A basalt-column gorge below a Greco-Roman temple."
+  },
+  {
+   "area": "Syunik Province",
+   "geocoded_as": "Tatev, Goris community, Syunik Province, 3218, Armenia",
+   "lat": 39.38403,
+   "lon": 46.24367,
+   "name": "Tatev",
+   "osm": {
+    "class": "place",
+    "id": 368883844,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Trails down to the Devil's Bridge springs below the cliff-top monastery."
+  },
+  {
+   "area": "Vayots Dzor Province",
+   "geocoded_as": "Jermuk, Jermuk community, Vayots Dzor Province, 3701, Armenia",
+   "lat": 39.83882,
+   "lon": 45.67126,
+   "name": "Jermuk",
+   "osm": {
+    "class": "place",
+    "id": 177199402,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Waterfall and forest walks around a mountain spa town."
+  },
+  {
+   "area": "Vayots Dzor Province",
+   "geocoded_as": "Noravanq, Noravank Monastery Road, Yeghegnadzor Community, Vayots Dzor Province, 3604, Armenia",
+   "lat": 39.68482,
+   "lon": 45.23304,
+   "name": "Noravank",
+   "osm": {
+    "class": "amenity",
+    "id": 955156087,
+    "kind": "place_of_worship",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Red-rock canyon walks leading to a monastery."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Armenia"
+ },
+ "primary_query": "best places to hike in armenia",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "armenia-for-hikers",
+ "suggested_page": "best-places-to-visit-in-armenia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Hike in Armenia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:10:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   38.8404775,
+   41.3016463,
+   43.4471395,
+   46.6333087
+  ],
+  "region_query": "Armenia",
+  "status": "verified"
+ }
+}

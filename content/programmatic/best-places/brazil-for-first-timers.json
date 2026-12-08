@@ -1,0 +1,180 @@
+{
+ "best_season": "September to November and March to May avoid the busiest peaks and much of the heat.",
+ "country": "Brazil",
+ "country_codes": [
+  "br"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Brazil",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Rio de Janeiro, Foz do Iguaçu, Salvador, Paraty, Ouro Preto, Bonito and Manaus. Rio de Janeiro comes first: Sugarloaf, Christ the Redeemer and beach life in one city.",
+   "question": "What are the best places to visit in Brazil for first timers?"
+  },
+  {
+   "answer": "September to November and March to May avoid the busiest peaks and much of the heat.",
+   "question": "When is the best time to visit Brazil for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,831 km (1,759 mi) apart, between Rio de Janeiro and Manaus. Rio de Janeiro and Paraty are the closest pair, about 132 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Brazil?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Brazil plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Brazil for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Brazil for First Timers",
+ "intro": "Brazil is huge, so a first trip works best with a few strong bases linked by short flights.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Brazil for First Timers: Rio de Janeiro, Foz do Iguaçu and more, with why each fits, a map and when to go.",
+ "path": "/best-places/brazil-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -22.93815,
+   "lon": -43.46384,
+   "name": "Rio de Janeiro",
+   "osm": {
+    "class": "boundary",
+    "id": 2697338,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Sugarloaf, Christ the Redeemer and beach life in one city."
+  },
+  {
+   "area": "Paraná",
+   "geocoded_as": "Foz do Iguaçu, Paraná, South Region, Brazil",
+   "lat": -25.5304,
+   "lon": -54.58307,
+   "name": "Foz do Iguaçu",
+   "osm": {
+    "class": "boundary",
+    "id": 297473,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The Iguaçu Falls from walkways and viewpoints."
+  },
+  {
+   "area": "Bahia",
+   "geocoded_as": "Salvador, Bahia, Northeast Region, Brazil",
+   "lat": -12.98225,
+   "lon": -38.48128,
+   "name": "Salvador",
+   "osm": {
+    "class": "boundary",
+    "id": 362362,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Colorful Pelourinho and Afro-Brazilian culture."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "geocoded_as": "Paraty, Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -23.21965,
+   "lon": -44.71542,
+   "name": "Paraty",
+   "osm": {
+    "class": "boundary",
+    "id": 1277591,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A colonial town with boat trips to quiet islands."
+  },
+  {
+   "area": "Minas Gerais",
+   "geocoded_as": "Ouro Preto, Minas Gerais, Southeast Region, Brazil",
+   "lat": -20.38567,
+   "lon": -43.50362,
+   "name": "Ouro Preto",
+   "osm": {
+    "class": "boundary",
+    "id": 314853,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A hillside colonial town with Baroque churches."
+  },
+  {
+   "area": "Mato Grosso do Sul",
+   "geocoded_as": "Bonito, Mato Grosso do Sul, Central-West Region, Brazil",
+   "lat": -21.12648,
+   "lon": -56.49022,
+   "name": "Bonito",
+   "osm": {
+    "class": "boundary",
+    "id": 334027,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Clear rivers for snorkeling and caves."
+  },
+  {
+   "area": "Amazonas",
+   "geocoded_as": "Manaus, Amazonas, North Region, Brazil",
+   "lat": -3.13163,
+   "lon": -59.9825,
+   "name": "Manaus",
+   "osm": {
+    "class": "boundary",
+    "id": 332493,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "The gateway to the Amazon by river boat."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Brazil"
+ },
+ "primary_query": "best places to visit in brazil for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "brazil-for-first-timers",
+ "suggested_page": "best-places-to-visit-in-brazil-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Brazil for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:27:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -33.8694284,
+   5.2695808,
+   -73.9830625,
+   -28.6289646
+  ],
+  "region_query": "Brazil",
+  "status": "verified"
+ }
+}

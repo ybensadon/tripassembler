@@ -1,0 +1,180 @@
+{
+ "best_season": "December to March. December brings Christmas markets, January and February the best snow.",
+ "country": "Austria",
+ "country_codes": [
+  "at"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Austria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Vienna, Salzburg, Hallstatt, Innsbruck, St. Anton am Arlberg, Kitzbühel and Zell am See. Vienna comes first: Christmas markets, coffeehouses and the season of balls.",
+   "question": "What are the best places to visit in Austria in winter?"
+  },
+  {
+   "answer": "December to March. December brings Christmas markets, January and February the best snow.",
+   "question": "When is the best time to visit Austria in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 473 km (294 mi) apart, between Vienna and St. Anton am Arlberg. Kitzbühel and Zell am See are the closest pair, about 33 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Austria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Austria plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Austria in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Austria in Winter",
+ "intro": "Austria in winter means two trips in one: grand city Christmas markets and some of the Alps' best-known ski towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Austria in Winter: Vienna, Salzburg, Hallstatt and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/austria-in-winter",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Vienna, Austria",
+   "lat": 48.20835,
+   "lon": 16.3725,
+   "name": "Vienna",
+   "osm": {
+    "class": "boundary",
+    "id": 109166,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Christmas markets, coffeehouses and the season of balls."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Salzburg, Austria",
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "osm": {
+    "class": "boundary",
+    "id": 86538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A snowy old town and Advent markets below the fortress."
+  },
+  {
+   "area": "Upper Austria",
+   "geocoded_as": "Hallstatt, Bezirk Gmunden, Upper Austria, Austria",
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "osm": {
+    "class": "boundary",
+    "id": 546245,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A lakeside village that looks its best under snow."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Innsbruck, Tyrol, Austria",
+   "lat": 47.26543,
+   "lon": 11.39277,
+   "name": "Innsbruck",
+   "osm": {
+    "class": "boundary",
+    "id": 4835169,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "An alpine city with ski slopes reached by cable car from town."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Sankt Anton am Arlberg, Bezirk Landeck, Tyrol, 6580, Austria",
+   "lat": 47.1289,
+   "lon": 10.26637,
+   "name": "St. Anton am Arlberg",
+   "osm": {
+    "class": "boundary",
+    "id": 76825,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A big ski area and lively après-ski."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Kitzbühel, Bezirk Kitzbühel, Tyrol, Austria",
+   "lat": 47.44636,
+   "lon": 12.39115,
+   "name": "Kitzbühel",
+   "osm": {
+    "class": "boundary",
+    "id": 85657,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A medieval town center at the foot of famous slopes."
+  },
+  {
+   "area": "Salzburg",
+   "geocoded_as": "Zell am See, Bezirk Zell am See, Salzburg, 5700, Austria",
+   "lat": 47.32396,
+   "lon": 12.79632,
+   "name": "Zell am See",
+   "osm": {
+    "class": "boundary",
+    "id": 945962,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A frozen lake and skiing on the glacier nearby."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Austria"
+ },
+ "primary_query": "best places to visit in austria in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "popular",
+ "slug": "austria-in-winter",
+ "suggested_page": "best-places-to-visit-in-austria-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Austria in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:13:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   46.3722987,
+   49.0205249,
+   9.5307327,
+   17.160776
+  ],
+  "region_query": "Austria",
+  "status": "verified"
+ }
+}

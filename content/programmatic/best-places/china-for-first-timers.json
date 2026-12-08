@@ -1,0 +1,180 @@
+{
+ "best_season": "April to May and September to October for mild weather in most regions.",
+ "country": "China",
+ "country_codes": [
+  "cn"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "China",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Beijing, Mutianyu, Xi'an, Shanghai, Guilin, Yangshuo and Chengdu. Beijing comes first: the Forbidden City and hutong lanes, with the Great Wall nearby.",
+   "question": "What are the best places to visit in China for first timers?"
+  },
+  {
+   "answer": "April to May and September to October for mild weather in most regions.",
+   "question": "When is the best time to visit China for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,821 km (1,132 mi) apart, between Mutianyu and Yangshuo. Guilin and Yangshuo are the closest pair, about 50 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in China?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom China plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to China for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in China for First Timers",
+ "intro": "A first trip to China usually links a few major sights by high-speed rail, so choose places that feel very different from each other.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in China for First Timers: Beijing, Mutianyu, Xi'an and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/china-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Beijing, China",
+   "lat": 39.90571,
+   "lon": 116.3913,
+   "name": "Beijing",
+   "osm": {
+    "class": "boundary",
+    "id": 912940,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Forbidden City and hutong lanes, with the Great Wall nearby."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mutianyu Great Wall, Bohai, Huairou District, Beijing, 101405, China",
+   "lat": 40.43452,
+   "lon": 116.56058,
+   "name": "Mutianyu",
+   "osm": {
+    "class": "leisure",
+    "id": 756859585,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A restored section of the Great Wall with forested ridges."
+  },
+  {
+   "area": "Shaanxi",
+   "geocoded_as": "Xi'an, Shaanxi, China",
+   "lat": 34.261,
+   "lon": 108.94234,
+   "name": "Xi'an",
+   "osm": {
+    "class": "boundary",
+    "id": 3226004,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The Terracotta Army and a bike ride on the old city walls."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Shanghai, China",
+   "lat": 31.23127,
+   "lon": 121.47002,
+   "name": "Shanghai",
+   "osm": {
+    "class": "boundary",
+    "id": 913067,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The Bund at night and leafy streets in the former French Concession."
+  },
+  {
+   "area": "Guangxi",
+   "geocoded_as": "Guilin, Guangxi, China",
+   "lat": 25.27799,
+   "lon": 110.29106,
+   "name": "Guilin",
+   "osm": {
+    "class": "boundary",
+    "id": 3471982,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Karst peaks and the Li River boat trip."
+  },
+  {
+   "area": "Guangxi",
+   "geocoded_as": "Yangshuo County, Guilin, Guangxi, China",
+   "lat": 24.86303,
+   "lon": 110.48718,
+   "name": "Yangshuo",
+   "osm": {
+    "class": "boundary",
+    "id": 2773823,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Cycling through rice fields among karst hills."
+  },
+  {
+   "area": "Sichuan",
+   "geocoded_as": "Chengdu, Sichuan, China",
+   "lat": 30.65987,
+   "lon": 104.06332,
+   "name": "Chengdu",
+   "osm": {
+    "class": "boundary",
+    "id": 2110264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "Giant pandas and fiery Sichuan cooking."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "China"
+ },
+ "primary_query": "best places to visit in china for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "china-for-first-timers",
+ "suggested_page": "best-places-to-visit-in-china-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in China for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:10:38+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   8.6650385,
+   53.5608154,
+   73.4997347,
+   134.7734492
+  ],
+  "region_query": "China",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "June to October for dry weather. Shoulder months can mean quieter parks.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "budget",
+ "criterion_label": "on a budget",
+ "criterion_noun": "a budget trip",
+ "destination": "Kenya",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Nairobi National Park, Hell's Gate National Park, Lake Nakuru National Park, Mombasa, Diani Beach and Kakamega Forest. Nairobi National Park comes first: a real safari on the edge of the capital, with no long transfer.",
+   "question": "What are the best places to visit in Kenya on a budget?"
+  },
+  {
+   "answer": "June to October for dry weather. Shoulder months can mean quieter parks.",
+   "question": "When is the best time to visit Kenya on a budget?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 729 km (453 mi) apart, between Diani Beach and Kakamega Forest. Mombasa and Diani Beach are the closest pair, about 31 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kenya?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kenya plan made for a budget trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kenya on a budget?"
+  }
+ ],
+ "h1": "Best Places to Visit in Kenya on a Budget",
+ "intro": "A Kenya trip on a budget leans on parks you can reach by road, shared transport and simple stays on the coast.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Kenya on a Budget: Nairobi National Park, Hell's Gate National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/kenya-on-a-budget",
+ "places": [
+  {
+   "area": "Nairobi County",
+   "geocoded_as": "Nairobi National Park, Nairobi, Kajiado North, Nairobi County, 00509, Kenya",
+   "lat": -1.38628,
+   "lon": 36.87367,
+   "name": "Nairobi National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 21601065,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A real safari on the edge of the capital, with no long transfer."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Hell's Gate National Park, Olkaria ward, Naivasha, Nakuru, Kenya",
+   "lat": -0.88964,
+   "lon": 36.31885,
+   "name": "Hell's Gate National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 132380405,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Cycle or walk among zebra and giraffe, something few parks allow."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Lake Nakuru National Park, Nakuru West, Nakuru, Kenya",
+   "lat": -0.39248,
+   "lon": 36.0859,
+   "name": "Lake Nakuru National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 83903601,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A compact lake park known for rhino and flamingos."
+  },
+  {
+   "area": "Mombasa County",
+   "geocoded_as": "Mombasa, Tononoka ward, Mvita, Mombasa County, 80100, Kenya",
+   "lat": -4.05052,
+   "lon": 39.66717,
+   "name": "Mombasa",
+   "osm": {
+    "class": "place",
+    "id": 44927060,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The Old Town and Fort Jesus, easy to see on foot."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Diani Beach, Ukunda, Ukunda ward, Msambweni, Kwale, 80401, Kenya",
+   "lat": -4.31249,
+   "lon": 39.57936,
+   "name": "Diani Beach",
+   "osm": {
+    "class": "natural",
+    "id": 16249276,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Simple guesthouses near a long white beach."
+  },
+  {
+   "area": "Kakamega County",
+   "geocoded_as": "Kakamega Forest, Shinyalu, Kakamega County, Kenya",
+   "lat": 0.25601,
+   "lon": 34.87535,
+   "name": "Kakamega Forest",
+   "osm": {
+    "class": "natural",
+    "id": 14351764,
+    "kind": "wood",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Rainforest walks and birdlife in the west."
+  }
+ ],
+ "plan": {
+  "budget": "Budget",
+  "interests": "backpacking",
+  "where": "Kenya"
+ },
+ "primary_query": "best places to visit in kenya on a budget",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "kenya-on-a-budget",
+ "suggested_page": "best-places-to-visit-in-kenya-on-a-budget",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Kenya on a Budget | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:11:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

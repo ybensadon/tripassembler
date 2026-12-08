@@ -1,0 +1,165 @@
+{
+ "best_season": "Late May to September for mountain trails. Spring brings flowers to the steppe.",
+ "country": "Kazakhstan",
+ "country_codes": [
+  "kz"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature",
+ "criterion_noun": "nature lovers",
+ "destination": "Kazakhstan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Charyn Canyon, Kolsai Lakes, Kaindy Lake, Big Almaty Lake, Altyn-Emel National Park and Burabay National Park. Charyn Canyon comes first: Red-rock walls and the Valley of Castles trail, a desert contrast to the mountains.",
+   "question": "Where to go in Kazakhstan for nature?"
+  },
+  {
+   "answer": "Late May to September for mountain trails. Spring brings flowers to the steppe.",
+   "question": "When is the best time to visit Kazakhstan for nature?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,263 km (785 mi) apart, between Kaindy Lake and Burabay National Park. Kolsai Lakes and Kaindy Lake are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kazakhstan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kazakhstan plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kazakhstan for nature?"
+  }
+ ],
+ "h1": "Where to Go in Kazakhstan for Nature",
+ "intro": "Kazakhstan's best nature sits mostly in the southeast, where canyons, alpine lakes and the Tian Shan are within reach of Almaty.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Kazakhstan for Nature: Charyn Canyon, Kolsai Lakes, Kaindy Lake and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kazakhstan-for-nature-lovers",
+ "places": [
+  {
+   "area": "Almaty Region",
+   "geocoded_as": "Charyn Canyon, Kegen District, Almaty Region, Kazakhstan",
+   "lat": 43.325,
+   "lon": 79.05858,
+   "name": "Charyn Canyon",
+   "osm": {
+    "class": "leisure",
+    "id": 22722438,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "Red-rock walls and the Valley of Castles trail, a desert contrast to the mountains."
+  },
+  {
+   "area": "Almaty Region",
+   "geocoded_as": "Camping place Kolsai lakes, P-16, Kegen District, Almaty Region, Kazakhstan",
+   "lat": 42.99125,
+   "lon": 78.32792,
+   "name": "Kolsai Lakes",
+   "osm": {
+    "class": "tourism",
+    "id": 5043328221,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Forested mountain lakes linked by a hiking trail."
+  },
+  {
+   "area": "Almaty Region",
+   "geocoded_as": "Lake Kaindy, Kegen District, Almaty Region, Kazakhstan",
+   "lat": 42.98456,
+   "lon": 78.46599,
+   "name": "Kaindy Lake",
+   "osm": {
+    "class": "natural",
+    "id": 60961015,
+    "kind": "water",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A lake with sunken spruce trunks rising straight out of the water."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Big Almaty Lake, КВ-66, Bostandıq District, Almaty, Kazakhstan",
+   "lat": 43.05103,
+   "lon": 76.98539,
+   "name": "Big Almaty Lake",
+   "osm": {
+    "class": "water",
+    "id": 3427772,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A turquoise reservoir in the mountains, a short drive from the city."
+  },
+  {
+   "area": "Jetisu Region",
+   "geocoded_as": "Altyn-Emel National Park, Jetisu Region, Kazakhstan",
+   "lat": 44.12987,
+   "lon": 78.85057,
+   "name": "Altyn-Emel National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 5935486,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The Singing Dune and striped Aktau hills in a vast steppe park."
+  },
+  {
+   "area": "Akmola Region",
+   "geocoded_as": "Burabay State National Nature Park, Burabay District, Akmola Region, Kazakhstan",
+   "lat": 53.00629,
+   "lon": 70.42622,
+   "name": "Burabay National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 978784431,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Pine forest, lakes and rock formations in the north."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Kazakhstan"
+ },
+ "primary_query": "where to go in kazakhstan for nature",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "kazakhstan-for-nature-lovers",
+ "suggested_page": "best-places-to-visit-in-kazakhstan-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Where to Go in Kazakhstan for Nature | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:06:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   40.5686902,
+   55.4430854,
+   46.4932179,
+   87.3156336
+  ],
+  "region_query": "Kazakhstan",
+  "status": "verified"
+ }
+}

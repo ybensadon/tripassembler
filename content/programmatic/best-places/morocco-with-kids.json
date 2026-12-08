@@ -1,0 +1,166 @@
+{
+ "best_season": "March to May and October to November for comfortable temperatures.",
+ "country": "Morocco",
+ "country_codes": [
+  "ma"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Morocco",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Marrakech, Essaouira, Merzouga, Chefchaouen, Ouzoud Falls and Ourika Valley. Marrakech comes first: Jemaa el-Fnaa's storytellers and calm garden breaks.",
+   "question": "What are the best places to visit in Morocco with kids?"
+  },
+  {
+   "answer": "March to May and October to November for comfortable temperatures.",
+   "question": "When is the best time to visit Morocco with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 582 km (362 mi) apart, between Essaouira and Chefchaouen. Marrakech and Ourika Valley are the closest pair, about 33 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Morocco?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Morocco plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Morocco with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Morocco with Kids",
+ "intro": "Morocco can be a great family trip when the plan mixes busy medinas with open space: beaches, mountains and desert.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Morocco with Kids: Marrakech, Essaouira, Merzouga and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/morocco-with-kids",
+ "places": [
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Marrakesh, Pachalik de Marrakech, Marrakesh Prefecture, Marrakech-Safi, Morocco",
+   "lat": 31.62583,
+   "lon": -7.98916,
+   "name": "Marrakech",
+   "osm": {
+    "class": "boundary",
+    "id": 2799538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Jemaa el-Fnaa's storytellers and calm garden breaks."
+  },
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Essaouira, Pachalik d'Essaouira باشوية الصويرة, Essaouira Province, Marrakech-Safi, Morocco",
+   "lat": 31.51183,
+   "lon": -9.76209,
+   "name": "Essaouira",
+   "osm": {
+    "class": "boundary",
+    "id": 2821038,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A breezy, walkable medina and a wide beach."
+  },
+  {
+   "area": "Drâa-Tafilalet",
+   "geocoded_as": "Merzouga, Taouz, Caïdat de Taouz, Cercle d'Er-Rissani, Errachidia Province, Drâa-Tafilalet, 55202, Morocco",
+   "lat": 31.09992,
+   "lon": -4.01409,
+   "name": "Merzouga",
+   "osm": {
+    "class": "place",
+    "id": 3901504169,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Camel rides and a night under the stars in the dunes."
+  },
+  {
+   "area": "Tangier-Tetouan-Al Hoceima",
+   "geocoded_as": "Chefchaouen ⵜⵛⴻⴼⵜⵛⴰⵡⴻⵏ شفشاون, Chefchaouen, Chefchaouen Province, Tangier-Tetouan-Al Hoceima, Morocco",
+   "lat": 35.17008,
+   "lon": -5.27666,
+   "name": "Chefchaouen",
+   "osm": {
+    "class": "boundary",
+    "id": 4666456,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Blue lanes that are fun to explore on foot."
+  },
+  {
+   "area": "Béni Mellal-Khénifra",
+   "geocoded_as": "Ouzoud Falls, RR304, Ouzoud, Aït Taguella آيت تڭلا, caïdat de Tanant, cercle de Bzou, Azilal Province, Béni Mellal-Khénifra, Morocco",
+   "lat": 32.01535,
+   "lon": -6.71923,
+   "name": "Ouzoud Falls",
+   "osm": {
+    "class": "tourism",
+    "id": 621580700,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Waterfalls with boat rides and monkeys nearby."
+  },
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Ourika, caïdat d'Ourika, Cercle de Tahannaout دائرة تحناوت, Al Haouz Province, Marrakech-Safi, Morocco",
+   "lat": 31.37803,
+   "lon": -7.80483,
+   "name": "Ourika Valley",
+   "osm": {
+    "class": "boundary",
+    "id": 3535324,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "An easy mountain day out from Marrakech."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Morocco",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in morocco with kids",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "popular",
+ "slug": "morocco-with-kids",
+ "suggested_page": "best-places-to-visit-in-morocco-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Morocco with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:13:30+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   20.667252,
+   35.996545,
+   -17.3190239,
+   -0.998429
+  ],
+  "region_query": "Morocco",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "April to May and October to November, between the trade-wind seasons, usually bring the calmest seas.",
+ "country": "Seychelles",
+ "country_codes": [
+  "sc"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Seychelles",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: La Digue, Praslin, Mahé, Curieuse Island, Silhouette Island and Morne Seychellois National Park. La Digue comes first: Bicycles instead of cars, and the granite boulders and shallow water of Anse Source d'Argent.",
+   "question": "What are the best places to visit in Seychelles for couples?"
+  },
+  {
+   "answer": "April to May and October to November, between the trade-wind seasons, usually bring the calmest seas.",
+   "question": "When is the best time to visit Seychelles for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 69 km (43 mi) apart, between La Digue and Silhouette Island. Mahé and Morne Seychellois National Park are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Seychelles?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Seychelles plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Seychelles for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Seychelles for Couples",
+ "intro": "The Seychelles islands are close enough to hop between, so a couple can mix granite beaches, forest walks and very quiet islands in one trip.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Seychelles for Couples: La Digue, Praslin, Mahé and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/seychelles-for-couples",
+ "places": [
+  {
+   "area": "La Digue Group",
+   "geocoded_as": "La Digue, La Digue Group, Seychelles",
+   "lat": -4.36009,
+   "lon": 55.83848,
+   "name": "La Digue",
+   "osm": {
+    "class": "place",
+    "id": 26752661,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "Bicycles instead of cars, and the granite boulders and shallow water of Anse Source d'Argent."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Praslin, Seychelles",
+   "lat": -4.32507,
+   "lon": 55.73561,
+   "name": "Praslin",
+   "osm": {
+    "class": "boundary",
+    "id": 16184684,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The palm forest of Vallée de Mai and the long, calm curve of Anse Lazio."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mahé, Seychelles",
+   "lat": -4.6838,
+   "lon": 55.49264,
+   "name": "Mahé",
+   "osm": {
+    "class": "place",
+    "id": 9435209,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Mountain trails and west-coast beaches such as Beau Vallon for easy sunsets."
+  },
+  {
+   "area": "Praslin",
+   "geocoded_as": "Curieuse Island, Baie Sainte Anne Praslin, Praslin, Seychelles",
+   "lat": -4.28428,
+   "lon": 55.72104,
+   "name": "Curieuse Island",
+   "osm": {
+    "class": "place",
+    "id": 23564735,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Giant tortoises and a mangrove boardwalk, an easy day trip from Praslin."
+  },
+  {
+   "area": "La Digue Group",
+   "geocoded_as": "Silhouette Island, La Digue, La Digue Group, Seychelles",
+   "lat": -4.48893,
+   "lon": 55.23286,
+   "name": "Silhouette Island",
+   "osm": {
+    "class": "place",
+    "id": 23564990,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Few visitors and steep rainforest slopes, for couples who want to switch off."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Morne Seychellois National Park, Seychelles",
+   "lat": -4.67698,
+   "lon": 55.48342,
+   "name": "Morne Seychellois National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 4198110,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Cloud-forest hikes above Victoria with views over the outer islands."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Seychelles",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in seychelles for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "seychelles-for-couples",
+ "suggested_page": "best-places-to-visit-in-seychelles-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Seychelles for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:05:18+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -10.4649258,
+   -3.512,
+   45.9988759,
+   56.4979396
+  ],
+  "region_query": "Seychelles",
+  "status": "verified"
+ }
+}

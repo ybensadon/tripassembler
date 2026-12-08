@@ -1,0 +1,180 @@
+{
+ "best_season": "September to March for most of the coast. The northeast stays warm year-round.",
+ "country": "Brazil",
+ "country_codes": [
+  "br"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Brazil",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Fernando de Noronha, Jericoacoara, Florianópolis, Arraial do Cabo, Trancoso, Ilha Grande and Porto de Galinhas. Fernando de Noronha comes first: a protected island chain with clear water and sea turtles.",
+   "question": "What are the best places to visit in Brazil for beaches?"
+  },
+  {
+   "answer": "September to March for most of the coast. The northeast stays warm year-round.",
+   "question": "When is the best time to visit Brazil for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,146 km (1,955 mi) apart, between Fernando de Noronha and Florianópolis. Arraial do Cabo and Ilha Grande are the closest pair, about 211 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Brazil?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Brazil plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Brazil for beaches?"
+  }
+ ],
+ "h1": "Best Places to Visit in Brazil for Beaches",
+ "intro": "Brazil's coast is long enough to choose your beach style, from protected islands to dune villages and lively city sand.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Brazil for Beaches: Fernando de Noronha, Jericoacoara and more, with why each fits, a map and when to go.",
+ "path": "/best-places/brazil-for-beaches",
+ "places": [
+  {
+   "area": "Pernambuco",
+   "geocoded_as": "Fernando de Noronha, Pernambuco, Northeast Region, Brazil",
+   "lat": -3.85375,
+   "lon": -32.4198,
+   "name": "Fernando de Noronha",
+   "osm": {
+    "class": "boundary",
+    "id": 303650,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A protected island chain with clear water and sea turtles."
+  },
+  {
+   "area": "Ceará",
+   "geocoded_as": "Jijoca de Jericoacoara, Ceará, Northeast Region, 62598-000, Brazil",
+   "lat": -2.89863,
+   "lon": -40.45061,
+   "name": "Jericoacoara",
+   "osm": {
+    "class": "boundary",
+    "id": 302593,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A dune village with lagoons and windsurfing."
+  },
+  {
+   "area": "Santa Catarina",
+   "geocoded_as": "Florianópolis, Santa Catarina, South Region, Brazil",
+   "lat": -27.5973,
+   "lon": -48.54961,
+   "name": "Florianópolis",
+   "osm": {
+    "class": "boundary",
+    "id": 296561,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An island with dozens of beaches for every mood."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "geocoded_as": "Arraial do Cabo, Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -22.93073,
+   "lon": -42.18785,
+   "name": "Arraial do Cabo",
+   "osm": {
+    "class": "boundary",
+    "id": 2215539,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Bright water and white sand close to Rio."
+  },
+  {
+   "area": "Bahia",
+   "geocoded_as": "Trancoso, Porto Seguro, Bahia, Northeast Region, 46098-000, Brazil",
+   "lat": -16.56769,
+   "lon": -39.19758,
+   "name": "Trancoso",
+   "osm": {
+    "class": "boundary",
+    "id": 5268363,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A village green above a long, quiet beach."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "geocoded_as": "Ilha Grande, Abraão, Angra dos Reis, Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -23.15554,
+   "lon": -44.23448,
+   "name": "Ilha Grande",
+   "osm": {
+    "class": "place",
+    "id": 3766465,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A car-free island with forest trails between beaches."
+  },
+  {
+   "area": "Pernambuco",
+   "geocoded_as": "Porto de Galinhas, Merepe, Nossa Senhora do Ó, Ipojuca, Pernambuco, Northeast Region, Brazil",
+   "lat": -8.50079,
+   "lon": -35.00303,
+   "name": "Porto de Galinhas",
+   "osm": {
+    "class": "natural",
+    "id": 188837378,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "Natural pools in the reef at low tide."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Brazil"
+ },
+ "primary_query": "best places to visit in brazil for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "brazil-for-beaches",
+ "suggested_page": "best-places-to-visit-in-brazil-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Brazil for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:27:47+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -33.8694284,
+   5.2695808,
+   -73.9830625,
+   -28.6289646
+  ],
+  "region_query": "Brazil",
+  "status": "verified"
+ }
+}

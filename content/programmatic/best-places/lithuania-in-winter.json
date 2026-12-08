@@ -1,0 +1,180 @@
+{
+ "best_season": "December to February for snow and festive markets. Days are short, so plan sights around the light.",
+ "country": "Lithuania",
+ "country_codes": [
+  "lt"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Lithuania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Vilnius, Trakai, Druskininkai, Kaunas, Nida, Hill of Crosses and Anykščiai. Vilnius comes first: the Old Town's Christmas tree and lantern-lit streets in December.",
+   "question": "What are the best places to visit in Lithuania in winter?"
+  },
+  {
+   "answer": "December to February for snow and festive markets. Days are short, so plan sights around the light.",
+   "question": "When is the best time to visit Lithuania in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 281 km (175 mi) apart, between Vilnius and Nida. Vilnius and Trakai are the closest pair, about 23 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Lithuania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Lithuania plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Lithuania in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Lithuania in Winter",
+ "intro": "Lithuania in winter mixes Baroque old towns under snow with frozen lakes, dunes and warm spa towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Lithuania in Winter: Vilnius, Trakai, Druskininkai and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/lithuania-in-winter",
+ "places": [
+  {
+   "area": "Vilnius County",
+   "geocoded_as": "Vilnius, Vilnius city municipality, Vilnius County, Lithuania",
+   "lat": 54.68705,
+   "lon": 25.28291,
+   "name": "Vilnius",
+   "osm": {
+    "class": "boundary",
+    "id": 1529146,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Old Town's Christmas tree and lantern-lit streets in December."
+  },
+  {
+   "area": "Vilnius County",
+   "geocoded_as": "Trakai, Trakų seniūnija, Trakų rajono savivaldybė, Vilnius County, Lithuania",
+   "lat": 54.64499,
+   "lon": 24.9354,
+   "name": "Trakai",
+   "osm": {
+    "class": "boundary",
+    "id": 1518456,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An island castle ringed by lakes, beautiful under snow."
+  },
+  {
+   "area": "Alytus County",
+   "geocoded_as": "Druskininkai, Druskininkai Municipality, Alytus County, Lithuania",
+   "lat": 54.01719,
+   "lon": 23.97723,
+   "name": "Druskininkai",
+   "osm": {
+    "class": "boundary",
+    "id": 2402723,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A spa town with an indoor snow arena and warm pools."
+  },
+  {
+   "area": "Kaunas County",
+   "geocoded_as": "Kaunas, Kauno miesto savivaldybė, Kaunas County, Lithuania",
+   "lat": 54.89821,
+   "lon": 23.90448,
+   "name": "Kaunas",
+   "osm": {
+    "class": "boundary",
+    "id": 1567544,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Interwar architecture, cozy cafes and museums for cold days."
+  },
+  {
+   "area": "Klaipėda County",
+   "geocoded_as": "Nida, Neringa, Neringos savivaldybė, Klaipėda County, Lithuania",
+   "lat": 55.30361,
+   "lon": 21.00385,
+   "name": "Nida",
+   "osm": {
+    "class": "place",
+    "id": 15877317,
+    "kind": "suburb",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Empty dunes and pine forest on the Curonian Spit with a stark winter beauty."
+  },
+  {
+   "area": "Šiauliai County",
+   "geocoded_as": "Hill of Crosses, Piliakalnio g., Domantai, Meškuičių seniūnija, Šiaulių rajono savivaldybė, Šiauliai County, 81439, Lithuania",
+   "lat": 56.01503,
+   "lon": 23.41568,
+   "name": "Hill of Crosses",
+   "osm": {
+    "class": "tourism",
+    "id": 124797814,
+    "kind": "attraction",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A small hill covered in crosses, quiet and striking in the snow."
+  },
+  {
+   "area": "Utena County",
+   "geocoded_as": "Anykščiai, Anykščiai Eldership, Anykščiai District Municipality, Utena County, Lithuania",
+   "lat": 55.52579,
+   "lon": 25.10612,
+   "name": "Anykščiai",
+   "osm": {
+    "class": "boundary",
+    "id": 4649102,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A treetop walking path above snowy forest."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Lithuania"
+ },
+ "primary_query": "best places to visit in lithuania in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "lithuania-in-winter",
+ "suggested_page": "best-places-to-visit-in-lithuania-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Lithuania in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:07:11+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   53.8967893,
+   56.4504213,
+   20.6557167,
+   26.8355198
+  ],
+  "region_query": "Lithuania",
+  "status": "verified"
+ }
+}

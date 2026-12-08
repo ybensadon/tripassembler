@@ -1,0 +1,355 @@
+{
+ "best_season": "June to August for beach stops and long evenings.",
+ "country": "Estonia",
+ "country_codes": [
+  "ee",
+  "lv"
+ ],
+ "end": {
+  "geocoded_as": "Riga, Latvia",
+  "label": "Riga",
+  "lat": 56.9494,
+  "lon": 24.10518,
+  "name": "Riga",
+  "osm": {
+   "id": 13048688,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Tallinn, good stops are Pärnu, Häädemeeste, Ainaži, Salacgrīva, Saulkrasti and Sigulda. Pärnu comes first: Estonia's summer capital with a long beach.",
+   "question": "What are the best stops between Tallinn and Riga?"
+  },
+  {
+   "answer": "The most direct road route is about 309 km (192 mi), roughly 4 h 45 min of driving without traffic or breaks. With every stop on this page it becomes about 363 km (226 mi) and 5 h 50 min of driving.",
+   "question": "How long is the drive from Tallinn to Riga?"
+  },
+  {
+   "answer": "On this route, Häädemeeste is the stop closest to halfway, about 169 km (105 mi) from Tallinn by road.",
+   "question": "What is halfway between Tallinn and Riga?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Tallinn to Riga into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Tallinn to Riga road trip?"
+  },
+  {
+   "answer": "June to August for beach stops and long evenings.",
+   "question": "When is the best time to drive from Tallinn to Riga?"
+  }
+ ],
+ "h1": "Where to Stop Between Tallinn and Riga",
+ "intro": "The Via Baltica from Tallinn to Riga follows the coast for much of the way, with a summer resort town, sandy beaches and pine forests.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Tallinn and Riga: Pärnu, Häädemeeste, Ainaži and more. About 363 km with every stop, each leg mapped with drive times.",
+ "path": "/between/tallinn-and-riga",
+ "plan": {
+  "interests": "Road trip with stops: Pärnu, Häädemeeste, Ainaži, Salacgrīva",
+  "origin": "Tallinn",
+  "travel_mode": "drive",
+  "where": "Riga"
+ },
+ "primary_query": "where to stop between tallinn and riga",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 309469,
+  "direct_duration_s": 17108,
+  "distance_m": 362934,
+  "duration_s": 21002,
+  "geometry": [
+   [
+    24.7573,
+    59.4373
+   ],
+   [
+    24.4961,
+    59.2481
+   ],
+   [
+    24.5048,
+    59.1533
+   ],
+   [
+    24.4433,
+    59.0457
+   ],
+   [
+    24.4775,
+    58.9645
+   ],
+   [
+    24.4131,
+    58.8203
+   ],
+   [
+    24.4242,
+    58.7079
+   ],
+   [
+    24.5595,
+    58.524
+   ],
+   [
+    24.4977,
+    58.4455
+   ],
+   [
+    24.5026,
+    58.3874
+   ],
+   [
+    24.5745,
+    58.3572
+   ],
+   [
+    24.6067,
+    58.3046
+   ],
+   [
+    24.4873,
+    58.2167
+   ],
+   [
+    24.4961,
+    58.0785
+   ],
+   [
+    24.5003,
+    58.0228
+   ],
+   [
+    24.3586,
+    57.8637
+   ],
+   [
+    24.3574,
+    57.7568
+   ],
+   [
+    24.3787,
+    57.6335
+   ],
+   [
+    24.4342,
+    57.574
+   ],
+   [
+    24.4573,
+    57.3305
+   ],
+   [
+    24.4153,
+    57.2633
+   ],
+   [
+    24.753,
+    57.1645
+   ],
+   [
+    24.8467,
+    57.1867
+   ],
+   [
+    24.8565,
+    57.1544
+   ],
+   [
+    24.6356,
+    57.116
+   ],
+   [
+    24.1047,
+    56.9497
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 128838,
+    "duration_s": 7120,
+    "from": "Tallinn",
+    "to": "Pärnu"
+   },
+   {
+    "distance_m": 40474,
+    "duration_s": 2350,
+    "from": "Pärnu",
+    "to": "Häädemeeste"
+   },
+   {
+    "distance_m": 27875,
+    "duration_s": 1546,
+    "from": "Häädemeeste",
+    "to": "Ainaži"
+   },
+   {
+    "distance_m": 13574,
+    "duration_s": 827,
+    "from": "Ainaži",
+    "to": "Salacgrīva"
+   },
+   {
+    "distance_m": 58011,
+    "duration_s": 3070,
+    "from": "Salacgrīva",
+    "to": "Saulkrasti"
+   },
+   {
+    "distance_m": 40134,
+    "duration_s": 2583,
+    "from": "Saulkrasti",
+    "to": "Sigulda"
+   },
+   {
+    "distance_m": 54029,
+    "duration_s": 3507,
+    "from": "Sigulda",
+    "to": "Riga"
+   }
+  ]
+ },
+ "selection_tier": "less-popular",
+ "slug": "tallinn-and-riga",
+ "start": {
+  "geocoded_as": "Tallinn, Harju County, Estonia",
+  "label": "Tallinn",
+  "lat": 59.43724,
+  "lon": 24.75727,
+  "name": "Tallinn",
+  "osm": {
+   "id": 2164745,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Pärnu County",
+   "detour_m": 1008,
+   "geocoded_as": "Pärnu linn, Pärnu County, Estonia",
+   "lat": 58.38707,
+   "lon": 24.50261,
+   "name": "Pärnu",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 351785,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Estonia's summer capital with a long beach."
+  },
+  {
+   "area": "Pärnu County",
+   "detour_m": 1833,
+   "geocoded_as": "Häädemeeste alevik, Häädemeeste vald, Pärnu County, 86001, Estonia",
+   "lat": 58.07835,
+   "lon": 24.49611,
+   "name": "Häädemeeste",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 352064,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small coastal village near sandy beaches."
+  },
+  {
+   "area": "",
+   "detour_m": 1626,
+   "geocoded_as": "Ainaži, Limbaži Municipality, Latvia",
+   "lat": 57.86366,
+   "lon": 24.35865,
+   "name": "Ainaži",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1979179,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A former seafaring town right at the border."
+  },
+  {
+   "area": "",
+   "detour_m": 634,
+   "geocoded_as": "Salacgrīva, Limbaži Municipality, LV-4033, Latvia",
+   "lat": 57.75676,
+   "lon": 24.35704,
+   "name": "Salacgrīva",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 13048890,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A river mouth town known for its music festival."
+  },
+  {
+   "area": "",
+   "detour_m": 1418,
+   "geocoded_as": "Saulkrasti, Saulkrasti Municipality, LV-2161, Latvia",
+   "lat": 57.26339,
+   "lon": 24.41524,
+   "name": "Saulkrasti",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2096866,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "White Dune and pine-backed beaches."
+  },
+  {
+   "area": "",
+   "detour_m": 46979,
+   "geocoded_as": "Sigulda, Sigulda Municipality, LV-2150, Latvia",
+   "lat": 57.15406,
+   "lon": 24.85671,
+   "name": "Sigulda",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 1792254,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Castles and the Gauja valley, a detour inland."
+  }
+ ],
+ "suggested_page": "tallinn-to-riga-road-trip",
+ "supporting_queries": [
+  "tallinn to riga road trip"
+ ],
+ "title": "Where to Stop Between Tallinn and Riga | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:17:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T06:17:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

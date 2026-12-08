@@ -1,0 +1,186 @@
+{
+ "best_season": "June to September for swimming. Late May and early October are quieter and still warm.",
+ "country": "Croatia",
+ "country_codes": [
+  "hr"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Croatia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Bol, Hvar, Makarska, Vis, Korčula, Rovinj and Brela. Bol comes first: Zlatni Rat, the pebble spit on Brač that shifts with the wind.",
+   "question": "What are the best places to visit in Croatia for beaches?"
+  },
+  {
+   "answer": "For beaches, start with Bol, Hvar, Makarska, Vis and Korčula. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best coastal towns in Croatia?"
+  },
+  {
+   "answer": "June to September for swimming. Late May and early October are quieter and still warm.",
+   "question": "When is the best time to visit Croatia for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 354 km (220 mi) apart, between Korčula and Rovinj. Makarska and Brela are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Croatia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Croatia plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Croatia for beaches?"
+  }
+ ],
+ "h1": "Best Places to Visit in Croatia for Beaches",
+ "intro": "Croatia's best beaches are mostly pebble coves and islands along the Adriatic, so a coastal-town base makes it easy to swim every day.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Croatia for Beaches: Bol, Hvar, Makarska and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/croatia-for-beaches",
+ "places": [
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Općina Bol, Split-Dalmatia County, 21420, Croatia",
+   "lat": 43.26052,
+   "lon": 16.65202,
+   "name": "Bol",
+   "osm": {
+    "class": "boundary",
+    "id": 8777993,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Zlatni Rat, the pebble spit on Brač that shifts with the wind."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Hvar, Split-Dalmatia County, Croatia",
+   "lat": 43.17394,
+   "lon": 16.55652,
+   "name": "Hvar",
+   "osm": {
+    "class": "place",
+    "id": 6114691,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Pine-backed coves and the Pakleni islands by boat."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Makarska, Grad Makarska, Split-Dalmatia County, 21300, Croatia",
+   "lat": 43.29398,
+   "lon": 17.02024,
+   "name": "Makarska",
+   "osm": {
+    "class": "boundary",
+    "id": 15666353,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A long pebble beach below the Biokovo mountains."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Vis, Grad Vis, Split-Dalmatia County, Croatia",
+   "lat": 43.04342,
+   "lon": 16.16551,
+   "name": "Vis",
+   "osm": {
+    "class": "place",
+    "id": 2853086,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Remote coves like Stiniva and quieter waters."
+  },
+  {
+   "area": "Dubrovnik-Neretva County",
+   "geocoded_as": "Korčula, Dubrovnik-Neretva County, Croatia",
+   "lat": 42.94378,
+   "lon": 16.91348,
+   "name": "Korčula",
+   "osm": {
+    "class": "place",
+    "id": 6114785,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A walled town with swimming spots a short walk away."
+  },
+  {
+   "area": "Istria County",
+   "geocoded_as": "Rovinj, Grad Rovinj, Istria County, Croatia",
+   "lat": 45.08258,
+   "lon": 13.63435,
+   "name": "Rovinj",
+   "osm": {
+    "class": "boundary",
+    "id": 15977741,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Rocky Istrian coves and a pretty old town."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Općina Brela, Split-Dalmatia County, 21322, Croatia",
+   "lat": 43.36844,
+   "lon": 16.93212,
+   "name": "Brela",
+   "osm": {
+    "class": "boundary",
+    "id": 8778047,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "Pebble beaches lined with pines."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Croatia"
+ },
+ "primary_query": "best places to visit in croatia for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "popular",
+ "slug": "croatia-for-beaches",
+ "suggested_page": "best-places-to-visit-in-croatia-for-beaches",
+ "supporting_queries": [
+  "best coastal towns in croatia"
+ ],
+ "title": "Best Places to Visit in Croatia for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:15:21+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   42.1765993,
+   46.5550254,
+   13.2125413,
+   19.4472713
+  ],
+  "region_query": "Croatia",
+  "status": "verified"
+ }
+}

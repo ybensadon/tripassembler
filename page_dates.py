@@ -20,6 +20,8 @@ ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 CONTENT_DIR = os.path.join(ROOT_DIR, "content", "trips")
 LEGACY_DIR = os.path.join(ROOT_DIR, "legacy_pages")
 MANIFEST_PATH = os.path.join(ROOT_DIR, "content", "page_dates.json")
+PROGRAMMATIC_DIR = os.path.join(ROOT_DIR, "content", "programmatic")
+PROGRAMMATIC_KINDS = ("best-places", "between")
 APP_PATH = os.path.join(ROOT_DIR, "app.py")
 TZ = ZoneInfo("America/Los_Angeles")
 
@@ -150,13 +152,14 @@ def _from_mapping(data):
 @lru_cache(maxsize=1)
 def load_manifest():
     if not os.path.isfile(MANIFEST_PATH):
-        return {"trips": {}, "pages": {}}
+        return {"trips": {}, "pages": {}, "programmatic": {}}
     with open(MANIFEST_PATH, encoding="utf-8") as handle:
         data = json.load(handle)
     if not isinstance(data, dict):
-        return {"trips": {}, "pages": {}}
+        return {"trips": {}, "pages": {}, "programmatic": {}}
     data.setdefault("trips", {})
     data.setdefault("pages", {})
+    data.setdefault("programmatic", {})
     return data
 
 
@@ -201,6 +204,14 @@ def for_trip(slug, data=None, created_at=None):
 
 def for_page(name):
     entry = (load_manifest().get("pages") or {}).get(name) or {}
+    if not isinstance(entry, dict):
+        return None
+    return parse_iso(entry.get("modified"))
+
+
+def for_programmatic(kind, slug):
+    """modified date (YYYY-MM-DD) for a programmatic page, from the manifest."""
+    entry = (load_manifest().get("programmatic") or {}).get(f"{kind}/{slug}") or {}
     if not isinstance(entry, dict):
         return None
     return parse_iso(entry.get("modified"))
@@ -277,7 +288,15 @@ def build_manifest(previous=None):
     prev_pages = previous.get("pages") or {}
     for name in PAGE_FUNCTIONS:
         pages[name] = _page_payload(name, prev_pages.get(name))
-    return {"trips": trips, "pages": pages}
+    programmatic = {}
+    for kind in PROGRAMMATIC_KINDS:
+        folder = os.path.join(PROGRAMMATIC_DIR, kind)
+        if not os.path.isdir(folder):
+            continue
+        for name in sorted(os.listdir(folder)):
+            if name.endswith(".json"):
+                programmatic[f"{kind}/{name[:-5]}"] = _trip_payload(os.path.join(folder, name))
+    return {"trips": trips, "pages": pages, "programmatic": programmatic}
 
 
 def write_manifest(manifest=None, path=None):
@@ -312,6 +331,14 @@ def manifest_is_current():
     extra = set(current.get("trips") or {}) - set(built["trips"])
     if extra:
         return False
+    stored_pg = current.get("programmatic") or {}
+    if set(stored_pg) != set(built["programmatic"]):
+        return False
+    for key, entry in built["programmatic"].items():
+        stored = stored_pg.get(key) or {}
+        for field in ("sha256", "modified", "published"):
+            if stored.get(field) != entry.get(field):
+                return False
     return True
 
 

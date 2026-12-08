@@ -1,0 +1,180 @@
+{
+ "best_season": "December to March for snow. The darkest weeks give the best chances of northern lights.",
+ "country": "Finland",
+ "country_codes": [
+  "fi"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Finland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Rovaniemi, Levi, Saariselkä, Inari, Helsinki, Ruka and Kemi. Rovaniemi comes first: the Arctic Circle town, with husky and reindeer rides close to the center.",
+   "question": "What are the best places to visit in Finland in winter?"
+  },
+  {
+   "answer": "December to March for snow. The darkest weeks give the best chances of northern lights.",
+   "question": "When is the best time to visit Finland in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 996 km (619 mi) apart, between Inari and Helsinki. Levi and Saariselkä are the closest pair, about 61 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Finland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Finland plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Finland in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Finland in Winter",
+ "intro": "Winter in Finland is about snow, northern lights and warm cabins, from city saunas in Helsinki to deep Lapland forest.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Finland in Winter: Rovaniemi, Levi, Saariselkä and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/finland-in-winter",
+ "places": [
+  {
+   "area": "Lapland",
+   "geocoded_as": "Rovaniemi, Rovaniemi sub-region, Lapland, Mainland Finland, Finland",
+   "lat": 66.50255,
+   "lon": 25.73039,
+   "name": "Rovaniemi",
+   "osm": {
+    "class": "boundary",
+    "id": 2528474,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Arctic Circle town, with husky and reindeer rides close to the center."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Levi Ski Resort, Kittilä, Fell Lapland sub-region, Lapland, Mainland Finland, 99130, Finland",
+   "lat": 67.78441,
+   "lon": 24.85573,
+   "name": "Levi",
+   "osm": {
+    "class": "natural",
+    "id": 164977635,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A ski resort with lit slopes and cross-country tracks through the fells."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Saariselkä, Enontekiö, Fell Lapland sub-region, Lapland, Mainland Finland, Finland",
+   "lat": 68.18782,
+   "lon": 23.86734,
+   "name": "Saariselkä",
+   "osm": {
+    "class": "natural",
+    "id": 9414963296,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Fell-top aurora watching and snowshoe trails at the edge of the wilderness."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Inari, Northern Lapland, Lapland, Mainland Finland, Finland",
+   "lat": 69.06354,
+   "lon": 27.31874,
+   "name": "Inari",
+   "osm": {
+    "class": "boundary",
+    "id": 1724821,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Sámi culture at the Siida museum and frozen lake views far in the north."
+  },
+  {
+   "area": "Uusimaa",
+   "geocoded_as": "Helsinki, Helsinki sub-region, Uusimaa, Mainland Finland, Finland",
+   "lat": 60.16662,
+   "lon": 24.94354,
+   "name": "Helsinki",
+   "osm": {
+    "class": "boundary",
+    "id": 34914,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Ice-swimming saunas, Christmas markets and a frozen sea in the coldest weeks."
+  },
+  {
+   "area": "North Ostrobothnia",
+   "geocoded_as": "Ruka, Kuusamo, Koillismaa sub-region, North Ostrobothnia, Mainland Finland, 93830, Finland",
+   "lat": 66.16555,
+   "lon": 29.15149,
+   "name": "Ruka",
+   "osm": {
+    "class": "natural",
+    "id": 290414149,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Ski slopes and winter trails near Oulanka National Park."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Kemi, Kemi-Tornio sub-region, Lapland, Mainland Finland, Finland",
+   "lat": 65.73334,
+   "lon": 24.56665,
+   "name": "Kemi",
+   "osm": {
+    "class": "boundary",
+    "id": 2527259,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "Icebreaker cruises on the frozen Gulf of Bothnia and a seasonal snow castle."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Finland"
+ },
+ "primary_query": "best places to visit in finland in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "finland-in-winter",
+ "suggested_page": "best-places-to-visit-in-finland-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Finland in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:06:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   59.4541578,
+   70.092293,
+   19.0832,
+   31.5867071
+  ],
+  "region_query": "Finland",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "best_season": "May to June and September to October for a warm sea and fewer crowds.",
+ "country": "Malta",
+ "country_codes": [
+  "mt"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Malta",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Valletta, Mdina, Gozo, Marsaxlokk and Dingli Cliffs. Valletta comes first: Baroque streets and the Upper Barrakka Gardens view over the harbor.",
+   "question": "What are the best places to visit in Malta for couples?"
+  },
+  {
+   "answer": "May to June and September to October for a warm sea and fewer crowds.",
+   "question": "When is the best time to visit Malta for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 34 km (21 mi) apart, between Gozo and Marsaxlokk. Mdina and Dingli Cliffs are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malta?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malta plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malta for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Malta for Couples",
+ "intro": "Malta is small enough that couples can wander a Baroque capital, a silent walled city and quiet island coves in one short trip.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Malta for Couples: Valletta, Mdina, Gozo and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malta-for-couples",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Valletta, Port Region, Malta",
+   "lat": 35.899,
+   "lon": 14.51366,
+   "name": "Valletta",
+   "osm": {
+    "class": "boundary",
+    "id": 7510580,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Baroque streets and the Upper Barrakka Gardens view over the harbor."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mdina, Western Region, Malta",
+   "lat": 35.88589,
+   "lon": 14.40253,
+   "name": "Mdina",
+   "osm": {
+    "class": "boundary",
+    "id": 7510549,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The quiet walled city, best at dusk."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gozo, Malta",
+   "lat": 36.04678,
+   "lon": 14.25826,
+   "name": "Gozo",
+   "osm": {
+    "class": "place",
+    "id": 9353903,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A slower island with coves, cliffs and countryside."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Marsaxlokk, Southern Region, Malta",
+   "lat": 35.84177,
+   "lon": 14.54484,
+   "name": "Marsaxlokk",
+   "osm": {
+    "class": "boundary",
+    "id": 7510571,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A fishing village with colorful boats and seafood lunches."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Dingli Cliffs, Dingli, Western Region, Malta",
+   "lat": 35.85483,
+   "lon": 14.37743,
+   "name": "Dingli Cliffs",
+   "osm": {
+    "class": "natural",
+    "id": 30375276,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Sunset walks above the open sea."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Malta",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in malta for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Comino",
+   "reason": "name mismatch: Kemmuna, Malta"
+  }
+ ],
+ "selection_tier": "less-popular",
+ "slug": "malta-for-couples",
+ "suggested_page": "best-places-to-visit-in-malta-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Malta for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:11:51+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   35.5853691,
+   36.2825455,
+   13.9360446,
+   14.822786
+  ],
+  "region_query": "Malta",
+  "status": "verified"
+ }
+}

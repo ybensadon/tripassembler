@@ -1,0 +1,166 @@
+{
+ "best_season": "Mid-December to April for dry weather. Summer is hotter, with storm risk later in the season.",
+ "country": "Jamaica",
+ "country_codes": [
+  "jm"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Jamaica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Negril, Treasure Beach, Port Antonio, Blue and John Crow Mountains National Park, Ocho Rios and Falmouth. Negril comes first: Seven Mile Beach and the West End cliffs for sunsets and swims.",
+   "question": "What are the best places to visit in Jamaica for couples?"
+  },
+  {
+   "answer": "Mid-December to April for dry weather. Summer is hotter, with storm risk later in the season.",
+   "question": "When is the best time to visit Jamaica for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 201 km (125 mi) apart, between Negril and Port Antonio. Port Antonio and Blue and John Crow Mountains National Park are the closest pair, about 16 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Jamaica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Jamaica plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Jamaica for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Jamaica for Couples",
+ "intro": "Jamaica gives couples cliffside sunsets, quiet coves and cool coffee country, all a few hours apart.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Jamaica for Couples: Negril, Treasure Beach, Port Antonio and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/jamaica-for-couples",
+ "places": [
+  {
+   "area": "Westmoreland",
+   "geocoded_as": "Negril, Westmoreland, Cornwall County, Jamaica",
+   "lat": 18.27795,
+   "lon": -78.34948,
+   "name": "Negril",
+   "osm": {
+    "class": "place",
+    "id": 290111762,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Seven Mile Beach and the West End cliffs for sunsets and swims."
+  },
+  {
+   "area": "Saint Elizabeth",
+   "geocoded_as": "Treasure Beach, Saint Elizabeth, Cornwall County, Jamaica",
+   "lat": 17.88037,
+   "lon": -77.75651,
+   "name": "Treasure Beach",
+   "osm": {
+    "class": "place",
+    "id": 7057107933,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A low-key south-coast village with fishing boats and long, quiet walks."
+  },
+  {
+   "area": "Portland",
+   "geocoded_as": "Port Antonio, Portland, Surrey County, Jamaica",
+   "lat": 18.17517,
+   "lon": -76.44742,
+   "name": "Port Antonio",
+   "osm": {
+    "class": "place",
+    "id": 1289718715,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A lush coast with the Blue Lagoon and Frenchman's Cove, far from the big resorts."
+  },
+  {
+   "area": "Portland",
+   "geocoded_as": "Blue and John Crow Mountains National Park, Portland, Surrey County, Jamaica",
+   "lat": 18.07392,
+   "lon": -76.55518,
+   "name": "Blue and John Crow Mountains National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 17870130,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Coffee farms and misty trails for a cool break from the beach."
+  },
+  {
+   "area": "Saint Ann",
+   "geocoded_as": "Ocho Rios, Saint Ann, Middlesex County, Jamaica",
+   "lat": 18.4081,
+   "lon": -77.10111,
+   "name": "Ocho Rios",
+   "osm": {
+    "class": "place",
+    "id": 290801759,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Waterfalls and river walks on the north coast, with easy day trips."
+  },
+  {
+   "area": "Trelawny",
+   "geocoded_as": "Falmouth, Trelawny, Cornwall County, Jamaica",
+   "lat": 18.49291,
+   "lon": -77.65744,
+   "name": "Falmouth",
+   "osm": {
+    "class": "place",
+    "id": 3767940199,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Georgian streets and night boat trips on the glowing Luminous Lagoon."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Jamaica",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in jamaica for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "jamaica-for-couples",
+ "suggested_page": "best-places-to-visit-in-jamaica-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Jamaica for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:06:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   16.5899443,
+   18.7256394,
+   -78.5782366,
+   -75.7541143
+  ],
+  "region_query": "Jamaica",
+  "status": "verified"
+ }
+}

@@ -14,11 +14,513 @@
     },
     "itinerary-planner": {
       "modified": "2026-12-07",
-      "sha256": "905f8678638fdee4aefa460001d8213d6da93b3468b7ad0f24d37bce820518a5"
+      "sha256": "5ec69d77b2066bc47e91634fdcd4259b4f285747d8b80ca7eb3d2520db032712"
     },
     "privacy": {
       "modified": "2026-11-30",
       "sha256": "93dad187de4e8cfc5d4634b0a61505d25bef551f970a61063ed9fee6a67a344f"
+    }
+  },
+  "programmatic": {
+    "best-places/andorra-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "adad5e24c2a6a4cef27ebe94099a7875c5e12b70da35d52cdfb166e9dc3ae53f"
+    },
+    "best-places/armenia-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "92c08fd26922c9f801036dbab0ec458706f3fb2e106b762127072f2517e3de17"
+    },
+    "best-places/armenia-in-summer": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b05d4507aa45722a56f0382714b9cd33cae089e2bcca7e35a972a87c496cf38d"
+    },
+    "best-places/austria-in-winter": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "17a6eaf87d477e6022bce4dcfe087b0ec0d52a7fa67e93723d2b96ad821630d4"
+    },
+    "best-places/bahamas-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "16b73a892b61936516bc86839f3ed6e68068588e36fa072f3f3205b22c20d770"
+    },
+    "best-places/bahamas-with-kids": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "f0a034f1717e8b66ae9bae87cd02639668df3c4779af050d20c5d49f49f7699c"
+    },
+    "best-places/belgium-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "a51f9ea97ebf0ca780ea120a20679074a2b9bef51cc0d3ad9ebc25addc9ab8ae"
+    },
+    "best-places/belize-for-beaches": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "44fd6ea3e90d0778a873995ee94e8a9c0b2378e43b5efd60b8f83b7999e542b3"
+    },
+    "best-places/belize-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "0c0c6169e2c1e5ce209792f2546589935f9ac72c3e4c0dd29cc02ff64ddd27c3"
+    },
+    "best-places/black-forest-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "270bedf93bf6429efa53a39638296703a624166649bbc574a429596dd07069a5"
+    },
+    "best-places/bolivia-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "2055605c7cdebaef16b91a68194c39e9c70f20500c36c6c9b3e11f2c2a2d2a32"
+    },
+    "best-places/botswana-for-wildlife": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "37378be775b2b55a9bf5f765b8a89ac8c7cb067827d152c4532fa6183434fc83"
+    },
+    "best-places/brazil-for-beaches": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b32aa9bf6a91839cb624b9cf424b7b7afdcef1ac990fc77e69a931336b7fd0a5"
+    },
+    "best-places/brazil-for-first-timers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "6c379b440e67c9eaccbb2496b6d8c9e7f46f4f7c1e328677d2c2607a43fcc9f3"
+    },
+    "best-places/china-for-first-timers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "0a0c3f2de676f135f87863696a8b12735e9e125a262321466eeabe3c0e47add9"
+    },
+    "best-places/china-for-foodies": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "222f2ab0e863da8204dd1385c50f1d3f9c6fcead33dfc8c83f47c99b376fb395"
+    },
+    "best-places/crete-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "4707132776aea14883e0f1edac3b7507b76606c513d556437190d3f7d397eca7"
+    },
+    "best-places/croatia-for-beaches": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "1f37c8e53d09dd8216119a2e207bab2862110a9549d33f0fddb127531f393d96"
+    },
+    "best-places/cyprus-for-beaches": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "13173959c6dc6af15913fcc7e2ae8fee8444bea7ad02db943c8dd188798fad79"
+    },
+    "best-places/cyprus-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "363bb64427bec1fd1906e55037b06f4108bbbc934da5fc00f6eb5bb1f9ea350b"
+    },
+    "best-places/denmark-for-nature-lovers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "6e9777e7b5948ee45ed2385825c82b9264a4d821563d36c3cfda960d3ea16990"
+    },
+    "best-places/denmark-in-winter": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "e233bce6786aa3db3ad3a5815a2ed1eda18eca1869c775f9a01163f935b21da6"
+    },
+    "best-places/el-salvador-for-first-timers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "27b7d81c584787d37ad0827e60927b9e8f8a99dd603c3e4195d1cb76f9fc7590"
+    },
+    "best-places/fiji-for-first-timers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "f2af64f31e96faf1772e46d8f4ea3ed2a4969043ca27e0c5164b7492f09b72f7"
+    },
+    "best-places/fiji-with-kids": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "7dd7aeb030a5064729073584df2bf3f1c6c68bdc5ccb5428023231b6a4e9aae3"
+    },
+    "best-places/finland-in-summer": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "ed83dd32dbf0ef1d009f8f979bfd00d0928aac1d5bda43d20cedceaf78b7b39b"
+    },
+    "best-places/finland-in-winter": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "cf343bdbc159e67ac1e2286833ece50633db74f9ba6ebd858825010e627a5149"
+    },
+    "best-places/france-for-nature-lovers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "c7284d91f63aa01a5c6aa37ee7f3778b310aece632f8d3a151e1a5c83dc9b657"
+    },
+    "best-places/georgia-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "87fe60a1148cbb5907559a8b1fc7708d92003f5a0de0bd2940d47c89ed6d856b"
+    },
+    "best-places/himachal-pradesh-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "8726b536349fe4974aa6747497758a140cc9dc173a982de66a25e42e48f26a25"
+    },
+    "best-places/hokkaido-in-winter": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "c61ce778d3d4d046b4008c5cfd676a210704669a467391967731487a37156852"
+    },
+    "best-places/hong-kong-for-first-timers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "15d572c46a21dfcda0d4c588fccbe864d9c03f28cf4cc61d2507b024b9832d16"
+    },
+    "best-places/hong-kong-with-kids": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "8f9ead5a2e3348b2f638e7cc5b211122ffa2d2ec9768cda9153e7be915a9da34"
+    },
+    "best-places/jamaica-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "1a97dc245b1343972695f846d47e7fe5a64a01ac80afb4951a6bfc26e8e17006"
+    },
+    "best-places/jamaica-with-kids": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "e3bbc71a51fe78dab98b172a08855b1f1ebec2c975bef2fd14db4cbd2753d55a"
+    },
+    "best-places/kazakhstan-for-nature-lovers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "f32659e04a98aab752d018dd0566977aeaf6f565e1049866455a3fad7ff53ca9"
+    },
+    "best-places/kenya-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "2f7c53aa65838f6bafe5ef9b3cddfdffd50505f7826d822f31380fc8a1c8ac60"
+    },
+    "best-places/kenya-on-a-budget": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "04d7c9680851e0c9457f382411f1205d4e2c6dc5e9465ec68b4e917d871d8c28"
+    },
+    "best-places/kyrgyzstan-in-winter": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "66185c2d4b5ef0d7af6fcd2c97cd74055d1122496c16c9aae283dd17da07c20f"
+    },
+    "best-places/laos-on-a-budget": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "bca2e2dbff07751f68cf7f6261d40b0627aedb9a5cd36d2b521eb409b3c1aead"
+    },
+    "best-places/lithuania-in-winter": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b25089574495d312fbb015e0ddd6219cfb784e5f8c9ffa895c2e4fa92860870e"
+    },
+    "best-places/maldives-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "0e93560633591ca8d2256926d0bce214f9b3dc833ef58ba46f7881b2e3d3e9fa"
+    },
+    "best-places/malta-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "088a26ee98ba29bf2a9b9e134d5be496a0c6412553c11344ee1a8ba37a13e64c"
+    },
+    "best-places/mauritius-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "59bec185dc6ae78800625fc6f5b1007b14ed9cea5a2f01641371622e1ccc6d41"
+    },
+    "best-places/morocco-with-kids": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "c7311f58da6f1dad9f3525fb630fa0cf74058064bd9f1fb60a47e344732d8d71"
+    },
+    "best-places/norway-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "7af1c9bed6044fd9fca3541937f8d93f83e51176b0c63e52b1c162949ed35e7c"
+    },
+    "best-places/philippines-for-beaches": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "e01c441a541fdc82b393ad46280499d3c59f042e89f0f62a80def4ee2d5924ef"
+    },
+    "best-places/philippines-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "bbb08728a02fe21c991c78497dc4022479fb92f6d9bc068f89878cb4e8b0b4d1"
+    },
+    "best-places/portugal-for-first-timers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b6559a96c20cb8db98442c9d20a95b0229351e1330f2fcbcdfde2870b16f4716"
+    },
+    "best-places/seychelles-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "e4e6a2f05ec63d5c9d1ebdf3321fee0001761716f204042cb744c818bf576481"
+    },
+    "best-places/singapore-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "2e1d3862c9bdfdf1c86cb199c59894aa1c1b129b946f0e64640eaea9a5a6d1af"
+    },
+    "best-places/singapore-for-first-timers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "47ec55949690abdb86c867c7bfc3dc0e997732c8ed0511f462eed72a907bfa82"
+    },
+    "best-places/slovakia-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "92a7a12b6322f950401bf1e1faea3efae40b16760a595763f6777964ec055a4a"
+    },
+    "best-places/slovenia-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "3923d1fa64725f65d9a9fb671c17f703fc2e5576b1c498c31a777e29ae4868ad"
+    },
+    "best-places/tanzania-for-wildlife": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "836bce24615fad4e2fe74a763305bb402a7ab35bf21d3d4759eb07387159e613"
+    },
+    "best-places/tasmania-with-kids": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "76001a8f6b66c9b4886e38d372897224265334ef07b177c9600da092da15f140"
+    },
+    "best-places/turkey-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "a43819bfcb3ecf4a0722e14bd6ec29d498355343c2575a823797a66ff9219c6c"
+    },
+    "best-places/uganda-for-couples": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b9829b216b44d3d13785c0731afe1798a8070927daa3ae05ad3f81043ce41d95"
+    },
+    "best-places/vietnam-for-nature-lovers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "3ac65e95ba3d436640250f2edcd9137f184b620b329c5d7dc0f7768044746e70"
+    },
+    "best-places/wales-for-hikers": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "0fd8d18c888894b6d5bf285624eef678912d8ca456e8028a4eb39aa18bf5e0be"
+    },
+    "between/almaty-and-bishkek": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "9c0ee11404969d4a230ad81c892f4195cef7aec12b02639b3615dbbbbdcf1eab"
+    },
+    "between/amman-and-petra": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "2fc104d799e7e2dfb62a996df8a5eb93ecf8f301e3f2522eb628e831fca00698"
+    },
+    "between/amsterdam-and-brussels": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "775ec311fb0b98752ecda16b905007869ef2642dfa86fdcaa7765a53c5a6d902"
+    },
+    "between/athens-and-meteora": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b9e82d1260c9e67514301d40bca68c2b051658fb98e9903365230027775d6ce9"
+    },
+    "between/belgrade-and-sarajevo": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "d996ea500eaa05602dea6ec1be1201794babc448190740da6f37f0980a7e944e"
+    },
+    "between/buenos-aires-and-mendoza": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "9d537580e9dd239c262ed781688b2153a1829edfcbc7aec5e2e1faa07a1d548e"
+    },
+    "between/bukhara-and-khiva": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "3410c447bdba3956dbc1eac382e59caf733ccae64a340f3082cd6f980b58c0b5"
+    },
+    "between/cairo-and-luxor": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "734d0e66e8dc836fed9eb7a265a336f9f03d5f528c7abf9b50b76c25170873ba"
+    },
+    "between/dubai-and-abu-dhabi": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "1a43fd29b9b92388c1a4d3253bbdb94e639fcbe2b98db544c6636a20be6138ba"
+    },
+    "between/glasgow-and-inverness": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "ba4efffbcfb47b5b05a2b1c35488165216fb2b63f3f324c8ae16f5f400e3e558"
+    },
+    "between/hanoi-and-sapa": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "bb2507909d5f3f9e3f82cd3f98876354a3fba04c30954963487ebde96e828933"
+    },
+    "between/istanbul-and-cappadocia": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "4b66dd22b02982c0093960f199c5098e730aaee0d5ef069d4a783f3dcb215e34"
+    },
+    "between/johannesburg-and-kruger": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "9413cb7498a5b8312b6ddd660b7110a9be14717c4174005cc4bf8e8328e93dcc"
+    },
+    "between/kathmandu-and-pokhara": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b7bb7c4e705e9c30c08effc773e4eda2856506d91f011fab7b068ace8c0d1aed"
+    },
+    "between/lima-and-cusco": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "a2be4bfa388d5c420ab6cbc9b0d3b7fd9e1a91687208993cd2edfb1f83e2afde"
+    },
+    "between/ljubljana-and-lake-bled": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "72d76baa3fa8a4ed3b54c5c3c502aa8e438e952ed51ccfd795e766aec0fe45bb"
+    },
+    "between/marrakech-and-merzouga": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b1319c27fb46621bb42286e9dace49d9812e96fe7a1b290f8e2d1fed877c6967"
+    },
+    "between/munich-and-berlin": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "cb7838b4e461ca9018da1d68adf1f5fba39c1ebf0d9fd295c3e3ab3a741da4b8"
+    },
+    "between/muscat-and-nizwa": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "4308883561bad8910ef74fc7924fa037ee203411872e47aa3f1d892c1ad6a7c0"
+    },
+    "between/nairobi-and-mombasa": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "e5660989e38d3304e2b0b3e9b9a4d2d2bc6d7fc0c5fe1c9eea7b2a81135ef341"
+    },
+    "between/nice-and-marseille": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "92bee0e290a8ea1ca6d2a4a267507b560f1de6f4b548b2c9b19214b98dc67965"
+    },
+    "between/oslo-and-bergen": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b0f2c681a7e934b0668cfa666e8a775c139343cc2be6fd98b1a2378dbbed2786"
+    },
+    "between/perth-and-margaret-river": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "c367497a91e5dd6eae81c83ae2cb6c8d3203fe95e9c7424845fa536d40dcf70a"
+    },
+    "between/petra-and-wadi-rum": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "47c10c222c56f36685b7fdab7e997ed63e002aa0c4e1168e3974e0a6c6cf8f71"
+    },
+    "between/prague-and-budapest": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "c934592d41bf20b3c1de94dbbc4f54be8f77bfb1a3907b12ada98e90daf3ea84"
+    },
+    "between/reykjavik-and-akureyri": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "24bb7aec662de4365443df6385be008afee7a859201aa6ad5bc0980c43fc2295"
+    },
+    "between/reykjavik-and-vik": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "1d64dfd26c3143ab716ba45f447c06298a23a5d1b0a7a68225c3faa1246e4c58"
+    },
+    "between/riga-and-vilnius": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "c842397b7283c48f84931b2f80e3b426955a9633062b7e1c6bb8dc14a58430a3"
+    },
+    "between/santiago-and-mendoza": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "98d798479fa46a9d41c2841ab895772d657d8a5bff3768124ddd5988bed89322"
+    },
+    "between/sarajevo-and-mostar": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "7ae1398e3cd5e0431e3dab9d02f6f020ffc42958643a0b390ff75105dcad9614"
+    },
+    "between/seoul-and-busan": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "ce56df30a1a62bb1b467fcec2a26bdfe3095cd0a883e9dba79e8c579157d8f5d"
+    },
+    "between/siem-reap-and-phnom-penh": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "74a6eb0ee549375381b49948fb74bf37025f2bc6ebc6c1cc1b0c481f6c55f05d"
+    },
+    "between/stockholm-and-copenhagen": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "3bbf5d987ea58cae8bfd1bc1242fa3bfd576036fce17cadce504b0bc7f58dca7"
+    },
+    "between/tallinn-and-riga": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "889ed8348618b24a3cd0cc5873fc050603b5051d5f7a84ba1544c486832a265c"
+    },
+    "between/tashkent-and-samarkand": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "179c4528a004d03e9e8fc965a55a28000c5f2ad05453695b435a3dc73f931ce9"
+    },
+    "between/tbilisi-and-kazbegi": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "b1504985588181fdda3c8301309d80da33a95631694e46e9bece857512df346b"
+    },
+    "between/tirana-and-kotor": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "f9fa61ea88ec4ac303f18a0b905092defa178406bff30acb93fc9d17b0b3f66a"
+    },
+    "between/tokyo-and-kyoto": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "08ea1d62eb4344a6c9b21f41af34ea841ea35b961784ca86d208e8524abca64f"
+    },
+    "between/vienna-and-salzburg": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "21393009835e577a0ace52c6986f391606451d67c23d561ae70f6b4154a18f6a"
+    },
+    "between/windhoek-and-sossusvlei": {
+      "modified": "2026-12-07",
+      "published": "2026-12-07",
+      "sha256": "47e68ed3552c76a676934fb2750cb990e3f7f4b2891ebea202773dfa74f382c4"
     }
   },
   "trips": {

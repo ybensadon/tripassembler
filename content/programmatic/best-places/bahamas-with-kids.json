@@ -1,0 +1,166 @@
+{
+ "best_season": "December to April for warm, dry days and calmer seas.",
+ "country": "Bahamas",
+ "country_codes": [
+  "bs"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Bahamas",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Paradise Island, Lucayan National Park, Great Exuma, Harbour Island, Marsh Harbour and Eleuthera. Paradise Island comes first: Resort pools, an aquarium and a short transfer from Nassau's airport.",
+   "question": "What are the best places to visit in Bahamas with kids?"
+  },
+  {
+   "answer": "December to April for warm, dry days and calmer seas.",
+   "question": "When is the best time to visit Bahamas with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 423 km (263 mi) apart, between Lucayan National Park and Great Exuma. Harbour Island and Eleuthera are the closest pair, about 68 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bahamas?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bahamas plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bahamas with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Bahamas with Kids",
+ "intro": "Families in the Bahamas do best with calm, shallow beaches and short boat rides, and several islands offer both.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Bahamas with Kids: Paradise Island, Lucayan National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/bahamas-with-kids",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Paradise Island, Nassau, New Providence, Bahamas",
+   "lat": 25.08336,
+   "lon": -77.30633,
+   "name": "Paradise Island",
+   "osm": {
+    "class": "place",
+    "id": 32897843,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "Resort pools, an aquarium and a short transfer from Nassau's airport."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lucayan National Park, City of Freeport, Bahamas",
+   "lat": 26.60458,
+   "lon": -78.40147,
+   "name": "Lucayan National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 317449612,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Caves and a mangrove boardwalk on Grand Bahama, a flat walk kids enjoy."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Great Exuma Island, Bahamas",
+   "lat": 23.56541,
+   "lon": -75.88045,
+   "name": "Great Exuma",
+   "osm": {
+    "class": "place",
+    "id": 4087736,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Boat trips to the swimming pigs and the shallow sandbars around the cays."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Harbour Island, Bahamas",
+   "lat": 25.49974,
+   "lon": -76.63383,
+   "name": "Harbour Island",
+   "osm": {
+    "class": "boundary",
+    "id": 3776655,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Gentle surf on the pink beach and golf-cart rides around town."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Marsh Harbour, Central Abaco, Bahamas",
+   "lat": 26.53827,
+   "lon": -77.06104,
+   "name": "Marsh Harbour",
+   "osm": {
+    "class": "place",
+    "id": 735463188,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The Abacos base for calm sounds and small cays, good for a family boat day."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Eleuthera, Bahamas",
+   "lat": 25.08845,
+   "lon": -76.13458,
+   "name": "Eleuthera",
+   "osm": {
+    "class": "place",
+    "id": 17135479,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Quiet beaches and tide pools with plenty of space to spread out."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Bahamas",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in bahamas with kids",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "bahamas-with-kids",
+ "suggested_page": "best-places-to-visit-in-bahamas-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Bahamas with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:05:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   20.7059846,
+   27.4734551,
+   -80.7001941,
+   -72.4477521
+  ],
+  "region_query": "Bahamas",
+  "status": "verified"
+ }
+}

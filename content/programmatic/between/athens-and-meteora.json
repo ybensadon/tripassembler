@@ -1,0 +1,434 @@
+{
+ "best_season": "April to June and September to October for mild weather.",
+ "country": "Greece",
+ "country_codes": [
+  "gr"
+ ],
+ "end": {
+  "geocoded_as": "Kalambaka, Meteora Municipality, Trikala Regional Unit, Thessaly, Thessaly and Central Greece, 422 00, Greece",
+  "label": "Meteora",
+  "lat": 39.70702,
+  "lon": 21.62794,
+  "name": "Meteora",
+  "osm": {
+   "id": 130250606,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Athens, good stops are Thebes, Arachova, Delphi, Thermopylae, Lamia and Trikala. Thebes comes first: an ancient city with a small museum.",
+   "question": "What are the best stops between Athens and Meteora?"
+  },
+  {
+   "answer": "The most direct road route is about 341 km (212 mi), roughly 4 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 404 km (251 mi) and 6 h 35 min of driving.",
+   "question": "How long is the drive from Athens to Meteora?"
+  },
+  {
+   "answer": "On this route, Delphi is the stop closest to halfway, about 180 km (112 mi) from Athens by road.",
+   "question": "What is halfway between Athens and Meteora?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Athens to Meteora into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan an Athens to Meteora road trip?"
+  },
+  {
+   "answer": "April to June and September to October for mild weather.",
+   "question": "When is the best time to drive from Athens to Meteora?"
+  }
+ ],
+ "h1": "Stops Between Athens and Meteora",
+ "intro": "The drive from Athens to Meteora goes north through central Greece, past an ancient oracle and a famous mountain pass.",
+ "kind": "between",
+ "meta_description": "Stops Between Athens and Meteora: Thebes, Arachova, Delphi and more. About 404 km with every stop, each leg mapped with drive times.",
+ "path": "/between/athens-and-meteora",
+ "plan": {
+  "interests": "Road trip with stops: Thebes, Arachova, Delphi, Thermopylae",
+  "origin": "Athens",
+  "travel_mode": "drive",
+  "where": "Meteora"
+ },
+ "primary_query": "stops between athens and meteora",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 340874,
+  "direct_duration_s": 14552,
+  "distance_m": 403635,
+  "duration_s": 23585,
+  "geometry": [
+   [
+    23.735,
+    37.9761
+   ],
+   [
+    23.7352,
+    38.043
+   ],
+   [
+    23.8551,
+    38.1534
+   ],
+   [
+    23.8492,
+    38.2265
+   ],
+   [
+    23.6967,
+    38.2707
+   ],
+   [
+    23.5861,
+    38.3494
+   ],
+   [
+    23.4984,
+    38.3803
+   ],
+   [
+    23.3239,
+    38.3671
+   ],
+   [
+    23.318,
+    38.3201
+   ],
+   [
+    22.9863,
+    38.3939
+   ],
+   [
+    22.9405,
+    38.4262
+   ],
+   [
+    22.9378,
+    38.4483
+   ],
+   [
+    22.8133,
+    38.441
+   ],
+   [
+    22.7278,
+    38.466
+   ],
+   [
+    22.6846,
+    38.4442
+   ],
+   [
+    22.6754,
+    38.4743
+   ],
+   [
+    22.5843,
+    38.48
+   ],
+   [
+    22.5011,
+    38.4807
+   ],
+   [
+    22.4566,
+    38.4968
+   ],
+   [
+    22.465,
+    38.472
+   ],
+   [
+    22.423,
+    38.4843
+   ],
+   [
+    22.3869,
+    38.5212
+   ],
+   [
+    22.4208,
+    38.536
+   ],
+   [
+    22.3713,
+    38.6207
+   ],
+   [
+    22.4186,
+    38.6508
+   ],
+   [
+    22.421,
+    38.6829
+   ],
+   [
+    22.4685,
+    38.7227
+   ],
+   [
+    22.4473,
+    38.7414
+   ],
+   [
+    22.4563,
+    38.7785
+   ],
+   [
+    22.5093,
+    38.7958
+   ],
+   [
+    22.4338,
+    38.8994
+   ],
+   [
+    22.3601,
+    38.8934
+   ],
+   [
+    22.2751,
+    39.0172
+   ],
+   [
+    22.2056,
+    39.0627
+   ],
+   [
+    22.1563,
+    39.1361
+   ],
+   [
+    22.098,
+    39.16
+   ],
+   [
+    22.0741,
+    39.2065
+   ],
+   [
+    22.083,
+    39.2875
+   ],
+   [
+    21.9942,
+    39.3979
+   ],
+   [
+    21.9825,
+    39.4416
+   ],
+   [
+    21.8717,
+    39.4828
+   ],
+   [
+    21.8292,
+    39.5282
+   ],
+   [
+    21.7675,
+    39.5561
+   ],
+   [
+    21.7103,
+    39.6263
+   ],
+   [
+    21.606,
+    39.7016
+   ],
+   [
+    21.6282,
+    39.7071
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 91623,
+    "duration_s": 4452,
+    "from": "Athens",
+    "to": "Thebes"
+   },
+   {
+    "distance_m": 77818,
+    "duration_s": 5160,
+    "from": "Thebes",
+    "to": "Arachova"
+   },
+   {
+    "distance_m": 10568,
+    "duration_s": 867,
+    "from": "Arachova",
+    "to": "Delphi"
+   },
+   {
+    "distance_m": 76529,
+    "duration_s": 5705,
+    "from": "Delphi",
+    "to": "Thermopylae"
+   },
+   {
+    "distance_m": 14842,
+    "duration_s": 994,
+    "from": "Thermopylae",
+    "to": "Lamia"
+   },
+   {
+    "distance_m": 106847,
+    "duration_s": 4943,
+    "from": "Lamia",
+    "to": "Trikala"
+   },
+   {
+    "distance_m": 25407,
+    "duration_s": 1465,
+    "from": "Trikala",
+    "to": "Meteora"
+   }
+  ]
+ },
+ "selection_tier": "popular",
+ "slug": "athens-and-meteora",
+ "start": {
+  "geocoded_as": "Athens, Municipality of Athens, Regional Unit of Central Athens, Attica, 105 57, Greece",
+  "label": "Athens",
+  "lat": 37.97556,
+  "lon": 23.73483,
+  "name": "Athens",
+  "osm": {
+   "id": 441183,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Central Greece",
+   "detour_m": 12963,
+   "geocoded_as": "Thebes, Municipal Unit of Thebes, Municipality of Thiva, Regional Unit of Boeotia, Central Greece, Thessaly and Central Greece, 322 00, Greece",
+   "lat": 38.32007,
+   "lon": 23.31756,
+   "name": "Thebes",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 154086178,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "An ancient city with a small museum."
+  },
+  {
+   "area": "Central Greece",
+   "detour_m": 35893,
+   "geocoded_as": "Arachova, Arachova Municipal Unit, Distomo-Arachova-Antikyra Municipality, Regional Unit of Boeotia, Central Greece, Thessaly and Central Greece, 320 04, Greece",
+   "lat": 38.48007,
+   "lon": 22.5842,
+   "name": "Arachova",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 301016652,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A mountain village near Delphi."
+  },
+  {
+   "area": "Central Greece",
+   "detour_m": 54598,
+   "geocoded_as": "Delphi, Livadeias - Amfissas, Community of Delphi, Municipal Unit of Delphi, Delphi Municipality, Regional Unit of Phocis, Central Greece, Thessaly and Central Greece, 330 54, Greece",
+   "lat": 38.48115,
+   "lon": 22.50055,
+   "name": "Delphi",
+   "order": 3,
+   "osm": {
+    "class": "historic",
+    "id": 145690044,
+    "kind": "archaeological_site",
+    "type": "way"
+   },
+   "why": "The ancient oracle on Mount Parnassus."
+  },
+  {
+   "area": "Central Greece",
+   "detour_m": 1368,
+   "geocoded_as": "Thermopylae, Anthele, Λαμίας - Αντιρρίου, Damasta Community, Δημοτική Ενότητα Γοργοποτάμου, Lamia Municipality, Phthiotis Regional Unit, Central Greece, Thessaly and Central Greece, Greece",
+   "lat": 38.79562,
+   "lon": 22.51008,
+   "name": "Thermopylae",
+   "order": 4,
+   "osm": {
+    "class": "historic",
+    "id": 597032209,
+    "kind": "archaeological_site",
+    "type": "way"
+   },
+   "why": "The famous battlefield."
+  },
+  {
+   "area": "Central Greece",
+   "detour_m": 4160,
+   "geocoded_as": "Lamia, Municipal Unit of Lamia, Lamia Municipality, Phthiotis Regional Unit, Central Greece, Thessaly and Central Greece, 351 00, Greece",
+   "lat": 38.89938,
+   "lon": 22.43358,
+   "name": "Lamia",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 286542728,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A town with a castle."
+  },
+  {
+   "area": "Thessaly",
+   "detour_m": 0,
+   "geocoded_as": "Trikala, 2, Trikala Municipality, Trikala Regional Unit, Thessaly, Thessaly and Central Greece, 421 00, Greece",
+   "lat": 39.55609,
+   "lon": 21.76788,
+   "name": "Trikala",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 130250597,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A riverside town near Meteora."
+  }
+ ],
+ "suggested_page": "athens-to-meteora-road-trip",
+ "supporting_queries": [
+  "athens to meteora road trip"
+ ],
+ "title": "Stops Between Athens and Meteora | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:24:28+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T06:24:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

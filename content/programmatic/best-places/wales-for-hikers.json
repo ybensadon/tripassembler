@@ -1,0 +1,170 @@
+{
+ "best_season": "May to September for longer days. Mountain weather changes fast, so start early.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Wales",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Pen y Fan, Pembrokeshire Coast National Park, Cadair Idris, Tryfan, Pontneddfechan and Rhossili. Pen y Fan comes first: the Brecon Beacons' best-known summit and ridge walk.",
+   "question": "What are the best places in Wales for hiking?"
+  },
+  {
+   "answer": "May to September for longer days. Mountain weather changes fast, so start early.",
+   "question": "When is the best time to visit Wales for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 171 km (106 mi) apart, between Tryfan and Rhossili. Pen y Fan and Pontneddfechan are the closest pair, about 18 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Wales?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Wales plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Wales for hiking?"
+  }
+ ],
+ "h1": "Best Places in Wales for Hiking",
+ "intro": "Wales packs mountains, coastal paths and waterfall valleys into short drives, so you can change scenery every day.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Wales for Hiking: Pen y Fan, Pembrokeshire Coast National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/wales-for-hikers",
+ "places": [
+  {
+   "area": "Wales",
+   "geocoded_as": "Pen y Fan, Powys, Wales, United Kingdom",
+   "lat": 51.88405,
+   "lon": -3.437,
+   "name": "Pen y Fan",
+   "osm": {
+    "class": "natural",
+    "id": 16346725,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The Brecon Beacons' best-known summit and ridge walk."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Pembrokeshire Coast National Park, Pembrokeshire, Wales, United Kingdom",
+   "lat": 52.01685,
+   "lon": -4.82581,
+   "name": "Pembrokeshire Coast National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 165598,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Cliff-top coastal paths and sandy coves."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Cadair Idris, Gwynedd, Wales, United Kingdom",
+   "lat": 52.6996,
+   "lon": -3.9088,
+   "name": "Cadair Idris",
+   "osm": {
+    "class": "natural",
+    "id": 4079553118,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A dramatic mountain with a glacial lake below the summit."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Tryfan, Nant Peris, Gwynedd, Wales, United Kingdom",
+   "lat": 53.09945,
+   "lon": -4.09622,
+   "name": "Tryfan",
+   "osm": {
+    "class": "natural",
+    "id": 11687309930,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A rocky scramble in the Ogwen Valley."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Pontneddfechan, Powys, Wales, SA11 5NP, United Kingdom",
+   "lat": 51.75667,
+   "lon": -3.59276,
+   "name": "Pontneddfechan",
+   "osm": {
+    "class": "place",
+    "id": 89035633,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The start of the Four Waterfalls walk in Waterfall Country."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Rhossili, Swansea, Wales, SA3 1PN, United Kingdom",
+   "lat": 51.56904,
+   "lon": -4.28611,
+   "name": "Rhossili",
+   "osm": {
+    "class": "place",
+    "id": 28839761,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Gower walks above one of Britain's best-known beaches."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Wales, United Kingdom"
+ },
+ "primary_query": "best places in wales for hiking",
+ "query_source": "autocomplete",
+ "region": "Wales",
+ "rejected_candidates": [
+  {
+   "name": "Yr Wyddfa",
+   "reason": "name mismatch: Snowdon, Gwynedd, Wales, United Kingdom"
+  }
+ ],
+ "selection_tier": "popular",
+ "slug": "wales-for-hikers",
+ "suggested_page": "best-places-to-visit-in-wales-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Wales for Hiking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:13:56+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   51.2290265,
+   53.635,
+   -5.8077297,
+   -2.6498626
+  ],
+  "region_query": "Wales",
+  "status": "verified"
+ }
+}

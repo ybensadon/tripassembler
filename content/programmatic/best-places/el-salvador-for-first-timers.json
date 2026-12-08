@@ -1,0 +1,180 @@
+{
+ "best_season": "The dry season, roughly November to April, for clear skies on the coast and firmer volcano trails.",
+ "country": "El Salvador",
+ "country_codes": [
+  "sv"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for the first time",
+ "criterion_noun": "a first visit",
+ "destination": "El Salvador",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: San Salvador, El Tunco, Suchitoto, Juayúa, Santa Ana Volcano, Joya de Cerén and Lake Coatepeque. San Salvador comes first: the restored historic center and museums give context for everything else on the trip.",
+   "question": "What are the best places to visit in El Salvador for the first time?"
+  },
+  {
+   "answer": "The dry season, roughly November to April, for clear skies on the coast and firmer volcano trails.",
+   "question": "When is the best time to visit El Salvador for the first time?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 78 km (49 mi) apart, between Suchitoto and Juayúa. Santa Ana Volcano and Lake Coatepeque are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in El Salvador?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom El Salvador plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to El Salvador for the first time?"
+  }
+ ],
+ "h1": "Best Places to Visit in El Salvador for the First Time",
+ "intro": "A first trip to El Salvador can cover surf beaches, colonial towns and volcano hikes without long drives between them.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in El Salvador for the First Time: San Salvador, El Tunco and more, with why each fits, a map and when to go.",
+ "path": "/best-places/el-salvador-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "San Salvador, San Salvador Centro, San Salvador, El Salvador",
+   "lat": 13.69763,
+   "lon": -89.19116,
+   "name": "San Salvador",
+   "osm": {
+    "class": "boundary",
+    "id": 6462027,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The restored historic center and museums give context for everything else on the trip."
+  },
+  {
+   "area": "La Libertad",
+   "geocoded_as": "El Tunco, Tamanique, La Libertad Costa, La Libertad, El Salvador",
+   "lat": 13.49483,
+   "lon": -89.38286,
+   "name": "El Tunco",
+   "osm": {
+    "class": "place",
+    "id": 1546675612,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A small surf village on a dark-sand beach, an easy first taste of the Pacific coast."
+  },
+  {
+   "area": "Cuscatlán",
+   "geocoded_as": "Suchitoto, Cuscatlán Norte, Cuscatlán, 1415, El Salvador",
+   "lat": 13.93672,
+   "lon": -89.02593,
+   "name": "Suchitoto",
+   "osm": {
+    "class": "boundary",
+    "id": 9222262,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A cobblestone colonial town above Lake Suchitlán, with galleries and slow evenings."
+  },
+  {
+   "area": "Sonsonate",
+   "geocoded_as": "Juayúa, Sonsonate Norte, Sonsonate, 2307, El Salvador",
+   "lat": 13.84323,
+   "lon": -89.74647,
+   "name": "Juayúa",
+   "osm": {
+    "class": "boundary",
+    "id": 6955011,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A Ruta de las Flores town with coffee farms, murals and a weekend food fair."
+  },
+  {
+   "area": "Santa Ana",
+   "geocoded_as": "Volcán de Santa Ana, Santa Ana, Santa Ana Centro, Santa Ana, 0503, El Salvador",
+   "lat": 13.85142,
+   "lon": -89.62902,
+   "name": "Santa Ana Volcano",
+   "osm": {
+    "class": "natural",
+    "id": 2601778558,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A guided hike to a crater with a turquoise lake, the country's classic summit."
+  },
+  {
+   "area": "La Libertad",
+   "geocoded_as": "Caserío Joya de Cerén, La Libertad Centro, La Libertad, El Salvador",
+   "lat": 13.82347,
+   "lon": -89.36032,
+   "name": "Joya de Cerén",
+   "osm": {
+    "class": "place",
+    "id": 6088768,
+    "kind": "village",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A Maya farming village preserved under volcanic ash, a short and unusual stop near the capital."
+  },
+  {
+   "area": "Santa Ana",
+   "geocoded_as": "Lago de Coatepeque, El Congo, Santa Ana Este, Santa Ana, El Salvador",
+   "lat": 13.86333,
+   "lon": -89.54733,
+   "name": "Lake Coatepeque",
+   "osm": {
+    "class": "water",
+    "id": 6501443,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A crater lake for a swim and a long lunch by the water after the Santa Ana hike."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "El Salvador"
+ },
+ "primary_query": "best places to visit in el salvador for first time",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "less-popular",
+ "slug": "el-salvador-for-first-timers",
+ "suggested_page": "best-places-to-visit-in-el-salvador-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in El Salvador for the First Time | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T06:04:56+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   12.9518017,
+   14.4510488,
+   -90.2209042,
+   -87.5971467
+  ],
+  "region_query": "El Salvador",
+  "status": "verified"
+ }
+}
