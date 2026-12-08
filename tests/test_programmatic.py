@@ -1,5 +1,6 @@
 """Programmatic pages: /best-places/<slug> and /between/<slug>."""
 import html
+import httpx
 import json
 import os
 import re
@@ -329,6 +330,101 @@ class UnverifiedPageTests(unittest.TestCase):
                 self.assertNotIn(f'href="{page["path"]}"', self.client.get(f"/{page['kind']}").text)
                 for other in programmatic.pages():
                     self.assertNotIn(f'href="{page["path"]}"', self.client.get(other["path"]).text)
+
+
+class NoRuntimeGeocodingTests(unittest.TestCase):
+    """/best-places and /between render from committed JSON only.
+
+    No request for these pages may reach the geocoder (Nominatim) or a router
+    (OSRM). The outbound HTTP call itself is blocked, so a lookup that skips
+    the geocoder object is caught too.
+    """
+
+    GEO_HOSTS = ("nominatim", "osrm")
+
+    @classmethod
+    def setUpClass(cls):
+        import app
+        import trip_geo
+        from fastapi.testclient import TestClient
+        globals()["app"] = app
+        globals()["trip_geo"] = trip_geo
+        cls.client = TestClient(app.app)
+
+    def setUp(self):
+        self.geocoder_calls = []
+        self.network_calls = []
+        calls = self.geocoder_calls
+        network = self.network_calls
+
+        class SpyGeocoder:
+            def locate_many(self, queries, bias=None):
+                calls.extend(str(q) for q in (queries or ["?"]))
+                return {q: None for q in (queries or [])}
+
+        def blocked_fetch(params):
+            network.append("nominatim")
+            return None
+
+        real_send = httpx.Client.send
+
+        def guarded_send(client, request, *args, **kwargs):
+            host = (request.url.host or "").lower()
+            if any(name in host for name in self.GEO_HOSTS):
+                network.append(host)
+                raise httpx.ConnectError("blocked in test", request=request)
+            return real_send(client, request, *args, **kwargs)
+
+        self.original = trip_geo.active_geocoder()
+        trip_geo.use_geocoder(SpyGeocoder())
+        self.patches = [
+            mock.patch.object(trip_geo, "_nominatim_fetch", blocked_fetch),
+            mock.patch.object(httpx.Client, "send", guarded_send),
+        ]
+        for patch in self.patches:
+            patch.start()
+
+    def tearDown(self):
+        for patch in reversed(self.patches):
+            patch.stop()
+        trip_geo.use_geocoder(self.original)
+
+    def programmatic_paths(self):
+        pages = programmatic.load_pages()
+        paths = ["/best-places", "/between"] + sorted(page["path"] for page in pages.values())
+        # Suspects from the log review: the noindex Almaty-Bishkek route,
+        # Cairo-Luxor (Abydos and Dendera labels were blanked) and Hong Kong.
+        for must in ("/between/almaty-and-bishkek", "/between/cairo-and-luxor"):
+            self.assertIn(must, paths)
+        self.assertTrue(any("hong-kong" in path for path in paths))
+        return paths
+
+    def test_programmatic_pages_never_call_the_geocoder_or_router(self):
+        paths = self.programmatic_paths()
+        self.assertGreaterEqual(len(paths), 100)
+        for path in paths:
+            with self.subTest(path=path):
+                response = self.client.get(path)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(self.geocoder_calls, [], f"{path} asked the geocoder")
+                self.assertEqual(self.network_calls, [], f"{path} called out to a geocoder or router")
+
+    def test_every_programmatic_point_has_committed_coordinates(self):
+        for page in programmatic.load_pages().values():
+            data = app._pg_points(page)
+            with self.subTest(path=page["path"]):
+                self.assertTrue(data["points"])
+                for point in data["points"]:
+                    self.assertIsInstance(point.get("lat"), (int, float), point)
+                    self.assertIsInstance(point.get("lng"), (int, float), point)
+                if page["kind"] == "between":
+                    self.assertTrue(data["line"], "route line missing from committed data")
+
+    def test_the_guard_sees_curated_trip_geocoding(self):
+        """Control: curated trip pages still geocode, so the guard is not a no-op."""
+        response = self.client.get("/pages/amsterdam-canal-belt-walkable.html")
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(self.geocoder_calls, "curated trip page did not reach the spy geocoder")
 
 
 if __name__ == "__main__":
