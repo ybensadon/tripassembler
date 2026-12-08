@@ -183,7 +183,7 @@ class SeoTests(unittest.TestCase):
     def test_homepage_title_and_hero_alt(self):
         text = self.client.get("/").text
         title = title_text(text)
-        self.assertEqual(title, "TripAssembler — Custom trips matched to your constraints")
+        self.assertEqual(title, "AI Trip Planner for Custom Trips | TripAssembler")
         self.assertLessEqual(len(title), 60)
         self.assertNotIn("Santorini, Greece: Santorini, Greece", text)
         self.assertIn('alt="Santorini, Greece"', text)

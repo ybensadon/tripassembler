@@ -27,11 +27,13 @@ _ISO = re.compile(r"^(\d{4})-(\d{2})-(\d{2})")
 _DATE_KEYS_MOD = ("updated", "updated_at", "date_modified", "modified")
 _DATE_KEYS_PUB = ("published", "published_at", "date_published")
 
-# Source slices whose text hash is stored for About, Privacy, and Contact.
+# Source slices whose text hash is stored for About, Privacy, Contact, and the landing pages.
 PAGE_FUNCTIONS = {
     "about": "render_about",
     "privacy": "render_privacy",
     "contact": "render_contact",
+    "ai-trip-planner": "render_ai_trip_planner",
+    "itinerary-planner": "render_itinerary_planner",
 }
 
 
@@ -273,7 +275,7 @@ def build_manifest(previous=None):
             trips[slug] = _trip_payload(path)
     pages = {}
     prev_pages = previous.get("pages") or {}
-    for name in ("about", "privacy", "contact"):
+    for name in PAGE_FUNCTIONS:
         pages[name] = _page_payload(name, prev_pages.get(name))
     return {"trips": trips, "pages": pages}
 
