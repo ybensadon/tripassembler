@@ -1,0 +1,165 @@
+{
+ "best_season": "May to September for longer days and open roads.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Scottish Highlands",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Glencoe, Isle of Skye, Inverness, Loch Ness, Fort William and Eilean Donan Castle. Glencoe comes first: a dramatic glen for walks.",
+   "question": "What are the best places to visit in the Scottish Highlands?"
+  },
+  {
+   "answer": "May to September for longer days and open roads.",
+   "question": "When is the best time to visit Scottish Highlands?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 125 km (78 mi) apart, between Isle of Skye and Inverness. Glencoe and Fort William are the closest pair, about 15 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Scottish Highlands?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Scottish Highlands plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Scottish Highlands?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Scottish Highlands",
+ "intro": "The Scottish Highlands mix lochs, glens and castles, with long drives between them.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Scottish Highlands: Glencoe, Isle of Skye, Inverness and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/scottish-highlands",
+ "places": [
+  {
+   "area": "Scotland",
+   "geocoded_as": "Glencoe, Highland, Scotland, PH49 4HS, United Kingdom",
+   "lat": 56.68276,
+   "lon": -5.10146,
+   "name": "Glencoe",
+   "osm": {
+    "class": "place",
+    "id": 25706756,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A dramatic glen for walks."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Skye, Highland, Scotland, United Kingdom",
+   "lat": 57.36299,
+   "lon": -6.30232,
+   "name": "Isle of Skye",
+   "osm": {
+    "class": "place",
+    "id": 544726,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Rocky ridges and coastal villages."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Inverness, Highland, Scotland, IV1 1AN, United Kingdom",
+   "lat": 57.47901,
+   "lon": -4.22574,
+   "name": "Inverness",
+   "osm": {
+    "class": "place",
+    "id": 21063119,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A base on the River Ness."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Loch Ness, Dores, Highland, Scotland, IV63 7YD, United Kingdom",
+   "lat": 57.27412,
+   "lon": -4.48497,
+   "name": "Loch Ness",
+   "osm": {
+    "class": "water",
+    "id": 4023212,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Castle ruins by the famous loch."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Fort William, Highland, Scotland, PH33 6AJ, United Kingdom",
+   "lat": 56.81783,
+   "lon": -5.11095,
+   "name": "Fort William",
+   "osm": {
+    "class": "place",
+    "id": 17917137,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Below Ben Nevis."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Eilean Donan, Lagg, Dornie, Highland, Scotland, United Kingdom",
+   "lat": 57.2741,
+   "lon": -5.51592,
+   "name": "Eilean Donan Castle",
+   "osm": {
+    "class": "place",
+    "id": 201511514,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A castle on an island in a loch."
+  }
+ ],
+ "plan": {
+  "where": "Scottish Highlands, United Kingdom"
+ },
+ "primary_query": "best places to visit in scottish highlands",
+ "query_source": "autocomplete",
+ "region": "Scottish Highlands",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "scottish-highlands",
+ "source_hash": "41d67ccc31478c54",
+ "suggested_page": "best-places-to-visit-in-scottish-highlands",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Scottish Highlands | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:42:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   56.4971546,
+   58.6975193,
+   -6.7897027,
+   -3.0239614
+  ],
+  "region_query": "Highland",
+  "status": "verified"
+ }
+}

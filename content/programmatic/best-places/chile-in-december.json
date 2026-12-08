@@ -1,0 +1,166 @@
+{
+ "best_season": "December is early summer, with long days in Patagonia and warm weather in the center.",
+ "country": "Chile",
+ "country_codes": [
+  "cl"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Chile",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Torres del Paine National Park, Santiago, Valparaíso, San Pedro de Atacama, Puerto Varas and Pucón. Torres del Paine National Park comes first: Trails under granite towers.",
+   "question": "What are the best places to visit in Chile in December?"
+  },
+  {
+   "answer": "December is early summer, with long days in Patagonia and warm weather in the center.",
+   "question": "What is Chile like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,113 km (1,935 mi) apart, between Torres del Paine National Park and San Pedro de Atacama. Santiago and Valparaíso are the closest pair, about 95 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Chile?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Chile plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Chile in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Chile in December",
+ "intro": "December in Chile brings open trails in the south and warm days in the valleys.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Chile in December: Torres del Paine National Park, Santiago and more, with why each fits, a map and when to go.",
+ "path": "/best-places/chile-in-december",
+ "places": [
+  {
+   "area": "Magallanes and Chilean Antarctica Region",
+   "geocoded_as": "Torres del Paine, Provincia de Última Esperanza, Magallanes and Chilean Antarctica Region, 6170000, Chile",
+   "lat": -51.08272,
+   "lon": -72.92545,
+   "name": "Torres del Paine National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 1980641,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Trails under granite towers."
+  },
+  {
+   "area": "Santiago Metropolitan Region",
+   "geocoded_as": "Santiago, Provincia de Santiago, Santiago Metropolitan Region, 8320000, Chile",
+   "lat": -33.4377,
+   "lon": -70.65107,
+   "name": "Santiago",
+   "osm": {
+    "class": "place",
+    "id": 50016356,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A capital below the Andes."
+  },
+  {
+   "area": "Valparaiso Region",
+   "geocoded_as": "Valparaiso Region, Chile",
+   "lat": -32.59761,
+   "lon": -70.85298,
+   "name": "Valparaíso",
+   "osm": {
+    "class": "boundary",
+    "id": 198847,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A hill port of murals."
+  },
+  {
+   "area": "Antofagasta Region",
+   "geocoded_as": "San Pedro de Atacama, Provincia de El Loa, Antofagasta Region, Chile",
+   "lat": -23.35455,
+   "lon": -67.90266,
+   "name": "San Pedro de Atacama",
+   "osm": {
+    "class": "boundary",
+    "id": 1574063,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Desert landscapes."
+  },
+  {
+   "area": "Los Lagos Region",
+   "geocoded_as": "Puerto Varas, Provincia de Llanquihue, Los Lagos Region, Chile",
+   "lat": -41.3178,
+   "lon": -72.98291,
+   "name": "Puerto Varas",
+   "osm": {
+    "class": "boundary",
+    "id": 1798888,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Lakes and volcanoes."
+  },
+  {
+   "area": "Araucania Region",
+   "geocoded_as": "Pucón, Provincia de Cautín, Araucania Region, Chile",
+   "lat": -39.27312,
+   "lon": -71.97776,
+   "name": "Pucón",
+   "osm": {
+    "class": "boundary",
+    "id": 1734577,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Lake beaches and volcano hikes."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Chile"
+ },
+ "primary_query": "best places to visit in chile in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "chile-in-december",
+ "source_hash": "036a8255edc53de0",
+ "suggested_page": "best-places-to-visit-in-chile-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Chile in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:50:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -56.725,
+   -17.4983832,
+   -109.6795789,
+   -66.0753474
+  ],
+  "region_query": "Chile",
+  "status": "verified"
+ }
+}

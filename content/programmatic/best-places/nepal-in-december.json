@@ -1,0 +1,166 @@
+{
+ "best_season": "December is dry and clear, cold at altitude and mild in the lowlands.",
+ "country": "Nepal",
+ "country_codes": [
+  "np"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Nepal",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kathmandu, Pokhara, Chitwan National Park, Bhaktapur, Nagarkot and Bandipur. Kathmandu comes first: Temples and squares.",
+   "question": "What are the best places to visit in Nepal in December?"
+  },
+  {
+   "answer": "December is dry and clear, cold at altitude and mild in the lowlands.",
+   "question": "What is Nepal like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 160 km (99 mi) apart, between Pokhara and Nagarkot. Bhaktapur and Nagarkot are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Nepal?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Nepal plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Nepal in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Nepal in December",
+ "intro": "December in Nepal brings clear mountain views, quieter trails and mild days in the valleys.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Nepal in December: Kathmandu, Pokhara, Chitwan National Park and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/nepal-in-december",
+ "places": [
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Kathmandu Metropolitan City, Kathmandu, Bagamati Province, Nepal",
+   "lat": 27.70832,
+   "lon": 85.32058,
+   "name": "Kathmandu",
+   "osm": {
+    "class": "boundary",
+    "id": 12394677,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Temples and squares."
+  },
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Pokhara, Kaski, Gandaki Province, Nepal",
+   "lat": 28.20954,
+   "lon": 83.9914,
+   "name": "Pokhara",
+   "osm": {
+    "class": "boundary",
+    "id": 6104486,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Lakeside views of the Annapurnas."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Chitwan, Bagamati Province, Nepal",
+   "lat": 27.61809,
+   "lon": 84.45362,
+   "name": "Chitwan National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 4589410,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Jungle safaris in mild weather."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Bhaktapur, Bhaktapur Municipality, Bhaktapur, Bagamati Province, 89130, Nepal",
+   "lat": 27.67111,
+   "lon": 85.42617,
+   "name": "Bhaktapur",
+   "osm": {
+    "class": "place",
+    "id": 2035862217,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "An old town of temples and potters."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Nagarkot, Mandandeupur-02, Mandandeupur, Kavrepalanchok, Bagamati Province, 44812, Nepal",
+   "lat": 27.71851,
+   "lon": 85.51973,
+   "name": "Nagarkot",
+   "osm": {
+    "class": "place",
+    "id": 316984476,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Sunrise mountain views."
+  },
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Bandipur, Tanahun, Gandaki Province, 33904, Nepal",
+   "lat": 27.93802,
+   "lon": 84.4067,
+   "name": "Bandipur",
+   "osm": {
+    "class": "boundary",
+    "id": 12405037,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A hilltop village with views."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Nepal"
+ },
+ "primary_query": "best places to visit in nepal in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "nepal-in-december",
+ "source_hash": "36b9d40c0d42a36e",
+ "suggested_page": "best-places-to-visit-in-nepal-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Nepal in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:46:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   26.3477581,
+   30.446945,
+   80.0570812,
+   88.2015257
+  ],
+  "region_query": "Nepal",
+  "status": "verified"
+ }
+}

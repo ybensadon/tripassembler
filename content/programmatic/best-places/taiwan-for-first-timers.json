@@ -1,0 +1,166 @@
+{
+ "best_season": "October to April for cooler, drier days; avoid the typhoon months from July to September.",
+ "country": "Taiwan",
+ "country_codes": [
+  "tw"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Taiwan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Taipei, Taroko Gorge, Sun Moon Lake, Jiufen, Tainan and Kaohsiung. Taipei comes first: Night markets, temples and Taipei 101.",
+   "question": "What are the best places to visit in Taiwan for first timers?"
+  },
+  {
+   "answer": "October to April for cooler, drier days; avoid the typhoon months from July to September.",
+   "question": "When is the best time to visit Taiwan for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 318 km (198 mi) apart, between Jiufen and Kaohsiung. Taipei and Jiufen are the closest pair, about 30 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Taiwan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Taiwan plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Taiwan for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Taiwan for First Timers",
+ "intro": "A first trip to Taiwan can link night markets, marble gorges and mountain lakes by fast trains.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Taiwan for First Timers: Taipei, Taroko Gorge, Sun Moon Lake and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/taiwan-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Taipei, Taiwan",
+   "lat": 25.03752,
+   "lon": 121.56368,
+   "name": "Taipei",
+   "osm": {
+    "class": "boundary",
+    "id": 1293250,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Night markets, temples and Taipei 101."
+  },
+  {
+   "area": "Hualien County",
+   "geocoded_as": "Taroko National Park, Hualien County, Taiwan",
+   "lat": 24.21344,
+   "lon": 121.4903,
+   "name": "Taroko Gorge",
+   "osm": {
+    "class": "boundary",
+    "id": 5240045,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Marble cliffs and river trails."
+  },
+  {
+   "area": "Nantou County",
+   "geocoded_as": "Sun Moon Lake, Riyue Village, Yuchi Township, Nantou County, Taiwan",
+   "lat": 23.85233,
+   "lon": 120.92861,
+   "name": "Sun Moon Lake",
+   "osm": {
+    "class": "water",
+    "id": 3858334,
+    "kind": "reservoir",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Lakeside cycling and boat rides."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jiufen, New Taipei, 22448, Taiwan",
+   "lat": 25.11166,
+   "lon": 121.84507,
+   "name": "Jiufen",
+   "osm": {
+    "class": "place",
+    "id": 303558350,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Hillside tea houses and lantern-lit lanes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Tainan, Taiwan",
+   "lat": 22.99123,
+   "lon": 120.18498,
+   "name": "Tainan",
+   "osm": {
+    "class": "boundary",
+    "id": 2418506,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The old capital and its food."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kaohsiung, Taiwan",
+   "lat": 22.62033,
+   "lon": 120.31204,
+   "name": "Kaohsiung",
+   "osm": {
+    "class": "boundary",
+    "id": 2127079,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A harbor city with art districts."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Taiwan"
+ },
+ "primary_query": "best places to visit in taiwan for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "taiwan-for-first-timers",
+ "source_hash": "4f239061ac76605a",
+ "suggested_page": "best-places-to-visit-in-taiwan-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Taiwan for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:58:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   10.3267657,
+   26.4372222,
+   114.2857874,
+   122.3283
+  ],
+  "region_query": "Taiwan",
+  "status": "verified"
+ }
+}

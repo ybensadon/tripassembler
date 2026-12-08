@@ -1,0 +1,167 @@
+{
+ "best_season": "June to August for long days.",
+ "country": "Sweden",
+ "country_codes": [
+  "se"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Sweden",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Stockholm, Gothenburg, Vimmerby, Gotland, Malmö and Kolmården. Stockholm comes first: Skansen and Junibacken.",
+   "question": "What are the best places in Sweden with kids?"
+  },
+  {
+   "answer": "June to August for long days.",
+   "question": "When is the best time to visit Sweden with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 513 km (319 mi) apart, between Stockholm and Malmö. Stockholm and Kolmården are the closest pair, about 49 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sweden?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sweden plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sweden with kids?"
+  }
+ ],
+ "h1": "Best Places in Sweden with Kids",
+ "intro": "Sweden is family-friendly, with theme parks, islands and outdoor museums.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Sweden with Kids: Stockholm, Gothenburg, Vimmerby and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sweden-with-kids",
+ "places": [
+  {
+   "area": "Stockholm County",
+   "geocoded_as": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+   "lat": 59.32512,
+   "lon": 18.07109,
+   "name": "Stockholm",
+   "osm": {
+    "class": "place",
+    "id": 25929985,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Skansen and Junibacken."
+  },
+  {
+   "area": "Västra Götaland County",
+   "geocoded_as": "Gothenburg, Göteborgs Stad, Västra Götaland County, 411 10, Sweden",
+   "lat": 57.70723,
+   "lon": 11.96702,
+   "name": "Gothenburg",
+   "osm": {
+    "class": "place",
+    "id": 25930131,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Liseberg theme park."
+  },
+  {
+   "area": "Kalmar County",
+   "geocoded_as": "Vimmerby kommun, Kalmar County, Sweden",
+   "lat": 57.68333,
+   "lon": 15.83333,
+   "name": "Vimmerby",
+   "osm": {
+    "class": "boundary",
+    "id": 935546,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Astrid Lindgren's World."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gotland, Sweden",
+   "lat": 57.41748,
+   "lon": 18.53696,
+   "name": "Gotland",
+   "osm": {
+    "class": "place",
+    "id": 5176205,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Beaches, cycling and a walled medieval town."
+  },
+  {
+   "area": "Skåne County",
+   "geocoded_as": "Malmö, Malmö kommun, Skåne County, Sweden",
+   "lat": 55.60529,
+   "lon": 13.00016,
+   "name": "Malmö",
+   "osm": {
+    "class": "boundary",
+    "id": 10663667,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Parks and a beach."
+  },
+  {
+   "area": "Uppsala County",
+   "geocoded_as": "Kolmården, Lötsberga, Enköpings kommun, Uppsala County, 749 51, Sweden",
+   "lat": 59.5614,
+   "lon": 17.33433,
+   "name": "Kolmården",
+   "osm": {
+    "class": "place",
+    "id": 7419161237,
+    "kind": "isolated_dwelling",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A wildlife park."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Sweden",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in sweden with kids",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "sweden-with-kids",
+ "source_hash": "ede993c7774fe8be",
+ "suggested_page": "best-places-to-visit-in-sweden-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places in Sweden with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:16+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   55.1370957,
+   69.0599735,
+   10.5935025,
+   24.177685
+  ],
+  "region_query": "Sweden",
+  "status": "verified"
+ }
+}

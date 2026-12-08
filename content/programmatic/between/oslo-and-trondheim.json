@@ -1,0 +1,380 @@
+{
+ "best_season": "May to September.",
+ "country": "Norway",
+ "country_codes": [
+  "no"
+ ],
+ "end": {
+  "country_code": "no",
+  "geocoded_as": "Trondheim, Trøndelag, Norway",
+  "label": "Trondheim",
+  "lat": 63.43045,
+  "lon": 10.39521,
+  "name": "Trondheim",
+  "osm": {
+   "id": 10143487,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Oslo, good stops are Hamar, Lillehammer, Ringebu, Dombås and Oppdal. Hamar comes first: a lake town with a museum built over cathedral ruins.",
+   "question": "What are the best stops between Oslo and Trondheim?"
+  },
+  {
+   "answer": "The most direct road route is about 489 km (304 mi), roughly 7 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 653 km (406 mi) and 11 h 50 min of driving.",
+   "question": "How long is the drive from Oslo to Trondheim?"
+  },
+  {
+   "answer": "On this route, Ringebu is the stop closest to halfway, about 342 km (212 mi) from Oslo by road.",
+   "question": "What is halfway between Oslo and Trondheim?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Oslo to Trondheim into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan an Oslo to Trondheim road trip?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to drive from Oslo to Trondheim?"
+  }
+ ],
+ "h1": "Where to Stop Between Oslo and Trondheim",
+ "intro": "The drive from Oslo to Trondheim passes lakes, Olympic towns and mountain plateaus.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Oslo and Trondheim: Hamar, Lillehammer, Ringebu and more. About 653 km with every stop, each leg mapped with drive times.",
+ "path": "/between/oslo-and-trondheim",
+ "plan": {
+  "interests": "Road trip with stops: Hamar, Lillehammer, Ringebu, Dombås",
+  "origin": "Oslo",
+  "travel_mode": "drive",
+  "where": "Trondheim"
+ },
+ "primary_query": "where to stop between oslo and trondheim",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Otta",
+   "reason": "detour 146 km off the A-to-B route (limit 122 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 488505,
+  "direct_duration_s": 27082,
+  "distance_m": 653470,
+  "duration_s": 42656,
+  "geometry": [
+   [
+    10.7385,
+    59.9135
+   ],
+   [
+    10.9344,
+    59.9401
+   ],
+   [
+    11.154,
+    60.0652
+   ],
+   [
+    11.1337,
+    60.2902
+   ],
+   [
+    11.31,
+    60.606
+   ],
+   [
+    11.101,
+    60.8132
+   ],
+   [
+    11.2092,
+    60.8975
+   ],
+   [
+    11.1653,
+    61.0053
+   ],
+   [
+    11.1326,
+    61.0363
+   ],
+   [
+    11.2091,
+    60.8974
+   ],
+   [
+    11.0776,
+    60.8341
+   ],
+   [
+    10.5039,
+    60.9977
+   ],
+   [
+    10.4274,
+    61.1335
+   ],
+   [
+    10.4368,
+    61.2512
+   ],
+   [
+    10.3202,
+    61.2854
+   ],
+   [
+    10.1552,
+    61.5393
+   ],
+   [
+    10.308,
+    61.5566
+   ],
+   [
+    10.404,
+    61.6245
+   ],
+   [
+    10.4912,
+    61.6112
+   ],
+   [
+    10.3644,
+    61.5577
+   ],
+   [
+    10.1331,
+    61.5299
+   ],
+   [
+    9.7254,
+    61.5925
+   ],
+   [
+    9.6733,
+    61.6616
+   ],
+   [
+    9.5498,
+    61.6795
+   ],
+   [
+    9.5495,
+    61.8165
+   ],
+   [
+    9.4016,
+    61.8621
+   ],
+   [
+    9.1282,
+    62.0756
+   ],
+   [
+    9.5587,
+    62.2092
+   ],
+   [
+    9.6237,
+    62.5351
+   ],
+   [
+    9.9269,
+    62.6816
+   ],
+   [
+    10.0259,
+    62.867
+   ],
+   [
+    10.2976,
+    63.038
+   ],
+   [
+    10.233,
+    63.1008
+   ],
+   [
+    10.3167,
+    63.1742
+   ],
+   [
+    10.2724,
+    63.2904
+   ],
+   [
+    10.3953,
+    63.4308
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 155672,
+    "duration_s": 7936,
+    "from": "Oslo",
+    "to": "Hamar"
+   },
+   {
+    "distance_m": 95474,
+    "duration_s": 6610,
+    "from": "Hamar",
+    "to": "Lillehammer"
+   },
+   {
+    "distance_m": 90690,
+    "duration_s": 8834,
+    "from": "Lillehammer",
+    "to": "Ringebu"
+   },
+   {
+    "distance_m": 114578,
+    "duration_s": 7465,
+    "from": "Ringebu",
+    "to": "Dombås"
+   },
+   {
+    "distance_m": 71102,
+    "duration_s": 4145,
+    "from": "Dombås",
+    "to": "Oppdal"
+   },
+   {
+    "distance_m": 125955,
+    "duration_s": 7666,
+    "from": "Oppdal",
+    "to": "Trondheim"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "oslo-and-trondheim",
+ "source_hash": "abe5ba7674262452",
+ "start": {
+  "country_code": "no",
+  "geocoded_as": "Oslo, Norway",
+  "label": "Oslo",
+  "lat": 59.91333,
+  "lon": 10.73897,
+  "name": "Oslo",
+  "osm": {
+   "id": 406091,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Innlandet",
+   "detour_m": 29804,
+   "geocoded_as": "Hamar, Innlandet, Norway",
+   "lat": 61.00149,
+   "lon": 11.1648,
+   "name": "Hamar",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 410882,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lake town with a museum built over cathedral ruins."
+  },
+  {
+   "area": "Innlandet",
+   "detour_m": 35273,
+   "geocoded_as": "Lillehammer, Innlandet, Norway",
+   "lat": 61.13334,
+   "lon": 10.42659,
+   "name": "Lillehammer",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 412416,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Olympic sites and an open-air museum."
+  },
+  {
+   "area": "Innlandet",
+   "detour_m": 54709,
+   "geocoded_as": "Ringebu, Innlandet, Norway",
+   "lat": 61.55722,
+   "lon": 10.36493,
+   "name": "Ringebu",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 412414,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A medieval stave church."
+  },
+  {
+   "area": "Innlandet",
+   "detour_m": 46334,
+   "geocoded_as": "Dombås, Dovre, Innlandet, 2660, Norway",
+   "lat": 62.07555,
+   "lon": 9.1279,
+   "name": "Dombås",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 60571516,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A mountain junction."
+  },
+  {
+   "area": "Trøndelag",
+   "detour_m": 31326,
+   "geocoded_as": "Oppdal, Trøndelag, Norway",
+   "lat": 62.53518,
+   "lon": 9.62338,
+   "name": "Oppdal",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 406463,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A ski town on the way over the Dovrefjell."
+  }
+ ],
+ "suggested_page": "oslo-to-trondheim-road-trip",
+ "supporting_queries": [
+  "oslo to trondheim road trip"
+ ],
+ "title": "Where to Stop Between Oslo and Trondheim | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:26:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:26:53+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

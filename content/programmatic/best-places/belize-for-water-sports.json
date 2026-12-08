@@ -1,0 +1,166 @@
+{
+ "best_season": "The dry season, roughly February to May, for clear water.",
+ "country": "Belize",
+ "country_codes": [
+  "bz"
+ ],
+ "criterion": "water-sports",
+ "criterion_label": "for water sports",
+ "criterion_noun": "water sports",
+ "destination": "Belize",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ambergris Caye, Caye Caulker, Placencia, Glover's Reef, Lighthouse Reef and Hol Chan Marine Reserve. Ambergris Caye comes first: Snorkel trips to the reef.",
+   "question": "What are the best places in Belize for water sports?"
+  },
+  {
+   "answer": "The dry season, roughly February to May, for clear water.",
+   "question": "When is the best time to visit Belize for water sports?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 163 km (101 mi) apart, between Placencia and Hol Chan Marine Reserve. Ambergris Caye and Hol Chan Marine Reserve are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Belize?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Belize plan made for water sports, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Belize for water sports?"
+  }
+ ],
+ "h1": "Best Places in Belize for Water Sports",
+ "intro": "Belize has a long barrier reef, so diving, snorkeling and kayaking are easy.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Belize for Water Sports: Ambergris Caye, Caye Caulker, Placencia and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/belize-for-water-sports",
+ "places": [
+  {
+   "area": "Belize District",
+   "geocoded_as": "Ambergris Caye, Belize District, Belize",
+   "lat": 17.90263,
+   "lon": -87.98179,
+   "name": "Ambergris Caye",
+   "osm": {
+    "class": "place",
+    "id": 12026435,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Snorkel trips to the reef."
+  },
+  {
+   "area": "Belize District",
+   "geocoded_as": "Caye Caulker Village, Belize District, Belize",
+   "lat": 17.7432,
+   "lon": -88.02503,
+   "name": "Caye Caulker",
+   "osm": {
+    "class": "boundary",
+    "id": 11520785,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A small island with water sports."
+  },
+  {
+   "area": "Stann Creek",
+   "geocoded_as": "Placencia, Stann Creek, Belize",
+   "lat": 16.51561,
+   "lon": -88.36718,
+   "name": "Placencia",
+   "osm": {
+    "class": "boundary",
+    "id": 11520908,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A beach town for kayaking."
+  },
+  {
+   "area": "Belize District",
+   "geocoded_as": "Glover's Reef, Belize District, Belize",
+   "lat": 16.81296,
+   "lon": -87.79517,
+   "name": "Glover's Reef",
+   "osm": {
+    "class": "natural",
+    "id": 14533738,
+    "kind": "reef",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Remote atoll diving."
+  },
+  {
+   "area": "Belize District",
+   "geocoded_as": "Lighthouse Reef, Belize District, Belize",
+   "lat": 17.30017,
+   "lon": -87.54999,
+   "name": "Lighthouse Reef",
+   "osm": {
+    "class": "natural",
+    "id": 7205269,
+    "kind": "reef",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The Great Blue Hole."
+  },
+  {
+   "area": "Belize District",
+   "geocoded_as": "Hol Chan Marine Reserve, Belize District, Belize",
+   "lat": 17.95004,
+   "lon": -88.07063,
+   "name": "Hol Chan Marine Reserve",
+   "osm": {
+    "class": "boundary",
+    "id": 17299242,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Snorkeling with rays."
+  }
+ ],
+ "plan": {
+  "interests": "water sports, snorkeling, surfing",
+  "where": "Belize"
+ },
+ "primary_query": "best places in belize for snorkeling",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "belize-for-water-sports",
+ "source_hash": "ffa3eafc9ce09d55",
+ "suggested_page": "best-places-to-visit-in-belize-for-water-sports",
+ "supporting_queries": [],
+ "title": "Best Places in Belize for Water Sports | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:51:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   15.8857286,
+   18.4959143,
+   -89.2275897,
+   -87.2765017
+  ],
+  "region_query": "Belize",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,554 @@
+{
+ "best_season": "March to May and September to November.",
+ "country": "Israel",
+ "country_codes": [
+  "il"
+ ],
+ "end": {
+  "country_code": "il",
+  "geocoded_as": "Jerusalem, Jerusalem Subdistrict, Jerusalem District, Israel",
+  "label": "Jerusalem",
+  "lat": 31.77885,
+  "lon": 35.22579,
+  "name": "Jerusalem",
+  "osm": {
+   "id": 1381350,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Tel Aviv, good stops are Jaffa, Ramla, Latrun, Beit Shemesh and Ein Kerem. Jaffa comes first: an old port with a flea market.",
+   "question": "Where should I stop on the drive from Tel Aviv to Jerusalem?"
+  },
+  {
+   "answer": "The most direct road route is about 66 km (41 mi), roughly 55 min of driving without traffic or breaks. With every stop on this page it becomes about 102 km (63 mi) and 2 h 05 min of driving.",
+   "question": "How long is the drive from Tel Aviv to Jerusalem?"
+  },
+  {
+   "answer": "On this route, Latrun is the stop closest to halfway, about 47 km (29 mi) from Tel Aviv by road.",
+   "question": "What is halfway between Tel Aviv and Jerusalem?"
+  },
+  {
+   "answer": "March to May and September to November.",
+   "question": "When is the best time to drive from Tel Aviv to Jerusalem?"
+  },
+  {
+   "answer": "Yes. Start from Tel Aviv, set Jerusalem as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Tel Aviv to Jerusalem road trip?"
+  }
+ ],
+ "h1": "Drive from Tel Aviv to Jerusalem: Stops Along the Way",
+ "intro": "The drive from Tel Aviv to Jerusalem climbs into the Judean hills.",
+ "kind": "between",
+ "meta_description": "Drive from Tel Aviv to Jerusalem: Stops Along the Way: Jaffa, Ramla, Latrun and more. About 102 km with every stop, each leg mapped with drive times.",
+ "path": "/between/tel-aviv-and-jerusalem",
+ "plan": {
+  "interests": "Road trip with stops: Jaffa, Ramla, Latrun, Beit Shemesh",
+  "origin": "Tel Aviv",
+  "travel_mode": "drive",
+  "where": "Jerusalem"
+ },
+ "primary_query": "drive from tel aviv to jerusalem",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Abu Ghosh",
+   "reason": "name mismatch: Abu Gosh, Jerusalem Subdistrict, Jerusalem District, Israel"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 65573,
+  "direct_duration_s": 3401,
+  "distance_m": 101841,
+  "duration_s": 7364,
+  "geometry": [
+   [
+    34.7818,
+    32.0853
+   ],
+   [
+    34.7812,
+    32.0795
+   ],
+   [
+    34.7672,
+    32.0799
+   ],
+   [
+    34.7602,
+    32.0596
+   ],
+   [
+    34.7531,
+    32.0523
+   ],
+   [
+    34.751,
+    32.0445
+   ],
+   [
+    34.7525,
+    32.0468
+   ],
+   [
+    34.7661,
+    32.043
+   ],
+   [
+    34.7679,
+    32.0452
+   ],
+   [
+    34.793,
+    32.0314
+   ],
+   [
+    34.8058,
+    32.0211
+   ],
+   [
+    34.8646,
+    31.9421
+   ],
+   [
+    34.8689,
+    31.932
+   ],
+   [
+    34.8623,
+    31.928
+   ],
+   [
+    34.88,
+    31.9279
+   ],
+   [
+    34.8914,
+    31.9116
+   ],
+   [
+    34.8866,
+    31.8972
+   ],
+   [
+    34.8924,
+    31.8817
+   ],
+   [
+    34.8917,
+    31.8693
+   ],
+   [
+    34.9101,
+    31.8368
+   ],
+   [
+    34.9134,
+    31.8169
+   ],
+   [
+    34.9168,
+    31.8154
+   ],
+   [
+    34.9244,
+    31.8214
+   ],
+   [
+    34.936,
+    31.8255
+   ],
+   [
+    34.9559,
+    31.825
+   ],
+   [
+    34.9554,
+    31.8287
+   ],
+   [
+    34.9676,
+    31.8306
+   ],
+   [
+    34.9646,
+    31.8307
+   ],
+   [
+    34.9541,
+    31.8277
+   ],
+   [
+    34.9559,
+    31.825
+   ],
+   [
+    34.9599,
+    31.8254
+   ],
+   [
+    34.9859,
+    31.8376
+   ],
+   [
+    34.9921,
+    31.8274
+   ],
+   [
+    35.0134,
+    31.8237
+   ],
+   [
+    35.0221,
+    31.8153
+   ],
+   [
+    35.0144,
+    31.8004
+   ],
+   [
+    35.0137,
+    31.7796
+   ],
+   [
+    35.0045,
+    31.7744
+   ],
+   [
+    34.9953,
+    31.7641
+   ],
+   [
+    34.988,
+    31.7608
+   ],
+   [
+    34.9731,
+    31.7472
+   ],
+   [
+    34.9812,
+    31.7442
+   ],
+   [
+    34.9807,
+    31.7462
+   ],
+   [
+    34.9886,
+    31.7465
+   ],
+   [
+    34.9898,
+    31.7478
+   ],
+   [
+    34.986,
+    31.7485
+   ],
+   [
+    34.9878,
+    31.7514
+   ],
+   [
+    34.9861,
+    31.7542
+   ],
+   [
+    34.9892,
+    31.7561
+   ],
+   [
+    34.9831,
+    31.7563
+   ],
+   [
+    34.9953,
+    31.7639
+   ],
+   [
+    35.0034,
+    31.773
+   ],
+   [
+    35.0114,
+    31.7766
+   ],
+   [
+    35.0298,
+    31.7727
+   ],
+   [
+    35.055,
+    31.7799
+   ],
+   [
+    35.0584,
+    31.7772
+   ],
+   [
+    35.0685,
+    31.7771
+   ],
+   [
+    35.085,
+    31.772
+   ],
+   [
+    35.0871,
+    31.7733
+   ],
+   [
+    35.0856,
+    31.7757
+   ],
+   [
+    35.0965,
+    31.7755
+   ],
+   [
+    35.1001,
+    31.78
+   ],
+   [
+    35.1142,
+    31.7842
+   ],
+   [
+    35.1181,
+    31.7779
+   ],
+   [
+    35.1354,
+    31.7779
+   ],
+   [
+    35.1402,
+    31.7709
+   ],
+   [
+    35.1503,
+    31.7744
+   ],
+   [
+    35.1543,
+    31.77
+   ],
+   [
+    35.1567,
+    31.7716
+   ],
+   [
+    35.1638,
+    31.7675
+   ],
+   [
+    35.1707,
+    31.7701
+   ],
+   [
+    35.1802,
+    31.7699
+   ],
+   [
+    35.1902,
+    31.7827
+   ],
+   [
+    35.1975,
+    31.7821
+   ],
+   [
+    35.2065,
+    31.7741
+   ],
+   [
+    35.2089,
+    31.7761
+   ],
+   [
+    35.2169,
+    31.774
+   ],
+   [
+    35.2221,
+    31.7777
+   ],
+   [
+    35.2271,
+    31.7757
+   ],
+   [
+    35.2255,
+    31.779
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 6419,
+    "duration_s": 656,
+    "from": "Tel Aviv",
+    "to": "Jaffa"
+   },
+   {
+    "distance_m": 19139,
+    "duration_s": 1263,
+    "from": "Jaffa",
+    "to": "Ramla"
+   },
+   {
+    "distance_m": 21907,
+    "duration_s": 1694,
+    "from": "Ramla",
+    "to": "Latrun"
+   },
+   {
+    "distance_m": 20808,
+    "duration_s": 1387,
+    "from": "Latrun",
+    "to": "Beit Shemesh"
+   },
+   {
+    "distance_m": 25126,
+    "duration_s": 1570,
+    "from": "Beit Shemesh",
+    "to": "Ein Kerem"
+   },
+   {
+    "distance_m": 8441,
+    "duration_s": 794,
+    "from": "Ein Kerem",
+    "to": "Jerusalem"
+   }
+  ]
+ },
+ "selection_tier": "deferred",
+ "slug": "tel-aviv-and-jerusalem",
+ "source_hash": "b98d8f0e4b394253",
+ "start": {
+  "country_code": "il",
+  "geocoded_as": "Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+  "label": "Tel Aviv",
+  "lat": 32.0853,
+  "lon": 34.78181,
+  "name": "Tel Aviv",
+  "osm": {
+   "id": 1382494,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Tel-Aviv District",
+   "detour_m": 5467,
+   "geocoded_as": "Jaffa, White City of Tel-Aviv, Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+   "lat": 32.04434,
+   "lon": 34.75099,
+   "name": "Jaffa",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 2589843,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An old port with a flea market."
+  },
+  {
+   "area": "Center District",
+   "detour_m": 3141,
+   "geocoded_as": "Ramla, Ramla Subdistrict, Center District, Israel",
+   "lat": 31.928,
+   "lon": 34.86235,
+   "name": "Ramla",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1381458,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The White Tower and an underground cistern."
+  },
+  {
+   "area": "Jerusalem District",
+   "detour_m": 11604,
+   "geocoded_as": "Latrun former detainee camp, 3, Mate Yehuda Regional Council, Jerusalem Subdistrict, Jerusalem District, 9974000, Israel",
+   "lat": 31.83045,
+   "lon": 34.96456,
+   "name": "Latrun",
+   "order": 3,
+   "osm": {
+    "class": "historic",
+    "id": 5736887804,
+    "kind": "ruins",
+    "type": "node"
+   },
+   "why": "A monastery and a tank museum."
+  },
+  {
+   "area": "Jerusalem District",
+   "detour_m": 23463,
+   "geocoded_as": "Beit Shemesh, Jerusalem Subdistrict, Jerusalem District, Israel",
+   "lat": 31.74621,
+   "lon": 34.98868,
+   "name": "Beit Shemesh",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1379449,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town near caves and hiking."
+  },
+  {
+   "area": "Jerusalem District",
+   "detour_m": 7510,
+   "geocoded_as": "Ein Kerem, Jerusalem, Jerusalem Subdistrict, Jerusalem District, 9574320, Israel",
+   "lat": 31.76764,
+   "lon": 35.1639,
+   "name": "Ein Kerem",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 1684377382,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "why": "A village with churches and cafés."
+  }
+ ],
+ "suggested_page": "tel-aviv-to-jerusalem-road-trip",
+ "supporting_queries": [],
+ "title": "Drive from Tel Aviv to Jerusalem: Stops Along the Way | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:46:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:46:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

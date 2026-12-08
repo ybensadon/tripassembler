@@ -1,0 +1,167 @@
+{
+ "best_season": "Summer for lakes and farms; late September and October for fall color.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Vermont",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Burlington, Stowe, Woodstock, Shelburne, Waterbury and Quechee. Burlington comes first: a lakefront bike path and the ECHO science center.",
+   "question": "What are the best places to visit in Vermont with kids?"
+  },
+  {
+   "answer": "Summer for lakes and farms; late September and October for fall color.",
+   "question": "When is the best time to visit Vermont with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 112 km (70 mi) apart, between Burlington and Quechee. Burlington and Shelburne are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Vermont?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Vermont plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Vermont with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Vermont with Kids",
+ "intro": "Vermont keeps family trips simple, with farms, lakes and small towns a short drive apart.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Vermont with Kids: Burlington, Stowe, Woodstock and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/vermont-with-kids",
+ "places": [
+  {
+   "area": "Vermont",
+   "geocoded_as": "Burlington, Chittenden County, Vermont, United States",
+   "lat": 44.47616,
+   "lon": -73.21291,
+   "name": "Burlington",
+   "osm": {
+    "class": "boundary",
+    "id": 199071,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A lakefront bike path and the ECHO science center."
+  },
+  {
+   "area": "Vermont",
+   "geocoded_as": "Stowe, Lamoille County, Vermont, United States",
+   "lat": 44.46438,
+   "lon": -72.68562,
+   "name": "Stowe",
+   "osm": {
+    "class": "boundary",
+    "id": 8890137,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Mountain trails, a gondola and swimming holes in summer."
+  },
+  {
+   "area": "Vermont",
+   "geocoded_as": "Woodstock, Windsor County, Vermont, United States",
+   "lat": 43.59818,
+   "lon": -72.55193,
+   "name": "Woodstock",
+   "osm": {
+    "class": "boundary",
+    "id": 2030466,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A covered bridge and a working farm museum."
+  },
+  {
+   "area": "Vermont",
+   "geocoded_as": "Shelburne, Chittenden County, Vermont, 05482, United States",
+   "lat": 44.3785,
+   "lon": -73.22853,
+   "name": "Shelburne",
+   "osm": {
+    "class": "boundary",
+    "id": 8897010,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A farm and a large outdoor museum of old buildings."
+  },
+  {
+   "area": "Vermont",
+   "geocoded_as": "Waterbury, Washington County, Vermont, United States",
+   "lat": 44.33792,
+   "lon": -72.75638,
+   "name": "Waterbury",
+   "osm": {
+    "class": "boundary",
+    "id": 8898138,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The famous ice cream factory tour."
+  },
+  {
+   "area": "Vermont",
+   "geocoded_as": "Quechee, Hartford, Windsor County, Vermont, 05059, United States",
+   "lat": 43.64521,
+   "lon": -72.41572,
+   "name": "Quechee",
+   "osm": {
+    "class": "boundary",
+    "id": 18164087,
+    "kind": "census",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A gorge walk and a park by the river."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Vermont, United States",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in vermont with family",
+ "query_source": "autocomplete",
+ "region": "Vermont",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "vermont-with-kids",
+ "source_hash": "1f30cc53eba06b6e",
+ "suggested_page": "best-places-to-visit-in-vermont-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Vermont with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:39:29+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.72696,
+   45.016665,
+   -73.43774,
+   -71.465386
+  ],
+  "region_query": "Vermont",
+  "status": "verified"
+ }
+}

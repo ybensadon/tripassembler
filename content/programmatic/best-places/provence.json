@@ -1,0 +1,165 @@
+{
+ "best_season": "June and July for lavender; May and September for warm, quieter days.",
+ "country": "France",
+ "country_codes": [
+  "fr"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Provence",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Avignon, Gordes, Aix-en-Provence, Arles, Roussillon and Valensole. Avignon comes first: the Papal Palace and a bridge.",
+   "question": "Nicest towns in Provence?"
+  },
+  {
+   "answer": "June and July for lavender; May and September for warm, quieter days.",
+   "question": "When is the best time to visit Provence?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 110 km (68 mi) apart, between Arles and Valensole. Gordes and Roussillon are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Provence?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Provence plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Provence?"
+  }
+ ],
+ "h1": "Nicest Towns in Provence",
+ "intro": "Provence is lavender, hill villages and Roman towns, all within easy drives.",
+ "kind": "best-places",
+ "meta_description": "Nicest Towns in Provence: Avignon, Gordes, Aix-en-Provence and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/provence",
+ "places": [
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Avignon, Vaucluse, Provence-Alpes-Côte d'Azur, Metropolitan France, 84000, France",
+   "lat": 43.94925,
+   "lon": 4.8059,
+   "name": "Avignon",
+   "osm": {
+    "class": "boundary",
+    "id": 102478,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Papal Palace and a bridge."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Gordes, Apt, Vaucluse, Provence-Alpes-Côte d'Azur, Metropolitan France, 84220, France",
+   "lat": 43.91106,
+   "lon": 5.2002,
+   "name": "Gordes",
+   "osm": {
+    "class": "boundary",
+    "id": 107957,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A stone village above a valley."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Aix-en-Provence, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, Metropolitan France, France",
+   "lat": 43.52984,
+   "lon": 5.44747,
+   "name": "Aix-en-Provence",
+   "osm": {
+    "class": "boundary",
+    "id": 70279,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Fountains and café streets."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Arles, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, Metropolitan France, 13200, France",
+   "lat": 43.67762,
+   "lon": 4.63097,
+   "name": "Arles",
+   "osm": {
+    "class": "boundary",
+    "id": 73911,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Roman ruins and Van Gogh sites."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Roussillon, Apt, Vaucluse, Provence-Alpes-Côte d'Azur, Metropolitan France, 84220, France",
+   "lat": 43.90248,
+   "lon": 5.29209,
+   "name": "Roussillon",
+   "osm": {
+    "class": "boundary",
+    "id": 108073,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Ochre cliffs and red houses."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Valensole, Forcalquier, Alpes-de-Haute-Provence, Provence-Alpes-Côte d'Azur, Metropolitan France, 04210, France",
+   "lat": 43.83793,
+   "lon": 5.98399,
+   "name": "Valensole",
+   "osm": {
+    "class": "boundary",
+    "id": 1373073,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Lavender fields in early summer."
+  }
+ ],
+ "plan": {
+  "where": "Provence, France"
+ },
+ "primary_query": "nicest towns in provence",
+ "query_source": "autocomplete",
+ "region": "Provence",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "provence",
+ "source_hash": "9271ec865868fa94",
+ "suggested_page": "best-places-to-visit-in-provence",
+ "supporting_queries": [],
+ "title": "Nicest Towns in Provence | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:43:44+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.9820177,
+   45.1266002,
+   4.2301364,
+   7.7189825
+  ],
+  "region_query": "Provence-Alpes-Côte d'Azur",
+  "status": "verified"
+ }
+}

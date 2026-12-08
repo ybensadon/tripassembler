@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cold, with ski season starting in the Caucasus and mild days in Tbilisi.",
+ "country": "Georgia",
+ "country_codes": [
+  "ge"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Georgia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tbilisi, Gudauri, Sighnaghi, Kutaisi, Batumi and Mtskheta. Tbilisi comes first: Sulfur baths and a lively old town.",
+   "question": "What are the best places to visit in Georgia in December?"
+  },
+  {
+   "answer": "December is cold, with ski season starting in the Caucasus and mild days in Tbilisi.",
+   "question": "What is Georgia like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 356 km (221 mi) apart, between Sighnaghi and Batumi. Tbilisi and Mtskheta are the closest pair, about 18 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Georgia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Georgia plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Georgia in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Georgia in December",
+ "intro": "Georgia in December means snowy mountains, wine cellars and warm bakeries.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Georgia in December: Tbilisi, Gudauri, Sighnaghi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/georgia-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Tbilisi, Georgia",
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "osm": {
+    "class": "boundary",
+    "id": 1996871,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Sulfur baths and a lively old town."
+  },
+  {
+   "area": "Mtskheta-Mtianeti",
+   "geocoded_as": "Gudauri, Kazbegi Municipality, Mtskheta-Mtianeti, Georgia",
+   "lat": 42.47656,
+   "lon": 44.47703,
+   "name": "Gudauri",
+   "osm": {
+    "class": "place",
+    "id": 537488614,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "The main ski resort."
+  },
+  {
+   "area": "Kakheti",
+   "geocoded_as": "Sighnaghi, Signagi Municipality, Kakheti, Georgia",
+   "lat": 41.61899,
+   "lon": 45.92281,
+   "name": "Sighnaghi",
+   "osm": {
+    "class": "place",
+    "id": 16768135,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A hill town in wine country."
+  },
+  {
+   "area": "Imereti",
+   "geocoded_as": "Kutaisi, Imereti, 4600, Georgia",
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "osm": {
+    "class": "place",
+    "id": 8742174,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A good base for caves and monasteries."
+  },
+  {
+   "area": "Autonomous Republic of Adjara",
+   "geocoded_as": "Batumi, Autonomous Republic of Adjara, 6000, Georgia",
+   "lat": 41.65095,
+   "lon": 41.63601,
+   "name": "Batumi",
+   "osm": {
+    "class": "boundary",
+    "id": 2009237,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Mild weather on the Black Sea."
+  },
+  {
+   "area": "Mtskheta-Mtianeti",
+   "geocoded_as": "Mtskheta, Mtskheta Municipality, Mtskheta-Mtianeti, Georgia",
+   "lat": 41.84629,
+   "lon": 44.71956,
+   "name": "Mtskheta",
+   "osm": {
+    "class": "boundary",
+    "id": 8374155,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Old churches close to Tbilisi."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Georgia"
+ },
+ "primary_query": "best places to visit in georgia in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "georgia-in-december",
+ "source_hash": "f897bb16ee54c8d6",
+ "suggested_page": "best-places-to-visit-in-georgia-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Georgia in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:51:18+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.0551284,
+   43.5864294,
+   39.8844803,
+   46.7365373
+  ],
+  "region_query": "Georgia",
+  "status": "verified"
+ }
+}

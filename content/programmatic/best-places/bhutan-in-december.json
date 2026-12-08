@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cold and dry, with clear mountain views and festivals.",
+ "country": "Bhutan",
+ "country_codes": [
+  "bt"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Bhutan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Paro, Thimphu, Punakha, Phobjikha Valley, Dochula Pass and Trongsa. Paro comes first: the Tiger's Nest monastery hike.",
+   "question": "What are the best places to visit in Bhutan in December?"
+  },
+  {
+   "answer": "December is cold and dry, with clear mountain views and festivals.",
+   "question": "What is Bhutan like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 114 km (71 mi) apart, between Paro and Trongsa. Thimphu and Dochula Pass are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bhutan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bhutan plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bhutan in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Bhutan in December",
+ "intro": "In December, Bhutan has clear skies, quiet trails and valley festivals.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Bhutan in December: Paro, Thimphu, Punakha and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bhutan-in-december",
+ "places": [
+  {
+   "area": "Paro District",
+   "geocoded_as": "Paro District, Bhutan",
+   "lat": 27.46464,
+   "lon": 89.31834,
+   "name": "Paro",
+   "osm": {
+    "class": "boundary",
+    "id": 3899610,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Tiger's Nest monastery hike."
+  },
+  {
+   "area": "Thimphu District",
+   "geocoded_as": "Thimphu, Thimphu Dzongkhag, Thimphu District, Bhutan",
+   "lat": 27.47135,
+   "lon": 89.63367,
+   "name": "Thimphu",
+   "osm": {
+    "class": "boundary",
+    "id": 9330372,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The capital and a big Buddha."
+  },
+  {
+   "area": "Punakha District",
+   "geocoded_as": "Punakha District, Bhutan",
+   "lat": 27.63635,
+   "lon": 89.83637,
+   "name": "Punakha",
+   "osm": {
+    "class": "boundary",
+    "id": 3899612,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A riverside fortress in a warmer valley."
+  },
+  {
+   "area": "Wangdue Phodrang District",
+   "geocoded_as": "Phobjikha, Gangteng, Gangteng Gewog, Wangdue Phodrang District, Bhutan",
+   "lat": 27.48529,
+   "lon": 90.16486,
+   "name": "Phobjikha Valley",
+   "osm": {
+    "class": "place",
+    "id": 663278763,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Black-necked cranes in winter."
+  },
+  {
+   "area": "Thimphu District",
+   "geocoded_as": "Dochu La, Chang Gewog, Hongtsho, Thimphu Dzongkhag, Thimphu District, Bhutan",
+   "lat": 27.49008,
+   "lon": 89.74901,
+   "name": "Dochula Pass",
+   "osm": {
+    "class": "mountain_pass",
+    "id": 2023662202,
+    "kind": "yes",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Wide mountain views."
+  },
+  {
+   "area": "Trongsa District",
+   "geocoded_as": "Trongsa District, Bhutan",
+   "lat": 27.49825,
+   "lon": 90.46915,
+   "name": "Trongsa",
+   "osm": {
+    "class": "boundary",
+    "id": 3899619,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A fortress in central Bhutan."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Bhutan"
+ },
+ "primary_query": "best places to visit in bhutan in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "bhutan-in-december",
+ "source_hash": "f182fa790bf532c1",
+ "suggested_page": "best-places-to-visit-in-bhutan-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Bhutan in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:51:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   26.7014664,
+   28.2474194,
+   88.7455692,
+   92.1252321
+  ],
+  "region_query": "Bhutan",
+  "status": "verified"
+ }
+}

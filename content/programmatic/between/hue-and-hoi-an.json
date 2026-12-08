@@ -1,0 +1,394 @@
+{
+ "best_season": "February to August for drier weather.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "end": {
+  "country_code": "vn",
+  "geocoded_as": "Hoi An, Đà Nẵng, 51319, Vietnam",
+  "label": "Hoi An",
+  "lat": 15.87959,
+  "lon": 108.33194,
+  "name": "Hoi An",
+  "osm": {
+   "id": 110506070,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Hue, good stops are Lang Co, Da Nang, Marble Mountains and An Bang Beach. Lang Co comes first: a lagoon beach at the foot of the Hai Van Pass.",
+   "question": "What are the best stops between Hue and Hoi An?"
+  },
+  {
+   "answer": "The most direct road route is about 123 km (76 mi), roughly 1 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 127 km (79 mi) and 2 h 15 min of driving.",
+   "question": "How long is the drive from Hue to Hoi An?"
+  },
+  {
+   "answer": "On this route, Lang Co is the stop closest to halfway, about 63 km (39 mi) from Hue by road.",
+   "question": "What is halfway between Hue and Hoi An?"
+  },
+  {
+   "answer": "The route on this page runs Hue, Lang Co, Da Nang, Marble Mountains, An Bang Beach, then Hoi An, about 127 km (79 mi) in total.",
+   "question": "What is the route from Hue to Hoi An?"
+  },
+  {
+   "answer": "February to August for drier weather.",
+   "question": "When is the best time to drive from Hue to Hoi An?"
+  },
+  {
+   "answer": "Yes. Start from Hue, set Hoi An as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Hue to Hoi An road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Hue and Hoi An",
+ "intro": "The road from Hue to Hoi An crosses the Hai Van Pass, with lagoons and beaches.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Hue and Hoi An: Lang Co, Da Nang, Marble Mountains and more. About 127 km with every stop, each leg mapped with drive times.",
+ "path": "/between/hue-and-hoi-an",
+ "plan": {
+  "interests": "Road trip with stops: Lang Co, Da Nang, Marble Mountains, An Bang Beach",
+  "origin": "Hue",
+  "travel_mode": "drive",
+  "where": "Hoi An"
+ },
+ "primary_query": "where to stop between hue and hoi an",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Hai Van Pass",
+   "reason": "not a place (highway=trunk)"
+  },
+  {
+   "name": "Tam Thanh",
+   "reason": "detour 1651 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 122694,
+  "direct_duration_s": 6848,
+  "distance_m": 127363,
+  "duration_s": 8097,
+  "geometry": [
+   [
+    107.6873,
+    16.5398
+   ],
+   [
+    107.6973,
+    16.5258
+   ],
+   [
+    107.7465,
+    16.4924
+   ],
+   [
+    107.7502,
+    16.4743
+   ],
+   [
+    107.7912,
+    16.4267
+   ],
+   [
+    107.8344,
+    16.3891
+   ],
+   [
+    107.8418,
+    16.3745
+   ],
+   [
+    107.8542,
+    16.3793
+   ],
+   [
+    107.8749,
+    16.357
+   ],
+   [
+    107.9063,
+    16.3478
+   ],
+   [
+    107.9188,
+    16.3493
+   ],
+   [
+    107.921,
+    16.3327
+   ],
+   [
+    107.9265,
+    16.3283
+   ],
+   [
+    107.9235,
+    16.302
+   ],
+   [
+    107.9184,
+    16.293
+   ],
+   [
+    107.9075,
+    16.2881
+   ],
+   [
+    107.9076,
+    16.2824
+   ],
+   [
+    107.9252,
+    16.2729
+   ],
+   [
+    108.0273,
+    16.2697
+   ],
+   [
+    108.0407,
+    16.2603
+   ],
+   [
+    108.0579,
+    16.271
+   ],
+   [
+    108.0598,
+    16.2679
+   ],
+   [
+    108.0913,
+    16.2192
+   ],
+   [
+    108.1072,
+    16.1644
+   ],
+   [
+    108.1048,
+    16.1474
+   ],
+   [
+    108.111,
+    16.1378
+   ],
+   [
+    108.106,
+    16.1283
+   ],
+   [
+    108.1193,
+    16.1279
+   ],
+   [
+    108.1524,
+    16.0673
+   ],
+   [
+    108.1694,
+    16.0562
+   ],
+   [
+    108.1844,
+    16.0654
+   ],
+   [
+    108.2239,
+    16.0685
+   ],
+   [
+    108.2231,
+    16.061
+   ],
+   [
+    108.2343,
+    16.0614
+   ],
+   [
+    108.2533,
+    16.0108
+   ],
+   [
+    108.2569,
+    16.0058
+   ],
+   [
+    108.2643,
+    16.0084
+   ],
+   [
+    108.2776,
+    15.9775
+   ],
+   [
+    108.3121,
+    15.9302
+   ],
+   [
+    108.337,
+    15.9128
+   ],
+   [
+    108.3374,
+    15.9007
+   ],
+   [
+    108.3256,
+    15.8843
+   ],
+   [
+    108.332,
+    15.8797
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 63076,
+    "duration_s": 3767,
+    "from": "Hue",
+    "to": "Lang Co"
+   },
+   {
+    "distance_m": 35269,
+    "duration_s": 2061,
+    "from": "Lang Co",
+    "to": "Da Nang"
+   },
+   {
+    "distance_m": 8306,
+    "duration_s": 591,
+    "from": "Da Nang",
+    "to": "Marble Mountains"
+   },
+   {
+    "distance_m": 15628,
+    "duration_s": 1207,
+    "from": "Marble Mountains",
+    "to": "An Bang Beach"
+   },
+   {
+    "distance_m": 5084,
+    "duration_s": 472,
+    "from": "An Bang Beach",
+    "to": "Hoi An"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "hue-and-hoi-an",
+ "source_hash": "e11199d666578fab",
+ "start": {
+  "country_code": "vn",
+  "geocoded_as": "Huế, Vietnam",
+  "label": "Hue",
+  "lat": 16.55305,
+  "lon": 107.69004,
+  "name": "Hue",
+  "osm": {
+   "id": 1891483,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Huế",
+   "detour_m": 1112,
+   "geocoded_as": "Lăng Cô, Phú Hải Trong, Chân Mây - Lăng Cô Commune, Huế, Vietnam",
+   "lat": 16.26927,
+   "lon": 108.06218,
+   "name": "Lang Co",
+   "order": 1,
+   "osm": {
+    "class": "natural",
+    "id": 256675637,
+    "kind": "beach",
+    "type": "way"
+   },
+   "why": "A lagoon beach at the foot of the Hai Van Pass."
+  },
+  {
+   "area": "",
+   "detour_m": 6028,
+   "geocoded_as": "Đà Nẵng, Vietnam",
+   "lat": 16.0685,
+   "lon": 108.22402,
+   "name": "Da Nang",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1891418,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city beach and the Dragon Bridge."
+  },
+  {
+   "area": "",
+   "detour_m": 3690,
+   "geocoded_as": "Ngũ Hành Sơn Ward, Hoi An, Đà Nẵng, 50510, Vietnam",
+   "lat": 16.0108,
+   "lon": 108.25318,
+   "name": "Marble Mountains",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 13967842,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Caves and pagodas inside limestone hills."
+  },
+  {
+   "area": "",
+   "detour_m": 1587,
+   "geocoded_as": "An Bang My Village Homestay, Đường Nguyễn Phan Vinh, Tra Que herb village, Hội An Tây Ward, Hoi An, Đà Nẵng, 51321, Vietnam",
+   "lat": 15.91278,
+   "lon": 108.33686,
+   "name": "An Bang Beach",
+   "order": 4,
+   "osm": {
+    "class": "tourism",
+    "id": 7190630581,
+    "kind": "guest_house",
+    "type": "node"
+   },
+   "why": "A quiet beach close to Hoi An."
+  }
+ ],
+ "suggested_page": "hue-to-hoi-an-road-trip",
+ "supporting_queries": [
+  "hue to hoi an scenic route"
+ ],
+ "title": "Where to Stop Between Hue and Hoi An | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:50:24+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:50:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

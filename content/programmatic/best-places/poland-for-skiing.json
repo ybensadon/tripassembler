@@ -1,0 +1,167 @@
+{
+ "best_season": "December to March, with the most reliable snow in January and February.",
+ "country": "Poland",
+ "country_codes": [
+  "pl"
+ ],
+ "criterion": "skiing",
+ "criterion_label": "for skiing",
+ "criterion_noun": "a ski trip",
+ "destination": "Poland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Zakopane, Białka Tatrzańska, Szczyrk, Karpacz, Szklarska Poręba and Wisła. Zakopane comes first: the Tatras and Kasprowy Wierch.",
+   "question": "What are the best places in Poland for skiing?"
+  },
+  {
+   "answer": "December to March, with the most reliable snow in January and February.",
+   "question": "When is the best time to visit Poland for skiing?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 367 km (228 mi) apart, between Białka Tatrzańska and Szklarska Poręba. Szczyrk and Wisła are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Poland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Poland plan made for a ski trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Poland for skiing?"
+  }
+ ],
+ "h1": "Best Places in Poland for Skiing",
+ "intro": "Poland's ski areas are mostly in the south, in the Tatras and the Beskids.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Poland for Skiing: Zakopane, Białka Tatrzańska, Szczyrk and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/poland-for-skiing",
+ "places": [
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Zakopane, Tatra County, Lesser Poland Voivodeship, Poland",
+   "lat": 49.29691,
+   "lon": 19.95048,
+   "name": "Zakopane",
+   "osm": {
+    "class": "boundary",
+    "id": 2431742,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Tatras and Kasprowy Wierch."
+  },
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Białka Tatrzańska, gmina Bukowina Tatrzańska, Tatra County, Lesser Poland Voivodeship, 34-405, Poland",
+   "lat": 49.39464,
+   "lon": 20.10505,
+   "name": "Białka Tatrzańska",
+   "osm": {
+    "class": "boundary",
+    "id": 4579488,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A modern ski area near Zakopane."
+  },
+  {
+   "area": "Silesian Voivodeship",
+   "geocoded_as": "Szczyrk, Bielsko County, Silesian Voivodeship, 43-370, Poland",
+   "lat": 49.7166,
+   "lon": 19.02546,
+   "name": "Szczyrk",
+   "osm": {
+    "class": "boundary",
+    "id": 2705740,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The Beskids' biggest resort."
+  },
+  {
+   "area": "Lower Silesian Voivodeship",
+   "geocoded_as": "Karpacz, Karkonosze County, Lower Silesian Voivodeship, 58-540, Poland",
+   "lat": 50.764,
+   "lon": 15.7452,
+   "name": "Karpacz",
+   "osm": {
+    "class": "boundary",
+    "id": 2935505,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Slopes under Śnieżka."
+  },
+  {
+   "area": "Lower Silesian Voivodeship",
+   "geocoded_as": "Szklarska Poręba, Karkonosze County, Lower Silesian Voivodeship, 58-580, Poland",
+   "lat": 50.81428,
+   "lon": 15.4545,
+   "name": "Szklarska Poręba",
+   "osm": {
+    "class": "boundary",
+    "id": 2936089,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Cross-country and downhill."
+  },
+  {
+   "area": "Silesian Voivodeship",
+   "geocoded_as": "Wisła, Cieszyn County, Silesian Voivodeship, Poland",
+   "lat": 49.63573,
+   "lon": 18.91018,
+   "name": "Wisła",
+   "osm": {
+    "class": "boundary",
+    "id": 2074447,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Gentle family slopes in the Beskids, with lifts suited to beginners."
+  }
+ ],
+ "plan": {
+  "interests": "skiing",
+  "when": "Winter",
+  "where": "Poland"
+ },
+ "primary_query": "best places in poland for skiing",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "poland-for-skiing",
+ "source_hash": "df9deee397b55602",
+ "suggested_page": "best-places-to-visit-in-poland-for-skiing",
+ "supporting_queries": [],
+ "title": "Best Places in Poland for Skiing | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:56:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   49.0020468,
+   55.03605,
+   14.0696389,
+   24.145783
+  ],
+  "region_query": "Poland",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "December to February for snow in the Carpathians and Christmas markets.",
+ "country": "Romania",
+ "country_codes": [
+  "ro"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Romania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Brașov, Sinaia, Sibiu, Bran, Poiana Brașov and Sighișoara. Brașov comes first: a medieval center under snowy hills.",
+   "question": "What are the best places to visit in Romania in winter?"
+  },
+  {
+   "answer": "December to February for snow in the Carpathians and Christmas markets.",
+   "question": "What is Romania like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 120 km (74 mi) apart, between Sinaia and Sibiu. Brașov and Poiana Brașov are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Romania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Romania plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Romania in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Romania in Winter",
+ "intro": "Romania in winter means snowy castles, ski slopes and medieval towns with markets.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Romania in Winter: Brașov, Sinaia, Sibiu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/romania-in-winter",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Brasov, Zona Metropolitană Brașov, Brașov, Romania",
+   "lat": 45.65251,
+   "lon": 25.61057,
+   "name": "Brașov",
+   "osm": {
+    "class": "boundary",
+    "id": 10367676,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A medieval center under snowy hills."
+  },
+  {
+   "area": "Prahova",
+   "geocoded_as": "Sinaia, Prahova, 106100, Romania",
+   "lat": 45.34554,
+   "lon": 25.54814,
+   "name": "Sinaia",
+   "osm": {
+    "class": "boundary",
+    "id": 10694434,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Peleș Castle and ski slopes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sibiu, Romania",
+   "lat": 45.79739,
+   "lon": 24.15192,
+   "name": "Sibiu",
+   "osm": {
+    "class": "boundary",
+    "id": 9846497,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "One of the best Christmas markets in the region."
+  },
+  {
+   "area": "Brașov",
+   "geocoded_as": "Bran, Brașov, Romania",
+   "lat": 45.51633,
+   "lon": 25.37157,
+   "name": "Bran",
+   "osm": {
+    "class": "boundary",
+    "id": 10514936,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The castle linked to the Dracula legend."
+  },
+  {
+   "area": "Brașov",
+   "geocoded_as": "Poiana Brașov, Brasov, Zona Metropolitană Brașov, Brașov, 500001, Romania",
+   "lat": 45.59671,
+   "lon": 25.55619,
+   "name": "Poiana Brașov",
+   "osm": {
+    "class": "place",
+    "id": 116185315,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The main ski resort."
+  },
+  {
+   "area": "Mureș",
+   "geocoded_as": "Sighișoara, Mureș, 545400, Romania",
+   "lat": 46.2202,
+   "lon": 24.79345,
+   "name": "Sighișoara",
+   "osm": {
+    "class": "place",
+    "id": 59722301,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A citadel town under snow."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Romania"
+ },
+ "primary_query": "best places to visit in romania in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "romania-in-winter",
+ "source_hash": "dd0efe99836d8c61",
+ "suggested_page": "best-places-to-visit-in-romania-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Romania in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   43.6188114,
+   48.2654738,
+   20.2619955,
+   30.0454257
+  ],
+  "region_query": "Romania",
+  "status": "verified"
+ }
+}

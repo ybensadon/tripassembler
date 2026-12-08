@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September.",
+ "country": "Switzerland",
+ "country_codes": [
+  "ch"
+ ],
+ "criterion": "summer",
+ "criterion_label": "in summer",
+ "criterion_noun": "a summer trip",
+ "destination": "Switzerland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Interlaken, Zermatt, Lucerne, Lugano, Grindelwald and Montreux. Interlaken comes first: Lakes and peaks.",
+   "question": "What are the best places to visit in Switzerland in summer?"
+  },
+  {
+   "answer": "June to September.",
+   "question": "What is Switzerland like in summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 164 km (102 mi) apart, between Lugano and Montreux. Interlaken and Grindelwald are the closest pair, about 15 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Switzerland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Switzerland plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Switzerland in summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in Switzerland in Summer",
+ "intro": "Switzerland in summer is lakes, hikes and alpine trains.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Switzerland in Summer: Interlaken, Zermatt, Lucerne and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/switzerland-in-summer",
+ "places": [
+  {
+   "area": "Bern",
+   "geocoded_as": "Interlaken, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, 3800, Switzerland",
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "osm": {
+    "class": "boundary",
+    "id": 1682493,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Lakes and peaks."
+  },
+  {
+   "area": "Valais/Wallis",
+   "geocoded_as": "Zermatt, Visp, Oberwallis, Valais/Wallis, 3920, Switzerland",
+   "lat": 46.02121,
+   "lon": 7.74925,
+   "name": "Zermatt",
+   "osm": {
+    "class": "boundary",
+    "id": 1685406,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Matterhorn hikes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lucerne, Switzerland",
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "osm": {
+    "class": "boundary",
+    "id": 1682891,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Lake cruises and mountain trips to Pilatus or Rigi."
+  },
+  {
+   "area": "Ticino",
+   "geocoded_as": "Lugano, Circolo di Lugano ovest, Distretto di Lugano, Ticino, Switzerland",
+   "lat": 46.0038,
+   "lon": 8.95123,
+   "name": "Lugano",
+   "osm": {
+    "class": "boundary",
+    "id": 2888417,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lakes in the south."
+  },
+  {
+   "area": "Bern",
+   "geocoded_as": "Grindelwald, Interlaken-Oberhasli administrative district, Oberland administrative region, Bern, 3818, Switzerland",
+   "lat": 46.62427,
+   "lon": 8.03675,
+   "name": "Grindelwald",
+   "osm": {
+    "class": "boundary",
+    "id": 1682457,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Trails and cable cars beneath the Eiger."
+  },
+  {
+   "area": "Vaud",
+   "geocoded_as": "Montreux, Riviera-Pays-d'Enhaut District, Vaud, Switzerland",
+   "lat": 46.43108,
+   "lon": 6.91299,
+   "name": "Montreux",
+   "osm": {
+    "class": "boundary",
+    "id": 1685062,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Lake Geneva walks and Chillon Castle."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "Switzerland"
+ },
+ "primary_query": "best places to visit in switzerland in summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "switzerland-in-summer",
+ "source_hash": "c302f3cdc2a36b42",
+ "suggested_page": "best-places-to-visit-in-switzerland-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Switzerland in Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.8179585,
+   47.8084543,
+   5.955902,
+   10.4921713
+  ],
+  "region_query": "Switzerland",
+  "status": "verified"
+ }
+}

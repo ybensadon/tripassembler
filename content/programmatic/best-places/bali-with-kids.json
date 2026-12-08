@@ -1,0 +1,167 @@
+{
+ "best_season": "April to October is the dry season.",
+ "country": "Indonesia",
+ "country_codes": [
+  "id"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Bali",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Sanur, Nusa Dua, Ubud, Jimbaran, Bedugul and Lovina. Sanur comes first: Calm, reef-protected water and a flat beach path for bikes.",
+   "question": "What are the best places to visit in Bali with kids?"
+  },
+  {
+   "answer": "April to October is the dry season.",
+   "question": "When is the best time to visit Bali with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 75 km (46 mi) apart, between Nusa Dua and Lovina. Nusa Dua and Jimbaran are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bali?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bali plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bali with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Bali with Kids",
+ "intro": "Bali is easy with kids when you pick calm beaches, animal parks and cool hill towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Bali with Kids: Sanur, Nusa Dua, Ubud and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bali-with-kids",
+ "places": [
+  {
+   "area": "Bali",
+   "geocoded_as": "Sanur, South Denpasar, Denpasar, Bali, 80228, Indonesia",
+   "lat": -8.69465,
+   "lon": 115.26058,
+   "name": "Sanur",
+   "osm": {
+    "class": "boundary",
+    "id": 20447277,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Calm, reef-protected water and a flat beach path for bikes."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Nusa Dua, Kuta Selatan, Badung, Bali, 80363, Indonesia",
+   "lat": -8.80168,
+   "lon": 115.22393,
+   "name": "Nusa Dua",
+   "osm": {
+    "class": "place",
+    "id": 429572571,
+    "kind": "region",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Gentle beaches and resorts with kids' clubs."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Ubud District, Gianyar, Bali, Indonesia",
+   "lat": -8.51702,
+   "lon": 115.25505,
+   "name": "Ubud",
+   "osm": {
+    "class": "boundary",
+    "id": 17824715,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The Monkey Forest and rice terrace walks."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Jimbaran, Kuta Selatan, Badung, Bali, 80362, Indonesia",
+   "lat": -8.78968,
+   "lon": 115.1625,
+   "name": "Jimbaran",
+   "osm": {
+    "class": "boundary",
+    "id": 20447949,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A wide sandy bay with seafood dinners."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Bedugul, Batunya, Baturiti, Tabanan, Bali, 82191, Indonesia",
+   "lat": -8.2848,
+   "lon": 115.17128,
+   "name": "Bedugul",
+   "osm": {
+    "class": "place",
+    "id": 13267721283,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Cool air, lakes and a botanical garden."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Lovina Beach, Kalibukbuk, Buleleng, Bali, 81119, Indonesia",
+   "lat": -8.16092,
+   "lon": 115.02453,
+   "name": "Lovina",
+   "osm": {
+    "class": "natural",
+    "id": 285154447,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Early boat trips to look for dolphins."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Bali, Indonesia",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in bali with kids",
+ "query_source": "autocomplete",
+ "region": "Bali",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "bali-with-kids",
+ "source_hash": "4043edcb7d02646c",
+ "suggested_page": "best-places-to-visit-in-bali-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Bali with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -9.0502287,
+   -7.4627963,
+   114.4126778,
+   115.8324222
+  ],
+  "region_query": "Bali",
+  "status": "verified"
+ }
+}

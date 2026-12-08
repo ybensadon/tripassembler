@@ -1,0 +1,166 @@
+{
+ "best_season": "April to June and September to November for warm water and steady winds.",
+ "country": "Egypt",
+ "country_codes": [
+  "eg"
+ ],
+ "criterion": "water-sports",
+ "criterion_label": "for water sports",
+ "criterion_noun": "water sports",
+ "destination": "Egypt",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dahab, Sharm El Sheikh, Hurghada, Marsa Alam, El Gouna and Safaga. Dahab comes first: the Blue Hole and kitesurfing.",
+   "question": "What are the best places in Egypt for water sports?"
+  },
+  {
+   "answer": "April to June and September to November for warm water and steady winds.",
+   "question": "When is the best time to visit Egypt for water sports?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 383 km (238 mi) apart, between Dahab and Marsa Alam. Hurghada and El Gouna are the closest pair, about 25 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Egypt?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Egypt plan made for water sports, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Egypt for water sports?"
+  }
+ ],
+ "h1": "Best Places in Egypt for Water Sports",
+ "intro": "Egypt's Red Sea coast is great for diving, snorkeling and kitesurfing.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Egypt for Water Sports: Dahab, Sharm El Sheikh, Hurghada and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/egypt-for-water-sports",
+ "places": [
+  {
+   "area": "South Sinai",
+   "geocoded_as": "Dahab, South Sinai, 55555, Egypt",
+   "lat": 28.49636,
+   "lon": 34.51457,
+   "name": "Dahab",
+   "osm": {
+    "class": "place",
+    "id": 27043265,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The Blue Hole and kitesurfing."
+  },
+  {
+   "area": "South Sinai",
+   "geocoded_as": "Sharm El Sheikh, Ras Umm Sid, South Sinai, 25080, Egypt",
+   "lat": 27.86444,
+   "lon": 34.29545,
+   "name": "Sharm El Sheikh",
+   "osm": {
+    "class": "place",
+    "id": 428339450,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Diving at Ras Mohammed."
+  },
+  {
+   "area": "Red Sea",
+   "geocoded_as": "Hurghada, Red Sea, 84512, Egypt",
+   "lat": 27.22256,
+   "lon": 33.83071,
+   "name": "Hurghada",
+   "osm": {
+    "class": "place",
+    "id": 27084072,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Reef trips and kiting."
+  },
+  {
+   "area": "Red Sea",
+   "geocoded_as": "Marsa Alam City, Red Sea, 84721, Egypt",
+   "lat": 25.06999,
+   "lon": 34.89382,
+   "name": "Marsa Alam",
+   "osm": {
+    "class": "place",
+    "id": 756293880,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Dugongs and dolphin reefs."
+  },
+  {
+   "area": "Red Sea",
+   "geocoded_as": "El Gouna, Red Sea, 84513, Egypt",
+   "lat": 27.39893,
+   "lon": 33.67416,
+   "name": "El Gouna",
+   "osm": {
+    "class": "place",
+    "id": 27133981,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Kitesurfing lagoons."
+  },
+  {
+   "area": "Red Sea",
+   "geocoded_as": "Safaga, Red Sea, 84711, Egypt",
+   "lat": 26.76333,
+   "lon": 33.93838,
+   "name": "Safaga",
+   "osm": {
+    "class": "place",
+    "id": 27136248,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Steady winds for windsurfing and kitesurfing, plus Red Sea reefs for diving."
+  }
+ ],
+ "plan": {
+  "interests": "water sports, snorkeling, surfing",
+  "where": "Egypt"
+ },
+ "primary_query": "best places in egypt for snorkeling",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "egypt-for-water-sports",
+ "source_hash": "17e8177c78204c35",
+ "suggested_page": "best-places-to-visit-in-egypt-for-water-sports",
+ "supporting_queries": [],
+ "title": "Best Places in Egypt for Water Sports | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:52:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   21.9936018,
+   31.8330854,
+   24.6499112,
+   37.1153517
+  ],
+  "region_query": "Egypt",
+  "status": "verified"
+ }
+}

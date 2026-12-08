@@ -1,0 +1,156 @@
+{
+ "best_season": "December to April is the dry season on the Pacific coast.",
+ "country": "Costa Rica",
+ "country_codes": [
+  "cr"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Costa Rica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Manuel Antonio, Santa Teresa, Tamarindo, Playa Conchal and Nosara. Manuel Antonio comes first: Beaches inside a national park.",
+   "question": "What are the best places in Costa Rica for beaches?"
+  },
+  {
+   "answer": "December to April is the dry season on the Pacific coast.",
+   "question": "When is the best time to visit Costa Rica for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 212 km (132 mi) apart, between Manuel Antonio and Playa Conchal. Tamarindo and Playa Conchal are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Costa Rica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Costa Rica plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Costa Rica for beaches?"
+  }
+ ],
+ "h1": "Best Places in Costa Rica for Beaches",
+ "intro": "Costa Rica has beaches on two coasts, from surf towns to jungle-backed coves.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Costa Rica for Beaches: Manuel Antonio, Santa Teresa, Tamarindo and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/costa-rica-for-beaches",
+ "places": [
+  {
+   "area": "Quepos",
+   "geocoded_as": "Manuel Antonio, Quepos, Puntarenas Province, 60601, Costa Rica",
+   "lat": 9.40857,
+   "lon": -84.15476,
+   "name": "Manuel Antonio",
+   "osm": {
+    "class": "place",
+    "id": 12100653086,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Beaches inside a national park."
+  },
+  {
+   "area": "Alajuela Province",
+   "geocoded_as": "Santa Teresa, Cutris, San Carlos, Alajuela Province, 21011, Costa Rica",
+   "lat": 10.55794,
+   "lon": -84.45898,
+   "name": "Santa Teresa",
+   "osm": {
+    "class": "place",
+    "id": 6223945321,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Surf and sunsets."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "Tamarindo, Santa Cruz, Guanacaste, 50309, Costa Rica",
+   "lat": 10.29841,
+   "lon": -85.83995,
+   "name": "Tamarindo",
+   "osm": {
+    "class": "boundary",
+    "id": 6411126,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A lively beach town."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "Playa Conchal, Brasilito, Cabo Velas, Santa Cruz, Guanacaste, 50308, Costa Rica",
+   "lat": 10.4015,
+   "lon": -85.80554,
+   "name": "Playa Conchal",
+   "osm": {
+    "class": "natural",
+    "id": 90454583,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A shell sand beach."
+  },
+  {
+   "area": "Nicoya",
+   "geocoded_as": "Nosara, Nicoya, Guanacaste, 50206, Costa Rica",
+   "lat": 9.97837,
+   "lon": -85.6279,
+   "name": "Nosara",
+   "osm": {
+    "class": "boundary",
+    "id": 6413263,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Quiet surf beaches."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Costa Rica"
+ },
+ "primary_query": "best places to visit in costa rica for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Puerto Viejo de Talamanca",
+   "reason": "not a place (amenity=restaurant)"
+  }
+ ],
+ "selection_tier": "fill",
+ "slug": "costa-rica-for-beaches",
+ "source_hash": "575f10813c0890bf",
+ "suggested_page": "best-places-to-visit-in-costa-rica-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Costa Rica for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:36+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   5.4991601,
+   11.2195684,
+   -87.1019965,
+   -82.4299043
+  ],
+  "region_query": "Costa Rica",
+  "status": "verified"
+ }
+}

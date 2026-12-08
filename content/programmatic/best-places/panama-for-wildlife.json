@@ -1,0 +1,166 @@
+{
+ "best_season": "December to April is the dry season; turtle nesting peaks from spring to autumn.",
+ "country": "Panama",
+ "country_codes": [
+  "pa"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for wildlife",
+ "criterion_noun": "a wildlife trip",
+ "destination": "Panama",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Soberanía National Park, Bocas del Toro, Coiba National Park, Boquete, Gamboa and Pearl Islands. Soberanía National Park comes first: Rainforest birding near the canal.",
+   "question": "What are the best places in Panama for wildlife?"
+  },
+  {
+   "answer": "December to April is the dry season; turtle nesting peaks from spring to autumn.",
+   "question": "When is the best time to visit Panama for wildlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 437 km (272 mi) apart, between Soberanía National Park and Pearl Islands. Bocas del Toro and Boquete are the closest pair, about 75 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Panama?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Panama plan made for a wildlife trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Panama for wildlife?"
+  }
+ ],
+ "h1": "Best Places in Panama for Wildlife",
+ "intro": "Panama's wildlife includes sloths, monkeys, birds and turtles, often close to the capital.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Panama for Wildlife: Soberanía National Park, Bocas del Toro and more, with why each fits, a map and when to go.",
+ "path": "/best-places/panama-for-wildlife",
+ "places": [
+  {
+   "area": "Chiriquí",
+   "geocoded_as": "Villa Soberania, Puerto Armuelles, Barú, Chiriquí, Panama",
+   "lat": 8.26058,
+   "lon": -82.87101,
+   "name": "Soberanía National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 17862896,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Rainforest birding near the canal."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bocas del Toro, Panama",
+   "lat": 9.26752,
+   "lon": -81.95754,
+   "name": "Bocas del Toro",
+   "osm": {
+    "class": "boundary",
+    "id": 3420383,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Sloths, frogs and dolphins."
+  },
+  {
+   "area": "Veraguas",
+   "geocoded_as": "Parque Nacional Coiba, Veraguas, Panama",
+   "lat": 7.52754,
+   "lon": -81.71884,
+   "name": "Coiba National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 19362170,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Marine life in a protected island park."
+  },
+  {
+   "area": "Chiriquí",
+   "geocoded_as": "Boquete, Chiriquí, 0413, Panama",
+   "lat": 8.74075,
+   "lon": -82.38538,
+   "name": "Boquete",
+   "osm": {
+    "class": "boundary",
+    "id": 8400067,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Cloud forest and quetzals."
+  },
+  {
+   "area": "Colón",
+   "geocoded_as": "Gamboa, Cristóbal, Colón, 0802, Panama",
+   "lat": 9.11809,
+   "lon": -79.7003,
+   "name": "Gamboa",
+   "osm": {
+    "class": "place",
+    "id": 969635181,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Rainforest near the canal."
+  },
+  {
+   "area": "Panamá Province",
+   "geocoded_as": "Pearl Islands, Balboa, Panamá Province, Panama",
+   "lat": 8.34806,
+   "lon": -78.89619,
+   "name": "Pearl Islands",
+   "osm": {
+    "class": "place",
+    "id": 9486457,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Whales from July to October."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "Panama"
+ },
+ "primary_query": "best places in panama for wildlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "panama-for-wildlife",
+ "source_hash": "bf86f8f1f11abc28",
+ "suggested_page": "best-places-to-visit-in-panama-for-wildlife",
+ "supporting_queries": [],
+ "title": "Best Places in Panama for Wildlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:56:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   7.0027171,
+   9.8469028,
+   -83.0518594,
+   -77.1585751
+  ],
+  "region_query": "Panama",
+  "status": "verified"
+ }
+}

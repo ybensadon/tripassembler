@@ -1,0 +1,169 @@
+{
+ "best_season": "May, June and September for warm weather without the summer crowds.",
+ "country": "Multi-country",
+ "country_codes": [
+  "hr",
+  "ba",
+  "me",
+  "al",
+  "mk",
+  "rs",
+  "si",
+  "bg",
+  "gr",
+  "xk"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Balkans",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kotor, Dubrovnik, Ohrid, Mostar, Lake Bled and Berat. Kotor comes first: a walled town in a fjord-like bay.",
+   "question": "What are the best places to visit in the Balkans?"
+  },
+  {
+   "answer": "May, June and September for warm weather without the summer crowds.",
+   "question": "When is the best time to visit Balkans?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 793 km (493 mi) apart, between Ohrid and Lake Bled. Kotor and Dubrovnik are the closest pair, about 61 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Balkans?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Balkans plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Balkans?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Balkans",
+ "intro": "The Balkans hide old towns, lakes and coast within short distances, often with border crossings in between.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Balkans: Kotor, Dubrovnik, Ohrid and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/balkans",
+ "places": [
+  {
+   "area": "Kotor Municipality",
+   "geocoded_as": "Kotor, Kotor Municipality, 85339, Montenegro",
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "osm": {
+    "class": "boundary",
+    "id": 18452118,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A walled town in a fjord-like bay."
+  },
+  {
+   "area": "Dubrovnik-Neretva County",
+   "geocoded_as": "Dubrovnik, Dubrovnik-Neretva County, Croatia",
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "osm": {
+    "class": "boundary",
+    "id": 8796464,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "City walls above the sea."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ohrid, Municipality of Ohrid, 6000, North Macedonia",
+   "lat": 41.11702,
+   "lon": 20.80177,
+   "name": "Ohrid",
+   "osm": {
+    "class": "boundary",
+    "id": 6483644,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A lake town with old churches."
+  },
+  {
+   "area": "Federation of Bosnia and Herzegovina",
+   "geocoded_as": "Mostar, Local community Centar II, City of Mostar, Herzegovina-Neretva County, Federation of Bosnia and Herzegovina, Bosnia and Herzegovina",
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "osm": {
+    "class": "boundary",
+    "id": 8480923,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The Old Bridge over the river."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bled, 4260, Slovenia",
+   "lat": 46.36842,
+   "lon": 14.11006,
+   "name": "Lake Bled",
+   "osm": {
+    "class": "place",
+    "id": 862116228,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A lake with an island church."
+  },
+  {
+   "area": "Berat County",
+   "geocoded_as": "Berat, Berat Municipality, Berat County, 5001, Albania",
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "osm": {
+    "class": "boundary",
+    "id": 1252299,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A white-windowed Ottoman town."
+  }
+ ],
+ "plan": {
+  "where": "Balkans"
+ },
+ "primary_query": "best places to visit in balkans",
+ "query_source": "autocomplete",
+ "region": "Balkans",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "balkans",
+ "source_hash": "a1634a251f769fbc",
+ "suggested_page": "best-places-to-visit-in-balkans",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Balkans | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:42:53+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

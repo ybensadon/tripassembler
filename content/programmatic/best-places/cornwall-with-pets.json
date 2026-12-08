@@ -1,0 +1,166 @@
+{
+ "best_season": "Spring and autumn, when many beaches lift their summer dog bans.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "pets",
+ "criterion_label": "with pets",
+ "criterion_noun": "a trip with your dog",
+ "destination": "Cornwall",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: St Ives, Padstow, Fowey, Polperro, Bude and Port Isaac. St Ives comes first: Coast path walks and dog-friendly beaches out of season.",
+   "question": "What are the best places in Cornwall with pets?"
+  },
+  {
+   "answer": "Spring and autumn, when many beaches lift their summer dog bans.",
+   "question": "When is the best time to visit Cornwall with pets?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 95 km (59 mi) apart, between St Ives and Bude. Fowey and Polperro are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cornwall?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cornwall plan made for a trip with your dog, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cornwall with pets?"
+  }
+ ],
+ "h1": "Best Places in Cornwall with Pets",
+ "intro": "Cornwall is very dog-friendly, with coast paths, open beaches and pubs that welcome dogs.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Cornwall with Pets: St Ives, Padstow, Fowey and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cornwall-with-pets",
+ "places": [
+  {
+   "area": "England",
+   "geocoded_as": "St. Ives, Cornwall, England, United Kingdom",
+   "lat": 50.21491,
+   "lon": -5.47951,
+   "name": "St Ives",
+   "osm": {
+    "class": "boundary",
+    "id": 5845435,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Coast path walks and dog-friendly beaches out of season."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Padstow, Cornwall, England, United Kingdom",
+   "lat": 50.54038,
+   "lon": -4.93699,
+   "name": "Padstow",
+   "osm": {
+    "class": "boundary",
+    "id": 3520296,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The Camel Trail and harbor pubs."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Fowey, Cornwall, England, United Kingdom",
+   "lat": 50.33578,
+   "lon": -4.6366,
+   "name": "Fowey",
+   "osm": {
+    "class": "boundary",
+    "id": 5828035,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "River walks and ferries that allow dogs."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Polperro, Cornwall, England, United Kingdom",
+   "lat": 50.33151,
+   "lon": -4.51902,
+   "name": "Polperro",
+   "osm": {
+    "class": "boundary",
+    "id": 5839692,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A fishing village with clifftop paths."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Bude, Cornwall, England, EX23 8LD, United Kingdom",
+   "lat": 50.82853,
+   "lon": -4.54694,
+   "name": "Bude",
+   "osm": {
+    "class": "place",
+    "id": 33795930,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Wide sandy beaches and a canal path."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Port Isaac, Cornwall, England, PL29 3SB, United Kingdom",
+   "lat": 50.59388,
+   "lon": -4.82999,
+   "name": "Port Isaac",
+   "osm": {
+    "class": "place",
+    "id": 280487798,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Coast walks from a tiny harbor."
+  }
+ ],
+ "plan": {
+  "interests": "dog-friendly",
+  "where": "Cornwall, United Kingdom"
+ },
+ "primary_query": "best places in cornwall for dogs",
+ "query_source": "autocomplete",
+ "region": "Cornwall",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "cornwall-with-pets",
+ "source_hash": "77082af8174d7aa3",
+ "suggested_page": "best-places-to-visit-in-cornwall-with-pets",
+ "supporting_queries": [],
+ "title": "Best Places in Cornwall with Pets | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   49.8646365,
+   50.9312729,
+   -6.4458104,
+   -4.1649444
+  ],
+  "region_query": "Cornwall",
+  "status": "verified"
+ }
+}

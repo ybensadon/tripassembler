@@ -1,0 +1,166 @@
+{
+ "best_season": "Spring and autumn for cooler walks; summer is busy on the lake paths.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "pets",
+ "criterion_label": "with dogs",
+ "criterion_noun": "a trip with your dog",
+ "destination": "Lake District",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ambleside, Keswick, Grasmere, Buttermere, Windermere and Coniston. Ambleside comes first: a walking town with dog-friendly cafés.",
+   "question": "What are the best places to visit in the Lake District with dogs?"
+  },
+  {
+   "answer": "Spring and autumn for cooler walks; summer is busy on the lake paths.",
+   "question": "When is the best time to visit Lake District with dogs?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 30 km (19 mi) apart, between Buttermere and Windermere. Ambleside and Grasmere are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Lake District?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Lake District plan made for a trip with your dog, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Lake District with dogs?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Lake District with Dogs",
+ "intro": "The Lake District is very dog-friendly, with lakeside paths, fells and pubs that welcome dogs.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Lake District with Dogs: Ambleside, Keswick, Grasmere and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/lake-district-with-pets",
+ "places": [
+  {
+   "area": "England",
+   "geocoded_as": "Ambleside, Westmorland and Furness, England, LA22 9BT, United Kingdom",
+   "lat": 54.43195,
+   "lon": -2.96305,
+   "name": "Ambleside",
+   "osm": {
+    "class": "place",
+    "id": 27160069,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A walking town with dog-friendly cafés."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Keswick, Cumberland, England, United Kingdom",
+   "lat": 54.60098,
+   "lon": -3.13758,
+   "name": "Keswick",
+   "osm": {
+    "class": "boundary",
+    "id": 8366303,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Lakeside walks on Derwentwater."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Grasmere, Westmorland and Furness, England, LA22 9SY, United Kingdom",
+   "lat": 54.45939,
+   "lon": -3.02437,
+   "name": "Grasmere",
+   "osm": {
+    "class": "place",
+    "id": 25255608,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Easy paths round a small lake."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Buttermere, Cumberland, England, United Kingdom",
+   "lat": 54.54093,
+   "lon": -3.27624,
+   "name": "Buttermere",
+   "osm": {
+    "class": "boundary",
+    "id": 8368548,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A flat lake loop with fell views."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Windermere, Westmorland and Furness, England, LA23 1AB, United Kingdom",
+   "lat": 54.37948,
+   "lon": -2.9062,
+   "name": "Windermere",
+   "osm": {
+    "class": "place",
+    "id": 27160066,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Lake boats that allow dogs."
+  },
+  {
+   "area": "England",
+   "geocoded_as": "Coniston, Westmorland and Furness, England, United Kingdom",
+   "lat": 54.36893,
+   "lon": -3.07554,
+   "name": "Coniston",
+   "osm": {
+    "class": "boundary",
+    "id": 8282722,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A village below the Old Man of Coniston."
+  }
+ ],
+ "plan": {
+  "interests": "dog-friendly",
+  "where": "Lake District, United Kingdom"
+ },
+ "primary_query": "best places to visit in lake district with dogs",
+ "query_source": "autocomplete",
+ "region": "Lake District",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "lake-district-with-pets",
+ "source_hash": "295d2e62204d3a5f",
+ "suggested_page": "best-places-to-visit-in-lake-district-with-pets",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Lake District with Dogs | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:51:08+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   54.1933275,
+   54.7636771,
+   -3.4956715,
+   -2.5825891
+  ],
+  "region_query": "Lake District National Park",
+  "status": "verified"
+ }
+}

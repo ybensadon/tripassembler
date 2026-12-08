@@ -1,0 +1,165 @@
+{
+ "best_season": "May to October for walking; December for Christmas markets.",
+ "country": "Germany",
+ "country_codes": [
+  "de"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Black Forest",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Freiburg im Breisgau, Triberg, Titisee, Baden-Baden, Gengenbach and Feldberg. Freiburg im Breisgau comes first: a lively university town with little water channels in the streets.",
+   "question": "What are the best places to visit in the Black Forest?"
+  },
+  {
+   "answer": "May to October for walking; December for Christmas markets.",
+   "question": "When is the best time to visit Black Forest?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 100 km (62 mi) apart, between Baden-Baden and Feldberg. Titisee and Feldberg are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Black Forest?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Black Forest plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Black Forest?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Black Forest",
+ "intro": "The Black Forest mixes thick pine woods, lake towns and old spa cities in Germany's southwest.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Black Forest: Freiburg im Breisgau, Triberg, Titisee and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/black-forest",
+ "places": [
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Freiburg im Breisgau, Baden-Württemberg, Germany",
+   "lat": 47.99609,
+   "lon": 7.8494,
+   "name": "Freiburg im Breisgau",
+   "osm": {
+    "class": "boundary",
+    "id": 62768,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A lively university town with little water channels in the streets."
+  },
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Triberg im Schwarzwald, GVV Raumschaft Triberg, Schwarzwald-Baar-Kreis, Baden-Württemberg, 78098, Germany",
+   "lat": 48.1298,
+   "lon": 8.23227,
+   "name": "Triberg",
+   "osm": {
+    "class": "boundary",
+    "id": 1242237,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Waterfalls and cuckoo clocks in a steep valley."
+  },
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Titisee, Titisee-Neustadt, VVG der Stadt Titisee-Neustadt, Landkreis Breisgau-Hochschwarzwald, Baden-Württemberg, Germany",
+   "lat": 47.89321,
+   "lon": 8.14624,
+   "name": "Titisee",
+   "osm": {
+    "class": "water",
+    "id": 4866726,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A lake for swimming, boats and lakeside walks."
+  },
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Baden-Baden, Baden-Württemberg, Germany",
+   "lat": 48.75745,
+   "lon": 8.24374,
+   "name": "Baden-Baden",
+   "osm": {
+    "class": "boundary",
+    "id": 62340,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Thermal baths and grand old hotels."
+  },
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Gengenbach, VVG der Stadt Gengenbach, Ortenaukreis, Baden-Württemberg, 77723, Germany",
+   "lat": 48.40354,
+   "lon": 8.01531,
+   "name": "Gengenbach",
+   "osm": {
+    "class": "boundary",
+    "id": 452992,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A half-timbered town with a famous advent calendar town hall."
+  },
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Feldberg, VVG der Gemeinde Schluchsee, Landkreis Breisgau-Hochschwarzwald, Baden-Württemberg, 79868, Germany",
+   "lat": 47.8621,
+   "lon": 8.10194,
+   "name": "Feldberg",
+   "osm": {
+    "class": "boundary",
+    "id": 317609,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The highest peak, with trails in summer and skiing in winter."
+  }
+ ],
+ "plan": {
+  "where": "Black Forest, Germany"
+ },
+ "primary_query": "best places to visit in black forest",
+ "query_source": "autocomplete",
+ "region": "Black Forest",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "black-forest",
+ "source_hash": "b45b7e44506707ee",
+ "suggested_page": "best-places-to-visit-in-black-forest",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Black Forest | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:44:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   47.5594969,
+   48.9708964,
+   7.6640825,
+   8.8108115
+  ],
+  "region_query": "Schwarzwald",
+  "status": "verified"
+ }
+}

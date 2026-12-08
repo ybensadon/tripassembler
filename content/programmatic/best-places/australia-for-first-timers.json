@@ -1,0 +1,166 @@
+{
+ "best_season": "September to November and March to May are comfortable in most places.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Australia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Sydney, Melbourne, Cairns, Uluru, Great Ocean Road and Byron Bay. Sydney comes first: the harbor and beaches.",
+   "question": "What are the best places to visit in Australia for first timers?"
+  },
+  {
+   "answer": "September to November and March to May are comfortable in most places.",
+   "question": "When is the best time to visit Australia for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,410 km (1,498 mi) apart, between Cairns and Great Ocean Road. Melbourne and Great Ocean Road are the closest pair, about 118 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Australia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Australia plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Australia for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Australia for First Timers",
+ "intro": "A first trip to Australia usually combines Sydney, the reef and the red centre.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Australia for First Timers: Sydney, Melbourne, Cairns and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/australia-for-first-timers",
+ "places": [
+  {
+   "area": "New South Wales",
+   "geocoded_as": "Sydney, New South Wales, Australia",
+   "lat": -33.86984,
+   "lon": 151.20828,
+   "name": "Sydney",
+   "osm": {
+    "class": "place",
+    "id": 5750005,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The harbor and beaches."
+  },
+  {
+   "area": "Victoria",
+   "geocoded_as": "Melbourne, Victoria, Australia",
+   "lat": -37.81425,
+   "lon": 144.96317,
+   "name": "Melbourne",
+   "osm": {
+    "class": "place",
+    "id": 4246124,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Laneways and food."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Cairns, Queensland, 4870, Australia",
+   "lat": -16.92067,
+   "lon": 145.77219,
+   "name": "Cairns",
+   "osm": {
+    "class": "place",
+    "id": 29405229,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The Great Barrier Reef."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Uluru, Northern Territory, Australia",
+   "lat": -25.34486,
+   "lon": 131.03252,
+   "name": "Uluru",
+   "osm": {
+    "class": "natural",
+    "id": 2251425855,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The red centre and the great rock at sunrise and sunset."
+  },
+  {
+   "area": "Victoria",
+   "geocoded_as": "Lorne, Victoria, 3232, Australia",
+   "lat": -38.54117,
+   "lon": 143.97482,
+   "name": "Great Ocean Road",
+   "osm": {
+    "class": "boundary",
+    "id": 2732599,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A coastal drive."
+  },
+  {
+   "area": "New South Wales",
+   "geocoded_as": "Byron Bay, New South Wales, Australia",
+   "lat": -28.64833,
+   "lon": 153.61778,
+   "name": "Byron Bay",
+   "osm": {
+    "class": "boundary",
+    "id": 6069744,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Beaches, a lighthouse walk and a relaxed town."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Australia"
+ },
+ "primary_query": "best places to visit in australia for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "australia-for-first-timers",
+ "source_hash": "33b606aadc97d1ab",
+ "suggested_page": "best-places-to-visit-in-australia-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Australia for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -55.3228175,
+   -9.0880125,
+   72.2461932,
+   168.2261259
+  ],
+  "region_query": "Australia",
+  "status": "verified"
+ }
+}

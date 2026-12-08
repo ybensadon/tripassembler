@@ -1,0 +1,167 @@
+{
+ "best_season": "May to June and September to October.",
+ "country": "Georgia",
+ "country_codes": [
+  "ge"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Georgia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Sighnaghi, Tbilisi, Kazbegi, Mestia, Batumi and Telavi. Sighnaghi comes first: the town of love in wine country.",
+   "question": "What are the best places in Georgia for couples?"
+  },
+  {
+   "answer": "May to June and September to October.",
+   "question": "When is the best time to visit Georgia for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 356 km (221 mi) apart, between Sighnaghi and Batumi. Sighnaghi and Telavi are the closest pair, about 50 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Georgia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Georgia plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Georgia for couples?"
+  }
+ ],
+ "h1": "Best Places in Georgia for Couples",
+ "intro": "Georgia for couples means wine country, mountain villages and an old capital.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Georgia for Couples: Sighnaghi, Tbilisi, Kazbegi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/georgia-for-couples",
+ "places": [
+  {
+   "area": "Kakheti",
+   "geocoded_as": "Sighnaghi, Signagi Municipality, Kakheti, Georgia",
+   "lat": 41.61899,
+   "lon": 45.92281,
+   "name": "Sighnaghi",
+   "osm": {
+    "class": "place",
+    "id": 16768135,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The town of love in wine country."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Tbilisi, Georgia",
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "osm": {
+    "class": "boundary",
+    "id": 1996871,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Sulfur baths and old streets."
+  },
+  {
+   "area": "Mtskheta-Mtianeti",
+   "geocoded_as": "Stepantsminda, Kazbegi Municipality, Mtskheta-Mtianeti, 4700, Georgia",
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Kazbegi",
+   "osm": {
+    "class": "place",
+    "id": 15904860,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A mountain church."
+  },
+  {
+   "area": "Samegrelo-Upper Svaneti",
+   "geocoded_as": "Mestia, Mestia Municipality, Samegrelo-Upper Svaneti, Georgia",
+   "lat": 43.04376,
+   "lon": 42.72445,
+   "name": "Mestia",
+   "osm": {
+    "class": "place",
+    "id": 628347610,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Medieval towers."
+  },
+  {
+   "area": "Autonomous Republic of Adjara",
+   "geocoded_as": "Batumi, Autonomous Republic of Adjara, 6000, Georgia",
+   "lat": 41.65095,
+   "lon": 41.63601,
+   "name": "Batumi",
+   "osm": {
+    "class": "boundary",
+    "id": 2009237,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Black Sea evenings."
+  },
+  {
+   "area": "Kakheti",
+   "geocoded_as": "Telavi, Telavi Municipality, Kakheti, Georgia",
+   "lat": 41.91972,
+   "lon": 45.47032,
+   "name": "Telavi",
+   "osm": {
+    "class": "boundary",
+    "id": 8374133,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Wine estates and tastings in Kakheti."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Georgia",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in georgia for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "georgia-for-couples",
+ "source_hash": "d228f4ddf95e66e3",
+ "suggested_page": "best-places-to-visit-in-georgia-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in Georgia for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.0551284,
+   43.5864294,
+   39.8844803,
+   46.7365373
+  ],
+  "region_query": "Georgia",
+  "status": "verified"
+ }
+}

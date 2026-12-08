@@ -1,0 +1,156 @@
+{
+ "best_season": "December to April for dry trails.",
+ "country": "Costa Rica",
+ "country_codes": [
+  "cr"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Costa Rica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Tortuguero, Monteverde, Corcovado National Park, Arenal and Manuel Antonio. Tortuguero comes first: Turtle nesting beaches and canal boat trips through rainforest.",
+   "question": "What are the best places in Costa Rica for nature lovers?"
+  },
+  {
+   "answer": "December to April for dry trails.",
+   "question": "When is the best time to visit Costa Rica for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 261 km (162 mi) apart, between Tortuguero and Corcovado National Park. Monteverde and Arenal are the closest pair, about 27 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Costa Rica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Costa Rica plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Costa Rica for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Costa Rica for Nature Lovers",
+ "intro": "Costa Rica's nature is famous, from cloud forest to turtle beaches.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Costa Rica for Nature Lovers: Tortuguero, Monteverde and more, with why each fits, a map and when to go.",
+ "path": "/best-places/costa-rica-for-nature-lovers",
+ "places": [
+  {
+   "area": "Nicoya",
+   "geocoded_as": "Tortuguero, Quebrada Honda, Nicoya, Guanacaste, 50204, Costa Rica",
+   "lat": 10.18665,
+   "lon": -85.27557,
+   "name": "Tortuguero",
+   "osm": {
+    "class": "place",
+    "id": 3291550110,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Turtle nesting beaches and canal boat trips through rainforest."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Monteverde, Puntarenas Province, 61201, Costa Rica",
+   "lat": 10.29115,
+   "lon": -84.81364,
+   "name": "Monteverde",
+   "osm": {
+    "class": "boundary",
+    "id": 6150825,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Cloud forest reserves with hanging bridges and night walks."
+  },
+  {
+   "area": "Puerto Jiménez",
+   "geocoded_as": "Corcovado National Park, Puerto Jiménez, Puntarenas Province, 60506, Costa Rica",
+   "lat": 8.54518,
+   "lon": -83.56917,
+   "name": "Corcovado National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 1308865,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Rainforest wildlife."
+  },
+  {
+   "area": "Alajuela Province",
+   "geocoded_as": "La Fortuna, San Carlos, Alajuela Province, 21007, Costa Rica",
+   "lat": 10.47168,
+   "lon": -84.64444,
+   "name": "Arenal",
+   "osm": {
+    "class": "boundary",
+    "id": 6362231,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Volcano and lake."
+  },
+  {
+   "area": "Quepos",
+   "geocoded_as": "Manuel Antonio, Quepos, Puntarenas Province, 60601, Costa Rica",
+   "lat": 9.40857,
+   "lon": -84.15476,
+   "name": "Manuel Antonio",
+   "osm": {
+    "class": "place",
+    "id": 12100653086,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Monkeys and sloths."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Costa Rica"
+ },
+ "primary_query": "best places to visit in costa rica for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Rincón de la Vieja",
+   "reason": "not a place (highway=path)"
+  }
+ ],
+ "selection_tier": "fill",
+ "slug": "costa-rica-for-nature-lovers",
+ "source_hash": "8a5b1e62736b51a4",
+ "suggested_page": "best-places-to-visit-in-costa-rica-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Costa Rica for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:02:12+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   5.4991601,
+   11.2195684,
+   -87.1019965,
+   -82.4299043
+  ],
+  "region_query": "Costa Rica",
+  "status": "verified"
+ }
+}

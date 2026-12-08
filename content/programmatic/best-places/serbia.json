@@ -1,0 +1,165 @@
+{
+ "best_season": "May to June and September for warm days and festivals.",
+ "country": "Serbia",
+ "country_codes": [
+  "rs"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Serbia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Belgrade, Novi Sad, Niš, Subotica, Tara National Park and Zlatibor. Belgrade comes first: the fortress, nightlife and river views.",
+   "question": "What are the best places to visit in Serbia?"
+  },
+  {
+   "answer": "May to June and September for warm days and festivals.",
+   "question": "When is the best time to visit Serbia?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 357 km (222 mi) apart, between Niš and Subotica. Tara National Park and Zlatibor are the closest pair, about 23 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Serbia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Serbia plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Serbia?"
+  }
+ ],
+ "h1": "Best Places to Visit in Serbia",
+ "intro": "Serbia mixes lively Belgrade with fortress towns, monasteries and mountain parks.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Serbia: Belgrade, Novi Sad, Niš and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/serbia",
+ "places": [
+  {
+   "area": "City of Belgrade",
+   "geocoded_as": "Belgrade, City of Belgrade, Central Serbia, Serbia",
+   "lat": 44.81533,
+   "lon": 20.44566,
+   "name": "Belgrade",
+   "osm": {
+    "class": "boundary",
+    "id": 2728438,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The fortress, nightlife and river views."
+  },
+  {
+   "area": "South Backa Administrative District",
+   "geocoded_as": "Novi Sad, City of Novi Sad, South Backa Administrative District, Vojvodina, Serbia",
+   "lat": 45.25513,
+   "lon": 19.84518,
+   "name": "Novi Sad",
+   "osm": {
+    "class": "boundary",
+    "id": 9273976,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Petrovaradin Fortress and a lively center."
+  },
+  {
+   "area": "Nisava Administrative District",
+   "geocoded_as": "Ниш (Медијана), Градска општина Медијана, City of Niš, Nisava Administrative District, Central Serbia, Serbia",
+   "lat": 43.31627,
+   "lon": 21.92123,
+   "name": "Niš",
+   "osm": {
+    "class": "boundary",
+    "id": 10625873,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Old Roman sites and a fortress."
+  },
+  {
+   "area": "North Backa Administrative District",
+   "geocoded_as": "Subotica, City of Subotica, North Backa Administrative District, Vojvodina, 24000, Serbia",
+   "lat": 46.10021,
+   "lon": 19.66533,
+   "name": "Subotica",
+   "osm": {
+    "class": "place",
+    "id": 1547830258,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Art Nouveau buildings."
+  },
+  {
+   "area": "Zlatibor Administrative District",
+   "geocoded_as": "Tara, Uzice, City of Užice, Zlatibor Administrative District, Central Serbia, 31251, Serbia",
+   "lat": 43.84845,
+   "lon": 19.45918,
+   "name": "Tara National Park",
+   "osm": {
+    "class": "natural",
+    "id": 7804035276,
+    "kind": "mountain_range",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Forests and river canyons."
+  },
+  {
+   "area": "Zlatibor Administrative District",
+   "geocoded_as": "Zlatibor, Zlatibor Administrative District, Central Serbia, Serbia",
+   "lat": 43.67424,
+   "lon": 19.61246,
+   "name": "Zlatibor",
+   "osm": {
+    "class": "boundary",
+    "id": 11780003,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A mountain resort."
+  }
+ ],
+ "plan": {
+  "where": "Serbia"
+ },
+ "primary_query": "best places to visit in serbia",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "serbia",
+ "source_hash": "eb1a181284f55f7d",
+ "suggested_page": "best-places-to-visit-in-serbia",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Serbia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:58:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.8576408,
+   46.1900539,
+   18.8149945,
+   23.006309
+  ],
+  "region_query": "Serbia",
+  "status": "verified"
+ }
+}

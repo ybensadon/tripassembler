@@ -1,0 +1,166 @@
+{
+ "best_season": "October to April, when days are warm rather than hot.",
+ "country": "Egypt",
+ "country_codes": [
+  "eg"
+ ],
+ "criterion": "history-culture",
+ "criterion_label": "for history lovers",
+ "criterion_noun": "history lovers",
+ "destination": "Egypt",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Giza, Luxor, Aswan, Abu Simbel, Saqqara and Alexandria. Giza comes first: the pyramids and the Sphinx.",
+   "question": "What are the best places in Egypt for history lovers?"
+  },
+  {
+   "answer": "October to April, when days are warm rather than hot.",
+   "question": "When is the best time to visit Egypt for history lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,000 km (622 mi) apart, between Abu Simbel and Alexandria. Giza and Saqqara are the closest pair, about 15 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Egypt?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Egypt plan made for history lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Egypt for history lovers?"
+  }
+ ],
+ "h1": "Best Places in Egypt for History Lovers",
+ "intro": "Egypt is a history trip like no other, with pyramids, temples and tombs along the Nile.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Egypt for History Lovers: Giza, Luxor, Aswan and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/egypt-for-history-lovers",
+ "places": [
+  {
+   "area": "Aj Jiza",
+   "geocoded_as": "Giza, Aj Jiza, 12524, Egypt",
+   "lat": 29.98708,
+   "lon": 31.21181,
+   "name": "Giza",
+   "osm": {
+    "class": "place",
+    "id": 27565120,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The pyramids and the Sphinx."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Luxor, 85951, Egypt",
+   "lat": 25.7021,
+   "lon": 32.64719,
+   "name": "Luxor",
+   "osm": {
+    "class": "place",
+    "id": 1667671370,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Karnak Temple and the Valley of the Kings."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Aswan, 81511, Egypt",
+   "lat": 24.09107,
+   "lon": 32.89731,
+   "name": "Aswan",
+   "osm": {
+    "class": "place",
+    "id": 1667671341,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Temples and Nubian villages."
+  },
+  {
+   "area": "Aswan",
+   "geocoded_as": "Abu Simbel Temples, Al Maabd Street, Abu Simbel City, Aswan, 81525, Egypt",
+   "lat": 22.33712,
+   "lon": 31.6258,
+   "name": "Abu Simbel",
+   "osm": {
+    "class": "historic",
+    "id": 594065767,
+    "kind": "archaeological_site",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Ramses II's great rock temples."
+  },
+  {
+   "area": "Aj Jiza",
+   "geocoded_as": "Saqqara, Aj Jiza, 12919, Egypt",
+   "lat": 29.85034,
+   "lon": 31.22828,
+   "name": "Saqqara",
+   "osm": {
+    "class": "place",
+    "id": 331877485,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The step pyramid."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Alexandria, 21519, Egypt",
+   "lat": 31.19918,
+   "lon": 29.89517,
+   "name": "Alexandria",
+   "osm": {
+    "class": "place",
+    "id": 27565020,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Roman ruins and a modern library."
+  }
+ ],
+ "plan": {
+  "interests": "history, culture",
+  "where": "Egypt"
+ },
+ "primary_query": "best places to visit in egypt for history",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "egypt-for-history-lovers",
+ "source_hash": "0604687ac750e97a",
+ "suggested_page": "best-places-to-visit-in-egypt-for-history-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Egypt for History Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:55:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   21.9936018,
+   31.8330854,
+   24.6499112,
+   37.1153517
+  ],
+  "region_query": "Egypt",
+  "status": "verified"
+ }
+}

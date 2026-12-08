@@ -1,0 +1,449 @@
+{
+ "best_season": "May to September.",
+ "country": "Germany",
+ "country_codes": [
+  "de"
+ ],
+ "end": {
+  "country_code": "de",
+  "geocoded_as": "Berlin, Germany",
+  "label": "Berlin",
+  "lat": 52.51739,
+  "lon": 13.39513,
+  "name": "Berlin",
+  "osm": {
+   "id": 62422,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Hamburg, good stops are Bergedorf, Lauenburg, Ludwigslust, Perleberg, Neuruppin and Oranienburg. Bergedorf comes first: a castle and old town.",
+   "question": "What is there to see between Hamburg and Berlin?"
+  },
+  {
+   "answer": "The most direct road route is about 288 km (179 mi), roughly 2 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 350 km (217 mi) and 5 h 35 min of driving.",
+   "question": "How long is the drive from Hamburg to Berlin?"
+  },
+  {
+   "answer": "On this route, Perleberg is the stop closest to halfway, about 164 km (102 mi) from Hamburg by road.",
+   "question": "What is halfway between Hamburg and Berlin?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Hamburg to Berlin into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Hamburg to Berlin road trip?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to drive from Hamburg to Berlin?"
+  }
+ ],
+ "h1": "Things to See Between Hamburg and Berlin",
+ "intro": "The drive from Hamburg to Berlin crosses the north German plain.",
+ "kind": "between",
+ "meta_description": "Things to See Between Hamburg and Berlin: Bergedorf, Lauenburg, Ludwigslust and more. About 350 km with every stop, each leg mapped with drive times.",
+ "path": "/between/hamburg-and-berlin",
+ "plan": {
+  "interests": "Road trip with stops: Bergedorf, Lauenburg, Ludwigslust, Perleberg",
+  "origin": "Hamburg",
+  "travel_mode": "drive",
+  "where": "Berlin"
+ },
+ "primary_query": "things to see between hamburg and berlin",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 288499,
+  "direct_duration_s": 10556,
+  "distance_m": 349801,
+  "duration_s": 19956,
+  "geometry": [
+   [
+    10.0013,
+    53.55
+   ],
+   [
+    10.0318,
+    53.5402
+   ],
+   [
+    10.0357,
+    53.5048
+   ],
+   [
+    10.0772,
+    53.5074
+   ],
+   [
+    10.1805,
+    53.4732
+   ],
+   [
+    10.21,
+    53.4838
+   ],
+   [
+    10.2052,
+    53.4744
+   ],
+   [
+    10.3436,
+    53.4569
+   ],
+   [
+    10.5183,
+    53.3754
+   ],
+   [
+    10.5513,
+    53.3789
+   ],
+   [
+    10.656,
+    53.3733
+   ],
+   [
+    10.8129,
+    53.3941
+   ],
+   [
+    10.8843,
+    53.3799
+   ],
+   [
+    11.0281,
+    53.3998
+   ],
+   [
+    11.144,
+    53.3566
+   ],
+   [
+    11.2629,
+    53.3362
+   ],
+   [
+    11.4528,
+    53.3167
+   ],
+   [
+    11.4995,
+    53.3304
+   ],
+   [
+    11.5447,
+    53.2519
+   ],
+   [
+    11.6337,
+    53.2182
+   ],
+   [
+    11.7287,
+    53.1586
+   ],
+   [
+    11.7025,
+    53.1265
+   ],
+   [
+    11.7338,
+    53.0916
+   ],
+   [
+    11.7738,
+    53.0753
+   ],
+   [
+    11.822,
+    53.0754
+   ],
+   [
+    11.8587,
+    53.0697
+   ],
+   [
+    11.8788,
+    53.0877
+   ],
+   [
+    12.0421,
+    53.1211
+   ],
+   [
+    12.1148,
+    53.1495
+   ],
+   [
+    12.1736,
+    53.1362
+   ],
+   [
+    12.4047,
+    53.15
+   ],
+   [
+    12.4574,
+    53.1329
+   ],
+   [
+    12.6317,
+    52.9701
+   ],
+   [
+    12.7355,
+    52.9055
+   ],
+   [
+    12.8094,
+    52.9245
+   ],
+   [
+    12.7355,
+    52.906
+   ],
+   [
+    12.7914,
+    52.8341
+   ],
+   [
+    12.801,
+    52.7844
+   ],
+   [
+    12.8339,
+    52.76
+   ],
+   [
+    12.9548,
+    52.7204
+   ],
+   [
+    13.0683,
+    52.7045
+   ],
+   [
+    13.2023,
+    52.7029
+   ],
+   [
+    13.2087,
+    52.7399
+   ],
+   [
+    13.2454,
+    52.7528
+   ],
+   [
+    13.2723,
+    52.699
+   ],
+   [
+    13.394,
+    52.6763
+   ],
+   [
+    13.448,
+    52.6114
+   ],
+   [
+    13.427,
+    52.5441
+   ],
+   [
+    13.3951,
+    52.5174
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 21346,
+    "duration_s": 1384,
+    "from": "Hamburg",
+    "to": "Bergedorf"
+   },
+   {
+    "distance_m": 29891,
+    "duration_s": 2077,
+    "from": "Bergedorf",
+    "to": "Lauenburg"
+   },
+   {
+    "distance_m": 68710,
+    "duration_s": 3913,
+    "from": "Lauenburg",
+    "to": "Ludwigslust"
+   },
+   {
+    "distance_m": 44227,
+    "duration_s": 2769,
+    "from": "Ludwigslust",
+    "to": "Perleberg"
+   },
+   {
+    "distance_m": 89830,
+    "duration_s": 4924,
+    "from": "Perleberg",
+    "to": "Neuruppin"
+   },
+   {
+    "distance_m": 59461,
+    "duration_s": 2662,
+    "from": "Neuruppin",
+    "to": "Oranienburg"
+   },
+   {
+    "distance_m": 36336,
+    "duration_s": 2226,
+    "from": "Oranienburg",
+    "to": "Berlin"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "hamburg-and-berlin",
+ "source_hash": "2fecb66976a8e7e4",
+ "start": {
+  "country_code": "de",
+  "geocoded_as": "Hamburg, Germany",
+  "label": "Hamburg",
+  "lat": 53.55017,
+  "lon": 10.00132,
+  "name": "Hamburg",
+  "osm": {
+   "id": 62782,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "",
+   "detour_m": 15990,
+   "geocoded_as": "Bergedorf, Hamburg, 21029, Germany",
+   "lat": 53.48384,
+   "lon": 10.21005,
+   "name": "Bergedorf",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 404618,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A castle and old town."
+  },
+  {
+   "area": "Schleswig-Holstein",
+   "detour_m": 28152,
+   "geocoded_as": "Lauenburg/Elbe, Kreis Herzogtum Lauenburg, Schleswig-Holstein, Germany",
+   "lat": 53.37898,
+   "lon": 10.55139,
+   "name": "Lauenburg",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1469078,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A river town on the Elbe."
+  },
+  {
+   "area": "Mecklenburg-Vorpommern",
+   "detour_m": 16427,
+   "geocoded_as": "Ludwigslust, Ludwigslust-Parchim, Mecklenburg-Vorpommern, 19288, Germany",
+   "lat": 53.33002,
+   "lon": 11.49936,
+   "name": "Ludwigslust",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1451551,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A palace and park."
+  },
+  {
+   "area": "Brandenburg",
+   "detour_m": 32578,
+   "geocoded_as": "Perleberg, Prignitz, Brandenburg, 19348, Germany",
+   "lat": 53.07555,
+   "lon": 11.8212,
+   "name": "Perleberg",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1289805,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town with a Roland statue, for a break."
+  },
+  {
+   "area": "Brandenburg",
+   "detour_m": 12499,
+   "geocoded_as": "Neuruppin, Ostprignitz-Ruppin, Brandenburg, Germany",
+   "lat": 52.92439,
+   "lon": 12.80929,
+   "name": "Neuruppin",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 1302386,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lake town, birthplace of Fontane."
+  },
+  {
+   "area": "Brandenburg",
+   "detour_m": 11526,
+   "geocoded_as": "Oranienburg, Oberhavel, Brandenburg, 16515, Germany",
+   "lat": 52.75294,
+   "lon": 13.24576,
+   "name": "Oranienburg",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 1310102,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A palace and the Sachsenhausen memorial."
+  }
+ ],
+ "suggested_page": "hamburg-to-berlin-road-trip",
+ "supporting_queries": [
+  "hamburg to berlin road trip"
+ ],
+ "title": "Things to See Between Hamburg and Berlin | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:43:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:43:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

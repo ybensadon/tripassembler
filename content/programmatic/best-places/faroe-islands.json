@@ -1,0 +1,165 @@
+{
+ "best_season": "May to August for long days and open hiking paths.",
+ "country": "Faroe Islands",
+ "country_codes": [
+  "fo"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Faroe Islands",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tórshavn, Gásadalur, Saksun, Gjógv, Mykines and Kirkjubøur. Tórshavn comes first: a small capital with turf-roofed houses.",
+   "question": "What are the best places to visit in the Faroe Islands?"
+  },
+  {
+   "answer": "May to August for long days and open hiking paths.",
+   "question": "When is the best time to visit Faroe Islands?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 46 km (28 mi) apart, between Mykines and Kirkjubøur. Tórshavn and Kirkjubøur are the closest pair, about 6 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Faroe Islands?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Faroe Islands plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Faroe Islands?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Faroe Islands",
+ "intro": "The Faroe Islands are steep, green and small, with tunnels and ferries linking the villages.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Faroe Islands: Tórshavn, Gásadalur, Saksun and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/faroe-islands",
+ "places": [
+  {
+   "area": "Streymoy region",
+   "geocoded_as": "Tórshavn, Tórshavnar kommuna, Streymoy region, 100, Faroe Islands",
+   "lat": 62.01014,
+   "lon": -6.77157,
+   "name": "Tórshavn",
+   "osm": {
+    "class": "boundary",
+    "id": 18413216,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A small capital with turf-roofed houses."
+  },
+  {
+   "area": "Vágar region",
+   "geocoded_as": "Gásadalur, Sørvágs kommuna, Vágar region, 387, Faroe Islands",
+   "lat": 62.10974,
+   "lon": -7.43601,
+   "name": "Gásadalur",
+   "osm": {
+    "class": "boundary",
+    "id": 18413392,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The waterfall that drops into the sea."
+  },
+  {
+   "area": "Streymoy region",
+   "geocoded_as": "Saksun, Sunda kommuna, Streymoy region, 436, Faroe Islands",
+   "lat": 62.24423,
+   "lon": -7.17125,
+   "name": "Saksun",
+   "osm": {
+    "class": "boundary",
+    "id": 18405113,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A tidal lagoon and a turf church."
+  },
+  {
+   "area": "Eysturoy region",
+   "geocoded_as": "Gjógv, Sunda kommuna, Eysturoy region, 476, Faroe Islands",
+   "lat": 62.32574,
+   "lon": -6.94303,
+   "name": "Gjógv",
+   "osm": {
+    "class": "boundary",
+    "id": 18405109,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A village at a sea gorge."
+  },
+  {
+   "area": "Vágar region",
+   "geocoded_as": "Mykines, Sørvágs kommuna, Vágar region, 388, Faroe Islands",
+   "lat": 62.10451,
+   "lon": -7.60465,
+   "name": "Mykines",
+   "osm": {
+    "class": "place",
+    "id": 18371785,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Puffins in summer."
+  },
+  {
+   "area": "Streymoy region",
+   "geocoded_as": "Kirkjubøur, Tórshavnar kommuna, Streymoy region, Faroe Islands",
+   "lat": 61.95371,
+   "lon": -6.79341,
+   "name": "Kirkjubøur",
+   "osm": {
+    "class": "boundary",
+    "id": 18413215,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Old church ruins by the sea."
+  }
+ ],
+ "plan": {
+  "where": "Faroe Islands"
+ },
+ "primary_query": "best places to visit in faroe islands",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "faroe-islands",
+ "source_hash": "5e500da5c78108cc",
+ "suggested_page": "best-places-to-visit-in-faroe-islands",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Faroe Islands | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:41:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   61.1367723,
+   62.5958399,
+   -8.1188416,
+   -5.8254974
+  ],
+  "region_query": "Faroe Islands",
+  "status": "verified"
+ }
+}

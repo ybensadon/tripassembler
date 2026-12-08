@@ -1,0 +1,165 @@
+{
+ "best_season": "June to September for open mountain roads and yurt camps.",
+ "country": "Kyrgyzstan",
+ "country_codes": [
+  "kg"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Kyrgyzstan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Issyk-Kul, Karakol, Song-Kul, Bishkek, Ala Archa National Park and Jeti-Oguz. Issyk-Kul comes first: a huge mountain lake with beaches.",
+   "question": "What are the best places to visit in Kyrgyzstan?"
+  },
+  {
+   "answer": "June to September for open mountain roads and yurt camps.",
+   "question": "When is the best time to visit Kyrgyzstan?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 441 km (274 mi) apart, between Issyk-Kul and Ala Archa National Park. Bishkek and Ala Archa National Park are the closest pair, about 16 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kyrgyzstan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kyrgyzstan plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kyrgyzstan?"
+  }
+ ],
+ "h1": "Best Places to Visit in Kyrgyzstan",
+ "intro": "Kyrgyzstan is mountain country, with lakes, yurts and horse trails.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Kyrgyzstan: Issyk-Kul, Karakol, Song-Kul and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kyrgyzstan",
+ "places": [
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Merzbacher Lake, Ak-Suu District, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.22665,
+   "lon": 79.88039,
+   "name": "Issyk-Kul",
+   "osm": {
+    "class": "water",
+    "id": 27426748,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A huge mountain lake with beaches."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Karakol City, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.49174,
+   "lon": 78.39686,
+   "name": "Karakol",
+   "osm": {
+    "class": "boundary",
+    "id": 15585749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A base for valley hikes."
+  },
+  {
+   "area": "Naryn Region",
+   "geocoded_as": "Song-Kul, Koçkor district, Naryn Region, Kyrgyzstan",
+   "lat": 41.84137,
+   "lon": 75.15518,
+   "name": "Song-Kul",
+   "osm": {
+    "class": "water",
+    "id": 15576907,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A high lake with yurt camps."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bishkek City, Kyrgyzstan",
+   "lat": 42.87614,
+   "lon": 74.60367,
+   "name": "Bishkek",
+   "osm": {
+    "class": "boundary",
+    "id": 8493930,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Green parks and bazaars."
+  },
+  {
+   "area": "Alamüdün District",
+   "geocoded_as": "Ala-Archa, Alamüdün District, Chuy Region, Kyrgyzstan",
+   "lat": 42.73429,
+   "lon": 74.55099,
+   "name": "Ala Archa National Park",
+   "osm": {
+    "class": "waterway",
+    "id": 7062681,
+    "kind": "river",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Close gorges for a day hike."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Jeti-Ögüz, Jeti-Ögüz District, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.43073,
+   "lon": 78.21397,
+   "name": "Jeti-Oguz",
+   "osm": {
+    "class": "place",
+    "id": 121900676,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Red rock cliffs and valleys."
+  }
+ ],
+ "plan": {
+  "where": "Kyrgyzstan"
+ },
+ "primary_query": "best places to visit in kyrgyzstan",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "kyrgyzstan",
+ "source_hash": "a696deef533f1580",
+ "suggested_page": "best-places-to-visit-in-kyrgyzstan",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Kyrgyzstan | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:43:00+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   39.1822561,
+   43.2669041,
+   69.2649523,
+   80.1878333
+  ],
+  "region_query": "Kyrgyzstan",
+  "status": "verified"
+ }
+}

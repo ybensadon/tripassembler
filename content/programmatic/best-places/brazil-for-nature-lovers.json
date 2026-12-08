@@ -1,0 +1,166 @@
+{
+ "best_season": "Depends on the region; the Pantanal is best from July to October.",
+ "country": "Brazil",
+ "country_codes": [
+  "br"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Brazil",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Pantanal, Iguaçu Falls, Amazon, Lençóis Maranhenses, Bonito and Fernando de Noronha. Pantanal comes first: Wildlife on wetlands.",
+   "question": "What are the best places in Brazil for nature lovers?"
+  },
+  {
+   "answer": "Depends on the region; the Pantanal is best from July to October.",
+   "question": "When is the best time to visit Brazil for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,377 km (2,099 mi) apart, between Iguaçu Falls and Fernando de Noronha. Pantanal and Bonito are the closest pair, about 397 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Brazil?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Brazil plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Brazil for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Brazil for Nature Lovers",
+ "intro": "Brazil's nature includes rainforest, wetlands, waterfalls and dunes.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Brazil for Nature Lovers: Pantanal, Iguaçu Falls, Amazon and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/brazil-for-nature-lovers",
+ "places": [
+  {
+   "area": "Mato Grosso",
+   "geocoded_as": "Pantanal Matogrossense National Park, Mato Grosso, Central-West Region, Brazil",
+   "lat": -17.67507,
+   "lon": -57.45534,
+   "name": "Pantanal",
+   "osm": {
+    "class": "boundary",
+    "id": 10721586,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Wildlife on wetlands."
+  },
+  {
+   "area": "Paraná",
+   "geocoded_as": "Foz do Iguaçu, Paraná, South Region, Brazil",
+   "lat": -25.5304,
+   "lon": -54.58307,
+   "name": "Iguaçu Falls",
+   "osm": {
+    "class": "boundary",
+    "id": 297473,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Huge waterfalls."
+  },
+  {
+   "area": "Amazonas",
+   "geocoded_as": "Manaus, Amazonas, North Region, Brazil",
+   "lat": -3.13163,
+   "lon": -59.9825,
+   "name": "Amazon",
+   "osm": {
+    "class": "boundary",
+    "id": 332493,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The rainforest gateway."
+  },
+  {
+   "area": "Maranhão",
+   "geocoded_as": "Lençóis Maranhenses National Park, Maranhão, Northeast Region, Brazil",
+   "lat": -2.53879,
+   "lon": -43.01684,
+   "name": "Lençóis Maranhenses",
+   "osm": {
+    "class": "boundary",
+    "id": 7458131,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Dunes and lagoons."
+  },
+  {
+   "area": "Mato Grosso do Sul",
+   "geocoded_as": "Bonito, Mato Grosso do Sul, Central-West Region, Brazil",
+   "lat": -21.12648,
+   "lon": -56.49022,
+   "name": "Bonito",
+   "osm": {
+    "class": "boundary",
+    "id": 334027,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Clear rivers for snorkelling among fish, plus caves and waterfalls."
+  },
+  {
+   "area": "Pernambuco",
+   "geocoded_as": "Fernando de Noronha, Pernambuco, Northeast Region, Brazil",
+   "lat": -3.85375,
+   "lon": -32.4198,
+   "name": "Fernando de Noronha",
+   "osm": {
+    "class": "boundary",
+    "id": 303650,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Island marine life."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Brazil"
+ },
+ "primary_query": "best places to visit in brazil for nature",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "brazil-for-nature-lovers",
+ "source_hash": "b009bc2ffe6a4913",
+ "suggested_page": "best-places-to-visit-in-brazil-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Brazil for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:03:36+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -33.8694284,
+   5.2695808,
+   -73.9830625,
+   -28.6289646
+  ],
+  "region_query": "Brazil",
+  "status": "verified"
+ }
+}

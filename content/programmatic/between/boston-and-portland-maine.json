@@ -1,0 +1,339 @@
+{
+ "best_season": "June to October.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Portland, Cumberland County, Maine, United States",
+  "label": "Portland",
+  "lat": 43.65736,
+  "lon": -70.25866,
+  "name": "Portland",
+  "osm": {
+   "id": 132500,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Boston, good stops are Salem, Newburyport, Portsmouth, Ogunquit, Kennebunkport and York. Salem comes first: Maritime and witch trial history.",
+   "question": "Where should I stop on the drive from Boston to Portland?"
+  },
+  {
+   "answer": "The most direct road route is about 171 km (106 mi), roughly 2 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 210 km (131 mi) and 3 h 35 min of driving.",
+   "question": "How long is the drive from Boston to Portland?"
+  },
+  {
+   "answer": "On this route, Portsmouth is the stop closest to halfway, about 98 km (61 mi) from Boston by road.",
+   "question": "What is halfway between Boston and Portland?"
+  },
+  {
+   "answer": "June to October.",
+   "question": "When is the best time to drive from Boston to Portland?"
+  },
+  {
+   "answer": "Yes. Start from Boston, set Portland as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Boston to Portland road trip?"
+  }
+ ],
+ "h1": "What to Do on a Road Trip from Boston to Portland, Maine",
+ "intro": "The coastal route from Boston to Portland, Maine passes harbors, lighthouses and beaches.",
+ "kind": "between",
+ "meta_description": "What to Do on a Road Trip from Boston to Portland, Maine: Salem, Newburyport, Portsmouth and more. About 210 km with every stop,",
+ "path": "/between/boston-and-portland-maine",
+ "plan": {
+  "interests": "Road trip with stops: Salem, Newburyport, Portsmouth, Ogunquit",
+  "origin": "Boston",
+  "travel_mode": "drive",
+  "where": "Portland"
+ },
+ "primary_query": "what to do on road trip from boston to portland maine",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 170978,
+  "direct_duration_s": 7780,
+  "distance_m": 210091,
+  "duration_s": 13040,
+  "geometry": [
+   [
+    -71.0578,
+    42.3588
+   ],
+   [
+    -71.0649,
+    42.3725
+   ],
+   [
+    -70.8957,
+    42.5214
+   ],
+   [
+    -70.8801,
+    42.5576
+   ],
+   [
+    -70.9421,
+    42.6361
+   ],
+   [
+    -70.8718,
+    42.8116
+   ],
+   [
+    -70.908,
+    42.8373
+   ],
+   [
+    -70.8498,
+    42.991
+   ],
+   [
+    -70.8078,
+    43.0553
+   ],
+   [
+    -70.76,
+    43.0749
+   ],
+   [
+    -70.7701,
+    43.0904
+   ],
+   [
+    -70.6255,
+    43.1825
+   ],
+   [
+    -70.5993,
+    43.2491
+   ],
+   [
+    -70.5613,
+    43.3445
+   ],
+   [
+    -70.4772,
+    43.3615
+   ],
+   [
+    -70.6413,
+    43.4337
+   ],
+   [
+    -70.6545,
+    43.4229
+   ],
+   [
+    -70.6063,
+    43.453
+   ],
+   [
+    -70.6045,
+    43.4794
+   ],
+   [
+    -70.4961,
+    43.4779
+   ],
+   [
+    -70.3526,
+    43.6238
+   ],
+   [
+    -70.2585,
+    43.6574
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 25415,
+    "duration_s": 1679,
+    "from": "Boston",
+    "to": "Salem"
+   },
+   {
+    "distance_m": 35764,
+    "duration_s": 2187,
+    "from": "Salem",
+    "to": "Newburyport"
+   },
+   {
+    "distance_m": 36500,
+    "duration_s": 1928,
+    "from": "Newburyport",
+    "to": "Portsmouth"
+   },
+   {
+    "distance_m": 26870,
+    "duration_s": 1627,
+    "from": "Portsmouth",
+    "to": "Ogunquit"
+   },
+   {
+    "distance_m": 18715,
+    "duration_s": 1454,
+    "from": "Ogunquit",
+    "to": "Kennebunkport"
+   },
+   {
+    "distance_m": 18018,
+    "duration_s": 1498,
+    "from": "Kennebunkport",
+    "to": "York"
+   },
+   {
+    "distance_m": 48808,
+    "duration_s": 2667,
+    "from": "York",
+    "to": "Portland"
+   }
+  ]
+ },
+ "selection_tier": "deferred",
+ "slug": "boston-and-portland-maine",
+ "source_hash": "b0996cfb9c2e927a",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Boston, Suffolk County, Massachusetts, United States",
+  "label": "Boston",
+  "lat": 42.35883,
+  "lon": -71.05783,
+  "name": "Boston",
+  "osm": {
+   "id": 2315704,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Massachusetts",
+   "detour_m": 5296,
+   "geocoded_as": "Salem, Essex County, Massachusetts, 01970, United States",
+   "lat": 42.52144,
+   "lon": -70.89567,
+   "name": "Salem",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 2373035,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Maritime and witch trial history."
+  },
+  {
+   "area": "Massachusetts",
+   "detour_m": 5033,
+   "geocoded_as": "Newburyport, Essex County, Massachusetts, 01950, United States",
+   "lat": 42.81166,
+   "lon": -70.87193,
+   "name": "Newburyport",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 2385554,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A brick downtown."
+  },
+  {
+   "area": "New Hampshire",
+   "detour_m": 3204,
+   "geocoded_as": "Portsmouth, Rockingham County, New Hampshire, United States",
+   "lat": 43.07513,
+   "lon": -70.76018,
+   "name": "Portsmouth",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 70967,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic seaport."
+  },
+  {
+   "area": "Maine",
+   "detour_m": 3724,
+   "geocoded_as": "Ogunquit, York County, Maine, 03907, United States",
+   "lat": 43.24898,
+   "lon": -70.59922,
+   "name": "Ogunquit",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2021457,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Marginal Way cliff walk and a sandy beach."
+  },
+  {
+   "area": "Maine",
+   "detour_m": 13101,
+   "geocoded_as": "Kennebunkport, York County, Maine, 04046, United States",
+   "lat": 43.3615,
+   "lon": -70.47711,
+   "name": "Kennebunkport",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2021557,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal village."
+  },
+  {
+   "area": "Maine",
+   "detour_m": 15676,
+   "geocoded_as": "York County, Maine, United States",
+   "lat": 43.42293,
+   "lon": -70.65466,
+   "name": "York",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 2021652,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Nubble Lighthouse."
+  }
+ ],
+ "suggested_page": "boston-to-portland-maine-road-trip",
+ "supporting_queries": [],
+ "title": "What to Do on a Road Trip from Boston to Portland, Maine | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:50:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:50:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

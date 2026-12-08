@@ -1,0 +1,166 @@
+{
+ "best_season": "April to October is the dry season.",
+ "country": "Indonesia",
+ "country_codes": [
+  "id"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Bali",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ubud, Seminyak, Uluwatu, Tanah Lot, Sanur and Nusa Penida. Ubud comes first: Rice terraces, temples and art markets.",
+   "question": "What are the best places to visit in Bali for first timers?"
+  },
+  {
+   "answer": "April to October is the dry season.",
+   "question": "When is the best time to visit Bali for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 51 km (32 mi) apart, between Tanah Lot and Nusa Penida. Seminyak and Sanur are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bali?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bali plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bali for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Bali for First Timers",
+ "intro": "A first trip to Bali usually mixes Ubud's rice terraces, a beach base and a temple or two.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Bali for First Timers: Ubud, Seminyak, Uluwatu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bali-for-first-timers",
+ "places": [
+  {
+   "area": "Bali",
+   "geocoded_as": "Ubud District, Gianyar, Bali, Indonesia",
+   "lat": -8.51702,
+   "lon": 115.25505,
+   "name": "Ubud",
+   "osm": {
+    "class": "boundary",
+    "id": 17824715,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Rice terraces, temples and art markets."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Seminyak, Kuta, Badung, Bali, 80361, Indonesia",
+   "lat": -8.68986,
+   "lon": 115.16678,
+   "name": "Seminyak",
+   "osm": {
+    "class": "boundary",
+    "id": 7760995,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Beach clubs and restaurants."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Uluwatu, Pecatu, Kuta Selatan, Badung, Bali, 80362, Indonesia",
+   "lat": -8.82824,
+   "lon": 115.08796,
+   "name": "Uluwatu",
+   "osm": {
+    "class": "place",
+    "id": 14247078232,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A cliff temple and sunsets."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Tanah Lot Temple, Jalan Enjung Pura, Batugaing, Beraban, Kediri, Tabanan, Bali, 82121, Indonesia",
+   "lat": -8.62123,
+   "lon": 115.08688,
+   "name": "Tanah Lot",
+   "osm": {
+    "class": "amenity",
+    "id": 480035623,
+    "kind": "place_of_worship",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A sea temple on a rock."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Sanur, South Denpasar, Denpasar, Bali, 80228, Indonesia",
+   "lat": -8.69465,
+   "lon": 115.26058,
+   "name": "Sanur",
+   "osm": {
+    "class": "boundary",
+    "id": 20447277,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A calm beach town."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Penida Island, Nusa Penida, Klungkung Regency, Bali, Indonesia",
+   "lat": -8.74559,
+   "lon": 115.53468,
+   "name": "Nusa Penida",
+   "osm": {
+    "class": "place",
+    "id": 3236970,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Dramatic island viewpoints."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Bali, Indonesia"
+ },
+ "primary_query": "best places to visit in bali for first timers",
+ "query_source": "autocomplete",
+ "region": "Bali",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "bali-for-first-timers",
+ "source_hash": "3c8363fe7e77c8d9",
+ "suggested_page": "best-places-to-visit-in-bali-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Bali for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:01:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -9.0502287,
+   -7.4627963,
+   114.4126778,
+   115.8324222
+  ],
+  "region_query": "Bali",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "June to August is winter, with ski fields open and crisp, clear days in the mountains.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "South Island",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Queenstown, Wanaka, Lake Tekapo, Aoraki / Mount Cook, Hanmer Springs and Franz Josef. Queenstown comes first: Four ski fields within reach and lively evenings in town.",
+   "question": "What are the best places to visit on the South Island in winter?"
+  },
+  {
+   "answer": "June to August is winter, with ski fields open and crisp, clear days in the mountains.",
+   "question": "What is South Island like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 436 km (271 mi) apart, between Queenstown and Hanmer Springs. Aoraki / Mount Cook and Franz Josef are the closest pair, about 14 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in South Island?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom South Island plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to South Island in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit on the South Island in Winter",
+ "intro": "The South Island in winter means ski towns, snowy passes, hot pools and quiet lakes.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit on the South Island in Winter: Queenstown, Wanaka, Lake Tekapo and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/south-island-in-winter",
+ "places": [
+  {
+   "area": "Otago",
+   "geocoded_as": "Queenstown, Queenstown-Lakes District, Otago, 9348, New Zealand",
+   "lat": -45.03219,
+   "lon": 168.661,
+   "name": "Queenstown",
+   "osm": {
+    "class": "place",
+    "id": 175734291,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Four ski fields within reach and lively evenings in town."
+  },
+  {
+   "area": "Otago",
+   "geocoded_as": "Wānaka, Queenstown-Lakes District, Otago, 9305, New Zealand",
+   "lat": -44.69417,
+   "lon": 169.13646,
+   "name": "Wanaka",
+   "osm": {
+    "class": "place",
+    "id": 175803613,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A calmer lake town close to Cardrona and Treble Cone."
+  },
+  {
+   "area": "Canterbury",
+   "geocoded_as": "Lake Tekapo / Takapō, Mackenzie District, Canterbury, New Zealand",
+   "lat": -43.89345,
+   "lon": 170.52402,
+   "name": "Lake Tekapo",
+   "osm": {
+    "class": "water",
+    "id": 5232747,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Hot pools and some of the clearest night skies in the country."
+  },
+  {
+   "area": "Canterbury",
+   "geocoded_as": "Aoraki / Mount Cook, Mackenzie District, Canterbury, New Zealand",
+   "lat": -43.595,
+   "lon": 170.14217,
+   "name": "Aoraki / Mount Cook",
+   "osm": {
+    "class": "natural",
+    "id": 2625064349,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Short valley walks below snowy peaks."
+  },
+  {
+   "area": "Canterbury",
+   "geocoded_as": "Hanmer Springs, Hurunui District, Canterbury, 7334, New Zealand",
+   "lat": -42.52179,
+   "lon": 172.8303,
+   "name": "Hanmer Springs",
+   "osm": {
+    "class": "place",
+    "id": 294472598,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Thermal pools in an alpine village."
+  },
+  {
+   "area": "West Coast",
+   "geocoded_as": "Franz Josef Glacier, Westland District, West Coast, New Zealand",
+   "lat": -43.47574,
+   "lon": 170.19814,
+   "name": "Franz Josef",
+   "osm": {
+    "class": "natural",
+    "id": 8443128,
+    "kind": "glacier",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Glacier valley walks and heli-hikes on clear days."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "South Island, New Zealand"
+ },
+ "primary_query": "best places to visit in south island during winter",
+ "query_source": "autocomplete",
+ "region": "South Island",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "south-island-in-winter",
+ "source_hash": "e77826c0ecc0c262",
+ "suggested_page": "best-places-to-visit-in-south-island-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit on the South Island in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:47:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -46.6754988,
+   -40.4978624,
+   166.4255531,
+   174.315863
+  ],
+  "region_query": "South Island",
+  "status": "verified"
+ }
+}

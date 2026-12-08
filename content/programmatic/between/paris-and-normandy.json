@@ -1,0 +1,425 @@
+{
+ "best_season": "May to September.",
+ "country": "France",
+ "country_codes": [
+  "fr"
+ ],
+ "end": {
+  "country_code": "fr",
+  "geocoded_as": "Bayeux, Calvados, Normandy, Metropolitan France, 14400, France",
+  "label": "Normandy",
+  "lat": 49.27646,
+  "lon": -0.70247,
+  "name": "Normandy",
+  "osm": {
+   "id": 145776,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Paris, good stops are Giverny, Les Andelys, Rouen, Lisieux, Honfleur and Caen. Giverny comes first: Monet's garden and water lilies.",
+   "question": "What are the best stops between Paris and Normandy?"
+  },
+  {
+   "answer": "The most direct road route is about 263 km (164 mi), roughly 3 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 378 km (235 mi) and 5 h 40 min of driving.",
+   "question": "How long is the drive from Paris to Normandy?"
+  },
+  {
+   "answer": "On this route, Rouen is the stop closest to halfway, about 150 km (93 mi) from Paris by road.",
+   "question": "What is halfway between Paris and Normandy?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Paris to Normandy into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Paris to Normandy road trip?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to drive from Paris to Normandy?"
+  }
+ ],
+ "h1": "Best Places to Stop Between Paris and Normandy",
+ "intro": "The drive from Paris to Normandy passes Monet's garden and cathedral cities.",
+ "kind": "between",
+ "meta_description": "Best Places to Stop Between Paris and Normandy: Giverny, Les Andelys, Rouen and more. About 378 km with every stop, each leg mapped with drive times.",
+ "path": "/between/paris-and-normandy",
+ "plan": {
+  "interests": "Road trip with stops: Giverny, Les Andelys, Rouen, Lisieux",
+  "origin": "Paris",
+  "travel_mode": "drive",
+  "where": "Normandy"
+ },
+ "primary_query": "best places to stop between paris and normandy",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 263291,
+  "direct_duration_s": 10959,
+  "distance_m": 378168,
+  "duration_s": 20381,
+  "geometry": [
+   [
+    2.3479,
+    48.8539
+   ],
+   [
+    2.1805,
+    48.9122
+   ],
+   [
+    2.055,
+    48.9064
+   ],
+   [
+    1.9588,
+    48.9375
+   ],
+   [
+    1.9128,
+    48.9699
+   ],
+   [
+    1.7533,
+    48.9654
+   ],
+   [
+    1.62,
+    48.9952
+   ],
+   [
+    1.529,
+    49.0766
+   ],
+   [
+    1.571,
+    49.0948
+   ],
+   [
+    1.5504,
+    49.1287
+   ],
+   [
+    1.4215,
+    49.2468
+   ],
+   [
+    1.3296,
+    49.2206
+   ],
+   [
+    1.3027,
+    49.1981
+   ],
+   [
+    1.2308,
+    49.1957
+   ],
+   [
+    1.0723,
+    49.3384
+   ],
+   [
+    1.0888,
+    49.3654
+   ],
+   [
+    1.1157,
+    49.3719
+   ],
+   [
+    1.0937,
+    49.4405
+   ],
+   [
+    1.0647,
+    49.4399
+   ],
+   [
+    1.032,
+    49.4001
+   ],
+   [
+    1.0483,
+    49.3813
+   ],
+   [
+    1.0326,
+    49.3565
+   ],
+   [
+    0.9882,
+    49.3391
+   ],
+   [
+    0.53,
+    49.3949
+   ],
+   [
+    0.4039,
+    49.3328
+   ],
+   [
+    0.3641,
+    49.338
+   ],
+   [
+    0.2921,
+    49.3042
+   ],
+   [
+    0.1972,
+    49.2945
+   ],
+   [
+    0.2179,
+    49.2691
+   ],
+   [
+    0.2256,
+    49.1458
+   ],
+   [
+    0.2179,
+    49.2691
+   ],
+   [
+    0.1838,
+    49.3077
+   ],
+   [
+    0.2062,
+    49.3365
+   ],
+   [
+    0.2049,
+    49.3897
+   ],
+   [
+    0.234,
+    49.4197
+   ],
+   [
+    0.2047,
+    49.3895
+   ],
+   [
+    0.1884,
+    49.2736
+   ],
+   [
+    -0.1056,
+    49.223
+   ],
+   [
+    -0.2225,
+    49.1689
+   ],
+   [
+    -0.3633,
+    49.1811
+   ],
+   [
+    -0.3739,
+    49.1991
+   ],
+   [
+    -0.4799,
+    49.1987
+   ],
+   [
+    -0.7025,
+    49.2765
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 72337,
+    "duration_s": 4169,
+    "from": "Paris",
+    "to": "Giverny"
+   },
+   {
+    "distance_m": 26171,
+    "duration_s": 1640,
+    "from": "Giverny",
+    "to": "Les Andelys"
+   },
+   {
+    "distance_m": 51709,
+    "duration_s": 2966,
+    "from": "Les Andelys",
+    "to": "Rouen"
+   },
+   {
+    "distance_m": 98488,
+    "duration_s": 4467,
+    "from": "Rouen",
+    "to": "Lisieux"
+   },
+   {
+    "distance_m": 33670,
+    "duration_s": 2161,
+    "from": "Lisieux",
+    "to": "Honfleur"
+   },
+   {
+    "distance_m": 64383,
+    "duration_s": 3151,
+    "from": "Honfleur",
+    "to": "Caen"
+   },
+   {
+    "distance_m": 31410,
+    "duration_s": 1827,
+    "from": "Caen",
+    "to": "Normandy"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "paris-and-normandy",
+ "source_hash": "46390a1ecf49132c",
+ "start": {
+  "country_code": "fr",
+  "geocoded_as": "Paris, Ile-de-France, Metropolitan France, France",
+  "label": "Paris",
+  "lat": 48.8535,
+  "lon": 2.34839,
+  "name": "Paris",
+  "osm": {
+   "id": 71525,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Normandy",
+   "detour_m": 7514,
+   "geocoded_as": "Giverny, Les Andelys, Eure, Normandy, Metropolitan France, 27620, France",
+   "lat": 49.07662,
+   "lon": 1.52903,
+   "name": "Giverny",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 74718,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Monet's garden and water lilies."
+  },
+  {
+   "area": "Normandy",
+   "detour_m": 10720,
+   "geocoded_as": "Les Andelys, Eure, Normandy, Metropolitan France, 27700, France",
+   "lat": 49.24692,
+   "lon": 1.42155,
+   "name": "Les Andelys",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1208052,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Château Gaillard above the Seine."
+  },
+  {
+   "area": "Normandy",
+   "detour_m": 25245,
+   "geocoded_as": "Rouen, Seine-Maritime, Normandy, Metropolitan France, France",
+   "lat": 49.44046,
+   "lon": 1.09397,
+   "name": "Rouen",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 75628,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Gothic cathedral and timbered old town."
+  },
+  {
+   "area": "Normandy",
+   "detour_m": 28485,
+   "geocoded_as": "Lisieux, Calvados, Normandy, Metropolitan France, 14100, France",
+   "lat": 49.14608,
+   "lon": 0.22552,
+   "name": "Lisieux",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 281346,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A large basilica on a hill."
+  },
+  {
+   "area": "Normandy",
+   "detour_m": 14081,
+   "geocoded_as": "Honfleur, Lisieux, Calvados, Normandy, Metropolitan France, 14600, France",
+   "lat": 49.41972,
+   "lon": 0.23389,
+   "name": "Honfleur",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 126415,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A picturesque old harbor."
+  },
+  {
+   "area": "Normandy",
+   "detour_m": 2404,
+   "geocoded_as": "Caen, Calvados, Normandy, Metropolitan France, 14000, France",
+   "lat": 49.18134,
+   "lon": -0.36356,
+   "name": "Caen",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 149197,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The memorial museum and William the Conqueror's castle."
+  }
+ ],
+ "suggested_page": "paris-to-normandy-road-trip",
+ "supporting_queries": [
+  "paris to normandy road trip"
+ ],
+ "title": "Best Places to Stop Between Paris and Normandy | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:27:24+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:27:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

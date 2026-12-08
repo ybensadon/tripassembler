@@ -1,0 +1,426 @@
+{
+ "best_season": "May to October; December for Christmas markets.",
+ "country": "Germany",
+ "country_codes": [
+  "de",
+  "at"
+ ],
+ "end": {
+  "country_code": "at",
+  "geocoded_as": "Salzburg, Austria",
+  "label": "Salzburg",
+  "lat": 47.79813,
+  "lon": 13.04648,
+  "name": "Salzburg",
+  "osm": {
+   "id": 86538,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Munich, good stops are Rosenheim, Prien am Chiemsee, Bernau am Chiemsee, Chiemsee, Traunstein and Bad Reichenhall. Rosenheim comes first: a market town by the Inn.",
+   "question": "What are the best stops between Munich and Salzburg?"
+  },
+  {
+   "answer": "The most direct road route is about 145 km (90 mi), roughly 1 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 187 km (116 mi) and 3 h 20 min of driving.",
+   "question": "How long is the drive from Munich to Salzburg?"
+  },
+  {
+   "answer": "On this route, Prien am Chiemsee is the stop closest to halfway, about 91 km (57 mi) from Munich by road.",
+   "question": "What is halfway between Munich and Salzburg?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Munich to Salzburg into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Munich to Salzburg road trip?"
+  },
+  {
+   "answer": "May to October; December for Christmas markets.",
+   "question": "When is the best time to drive from Munich to Salzburg?"
+  }
+ ],
+ "h1": "Places to Stop Between Munich and Salzburg",
+ "intro": "The short drive from Munich to Salzburg passes Bavarian lakes and alpine villages.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Munich and Salzburg: Rosenheim, Prien am Chiemsee, Bernau am Chiemsee and more. About 187 km with every stop,",
+ "path": "/between/munich-and-salzburg",
+ "plan": {
+  "interests": "Road trip with stops: Rosenheim, Prien am Chiemsee, Bernau am Chiemsee, Chiemsee",
+  "origin": "Munich",
+  "travel_mode": "drive",
+  "where": "Salzburg"
+ },
+ "primary_query": "places to stop between munich and salzburg",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 145329,
+  "direct_duration_s": 6146,
+  "distance_m": 187161,
+  "duration_s": 12094,
+  "geometry": [
+   [
+    11.5749,
+    48.1367
+   ],
+   [
+    11.613,
+    48.1157
+   ],
+   [
+    11.6184,
+    48.0819
+   ],
+   [
+    11.6445,
+    48.0531
+   ],
+   [
+    11.7297,
+    47.8919
+   ],
+   [
+    11.795,
+    47.8657
+   ],
+   [
+    11.8468,
+    47.861
+   ],
+   [
+    11.8898,
+    47.8292
+   ],
+   [
+    11.9292,
+    47.822
+   ],
+   [
+    11.9487,
+    47.8272
+   ],
+   [
+    12.121,
+    47.8066
+   ],
+   [
+    12.1279,
+    47.8552
+   ],
+   [
+    12.1391,
+    47.8426
+   ],
+   [
+    12.1561,
+    47.8478
+   ],
+   [
+    12.1758,
+    47.8338
+   ],
+   [
+    12.2118,
+    47.8395
+   ],
+   [
+    12.2484,
+    47.8641
+   ],
+   [
+    12.264,
+    47.8572
+   ],
+   [
+    12.3109,
+    47.8629
+   ],
+   [
+    12.3454,
+    47.8541
+   ],
+   [
+    12.3631,
+    47.8155
+   ],
+   [
+    12.3735,
+    47.8117
+   ],
+   [
+    12.3658,
+    47.8155
+   ],
+   [
+    12.3913,
+    47.8332
+   ],
+   [
+    12.4889,
+    47.837
+   ],
+   [
+    12.4926,
+    47.8535
+   ],
+   [
+    12.4887,
+    47.8372
+   ],
+   [
+    12.5182,
+    47.8309
+   ],
+   [
+    12.6345,
+    47.8286
+   ],
+   [
+    12.6281,
+    47.8627
+   ],
+   [
+    12.6484,
+    47.8697
+   ],
+   [
+    12.6376,
+    47.8585
+   ],
+   [
+    12.648,
+    47.8261
+   ],
+   [
+    12.7382,
+    47.8312
+   ],
+   [
+    12.8214,
+    47.825
+   ],
+   [
+    12.903,
+    47.7658
+   ],
+   [
+    12.9061,
+    47.7452
+   ],
+   [
+    12.8759,
+    47.7224
+   ],
+   [
+    12.9271,
+    47.7645
+   ],
+   [
+    12.983,
+    47.7855
+   ],
+   [
+    13.0096,
+    47.8228
+   ],
+   [
+    13.0389,
+    47.8109
+   ],
+   [
+    13.0484,
+    47.7984
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 70059,
+    "duration_s": 3302,
+    "from": "Munich",
+    "to": "Rosenheim"
+   },
+   {
+    "distance_m": 21089,
+    "duration_s": 1358,
+    "from": "Rosenheim",
+    "to": "Prien am Chiemsee"
+   },
+   {
+    "distance_m": 5743,
+    "duration_s": 497,
+    "from": "Prien am Chiemsee",
+    "to": "Bernau am Chiemsee"
+   },
+   {
+    "distance_m": 13456,
+    "duration_s": 1511,
+    "from": "Bernau am Chiemsee",
+    "to": "Chiemsee"
+   },
+   {
+    "distance_m": 19443,
+    "duration_s": 1908,
+    "from": "Chiemsee",
+    "to": "Traunstein"
+   },
+   {
+    "distance_m": 34912,
+    "duration_s": 1720,
+    "from": "Traunstein",
+    "to": "Bad Reichenhall"
+   },
+   {
+    "distance_m": 22458,
+    "duration_s": 1800,
+    "from": "Bad Reichenhall",
+    "to": "Salzburg"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "munich-and-salzburg",
+ "source_hash": "6abf26c298b062dd",
+ "start": {
+  "country_code": "de",
+  "geocoded_as": "Munich, Bavaria, Germany",
+  "label": "Munich",
+  "lat": 48.13711,
+  "lon": 11.57538,
+  "name": "Munich",
+  "osm": {
+   "id": 62428,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Bavaria",
+   "detour_m": 10382,
+   "geocoded_as": "Rosenheim, Bavaria, Germany",
+   "lat": 47.85579,
+   "lon": 12.1273,
+   "name": "Rosenheim",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 2168233,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A market town by the Inn."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 8471,
+   "geocoded_as": "Prien am Chiemsee, Landkreis Rosenheim, Bavaria, 83209, Germany",
+   "lat": 47.85417,
+   "lon": 12.34555,
+   "name": "Prien am Chiemsee",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 2186932,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The boat dock for the islands."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 1844,
+   "geocoded_as": "Bernau am Chiemsee, Landkreis Rosenheim, Bavaria, 83233, Germany",
+   "lat": 47.81163,
+   "lon": 12.37339,
+   "name": "Bernau am Chiemsee",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2186914,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A village with lake views."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 4549,
+   "geocoded_as": "Lake Chiemsee, Chiemsee, Breitbrunn am Chiemsee (VGem), Landkreis Traunstein, Bavaria, 83256, Germany",
+   "lat": 47.88111,
+   "lon": 12.47444,
+   "name": "Chiemsee",
+   "order": 4,
+   "osm": {
+    "class": "water",
+    "id": 32246,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "why": "A lake with an island palace."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 10974,
+   "geocoded_as": "Traunstein, Landkreis Traunstein, Bavaria, 83278, Germany",
+   "lat": 47.86953,
+   "lon": 12.64846,
+   "name": "Traunstein",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 941745,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small Bavarian town."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 11502,
+   "geocoded_as": "Bad Reichenhall, Landkreis Berchtesgadener Land, Bavaria, 83435, Germany",
+   "lat": 47.72227,
+   "lon": 12.87609,
+   "name": "Bad Reichenhall",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 941794,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A spa town near the border."
+  }
+ ],
+ "suggested_page": "munich-to-salzburg-road-trip",
+ "supporting_queries": [
+  "munich to salzburg road trip"
+ ],
+ "title": "Places to Stop Between Munich and Salzburg | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:30:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:30:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

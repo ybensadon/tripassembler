@@ -1,0 +1,166 @@
+{
+ "best_season": "July to October for the migration; January to February is also dry.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for safari",
+ "criterion_noun": "a wildlife trip",
+ "destination": "Kenya",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Maasai Mara, Amboseli National Park, Lake Nakuru National Park, Samburu National Reserve, Tsavo East National Park and Lake Naivasha. Maasai Mara comes first: Big cats and the great migration.",
+   "question": "What are the best places to visit in Kenya for safari?"
+  },
+  {
+   "answer": "July to October for the migration; January to February is also dry.",
+   "question": "When is the best time to visit Kenya for safari?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 531 km (330 mi) apart, between Samburu National Reserve and Tsavo East National Park. Lake Nakuru National Park and Lake Naivasha are the closest pair, about 56 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kenya?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kenya plan made for a wildlife trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kenya for safari?"
+  }
+ ],
+ "h1": "Best Places to Visit in Kenya for Safari",
+ "intro": "Kenya's parks cover savanna, lakes and mountains, with big game in each.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Kenya for Safari: Maasai Mara, Amboseli National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/kenya-for-wildlife",
+ "places": [
+  {
+   "area": "Narok",
+   "geocoded_as": "Masai Mara National Reserve, Narok, Kenya",
+   "lat": -1.48814,
+   "lon": 35.10541,
+   "name": "Maasai Mara",
+   "osm": {
+    "class": "leisure",
+    "id": 15467577,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Big cats and the great migration."
+  },
+  {
+   "area": "Kajiado County",
+   "geocoded_as": "Amboseli National Park, Loitokitok, Kajiado County, Kenya",
+   "lat": -2.64114,
+   "lon": 37.23623,
+   "name": "Amboseli National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 19372831,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Elephants under Kilimanjaro."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Lake Nakuru, Barut ward, Nakuru West, Nakuru, Kenya",
+   "lat": -0.36466,
+   "lon": 36.0884,
+   "name": "Lake Nakuru National Park",
+   "osm": {
+    "class": "water",
+    "id": 16867395,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Rhinos and lakeshore birds."
+  },
+  {
+   "area": "Samburu",
+   "geocoded_as": "Samburu, Kenya",
+   "lat": 1.53945,
+   "lon": 36.94217,
+   "name": "Samburu National Reserve",
+   "osm": {
+    "class": "boundary",
+    "id": 3495559,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Northern species by a river."
+  },
+  {
+   "area": "Makueni",
+   "geocoded_as": "Tsavo, Mtito Andei ward, Kibwezi East, Makueni, Kenya",
+   "lat": -2.99223,
+   "lon": 38.46091,
+   "name": "Tsavo East National Park",
+   "osm": {
+    "class": "place",
+    "id": 44914470,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Wide open plains."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Naivasha, Nakuru, Kenya",
+   "lat": -0.72244,
+   "lon": 36.43878,
+   "name": "Lake Naivasha",
+   "osm": {
+    "class": "place",
+    "id": 158930927,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Hippos and boat rides."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "Kenya"
+ },
+ "primary_query": "best places to visit in kenya for safari",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "kenya-for-wildlife",
+ "source_hash": "b4d76aee44c0988f",
+ "suggested_page": "best-places-to-visit-in-kenya-for-wildlife",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Kenya for Safari | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:47:30+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

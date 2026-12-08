@@ -1,0 +1,166 @@
+{
+ "best_season": "December to May for beach towns.",
+ "country": "Philippines",
+ "country_codes": [
+  "ph"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Philippines",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Makati, Boracay, Cebu City, El Nido, Siargao and Angeles City. Makati comes first: Poblacion's bars and small clubs, the heart of Manila nightlife.",
+   "question": "What are the best places in the Philippines for nightlife?"
+  },
+  {
+   "answer": "December to May for beach towns.",
+   "question": "When is the best time to visit Philippines for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 830 km (516 mi) apart, between Siargao and Angeles City. Makati and Angeles City are the closest pair, about 79 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Philippines?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Philippines plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Philippines for nightlife?"
+  }
+ ],
+ "h1": "Best Places in the Philippines for Nightlife",
+ "intro": "The Philippines has lively city nightlife and beach parties.",
+ "kind": "best-places",
+ "meta_description": "Best Places in the Philippines for Nightlife: Makati, Boracay, Cebu City and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/philippines-for-nightlife",
+ "places": [
+  {
+   "area": "Metro Manila",
+   "geocoded_as": "Makati, Southern Manila District, Metro Manila, Philippines",
+   "lat": 14.55679,
+   "lon": 121.02112,
+   "name": "Makati",
+   "osm": {
+    "class": "boundary",
+    "id": 103716,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Poblacion's bars and small clubs, the heart of Manila nightlife."
+  },
+  {
+   "area": "Aklan",
+   "geocoded_as": "Boracay, Caticlan, Malay, Aklan, Western Visayas, 5608, Philippines",
+   "lat": 11.96937,
+   "lon": 121.92273,
+   "name": "Boracay",
+   "osm": {
+    "class": "place",
+    "id": 958902,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Beach parties and bars along White Beach."
+  },
+  {
+   "area": "Cebu",
+   "geocoded_as": "Cebu, Central Visayas, Philippines",
+   "lat": 10.47,
+   "lon": 123.83,
+   "name": "Cebu City",
+   "osm": {
+    "class": "boundary",
+    "id": 1506936,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Bars and clubs in the island's main city."
+  },
+  {
+   "area": "Palawan",
+   "geocoded_as": "El Nido, Palawan, Mimaropa, 5313, Philippines",
+   "lat": 11.18004,
+   "lon": 119.3905,
+   "name": "El Nido",
+   "osm": {
+    "class": "boundary",
+    "id": 16029725,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Beach bars and sunset drinks after island-hopping days."
+  },
+  {
+   "area": "Surigao del Norte",
+   "geocoded_as": "Siargao, Surigao del Norte, Caraga, Philippines",
+   "lat": 9.90376,
+   "lon": 126.05074,
+   "name": "Siargao",
+   "osm": {
+    "class": "place",
+    "id": 4480162,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Surf town parties."
+  },
+  {
+   "area": "Central Luzon",
+   "geocoded_as": "Angeles, Central Luzon, Philippines",
+   "lat": 15.13481,
+   "lon": 120.59069,
+   "name": "Angeles City",
+   "osm": {
+    "class": "boundary",
+    "id": 9386775,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A long bar strip near the old Clark base."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Philippines"
+ },
+ "primary_query": "best places to visit in philippines for nightlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "philippines-for-nightlife",
+ "source_hash": "4d6edadfd583fe02",
+ "suggested_page": "best-places-to-visit-in-philippines-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in the Philippines for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:02:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   4.3833333,
+   21.321928,
+   114.1003696,
+   126.803083
+  ],
+  "region_query": "Philippines",
+  "status": "verified"
+ }
+}

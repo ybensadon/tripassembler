@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Nominatim/OSRM response cache for scripts/programmatic/build.py (rebuildable)
+scripts/programmatic/cache/

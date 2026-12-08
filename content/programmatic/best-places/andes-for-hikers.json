@@ -1,0 +1,166 @@
+{
+ "best_season": "May to September is the dry season in the central Andes; December to March for Patagonia.",
+ "country": "Multi-country",
+ "country_codes": [
+  "pe",
+  "bo",
+  "ar",
+  "cl",
+  "ec",
+  "co"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Andes",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Huaraz, Cusco, El Chaltén, Torres del Paine National Park, Cotopaxi National Park and Sorata. Huaraz comes first: a base for the Cordillera Blanca and its turquoise lakes.",
+   "question": "What are the best places in the Andes for hikers?"
+  },
+  {
+   "answer": "May to September is the dry season in the central Andes; December to March for Patagonia.",
+   "question": "When is the best time to visit Andes for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 5,616 km (3,490 mi) apart, between Torres del Paine National Park and Cotopaxi National Park. El Chaltén and Torres del Paine National Park are the closest pair, about 195 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Andes?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Andes plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Andes for hikers?"
+  }
+ ],
+ "h1": "Best Places in the Andes for Hikers",
+ "intro": "The Andes run the length of South America, with trails past glaciers, salt flats and Inca roads.",
+ "kind": "best-places",
+ "meta_description": "Best Places in the Andes for Hikers: Huaraz, Cusco, El Chaltén and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/andes-for-hikers",
+ "places": [
+  {
+   "area": "Ancash",
+   "geocoded_as": "Huaraz, Province of Huaraz, Ancash, 02001, Peru",
+   "lat": -9.52985,
+   "lon": -77.529,
+   "name": "Huaraz",
+   "osm": {
+    "class": "place",
+    "id": 272367389,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A base for the Cordillera Blanca and its turquoise lakes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cuzco, Distrito de Cusco, Province of Cusco, Cusco, 08001, Peru",
+   "lat": -13.51709,
+   "lon": -71.97854,
+   "name": "Cusco",
+   "osm": {
+    "class": "place",
+    "id": 59115290,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The start of trails toward Machu Picchu and Rainbow Mountain."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "El Chalten, Municipio de El Chaltén, Lago Argentino, Santa Cruz, Argentina",
+   "lat": -49.33196,
+   "lon": -72.88604,
+   "name": "El Chaltén",
+   "osm": {
+    "class": "boundary",
+    "id": 10312049,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Day hikes to Fitz Roy and Cerro Torre."
+  },
+  {
+   "area": "Magallanes and Chilean Antarctica Region",
+   "geocoded_as": "Torres del Paine, Provincia de Última Esperanza, Magallanes and Chilean Antarctica Region, 6170000, Chile",
+   "lat": -51.08272,
+   "lon": -72.92545,
+   "name": "Torres del Paine National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 1980641,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The W trek under granite towers."
+  },
+  {
+   "area": "Cotopaxi",
+   "geocoded_as": "Cotopaxi, Ecuador",
+   "lat": -0.82685,
+   "lon": -78.89378,
+   "name": "Cotopaxi National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 963072,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A volcano with high-altitude walks."
+  },
+  {
+   "area": "La Paz",
+   "geocoded_as": "Sorata, Provincia Larecaja, La Paz, Bolivia",
+   "lat": -15.77281,
+   "lon": -68.64993,
+   "name": "Sorata",
+   "osm": {
+    "class": "landuse",
+    "id": 517109684,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A Bolivian mountain town with long treks."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Andes"
+ },
+ "primary_query": "best places to hike in the andes",
+ "query_source": "autocomplete",
+ "region": "Andes",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "andes-for-hikers",
+ "source_hash": "4ac190de2328352a",
+ "suggested_page": "best-places-to-visit-in-andes-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in the Andes for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:53:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

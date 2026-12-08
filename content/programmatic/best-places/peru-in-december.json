@@ -1,0 +1,166 @@
+{
+ "best_season": "December is the start of the rainy season in the Andes, while the coast is warm and dry.",
+ "country": "Peru",
+ "country_codes": [
+  "pe"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Peru",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Lima, Paracas, Huacachina, Arequipa, Cusco and Mancora. Lima comes first: Food and a clifftop seafront.",
+   "question": "What are the best places to visit in Peru in December?"
+  },
+  {
+   "answer": "December is the start of the rainy season in the Andes, while the coast is warm and dry.",
+   "question": "What is Peru like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,709 km (1,062 mi) apart, between Arequipa and Mancora. Paracas and Huacachina are the closest pair, about 60 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Peru?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Peru plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Peru in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Peru in December",
+ "intro": "In December, Peru's dry coast and desert oases shine, while the mountains are greener and wetter.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Peru in December: Lima, Paracas, Huacachina and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/peru-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Lima, Province of Lima, Lima Metropolitan Area, Lima, 15001, Peru",
+   "lat": -12.04598,
+   "lon": -77.03059,
+   "name": "Lima",
+   "osm": {
+    "class": "place",
+    "id": 4289361265,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Food and a clifftop seafront."
+  },
+  {
+   "area": "Ica",
+   "geocoded_as": "Paracas, Province of Pisco, Ica, 11550, Peru",
+   "lat": -13.8341,
+   "lon": -76.24886,
+   "name": "Paracas",
+   "osm": {
+    "class": "place",
+    "id": 258308774,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Island boat trips and desert coast."
+  },
+  {
+   "area": "Ica",
+   "geocoded_as": "Huacachina, Comatrana, Huacachina, Ica, Province of Ica, Ica, Peru",
+   "lat": -14.08759,
+   "lon": -75.76306,
+   "name": "Huacachina",
+   "osm": {
+    "class": "natural",
+    "id": 764519102,
+    "kind": "oasis",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A desert oasis with dunes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Arequipa, Province of Arequipa, Arequipa, 04020, Peru",
+   "lat": -16.39887,
+   "lon": -71.53696,
+   "name": "Arequipa",
+   "osm": {
+    "class": "place",
+    "id": 253855157,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A white-stone colonial city."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cuzco, Distrito de Cusco, Province of Cusco, Cusco, 08001, Peru",
+   "lat": -13.51709,
+   "lon": -71.97854,
+   "name": "Cusco",
+   "osm": {
+    "class": "place",
+    "id": 59115290,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Christmas celebrations in the main square."
+  },
+  {
+   "area": "Piura",
+   "geocoded_as": "Máncora, Province of Talara, Piura, Peru",
+   "lat": -4.1552,
+   "lon": -81.00612,
+   "name": "Mancora",
+   "osm": {
+    "class": "boundary",
+    "id": 1986203,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Northern beaches."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Peru"
+ },
+ "primary_query": "best places to visit in peru in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "peru-in-december",
+ "source_hash": "bc9bdb04ba2c7186",
+ "suggested_page": "best-places-to-visit-in-peru-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Peru in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:47:04+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -20.1984472,
+   -0.0392818,
+   -84.6356535,
+   -68.6519906
+  ],
+  "region_query": "Peru",
+  "status": "verified"
+ }
+}

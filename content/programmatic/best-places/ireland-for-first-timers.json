@@ -1,0 +1,166 @@
+{
+ "best_season": "May to September for longer days.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Ireland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dublin, Galway, Cliffs of Moher, Killarney, Dingle and Kilkenny. Dublin comes first: Pubs, museums and history.",
+   "question": "What are the best places to visit in Ireland for first timers?"
+  },
+  {
+   "answer": "May to September for longer days.",
+   "question": "When is the best time to visit Ireland for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 301 km (187 mi) apart, between Dublin and Dingle. Galway and Cliffs of Moher are the closest pair, about 44 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ireland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ireland plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ireland for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Ireland for First Timers",
+ "intro": "A first trip to Ireland can link Dublin, the west coast and a famous drive.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Ireland for First Timers: Dublin, Galway, Cliffs of Moher and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/ireland-for-first-timers",
+ "places": [
+  {
+   "area": "Leinster",
+   "geocoded_as": "Dublin, County Dublin, Leinster, Ireland",
+   "lat": 53.34938,
+   "lon": -6.26056,
+   "name": "Dublin",
+   "osm": {
+    "class": "boundary",
+    "id": 1109531,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Pubs, museums and history."
+  },
+  {
+   "area": "Connacht",
+   "geocoded_as": "Galway, County Galway, Connacht, Ireland",
+   "lat": 53.27441,
+   "lon": -9.04906,
+   "name": "Galway",
+   "osm": {
+    "class": "boundary",
+    "id": 1390623,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Music and a lively center."
+  },
+  {
+   "area": "West Clare Municipal District",
+   "geocoded_as": "Cliffs of Moher, Ballysteen ED, West Clare Municipal District, County Clare, Munster, Ireland",
+   "lat": 52.95955,
+   "lon": -9.44401,
+   "name": "Cliffs of Moher",
+   "osm": {
+    "class": "natural",
+    "id": 228848010,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Dramatic sea cliffs."
+  },
+  {
+   "area": "Killarney Municipal District",
+   "geocoded_as": "Killarney, Killarney Municipal District, County Kerry, Munster, Ireland",
+   "lat": 52.05957,
+   "lon": -9.50532,
+   "name": "Killarney",
+   "osm": {
+    "class": "place",
+    "id": 14579951,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lakes and the Ring of Kerry."
+  },
+  {
+   "area": "Munster",
+   "geocoded_as": "Dingle, County Kerry, Munster, Ireland",
+   "lat": 52.14078,
+   "lon": -10.26872,
+   "name": "Dingle",
+   "osm": {
+    "class": "place",
+    "id": 14578391,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A harbor town with pubs, music and the Slea Head Drive."
+  },
+  {
+   "area": "Leinster",
+   "geocoded_as": "Kilkenny, County Kilkenny, Leinster, Ireland",
+   "lat": 52.65063,
+   "lon": -7.25144,
+   "name": "Kilkenny",
+   "osm": {
+    "class": "place",
+    "id": 5361973,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A medieval town."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Ireland"
+ },
+ "primary_query": "best places to visit in ireland for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "ireland-for-first-timers",
+ "source_hash": "e2ee19d1ae763f2c",
+ "suggested_page": "best-places-to-visit-in-ireland-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Ireland for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:02:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   51.222,
+   55.636,
+   -11.0133788,
+   -5.6582363
+  ],
+  "region_query": "Ireland",
+  "status": "verified"
+ }
+}

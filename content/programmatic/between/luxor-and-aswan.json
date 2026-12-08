@@ -1,0 +1,304 @@
+{
+ "best_season": "October to April.",
+ "country": "Egypt",
+ "country_codes": [
+  "eg"
+ ],
+ "end": {
+  "country_code": "eg",
+  "geocoded_as": "Aswan, 81511, Egypt",
+  "label": "Aswan",
+  "lat": 24.09107,
+  "lon": 32.89731,
+  "name": "Aswan",
+  "osm": {
+   "id": 1667671341,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Luxor, good stops are Esna, El Kab, Kom Ombo and Daraw. Esna comes first: the temple of Khnum, below street level.",
+   "question": "Where should I stop on the drive from Luxor to Aswan?"
+  },
+  {
+   "answer": "The most direct road route is about 214 km (133 mi), roughly 2 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 230 km (143 mi) and 3 h 20 min of driving.",
+   "question": "How long is the drive from Luxor to Aswan?"
+  },
+  {
+   "answer": "On this route, El Kab is the stop closest to halfway, about 100 km (62 mi) from Luxor by road.",
+   "question": "What is halfway between Luxor and Aswan?"
+  },
+  {
+   "answer": "October to April.",
+   "question": "When is the best time to drive from Luxor to Aswan?"
+  },
+  {
+   "answer": "Yes. Start from Luxor, set Aswan as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Luxor to Aswan road trip?"
+  }
+ ],
+ "h1": "Luxor to Aswan Road Trip",
+ "intro": "The drive from Luxor to Aswan follows the Nile past temples.",
+ "kind": "between",
+ "meta_description": "Luxor to Aswan Road Trip: Esna, El Kab, Kom Ombo and more. About 230 km with every stop, each leg mapped with drive times.",
+ "path": "/between/luxor-and-aswan",
+ "plan": {
+  "interests": "Road trip with stops: Esna, El Kab, Kom Ombo, Daraw",
+  "origin": "Luxor",
+  "travel_mode": "drive",
+  "where": "Aswan"
+ },
+ "primary_query": "luxor to aswan road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Edfu",
+   "reason": "name mismatch: Idfu City, Aswan, 81644, Egypt"
+  },
+  {
+   "name": "Gebel el-Silsila",
+   "reason": "no geocoder result"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 214403,
+  "direct_duration_s": 9420,
+  "distance_m": 230396,
+  "duration_s": 11923,
+  "geometry": [
+   [
+    32.6472,
+    25.7021
+   ],
+   [
+    32.6286,
+    25.6615
+   ],
+   [
+    32.5639,
+    25.6037
+   ],
+   [
+    32.5092,
+    25.5858
+   ],
+   [
+    32.4857,
+    25.5467
+   ],
+   [
+    32.5721,
+    25.3928
+   ],
+   [
+    32.5765,
+    25.3233
+   ],
+   [
+    32.5467,
+    25.3166
+   ],
+   [
+    32.5532,
+    25.2936
+   ],
+   [
+    32.5461,
+    25.3164
+   ],
+   [
+    32.5704,
+    25.3152
+   ],
+   [
+    32.5904,
+    25.2666
+   ],
+   [
+    32.8001,
+    25.119
+   ],
+   [
+    32.8789,
+    25.0556
+   ],
+   [
+    32.9052,
+    24.9725
+   ],
+   [
+    32.8816,
+    24.898
+   ],
+   [
+    32.944,
+    24.7283
+   ],
+   [
+    32.9493,
+    24.4763
+   ],
+   [
+    32.9247,
+    24.408
+   ],
+   [
+    32.9069,
+    24.2866
+   ],
+   [
+    32.8724,
+    24.231
+   ],
+   [
+    32.8973,
+    24.0911
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 59736,
+    "duration_s": 3073,
+    "from": "Luxor",
+    "to": "Esna"
+   },
+   {
+    "distance_m": 40555,
+    "duration_s": 2490,
+    "from": "Esna",
+    "to": "El Kab"
+   },
+   {
+    "distance_m": 82216,
+    "duration_s": 3911,
+    "from": "El Kab",
+    "to": "Kom Ombo"
+   },
+   {
+    "distance_m": 9172,
+    "duration_s": 590,
+    "from": "Kom Ombo",
+    "to": "Daraw"
+   },
+   {
+    "distance_m": 38717,
+    "duration_s": 1859,
+    "from": "Daraw",
+    "to": "Aswan"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "luxor-and-aswan",
+ "source_hash": "d791c4f4bd173cb0",
+ "start": {
+  "country_code": "eg",
+  "geocoded_as": "Luxor, 85951, Egypt",
+  "label": "Luxor",
+  "lat": 25.7021,
+  "lon": 32.64719,
+  "name": "Luxor",
+  "osm": {
+   "id": 1667671370,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Luxor",
+   "detour_m": 3874,
+   "geocoded_as": "Esna, Isna, Luxor, Egypt",
+   "lat": 25.29367,
+   "lon": 32.5532,
+   "name": "Esna",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 332074994,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "The temple of Khnum, below street level."
+  },
+  {
+   "area": "Aswan",
+   "detour_m": 2455,
+   "geocoded_as": "El Kab, Cairo, Aswan Eastern Desert Road, الشيخ علي, Aswan, 81748, Egypt",
+   "lat": 25.12028,
+   "lon": 32.79826,
+   "name": "El Kab",
+   "order": 2,
+   "osm": {
+    "class": "historic",
+    "id": 3294680786,
+    "kind": "ruins",
+    "type": "node"
+   },
+   "why": "Rock tombs with painted scenes."
+  },
+  {
+   "area": "Aswan",
+   "detour_m": 1651,
+   "geocoded_as": "Kawm Ombo, Aswan, 81611, Egypt",
+   "lat": 24.47625,
+   "lon": 32.94952,
+   "name": "Kom Ombo",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 332075185,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A double temple by the Nile."
+  },
+  {
+   "area": "Aswan",
+   "detour_m": 774,
+   "geocoded_as": "Daraw, Aswan, 81631, Egypt",
+   "lat": 24.40799,
+   "lon": 32.92467,
+   "name": "Daraw",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 332075242,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A camel market on set days."
+  }
+ ],
+ "suggested_page": "luxor-to-aswan-road-trip",
+ "supporting_queries": [],
+ "title": "Luxor to Aswan Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:27:56+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:28:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "December to March for snow, northern lights and Christmas markets.",
+ "country": "Sweden",
+ "country_codes": [
+  "se"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Sweden",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kiruna, Abisko, Jukkasjärvi, Åre, Stockholm and Luleå. Kiruna comes first: Northern lights and dog sledding.",
+   "question": "What are the best places to visit in Sweden in winter?"
+  },
+  {
+   "answer": "December to March for snow, northern lights and Christmas markets.",
+   "question": "What is Sweden like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,004 km (624 mi) apart, between Abisko and Stockholm. Kiruna and Jukkasjärvi are the closest pair, about 13 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sweden?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sweden plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sweden in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Sweden in Winter",
+ "intro": "Sweden in winter is about Arctic light, snow sports and cozy cities.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Sweden in Winter: Kiruna, Abisko, Jukkasjärvi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sweden-in-winter",
+ "places": [
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Kiruna, Kiruna kommun, Norrbotten County, 981 30, Sweden",
+   "lat": 67.84961,
+   "lon": 20.30625,
+   "name": "Kiruna",
+   "osm": {
+    "class": "place",
+    "id": 12245954798,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Northern lights and dog sledding."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Abisko, Kiruna kommun, Norrbotten County, 981 07, Sweden",
+   "lat": 68.35017,
+   "lon": 18.83001,
+   "name": "Abisko",
+   "osm": {
+    "class": "place",
+    "id": 388483157,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Clear aurora skies."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Jukkasjärvi, Kiruna kommun, Norrbotten County, Sweden",
+   "lat": 67.85038,
+   "lon": 20.6053,
+   "name": "Jukkasjärvi",
+   "osm": {
+    "class": "place",
+    "id": 311153967,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "The Icehotel, rebuilt each winter, with aurora and sled trips."
+  },
+  {
+   "area": "Jämtland County",
+   "geocoded_as": "Åre, Åre kommun, Jämtland County, 837 52, Sweden",
+   "lat": 63.40109,
+   "lon": 13.08222,
+   "name": "Åre",
+   "osm": {
+    "class": "place",
+    "id": 246008181,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Sweden's main ski resort."
+  },
+  {
+   "area": "Stockholm County",
+   "geocoded_as": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+   "lat": 59.32512,
+   "lon": 18.07109,
+   "name": "Stockholm",
+   "osm": {
+    "class": "place",
+    "id": 25929985,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Christmas markets."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Luleå, Luleå kommun, Norrbotten County, 971 28, Sweden",
+   "lat": 65.58312,
+   "lon": 22.14595,
+   "name": "Luleå",
+   "osm": {
+    "class": "place",
+    "id": 27559814,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A frozen archipelago."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Sweden"
+ },
+ "primary_query": "best places to visit in sweden in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "sweden-in-winter",
+ "source_hash": "93dd99711cd17326",
+ "suggested_page": "best-places-to-visit-in-sweden-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Sweden in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:16+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   55.1370957,
+   69.0599735,
+   10.5935025,
+   24.177685
+  ],
+  "region_query": "Sweden",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "July and August for the clubs; June and September for quieter bars.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Sardinia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Porto Cervo, Cagliari, Alghero, Villasimius, San Teodoro and Olbia. Porto Cervo comes first: Famous summer clubs.",
+   "question": "What are the best places in Sardinia for nightlife?"
+  },
+  {
+   "answer": "July and August for the clubs; June and September for quieter bars.",
+   "question": "When is the best time to visit Sardinia for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 221 km (137 mi) apart, between Porto Cervo and Villasimius. San Teodoro and Olbia are the closest pair, about 22 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sardinia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sardinia plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sardinia for nightlife?"
+  }
+ ],
+ "h1": "Best Places in Sardinia for Nightlife",
+ "intro": "Sardinia's nightlife is glamorous on the Costa Smeralda and relaxed in the towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Sardinia for Nightlife: Porto Cervo, Cagliari, Alghero and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sardinia-for-nightlife",
+ "places": [
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Porto Cervo, Alzachèna/Arzachena, Gallura Nord-Est Sardegna, Sardinia, Italy",
+   "lat": 41.1319,
+   "lon": 9.53536,
+   "name": "Porto Cervo",
+   "osm": {
+    "class": "place",
+    "id": 310145381,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Famous summer clubs."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Cagliari, Casteddu/Cagliari, Sardinia, Italy",
+   "lat": 39.2172,
+   "lon": 9.11331,
+   "name": "Cagliari",
+   "osm": {
+    "class": "boundary",
+    "id": 39837,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Bars in the old Marina quarter."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Alghero, Tàttari/Sassari, Sardinia, Italy",
+   "lat": 40.55873,
+   "lon": 8.31532,
+   "name": "Alghero",
+   "osm": {
+    "class": "boundary",
+    "id": 40581,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Bars along the sea walls."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Crabonaxa/Villasimius, Casteddu/Cagliari, Sardinia, 09049, Italy",
+   "lat": 39.14314,
+   "lon": 9.52085,
+   "name": "Villasimius",
+   "osm": {
+    "class": "boundary",
+    "id": 39814,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Beach bars in the south."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Santu Diadòru/San Teodoro, Gallura Nord-Est Sardegna, Sardinia, 07052, Italy",
+   "lat": 40.77164,
+   "lon": 9.67042,
+   "name": "San Teodoro",
+   "osm": {
+    "class": "boundary",
+    "id": 39373,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A lively summer town."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Olbia, Gallura Nord-Est Sardegna, Sardinia, 07026, Italy",
+   "lat": 40.92327,
+   "lon": 9.50274,
+   "name": "Olbia",
+   "osm": {
+    "class": "boundary",
+    "id": 40735,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A busy center in summer."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Sardinia, Italy"
+ },
+ "primary_query": "best places in sardinia for nightlife",
+ "query_source": "autocomplete",
+ "region": "Sardinia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "sardinia-for-nightlife",
+ "source_hash": "0a89d77cf7c20322",
+ "suggested_page": "best-places-to-visit-in-sardinia-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in Sardinia for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:57:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   38.8590846,
+   41.3131122,
+   8.1308446,
+   9.8293196
+  ],
+  "region_query": "Sardinia",
+  "status": "verified"
+ }
+}

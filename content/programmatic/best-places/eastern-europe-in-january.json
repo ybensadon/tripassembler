@@ -1,0 +1,167 @@
+{
+ "best_season": "January is cold and quiet, with ski resorts in full season.",
+ "country": "Multi-country",
+ "country_codes": [
+  "pl",
+  "cz",
+  "hu",
+  "ro",
+  "sk",
+  "bg",
+  "si"
+ ],
+ "criterion": "month-january",
+ "criterion_label": "in January",
+ "criterion_noun": "a January trip",
+ "destination": "Eastern Europe",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Prague, Budapest, Zakopane, Lake Bled, Bansko and Sinaia. Prague comes first: Quieter streets after the holidays.",
+   "question": "What are the best places to visit in Eastern Europe in January?"
+  },
+  {
+   "answer": "January is cold and quiet, with ski resorts in full season.",
+   "question": "What is Eastern Europe like in January?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,153 km (716 mi) apart, between Prague and Bansko. Budapest and Zakopane are the closest pair, about 209 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Eastern Europe?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Eastern Europe plan made for a January trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Eastern Europe in January?"
+  }
+ ],
+ "h1": "Best Places to Visit in Eastern Europe in January",
+ "intro": "January in Eastern Europe is a quiet month with snowy old towns and winter sports.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Eastern Europe in January: Prague, Budapest, Zakopane and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/eastern-europe-in-january",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Prague, Czechia",
+   "lat": 50.08747,
+   "lon": 14.42125,
+   "name": "Prague",
+   "osm": {
+    "class": "boundary",
+    "id": 435514,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Quieter streets after the holidays."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Budapest, Hungary",
+   "lat": 47.48185,
+   "lon": 19.14491,
+   "name": "Budapest",
+   "osm": {
+    "class": "boundary",
+    "id": 37244,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Warm thermal baths."
+  },
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Zakopane, Tatra County, Lesser Poland Voivodeship, Poland",
+   "lat": 49.27579,
+   "lon": 19.96928,
+   "name": "Zakopane",
+   "osm": {
+    "class": "boundary",
+    "id": 2838555,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Skiing in the Tatras."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bled, 4260, Slovenia",
+   "lat": 46.36842,
+   "lon": 14.11006,
+   "name": "Lake Bled",
+   "osm": {
+    "class": "place",
+    "id": 862116228,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Snow on the lake and castle."
+  },
+  {
+   "area": "Blagoevgrad",
+   "geocoded_as": "Bansko, Blagoevgrad, 2770, Bulgaria",
+   "lat": 41.83441,
+   "lon": 23.48417,
+   "name": "Bansko",
+   "osm": {
+    "class": "boundary",
+    "id": 21387786,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Skiing in the Pirin."
+  },
+  {
+   "area": "Prahova",
+   "geocoded_as": "Sinaia, Prahova, 106100, Romania",
+   "lat": 45.34554,
+   "lon": 25.54814,
+   "name": "Sinaia",
+   "osm": {
+    "class": "boundary",
+    "id": 10694434,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A palace and ski slopes."
+  }
+ ],
+ "plan": {
+  "when": "January",
+  "where": "Eastern Europe"
+ },
+ "primary_query": "best places to visit in eastern europe in january",
+ "query_source": "autocomplete",
+ "region": "Eastern Europe",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "eastern-europe-in-january",
+ "source_hash": "33d4af8f10b6b499",
+ "suggested_page": "best-places-to-visit-in-eastern-europe-in-january",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Eastern Europe in January | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:49:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

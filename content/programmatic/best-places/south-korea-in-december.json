@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cold and dry, with ski season starting and winter lights in the cities.",
+ "country": "South Korea",
+ "country_codes": [
+  "kr"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "South Korea",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Seoul, Busan, Pyeongchang, Jeonju, Gyeongju and Jeju Island. Seoul comes first: Winter lights and street food.",
+   "question": "What are the best places to visit in South Korea in December?"
+  },
+  {
+   "answer": "December is cold and dry, with ski season starting and winter lights in the cities.",
+   "question": "What is South Korea like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 464 km (289 mi) apart, between Pyeongchang and Jeju Island. Busan and Gyeongju are the closest pair, about 76 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in South Korea?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom South Korea plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to South Korea in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in South Korea in December",
+ "intro": "South Korea in December brings festive lights, hot food and the first snow on the mountains.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in South Korea in December: Seoul, Busan, Pyeongchang and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/south-korea-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Seoul, South Korea",
+   "lat": 37.56668,
+   "lon": 126.97829,
+   "name": "Seoul",
+   "osm": {
+    "class": "boundary",
+    "id": 2297418,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Winter lights and street food."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Busan, South Korea",
+   "lat": 35.17995,
+   "lon": 129.07524,
+   "name": "Busan",
+   "osm": {
+    "class": "boundary",
+    "id": 2396450,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Mild coastal weather."
+  },
+  {
+   "area": "Pyeongchang-gun",
+   "geocoded_as": "Pyeongchang-gun, Gangwon State, South Korea",
+   "lat": 37.3705,
+   "lon": 128.3903,
+   "name": "Pyeongchang",
+   "osm": {
+    "class": "boundary",
+    "id": 2529085,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Ski slopes and snowy mountain resorts that hosted the Winter Olympics."
+  },
+  {
+   "area": "Jeonbuk-do",
+   "geocoded_as": "Jeonju-si, Jeonbuk-do, South Korea",
+   "lat": 35.82376,
+   "lon": 127.14728,
+   "name": "Jeonju",
+   "osm": {
+    "class": "boundary",
+    "id": 7619919,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A hanok village and warm bibimbap."
+  },
+  {
+   "area": "North Gyeongsang",
+   "geocoded_as": "Gyeongju-si, North Gyeongsang, South Korea",
+   "lat": 35.85567,
+   "lon": 129.22488,
+   "name": "Gyeongju",
+   "osm": {
+    "class": "boundary",
+    "id": 7740688,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Royal tombs under frost."
+  },
+  {
+   "area": "Jeju",
+   "geocoded_as": "Jeju, South Korea",
+   "lat": 33.48877,
+   "lon": 126.49871,
+   "name": "Jeju Island",
+   "osm": {
+    "class": "boundary",
+    "id": 2398560,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Milder weather and tangerine farms."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "South Korea"
+ },
+ "primary_query": "best places to visit in south korea in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "south-korea-in-december",
+ "source_hash": "cb221182a93c4814",
+ "suggested_page": "best-places-to-visit-in-south-korea-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in South Korea in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:49:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   32.9104556,
+   38.61772,
+   124.3727348,
+   132.1236111
+  ],
+  "region_query": "South Korea",
+  "status": "verified"
+ }
+}

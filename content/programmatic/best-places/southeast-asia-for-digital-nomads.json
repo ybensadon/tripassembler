@@ -1,0 +1,165 @@
+{
+ "best_season": "Year-round; plan around the wet seasons, which vary across the region.",
+ "country": "Multi-country",
+ "country_codes": [
+  "th",
+  "vn",
+  "id",
+  "my",
+  "ph"
+ ],
+ "criterion": "digital-nomads",
+ "criterion_label": "for digital nomads",
+ "criterion_noun": "remote work",
+ "destination": "Southeast Asia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Chiang Mai, Canggu, Da Nang, Kuala Lumpur, Ho Chi Minh City and Siargao. Chiang Mai comes first: Many coworking spaces and a big nomad community.",
+   "question": "What are the best places in Southeast Asia for digital nomads?"
+  },
+  {
+   "answer": "Year-round; plan around the wet seasons, which vary across the region.",
+   "question": "When is the best time to visit Southeast Asia for digital nomads?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,527 km (2,192 mi) apart, between Chiang Mai and Canggu. Da Nang and Ho Chi Minh City are the closest pair, about 611 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Southeast Asia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Southeast Asia plan made for remote work, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Southeast Asia for digital nomads?"
+  }
+ ],
+ "h1": "Best Places in Southeast Asia for Digital Nomads",
+ "intro": "Southeast Asia has some of the world's busiest digital nomad hubs, with coworking spaces and low costs.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Southeast Asia for Digital Nomads: Chiang Mai, Canggu, Da Nang and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/southeast-asia-for-digital-nomads",
+ "places": [
+  {
+   "area": "Mueang Chiang Mai District",
+   "geocoded_as": "Chiang Mai City Municipality, Fa Ham, Mueang Chiang Mai District, Chiang Mai Province, Thailand",
+   "lat": 18.78828,
+   "lon": 98.98588,
+   "name": "Chiang Mai",
+   "osm": {
+    "class": "boundary",
+    "id": 18271830,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Many coworking spaces and a big nomad community."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Canggu, North Kuta, Badung, Bali, 80363, Indonesia",
+   "lat": -8.6399,
+   "lon": 115.1436,
+   "name": "Canggu",
+   "osm": {
+    "class": "boundary",
+    "id": 17840125,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Surf in the morning and work in cafés."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Đà Nẵng, Vietnam",
+   "lat": 16.0685,
+   "lon": 108.22402,
+   "name": "Da Nang",
+   "osm": {
+    "class": "boundary",
+    "id": 1891418,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A beach city with good internet."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kuala Lumpur, Malaysia",
+   "lat": 3.1517,
+   "lon": 101.69424,
+   "name": "Kuala Lumpur",
+   "osm": {
+    "class": "boundary",
+    "id": 2939672,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A modern city with fast connections."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ho Chi Minh City, Vietnam",
+   "lat": 10.77373,
+   "lon": 106.7166,
+   "name": "Ho Chi Minh City",
+   "osm": {
+    "class": "boundary",
+    "id": 1973756,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A big, buzzing city with cafés."
+  },
+  {
+   "area": "Surigao del Norte",
+   "geocoded_as": "Siargao, Surigao del Norte, Caraga, Philippines",
+   "lat": 9.90376,
+   "lon": 126.05074,
+   "name": "Siargao",
+   "osm": {
+    "class": "place",
+    "id": 4480162,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Island life with a growing remote work scene."
+  }
+ ],
+ "plan": {
+  "interests": "remote work, coworking, longer stays",
+  "where": "Southeast Asia"
+ },
+ "primary_query": "best places in southeast asia for digital nomads",
+ "query_source": "autocomplete",
+ "region": "Southeast Asia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "southeast-asia-for-digital-nomads",
+ "source_hash": "00b9201a1bb946eb",
+ "suggested_page": "best-places-to-visit-in-southeast-asia-for-digital-nomads",
+ "supporting_queries": [],
+ "title": "Best Places in Southeast Asia for Digital Nomads | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:55:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

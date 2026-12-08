@@ -1,0 +1,155 @@
+{
+ "best_season": "June and September for warm sea with fewer crowds than August.",
+ "country": "Albania",
+ "country_codes": [
+  "al"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Albanian Riviera",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Ksamil, Himara, Dhermi, Saranda and Llogara Pass. Ksamil comes first: Small islands and clear water a short swim from the shore.",
+   "question": "What are the best places to visit on the Albanian Riviera?"
+  },
+  {
+   "answer": "June and September for warm sea with fewer crowds than August.",
+   "question": "When is the best time to visit Albanian Riviera?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 61 km (38 mi) apart, between Ksamil and Llogara Pass. Dhermi and Llogara Pass are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Albanian Riviera?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Albanian Riviera plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Albanian Riviera?"
+  }
+ ],
+ "h1": "Best Places to Visit on the Albanian Riviera",
+ "intro": "The Albanian Riviera runs south from the Llogara Pass, with clear water, beach villages and old hill towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit on the Albanian Riviera: Ksamil, Himara, Dhermi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/albanian-riviera",
+ "places": [
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Ksamil, Bashkia Sarandë, Vlorë County, 9706, Albania",
+   "lat": 39.77014,
+   "lon": 20.00379,
+   "name": "Ksamil",
+   "osm": {
+    "class": "boundary",
+    "id": 1255537,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Small islands and clear water a short swim from the shore."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Himarë, Bashkia Himarë, Vlorë County, 9425, Albania",
+   "lat": 40.10216,
+   "lon": 19.7473,
+   "name": "Himara",
+   "osm": {
+    "class": "boundary",
+    "id": 1255539,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A beach town with an old castle village above."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Dhërmi, Himarë, Bashkia Himarë, Vlorë County, 9425, Albania",
+   "lat": 40.1512,
+   "lon": 19.64141,
+   "name": "Dhermi",
+   "osm": {
+    "class": "place",
+    "id": 713605581,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "White pebble beaches below the mountains."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Saranda, Bashkia Sarandë, Vlorë County, 9701, Albania",
+   "lat": 39.87522,
+   "lon": 20.00653,
+   "name": "Saranda",
+   "osm": {
+    "class": "boundary",
+    "id": 1255541,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A seaside town with a long promenade."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Llogara National Park, Orikum, Bashkia Vlorë, Vlorë County, 9426, Albania",
+   "lat": 40.21302,
+   "lon": 19.5753,
+   "name": "Llogara Pass",
+   "osm": {
+    "class": "boundary",
+    "id": 359638411,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A mountain pass with views down the coast."
+  }
+ ],
+ "plan": {
+  "where": "Albanian Riviera, Albania"
+ },
+ "primary_query": "best places to visit in albanian riviera",
+ "query_source": "autocomplete",
+ "region": "Albanian Riviera",
+ "rejected_candidates": [
+  {
+   "name": "Butrint",
+   "reason": "name mismatch: Buthrotum, SH81, Xarrë, Bashkia Konispol, Vlorë County, 9706"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "albanian-riviera",
+ "source_hash": "4d80a1480c96299c",
+ "suggested_page": "best-places-to-visit-in-albanian-riviera",
+ "supporting_queries": [],
+ "title": "Best Places to Visit on the Albanian Riviera | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:45:28+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   39.6448625,
+   40.6633606,
+   19.2639861,
+   20.3220807
+  ],
+  "region_query": "Vlorë County",
+  "status": "verified"
+ }
+}

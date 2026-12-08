@@ -1,0 +1,165 @@
+{
+ "best_season": "June to September for open steppe roads and festivals.",
+ "country": "Mongolia",
+ "country_codes": [
+  "mn"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Mongolia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ulaanbaatar, Terelj, Karakorum, Khövsgöl Lake, Gobi Desert and Hustai National Park. Ulaanbaatar comes first: the capital and a base.",
+   "question": "What are the best places to visit in Mongolia?"
+  },
+  {
+   "answer": "June to September for open steppe roads and festivals.",
+   "question": "When is the best time to visit Mongolia?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 676 km (420 mi) apart, between Karakorum and Khövsgöl Lake. Ulaanbaatar and Terelj are the closest pair, about 38 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mongolia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mongolia plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mongolia?"
+  }
+ ],
+ "h1": "Best Places to Visit in Mongolia",
+ "intro": "Mongolia is wide open, with steppe, deserts and lakes far apart.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Mongolia: Ulaanbaatar, Terelj, Karakorum and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/mongolia",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Ulaanbaatar, Mongolia",
+   "lat": 47.91847,
+   "lon": 106.9177,
+   "name": "Ulaanbaatar",
+   "osm": {
+    "class": "boundary",
+    "id": 270090,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital and a base."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gorkhi-Terelj National Park, 12770, Mongolia",
+   "lat": 47.88843,
+   "lon": 107.42282,
+   "name": "Terelj",
+   "osm": {
+    "class": "boundary",
+    "id": 455178739,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Rocky hills near the city."
+  },
+  {
+   "area": "Övörkhangai",
+   "geocoded_as": "Kharkhorin, Övörkhangai, Mongolia",
+   "lat": 47.15498,
+   "lon": 103.06491,
+   "name": "Karakorum",
+   "osm": {
+    "class": "boundary",
+    "id": 7297912,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The old capital and a monastery."
+  },
+  {
+   "area": "Dornogovi",
+   "geocoded_as": "Khovsgol, Dornogovi, Mongolia",
+   "lat": 43.43917,
+   "lon": 109.91226,
+   "name": "Khövsgöl Lake",
+   "osm": {
+    "class": "boundary",
+    "id": 7304614,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A clear northern lake."
+  },
+  {
+   "area": "Ömnögovi",
+   "geocoded_as": "Gobi Desert, Khanbogd, Ömnögovi, Mongolia",
+   "lat": 43.0,
+   "lon": 107.0,
+   "name": "Gobi Desert",
+   "osm": {
+    "class": "natural",
+    "id": 5329390721,
+    "kind": "desert",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Dunes and cliffs in the south."
+  },
+  {
+   "area": "Töv",
+   "geocoded_as": "Hustai National Park, Bayankhangai, Töv, Mongolia",
+   "lat": 47.6935,
+   "lon": 105.88555,
+   "name": "Hustai National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 5973193,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Steppe hills where reintroduced Przewalski's horses roam, an easy trip from Ulaanbaatar."
+  }
+ ],
+ "plan": {
+  "where": "Mongolia"
+ },
+ "primary_query": "best places to visit in mongolia",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "mongolia",
+ "source_hash": "c01a4c6e99c666f7",
+ "suggested_page": "best-places-to-visit-in-mongolia",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Mongolia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:44:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.5800276,
+   52.1489747,
+   87.7345852,
+   119.9322079
+  ],
+  "region_query": "Mongolia",
+  "status": "verified"
+ }
+}

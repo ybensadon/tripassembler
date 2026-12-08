@@ -1,0 +1,181 @@
+{
+ "best_season": "April to October for longer opening hours; memorial sites are open most of the year.",
+ "country": "Germany",
+ "country_codes": [
+  "de"
+ ],
+ "criterion": "history-culture",
+ "criterion_label": "for ww2 history",
+ "criterion_noun": "history lovers",
+ "destination": "Germany",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Berlin, Nuremberg, Dachau, Munich, Dresden, Berchtesgaden and Peenemünde. Berlin comes first: the Topography of Terror, the Memorial to the Murdered Jews of Europe and the Reichstag.",
+   "question": "Where to go in Germany for ww2 history?"
+  },
+  {
+   "answer": "April to October for longer opening hours; memorial sites are open most of the year.",
+   "question": "When is the best time to visit Germany for ww2 history?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 725 km (451 mi) apart, between Berchtesgaden and Peenemünde. Dachau and Munich are the closest pair, about 17 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Germany?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Germany plan made for history lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Germany for ww2 history?"
+  }
+ ],
+ "h1": "Where to Go in Germany for WW2 History",
+ "intro": "Germany documents its Second World War and Nazi past openly, with memorials, documentation centres and rebuilt cities.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Germany for WW2 History: Berlin, Nuremberg, Dachau and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/germany-for-history-lovers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Berlin, Germany",
+   "lat": 52.51739,
+   "lon": 13.39513,
+   "name": "Berlin",
+   "osm": {
+    "class": "boundary",
+    "id": 62422,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Topography of Terror, the Memorial to the Murdered Jews of Europe and the Reichstag."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Nuremberg, Bavaria, Germany",
+   "lat": 49.45387,
+   "lon": 11.0773,
+   "name": "Nuremberg",
+   "osm": {
+    "class": "boundary",
+    "id": 62780,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The Nazi Party Rally Grounds documentation centre and Courtroom 600 of the Nuremberg trials."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Dachau Concentration Camp Memorial Site, Alte Römerstraße, Würmmühle, Dachau, Landkreis Dachau, Bavaria, 85221, Germany",
+   "lat": 48.27043,
+   "lon": 11.4683,
+   "name": "Dachau",
+   "osm": {
+    "class": "historic",
+    "id": 25503679,
+    "kind": "memorial",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "The memorial site of the first Nazi concentration camp, near Munich."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Munich, Bavaria, Germany",
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "osm": {
+    "class": "boundary",
+    "id": 62428,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The NS-Dokumentationszentrum on the site of the former Nazi party headquarters."
+  },
+  {
+   "area": "Saxony",
+   "geocoded_as": "Dresden, Saxony, Germany",
+   "lat": 51.04933,
+   "lon": 13.73814,
+   "name": "Dresden",
+   "osm": {
+    "class": "boundary",
+    "id": 191645,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The Frauenkirche, rebuilt after the 1945 bombing, at the heart of the old town."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Obersalzberg, Berchtesgaden, Landkreis Berchtesgadener Land, Bavaria, 83471, Germany",
+   "lat": 47.6307,
+   "lon": 13.04177,
+   "name": "Berchtesgaden",
+   "osm": {
+    "class": "place",
+    "id": 476445399,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "The Obersalzberg documentation centre and the Eagle's Nest above the valley."
+  },
+  {
+   "area": "Mecklenburg-Vorpommern",
+   "geocoded_as": "Peenemünde, Usedom-Nord, Vorpommern-Greifswald, Mecklenburg-Vorpommern, 17449, Germany",
+   "lat": 54.13559,
+   "lon": 13.77305,
+   "name": "Peenemünde",
+   "osm": {
+    "class": "boundary",
+    "id": 1432804,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A technical museum at the former rocket research site on Usedom."
+  }
+ ],
+ "plan": {
+  "interests": "history, culture",
+  "where": "Germany"
+ },
+ "primary_query": "where to go in germany for ww2 history",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "germany-for-history-lovers",
+ "source_hash": "740b9d8f4c834c5a",
+ "suggested_page": "best-places-to-visit-in-germany-for-history-lovers",
+ "supporting_queries": [],
+ "title": "Where to Go in Germany for WW2 History | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T20:00:02+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   47.2701114,
+   55.099161,
+   5.8663153,
+   15.0419309
+  ],
+  "region_query": "Germany",
+  "status": "verified"
+ }
+}

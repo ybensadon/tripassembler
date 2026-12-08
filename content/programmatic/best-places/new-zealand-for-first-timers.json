@@ -1,0 +1,166 @@
+{
+ "best_season": "December to March for summer.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "New Zealand",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Queenstown, Rotorua, Milford Sound, Auckland, Wanaka and Aoraki / Mount Cook. Queenstown comes first: Adventure and lakes.",
+   "question": "What are the best places to visit in New Zealand for first timers?"
+  },
+  {
+   "answer": "December to March for summer.",
+   "question": "When is the best time to visit New Zealand for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,043 km (648 mi) apart, between Queenstown and Auckland. Queenstown and Wanaka are the closest pair, about 53 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in New Zealand?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom New Zealand plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to New Zealand for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in New Zealand for First Timers",
+ "intro": "A first New Zealand trip usually links both islands' highlights.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in New Zealand for First Timers: Queenstown, Rotorua and more, with why each fits, a map and when to go.",
+ "path": "/best-places/new-zealand-for-first-timers",
+ "places": [
+  {
+   "area": "Otago",
+   "geocoded_as": "Queenstown, Queenstown-Lakes District, Otago, 9348, New Zealand",
+   "lat": -45.03219,
+   "lon": 168.661,
+   "name": "Queenstown",
+   "osm": {
+    "class": "place",
+    "id": 175734291,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Adventure and lakes."
+  },
+  {
+   "area": "Bay of Plenty",
+   "geocoded_as": "Rotorua, Rotorua Lakes District, Bay of Plenty, New Zealand",
+   "lat": -38.13607,
+   "lon": 176.25254,
+   "name": "Rotorua",
+   "osm": {
+    "class": "place",
+    "id": 1447662046,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Geysers and culture."
+  },
+  {
+   "area": "Southland",
+   "geocoded_as": "Milford Sound, Fiordland Community, Southland, New Zealand",
+   "lat": -44.61902,
+   "lon": 167.86876,
+   "name": "Milford Sound",
+   "osm": {
+    "class": "natural",
+    "id": 10706231,
+    "kind": "bay",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Fjord cruises past waterfalls and steep cliffs."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Auckland, Waitematā, Auckland, 1010, New Zealand",
+   "lat": -36.85209,
+   "lon": 174.76318,
+   "name": "Auckland",
+   "osm": {
+    "class": "place",
+    "id": 292806332,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A harbor city with ferries, volcanic cones and beaches."
+  },
+  {
+   "area": "Otago",
+   "geocoded_as": "Wānaka, Queenstown-Lakes District, Otago, 9305, New Zealand",
+   "lat": -44.69417,
+   "lon": 169.13646,
+   "name": "Wanaka",
+   "osm": {
+    "class": "place",
+    "id": 175803613,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Lake views, mountain walks and a calmer pace than Queenstown."
+  },
+  {
+   "area": "Canterbury",
+   "geocoded_as": "Aoraki / Mount Cook, Mackenzie District, Canterbury, New Zealand",
+   "lat": -43.595,
+   "lon": 170.14217,
+   "name": "Aoraki / Mount Cook",
+   "osm": {
+    "class": "natural",
+    "id": 2625064349,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "The highest peak."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "New Zealand"
+ },
+ "primary_query": "best places to visit in new zealand for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "new-zealand-for-first-timers",
+ "source_hash": "f5e1ad2064bb38ae",
+ "suggested_page": "best-places-to-visit-in-new-zealand-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in New Zealand for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -52.8213687,
+   -29.0303303,
+   -179.059153,
+   179.3643594
+  ],
+  "region_query": "New Zealand",
+  "status": "verified"
+ }
+}

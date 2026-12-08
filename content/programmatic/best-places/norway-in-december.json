@@ -1,0 +1,166 @@
+{
+ "best_season": "December is dark in the north with the aurora; the south has short days and Christmas markets.",
+ "country": "Norway",
+ "country_codes": [
+  "no"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Norway",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tromsø, Oslo, Bergen, Alta, Lofoten and Lillehammer. Tromsø comes first: Northern lights and dog sledding.",
+   "question": "What are the best places to visit in Norway in December?"
+  },
+  {
+   "answer": "December is dark in the north with the aurora; the south has short days and Christmas markets.",
+   "question": "What is Norway like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,344 km (835 mi) apart, between Bergen and Alta. Oslo and Lofoten are the closest pair, about 105 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Norway?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Norway plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Norway in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Norway in December",
+ "intro": "Norway in December is northern lights, snowy fjords and Christmas lights.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Norway in December: Tromsø, Oslo, Bergen and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/norway-in-december",
+ "places": [
+  {
+   "area": "Troms",
+   "geocoded_as": "Tromsø, Troms, Norway",
+   "lat": 69.65163,
+   "lon": 18.95586,
+   "name": "Tromsø",
+   "osm": {
+    "class": "boundary",
+    "id": 407754,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Northern lights and dog sledding."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Oslo, Norway",
+   "lat": 59.91333,
+   "lon": 10.73897,
+   "name": "Oslo",
+   "osm": {
+    "class": "boundary",
+    "id": 406091,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Christmas markets and museums."
+  },
+  {
+   "area": "Vestland",
+   "geocoded_as": "Bergen, Vestland, Norway",
+   "lat": 60.39431,
+   "lon": 5.32592,
+   "name": "Bergen",
+   "osm": {
+    "class": "boundary",
+    "id": 404159,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A gingerbread town exhibit in December and harbor lights on the old wharf."
+  },
+  {
+   "area": "Finnmark",
+   "geocoded_as": "Alta, Finnmark, Norway",
+   "lat": 69.9666,
+   "lon": 23.27333,
+   "name": "Alta",
+   "osm": {
+    "class": "boundary",
+    "id": 406659,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Long dark nights for aurora watching, plus husky rides and a seasonal ice hotel nearby."
+  },
+  {
+   "area": "Telemark",
+   "geocoded_as": "Lofoten, Notodden, Telemark, Norway",
+   "lat": 59.83031,
+   "lon": 8.86105,
+   "name": "Lofoten",
+   "osm": {
+    "class": "landuse",
+    "id": 1415520006,
+    "kind": "recreation_ground",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Snowy peaks over fishing villages."
+  },
+  {
+   "area": "Innlandet",
+   "geocoded_as": "Lillehammer, Innlandet, Norway",
+   "lat": 61.13334,
+   "lon": 10.42659,
+   "name": "Lillehammer",
+   "osm": {
+    "class": "boundary",
+    "id": 412416,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Skiing and winter sports."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Norway"
+ },
+ "primary_query": "best places to visit in norway in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "norway-in-december",
+ "source_hash": "4edd513f646f9814",
+ "suggested_page": "best-places-to-visit-in-norway-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Norway in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:50:09+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -54.654,
+   81.0280176,
+   -9.6846279,
+   34.6889114
+  ],
+  "region_query": "Norway",
+  "status": "verified"
+ }
+}

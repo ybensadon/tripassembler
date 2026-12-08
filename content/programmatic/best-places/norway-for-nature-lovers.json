@@ -1,0 +1,166 @@
+{
+ "best_season": "June to August for fjords and hiking; winter for auroras.",
+ "country": "Norway",
+ "country_codes": [
+  "no"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Norway",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Geirangerfjord, Lofoten, Jotunheimen, Preikestolen, Senja and Jostedalsbreen. Geirangerfjord comes first: a famous fjord with waterfalls dropping from steep cliffs.",
+   "question": "What are the best places in Norway for nature lovers?"
+  },
+  {
+   "answer": "June to August for fjords and hiking; winter for auroras.",
+   "question": "When is the best time to visit Norway for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,266 km (787 mi) apart, between Preikestolen and Senja. Geirangerfjord and Jostedalsbreen are the closest pair, about 54 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Norway?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Norway plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Norway for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Norway for Nature Lovers",
+ "intro": "Norway's nature is fjords, glaciers and Arctic islands.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Norway for Nature Lovers: Geirangerfjord, Lofoten, Jotunheimen and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/norway-for-nature-lovers",
+ "places": [
+  {
+   "area": "Møre og Romsdal",
+   "geocoded_as": "Geiranger, Stranda, Møre og Romsdal, 6216, Norway",
+   "lat": 62.10063,
+   "lon": 7.2059,
+   "name": "Geirangerfjord",
+   "osm": {
+    "class": "place",
+    "id": 85999901,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A famous fjord with waterfalls dropping from steep cliffs."
+  },
+  {
+   "area": "Telemark",
+   "geocoded_as": "Lofoten, Notodden, Telemark, Norway",
+   "lat": 59.83031,
+   "lon": 8.86105,
+   "name": "Lofoten",
+   "osm": {
+    "class": "landuse",
+    "id": 1415520006,
+    "kind": "recreation_ground",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Peaks above fishing villages."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jotunheimen, Norway",
+   "lat": 61.55292,
+   "lon": 8.53071,
+   "name": "Jotunheimen",
+   "osm": {
+    "class": "natural",
+    "id": 8512564,
+    "kind": "mountain_range",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Norway's highest peaks."
+  },
+  {
+   "area": "Rogaland",
+   "geocoded_as": "Pulpit Rock, Strand, Rogaland, Norway",
+   "lat": 58.98683,
+   "lon": 6.18897,
+   "name": "Preikestolen",
+   "osm": {
+    "class": "natural",
+    "id": 825261592,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A cliff above the fjord."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Senja, Norway",
+   "lat": 69.30398,
+   "lon": 17.45908,
+   "name": "Senja",
+   "osm": {
+    "class": "place",
+    "id": 4106830,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A wild Arctic island."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jostedalsbreen nasjonalpark, Norway",
+   "lat": 61.63519,
+   "lon": 6.92714,
+   "name": "Jostedalsbreen",
+   "osm": {
+    "class": "boundary",
+    "id": 269940,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Mainland Europe's largest glacier, with guided ice walks."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Norway"
+ },
+ "primary_query": "best places to visit in norway for nature",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "norway-for-nature-lovers",
+ "source_hash": "06ba7c998ba2e143",
+ "suggested_page": "best-places-to-visit-in-norway-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Norway for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -54.654,
+   81.0280176,
+   -9.6846279,
+   34.6889114
+  ],
+  "region_query": "Norway",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "best_season": "December to March, with good snow most winters and sunny days.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "skiing",
+ "criterion_label": "for skiing",
+ "criterion_noun": "a ski trip",
+ "destination": "Dolomites",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Val Gardena, Cortina d'Ampezzo, Alta Badia, Val di Fassa, Arabba and Kronplatz. Val Gardena comes first: a big part of the Sella Ronda circuit.",
+   "question": "What are the best places in the Dolomites for skiing?"
+  },
+  {
+   "answer": "December to March, with good snow most winters and sunny days.",
+   "question": "When is the best time to visit Dolomites for skiing?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 38 km (24 mi) apart, between Val di Fassa and Kronplatz. Alta Badia and Arabba are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Dolomites?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Dolomites plan made for a ski trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Dolomites for skiing?"
+  }
+ ],
+ "h1": "Best Places in the Dolomites for Skiing",
+ "intro": "The Dolomites have huge linked ski areas, with runs between valleys and mountain huts.",
+ "kind": "best-places",
+ "meta_description": "Best Places in the Dolomites for Skiing: Val Gardena, Cortina d'Ampezzo, Alta Badia and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/dolomites-for-skiing",
+ "places": [
+  {
+   "area": "Trentino – Alto Adige/Südtirol",
+   "geocoded_as": "Gherdëina - Grödnertal - Val Gardena, Urtijëi - St. Ulrich - Ortisei, Salten-Schlern - Salto-Sciliar, South Tyrol, Trentino – Alto Adige/Südtirol, Italy",
+   "lat": 46.57603,
+   "lon": 11.64831,
+   "name": "Val Gardena",
+   "osm": {
+    "class": "natural",
+    "id": 338449531,
+    "kind": "valley",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A big part of the Sella Ronda circuit."
+  },
+  {
+   "area": "Veneto",
+   "geocoded_as": "Cortina d'Ampezzo, Belluno, Veneto, 32043, Italy",
+   "lat": 46.56851,
+   "lon": 12.13232,
+   "name": "Cortina d'Ampezzo",
+   "osm": {
+    "class": "boundary",
+    "id": 47235,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A classic resort under sharp peaks."
+  },
+  {
+   "area": "Trentino – Alto Adige/Südtirol",
+   "geocoded_as": "Alta Badia, Badia - Abtei, Pustertal - Val Pusteria, South Tyrol, Trentino – Alto Adige/Südtirol, Italy",
+   "lat": 46.56467,
+   "lon": 11.91022,
+   "name": "Alta Badia",
+   "osm": {
+    "class": "landuse",
+    "id": 12342024,
+    "kind": "winter_sports",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Easy slopes and huts with good food."
+  },
+  {
+   "area": "Trentino – Alto Adige/Südtirol",
+   "geocoded_as": "Val di Fassa, San Giovanni di Fassa - Sèn Jan, Comun General de Fascia, Provincia di Trento, Trentino – Alto Adige/Südtirol, Italy",
+   "lat": 46.44897,
+   "lon": 11.6987,
+   "name": "Val di Fassa",
+   "osm": {
+    "class": "natural",
+    "id": 338438408,
+    "kind": "valley",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Linked runs and Marmolada access."
+  },
+  {
+   "area": "Veneto",
+   "geocoded_as": "Arabba, Livinallongo del Col di Lana, Belluno, Veneto, 32022, Italy",
+   "lat": 46.49718,
+   "lon": 11.87409,
+   "name": "Arabba",
+   "osm": {
+    "class": "place",
+    "id": 304300272,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Steep runs for strong skiers."
+  },
+  {
+   "area": "Trentino – Alto Adige/Südtirol",
+   "geocoded_as": "Kronplatz - Plan de Corones, Marèo - Enneberg - Marebbe, Pustertal - Val Pusteria, South Tyrol, Trentino – Alto Adige/Südtirol, 39030, Italy",
+   "lat": 46.73878,
+   "lon": 11.95831,
+   "name": "Kronplatz",
+   "osm": {
+    "class": "natural",
+    "id": 283551177,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A domed mountain with lifts on every side."
+  }
+ ],
+ "plan": {
+  "interests": "skiing",
+  "when": "Winter",
+  "where": "Dolomites, Italy"
+ },
+ "primary_query": "best towns in dolomites for skiing",
+ "query_source": "autocomplete",
+ "region": "Dolomites",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "dolomites-for-skiing",
+ "source_hash": "f38abbf4a7593982",
+ "suggested_page": "best-places-to-visit-in-dolomites-for-skiing",
+ "supporting_queries": [],
+ "title": "Best Places in the Dolomites for Skiing | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:56:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.7731226,
+   46.8160366,
+   11.3887057,
+   12.5475598
+  ],
+  "region_query": "Dolomites",
+  "status": "verified"
+ }
+}

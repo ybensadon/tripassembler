@@ -1,0 +1,284 @@
+{
+ "best_season": "March to May and October to November.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Austin, Travis County, Texas, United States",
+  "label": "Austin",
+  "lat": 30.26493,
+  "lon": -97.74741,
+  "name": "Austin",
+  "osm": {
+   "id": 113314,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Dallas, good stops are Waxahachie, West, Waco and Salado. Waxahachie comes first: a historic courthouse.",
+   "question": "Where should I stop on the drive from Dallas to Austin?"
+  },
+  {
+   "answer": "The most direct road route is about 314 km (195 mi), roughly 3 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 318 km (198 mi) and 3 h 50 min of driving.",
+   "question": "How long is the drive from Dallas to Austin?"
+  },
+  {
+   "answer": "On this route, Waco is the stop closest to halfway, about 153 km (95 mi) from Dallas by road.",
+   "question": "What is halfway between Dallas and Austin?"
+  },
+  {
+   "answer": "March to May and October to November.",
+   "question": "When is the best time to drive from Dallas to Austin?"
+  },
+  {
+   "answer": "Yes. Start from Dallas, set Austin as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Dallas to Austin road trip?"
+  }
+ ],
+ "h1": "Dallas to Austin Road Trip Stops",
+ "intro": "The I-35 drive from Dallas to Austin passes kolache shops and college towns.",
+ "kind": "between",
+ "meta_description": "Dallas to Austin Road Trip Stops: Waxahachie, West, Waco and more. About 318 km with every stop, each leg mapped with drive times.",
+ "path": "/between/dallas-and-austin",
+ "plan": {
+  "interests": "Road trip with stops: Waxahachie, West, Waco, Salado",
+  "origin": "Dallas",
+  "travel_mode": "drive",
+  "where": "Austin"
+ },
+ "primary_query": "road trip stops from dallas to austin",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Hillsboro",
+   "reason": "detour 6293 km off the A-to-B route (limit 78 km)"
+  },
+  {
+   "name": "Georgetown",
+   "reason": "detour 2835 km off the A-to-B route (limit 78 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 313965,
+  "direct_duration_s": 12474,
+  "distance_m": 318197,
+  "duration_s": 13857,
+  "geometry": [
+   [
+    -96.7968,
+    32.7759
+   ],
+   [
+    -96.8303,
+    32.7118
+   ],
+   [
+    -96.8223,
+    32.4972
+   ],
+   [
+    -96.8439,
+    32.3945
+   ],
+   [
+    -96.9113,
+    32.1733
+   ],
+   [
+    -97.0943,
+    32.054
+   ],
+   [
+    -97.1195,
+    31.9675
+   ],
+   [
+    -97.0816,
+    31.8785
+   ],
+   [
+    -97.0931,
+    31.8034
+   ],
+   [
+    -97.0958,
+    31.6278
+   ],
+   [
+    -97.1325,
+    31.5545
+   ],
+   [
+    -97.3339,
+    31.1293
+   ],
+   [
+    -97.4658,
+    31.0475
+   ],
+   [
+    -97.5372,
+    30.9468
+   ],
+   [
+    -97.6902,
+    30.6374
+   ],
+   [
+    -97.6716,
+    30.3918
+   ],
+   [
+    -97.7476,
+    30.2649
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 44549,
+    "duration_s": 2212,
+    "from": "Dallas",
+    "to": "Waxahachie"
+   },
+   {
+    "distance_m": 78078,
+    "duration_s": 3250,
+    "from": "Waxahachie",
+    "to": "West"
+   },
+   {
+    "distance_m": 30746,
+    "duration_s": 1482,
+    "from": "West",
+    "to": "Waco"
+   },
+   {
+    "distance_m": 81880,
+    "duration_s": 3352,
+    "from": "Waco",
+    "to": "Salado"
+   },
+   {
+    "distance_m": 82943,
+    "duration_s": 3562,
+    "from": "Salado",
+    "to": "Austin"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "dallas-and-austin",
+ "source_hash": "13eea284ae0b4225",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Dallas, Dallas County, Texas, United States",
+  "label": "Dallas",
+  "lat": 32.77627,
+  "lon": -96.79686,
+  "name": "Dallas",
+  "osm": {
+   "id": 6571629,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Texas",
+   "detour_m": 0,
+   "geocoded_as": "Waxahachie, Ellis County, Texas, United States",
+   "lat": 32.39449,
+   "lon": -96.84394,
+   "name": "Waxahachie",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 114491,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic courthouse."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 1659,
+   "geocoded_as": "West, McLennan County, Texas, 14673, United States",
+   "lat": 31.80348,
+   "lon": -97.09335,
+   "name": "West",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6584731,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town settled by Czech immigrants, known for kolaches."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 2035,
+   "geocoded_as": "Waco, McLennan County, Texas, United States",
+   "lat": 31.55451,
+   "lon": -97.13256,
+   "name": "Waco",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 113870,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Magnolia Market."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 614,
+   "geocoded_as": "Salado, Bell County, Texas, 76571, United States",
+   "lat": 30.94688,
+   "lon": -97.53716,
+   "name": "Salado",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 114998,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An art village with galleries and a creek."
+  }
+ ],
+ "suggested_page": "dallas-to-austin-road-trip",
+ "supporting_queries": [],
+ "title": "Dallas to Austin Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:14:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:14:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

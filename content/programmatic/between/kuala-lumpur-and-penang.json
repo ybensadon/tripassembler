@@ -1,0 +1,421 @@
+{
+ "best_season": "December to February.",
+ "country": "Malaysia",
+ "country_codes": [
+  "my"
+ ],
+ "end": {
+  "country_code": "my",
+  "geocoded_as": "George Town, Penang, Malaysia",
+  "label": "Penang",
+  "lat": 5.41416,
+  "lon": 100.32874,
+  "name": "Penang",
+  "osm": {
+   "id": 11203697,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Kuala Lumpur, good stops are Batu Caves, Kuala Kubu Bharu, Ipoh, Kuala Kangsar, Taiping and Butterworth. Batu Caves comes first: Hindu temple caves.",
+   "question": "Where should I stop on the drive from Kuala Lumpur to Penang?"
+  },
+  {
+   "answer": "The most direct road route is about 352 km (219 mi), roughly 4 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 404 km (251 mi) and 5 h 45 min of driving.",
+   "question": "How long is the drive from Kuala Lumpur to Penang?"
+  },
+  {
+   "answer": "On this route, Ipoh is the stop closest to halfway, about 211 km (131 mi) from Kuala Lumpur by road.",
+   "question": "What is halfway between Kuala Lumpur and Penang?"
+  },
+  {
+   "answer": "Batu Caves: Hindu temple caves. Kuala Kubu Bharu: A small town at the start of the hill road to Fraser's Hill. Ipoh: Cave temples and food.",
+   "question": "What is there to see between Kuala Lumpur and Penang?"
+  },
+  {
+   "answer": "December to February.",
+   "question": "When is the best time to drive from Kuala Lumpur to Penang?"
+  },
+  {
+   "answer": "Yes. Start from Kuala Lumpur, set Penang as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Kuala Lumpur to Penang road trip?"
+  }
+ ],
+ "h1": "Kuala Lumpur to Penang Road Trip",
+ "intro": "The drive from Kuala Lumpur to Penang passes limestone caves and colonial towns.",
+ "kind": "between",
+ "meta_description": "Kuala Lumpur to Penang Road Trip: Batu Caves, Kuala Kubu Bharu, Ipoh and more. About 404 km with every stop, each leg mapped with drive times.",
+ "path": "/between/kuala-lumpur-and-penang",
+ "plan": {
+  "interests": "Road trip with stops: Batu Caves, Kuala Kubu Bharu, Ipoh, Kuala Kangsar",
+  "origin": "Kuala Lumpur",
+  "travel_mode": "drive",
+  "where": "Penang"
+ },
+ "primary_query": "kuala lumpur to penang road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 352418,
+  "direct_duration_s": 15577,
+  "distance_m": 403911,
+  "duration_s": 20741,
+  "geometry": [
+   [
+    101.6942,
+    3.1519
+   ],
+   [
+    101.6688,
+    3.1917
+   ],
+   [
+    101.6832,
+    3.2368
+   ],
+   [
+    101.6454,
+    3.2507
+   ],
+   [
+    101.6495,
+    3.2787
+   ],
+   [
+    101.6045,
+    3.3026
+   ],
+   [
+    101.5964,
+    3.3302
+   ],
+   [
+    101.629,
+    3.3954
+   ],
+   [
+    101.6317,
+    3.5285
+   ],
+   [
+    101.6608,
+    3.5633
+   ],
+   [
+    101.6194,
+    3.5685
+   ],
+   [
+    101.5729,
+    3.6374
+   ],
+   [
+    101.5028,
+    3.674
+   ],
+   [
+    101.4303,
+    3.8246
+   ],
+   [
+    101.3546,
+    3.9124
+   ],
+   [
+    101.3175,
+    3.996
+   ],
+   [
+    101.2995,
+    4.1625
+   ],
+   [
+    101.2482,
+    4.25
+   ],
+   [
+    101.231,
+    4.3707
+   ],
+   [
+    101.0901,
+    4.5987
+   ],
+   [
+    101.0772,
+    4.6656
+   ],
+   [
+    101.0212,
+    4.6984
+   ],
+   [
+    100.9749,
+    4.6904
+   ],
+   [
+    100.8993,
+    4.765
+   ],
+   [
+    100.9408,
+    4.7722
+   ],
+   [
+    100.7289,
+    4.783
+   ],
+   [
+    100.7057,
+    4.8205
+   ],
+   [
+    100.7441,
+    4.8548
+   ],
+   [
+    100.7317,
+    4.8912
+   ],
+   [
+    100.6648,
+    4.8948
+   ],
+   [
+    100.6729,
+    4.9605
+   ],
+   [
+    100.6421,
+    5.0402
+   ],
+   [
+    100.5159,
+    5.1325
+   ],
+   [
+    100.4339,
+    5.336
+   ],
+   [
+    100.3994,
+    5.365
+   ],
+   [
+    100.4058,
+    5.3992
+   ],
+   [
+    100.3701,
+    5.4081
+   ],
+   [
+    100.407,
+    5.3996
+   ],
+   [
+    100.3889,
+    5.3535
+   ],
+   [
+    100.3151,
+    5.3594
+   ],
+   [
+    100.3287,
+    5.4142
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 12044,
+    "duration_s": 847,
+    "from": "Kuala Lumpur",
+    "to": "Batu Caves"
+   },
+   {
+    "distance_m": 51407,
+    "duration_s": 3029,
+    "from": "Batu Caves",
+    "to": "Kuala Kubu Bharu"
+   },
+   {
+    "distance_m": 147164,
+    "duration_s": 7029,
+    "from": "Kuala Kubu Bharu",
+    "to": "Ipoh"
+   },
+   {
+    "distance_m": 43290,
+    "duration_s": 2459,
+    "from": "Ipoh",
+    "to": "Kuala Kangsar"
+   },
+   {
+    "distance_m": 36003,
+    "duration_s": 1725,
+    "from": "Kuala Kangsar",
+    "to": "Taiping"
+   },
+   {
+    "distance_m": 87586,
+    "duration_s": 4052,
+    "from": "Taiping",
+    "to": "Butterworth"
+   },
+   {
+    "distance_m": 26416,
+    "duration_s": 1600,
+    "from": "Butterworth",
+    "to": "Penang"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "kuala-lumpur-and-penang",
+ "source_hash": "a71632b09d23b4f9",
+ "start": {
+  "country_code": "my",
+  "geocoded_as": "Kuala Lumpur, Malaysia",
+  "label": "Kuala Lumpur",
+  "lat": 3.1517,
+  "lon": 101.69424,
+  "name": "Kuala Lumpur",
+  "osm": {
+   "id": 2939672,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Selangor",
+   "detour_m": 10740,
+   "geocoded_as": "Batu Caves, Selayang Municipal Council, Gombak, Selangor, 68100, Malaysia",
+   "lat": 3.23691,
+   "lon": 101.68335,
+   "name": "Batu Caves",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 1686561043,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "Hindu temple caves."
+  },
+  {
+   "area": "Selangor",
+   "detour_m": 6988,
+   "geocoded_as": "Kuala Kubu Bharu, Hulu Selangor, Selangor, 44000, Malaysia",
+   "lat": 3.56326,
+   "lon": 101.66071,
+   "name": "Kuala Kubu Bharu",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 254073428,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A small town at the start of the hill road to Fraser's Hill."
+  },
+  {
+   "area": "Perak",
+   "detour_m": 2515,
+   "geocoded_as": "Ipoh, Kinta, Perak, Malaysia",
+   "lat": 4.59868,
+   "lon": 101.09002,
+   "name": "Ipoh",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 18225051,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Cave temples and food."
+  },
+  {
+   "area": "Perak",
+   "detour_m": 10337,
+   "geocoded_as": "Kuala Kangsar, Perak, 33040, Malaysia",
+   "lat": 4.77207,
+   "lon": 100.94088,
+   "name": "Kuala Kangsar",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 254072894,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A royal town with the Ubudiah Mosque."
+  },
+  {
+   "area": "Perak",
+   "detour_m": 10093,
+   "geocoded_as": "Taiping, Larut, Matang and Selama, Perak, 34000, Malaysia",
+   "lat": 4.85468,
+   "lon": 100.74388,
+   "name": "Taiping",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 254074065,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "Lake gardens and old colonial buildings."
+  },
+  {
+   "area": "Penang",
+   "detour_m": 17129,
+   "geocoded_as": "Butterworth, North Seberang Perai District, Seberang Perai, Penang, Malaysia",
+   "lat": 5.4082,
+   "lon": 100.36972,
+   "name": "Butterworth",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 9531532,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The ferry across to Penang."
+  }
+ ],
+ "suggested_page": "kuala-lumpur-to-penang-road-trip",
+ "supporting_queries": [
+  "places to visit from kuala lumpur to penang"
+ ],
+ "title": "Kuala Lumpur to Penang Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:23:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:23:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

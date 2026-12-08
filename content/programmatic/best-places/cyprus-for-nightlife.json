@@ -1,0 +1,166 @@
+{
+ "best_season": "May to October for open-air clubs and beach bars.",
+ "country": "Cyprus",
+ "country_codes": [
+  "cy"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Cyprus",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ayia Napa, Limassol, Paphos, Protaras, Larnaca and Nicosia. Ayia Napa comes first: the island's party capital.",
+   "question": "What are the best places in Cyprus for nightlife?"
+  },
+  {
+   "answer": "May to October for open-air clubs and beach bars.",
+   "question": "When is the best time to visit Cyprus for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 151 km (94 mi) apart, between Paphos and Protaras. Ayia Napa and Protaras are the closest pair, about 6 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cyprus?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cyprus plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cyprus for nightlife?"
+  }
+ ],
+ "h1": "Best Places in Cyprus for Nightlife",
+ "intro": "Cyprus nightlife is centered on Ayia Napa, with city bars in Limassol and Nicosia.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Cyprus for Nightlife: Ayia Napa, Limassol, Paphos and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cyprus-for-nightlife",
+ "places": [
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Ayia Napa, Agia Napa Municipality, Famagusta District, Cyprus, 5330, Cyprus",
+   "lat": 34.98932,
+   "lon": 33.9962,
+   "name": "Ayia Napa",
+   "osm": {
+    "class": "boundary",
+    "id": 12311643,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The island's party capital."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Limassol, Limassol Municipality, Limassol District, Cyprus, 3085, Cyprus",
+   "lat": 34.68529,
+   "lon": 33.03327,
+   "name": "Limassol",
+   "osm": {
+    "class": "place",
+    "id": 9331795,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Bars by the marina."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Paphos Municipality, Paphos District, Cyprus",
+   "lat": 34.7744,
+   "lon": 32.42316,
+   "name": "Paphos",
+   "osm": {
+    "class": "boundary",
+    "id": 533386,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Bar Street and seafront clubs."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Protaras, Paralimni, Paralimni - Deyneia Municipality, Famagusta District, Cyprus, 5296, Cyprus",
+   "lat": 35.01495,
+   "lon": 34.05313,
+   "name": "Protaras",
+   "osm": {
+    "class": "place",
+    "id": 21422489,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Beach bars and clubs near Ayia Napa, with a slightly calmer mood."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Larnaca, Δήμος Λάρνακας, Larnaca District, Cyprus",
+   "lat": 34.92361,
+   "lon": 33.62362,
+   "name": "Larnaca",
+   "osm": {
+    "class": "boundary",
+    "id": 533154,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Seafront bars along Finikoudes promenade and a relaxed late scene."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Nicosia, Nicosia Muncipality, Nicosia District, Cyprus, 1107, Cyprus",
+   "lat": 35.17465,
+   "lon": 33.36388,
+   "name": "Nicosia",
+   "osm": {
+    "class": "place",
+    "id": 1893015330,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Old town bars and live music inside the Venetian walls."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Cyprus"
+ },
+ "primary_query": "best places in cyprus for nightlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "cyprus-for-nightlife",
+ "source_hash": "36c9c60b3ad8a648",
+ "suggested_page": "best-places-to-visit-in-cyprus-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in Cyprus for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:49:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   34.4383706,
+   35.913252,
+   32.0227581,
+   34.8553182
+  ],
+  "region_query": "Cyprus",
+  "status": "verified"
+ }
+}

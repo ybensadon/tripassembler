@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for warm sea.",
+ "country": "Turkey",
+ "country_codes": [
+  "tr"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Turkey",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ölüdeniz, Kaş, Patara, Bodrum, Antalya and Çeşme. Ölüdeniz comes first: a blue lagoon and paragliding from Babadağ.",
+   "question": "What are the best places in Turkey for beaches?"
+  },
+  {
+   "answer": "June to September for warm sea.",
+   "question": "When is the best time to visit Turkey for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 419 km (260 mi) apart, between Antalya and Çeşme. Kaş and Patara are the closest pair, about 30 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Turkey?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Turkey plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Turkey for beaches?"
+  }
+ ],
+ "h1": "Best Places in Turkey for Beaches",
+ "intro": "Turkey's beaches line the Aegean and Mediterranean coasts.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Turkey for Beaches: Ölüdeniz, Kaş, Patara and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/turkey-for-beaches",
+ "places": [
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Oludeniz, Fethiye, Muğla, Aegean Region, Turkey",
+   "lat": 36.57089,
+   "lon": 29.14025,
+   "name": "Ölüdeniz",
+   "osm": {
+    "class": "boundary",
+    "id": 14865454,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A blue lagoon and paragliding from Babadağ."
+  },
+  {
+   "area": "Mediterranean Region",
+   "geocoded_as": "Kaş, Antalya, Mediterranean Region, Turkey",
+   "lat": 36.19938,
+   "lon": 29.64134,
+   "name": "Kaş",
+   "osm": {
+    "class": "boundary",
+    "id": 1727265,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Clear coves and diving off a small harbor town."
+  },
+  {
+   "area": "Mediterranean Region",
+   "geocoded_as": "Patara, Road to Patara Beach, Gelemiş, Kaş, Antalya, Mediterranean Region, 07086, Turkey",
+   "lat": 36.26119,
+   "lon": 29.31796,
+   "name": "Patara",
+   "osm": {
+    "class": "historic",
+    "id": 183321148,
+    "kind": "archaeological_site",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A long beach and ruins."
+  },
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Bodrum, Muğla, Aegean Region, Turkey",
+   "lat": 37.0344,
+   "lon": 27.43065,
+   "name": "Bodrum",
+   "osm": {
+    "class": "boundary",
+    "id": 1827275,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Many coves and beach clubs around the peninsula."
+  },
+  {
+   "area": "Mediterranean Region",
+   "geocoded_as": "Antalya, Muratpaşa, Antalya, Mediterranean Region, 07050, Turkey",
+   "lat": 36.88657,
+   "lon": 30.70302,
+   "name": "Antalya",
+   "osm": {
+    "class": "place",
+    "id": 428039517,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "City beaches and an old harbor in one place."
+  },
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Çeşme, Izmir, Aegean Region, Turkey",
+   "lat": 38.3244,
+   "lon": 26.30296,
+   "name": "Çeşme",
+   "osm": {
+    "class": "boundary",
+    "id": 1268454,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Aegean water, beach clubs and windsurfing at Alaçatı."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Turkey"
+ },
+ "primary_query": "best places to visit in turkey for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "turkey-for-beaches",
+ "source_hash": "4cecbaa3fdadf33d",
+ "suggested_page": "best-places-to-visit-in-turkey-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Turkey for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   35.8058974,
+   42.297,
+   25.5656305,
+   44.8176638
+  ],
+  "region_query": "Turkey",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,429 @@
+{
+ "best_season": "April to October for warm, mostly dry days.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "end": {
+  "country_code": "pt",
+  "geocoded_as": "Porto, Portugal",
+  "label": "Porto",
+  "lat": 41.15022,
+  "lon": -8.61035,
+  "name": "Porto",
+  "osm": {
+   "id": 3372453,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Lisbon, good stops are Óbidos, Alcobaça, Nazaré, Batalha, Coimbra and Aveiro. Óbidos comes first: a walled medieval town.",
+   "question": "Where should I stop on the drive from Lisbon to Porto?"
+  },
+  {
+   "answer": "The most direct road route is about 313 km (195 mi), roughly 3 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 396 km (246 mi) and 5 h 20 min of driving.",
+   "question": "How long is the drive from Lisbon to Porto?"
+  },
+  {
+   "answer": "On this route, Batalha is the stop closest to halfway, about 173 km (108 mi) from Lisbon by road.",
+   "question": "What is halfway between Lisbon and Porto?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Lisbon to Porto into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Lisbon to Porto road trip?"
+  },
+  {
+   "answer": "April to October for warm, mostly dry days.",
+   "question": "When is the best time to drive from Lisbon to Porto?"
+  }
+ ],
+ "h1": "Lisbon to Porto Road Trip Stops",
+ "intro": "The drive from Lisbon to Porto passes monasteries, surf beaches and a university city.",
+ "kind": "between",
+ "meta_description": "Lisbon to Porto Road Trip Stops: Óbidos, Alcobaça, Nazaré and more. About 396 km with every stop, each leg mapped with drive times.",
+ "path": "/between/lisbon-and-porto",
+ "plan": {
+  "interests": "Road trip with stops: Óbidos, Alcobaça, Nazaré, Batalha",
+  "origin": "Lisbon",
+  "travel_mode": "drive",
+  "where": "Porto"
+ },
+ "primary_query": "road trip lisbon to porto stops",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 313208,
+  "direct_duration_s": 12412,
+  "distance_m": 395560,
+  "duration_s": 19109,
+  "geometry": [
+   [
+    -9.1368,
+    38.7083
+   ],
+   [
+    -9.0997,
+    38.7425
+   ],
+   [
+    -9.105,
+    38.7828
+   ],
+   [
+    -9.1465,
+    38.8037
+   ],
+   [
+    -9.2012,
+    38.8694
+   ],
+   [
+    -9.2121,
+    39.0116
+   ],
+   [
+    -9.2553,
+    39.119
+   ],
+   [
+    -9.1676,
+    39.2461
+   ],
+   [
+    -9.1573,
+    39.2924
+   ],
+   [
+    -9.1763,
+    39.3239
+   ],
+   [
+    -9.1561,
+    39.3619
+   ],
+   [
+    -9.1359,
+    39.378
+   ],
+   [
+    -9.1555,
+    39.4147
+   ],
+   [
+    -9.0786,
+    39.5284
+   ],
+   [
+    -9.0099,
+    39.5869
+   ],
+   [
+    -8.9764,
+    39.5521
+   ],
+   [
+    -9.0168,
+    39.5988
+   ],
+   [
+    -9.0702,
+    39.6026
+   ],
+   [
+    -9.0314,
+    39.6063
+   ],
+   [
+    -8.9561,
+    39.5584
+   ],
+   [
+    -8.887,
+    39.5559
+   ],
+   [
+    -8.8245,
+    39.658
+   ],
+   [
+    -8.8477,
+    39.6843
+   ],
+   [
+    -8.8314,
+    39.7285
+   ],
+   [
+    -8.7395,
+    39.7408
+   ],
+   [
+    -8.7434,
+    39.7744
+   ],
+   [
+    -8.6682,
+    39.956
+   ],
+   [
+    -8.6172,
+    39.9894
+   ],
+   [
+    -8.4973,
+    40.1298
+   ],
+   [
+    -8.4899,
+    40.2014
+   ],
+   [
+    -8.4292,
+    40.2115
+   ],
+   [
+    -8.4427,
+    40.2733
+   ],
+   [
+    -8.4792,
+    40.2735
+   ],
+   [
+    -8.4914,
+    40.4065
+   ],
+   [
+    -8.5615,
+    40.5413
+   ],
+   [
+    -8.5589,
+    40.5704
+   ],
+   [
+    -8.6058,
+    40.5849
+   ],
+   [
+    -8.654,
+    40.6404
+   ],
+   [
+    -8.599,
+    40.6423
+   ],
+   [
+    -8.5596,
+    40.6895
+   ],
+   [
+    -8.5207,
+    40.6927
+   ],
+   [
+    -8.5854,
+    40.9901
+   ],
+   [
+    -8.5712,
+    41.0485
+   ],
+   [
+    -8.6103,
+    41.1502
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 87771,
+    "duration_s": 3913,
+    "from": "Lisbon",
+    "to": "Óbidos"
+   },
+   {
+    "distance_m": 38082,
+    "duration_s": 1962,
+    "from": "Óbidos",
+    "to": "Alcobaça"
+   },
+   {
+    "distance_m": 14606,
+    "duration_s": 973,
+    "from": "Alcobaça",
+    "to": "Nazaré"
+   },
+   {
+    "distance_m": 32930,
+    "duration_s": 1887,
+    "from": "Nazaré",
+    "to": "Batalha"
+   },
+   {
+    "distance_m": 88414,
+    "duration_s": 3864,
+    "from": "Batalha",
+    "to": "Coimbra"
+   },
+   {
+    "distance_m": 61318,
+    "duration_s": 3055,
+    "from": "Coimbra",
+    "to": "Aveiro"
+   },
+   {
+    "distance_m": 72439,
+    "duration_s": 3454,
+    "from": "Aveiro",
+    "to": "Porto"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "lisbon-and-porto",
+ "source_hash": "44975dfe9dc2577c",
+ "start": {
+  "country_code": "pt",
+  "geocoded_as": "Lisbon, Portugal",
+  "label": "Lisbon",
+  "lat": 38.70775,
+  "lon": -9.13659,
+  "name": "Lisbon",
+  "osm": {
+   "id": 5400890,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Leiria",
+   "detour_m": 11220,
+   "geocoded_as": "Óbidos, Leiria, Portugal",
+   "lat": 39.36195,
+   "lon": -9.15715,
+   "name": "Óbidos",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 3991130,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A walled medieval town."
+  },
+  {
+   "area": "Leiria",
+   "detour_m": 21362,
+   "geocoded_as": "Alcobaça, Leiria, Portugal",
+   "lat": 39.55192,
+   "lon": -8.97634,
+   "name": "Alcobaça",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 5399253,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A huge Cistercian monastery."
+  },
+  {
+   "area": "Leiria",
+   "detour_m": 24724,
+   "geocoded_as": "Nazaré, Leiria, Portugal",
+   "lat": 39.60291,
+   "lon": -9.07016,
+   "name": "Nazaré",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 5399255,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A fishing town with big winter waves."
+  },
+  {
+   "area": "Leiria",
+   "detour_m": 3859,
+   "geocoded_as": "Batalha, Leiria, Portugal",
+   "lat": 39.6579,
+   "lon": -8.82437,
+   "name": "Batalha",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 5399199,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Gothic monastery."
+  },
+  {
+   "area": "",
+   "detour_m": 12394,
+   "geocoded_as": "Coimbra, Portugal",
+   "lat": 40.21119,
+   "lon": -8.42915,
+   "name": "Coimbra",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 5379538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An old university on a hill."
+  },
+  {
+   "area": "",
+   "detour_m": 15768,
+   "geocoded_as": "Aveiro, Portugal",
+   "lat": 40.6405,
+   "lon": -8.65378,
+   "name": "Aveiro",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 5325138,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Canals and painted boats."
+  }
+ ],
+ "suggested_page": "lisbon-to-porto-road-trip",
+ "supporting_queries": [
+  "lisbon to porto road trip"
+ ],
+ "title": "Lisbon to Porto Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:09:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:09:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

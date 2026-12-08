@@ -1,0 +1,388 @@
+{
+ "best_season": "May to September.",
+ "country": "Poland",
+ "country_codes": [
+  "pl"
+ ],
+ "end": {
+  "country_code": "pl",
+  "geocoded_as": "Warsaw, Masovian Voivodeship, Poland",
+  "label": "Warsaw",
+  "lat": 52.23337,
+  "lon": 21.07115,
+  "name": "Warsaw",
+  "osm": {
+   "id": 336074,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Kraków, good stops are Miechów, Jędrzejów, Kielce, Szydłowiec and Radom. Miechów comes first: a small town with a basilica.",
+   "question": "What are the best stops between Kraków and Warsaw?"
+  },
+  {
+   "answer": "The most direct road route is about 300 km (186 mi), roughly 3 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 319 km (198 mi) and 4 h 40 min of driving.",
+   "question": "How long is the drive from Kraków to Warsaw?"
+  },
+  {
+   "answer": "On this route, Szydłowiec is the stop closest to halfway, about 176 km (109 mi) from Kraków by road.",
+   "question": "What is halfway between Kraków and Warsaw?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Kraków to Warsaw into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Kraków to Warsaw road trip?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to drive from Kraków to Warsaw?"
+  }
+ ],
+ "h1": "Where to Stop Between Krakow and Warsaw",
+ "intro": "The drive from Kraków to Warsaw crosses the Polish heartland, past a holy monastery town and old trading cities.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Krakow and Warsaw: Miechów, Jędrzejów, Kielce and more. About 319 km with every stop, each leg mapped with drive times.",
+ "path": "/between/krakow-and-warsaw",
+ "plan": {
+  "interests": "Road trip with stops: Miechów, Jędrzejów, Kielce, Szydłowiec",
+  "origin": "Kraków",
+  "travel_mode": "drive",
+  "where": "Warsaw"
+ },
+ "primary_query": "where to stop between krakow and warsaw",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Grójec",
+   "reason": "detour 126 km off the A-to-B route (limit 75 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 300032,
+  "direct_duration_s": 12582,
+  "distance_m": 318760,
+  "duration_s": 16668,
+  "geometry": [
+   [
+    19.9975,
+    50.0473
+   ],
+   [
+    20.0014,
+    50.0876
+   ],
+   [
+    20.0358,
+    50.0936
+   ],
+   [
+    20.0592,
+    50.1535
+   ],
+   [
+    20.014,
+    50.2217
+   ],
+   [
+    20.0396,
+    50.3128
+   ],
+   [
+    20.0277,
+    50.3568
+   ],
+   [
+    20.0852,
+    50.3566
+   ],
+   [
+    20.1821,
+    50.4256
+   ],
+   [
+    20.2023,
+    50.5544
+   ],
+   [
+    20.3044,
+    50.6392
+   ],
+   [
+    20.4002,
+    50.7026
+   ],
+   [
+    20.4173,
+    50.7452
+   ],
+   [
+    20.4605,
+    50.7581
+   ],
+   [
+    20.4885,
+    50.8095
+   ],
+   [
+    20.5623,
+    50.8538
+   ],
+   [
+    20.6139,
+    50.8629
+   ],
+   [
+    20.61,
+    50.854
+   ],
+   [
+    20.6222,
+    50.8787
+   ],
+   [
+    20.583,
+    50.9087
+   ],
+   [
+    20.7015,
+    50.9512
+   ],
+   [
+    20.8119,
+    51.0132
+   ],
+   [
+    20.8575,
+    51.2238
+   ],
+   [
+    20.9809,
+    51.2897
+   ],
+   [
+    21.1103,
+    51.3983
+   ],
+   [
+    21.1541,
+    51.4023
+   ],
+   [
+    21.1153,
+    51.5145
+   ],
+   [
+    21.0288,
+    51.5583
+   ],
+   [
+    20.9706,
+    51.6264
+   ],
+   [
+    20.8508,
+    51.8659
+   ],
+   [
+    20.8444,
+    51.9499
+   ],
+   [
+    20.8804,
+    52.0115
+   ],
+   [
+    20.9627,
+    52.0758
+   ],
+   [
+    20.9863,
+    52.1177
+   ],
+   [
+    20.9889,
+    52.215
+   ],
+   [
+    21.0712,
+    52.2305
+   ],
+   [
+    21.0716,
+    52.2422
+   ],
+   [
+    21.0715,
+    52.2337
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 40745,
+    "duration_s": 2193,
+    "from": "Kraków",
+    "to": "Miechów"
+   },
+   {
+    "distance_m": 42339,
+    "duration_s": 1942,
+    "from": "Miechów",
+    "to": "Jędrzejów"
+   },
+   {
+    "distance_m": 38650,
+    "duration_s": 2137,
+    "from": "Jędrzejów",
+    "to": "Kielce"
+   },
+   {
+    "distance_m": 54386,
+    "duration_s": 2907,
+    "from": "Kielce",
+    "to": "Szydłowiec"
+   },
+   {
+    "distance_m": 31076,
+    "duration_s": 1934,
+    "from": "Szydłowiec",
+    "to": "Radom"
+   },
+   {
+    "distance_m": 111563,
+    "duration_s": 5555,
+    "from": "Radom",
+    "to": "Warsaw"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "krakow-and-warsaw",
+ "source_hash": "6737deafc430f44d",
+ "start": {
+  "country_code": "pl",
+  "geocoded_as": "Krakow, Lesser Poland Voivodeship, Poland",
+  "label": "Kraków",
+  "lat": 50.04694,
+  "lon": 19.99715,
+  "name": "Kraków",
+  "osm": {
+   "id": 2768922,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Lesser Poland Voivodeship",
+   "detour_m": 3757,
+   "geocoded_as": "Miechów, gmina Miechów, powiat miechowski, Lesser Poland Voivodeship, Poland",
+   "lat": 50.3566,
+   "lon": 20.02769,
+   "name": "Miechów",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 2749602,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town with a basilica."
+  },
+  {
+   "area": "Holy Cross Voivodeship",
+   "detour_m": 291,
+   "geocoded_as": "Jędrzejów, gmina Jędrzejów, Jędrzejów County, Holy Cross Voivodeship, Poland",
+   "lat": 50.63944,
+   "lon": 20.30461,
+   "name": "Jędrzejów",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1739992,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An old abbey and a sundial museum."
+  },
+  {
+   "area": "Holy Cross Voivodeship",
+   "detour_m": 6014,
+   "geocoded_as": "Kielce, Kielce County, Holy Cross Voivodeship, Poland",
+   "lat": 50.85403,
+   "lon": 20.60992,
+   "name": "Kielce",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2904506,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A bishops' palace below the Holy Cross Mountains."
+  },
+  {
+   "area": "Masovian Voivodeship",
+   "detour_m": 1812,
+   "geocoded_as": "Szydłowiec, gmina Szydłowiec, Szydłowiec County, Masovian Voivodeship, 26-500, Poland",
+   "lat": 51.22389,
+   "lon": 20.85751,
+   "name": "Szydłowiec",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2963439,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Renaissance castle."
+  },
+  {
+   "area": "Masovian Voivodeship",
+   "detour_m": 6854,
+   "geocoded_as": "Radom, Masovian Voivodeship, Poland",
+   "lat": 51.40226,
+   "lon": 21.15415,
+   "name": "Radom",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2420076,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city with a well-kept market square."
+  }
+ ],
+ "suggested_page": "krakow-to-warsaw-road-trip",
+ "supporting_queries": [
+  "krakow to warsaw road trip"
+ ],
+ "title": "Where to Stop Between Krakow and Warsaw | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:29:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:30:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

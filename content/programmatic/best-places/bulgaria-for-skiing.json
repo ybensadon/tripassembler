@@ -1,0 +1,167 @@
+{
+ "best_season": "Mid December to March, with the most reliable snow in January and February.",
+ "country": "Bulgaria",
+ "country_codes": [
+  "bg"
+ ],
+ "criterion": "skiing",
+ "criterion_label": "for skiing",
+ "criterion_noun": "a ski trip",
+ "destination": "Bulgaria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Bansko, Borovets, Pamporovo, Vitosha, Chepelare and Dobrinishte. Bansko comes first: the biggest resort, with an old town at the base.",
+   "question": "What are the best places in Bulgaria for skiing?"
+  },
+  {
+   "answer": "Mid December to March, with the most reliable snow in January and February.",
+   "question": "When is the best time to visit Bulgaria for skiing?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 112 km (70 mi) apart, between Borovets and Pamporovo. Bansko and Dobrinishte are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bulgaria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bulgaria plan made for a ski trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bulgaria for skiing?"
+  }
+ ],
+ "h1": "Best Places in Bulgaria for Skiing",
+ "intro": "Bulgaria is one of the more affordable places to ski in Europe, with three main resorts and some smaller hills.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Bulgaria for Skiing: Bansko, Borovets, Pamporovo and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bulgaria-for-skiing",
+ "places": [
+  {
+   "area": "Blagoevgrad",
+   "geocoded_as": "Bansko, Blagoevgrad, 2770, Bulgaria",
+   "lat": 41.83441,
+   "lon": 23.48417,
+   "name": "Bansko",
+   "osm": {
+    "class": "boundary",
+    "id": 21387786,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The biggest resort, with an old town at the base."
+  },
+  {
+   "area": "Sofia",
+   "geocoded_as": "Borovets, Samokov, Sofia, 2010, Bulgaria",
+   "lat": 42.26683,
+   "lon": 23.60743,
+   "name": "Borovets",
+   "osm": {
+    "class": "place",
+    "id": 5669133628,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Forest runs near Sofia."
+  },
+  {
+   "area": "Smolyan",
+   "geocoded_as": "Pamporovo, Stoikite, Smolian, Smolyan, Bulgaria",
+   "lat": 41.64619,
+   "lon": 24.67356,
+   "name": "Pamporovo",
+   "osm": {
+    "class": "landuse",
+    "id": 98508528,
+    "kind": "winter_sports",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Gentle slopes in the Rhodopes."
+  },
+  {
+   "area": "Pazardzhik",
+   "geocoded_as": "Aleko Konstantinovo, Pazardzik, Pazardzhik, 4411, Bulgaria",
+   "lat": 42.14614,
+   "lon": 24.29006,
+   "name": "Vitosha",
+   "osm": {
+    "class": "place",
+    "id": 273872918,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Ski runs right above Sofia."
+  },
+  {
+   "area": "Smolyan",
+   "geocoded_as": "Chepelare, Smolyan, 4850, Bulgaria",
+   "lat": 41.72566,
+   "lon": 24.68531,
+   "name": "Chepelare",
+   "osm": {
+    "class": "place",
+    "id": 273488861,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A small town with long runs."
+  },
+  {
+   "area": "Blagoevgrad",
+   "geocoded_as": "Dobrinishte, Bansko, Blagoevgrad, 2777, Bulgaria",
+   "lat": 41.82108,
+   "lon": 23.56298,
+   "name": "Dobrinishte",
+   "osm": {
+    "class": "place",
+    "id": 273874316,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A quiet ski village near Bansko."
+  }
+ ],
+ "plan": {
+  "interests": "skiing",
+  "when": "Winter",
+  "where": "Bulgaria"
+ },
+ "primary_query": "best places in bulgaria for skiing",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "bulgaria-for-skiing",
+ "source_hash": "8ab54091f8458a87",
+ "suggested_page": "best-places-to-visit-in-bulgaria-for-skiing",
+ "supporting_queries": [],
+ "title": "Best Places in Bulgaria for Skiing | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:55:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.2353678,
+   44.2162232,
+   22.3571459,
+   28.8875409
+  ],
+  "region_query": "Bulgaria",
+  "status": "verified"
+ }
+}

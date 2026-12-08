@@ -1,0 +1,375 @@
+{
+ "best_season": "May to October.",
+ "country": "Georgia",
+ "country_codes": [
+  "ge",
+  "am"
+ ],
+ "end": {
+  "country_code": "am",
+  "geocoded_as": "Yerevan, Armenia",
+  "label": "Yerevan",
+  "lat": 40.17771,
+  "lon": 44.51262,
+  "name": "Yerevan",
+  "osm": {
+   "id": 364087,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Tbilisi, good stops are Marneuli, Sadakhlo, Haghpat, Alaverdi and Dilijan. Marneuli comes first: a town for a break before the border.",
+   "question": "Where should I stop on the drive from Tbilisi to Yerevan?"
+  },
+  {
+   "answer": "The most direct road route is about 274 km (170 mi), roughly 4 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 297 km (185 mi) and 5 h 20 min of driving.",
+   "question": "How long is the drive from Tbilisi to Yerevan?"
+  },
+  {
+   "answer": "On this route, Alaverdi is the stop closest to halfway, about 118 km (73 mi) from Tbilisi by road.",
+   "question": "What is halfway between Tbilisi and Yerevan?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from Tbilisi to Yerevan?"
+  },
+  {
+   "answer": "Yes. Start from Tbilisi, set Yerevan as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Tbilisi to Yerevan road trip?"
+  }
+ ],
+ "h1": "Tbilisi to Yerevan Road Trip",
+ "intro": "The drive from Tbilisi to Yerevan crosses into Armenia through green canyons.",
+ "kind": "between",
+ "meta_description": "Tbilisi to Yerevan Road Trip: Marneuli, Sadakhlo, Haghpat and more. About 297 km with every stop, each leg mapped with drive times.",
+ "path": "/between/tbilisi-and-yerevan",
+ "plan": {
+  "interests": "Road trip with stops: Marneuli, Sadakhlo, Haghpat, Alaverdi",
+  "origin": "Tbilisi",
+  "travel_mode": "drive",
+  "where": "Yerevan"
+ },
+ "primary_query": "tbilisi to yerevan road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Lake Sevan",
+   "reason": "detour 92 km off the A-to-B route (limit 68 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 274052,
+  "direct_duration_s": 16251,
+  "distance_m": 296985,
+  "duration_s": 19188,
+  "geometry": [
+   [
+    44.8014,
+    41.6936
+   ],
+   [
+    44.9049,
+    41.6508
+   ],
+   [
+    44.8385,
+    41.6428
+   ],
+   [
+    44.7791,
+    41.6023
+   ],
+   [
+    44.7772,
+    41.5255
+   ],
+   [
+    44.8163,
+    41.472
+   ],
+   [
+    44.8405,
+    41.3672
+   ],
+   [
+    44.7934,
+    41.3163
+   ],
+   [
+    44.7983,
+    41.2456
+   ],
+   [
+    44.8922,
+    41.2217
+   ],
+   [
+    44.9068,
+    41.1967
+   ],
+   [
+    44.835,
+    41.1511
+   ],
+   [
+    44.7808,
+    41.1474
+   ],
+   [
+    44.7109,
+    41.0944
+   ],
+   [
+    44.6461,
+    41.0981
+   ],
+   [
+    44.6151,
+    41.0813
+   ],
+   [
+    44.6552,
+    40.9915
+   ],
+   [
+    44.6207,
+    40.9012
+   ],
+   [
+    44.5859,
+    40.8845
+   ],
+   [
+    44.5391,
+    40.8013
+   ],
+   [
+    44.5197,
+    40.7991
+   ],
+   [
+    44.7391,
+    40.7168
+   ],
+   [
+    44.8724,
+    40.7417
+   ],
+   [
+    44.8513,
+    40.6963
+   ],
+   [
+    44.9984,
+    40.5671
+   ],
+   [
+    44.9633,
+    40.5384
+   ],
+   [
+    44.8937,
+    40.5409
+   ],
+   [
+    44.8241,
+    40.519
+   ],
+   [
+    44.7297,
+    40.4633
+   ],
+   [
+    44.6299,
+    40.355
+   ],
+   [
+    44.6364,
+    40.3251
+   ],
+   [
+    44.5969,
+    40.2591
+   ],
+   [
+    44.5585,
+    40.2332
+   ],
+   [
+    44.5591,
+    40.2066
+   ],
+   [
+    44.5128,
+    40.1778
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 40942,
+    "duration_s": 2709,
+    "from": "Tbilisi",
+    "to": "Marneuli"
+   },
+   {
+    "distance_m": 28359,
+    "duration_s": 2024,
+    "from": "Marneuli",
+    "to": "Sadakhlo"
+   },
+   {
+    "distance_m": 38656,
+    "duration_s": 2693,
+    "from": "Sadakhlo",
+    "to": "Haghpat"
+   },
+   {
+    "distance_m": 10251,
+    "duration_s": 825,
+    "from": "Haghpat",
+    "to": "Alaverdi"
+   },
+   {
+    "distance_m": 82056,
+    "duration_s": 5192,
+    "from": "Alaverdi",
+    "to": "Dilijan"
+   },
+   {
+    "distance_m": 96721,
+    "duration_s": 5745,
+    "from": "Dilijan",
+    "to": "Yerevan"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "tbilisi-and-yerevan",
+ "source_hash": "52bc8e0e3d796800",
+ "start": {
+  "country_code": "ge",
+  "geocoded_as": "Tbilisi, Georgia",
+  "label": "Tbilisi",
+  "lat": 41.69346,
+  "lon": 44.80145,
+  "name": "Tbilisi",
+  "osm": {
+   "id": 1996871,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Lower Kartli",
+   "detour_m": 5136,
+   "geocoded_as": "Marneuli, Marneuli Municipality, Lower Kartli, Georgia",
+   "lat": 41.47183,
+   "lon": 44.81598,
+   "name": "Marneuli",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 33728338,
+    "kind": "town",
+    "type": "way"
+   },
+   "why": "A town for a break before the border."
+  },
+  {
+   "area": "Lower Kartli",
+   "detour_m": 8143,
+   "geocoded_as": "Sadakhlo, Marneuli Municipality, Lower Kartli, Georgia",
+   "lat": 41.24545,
+   "lon": 44.79845,
+   "name": "Sadakhlo",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 26449531,
+    "kind": "village",
+    "type": "way"
+   },
+   "why": "The border crossing into Armenia."
+  },
+  {
+   "area": "Lori Province",
+   "detour_m": 4692,
+   "geocoded_as": "Haghpat, Alaverdi community, Lori Province, Armenia",
+   "lat": 41.09442,
+   "lon": 44.71106,
+   "name": "Haghpat",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 848503538,
+    "kind": "village",
+    "type": "way"
+   },
+   "why": "A medieval monastery on the UNESCO list."
+  },
+  {
+   "area": "Lori Province",
+   "detour_m": 1084,
+   "geocoded_as": "Alaverdi, Alaverdi community, Lori Province, Armenia",
+   "lat": 41.09814,
+   "lon": 44.64609,
+   "name": "Alaverdi",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 177131866,
+    "kind": "town",
+    "type": "way"
+   },
+   "why": "Monasteries in the Debed canyon."
+  },
+  {
+   "area": "Tavush Province",
+   "detour_m": 9910,
+   "geocoded_as": "Dilijan, Dilijan community, Tavush Province, Armenia",
+   "lat": 40.74171,
+   "lon": 44.87222,
+   "name": "Dilijan",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 177131875,
+    "kind": "town",
+    "type": "way"
+   },
+   "why": "A forest town with old craft streets."
+  }
+ ],
+ "suggested_page": "tbilisi-to-yerevan-road-trip",
+ "supporting_queries": [],
+ "title": "Tbilisi to Yerevan Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:33:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:33:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

@@ -1,0 +1,435 @@
+{
+ "best_season": "June to September.",
+ "country": "Switzerland",
+ "country_codes": [
+  "ch"
+ ],
+ "end": {
+  "country_code": "ch",
+  "geocoded_as": "Täsch, Visp, Oberwallis, Valais/Wallis, 3929, Switzerland",
+  "label": "Zermatt",
+  "lat": 46.06768,
+  "lon": 7.77702,
+  "name": "Zermatt",
+  "osm": {
+   "id": 1685386,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Geneva, good stops are Lausanne, Lavaux, Montreux, Martigny, Sion and Visp. Lausanne comes first: a lake city with a cathedral.",
+   "question": "What are the best stops between Geneva and Zermatt?"
+  },
+  {
+   "answer": "The most direct road route is about 233 km (145 mi), roughly 2 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 241 km (150 mi) and 3 h 40 min of driving.",
+   "question": "How long is the drive from Geneva to Zermatt?"
+  },
+  {
+   "answer": "On this route, Martigny is the stop closest to halfway, about 136 km (85 mi) from Geneva by road.",
+   "question": "What is halfway between Geneva and Zermatt?"
+  },
+  {
+   "answer": "June to September.",
+   "question": "When is the best time to drive from Geneva to Zermatt?"
+  },
+  {
+   "answer": "Yes. Start from Geneva, set Zermatt as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Geneva to Zermatt road trip?"
+  }
+ ],
+ "h1": "Things to Do Between Zermatt and Geneva",
+ "intro": "The drive from Geneva to Zermatt follows Lake Geneva and the Rhone.",
+ "kind": "between",
+ "meta_description": "Things to Do Between Zermatt and Geneva: Lausanne, Lavaux, Montreux and more. About 241 km with every stop, each leg mapped with drive times.",
+ "path": "/between/geneva-and-zermatt",
+ "plan": {
+  "interests": "Road trip with stops: Lausanne, Lavaux, Montreux, Martigny",
+  "origin": "Geneva",
+  "travel_mode": "drive",
+  "where": "Zermatt"
+ },
+ "primary_query": "things to do between zermatt and geneva",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 232940,
+  "direct_duration_s": 10489,
+  "distance_m": 241164,
+  "duration_s": 13206,
+  "geometry": [
+   [
+    6.1464,
+    46.2016
+   ],
+   [
+    6.1397,
+    46.2058
+   ],
+   [
+    6.1519,
+    46.2452
+   ],
+   [
+    6.1326,
+    46.2614
+   ],
+   [
+    6.1457,
+    46.2875
+   ],
+   [
+    6.1449,
+    46.3152
+   ],
+   [
+    6.2251,
+    46.4091
+   ],
+   [
+    6.3313,
+    46.4643
+   ],
+   [
+    6.4283,
+    46.4785
+   ],
+   [
+    6.5605,
+    46.5404
+   ],
+   [
+    6.6032,
+    46.5165
+   ],
+   [
+    6.6332,
+    46.5209
+   ],
+   [
+    6.7301,
+    46.4884
+   ],
+   [
+    6.7449,
+    46.4925
+   ],
+   [
+    6.7662,
+    46.4806
+   ],
+   [
+    6.776,
+    46.4824
+   ],
+   [
+    6.7703,
+    46.4872
+   ],
+   [
+    6.8073,
+    46.4751
+   ],
+   [
+    6.8594,
+    46.4759
+   ],
+   [
+    6.9129,
+    46.4311
+   ],
+   [
+    6.9313,
+    46.41
+   ],
+   [
+    6.9207,
+    46.3843
+   ],
+   [
+    6.9336,
+    46.3329
+   ],
+   [
+    7.0029,
+    46.2329
+   ],
+   [
+    7.0341,
+    46.1467
+   ],
+   [
+    7.0781,
+    46.1142
+   ],
+   [
+    7.0725,
+    46.103
+   ],
+   [
+    7.0785,
+    46.1141
+   ],
+   [
+    7.1018,
+    46.1164
+   ],
+   [
+    7.1619,
+    46.153
+   ],
+   [
+    7.199,
+    46.1628
+   ],
+   [
+    7.2695,
+    46.2066
+   ],
+   [
+    7.3503,
+    46.2204
+   ],
+   [
+    7.3465,
+    46.2284
+   ],
+   [
+    7.3593,
+    46.2312
+   ],
+   [
+    7.4259,
+    46.2475
+   ],
+   [
+    7.4623,
+    46.2662
+   ],
+   [
+    7.598,
+    46.2979
+   ],
+   [
+    7.62,
+    46.3098
+   ],
+   [
+    7.8298,
+    46.3075
+   ],
+   [
+    7.8662,
+    46.3017
+   ],
+   [
+    7.8812,
+    46.2913
+   ],
+   [
+    7.8724,
+    46.2278
+   ],
+   [
+    7.8201,
+    46.199
+   ],
+   [
+    7.7997,
+    46.1722
+   ],
+   [
+    7.7775,
+    46.0676
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 64372,
+    "duration_s": 3033,
+    "from": "Geneva",
+    "to": "Lausanne"
+   },
+   {
+    "distance_m": 9937,
+    "duration_s": 967,
+    "from": "Lausanne",
+    "to": "Lavaux"
+   },
+   {
+    "distance_m": 20867,
+    "duration_s": 1351,
+    "from": "Lavaux",
+    "to": "Montreux"
+   },
+   {
+    "distance_m": 41102,
+    "duration_s": 2022,
+    "from": "Montreux",
+    "to": "Martigny"
+   },
+   {
+    "distance_m": 28837,
+    "duration_s": 1349,
+    "from": "Martigny",
+    "to": "Sion"
+   },
+   {
+    "distance_m": 45680,
+    "duration_s": 2382,
+    "from": "Sion",
+    "to": "Visp"
+   },
+   {
+    "distance_m": 30369,
+    "duration_s": 2102,
+    "from": "Visp",
+    "to": "Zermatt"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "geneva-and-zermatt",
+ "source_hash": "3e9c202624732143",
+ "start": {
+  "country_code": "ch",
+  "geocoded_as": "Geneva, Switzerland",
+  "label": "Geneva",
+  "lat": 46.20176,
+  "lon": 6.1466,
+  "name": "Geneva",
+  "osm": {
+   "id": 1685488,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Vaud",
+   "detour_m": 0,
+   "geocoded_as": "Lausanne, District de Lausanne, Vaud, Switzerland",
+   "lat": 46.52183,
+   "lon": 6.6327,
+   "name": "Lausanne",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 1685018,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lake city with a cathedral."
+  },
+  {
+   "area": "Vaud",
+   "detour_m": 4780,
+   "geocoded_as": "Cully, Bourg-en-Lavaux, District de Lavaux-Oron, Vaud, 1096, Switzerland",
+   "lat": 46.48832,
+   "lon": 6.72968,
+   "name": "Lavaux",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1684938,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Terraced vineyards on the UNESCO list."
+  },
+  {
+   "area": "Vaud",
+   "detour_m": 578,
+   "geocoded_as": "Montreux, Riviera-Pays-d'Enhaut District, Vaud, Switzerland",
+   "lat": 46.43108,
+   "lon": 6.91299,
+   "name": "Montreux",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1685062,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lake castle at Chillon."
+  },
+  {
+   "area": "Valais/Wallis",
+   "detour_m": 3021,
+   "geocoded_as": "Martigny, Bas-Valais, Valais/Wallis, Switzerland",
+   "lat": 46.10312,
+   "lon": 7.07274,
+   "name": "Martigny",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1685332,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Roman ruins and an art foundation."
+  },
+  {
+   "area": "Valais/Wallis",
+   "detour_m": 2576,
+   "geocoded_as": "Sion, Valais central, Valais/Wallis, 1950, Switzerland",
+   "lat": 46.23117,
+   "lon": 7.35888,
+   "name": "Sion",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2757528,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Castles on two hills."
+  },
+  {
+   "area": "Valais/Wallis",
+   "detour_m": 1335,
+   "geocoded_as": "Visp, Oberwallis, Valais/Wallis, 3930, Switzerland",
+   "lat": 46.29131,
+   "lon": 7.88119,
+   "name": "Visp",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 1685398,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A valley town where you change for Zermatt."
+  }
+ ],
+ "suggested_page": "geneva-to-zermatt-road-trip",
+ "supporting_queries": [],
+ "title": "Things to Do Between Zermatt and Geneva | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:47:25+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:47:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

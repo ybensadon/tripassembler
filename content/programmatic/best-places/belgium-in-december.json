@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cold and dark early, with big Christmas markets and lights.",
+ "country": "Belgium",
+ "country_codes": [
+  "be"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Belgium",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Brussels, Bruges, Ghent, Antwerp, Leuven and Liège. Brussels comes first: the Grand Place light show and markets.",
+   "question": "What are the best places to visit in Belgium in December?"
+  },
+  {
+   "answer": "December is cold and dark early, with big Christmas markets and lights.",
+   "question": "What is Belgium like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 176 km (109 mi) apart, between Bruges and Liège. Brussels and Leuven are the closest pair, about 25 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Belgium?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Belgium plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Belgium in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Belgium in December",
+ "intro": "Belgium in December is all about Christmas markets, chocolate shops and old squares.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Belgium in December: Brussels, Bruges, Ghent and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/belgium-in-december",
+ "places": [
+  {
+   "area": "Brussels-Capital",
+   "geocoded_as": "Brussels, Brussels-Capital, Belgium",
+   "lat": 50.84674,
+   "lon": 4.35249,
+   "name": "Brussels",
+   "osm": {
+    "class": "boundary",
+    "id": 58274,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Grand Place light show and markets."
+  },
+  {
+   "area": "West Flanders",
+   "geocoded_as": "Bruges, Brugge, West Flanders, Flanders, Belgium",
+   "lat": 51.20855,
+   "lon": 3.22677,
+   "name": "Bruges",
+   "osm": {
+    "class": "boundary",
+    "id": 562654,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Canals and a market in the square."
+  },
+  {
+   "area": "East Flanders",
+   "geocoded_as": "Ghent, Gent, East Flanders, Flanders, Belgium",
+   "lat": 51.05383,
+   "lon": 3.72501,
+   "name": "Ghent",
+   "osm": {
+    "class": "boundary",
+    "id": 897671,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A medieval center with markets."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Antwerp, Flanders, Belgium",
+   "lat": 51.22111,
+   "lon": 4.39971,
+   "name": "Antwerp",
+   "osm": {
+    "class": "boundary",
+    "id": 59518,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Shopping streets and lights."
+  },
+  {
+   "area": "Flemish Brabant",
+   "geocoded_as": "Leuven, Flemish Brabant, Flanders, Belgium",
+   "lat": 50.8792,
+   "lon": 4.70117,
+   "name": "Leuven",
+   "osm": {
+    "class": "boundary",
+    "id": 196311,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A small university town market."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Liège, Wallonia, 4000, Belgium",
+   "lat": 50.64509,
+   "lon": 5.57361,
+   "name": "Liège",
+   "osm": {
+    "class": "boundary",
+    "id": 1681788,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A large Christmas village."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Belgium"
+ },
+ "primary_query": "best places to visit in belgium in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "belgium-in-december",
+ "source_hash": "afabb791b4180e78",
+ "suggested_page": "best-places-to-visit-in-belgium-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Belgium in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:49:24+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   49.4969821,
+   51.550781,
+   2.3889137,
+   6.408097
+  ],
+  "region_query": "Belgium",
+  "status": "verified"
+ }
+}

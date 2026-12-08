@@ -1,0 +1,165 @@
+{
+ "best_season": "November to May is the dry season.",
+ "country": "Senegal",
+ "country_codes": [
+  "sn"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Senegal",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dakar, Gorée Island, Saint-Louis, Sine-Saloum Delta, Lac Rose and Cap Skirring. Dakar comes first: Markets, music and seaside paths.",
+   "question": "What are the best places to visit in Senegal?"
+  },
+  {
+   "answer": "November to May is the dry season.",
+   "question": "When is the best time to visit Senegal?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 405 km (252 mi) apart, between Saint-Louis and Cap Skirring. Dakar and Gorée Island are the closest pair, about 6 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Senegal?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Senegal plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Senegal?"
+  }
+ ],
+ "h1": "Best Places to Visit in Senegal",
+ "intro": "Senegal pairs lively Dakar with river towns, islands and wildlife reserves.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Senegal: Dakar, Gorée Island, Saint-Louis and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/senegal",
+ "places": [
+  {
+   "area": "Dakar Region",
+   "geocoded_as": "Dakar, Dakar Region, Senegal",
+   "lat": 14.69342,
+   "lon": -17.44794,
+   "name": "Dakar",
+   "osm": {
+    "class": "boundary",
+    "id": 12982139,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Markets, music and seaside paths."
+  },
+  {
+   "area": "Dakar Region",
+   "geocoded_as": "Commune de Gorée, Arrondissement de Dakar-Plateau, Dakar, Dakar Region, 18522, Senegal",
+   "lat": 14.66641,
+   "lon": -17.39828,
+   "name": "Gorée Island",
+   "osm": {
+    "class": "boundary",
+    "id": 12989257,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A small island with a memorial history."
+  },
+  {
+   "area": "Saint-Louis Region",
+   "geocoded_as": "Saint-Louis, Département de Saint-Louis, Saint-Louis Region, Senegal",
+   "lat": 16.02804,
+   "lon": -16.50487,
+   "name": "Saint-Louis",
+   "osm": {
+    "class": "boundary",
+    "id": 12989616,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An island town of colonial houses."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Saloum, Senegal",
+   "lat": 14.13586,
+   "lon": -15.68048,
+   "name": "Sine-Saloum Delta",
+   "osm": {
+    "class": "waterway",
+    "id": 1206559,
+    "kind": "river",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Mangroves and boat trips."
+  },
+  {
+   "area": "Dakar Region",
+   "geocoded_as": "Lac Retba, Route du Lac rose, Niaga, Commune de Tivaouane Peulh-Niaga, Arrondissement de Bambylor, Rufisque Department, Dakar Region, Senegal",
+   "lat": 14.84473,
+   "lon": -17.21666,
+   "name": "Lac Rose",
+   "osm": {
+    "class": "tourism",
+    "id": 5382884,
+    "kind": "attraction",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A pink salt lake."
+  },
+  {
+   "area": "Ziguinchor Region",
+   "geocoded_as": "Cap Skirring, Communauté rurale de Diembéring, Arrondissement de Kabrousse, Département d'Oussouye, Ziguinchor Region, Senegal",
+   "lat": 12.38845,
+   "lon": -16.7385,
+   "name": "Cap Skirring",
+   "osm": {
+    "class": "place",
+    "id": 2282224468,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Beaches in the south."
+  }
+ ],
+ "plan": {
+  "where": "Senegal"
+ },
+ "primary_query": "best places to visit in senegal",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "senegal",
+ "source_hash": "08c48c4cf0cb99ff",
+ "suggested_page": "best-places-to-visit-in-senegal",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Senegal | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:42:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   12.2402664,
+   16.6919712,
+   -17.7498686,
+   -11.3459503
+  ],
+  "region_query": "Senegal",
+  "status": "verified"
+ }
+}

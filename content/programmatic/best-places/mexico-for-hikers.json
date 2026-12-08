@@ -1,0 +1,156 @@
+{
+ "best_season": "October to April is dry.",
+ "country": "Mexico",
+ "country_codes": [
+  "mx"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Mexico",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Copper Canyon, Nevado de Toluca, Pico de Orizaba, Hierve el Agua and Iztaccíhuatl. Copper Canyon comes first: Deep canyons and trails reached by the Chepe train.",
+   "question": "What are the best places to visit in Mexico for hiking?"
+  },
+  {
+   "answer": "October to April is dry.",
+   "question": "When is the best time to visit Mexico for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,674 km (1,040 mi) apart, between Copper Canyon and Hierve el Agua. Nevado de Toluca and Iztaccíhuatl are the closest pair, about 118 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mexico?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mexico plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mexico for hiking?"
+  }
+ ],
+ "h1": "Best Places to Visit in Mexico for Hiking",
+ "intro": "Mexico's hikes go through canyons, volcanoes and cloud forest.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Mexico for Hiking: Copper Canyon, Nevado de Toluca and more, with why each fits, a map and when to go.",
+ "path": "/best-places/mexico-for-hikers",
+ "places": [
+  {
+   "area": "Chihuahua",
+   "geocoded_as": "Copper Canyon, Ruta Panoramica, Bacajipara, Urique, Chihuahua, Mexico",
+   "lat": 27.49698,
+   "lon": -107.80939,
+   "name": "Copper Canyon",
+   "osm": {
+    "class": "tourism",
+    "id": 2292398492,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Deep canyons and trails reached by the Chepe train."
+  },
+  {
+   "area": "State of Mexico",
+   "geocoded_as": "Nevado de Toluca, Toluca, State of Mexico, Mexico",
+   "lat": 19.10795,
+   "lon": -99.75549,
+   "name": "Nevado de Toluca",
+   "osm": {
+    "class": "natural",
+    "id": 11462153993,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A hike to a crater with two lakes."
+  },
+  {
+   "area": "Puebla",
+   "geocoded_as": "Pico de Orizaba, Chalchicomula de Sesma, Puebla, Mexico",
+   "lat": 19.03033,
+   "lon": -97.26982,
+   "name": "Pico de Orizaba",
+   "osm": {
+    "class": "natural",
+    "id": 2441934796,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Mexico's highest peak."
+  },
+  {
+   "area": "Oaxaca",
+   "geocoded_as": "Hierve El Agua, Calle Zapata, Roaguía, San Lorenzo Albarradas, Oaxaca, Mexico",
+   "lat": 16.86563,
+   "lon": -96.27597,
+   "name": "Hierve el Agua",
+   "osm": {
+    "class": "tourism",
+    "id": 613149656,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Petrified waterfalls."
+  },
+  {
+   "area": "Puebla",
+   "geocoded_as": "Iztaccíhuatl, San Salvador el Verde, Puebla, Mexico",
+   "lat": 19.1702,
+   "lon": -98.63759,
+   "name": "Iztaccíhuatl",
+   "osm": {
+    "class": "natural",
+    "id": 58991090,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A big volcano with high-altitude day hikes."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Mexico"
+ },
+ "primary_query": "best places to visit in mexico for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Sierra Gorda",
+   "reason": "not a place (highway=bus_stop)"
+  }
+ ],
+ "selection_tier": "fill",
+ "slug": "mexico-for-hikers",
+ "source_hash": "68dcb82d3aaa2fa1",
+ "suggested_page": "best-places-to-visit-in-mexico-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Mexico for Hiking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:05:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   14.3811832,
+   32.7187133,
+   -118.599188,
+   -86.493266
+  ],
+  "region_query": "Mexico",
+  "status": "verified"
+ }
+}

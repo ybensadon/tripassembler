@@ -1,0 +1,166 @@
+{
+ "best_season": "June to August.",
+ "country": "France",
+ "country_codes": [
+  "fr"
+ ],
+ "criterion": "summer",
+ "criterion_label": "in summer",
+ "criterion_noun": "a summer trip",
+ "destination": "France",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Provence, Nice, Annecy, Brittany, Biarritz and Chamonix. Provence comes first: Lavender fields around Valensole in early summer.",
+   "question": "What are the best places to visit in France in summer?"
+  },
+  {
+   "answer": "June to August.",
+   "question": "What is France like in summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 902 km (560 mi) apart, between Nice and Brittany. Annecy and Chamonix are the closest pair, about 57 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in France?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom France plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to France in summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in France in Summer",
+ "intro": "France in summer is beaches, lavender and mountain lakes.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in France in Summer: Provence, Nice, Annecy and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/france-in-summer",
+ "places": [
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Valensole, Forcalquier, Alpes-de-Haute-Provence, Provence-Alpes-Côte d'Azur, Metropolitan France, 04210, France",
+   "lat": 43.83793,
+   "lon": 5.98399,
+   "name": "Provence",
+   "osm": {
+    "class": "boundary",
+    "id": 1373073,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Lavender fields around Valensole in early summer."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "geocoded_as": "Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, France",
+   "lat": 43.70094,
+   "lon": 7.26839,
+   "name": "Nice",
+   "osm": {
+    "class": "boundary",
+    "id": 170100,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The Riviera, a seafront promenade and an old town."
+  },
+  {
+   "area": "Auvergne-Rhône-Alpes",
+   "geocoded_as": "Annecy, Upper Savoy, Auvergne-Rhône-Alpes, Metropolitan France, France",
+   "lat": 45.89923,
+   "lon": 6.12888,
+   "name": "Annecy",
+   "osm": {
+    "class": "boundary",
+    "id": 6791758,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Lake swimming and canals in the old town."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Saint-Malo, Ille-et-Vilaine, Brittany, Metropolitan France, 35400, France",
+   "lat": 48.64952,
+   "lon": -2.02604,
+   "name": "Brittany",
+   "osm": {
+    "class": "boundary",
+    "id": 905534,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A rugged coast and walled Saint-Malo."
+  },
+  {
+   "area": "Nouvelle-Aquitaine",
+   "geocoded_as": "Biarritz, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, Metropolitan France, 64200, France",
+   "lat": 43.48325,
+   "lon": -1.55928,
+   "name": "Biarritz",
+   "osm": {
+    "class": "boundary",
+    "id": 166717,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Surf beaches and a seaside town."
+  },
+  {
+   "area": "Auvergne-Rhône-Alpes",
+   "geocoded_as": "Chamonix-Mont-Blanc, Bonneville, Upper Savoy, Auvergne-Rhône-Alpes, Metropolitan France, 74400, France",
+   "lat": 45.9231,
+   "lon": 6.87,
+   "name": "Chamonix",
+   "osm": {
+    "class": "boundary",
+    "id": 104836,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Alpine hikes and cable cars toward Mont Blanc."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "France"
+ },
+ "primary_query": "best places to visit in france in summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "france-in-summer",
+ "source_hash": "f4318bbafcd6bf78",
+ "suggested_page": "best-places-to-visit-in-france-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in France in Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:51+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -50.2187169,
+   51.3055721,
+   -178.3873749,
+   172.3057152
+  ],
+  "region_query": "France",
+  "status": "verified"
+ }
+}

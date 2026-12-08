@@ -1,0 +1,166 @@
+{
+ "best_season": "June to August is hot and sunny; the mountains stay cooler.",
+ "country": "Albania",
+ "country_codes": [
+  "al"
+ ],
+ "criterion": "summer",
+ "criterion_label": "in summer",
+ "criterion_noun": "a summer trip",
+ "destination": "Albania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ksamil, Himara, Theth, Lake Ohrid, Berat and Gjirokastër. Ksamil comes first: Clear water and islands.",
+   "question": "What are the best places to visit in Albania in summer?"
+  },
+  {
+   "answer": "June to August is hot and sunny; the mountains stay cooler.",
+   "question": "What is Albania like in summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 292 km (182 mi) apart, between Ksamil and Theth. Himara and Gjirokastër are the closest pair, about 33 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Albania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Albania plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Albania in summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in Albania in Summer",
+ "intro": "Albania in summer means warm sea on the Riviera and cool mountain valleys.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Albania in Summer: Ksamil, Himara, Theth and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/albania-in-summer",
+ "places": [
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Ksamil, Bashkia Sarandë, Vlorë County, 9706, Albania",
+   "lat": 39.77014,
+   "lon": 20.00379,
+   "name": "Ksamil",
+   "osm": {
+    "class": "boundary",
+    "id": 1255537,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Clear water and islands."
+  },
+  {
+   "area": "Vlorë County",
+   "geocoded_as": "Himarë, Bashkia Himarë, Vlorë County, 9425, Albania",
+   "lat": 40.10216,
+   "lon": 19.7473,
+   "name": "Himara",
+   "osm": {
+    "class": "boundary",
+    "id": 1255539,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Riviera bays with clear water and a relaxed town."
+  },
+  {
+   "area": "Shkodër County",
+   "geocoded_as": "Theth, Shalë, Shkodër Municipality, Shkodër County, 4009, Albania",
+   "lat": 42.39466,
+   "lon": 19.77506,
+   "name": "Theth",
+   "osm": {
+    "class": "place",
+    "id": 728416858,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Cool mountain air."
+  },
+  {
+   "area": "Korçë County",
+   "geocoded_as": "Pogradec, Bashkia Pogradec, Korçë County, 7301, Albania",
+   "lat": 40.89987,
+   "lon": 20.65739,
+   "name": "Lake Ohrid",
+   "osm": {
+    "class": "boundary",
+    "id": 1252567,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lake swimming and lakeside walks near Pogradec."
+  },
+  {
+   "area": "Berat County",
+   "geocoded_as": "Berat, Berat Municipality, Berat County, 5001, Albania",
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "osm": {
+    "class": "boundary",
+    "id": 1252299,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An old town of white Ottoman houses climbing to a castle."
+  },
+  {
+   "area": "Gjirokastër County",
+   "geocoded_as": "Gjirokastra, Bashkia Gjirokastër, Gjirokastër County, 6001, Albania",
+   "lat": 40.07709,
+   "lon": 20.13934,
+   "name": "Gjirokastër",
+   "osm": {
+    "class": "boundary",
+    "id": 1253930,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A stone city with a hilltop castle and bazaar."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "Albania"
+ },
+ "primary_query": "best places to visit in albania in summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "albania-in-summer",
+ "source_hash": "07fab654428985c9",
+ "suggested_page": "best-places-to-visit-in-albania-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Albania in Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:28+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   39.640394,
+   42.6610848,
+   19.0009866,
+   21.0574335
+  ],
+  "region_query": "Albania",
+  "status": "verified"
+ }
+}

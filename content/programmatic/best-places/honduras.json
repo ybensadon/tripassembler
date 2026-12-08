@@ -1,0 +1,165 @@
+{
+ "best_season": "The dry season, roughly February to May, is best for the islands.",
+ "country": "Honduras",
+ "country_codes": [
+  "hn"
+ ],
+ "criterion": "general",
+ "criterion_label": ": best places to visit",
+ "criterion_noun": "a first look",
+ "destination": "Honduras",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Roatan, Utila, Copan Ruinas, Lake Yojoa, Pico Bonito National Park and Gracias. Roatan comes first: Reef diving and calm beaches.",
+   "question": "Where to go in honduras: best places to visit?"
+  },
+  {
+   "answer": "The dry season, roughly February to May, is best for the islands.",
+   "question": "When is the best time to visit Honduras : best places to visit?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 331 km (205 mi) apart, between Roatan and Copan Ruinas. Roatan and Utila are the closest pair, about 51 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Honduras?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Honduras plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Honduras : best places to visit?"
+  }
+ ],
+ "h1": "Where to Go in Honduras: Best Places to Visit",
+ "intro": "Honduras pairs Caribbean islands and reefs with Maya ruins and cloud forest.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Honduras: Best Places to Visit: Roatan, Utila, Copan Ruinas and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/honduras",
+ "places": [
+  {
+   "area": "Bay Islands",
+   "geocoded_as": "Roatán, Bay Islands, Honduras",
+   "lat": 16.34902,
+   "lon": -86.49775,
+   "name": "Roatan",
+   "osm": {
+    "class": "place",
+    "id": 5989963,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Reef diving and calm beaches."
+  },
+  {
+   "area": "Bay Islands",
+   "geocoded_as": "Utila, Bay Islands, 34201, Honduras",
+   "lat": 16.10051,
+   "lon": -86.89499,
+   "name": "Utila",
+   "osm": {
+    "class": "place",
+    "id": 7115114882,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A laid-back island known for learning to dive."
+  },
+  {
+   "area": "Copán",
+   "geocoded_as": "Copán Ruinas, Copán, Honduras",
+   "lat": 14.83863,
+   "lon": -89.15601,
+   "name": "Copan Ruinas",
+   "osm": {
+    "class": "boundary",
+    "id": 15694966,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Maya ruins with carved stelae."
+  },
+  {
+   "area": "Cortés",
+   "geocoded_as": "Lago de Yojoa, Santa Cruz de Yojoa, Cortés, Honduras",
+   "lat": 14.86628,
+   "lon": -87.9767,
+   "name": "Lake Yojoa",
+   "osm": {
+    "class": "water",
+    "id": 16206917,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A quiet lake with birding and waterfalls."
+  },
+  {
+   "area": "Atlántida",
+   "geocoded_as": "Pico Bonito, La Ceiba, Atlántida, Honduras",
+   "lat": 15.63514,
+   "lon": -86.8821,
+   "name": "Pico Bonito National Park",
+   "osm": {
+    "class": "natural",
+    "id": 3582571809,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Rainforest and rivers near La Ceiba."
+  },
+  {
+   "area": "Lempira",
+   "geocoded_as": "Gracias, Lempira, 42101, Honduras",
+   "lat": 14.58891,
+   "lon": -88.58055,
+   "name": "Gracias",
+   "osm": {
+    "class": "boundary",
+    "id": 11722036,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A colonial town near hot springs and a mountain park."
+  }
+ ],
+ "plan": {
+  "where": "Honduras"
+ },
+ "primary_query": "where to go in honduras",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "honduras",
+ "source_hash": "ee37d5a676ab6f5f",
+ "suggested_page": "best-places-to-visit-in-honduras",
+ "supporting_queries": [],
+ "title": "Where to Go in Honduras: Best Places to Visit | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:40:56+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   12.9808386,
+   17.619522,
+   -89.3568207,
+   -82.18164
+  ],
+  "region_query": "Honduras",
+  "status": "verified"
+ }
+}

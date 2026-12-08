@@ -1,0 +1,167 @@
+{
+ "best_season": "May to October is the dry season with cooler nights.",
+ "country": "Fiji",
+ "country_codes": [
+  "fj"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Fiji",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Yasawa Islands, Taveuni, Mamanuca Islands, Savusavu, Coral Coast and Pacific Harbour. Yasawa Islands comes first: Remote islands with small resorts.",
+   "question": "What are the best places in Fiji for couples?"
+  },
+  {
+   "answer": "May to October is the dry season with cooler nights.",
+   "question": "When is the best time to visit Fiji for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 324 km (201 mi) apart, between Taveuni and Mamanuca Islands. Coral Coast and Pacific Harbour are the closest pair, about 45 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Fiji?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Fiji plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Fiji for couples?"
+  }
+ ],
+ "h1": "Best Places in Fiji for Couples",
+ "intro": "Fiji for couples means quiet islands, reef snorkeling and slow days by the water.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Fiji for Couples: Yasawa Islands, Taveuni, Mamanuca Islands and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/fiji-for-couples",
+ "places": [
+  {
+   "area": "Western",
+   "geocoded_as": "Yasawa Islands, Ba, Western, Fiji",
+   "lat": -17.29095,
+   "lon": 177.12579,
+   "name": "Yasawa Islands",
+   "osm": {
+    "class": "place",
+    "id": 2535031,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Remote islands with small resorts."
+  },
+  {
+   "area": "Northern",
+   "geocoded_as": "Taveuni, Cakaudrove, Northern, Fiji",
+   "lat": -16.82615,
+   "lon": -179.93546,
+   "name": "Taveuni",
+   "osm": {
+    "class": "place",
+    "id": 3237101,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A green island with waterfalls."
+  },
+  {
+   "area": "Western",
+   "geocoded_as": "Mamanuca Islands, Yaro, Nadroga-Navosa, Western, Fiji",
+   "lat": -17.74956,
+   "lon": 177.17065,
+   "name": "Mamanuca Islands",
+   "osm": {
+    "class": "natural",
+    "id": 2535488,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Easy-to-reach island resorts."
+  },
+  {
+   "area": "Northern",
+   "geocoded_as": "Savusavu, Cakaudrove, Northern, Fiji",
+   "lat": -16.78022,
+   "lon": 179.3329,
+   "name": "Savusavu",
+   "osm": {
+    "class": "place",
+    "id": 511971991,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A quiet bay town on Vanua Levu."
+  },
+  {
+   "area": "Western",
+   "geocoded_as": "Fiji Hideaway Resort and Spa Coral Coast, Queens Road, Nadroga-Navosa, Western, Fiji",
+   "lat": -18.19659,
+   "lon": 177.6509,
+   "name": "Coral Coast",
+   "osm": {
+    "class": "leisure",
+    "id": 703792203,
+    "kind": "resort",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Resorts along the south of the main island."
+  },
+  {
+   "area": "Central",
+   "geocoded_as": "Pacific Harbour, Serua, Central, Fiji",
+   "lat": -18.23815,
+   "lon": 178.07633,
+   "name": "Pacific Harbour",
+   "osm": {
+    "class": "place",
+    "id": 2067995636,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Diving and river trips."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Fiji",
+  "who": "Couple"
+ },
+ "primary_query": "best places in fiji for couples",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "fiji-for-couples",
+ "source_hash": "2870b9eefc705a08",
+ "suggested_page": "best-places-to-visit-in-fiji-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places in Fiji for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:46:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -21.9434274,
+   -12.2613866,
+   -180.0,
+   180.0
+  ],
+  "region_query": "Fiji",
+  "status": "verified"
+ }
+}

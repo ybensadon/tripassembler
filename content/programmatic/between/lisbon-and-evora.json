@@ -1,0 +1,528 @@
+{
+ "best_season": "March to June and September to November.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "end": {
+  "country_code": "pt",
+  "geocoded_as": "Évora, Portugal",
+  "label": "Évora",
+  "lat": 38.57077,
+  "lon": -7.90928,
+  "name": "Évora",
+  "osm": {
+   "id": 5402589,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Lisbon, good stops are Montijo, Vendas Novas, Montemor-o-Novo, Escoural and Arraiolos. Montijo comes first: a town for a break after the bridge.",
+   "question": "What are the best stops between Lisbon and Évora?"
+  },
+  {
+   "answer": "The most direct road route is about 134 km (83 mi), roughly 1 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 180 km (112 mi) and 2 h 50 min of driving.",
+   "question": "How long is the drive from Lisbon to Évora?"
+  },
+  {
+   "answer": "On this route, Vendas Novas is the stop closest to halfway, about 81 km (50 mi) from Lisbon by road.",
+   "question": "What is halfway between Lisbon and Évora?"
+  },
+  {
+   "answer": "Montijo: A town for a break after the bridge. Vendas Novas: A royal palace and bifanas sandwiches. Montemor-o-Novo: A castle on a hill.",
+   "question": "What is there to see between Lisbon and Évora?"
+  },
+  {
+   "answer": "March to June and September to November.",
+   "question": "When is the best time to drive from Lisbon to Évora?"
+  },
+  {
+   "answer": "Yes. Start from Lisbon, set Évora as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Lisbon to Évora road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Lisbon and Evora",
+ "intro": "The drive from Lisbon to Évora crosses the Alentejo plains.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Lisbon and Evora: Montijo, Vendas Novas, Montemor-o-Novo and more. About 180 km with every stop, each leg mapped with drive times.",
+ "path": "/between/lisbon-and-evora",
+ "plan": {
+  "interests": "Road trip with stops: Montijo, Vendas Novas, Montemor-o-Novo, Escoural",
+  "origin": "Lisbon",
+  "travel_mode": "drive",
+  "where": "Évora"
+ },
+ "primary_query": "where to stop.between lisbon and evora",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Évora-Monte",
+   "reason": "detour 53 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 134123,
+  "direct_duration_s": 5936,
+  "distance_m": 180216,
+  "duration_s": 10172,
+  "geometry": [
+   [
+    -9.1368,
+    38.7083
+   ],
+   [
+    -9.1232,
+    38.713
+   ],
+   [
+    -9.1046,
+    38.7325
+   ],
+   [
+    -9.0994,
+    38.7436
+   ],
+   [
+    -9.105,
+    38.7477
+   ],
+   [
+    -9.1068,
+    38.7848
+   ],
+   [
+    -9.0967,
+    38.7867
+   ],
+   [
+    -9.0687,
+    38.7809
+   ],
+   [
+    -9.0014,
+    38.7323
+   ],
+   [
+    -8.9447,
+    38.7166
+   ],
+   [
+    -8.9394,
+    38.7104
+   ],
+   [
+    -8.9422,
+    38.7021
+   ],
+   [
+    -8.9748,
+    38.7061
+   ],
+   [
+    -8.9657,
+    38.7101
+   ],
+   [
+    -8.9654,
+    38.7068
+   ],
+   [
+    -8.9453,
+    38.7069
+   ],
+   [
+    -8.9446,
+    38.7018
+   ],
+   [
+    -8.9117,
+    38.7009
+   ],
+   [
+    -8.8952,
+    38.7091
+   ],
+   [
+    -8.8553,
+    38.7154
+   ],
+   [
+    -8.7979,
+    38.6985
+   ],
+   [
+    -8.701,
+    38.683
+   ],
+   [
+    -8.6443,
+    38.6891
+   ],
+   [
+    -8.5673,
+    38.6789
+   ],
+   [
+    -8.5027,
+    38.6862
+   ],
+   [
+    -8.4552,
+    38.6774
+   ],
+   [
+    -8.4299,
+    38.6634
+   ],
+   [
+    -8.4328,
+    38.6448
+   ],
+   [
+    -8.4066,
+    38.6483
+   ],
+   [
+    -8.3319,
+    38.6365
+   ],
+   [
+    -8.2945,
+    38.6353
+   ],
+   [
+    -8.2589,
+    38.647
+   ],
+   [
+    -8.2334,
+    38.6657
+   ],
+   [
+    -8.2199,
+    38.65
+   ],
+   [
+    -8.2116,
+    38.6482
+   ],
+   [
+    -8.2229,
+    38.6488
+   ],
+   [
+    -8.2228,
+    38.6397
+   ],
+   [
+    -8.2167,
+    38.6355
+   ],
+   [
+    -8.2135,
+    38.6183
+   ],
+   [
+    -8.1822,
+    38.5877
+   ],
+   [
+    -8.168,
+    38.5417
+   ],
+   [
+    -8.1647,
+    38.5349
+   ],
+   [
+    -8.1421,
+    38.5443
+   ],
+   [
+    -8.1189,
+    38.5459
+   ],
+   [
+    -8.1025,
+    38.5546
+   ],
+   [
+    -8.0996,
+    38.5616
+   ],
+   [
+    -8.1052,
+    38.5804
+   ],
+   [
+    -8.1007,
+    38.5879
+   ],
+   [
+    -8.0899,
+    38.596
+   ],
+   [
+    -8.0389,
+    38.6102
+   ],
+   [
+    -8.031,
+    38.6249
+   ],
+   [
+    -8.0136,
+    38.6291
+   ],
+   [
+    -8.0026,
+    38.639
+   ],
+   [
+    -7.9859,
+    38.6606
+   ],
+   [
+    -7.9865,
+    38.6712
+   ],
+   [
+    -7.9781,
+    38.6824
+   ],
+   [
+    -7.9726,
+    38.7058
+   ],
+   [
+    -7.98,
+    38.7223
+   ],
+   [
+    -7.9853,
+    38.7226
+   ],
+   [
+    -7.98,
+    38.7223
+   ],
+   [
+    -7.9726,
+    38.7058
+   ],
+   [
+    -7.9781,
+    38.6824
+   ],
+   [
+    -7.9865,
+    38.6712
+   ],
+   [
+    -7.9855,
+    38.6616
+   ],
+   [
+    -7.9998,
+    38.639
+   ],
+   [
+    -7.984,
+    38.6198
+   ],
+   [
+    -7.9675,
+    38.6134
+   ],
+   [
+    -7.9401,
+    38.5907
+   ],
+   [
+    -7.9145,
+    38.5756
+   ],
+   [
+    -7.901,
+    38.5736
+   ],
+   [
+    -7.9018,
+    38.5664
+   ],
+   [
+    -7.9094,
+    38.5707
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 32750,
+    "duration_s": 1753,
+    "from": "Lisbon",
+    "to": "Montijo"
+   },
+   {
+    "distance_m": 47996,
+    "duration_s": 2996,
+    "from": "Montijo",
+    "to": "Vendas Novas"
+   },
+   {
+    "distance_m": 26863,
+    "duration_s": 1296,
+    "from": "Vendas Novas",
+    "to": "Montemor-o-Novo"
+   },
+   {
+    "distance_m": 14901,
+    "duration_s": 889,
+    "from": "Montemor-o-Novo",
+    "to": "Escoural"
+   },
+   {
+    "distance_m": 32948,
+    "duration_s": 1755,
+    "from": "Escoural",
+    "to": "Arraiolos"
+   },
+   {
+    "distance_m": 24757,
+    "duration_s": 1482,
+    "from": "Arraiolos",
+    "to": "Évora"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "lisbon-and-evora",
+ "source_hash": "44d55423e7bf3978",
+ "start": {
+  "country_code": "pt",
+  "geocoded_as": "Lisbon, Portugal",
+  "label": "Lisbon",
+  "lat": 38.70775,
+  "lon": -9.13659,
+  "name": "Lisbon",
+  "osm": {
+   "id": 5400890,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Setúbal",
+   "detour_m": 14838,
+   "geocoded_as": "Montijo, Setúbal, Portugal",
+   "lat": 38.70608,
+   "lon": -8.97464,
+   "name": "Montijo",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 5401737,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town for a break after the bridge."
+  },
+  {
+   "area": "Évora",
+   "detour_m": 10018,
+   "geocoded_as": "Vendas Novas, Évora, Portugal",
+   "lat": 38.67739,
+   "lon": -8.45524,
+   "name": "Vendas Novas",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 5402587,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A royal palace and bifanas sandwiches."
+  },
+  {
+   "area": "Évora",
+   "detour_m": 0,
+   "geocoded_as": "Montemor-o-Novo, Évora, Portugal",
+   "lat": 38.64818,
+   "lon": -8.21159,
+   "name": "Montemor-o-Novo",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 5402584,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A castle on a hill."
+  },
+  {
+   "area": "Évora",
+   "detour_m": 13397,
+   "geocoded_as": "Escoural, Montemor-o-Novo, Évora, 7050-556, Portugal",
+   "lat": 38.54176,
+   "lon": -8.16797,
+   "name": "Escoural",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 371590014,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A cave with prehistoric art."
+  },
+  {
+   "area": "Évora",
+   "detour_m": 14610,
+   "geocoded_as": "Arraiolos, Évora, Portugal",
+   "lat": 38.72273,
+   "lon": -7.98531,
+   "name": "Arraiolos",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 5402583,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Traditional embroidered carpets."
+  }
+ ],
+ "suggested_page": "lisbon-to-evora-road-trip",
+ "supporting_queries": [
+  "things to see between.evora and.lisbon"
+ ],
+ "title": "Where to Stop Between Lisbon and Evora | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:35:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:35:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

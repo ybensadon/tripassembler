@@ -1,0 +1,166 @@
+{
+ "best_season": "April to June and September to November.",
+ "country": "South Korea",
+ "country_codes": [
+  "kr"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "South Korea",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Seoul, Busan, Gyeongju, Jeju Island, Jeonju and Sokcho. Seoul comes first: Palaces, markets and neighborhoods.",
+   "question": "What are the best places to visit in South Korea for first timers?"
+  },
+  {
+   "answer": "April to June and September to November.",
+   "question": "When is the best time to visit South Korea for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 557 km (346 mi) apart, between Jeju Island and Sokcho. Busan and Gyeongju are the closest pair, about 76 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in South Korea?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom South Korea plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to South Korea for first timers?"
+  }
+ ],
+ "h1": "Best Places to Visit in South Korea for First Timers",
+ "intro": "A first trip to South Korea links Seoul, Busan and old Gyeongju.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in South Korea for First Timers: Seoul, Busan, Gyeongju and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/south-korea-for-first-timers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Seoul, South Korea",
+   "lat": 37.56668,
+   "lon": 126.97829,
+   "name": "Seoul",
+   "osm": {
+    "class": "boundary",
+    "id": 2297418,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Palaces, markets and neighborhoods."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Busan, South Korea",
+   "lat": 35.17995,
+   "lon": 129.07524,
+   "name": "Busan",
+   "osm": {
+    "class": "boundary",
+    "id": 2396450,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Beaches and temples by the sea."
+  },
+  {
+   "area": "North Gyeongsang",
+   "geocoded_as": "Gyeongju-si, North Gyeongsang, South Korea",
+   "lat": 35.85567,
+   "lon": 129.22488,
+   "name": "Gyeongju",
+   "osm": {
+    "class": "boundary",
+    "id": 7740688,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Old Silla capital."
+  },
+  {
+   "area": "Jeju",
+   "geocoded_as": "Jeju, South Korea",
+   "lat": 33.48877,
+   "lon": 126.49871,
+   "name": "Jeju Island",
+   "osm": {
+    "class": "boundary",
+    "id": 2398560,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A volcanic island with crater hikes, lava tubes and coastal paths."
+  },
+  {
+   "area": "Jeonbuk-do",
+   "geocoded_as": "Jeonju-si, Jeonbuk-do, South Korea",
+   "lat": 35.82376,
+   "lon": 127.14728,
+   "name": "Jeonju",
+   "osm": {
+    "class": "boundary",
+    "id": 7619919,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A hanok village."
+  },
+  {
+   "area": "Gangwon State",
+   "geocoded_as": "Sokcho-si, Gangwon State, South Korea",
+   "lat": 38.20696,
+   "lon": 128.59134,
+   "name": "Sokcho",
+   "osm": {
+    "class": "boundary",
+    "id": 2517798,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Seoraksan National Park."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "South Korea"
+ },
+ "primary_query": "best places to visit in south korea for first timers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "south-korea-for-first-timers",
+ "source_hash": "c5525f4dc1ad0195",
+ "suggested_page": "best-places-to-visit-in-south-korea-for-first-timers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in South Korea for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:00:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   32.9104556,
+   38.61772,
+   124.3727348,
+   132.1236111
+  ],
+  "region_query": "South Korea",
+  "status": "verified"
+ }
+}

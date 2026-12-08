@@ -1,0 +1,166 @@
+{
+ "best_season": "February to April is a little drier; showers can come any month.",
+ "country": "Singapore",
+ "country_codes": [
+  "sg"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Singapore",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Gardens by the Bay, MacRitchie Reservoir, Sungei Buloh Wetland Reserve, Bukit Timah Nature Reserve, Pulau Ubin and Singapore Botanic Gardens. Gardens by the Bay comes first: Supertrees and cloud forest domes.",
+   "question": "What are the best places in Singapore for nature lovers?"
+  },
+  {
+   "answer": "February to April is a little drier; showers can come any month.",
+   "question": "When is the best time to visit Singapore for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 27 km (17 mi) apart, between Sungei Buloh Wetland Reserve and Pulau Ubin. Bukit Timah Nature Reserve and Singapore Botanic Gardens are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Singapore?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Singapore plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Singapore for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Singapore for Nature Lovers",
+ "intro": "Singapore is greener than it looks, with rainforest, wetlands and gardens.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Singapore for Nature Lovers: Gardens by the Bay, MacRitchie Reservoir and more, with why each fits, a map and when to go.",
+ "path": "/best-places/singapore-for-nature-lovers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Gardens by the Bay, Central Region, Singapore, 018593, Singapore",
+   "lat": 1.28115,
+   "lon": 103.86496,
+   "name": "Gardens by the Bay",
+   "osm": {
+    "class": "leisure",
+    "id": 10231144,
+    "kind": "park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Supertrees and cloud forest domes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "MacRitchie Reservoir, North Region, Singapore",
+   "lat": 1.34482,
+   "lon": 103.82394,
+   "name": "MacRitchie Reservoir",
+   "osm": {
+    "class": "water",
+    "id": 4569326,
+    "kind": "reservoir",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Forest trails and the TreeTop Walk suspension bridge above the canopy."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sungei Buloh Wetland Reserve, 301, North Region, Singapore, 718925, Singapore",
+   "lat": 1.44494,
+   "lon": 103.72429,
+   "name": "Sungei Buloh Wetland Reserve",
+   "osm": {
+    "class": "place",
+    "id": 7497140,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Mangroves and birds."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bukit Timah, Central Region, Singapore",
+   "lat": 1.32787,
+   "lon": 103.79355,
+   "name": "Bukit Timah Nature Reserve",
+   "osm": {
+    "class": "boundary",
+    "id": 19910107,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Primary rainforest and short, steep trails to the island's highest hill."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Pulau Ubin, Singapore, 508309, Singapore",
+   "lat": 1.41345,
+   "lon": 103.96594,
+   "name": "Pulau Ubin",
+   "osm": {
+    "class": "place",
+    "id": 2243165,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An island of villages and wetlands."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Singapore Botanic Gardens, 1, Central Region, Singapore, 259569, Singapore",
+   "lat": 1.31463,
+   "lon": 103.81562,
+   "name": "Singapore Botanic Gardens",
+   "osm": {
+    "class": "leisure",
+    "id": 47257476,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Orchids and lawns."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Singapore"
+ },
+ "primary_query": "best places in singapore for photography",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "singapore-for-nature-lovers",
+ "source_hash": "17d3f3f7767e3d96",
+ "suggested_page": "best-places-to-visit-in-singapore-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Singapore for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   1.1266175,
+   1.5143183,
+   103.5655797,
+   104.5712337
+  ],
+  "region_query": "Singapore",
+  "status": "verified"
+ }
+}

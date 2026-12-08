@@ -1,0 +1,166 @@
+{
+ "best_season": "September to April for Atlantic swells; summer for steady kite winds.",
+ "country": "Morocco",
+ "country_codes": [
+  "ma"
+ ],
+ "criterion": "water-sports",
+ "criterion_label": "for water sports",
+ "criterion_noun": "water sports",
+ "destination": "Morocco",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Taghazout, Essaouira, Dakhla, Imsouane, Agadir and Sidi Kaouki. Taghazout comes first: Surf breaks and surf camps.",
+   "question": "What are the best places in Morocco for water sports?"
+  },
+  {
+   "answer": "September to April for Atlantic swells; summer for steady kite winds.",
+   "question": "When is the best time to visit Morocco for water sports?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,061 km (659 mi) apart, between Essaouira and Dakhla. Essaouira and Sidi Kaouki are the closest pair, about 14 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Morocco?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Morocco plan made for water sports, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Morocco for water sports?"
+  }
+ ],
+ "h1": "Best Places in Morocco for Water Sports",
+ "intro": "Morocco's Atlantic coast has surf towns and windy bays for kitesurfing.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Morocco for Water Sports: Taghazout, Essaouira, Dakhla and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/morocco-for-water-sports",
+ "places": [
+  {
+   "area": "Souss-Massa",
+   "geocoded_as": "Taghazout ⵜⴰⵖⴰⵣⵓⵜ تغازوت, caïdat de Taghazout, cercle d'Agadir-Atlantique, Agadir Ida-Outanane Prefecture, Souss-Massa, 80022, Morocco",
+   "lat": 30.58467,
+   "lon": -9.6785,
+   "name": "Taghazout",
+   "osm": {
+    "class": "boundary",
+    "id": 2758264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Surf breaks and surf camps."
+  },
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Essaouira, Pachalik d'Essaouira باشوية الصويرة, Essaouira Province, Marrakech-Safi, Morocco",
+   "lat": 31.51183,
+   "lon": -9.76209,
+   "name": "Essaouira",
+   "osm": {
+    "class": "boundary",
+    "id": 2821038,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Kitesurfing and windsurfing."
+  },
+  {
+   "area": "Dakhla-Oued Ed-Dahab",
+   "geocoded_as": "Dakhla, Pachalik de Dakhla باشوية الداخلة, Dakhla-Oued Ed-Dahab, Morocco",
+   "lat": 23.69407,
+   "lon": -15.94313,
+   "name": "Dakhla",
+   "osm": {
+    "class": "boundary",
+    "id": 3594851,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A lagoon for kitesurfing."
+  },
+  {
+   "area": "Souss-Massa",
+   "geocoded_as": "Imsouane, caïdat de Tamri, cercle d'Agadir-Atlantique, Agadir Ida-Outanane Prefecture, Souss-Massa, Morocco",
+   "lat": 30.8419,
+   "lon": -9.81996,
+   "name": "Imsouane",
+   "osm": {
+    "class": "boundary",
+    "id": 2758266,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A long wave for beginners."
+  },
+  {
+   "area": "Souss-Massa",
+   "geocoded_as": "Agadir, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Agadir Ida-Outanane Prefecture, Souss-Massa, Morocco",
+   "lat": 30.42052,
+   "lon": -9.58385,
+   "name": "Agadir",
+   "osm": {
+    "class": "boundary",
+    "id": 2529624,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A long sandy bay with surf schools for beginners and nearby breaks for improvers."
+  },
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Sidi Kaouki, caïdat de Smimou, cercle de Tamanar, Essaouira Province, Marrakech-Safi, 44125, Morocco",
+   "lat": 31.38752,
+   "lon": -9.72951,
+   "name": "Sidi Kaouki",
+   "osm": {
+    "class": "boundary",
+    "id": 2820946,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Quiet surf beaches."
+  }
+ ],
+ "plan": {
+  "interests": "water sports, snorkeling, surfing",
+  "where": "Morocco"
+ },
+ "primary_query": "best places in morocco for surfing",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "morocco-for-water-sports",
+ "source_hash": "63a211dd337dadb9",
+ "suggested_page": "best-places-to-visit-in-morocco-for-water-sports",
+ "supporting_queries": [],
+ "title": "Best Places in Morocco for Water Sports | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:53:02+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   20.667252,
+   35.996545,
+   -17.3190239,
+   -0.998429
+  ],
+  "region_query": "Morocco",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "June and September for warm water; August is busy.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Puglia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Polignano a Mare, Torre dell'Orso, Porto Cesareo, Vieste, Pescoluse and Gallipoli. Polignano a Mare comes first: a cove under cliffs.",
+   "question": "What are the best places in Puglia for beaches?"
+  },
+  {
+   "answer": "June and September for warm water; August is busy.",
+   "question": "When is the best time to visit Puglia for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 287 km (178 mi) apart, between Vieste and Pescoluse. Porto Cesareo and Gallipoli are the closest pair, about 24 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Puglia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Puglia plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Puglia for beaches?"
+  }
+ ],
+ "h1": "Best Places in Puglia for Beaches",
+ "intro": "Puglia has two coasts, from sandy Salento beaches to cliff coves.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Puglia for Beaches: Polignano a Mare, Torre dell'Orso, Porto Cesareo and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/puglia-for-beaches",
+ "places": [
+  {
+   "area": "Apulia",
+   "geocoded_as": "Polignano a Mare, Bari, Apulia, 70044, Italy",
+   "lat": 40.99445,
+   "lon": 17.22249,
+   "name": "Polignano a Mare",
+   "osm": {
+    "class": "boundary",
+    "id": 40908,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A cove under cliffs."
+  },
+  {
+   "area": "Apulia",
+   "geocoded_as": "Torre dell'Orso, Via Bellavista, Torre dell'Orso, Melendugno, Lecce, Apulia, Italy",
+   "lat": 40.27451,
+   "lon": 18.43015,
+   "name": "Torre dell'Orso",
+   "osm": {
+    "class": "man_made",
+    "id": 424649745,
+    "kind": "tower",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Sand and sea stacks."
+  },
+  {
+   "area": "Apulia",
+   "geocoded_as": "Porto Cesareo, Lecce, Apulia, Italy",
+   "lat": 40.26282,
+   "lon": 17.89842,
+   "name": "Porto Cesareo",
+   "osm": {
+    "class": "boundary",
+    "id": 40414,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Shallow Ionian water."
+  },
+  {
+   "area": "Apulia",
+   "geocoded_as": "Vieste, Foggia, Apulia, 71019, Italy",
+   "lat": 41.88276,
+   "lon": 16.17918,
+   "name": "Vieste",
+   "osm": {
+    "class": "boundary",
+    "id": 41547,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Gargano beaches."
+  },
+  {
+   "area": "Apulia",
+   "geocoded_as": "Pescoluse, Salve, Lecce, Apulia, Italy",
+   "lat": 39.83787,
+   "lon": 18.25458,
+   "name": "Pescoluse",
+   "osm": {
+    "class": "place",
+    "id": 650263487,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Sand with a Caribbean feel."
+  },
+  {
+   "area": "Apulia",
+   "geocoded_as": "Gallipoli, Lecce, Apulia, 73014, Italy",
+   "lat": 40.05469,
+   "lon": 17.97578,
+   "name": "Gallipoli",
+   "osm": {
+    "class": "boundary",
+    "id": 40209,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A town with beaches nearby."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Puglia, Italy"
+ },
+ "primary_query": "best places in puglia for beaches",
+ "query_source": "autocomplete",
+ "region": "Puglia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "puglia-for-beaches",
+ "source_hash": "b5f1be9854f71a3b",
+ "suggested_page": "best-places-to-visit-in-puglia-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Puglia for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:52:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   39.7895944,
+   42.2264805,
+   14.9341858,
+   18.5205121
+  ],
+  "region_query": "Puglia",
+  "status": "verified"
+ }
+}

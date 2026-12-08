@@ -1,0 +1,169 @@
+{
+ "best_season": "Year-round; summer brings open-air clubs and festivals.",
+ "country": "Multi-country",
+ "country_codes": [
+  "hu",
+  "cz",
+  "pl",
+  "ro",
+  "bg",
+  "rs",
+  "ee",
+  "lv",
+  "lt"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Eastern Europe",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Budapest, Belgrade, Prague, Krakow, Bucharest and Riga. Budapest comes first: Ruin bars in the Jewish Quarter.",
+   "question": "What are the best places in Eastern Europe for nightlife?"
+  },
+  {
+   "answer": "Year-round; summer brings open-air clubs and festivals.",
+   "question": "When is the best time to visit Eastern Europe for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,398 km (869 mi) apart, between Bucharest and Riga. Budapest and Krakow are the closest pair, about 293 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Eastern Europe?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Eastern Europe plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Eastern Europe for nightlife?"
+  }
+ ],
+ "h1": "Best Places in Eastern Europe for Nightlife",
+ "intro": "Eastern Europe has some of Europe's best nightlife, from ruin bars to river barges.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Eastern Europe for Nightlife: Budapest, Belgrade, Prague and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/eastern-europe-for-nightlife",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Budapest, Hungary",
+   "lat": 47.48185,
+   "lon": 19.14491,
+   "name": "Budapest",
+   "osm": {
+    "class": "boundary",
+    "id": 37244,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Ruin bars in the Jewish Quarter."
+  },
+  {
+   "area": "City of Belgrade",
+   "geocoded_as": "Belgrade, City of Belgrade, Central Serbia, Serbia",
+   "lat": 44.81533,
+   "lon": 20.44566,
+   "name": "Belgrade",
+   "osm": {
+    "class": "boundary",
+    "id": 2728438,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Floating clubs on the rivers."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Prague, Czechia",
+   "lat": 50.08747,
+   "lon": 14.42125,
+   "name": "Prague",
+   "osm": {
+    "class": "boundary",
+    "id": 435514,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Bars and clubs in the old town."
+  },
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Kraków, Lesser Poland Voivodeship, Poland",
+   "lat": 50.06195,
+   "lon": 19.93686,
+   "name": "Krakow",
+   "osm": {
+    "class": "boundary",
+    "id": 449696,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Cellar bars in the old town."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bucharest, Romania",
+   "lat": 44.43614,
+   "lon": 26.10268,
+   "name": "Bucharest",
+   "osm": {
+    "class": "boundary",
+    "id": 377733,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Old town clubs and bars packed into a few lively streets."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Riga, Latvia",
+   "lat": 56.9494,
+   "lon": 24.10518,
+   "name": "Riga",
+   "osm": {
+    "class": "boundary",
+    "id": 13048688,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Late bars in the medieval center."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Eastern Europe"
+ },
+ "primary_query": "best cities in eastern europe for nightlife",
+ "query_source": "autocomplete",
+ "region": "Eastern Europe",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "eastern-europe-for-nightlife",
+ "source_hash": "7d582709d655908e",
+ "suggested_page": "best-places-to-visit-in-eastern-europe-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in Eastern Europe for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:57:11+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

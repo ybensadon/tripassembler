@@ -1,0 +1,166 @@
+{
+ "best_season": "Depends on the region: the north is best in the dry season, the south in spring and autumn.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Australia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Great Barrier Reef, Daintree Rainforest, Uluru, Blue Mountains, Kakadu National Park and Cradle Mountain. Great Barrier Reef comes first: Snorkeling over coral.",
+   "question": "What are the best places in Australia for nature lovers?"
+  },
+  {
+   "answer": "Depends on the region: the north is best in the dry season, the south in spring and autumn.",
+   "question": "When is the best time to visit Australia for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,448 km (2,142 mi) apart, between Kakadu National Park and Cradle Mountain. Great Barrier Reef and Daintree Rainforest are the closest pair, about 209 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Australia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Australia plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Australia for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Australia for Nature Lovers",
+ "intro": "Australia's nature spans reefs, red deserts, rainforest and rugged coast.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Australia for Nature Lovers: Great Barrier Reef, Daintree Rainforest and more, with why each fits, a map and when to go.",
+ "path": "/best-places/australia-for-nature-lovers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Great Barrier Reef Marine Park, Australia",
+   "lat": -17.61591,
+   "lon": 146.68622,
+   "name": "Great Barrier Reef",
+   "osm": {
+    "class": "leisure",
+    "id": 16623818,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Snorkeling over coral."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Daintree, Daintree Village, Queensland, Australia",
+   "lat": -16.25732,
+   "lon": 145.33209,
+   "name": "Daintree Rainforest",
+   "osm": {
+    "class": "boundary",
+    "id": 11677348,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Ancient rainforest by the sea."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Uluru, Northern Territory, Australia",
+   "lat": -25.34486,
+   "lon": 131.03252,
+   "name": "Uluru",
+   "osm": {
+    "class": "natural",
+    "id": 2251425855,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The great red rock at sunrise."
+  },
+  {
+   "area": "New South Wales",
+   "geocoded_as": "Blue Mountains, New South Wales, Australia",
+   "lat": -33.60974,
+   "lon": 150.40522,
+   "name": "Blue Mountains",
+   "osm": {
+    "class": "natural",
+    "id": 889118010,
+    "kind": "mountain_range",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Cliffs and eucalyptus valleys near Sydney."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kakadu, Northern Territory, Australia",
+   "lat": -12.96359,
+   "lon": 132.53626,
+   "name": "Kakadu National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 11716611,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Wetlands and rock art."
+  },
+  {
+   "area": "Tasmania",
+   "geocoded_as": "Cradle Mountain, Tasmania, Australia",
+   "lat": -41.68464,
+   "lon": 145.9513,
+   "name": "Cradle Mountain",
+   "osm": {
+    "class": "natural",
+    "id": 59141009,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Lakes and peaks in Tasmania."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Australia"
+ },
+ "primary_query": "best places to visit in australia for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "australia-for-nature-lovers",
+ "source_hash": "dec7b3f1e853e7e3",
+ "suggested_page": "best-places-to-visit-in-australia-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Australia for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:47:12+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -55.3228175,
+   -9.0880125,
+   72.2461932,
+   168.2261259
+  ],
+  "region_query": "Australia",
+  "status": "verified"
+ }
+}

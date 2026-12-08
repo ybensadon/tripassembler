@@ -1,0 +1,166 @@
+{
+ "best_season": "May to September for longer, drier days.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Ireland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Connemara National Park, Wicklow Mountains, Carrauntoohil, Croagh Patrick, Slieve League and Dingle Peninsula. Connemara National Park comes first: Diamond Hill's loop over bog and lakes.",
+   "question": "What are the best places to visit in Ireland for hiking?"
+  },
+  {
+   "answer": "May to September for longer, drier days.",
+   "question": "When is the best time to visit Ireland for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 303 km (188 mi) apart, between Carrauntoohil and Slieve League. Connemara National Park and Croagh Patrick are the closest pair, about 29 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ireland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ireland plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ireland for hiking?"
+  }
+ ],
+ "h1": "Best Places to Visit in Ireland for Hiking",
+ "intro": "Ireland's hiking runs along sea cliffs, bog-covered hills and old pilgrim paths.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Ireland for Hiking: Connemara National Park, Wicklow Mountains and more, with why each fits, a map and when to go.",
+ "path": "/best-places/ireland-for-hikers",
+ "places": [
+  {
+   "area": "Conamara Municipal District",
+   "geocoded_as": "Connemara National Park, Conamara Municipal District, County Galway, Connacht, H91 K2Y1, Ireland",
+   "lat": 53.53094,
+   "lon": -9.88119,
+   "name": "Connemara National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 4119052,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Diamond Hill's loop over bog and lakes."
+  },
+  {
+   "area": "Leinster",
+   "geocoded_as": "Wicklow, County Wicklow, Leinster, Ireland",
+   "lat": 52.98024,
+   "lon": -6.04142,
+   "name": "Wicklow Mountains",
+   "osm": {
+    "class": "place",
+    "id": 14579983,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Glendalough's valley walks near Dublin."
+  },
+  {
+   "area": "Kenmare Municipal District",
+   "geocoded_as": "Carrauntoohil, Kenmare Municipal District, County Kerry, Munster, Ireland",
+   "lat": 51.99945,
+   "lon": -9.74269,
+   "name": "Carrauntoohil",
+   "osm": {
+    "class": "natural",
+    "id": 332372476,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Ireland's highest peak in the Reeks."
+  },
+  {
+   "area": "Westport-Belmullet Municipal District",
+   "geocoded_as": "Croagh Patrick, Westport-Belmullet Municipal District, County Mayo, Connacht, Ireland",
+   "lat": 53.76003,
+   "lon": -9.65925,
+   "name": "Croagh Patrick",
+   "osm": {
+    "class": "natural",
+    "id": 332372557,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A pilgrim mountain above Clew Bay."
+  },
+  {
+   "area": "Donegal Municipal District",
+   "geocoded_as": "Slieve League, Donegal Municipal District, County Donegal, Ulster, Ireland",
+   "lat": 54.65166,
+   "lon": -8.70721,
+   "name": "Slieve League",
+   "osm": {
+    "class": "natural",
+    "id": 332372782,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Huge sea cliffs in Donegal."
+  },
+  {
+   "area": "Munster",
+   "geocoded_as": "Dingle, County Kerry, Munster, Ireland",
+   "lat": 52.14078,
+   "lon": -10.26872,
+   "name": "Dingle Peninsula",
+   "osm": {
+    "class": "place",
+    "id": 14578391,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Coastal walks and Mount Brandon."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Ireland"
+ },
+ "primary_query": "best places to visit in ireland for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "ireland-for-hikers",
+ "source_hash": "d9728bdcffab0ede",
+ "suggested_page": "best-places-to-visit-in-ireland-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Ireland for Hiking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:03:47+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   51.222,
+   55.636,
+   -11.0133788,
+   -5.6582363
+  ],
+  "region_query": "Ireland",
+  "status": "verified"
+ }
+}

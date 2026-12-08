@@ -1,0 +1,166 @@
+{
+ "best_season": "December is quiet and cool on the coast, colder inland, with Advent markets.",
+ "country": "Croatia",
+ "country_codes": [
+  "hr"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Croatia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Zagreb, Dubrovnik, Split, Opatija, Plitvice Lakes National Park and Rijeka. Zagreb comes first: One of Europe's well-known Advent markets.",
+   "question": "What are the best places to visit in Croatia in December?"
+  },
+  {
+   "answer": "December is quiet and cool on the coast, colder inland, with Advent markets.",
+   "question": "What is Croatia like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 425 km (264 mi) apart, between Dubrovnik and Opatija. Opatija and Rijeka are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Croatia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Croatia plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Croatia in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Croatia in December",
+ "intro": "Croatia in December is Advent markets, quiet old towns and mild coastal walks.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Croatia in December: Zagreb, Dubrovnik, Split and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/croatia-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "City of Zagreb, Croatia",
+   "lat": 45.8131,
+   "lon": 15.97728,
+   "name": "Zagreb",
+   "osm": {
+    "class": "boundary",
+    "id": 226224,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "One of Europe's well-known Advent markets."
+  },
+  {
+   "area": "Dubrovnik-Neretva County",
+   "geocoded_as": "Dubrovnik, Dubrovnik-Neretva County, Croatia",
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "osm": {
+    "class": "boundary",
+    "id": 8796464,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "City walls without crowds."
+  },
+  {
+   "area": "Split-Dalmatia County",
+   "geocoded_as": "Split, Grad Split, Split-Dalmatia County, Croatia",
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "osm": {
+    "class": "boundary",
+    "id": 11153757,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Diocletian's Palace in winter light."
+  },
+  {
+   "area": "Primorje-Gorski Kotar County",
+   "geocoded_as": "Opatija, Grad Opatija, Primorje-Gorski Kotar County, Croatia",
+   "lat": 45.33845,
+   "lon": 14.309,
+   "name": "Opatija",
+   "osm": {
+    "class": "boundary",
+    "id": 18786913,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A seaside promenade."
+  },
+  {
+   "area": "Lika-Senj County",
+   "geocoded_as": "Plitvice Lakes National Park, Lika-Senj County, Croatia",
+   "lat": 44.8523,
+   "lon": 15.59035,
+   "name": "Plitvice Lakes National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 10047860,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Frozen waterfalls."
+  },
+  {
+   "area": "Primorje-Gorski Kotar County",
+   "geocoded_as": "Grad Rijeka, Primorje-Gorski Kotar County, Croatia",
+   "lat": 45.3268,
+   "lon": 14.44221,
+   "name": "Rijeka",
+   "osm": {
+    "class": "boundary",
+    "id": 2260028,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A lively port city."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Croatia"
+ },
+ "primary_query": "best places to visit in croatia in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "croatia-in-december",
+ "source_hash": "c9dc0697315e91c1",
+ "suggested_page": "best-places-to-visit-in-croatia-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Croatia in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:52:09+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.1765993,
+   46.5550254,
+   13.2125413,
+   19.4472713
+  ],
+  "region_query": "Croatia",
+  "status": "verified"
+ }
+}

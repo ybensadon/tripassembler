@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for the clubs and beach bars.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Mallorca",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Palma, Magaluf, Port d'Andratx, Alcúdia, Cala Ratjada and Puerto Portals. Palma comes first: Bars in La Lonja and the old town.",
+   "question": "What are the best places in Mallorca for nightlife?"
+  },
+  {
+   "answer": "June to September for the clubs and beach bars.",
+   "question": "When is the best time to visit Mallorca for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 93 km (58 mi) apart, between Port d'Andratx and Cala Ratjada. Magaluf and Puerto Portals are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mallorca?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mallorca plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mallorca for nightlife?"
+  }
+ ],
+ "h1": "Best Places in Mallorca for Nightlife",
+ "intro": "Mallorca's nightlife runs from Palma's cocktail bars to big resort clubs.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Mallorca for Nightlife: Palma, Magaluf, Port d'Andratx and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/mallorca-for-nightlife",
+ "places": [
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Palma, Balearic Islands, Spain",
+   "lat": 39.56958,
+   "lon": 2.65007,
+   "name": "Palma",
+   "osm": {
+    "class": "boundary",
+    "id": 341321,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Bars in La Lonja and the old town."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Magaluf, Palmanova, Calvià, Serra de Tramuntana, Balearic Islands, 07181, Spain",
+   "lat": 39.50957,
+   "lon": 2.53572,
+   "name": "Magaluf",
+   "osm": {
+    "class": "place",
+    "id": 289277345,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Big clubs and beach bars."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Port d'Andratx, Andratx, Serra de Tramuntana, Balearic Islands, 07157, Spain",
+   "lat": 39.54555,
+   "lon": 2.39116,
+   "name": "Port d'Andratx",
+   "osm": {
+    "class": "place",
+    "id": 253262105,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Upscale harbor bars."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Alcúdia, Raiguer, Balearic Islands, Spain",
+   "lat": 39.85325,
+   "lon": 3.12125,
+   "name": "Alcúdia",
+   "osm": {
+    "class": "boundary",
+    "id": 347549,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lively resort bars."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Cala Rajada, Capdepera, Llevant, Balearic Islands, 07590, Spain",
+   "lat": 39.71064,
+   "lon": 3.46021,
+   "name": "Cala Ratjada",
+   "osm": {
+    "class": "place",
+    "id": 35346421,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Summer clubs in the east."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Portals Nous, Calvià, Serra de Tramuntana, Balearic Islands, 07181, Spain",
+   "lat": 39.53503,
+   "lon": 2.5705,
+   "name": "Puerto Portals",
+   "osm": {
+    "class": "place",
+    "id": 531413876,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Marina bars and an upmarket evening crowd near Palma."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Mallorca, Spain"
+ },
+ "primary_query": "best places in mallorca for nightlife",
+ "query_source": "autocomplete",
+ "region": "Mallorca",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "mallorca-for-nightlife",
+ "source_hash": "306bf2f99f00a41b",
+ "suggested_page": "best-places-to-visit-in-mallorca-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in Mallorca for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:57:31+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   39.2643359,
+   39.9625085,
+   2.3447252,
+   3.4787522
+  ],
+  "region_query": "Mallorca",
+  "status": "verified"
+ }
+}

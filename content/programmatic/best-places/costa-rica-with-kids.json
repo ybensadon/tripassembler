@@ -1,0 +1,167 @@
+{
+ "best_season": "December to April is dry; June to August also works with afternoon showers.",
+ "country": "Costa Rica",
+ "country_codes": [
+  "cr"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Costa Rica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: La Fortuna, Monteverde, Manuel Antonio, Tamarindo, Tortuguero and Playa Hermosa. La Fortuna comes first: Hot springs and an easy volcano view.",
+   "question": "What are the best places to visit in Costa Rica with kids?"
+  },
+  {
+   "answer": "December to April is dry; June to August also works with afternoon showers.",
+   "question": "When is the best time to visit Costa Rica with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 258 km (160 mi) apart, between Tamarindo and Playa Hermosa. La Fortuna and Monteverde are the closest pair, about 27 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Costa Rica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Costa Rica plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Costa Rica with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Costa Rica with Kids",
+ "intro": "Costa Rica is great for kids, with hanging bridges, hot springs and beaches.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Costa Rica with Kids: La Fortuna, Monteverde, Manuel Antonio and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/costa-rica-with-kids",
+ "places": [
+  {
+   "area": "Alajuela Province",
+   "geocoded_as": "La Fortuna, San Carlos, Alajuela Province, 21007, Costa Rica",
+   "lat": 10.47168,
+   "lon": -84.64444,
+   "name": "La Fortuna",
+   "osm": {
+    "class": "boundary",
+    "id": 6362231,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Hot springs and an easy volcano view."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Monteverde, Puntarenas Province, 61201, Costa Rica",
+   "lat": 10.29115,
+   "lon": -84.81364,
+   "name": "Monteverde",
+   "osm": {
+    "class": "boundary",
+    "id": 6150825,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Hanging bridges in the forest."
+  },
+  {
+   "area": "Quepos",
+   "geocoded_as": "Manuel Antonio, Quepos, Puntarenas Province, 60601, Costa Rica",
+   "lat": 9.40857,
+   "lon": -84.15476,
+   "name": "Manuel Antonio",
+   "osm": {
+    "class": "place",
+    "id": 12100653086,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Monkeys on the beach."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "Tamarindo, Santa Cruz, Guanacaste, 50309, Costa Rica",
+   "lat": 10.29841,
+   "lon": -85.83995,
+   "name": "Tamarindo",
+   "osm": {
+    "class": "boundary",
+    "id": 6411126,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Surf lessons on gentle waves and easy beach days."
+  },
+  {
+   "area": "Nicoya",
+   "geocoded_as": "Tortuguero, Quebrada Honda, Nicoya, Guanacaste, 50204, Costa Rica",
+   "lat": 10.18665,
+   "lon": -85.27557,
+   "name": "Tortuguero",
+   "osm": {
+    "class": "place",
+    "id": 3291550110,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Turtle tours and boat rides through jungle canals."
+  },
+  {
+   "area": "Osa",
+   "geocoded_as": "Playa Hermosa, Bahía Ballena, Osa, Puntarenas Province, 60504, Costa Rica",
+   "lat": 9.19518,
+   "lon": -83.76767,
+   "name": "Playa Hermosa",
+   "osm": {
+    "class": "place",
+    "id": 3636121308,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A calm bay for swimming in Guanacaste."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Costa Rica",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in costa rica with kids",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "costa-rica-with-kids",
+ "source_hash": "cc66870ca0519d6e",
+ "suggested_page": "best-places-to-visit-in-costa-rica-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Costa Rica with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   5.4991601,
+   11.2195684,
+   -87.1019965,
+   -82.4299043
+  ],
+  "region_query": "Costa Rica",
+  "status": "verified"
+ }
+}

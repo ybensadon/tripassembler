@@ -1,0 +1,478 @@
+{
+ "best_season": "May to October.",
+ "country": "Germany",
+ "country_codes": [
+  "de"
+ ],
+ "end": {
+  "country_code": "de",
+  "geocoded_as": "Frankfurt, Hesse, Germany",
+  "label": "Frankfurt",
+  "lat": 50.11064,
+  "lon": 8.68209,
+  "name": "Frankfurt",
+  "osm": {
+   "id": 62400,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Cologne, good stops are Bonn, Koblenz, St. Goar and Bacharach. Bonn comes first: Beethoven's birthplace.",
+   "question": "What are the best stops between Cologne and Frankfurt?"
+  },
+  {
+   "answer": "The most direct road route is about 191 km (119 mi), roughly 2 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 248 km (154 mi) and 3 h 35 min of driving.",
+   "question": "How long is the drive from Cologne to Frankfurt?"
+  },
+  {
+   "answer": "On this route, Koblenz is the stop closest to halfway, about 114 km (71 mi) from Cologne by road.",
+   "question": "What is halfway between Cologne and Frankfurt?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Cologne to Frankfurt into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Cologne to Frankfurt road trip?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from Cologne to Frankfurt?"
+  }
+ ],
+ "h1": "Where to Stop Between Frankfurt and Cologne",
+ "intro": "The Rhine route from Cologne to Frankfurt passes castles and wine villages.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Frankfurt and Cologne: Bonn, Koblenz, St. Goar and more. About 248 km with every stop, each leg mapped with drive times.",
+ "path": "/between/cologne-and-frankfurt",
+ "plan": {
+  "interests": "Road trip with stops: Bonn, Koblenz, St. Goar, Bacharach",
+  "origin": "Cologne",
+  "travel_mode": "drive",
+  "where": "Frankfurt"
+ },
+ "primary_query": "where to stop between frankfurt and cologne",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Boppard",
+   "reason": "detour 59 km off the A-to-B route (limit 47 km)"
+  },
+  {
+   "name": "Rüdesheim am Rhein",
+   "reason": "detour 61 km off the A-to-B route (limit 47 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 190945,
+  "direct_duration_s": 7390,
+  "distance_m": 247684,
+  "duration_s": 12816,
+  "geometry": [
+   [
+    6.9592,
+    50.9385
+   ],
+   [
+    6.9842,
+    50.9005
+   ],
+   [
+    6.9665,
+    50.8925
+   ],
+   [
+    6.9654,
+    50.8237
+   ],
+   [
+    6.9993,
+    50.8026
+   ],
+   [
+    7.0358,
+    50.7606
+   ],
+   [
+    7.0739,
+    50.7462
+   ],
+   [
+    7.0797,
+    50.7372
+   ],
+   [
+    7.1029,
+    50.7348
+   ],
+   [
+    7.1073,
+    50.7275
+   ],
+   [
+    7.0816,
+    50.7258
+   ],
+   [
+    7.0616,
+    50.7113
+   ],
+   [
+    7.0621,
+    50.6712
+   ],
+   [
+    7.0455,
+    50.6488
+   ],
+   [
+    7.0613,
+    50.6284
+   ],
+   [
+    7.0325,
+    50.5931
+   ],
+   [
+    7.0784,
+    50.576
+   ],
+   [
+    7.1356,
+    50.5722
+   ],
+   [
+    7.1709,
+    50.537
+   ],
+   [
+    7.2216,
+    50.5053
+   ],
+   [
+    7.2186,
+    50.4835
+   ],
+   [
+    7.2339,
+    50.4613
+   ],
+   [
+    7.2241,
+    50.4337
+   ],
+   [
+    7.246,
+    50.395
+   ],
+   [
+    7.2803,
+    50.3849
+   ],
+   [
+    7.3337,
+    50.3959
+   ],
+   [
+    7.3702,
+    50.3898
+   ],
+   [
+    7.4286,
+    50.364
+   ],
+   [
+    7.4637,
+    50.3666
+   ],
+   [
+    7.484,
+    50.3573
+   ],
+   [
+    7.5469,
+    50.3913
+   ],
+   [
+    7.5851,
+    50.3764
+   ],
+   [
+    7.5939,
+    50.3534
+   ],
+   [
+    7.5865,
+    50.3548
+   ],
+   [
+    7.582,
+    50.3418
+   ],
+   [
+    7.5905,
+    50.3086
+   ],
+   [
+    7.6456,
+    50.2605
+   ],
+   [
+    7.6346,
+    50.2488
+   ],
+   [
+    7.5875,
+    50.2501
+   ],
+   [
+    7.5775,
+    50.2357
+   ],
+   [
+    7.609,
+    50.2275
+   ],
+   [
+    7.636,
+    50.2061
+   ],
+   [
+    7.6465,
+    50.1766
+   ],
+   [
+    7.6973,
+    50.1653
+   ],
+   [
+    7.7167,
+    50.15
+   ],
+   [
+    7.7374,
+    50.1302
+   ],
+   [
+    7.7193,
+    50.1147
+   ],
+   [
+    7.7698,
+    50.0761
+   ],
+   [
+    7.7684,
+    50.0598
+   ],
+   [
+    7.8522,
+    50.0086
+   ],
+   [
+    7.8656,
+    49.9748
+   ],
+   [
+    7.8865,
+    49.9666
+   ],
+   [
+    7.913,
+    49.9412
+   ],
+   [
+    8.0014,
+    49.9788
+   ],
+   [
+    8.0289,
+    49.9799
+   ],
+   [
+    8.1142,
+    50.0027
+   ],
+   [
+    8.1794,
+    50.0001
+   ],
+   [
+    8.2077,
+    50.0182
+   ],
+   [
+    8.2157,
+    50.0524
+   ],
+   [
+    8.4463,
+    50.0553
+   ],
+   [
+    8.4854,
+    50.0808
+   ],
+   [
+    8.486,
+    50.0978
+   ],
+   [
+    8.5685,
+    50.1286
+   ],
+   [
+    8.5981,
+    50.1141
+   ],
+   [
+    8.682,
+    50.1109
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 30282,
+    "duration_s": 1890,
+    "from": "Cologne",
+    "to": "Bonn"
+   },
+   {
+    "distance_m": 83239,
+    "duration_s": 3588,
+    "from": "Bonn",
+    "to": "Koblenz"
+   },
+   {
+    "distance_m": 35545,
+    "duration_s": 2241,
+    "from": "Koblenz",
+    "to": "St. Goar"
+   },
+   {
+    "distance_m": 13049,
+    "duration_s": 874,
+    "from": "St. Goar",
+    "to": "Bacharach"
+   },
+   {
+    "distance_m": 85570,
+    "duration_s": 4222,
+    "from": "Bacharach",
+    "to": "Frankfurt"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "cologne-and-frankfurt",
+ "source_hash": "619cfb0e4b923081",
+ "start": {
+  "country_code": "de",
+  "geocoded_as": "Cologne, North Rhine-Westphalia, Germany",
+  "label": "Cologne",
+  "lat": 50.93836,
+  "lon": 6.95997,
+  "name": "Cologne",
+  "osm": {
+   "id": 62578,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "North Rhine-Westphalia",
+   "detour_m": 13734,
+   "geocoded_as": "Bonn, North Rhine-Westphalia, Germany",
+   "lat": 50.73526,
+   "lon": 7.10246,
+   "name": "Bonn",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 62508,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Beethoven's birthplace."
+  },
+  {
+   "area": "Rhineland-Palatinate",
+   "detour_m": 38938,
+   "geocoded_as": "Koblenz, Rhineland-Palatinate, Germany",
+   "lat": 50.35333,
+   "lon": 7.5944,
+   "name": "Koblenz",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 62512,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Where the Rhine and Moselle rivers meet."
+  },
+  {
+   "area": "Rhineland-Palatinate",
+   "detour_m": 42474,
+   "geocoded_as": "Sankt Goar, Hunsrück-Mittelrhein, Rhein-Hunsrück-Kreis, Rhineland-Palatinate, 56329, Germany",
+   "lat": 50.15,
+   "lon": 7.71667,
+   "name": "St. Goar",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1190015,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Rheinfels Castle above the river."
+  },
+  {
+   "area": "Rhineland-Palatinate",
+   "detour_m": 46266,
+   "geocoded_as": "Bacharach, Rhein-Nahe, Landkreis Mainz-Bingen, Rhineland-Palatinate, 55422, Germany",
+   "lat": 50.05979,
+   "lon": 7.7684,
+   "name": "Bacharach",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1239652,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A wine village with timbered houses."
+  }
+ ],
+ "suggested_page": "cologne-to-frankfurt-road-trip",
+ "supporting_queries": [
+  "road trip from frankfurt to cologne"
+ ],
+ "title": "Where to Stop Between Frankfurt and Cologne | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:43:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:44:04+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

@@ -4116,6 +4116,8 @@ def site_footer_html():
         '<li><a href="/destinations">Destinations</a></li>'
         '<li><a href="/ai-trip-planner">AI trip planner</a></li>'
         '<li><a href="/itinerary-planner">Itinerary planner</a></li>'
+        '<li><a href="/best-places">Best places to visit</a></li>'
+        '<li><a href="/between">Road trip stops</a></li>'
         f'<li><a href="{PLAN_HREF}">{PLAN_LABEL}</a></li>'
         '<li><a href="/saved">Saved trips</a></li></ul></div>'
         '<div><p class="site-footer-h">Site</p><ul>'
@@ -6195,7 +6197,7 @@ async def cache_headers(request, call_next):
         # Trip HTML sets a short max-age itself because the saved/shared count is live.
         # A versioned stylesheet sets a longer Cache-Control itself.
         response.headers.setdefault("Cache-Control", "public, max-age=86400")
-    elif path in {"/sitemap.xml", "/robots.txt", indexnow.KEY_PATH}:
+    elif path in {"/sitemap.xml", "/robots.txt", indexnow.KEY_PATH} or path.startswith("/sitemaps/"):
         response.headers.setdefault("Cache-Control", "public, max-age=3600")
     elif path == "/":
         response.headers.setdefault("Cache-Control", "public, max-age=60")
@@ -8237,21 +8239,33 @@ async def hosted_photo(name: str):
 
 
 def programmatic_sitemap_urls():
-    """Verified programmatic pages and their two index pages. Unverified pages never appear."""
-    out = []
+    """Verified programmatic pages by kind, plus their index and indexable hub pages.
+
+    Unverified pages and thin hubs never appear. Returns {"best-places": [...], "between": [...], "hubs": [...]}.
+    """
+    out = {"best-places": [], "between": [], "hubs": []}
     for kind, (index_path, _label) in PG_INDEX.items():
         pages = programmatic.pages(kind)
         if not pages:
             continue
-        dates = [page_dates.for_programmatic(kind, page["slug"]) for page in pages]
-        out.append({"loc": f"{BASE_URL}{index_path}", "lastmod": page_dates.max_iso(dates)})
-        for page, lastmod in zip(pages, dates):
-            out.append({"loc": f"{BASE_URL}{page['path']}", "lastmod": lastmod})
+        dates = {page["path"]: page_dates.for_programmatic(kind, page["slug"]) for page in pages}
+        out["hubs"].append({"loc": f"{BASE_URL}{index_path}", "lastmod": page_dates.max_iso(list(dates.values()))})
+        for page in pages:
+            out[kind].append({"loc": f"{BASE_URL}{page['path']}", "lastmod": dates[page["path"]]})
+        for hub in programmatic.hubs(kind):
+            if hub.get("merged") is not None:
+                continue  # the list page itself is the hub; it is already listed
+            lastmod = page_dates.max_iso([page_dates.for_programmatic(kind, p["slug"]) for p in hub["children"]])
+            for path in programmatic.hub_paths(hub):
+                out["hubs"].append({"loc": f"{BASE_URL}{path}", "lastmod": lastmod})
     return out
 
 
-@app.get("/sitemap.xml")
-async def sitemap():
+SITEMAP_PARTS = ("landing", "trips", "hubs", "best-places", "between")
+
+
+def sitemap_groups():
+    """Every sitemap URL, grouped by type: {"landing": [...], "trips": [...], ...}."""
     generated_lastmod = {}
     generated_order = []
     # Public trips only. Private ones are noindex and stay out of the sitemap.
@@ -8299,8 +8313,9 @@ async def sitemap():
         })
     all_slugs = list(dates_by_slug)
     site_lastmod = page_dates.latest_among(all_slugs, dates_by_slug, created_lookup)
-    urls = (
-        [
+    programmatic_urls = programmatic_sitemap_urls()
+    return {
+        "landing": [
             {"loc": f"{BASE_URL}/", "lastmod": site_lastmod},
             {"loc": f"{BASE_URL}/destinations", "lastmod": site_lastmod},
             {"loc": f"{BASE_URL}/about", "lastmod": page_dates.for_page("about")},
@@ -8308,11 +8323,15 @@ async def sitemap():
             {"loc": f"{BASE_URL}/privacy", "lastmod": page_dates.for_page("privacy")},
             {"loc": f"{BASE_URL}/ai-trip-planner", "lastmod": page_dates.for_page("ai-trip-planner")},
             {"loc": f"{BASE_URL}/itinerary-planner", "lastmod": page_dates.for_page("itinerary-planner")},
-        ]
-        + hub_urls
-        + programmatic_sitemap_urls()
-        + urls
-    )
+        ],
+        "trips": urls,
+        "hubs": hub_urls + programmatic_urls["hubs"],
+        "best-places": programmatic_urls["best-places"],
+        "between": programmatic_urls["between"],
+    }
+
+
+def _urlset(urls):
     parts = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -8326,6 +8345,35 @@ async def sitemap():
             parts.append(f"  <url><loc>{loc}</loc></url>")
     parts.append("</urlset>")
     return Response(content="\n".join(parts) + "\n", media_type="application/xml")
+
+
+@app.get("/sitemap.xml")
+async def sitemap():
+    """Sitemap index: one child sitemap per page type."""
+    groups = sitemap_groups()
+    parts = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for name in SITEMAP_PARTS:
+        urls = groups.get(name) or []
+        if not urls:
+            continue
+        lastmod = page_dates.max_iso([u.get("lastmod") for u in urls if u.get("lastmod")])
+        loc = html.escape(f"{BASE_URL}/sitemaps/{name}.xml", quote=True)
+        if lastmod:
+            parts.append(f"  <sitemap><loc>{loc}</loc><lastmod>{html.escape(str(lastmod))}</lastmod></sitemap>")
+        else:
+            parts.append(f"  <sitemap><loc>{loc}</loc></sitemap>")
+    parts.append("</sitemapindex>")
+    return Response(content="\n".join(parts) + "\n", media_type="application/xml")
+
+
+@app.get("/sitemaps/{name}.xml")
+async def sitemap_part(name: str):
+    if name not in SITEMAP_PARTS:
+        return HTMLResponse(render_not_found(), status_code=404)
+    return _urlset(sitemap_groups().get(name) or [])
 
 
 @app.get("/robots.txt")
@@ -8840,47 +8888,6 @@ def pg_plan_href(page):
     return "/?" + urlencode(plan) + "#plan"
 
 
-def pg_hub_links(page, limit=4):
-    """Destination hubs to link up to: route endpoints first, then hubs in the same country."""
-    groups = destination_groups()
-    country = _pg_norm_country(page.get("country"))
-    wanted = []
-    if page.get("kind") == "between":
-        for end in (page.get("start") or {}, page.get("end") or {}):
-            token = slugify(end.get("name") or "")
-            if token in groups and groups[token].get("hub"):
-                wanted.append(token)
-    for token in trip_seo.hub_tokens(groups):
-        if _pg_norm_country(groups[token].get("country")) == country and token not in wanted:
-            wanted.append(token)
-    out = []
-    for token in wanted[:limit]:
-        bucket = groups.get(token) or {}
-        out.append((f"/destinations/{token}", f"{bucket.get('display') or token} itineraries"))
-    return out
-
-
-def pg_related(page, limit=6):
-    """Verified sibling pages: same country first, then the same trip style or a shared endpoint."""
-    country = _pg_norm_country(page.get("country"))
-    same_country, same_style = [], []
-    ends = set()
-    if page.get("kind") == "between":
-        ends = {slugify((page.get(side) or {}).get("name") or "") for side in ("start", "end")}
-    for other in programmatic.pages():
-        if other.get("path") == page.get("path"):
-            continue
-        if _pg_norm_country(other.get("country")) == country:
-            same_country.append(other)
-        elif page.get("kind") == "best-places" and other.get("criterion") == page.get("criterion"):
-            same_style.append(other)
-        elif ends and other.get("kind") == "between":
-            other_ends = {slugify((other.get(side) or {}).get("name") or "") for side in ("start", "end")}
-            if ends & other_ends:
-                same_style.append(other)
-    return same_country[:limit], same_style[:limit]
-
-
 def _pg_link_list(items, css="planner-links"):
     if not items:
         return ""
@@ -9031,19 +9038,24 @@ def _pg_route_summary(page):
 def render_programmatic_page(page):
     kind = page["kind"]
     url = BASE_URL + page["path"]
-    index_path, index_label = PG_INDEX[kind]
-    crumbs = [("Home", "/"), (index_label, index_path), (page["h1"], "")]
+    crumbs = programmatic.breadcrumbs(page)
     plan_href = pg_plan_href(page)
     button = (
         f'<a class="btn-pill btn-accent" href="{html.escape(plan_href, quote=True)}" '
         f'style="text-decoration:none;color:#fff">{"Plan this road trip" if kind == "between" else "Plan this trip"} →</a>'
     )
     updated = page_dates.updated_line(page_dates.for_programmatic(kind, page["slug"]))
-    same_country, same_style = pg_related(page)
-    hubs = pg_hub_links(page)
+    related = programmatic.related(page)
+    merged_hub = None
+    if kind == "best-places" and programmatic.is_verified(page):
+        candidate = programmatic.get_hub("best-places", page["slug"])
+        if candidate and candidate.get("merged") is not None and candidate["merged"]["path"] == page["path"]:
+            merged_hub = candidate
     if kind == "best-places":
         eyebrow = f"{page.get('destination')} · {page.get('criterion_label')}"
-        toc = [("places", "The places"), ("map", "Map"), ("when", "When to go"), ("more", "More ideas"), ("faq", "FAQ")]
+        toc = [("places", "The places"), ("map", "Map"), ("when", "When to go")]
+        toc += [("all-lists", "Every list")] if merged_hub and merged_hub["children"] else []
+        toc += [("more", "Related"), ("faq", "FAQ")]
         main = (
             '<section id="places">'
             f"<h2>{esc(len(page.get('places') or []))} places, ranked</h2>"
@@ -9055,11 +9067,10 @@ def render_programmatic_page(page):
             + '<section id="when"><h2>When to go</h2>'
             + f"<p>{esc(page.get('best_season'))}</p></section>"
         )
-        style_heading = f"Same trip style, other places"
     else:
         start, end = page.get("start") or {}, page.get("end") or {}
         eyebrow = f"Road trip · {start.get('name')} to {end.get('name')}"
-        toc = [("route", "The route"), ("map", "Map"), ("when", "When to go"), ("more", "More ideas"), ("faq", "FAQ")]
+        toc = [("route", "The route"), ("map", "Map"), ("when", "When to go"), ("more", "Related"), ("faq", "FAQ")]
         main = (
             '<section id="route">'
             f"<h2>Stops from {esc(start.get('name'))} to {esc(end.get('name'))}, in order</h2>"
@@ -9073,15 +9084,14 @@ def render_programmatic_page(page):
             + '<section id="when"><h2>When to go</h2>'
             + f"<p>{esc(page.get('best_season'))}</p></section>"
         )
-        style_heading = "Routes that share a city"
-    more = []
-    if hubs:
-        more.append("<h3>Destination guides</h3>" + _pg_link_list(hubs, "planner-links planner-hubs"))
-    if same_country:
-        more.append(f"<h3>More for {esc(page.get('country'))}</h3>" + _pg_link_list([(p["path"], p["h1"]) for p in same_country]))
-    if same_style:
-        more.append(f"<h3>{esc(style_heading)}</h3>" + _pg_link_list([(p["path"], p["h1"]) for p in same_style]))
-    more.append(f'<p><a href="{index_path}">See all {esc(index_label.lower())} →</a></p>')
+    all_lists = ""
+    if merged_hub and merged_hub["children"]:
+        all_lists = (
+            f'<section id="all-lists"><h2>Every {esc(merged_hub["crumb"])} list</h2>'
+            + _pg_link_list([(p["path"], p["h1"]) for p in merged_hub["children"]], "planner-links pg-hub-list")
+            + "</section>"
+        )
+    more = [_pg_link_list(related, "planner-links pg-related")] if related else []
     faqs = "".join(
         f"<h3>{esc(item['question'])}</h3><p>{esc(item['answer'])}</p>" for item in page.get("faqs") or []
     )
@@ -9098,7 +9108,8 @@ def render_programmatic_page(page):
         + _toc_html(toc)
         + '<article class="text-article">'
         + main
-        + '<section id="more"><h2>More ideas</h2>' + "".join(more) + "</section>"
+        + all_lists
+        + '<section id="more"><h2>Related</h2>' + "".join(more) + "</section>"
         + '<section id="faq"><h2>Frequently asked questions</h2>' + faqs + "</section>"
         + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
         + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
@@ -9125,31 +9136,57 @@ def render_programmatic_page(page):
     return site_shell(page["title"], body, head, TOC_SCRIPT + PG_MAP_SCRIPT, robots=robots)
 
 
+def _pg_hub_links(hub):
+    """Links to every page of a hub, so paginated children stay two clicks from the index."""
+    first, label = programmatic.hub_link(hub)
+    out = [(first, label)]
+    if hub.get("merged") is not None:
+        return out  # the merged list page shows every child itself
+    for number in range(2, hub["page_count"] + 1):
+        out.append((programmatic.hub_page_path(hub, number), f"{label}, page {number}"))
+    return out
+
+
 def render_programmatic_index(kind):
     index_path, index_label = PG_INDEX[kind]
     url = BASE_URL + index_path
     crumbs = [("Home", "/"), (index_label, "")]
-    pages = programmatic.pages(kind)
-    by_country = {}
-    for page in pages:
-        by_country.setdefault(page.get("country") or "More", []).append(page)
+    hubs = programmatic.hubs(kind)
+    country_hubs = [h for h in hubs if h["type"] == "country"]
+    style_hubs = [h for h in hubs if h["type"] == "criterion"]
+    # Pages whose country hub is thin are listed here directly, so nothing is more than 3 clicks deep.
+    loose = [p for p in programmatic.pages(kind) if programmatic.hub_for_page(p) is None
+             and not (kind == "best-places" and programmatic.get_hub(kind, p["slug"]) is not None
+                      and programmatic.get_hub(kind, p["slug"]).get("merged") is not None)]
     sections = []
-    for country in sorted(by_country):
-        links = [(p["path"], p["h1"]) for p in sorted(by_country[country], key=lambda p: p["h1"])]
-        sections.append(f"<h3>{esc(country)}</h3>" + _pg_link_list(links))
+    if style_hubs:
+        links = []
+        for hub in sorted(style_hubs, key=lambda h: h["crumb"].lower()):
+            links += _pg_hub_links(hub)
+        sections.append('<h2 id="by-style">By trip style</h2>' + _pg_link_list(links, "planner-links pg-hub-list"))
+    if country_hubs:
+        links = []
+        for hub in sorted(country_hubs, key=lambda h: h["crumb"].lower()):
+            links += _pg_hub_links(hub)
+        sections.append('<h2 id="by-country">By country</h2>' + _pg_link_list(links, "planner-links pg-hub-list"))
+    if loose:
+        sections.append(
+            f'<h2 id="more-lists">More {"lists" if kind == "best-places" else "routes"}</h2>'
+            + _pg_link_list([(p["path"], p["h1"]) for p in sorted(loose, key=lambda p: p["h1"].lower())], "planner-links pg-hub-list")
+        )
     if kind == "best-places":
         title = "Best Places to Visit by Trip Style | TripAssembler"
         heading = "Best Places to Visit by Trip Style"
         lede = ("Ranked places for hiking, couples, kids, beaches, winter and more, each with why it fits "
-                "and a map of every place.")
+                "and a map of every place. Browse by trip style or by country.")
     else:
         title = "Road Trip Stops Between Cities | TripAssembler"
         heading = "Road Trip Stops Between Cities"
-        lede = "Stops between two places, in driving order, with the distance and drive time for every leg."
-    description = lede
+        lede = "Stops between two places, in driving order, with the distance and drive time for every leg. Browse by country."
+    listed = [programmatic.hub_link(h) for h in style_hubs + country_hubs] + [(p["path"], p["h1"]) for p in loose]
     items = [
-        {"@type": "ListItem", "position": index, "name": page["h1"], "url": BASE_URL + page["path"]}
-        for index, page in enumerate(sorted(pages, key=lambda p: ((p.get("country") or ""), p["h1"])), start=1)
+        {"@type": "ListItem", "position": index, "name": label, "url": BASE_URL + path}
+        for index, (path, label) in enumerate(listed, start=1)
     ]
     body = (
         '<section class="text-hero"><div class="wrap">'
@@ -9168,13 +9205,95 @@ def render_programmatic_index(kind):
         + "</article></div>"
     )
     head = (
-        _share_head(title, description, url)
+        _share_head(title, lede, url)
         + _json_ld_script({"@context": "https://schema.org", "@type": "ItemList", "name": heading,
                            "numberOfItems": len(items), "itemListElement": items})
         + breadcrumb_script(crumbs)
         + "\n"
     )
     return site_shell(title, body, head)
+
+
+def _pg_pager(hub, number):
+    if hub["page_count"] <= 1:
+        return ""
+    bits = []
+    for n in range(1, hub["page_count"] + 1):
+        href = programmatic.hub_page_path(hub, n)
+        if n == number:
+            bits.append(f'<span aria-current="page">{n}</span>')
+        else:
+            bits.append(f'<a href="{esc(href)}">{n}</a>')
+    return '<nav class="pg-pager" aria-label="Pages">Page ' + " ".join(bits) + "</nav>"
+
+
+def render_pg_hub(hub, number=1):
+    kind = hub["kind"]
+    path = programmatic.hub_page_path(hub, number)
+    url = BASE_URL + path
+    crumbs = programmatic.hub_breadcrumbs(hub, number)
+    size = programmatic.HUB_PAGE_SIZE
+    children = hub["children"][(number - 1) * size:number * size]
+    heading = hub["heading"][0].upper() + hub["heading"][1:]
+    title = hub["title"] + (f", Page {number}" if number > 1 else "") + " | TripAssembler"
+    count = len(hub["children"])
+    noun = "list" if kind == "best-places" else "route"
+    if hub["type"] == "criterion":
+        lede = (f"{count} ranked {noun}{'' if count == 1 else 's'} of places {hub['tail'][0].lower() + hub['tail'][1:]}, "
+                "each with why every place fits and a map.")
+    elif kind == "best-places":
+        lede = f"{count} ranked {noun}{'' if count == 1 else 's'} for {hub['crumb']}, by trip style, each with a map of every place."
+    else:
+        lede = f"{count} {noun}{'' if count == 1 else 's'} with stops in driving order, the distance and drive time for every leg."
+    if kind == "between":
+        rows = [(p["path"], p["h1"]) for p in children]
+    else:
+        rows = [(p["path"], p["h1"]) for p in children]
+    extra = []
+    if hub["type"] == "country" and kind == "between":
+        bh = programmatic.get_hub("best-places", hub["slug"])
+        if bh and bh["indexable"]:
+            extra.append(programmatic.hub_link(bh))
+    if hub["type"] == "country" and kind == "best-places":
+        rh = programmatic.get_hub("between", hub["slug"])
+        if rh and rh["indexable"]:
+            extra.append(programmatic.hub_link(rh))
+    items = [
+        {"@type": "ListItem", "position": (number - 1) * size + index, "name": label, "url": BASE_URL + href}
+        for index, (href, label) in enumerate(rows, start=1)
+    ]
+    body = (
+        '<section class="text-hero"><div class="wrap">'
+        + breadcrumb_nav_from(crumbs)
+        + f'<p class="eyebrow">{esc(PG_INDEX[kind][1])}</p>'
+        + f"<h1>{esc(heading)}{esc(f' (page {number})') if number > 1 else ''}</h1>"
+        + f'<p class="lede">{esc(lede)}</p>'
+        + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Plan a trip →</a></p>'
+        + "</div></section>"
+        + '<div class="text-layout pg-index">'
+        + '<article class="text-article"><section id="all">'
+        + _pg_link_list(rows, "planner-links pg-hub-list")
+        + _pg_pager(hub, number)
+        + "</section>"
+        + (('<section id="more"><h2>Related</h2>' + _pg_link_list(extra, "planner-links pg-related") + "</section>") if extra else "")
+        + '<section id="start" class="planner-start">'
+        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p></section>'
+        + "</article></div>"
+    )
+    head_links = ""
+    if number > 1:
+        head_links += f'<link rel="prev" href="{esc(BASE_URL + programmatic.hub_page_path(hub, number - 1))}">\n'
+    if number < hub["page_count"]:
+        head_links += f'<link rel="next" href="{esc(BASE_URL + programmatic.hub_page_path(hub, number + 1))}">\n'
+    head = (
+        _share_head(title, lede, url)
+        + head_links
+        + _json_ld_script({"@context": "https://schema.org", "@type": "ItemList", "name": heading,
+                           "numberOfItems": count, "itemListElement": items})
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
+    return site_shell(title, body, head, robots="" if hub["indexable"] else _PG_ROBOTS)
 
 
 def pg_hub_section(token, display, country):
@@ -9198,16 +9317,39 @@ def pg_hub_section(token, display, country):
     )
 
 
+def _pg_hub_response(hub, number):
+    if number < 1 or number > hub["page_count"]:
+        return HTMLResponse(render_not_found(), status_code=404)
+    response = HTMLResponse(render_pg_hub(hub, number))
+    if not hub["indexable"]:
+        response.headers["X-Robots-Tag"] = _PG_ROBOTS
+    return response
+
+
 def _pg_response(kind, slug):
     if slug != slug.lower():
         return RedirectResponse(f"{PG_INDEX[kind][0]}/{slug.lower()}", status_code=301)
     page = programmatic.get(kind, slug)
-    if not page:
+    hub = programmatic.get_hub(kind, slug)
+    if page and (programmatic.is_verified(page) or not hub or not hub["children"]):
+        response = HTMLResponse(render_programmatic_page(page))
+        if not programmatic.is_verified(page):
+            response.headers["X-Robots-Tag"] = _PG_ROBOTS
+        return response
+    if hub and hub["children"]:
+        return _pg_hub_response(hub, 1)
+    return HTMLResponse(render_not_found(), status_code=404)
+
+
+def _pg_paged_response(kind, slug, number):
+    if slug != slug.lower():
+        return RedirectResponse(f"{PG_INDEX[kind][0]}/{slug.lower()}/page/{number}", status_code=301)
+    hub = programmatic.get_hub(kind, slug)
+    if not hub or not hub["children"] or (hub.get("merged") is not None):
         return HTMLResponse(render_not_found(), status_code=404)
-    response = HTMLResponse(render_programmatic_page(page))
-    if not programmatic.is_verified(page):
-        response.headers["X-Robots-Tag"] = _PG_ROBOTS
-    return response
+    if number == 1:
+        return RedirectResponse(hub["path"], status_code=301)
+    return _pg_hub_response(hub, number)
 
 
 @app.get("/best-places", response_class=HTMLResponse)
@@ -9220,6 +9362,11 @@ async def best_places_page(slug: str):
     return _pg_response("best-places", slug)
 
 
+@app.get("/best-places/{slug}/page/{number:int}", response_class=HTMLResponse)
+async def best_places_hub_page(slug: str, number: int):
+    return _pg_paged_response("best-places", slug, number)
+
+
 @app.get("/between", response_class=HTMLResponse)
 async def between_index():
     return HTMLResponse(render_programmatic_index("between"))
@@ -9228,6 +9375,11 @@ async def between_index():
 @app.get("/between/{slug}", response_class=HTMLResponse)
 async def between_page(slug: str):
     return _pg_response("between", slug)
+
+
+@app.get("/between/{slug}/page/{number:int}", response_class=HTMLResponse)
+async def between_hub_page(slug: str, number: int):
+    return _pg_paged_response("between", slug, number)
 
 
 def plain_text(fragment):

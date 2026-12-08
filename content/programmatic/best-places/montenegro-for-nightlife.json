@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for beach clubs and open-air bars.",
+ "country": "Montenegro",
+ "country_codes": [
+  "me"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Montenegro",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Budva, Kotor, Herceg Novi, Bar, Podgorica and Ulcinj. Budva comes first: the main party town with beach clubs.",
+   "question": "What are the best places in Montenegro for nightlife?"
+  },
+  {
+   "answer": "June to September for beach clubs and open-air bars.",
+   "question": "When is the best time to visit Montenegro for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 80 km (50 mi) apart, between Herceg Novi and Ulcinj. Budva and Kotor are the closest pair, about 16 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Montenegro?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Montenegro plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Montenegro for nightlife?"
+  }
+ ],
+ "h1": "Best Places in Montenegro for Nightlife",
+ "intro": "Montenegro's nightlife is mostly on the coast, with beach clubs and old-town bars.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Montenegro for Nightlife: Budva, Kotor, Herceg Novi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/montenegro-for-nightlife",
+ "places": [
+  {
+   "area": "Budva Municipality",
+   "geocoded_as": "Budva, Budva Municipality, Montenegro",
+   "lat": 42.28857,
+   "lon": 18.84195,
+   "name": "Budva",
+   "osm": {
+    "class": "boundary",
+    "id": 18019999,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The main party town with beach clubs."
+  },
+  {
+   "area": "Kotor Municipality",
+   "geocoded_as": "Kotor, Kotor Municipality, 85339, Montenegro",
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "osm": {
+    "class": "boundary",
+    "id": 18452118,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Bars in the old town walls."
+  },
+  {
+   "area": "Herceg Novi Municipality",
+   "geocoded_as": "Herceg Novi, Herceg Novi Municipality, 85340, Montenegro",
+   "lat": 42.45176,
+   "lon": 18.53675,
+   "name": "Herceg Novi",
+   "osm": {
+    "class": "boundary",
+    "id": 2187904,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A relaxed seafront."
+  },
+  {
+   "area": "Bar Municipality",
+   "geocoded_as": "Bar, Bar Municipality, Montenegro",
+   "lat": 42.09797,
+   "lon": 19.09545,
+   "name": "Bar",
+   "osm": {
+    "class": "boundary",
+    "id": 8881697,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A summer promenade."
+  },
+  {
+   "area": "Podgorica Capital City",
+   "geocoded_as": "Podgorica, Podgorica Capital City, Montenegro",
+   "lat": 42.44152,
+   "lon": 19.26211,
+   "name": "Podgorica",
+   "osm": {
+    "class": "boundary",
+    "id": 8882104,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The capital's café-bar scene."
+  },
+  {
+   "area": "Ulcinj Municipality",
+   "geocoded_as": "Ulcinj - Ulqin, Ulcinj Municipality, 85360, Montenegro",
+   "lat": 41.92601,
+   "lon": 19.20556,
+   "name": "Ulcinj",
+   "osm": {
+    "class": "boundary",
+    "id": 18019974,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Beach bars in the south."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Montenegro"
+ },
+ "primary_query": "best places in montenegro for nightlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "montenegro-for-nightlife",
+ "source_hash": "b0f40f91ec23c695",
+ "suggested_page": "best-places-to-visit-in-montenegro-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in Montenegro for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:56+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.6849866,
+   43.5585061,
+   18.4195781,
+   20.3529276
+  ],
+  "region_query": "Montenegro",
+  "status": "verified"
+ }
+}

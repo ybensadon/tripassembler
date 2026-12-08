@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for warm water; late September has fewer crowds.",
+ "country": "Malta",
+ "country_codes": [
+  "mt"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for a beach holiday",
+ "criterion_noun": "a beach trip",
+ "destination": "Malta",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Golden Bay, Għajn Tuffieħa, Mellieħa Bay, Blue Lagoon, Ramla Bay and St. Peter's Pool. Golden Bay comes first: a wide sandy beach with sunsets.",
+   "question": "What are the best places in Malta for a beach holiday?"
+  },
+  {
+   "answer": "June to September for warm water; late September has fewer crowds.",
+   "question": "When is the best time to visit Malta for a beach holiday?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 34 km (21 mi) apart, between Ramla Bay and St. Peter's Pool. Golden Bay and Għajn Tuffieħa are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malta?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malta plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malta for a beach holiday?"
+  }
+ ],
+ "h1": "Best Places in Malta for a Beach Holiday",
+ "intro": "Malta's beaches mix sandy bays, rocky swims and a famous blue lagoon.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Malta for a Beach Holiday: Golden Bay, Għajn Tuffieħa, Mellieħa Bay and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malta-for-beaches",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Golden Bay, Manikata, Mellieħa, Northern Region, Malta",
+   "lat": 35.93374,
+   "lon": 14.34461,
+   "name": "Golden Bay",
+   "osm": {
+    "class": "natural",
+    "id": 23613923,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A wide sandy beach with sunsets."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Għajn Tuffieħa Bay, Manikata, Malta",
+   "lat": 35.92927,
+   "lon": 14.34375,
+   "name": "Għajn Tuffieħa",
+   "osm": {
+    "class": "natural",
+    "id": 515002291,
+    "kind": "bay",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A beach below clay cliffs."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mellieħa, Northern Region, Malta",
+   "lat": 35.95996,
+   "lon": 14.36837,
+   "name": "Mellieħa Bay",
+   "osm": {
+    "class": "boundary",
+    "id": 6181422,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Shallow water for families."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Blue Lagoon, Triq Kemmunett, Għajnsielem, Kemmuna, KMN 1010, Malta",
+   "lat": 36.01404,
+   "lon": 14.32338,
+   "name": "Blue Lagoon",
+   "osm": {
+    "class": "tourism",
+    "id": 3767235077,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Clear water between islands."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ramla Bay (Left Side), Triq ir-Ramla, Xagħra, Gozo Region, XRA 2706, Malta",
+   "lat": 36.06223,
+   "lon": 14.28237,
+   "name": "Ramla Bay",
+   "osm": {
+    "class": "leisure",
+    "id": 966814911,
+    "kind": "swimming_area",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Red sand on Gozo."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Marsaxlokk, Southern Region, Malta",
+   "lat": 35.84177,
+   "lon": 14.54484,
+   "name": "St. Peter's Pool",
+   "osm": {
+    "class": "boundary",
+    "id": 7510571,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A rocky swimming spot."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Malta"
+ },
+ "primary_query": "best places in malta for beach holiday",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "malta-for-beaches",
+ "source_hash": "ee4e7a77dea6484e",
+ "suggested_page": "best-places-to-visit-in-malta-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Malta for a Beach Holiday | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:51:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   35.5853691,
+   36.2825455,
+   13.9360446,
+   14.822786
+  ],
+  "region_query": "Malta",
+  "status": "verified"
+ }
+}

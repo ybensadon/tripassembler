@@ -1,0 +1,166 @@
+{
+ "best_season": "March to October for Borneo and east coast islands.",
+ "country": "Malaysia",
+ "country_codes": [
+  "my"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Malaysia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Taman Negara, Mount Kinabalu, Kinabatangan River, Cameron Highlands, Mulu National Park and Perhentian Islands. Taman Negara comes first: Ancient rainforest with a canopy walkway and river trips.",
+   "question": "What are the best places in Malaysia for nature lovers?"
+  },
+  {
+   "answer": "March to October for Borneo and east coast islands.",
+   "question": "When is the best time to visit Malaysia for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,858 km (1,154 mi) apart, between Kinabatangan River and Cameron Highlands. Taman Negara and Cameron Highlands are the closest pair, about 146 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malaysia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malaysia plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malaysia for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Malaysia for Nature Lovers",
+ "intro": "Malaysia's nature includes ancient rainforest, mountains and reefs.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Malaysia for Nature Lovers: Taman Negara, Mount Kinabalu and more, with why each fits, a map and when to go.",
+ "path": "/best-places/malaysia-for-nature-lovers",
+ "places": [
+  {
+   "area": "Selangor",
+   "geocoded_as": "National Zoo, Middle Ring Road 2, Taman Permata, Hulu Kelang, Ampang Jaya Municipal Council, Gombak, Selangor, 68000, Malaysia",
+   "lat": 3.21066,
+   "lon": 101.75776,
+   "name": "Taman Negara",
+   "osm": {
+    "class": "tourism",
+    "id": 17633468,
+    "kind": "zoo",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Ancient rainforest with a canopy walkway and river trips."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Kota Kinabalu, West Coast Division, Sabah, 88000, Malaysia",
+   "lat": 5.97801,
+   "lon": 116.0729,
+   "name": "Mount Kinabalu",
+   "osm": {
+    "class": "place",
+    "id": 303545829,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Borneo's highest peak."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Kinabatangan, Sandakan Division, Sabah, 90200, Malaysia",
+   "lat": 5.33265,
+   "lon": 118.12129,
+   "name": "Kinabatangan River",
+   "osm": {
+    "class": "boundary",
+    "id": 15974771,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Wildlife cruises."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Cameron Highlands, Pahang, Malaysia",
+   "lat": 4.47108,
+   "lon": 101.37517,
+   "name": "Cameron Highlands",
+   "osm": {
+    "class": "boundary",
+    "id": 10744325,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Mossy forest boardwalks and tea estates."
+  },
+  {
+   "area": "Sarawak",
+   "geocoded_as": "Mulu Mountain, Marudi, Miri Division, Sarawak, Malaysia",
+   "lat": 4.04565,
+   "lon": 114.92995,
+   "name": "Mulu National Park",
+   "osm": {
+    "class": "natural",
+    "id": 3494112044,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Caves and pinnacles."
+  },
+  {
+   "area": "Terengganu",
+   "geocoded_as": "Perhentian Islands, Fishermen’s Village, Besut, Terengganu, Malaysia",
+   "lat": 5.90289,
+   "lon": 102.75575,
+   "name": "Perhentian Islands",
+   "osm": {
+    "class": "place",
+    "id": 5641990,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Reefs for snorkelling with turtles and reef fish."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Malaysia"
+ },
+ "primary_query": "best places to visit in malaysia for nature lovers",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "malaysia-for-nature-lovers",
+ "source_hash": "583e83917bed4fa5",
+ "suggested_page": "best-places-to-visit-in-malaysia-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Malaysia for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   0.8538205,
+   8.3801468,
+   98.7365109,
+   119.4699634
+  ],
+  "region_query": "Malaysia",
+  "status": "verified"
+ }
+}

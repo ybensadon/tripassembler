@@ -1,0 +1,404 @@
+{
+ "best_season": "April to June and September to October.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "end": {
+  "country_code": "it",
+  "geocoded_as": "Venice, Venezia, Veneto, 30121-30176, Italy",
+  "label": "Venice",
+  "lat": 45.43719,
+  "lon": 12.33459,
+  "name": "Venice",
+  "osm": {
+   "id": 44741,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Milan, good stops are Bergamo, Sirmione, Verona, Vicenza and Padua. Bergamo comes first: a hilltop old town.",
+   "question": "Where should I stop on the drive from Milan to Venice?"
+  },
+  {
+   "answer": "The most direct road route is about 266 km (166 mi), roughly 3 h of driving without traffic or breaks. With every stop on this page it becomes about 371 km (231 mi) and 5 h 20 min of driving.",
+   "question": "How long is the drive from Milan to Venice?"
+  },
+  {
+   "answer": "On this route, Sirmione is the stop closest to halfway, about 165 km (102 mi) from Milan by road.",
+   "question": "What is halfway between Milan and Venice?"
+  },
+  {
+   "answer": "Bergamo: A hilltop old town. Sirmione: A castle town on Lake Garda. Verona: A Roman arena and old town.",
+   "question": "What is there to see between Milan and Venice?"
+  },
+  {
+   "answer": "April to June and September to October.",
+   "question": "When is the best time to drive from Milan to Venice?"
+  },
+  {
+   "answer": "Yes. Start from Milan, set Venice as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Milan to Venice road trip?"
+  }
+ ],
+ "h1": "Milan to Venice Road Trip",
+ "intro": "The drive from Milan to Venice passes lakes and cities in the Po Valley.",
+ "kind": "between",
+ "meta_description": "Milan to Venice Road Trip: Bergamo, Sirmione, Verona and more. About 371 km with every stop, each leg mapped with drive times.",
+ "path": "/between/milan-and-venice",
+ "plan": {
+  "interests": "Road trip with stops: Bergamo, Sirmione, Verona, Vicenza",
+  "origin": "Milan",
+  "travel_mode": "drive",
+  "where": "Venice"
+ },
+ "primary_query": "milan to venice road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Brescia",
+   "reason": "detour 102 km off the A-to-B route (limit 66 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 266454,
+  "direct_duration_s": 10748,
+  "distance_m": 371447,
+  "duration_s": 19336,
+  "geometry": [
+   [
+    9.19,
+    45.4636
+   ],
+   [
+    9.2526,
+    45.4635
+   ],
+   [
+    9.2709,
+    45.5562
+   ],
+   [
+    9.4979,
+    45.5947
+   ],
+   [
+    9.5828,
+    45.6232
+   ],
+   [
+    9.6692,
+    45.6687
+   ],
+   [
+    9.7599,
+    45.7427
+   ],
+   [
+    9.7547,
+    45.7573
+   ],
+   [
+    9.768,
+    45.7125
+   ],
+   [
+    9.739,
+    45.6518
+   ],
+   [
+    9.92,
+    45.6187
+   ],
+   [
+    9.9895,
+    45.5806
+   ],
+   [
+    10.3867,
+    45.4678
+   ],
+   [
+    10.6081,
+    45.4322
+   ],
+   [
+    10.5942,
+    45.4486
+   ],
+   [
+    10.6077,
+    45.4931
+   ],
+   [
+    10.6059,
+    45.4317
+   ],
+   [
+    10.7322,
+    45.4291
+   ],
+   [
+    10.9684,
+    45.3959
+   ],
+   [
+    10.9857,
+    45.4424
+   ],
+   [
+    11.046,
+    45.4516
+   ],
+   [
+    11.0924,
+    45.4098
+   ],
+   [
+    11.1332,
+    45.4219
+   ],
+   [
+    11.2592,
+    45.4086
+   ],
+   [
+    11.3754,
+    45.443
+   ],
+   [
+    11.4269,
+    45.4826
+   ],
+   [
+    11.3806,
+    45.5323
+   ],
+   [
+    11.3944,
+    45.5565
+   ],
+   [
+    11.3779,
+    45.5901
+   ],
+   [
+    11.4048,
+    45.636
+   ],
+   [
+    11.5121,
+    45.667
+   ],
+   [
+    11.5561,
+    45.6495
+   ],
+   [
+    11.5988,
+    45.6163
+   ],
+   [
+    11.6272,
+    45.5312
+   ],
+   [
+    11.6158,
+    45.5069
+   ],
+   [
+    11.8648,
+    45.4469
+   ],
+   [
+    11.8567,
+    45.422
+   ],
+   [
+    11.8955,
+    45.3985
+   ],
+   [
+    11.9218,
+    45.4162
+   ],
+   [
+    12.224,
+    45.4827
+   ],
+   [
+    12.3191,
+    45.4373
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 65037,
+    "duration_s": 3682,
+    "from": "Milan",
+    "to": "Bergamo"
+   },
+   {
+    "distance_m": 99679,
+    "duration_s": 4797,
+    "from": "Bergamo",
+    "to": "Sirmione"
+   },
+   {
+    "distance_m": 44841,
+    "duration_s": 2646,
+    "from": "Sirmione",
+    "to": "Verona"
+   },
+   {
+    "distance_m": 61913,
+    "duration_s": 3153,
+    "from": "Verona",
+    "to": "Vicenza"
+   },
+   {
+    "distance_m": 61915,
+    "duration_s": 2931,
+    "from": "Vicenza",
+    "to": "Padua"
+   },
+   {
+    "distance_m": 38062,
+    "duration_s": 2128,
+    "from": "Padua",
+    "to": "Venice"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "milan-and-venice",
+ "source_hash": "24b5689fbf2847ed",
+ "start": {
+  "country_code": "it",
+  "geocoded_as": "Milan, Rodano, Milan, Lombardy, Italy",
+  "label": "Milan",
+  "lat": 45.46419,
+  "lon": 9.18963,
+  "name": "Milan",
+  "osm": {
+   "id": 44915,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Lombardy",
+   "detour_m": 34396,
+   "geocoded_as": "Bergamo, Lombardy, Italy",
+   "lat": 45.75666,
+   "lon": 9.75422,
+   "name": "Bergamo",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 44996,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A hilltop old town."
+  },
+  {
+   "area": "Lombardy",
+   "detour_m": 17009,
+   "geocoded_as": "Sirmione, Brescia, Lombardy, 25019, Italy",
+   "lat": 45.49287,
+   "lon": 10.60773,
+   "name": "Sirmione",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 45072,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A castle town on Lake Garda."
+  },
+  {
+   "area": "Veneto",
+   "detour_m": 10468,
+   "geocoded_as": "Verona, Veneto, Italy",
+   "lat": 45.4425,
+   "lon": 10.98574,
+   "name": "Verona",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 44107,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Roman arena and old town."
+  },
+  {
+   "area": "Veneto",
+   "detour_m": 35319,
+   "geocoded_as": "Vicenza, Veneto, Italy",
+   "lat": 45.63486,
+   "lon": 11.40635,
+   "name": "Vicenza",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 44580,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Palladian buildings."
+  },
+  {
+   "area": "Veneto",
+   "detour_m": 7800,
+   "geocoded_as": "Padua, Province of Padua, Veneto, 35121-35143, Italy",
+   "lat": 45.39844,
+   "lon": 11.89568,
+   "name": "Padua",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 44836,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Giotto's frescoes in the Scrovegni Chapel."
+  }
+ ],
+ "suggested_page": "milan-to-venice-road-trip",
+ "supporting_queries": [
+  "best places to stop between milan and venice"
+ ],
+ "title": "Milan to Venice Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:28:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:28:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

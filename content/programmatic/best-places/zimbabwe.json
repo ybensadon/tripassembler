@@ -1,0 +1,165 @@
+{
+ "best_season": "May to October is the dry season for game viewing.",
+ "country": "Zimbabwe",
+ "country_codes": [
+  "zw"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Zimbabwe",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Victoria Falls, Hwange National Park, Mana Pools, Great Zimbabwe, Matobo National Park and Lake Kariba. Victoria Falls comes first: the great falls and gorge.",
+   "question": "What are the best places to visit in Zimbabwe?"
+  },
+  {
+   "answer": "May to October is the dry season for game viewing.",
+   "question": "When is the best time to visit Zimbabwe?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 595 km (370 mi) apart, between Victoria Falls and Great Zimbabwe. Victoria Falls and Hwange National Park are the closest pair, about 84 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Zimbabwe?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Zimbabwe plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Zimbabwe?"
+  }
+ ],
+ "h1": "Best Places to Visit in Zimbabwe",
+ "intro": "Zimbabwe pairs a huge waterfall with safari parks and old stone ruins.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Zimbabwe: Victoria Falls, Hwange National Park, Mana Pools and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/zimbabwe",
+ "places": [
+  {
+   "area": "Matabeleland North Province",
+   "geocoded_as": "Devil's Cataract, Victoria Falls, Hwange, Matabeleland North Province, Zimbabwe",
+   "lat": -17.9229,
+   "lon": 25.84768,
+   "name": "Victoria Falls",
+   "osm": {
+    "class": "natural",
+    "id": 579843538,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "The great falls and gorge."
+  },
+  {
+   "area": "Matabeleland North Province",
+   "geocoded_as": "Hwange, Matabeleland North Province, Zimbabwe",
+   "lat": -18.35291,
+   "lon": 26.4987,
+   "name": "Hwange National Park",
+   "osm": {
+    "class": "place",
+    "id": 1199446592,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Elephants and big game."
+  },
+  {
+   "area": "Mashonaland West Province",
+   "geocoded_as": "Mana Pools Ranger Village, Hurungwe, Mashonaland West Province, Zimbabwe",
+   "lat": -15.72198,
+   "lon": 29.3637,
+   "name": "Mana Pools",
+   "osm": {
+    "class": "landuse",
+    "id": 393951688,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "River-front safari walks."
+  },
+  {
+   "area": "Masvingo Province",
+   "geocoded_as": "Great Zimbabwe, Nemanwa Main Road, Nemanwa Growth Point, Masvingo, Masvingo Province, Zimbabwe",
+   "lat": -20.26857,
+   "lon": 30.93423,
+   "name": "Great Zimbabwe",
+   "osm": {
+    "class": "historic",
+    "id": 1566895497,
+    "kind": "archaeological_site",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Stone ruins of an old city."
+  },
+  {
+   "area": "Matabeleland South Province",
+   "geocoded_as": "Matobo, Matabeleland South Province, Zimbabwe",
+   "lat": -20.97013,
+   "lon": 28.46292,
+   "name": "Matobo National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 7858598,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Granite hills and rock art."
+  },
+  {
+   "area": "Mashonaland West Province",
+   "geocoded_as": "Kariba, Mashonaland West Province, Zimbabwe",
+   "lat": -16.52727,
+   "lon": 28.77555,
+   "name": "Lake Kariba",
+   "osm": {
+    "class": "place",
+    "id": 306639497,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Houseboats on a big lake."
+  }
+ ],
+ "plan": {
+  "where": "Zimbabwe"
+ },
+ "primary_query": "best places to visit in zimbabwe",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "zimbabwe",
+ "source_hash": "83fa934462731661",
+ "suggested_page": "best-places-to-visit-in-zimbabwe",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Zimbabwe | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:43:34+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -22.4241096,
+   -15.6097033,
+   25.2373,
+   33.0683501
+  ],
+  "region_query": "Zimbabwe",
+  "status": "verified"
+ }
+}

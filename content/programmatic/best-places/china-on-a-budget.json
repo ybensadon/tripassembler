@@ -1,0 +1,167 @@
+{
+ "best_season": "April to May and September to October.",
+ "country": "China",
+ "country_codes": [
+  "cn"
+ ],
+ "criterion": "budget",
+ "criterion_label": "on a budget",
+ "criterion_noun": "a budget trip",
+ "destination": "China",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Chengdu, Xi'an, Yangshuo, Kunming, Dali and Pingyao. Chengdu comes first: Pandas, teahouses and cheap food.",
+   "question": "What are the best places to visit in China on a budget?"
+  },
+  {
+   "answer": "April to May and September to October.",
+   "question": "When is the best time to visit China on a budget?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,713 km (1,065 mi) apart, between Dali and Pingyao. Kunming and Dali are the closest pair, about 254 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in China?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom China plan made for a budget trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to China on a budget?"
+  }
+ ],
+ "h1": "Best Places to Visit in China on a Budget",
+ "intro": "China can be affordable with trains, hostels and cheap noodles everywhere.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in China on a Budget: Chengdu, Xi'an, Yangshuo and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/china-on-a-budget",
+ "places": [
+  {
+   "area": "Sichuan",
+   "geocoded_as": "Chengdu, Sichuan, China",
+   "lat": 30.65987,
+   "lon": 104.06332,
+   "name": "Chengdu",
+   "osm": {
+    "class": "boundary",
+    "id": 2110264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Pandas, teahouses and cheap food."
+  },
+  {
+   "area": "Shaanxi",
+   "geocoded_as": "Xi'an, Shaanxi, China",
+   "lat": 34.261,
+   "lon": 108.94234,
+   "name": "Xi'an",
+   "osm": {
+    "class": "boundary",
+    "id": 3226004,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The Terracotta Army and street food."
+  },
+  {
+   "area": "Guangxi",
+   "geocoded_as": "Yangshuo County, Guilin, Guangxi, China",
+   "lat": 24.86303,
+   "lon": 110.48718,
+   "name": "Yangshuo",
+   "osm": {
+    "class": "boundary",
+    "id": 2773823,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Cycling between karsts."
+  },
+  {
+   "area": "Yunnan",
+   "geocoded_as": "Kunming, Yunnan, China",
+   "lat": 25.03994,
+   "lon": 102.71691,
+   "name": "Kunming",
+   "osm": {
+    "class": "boundary",
+    "id": 2723597,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A mild city with cheap stays."
+  },
+  {
+   "area": "Yunnan",
+   "geocoded_as": "Dali Bai Autonomous Prefecture, Yunnan, China",
+   "lat": 25.60748,
+   "lon": 100.26516,
+   "name": "Dali",
+   "osm": {
+    "class": "boundary",
+    "id": 2727745,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An old town by a lake."
+  },
+  {
+   "area": "Shanxi",
+   "geocoded_as": "Pingyao County, Jinzhong City, Shanxi, 031100, China",
+   "lat": 37.13939,
+   "lon": 112.285,
+   "name": "Pingyao",
+   "osm": {
+    "class": "boundary",
+    "id": 3298440,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A walled town of old courtyard houses with cheap guesthouses."
+  }
+ ],
+ "plan": {
+  "budget": "Budget",
+  "interests": "backpacking",
+  "where": "China"
+ },
+ "primary_query": "best places to visit in china on a budget",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "china-on-a-budget",
+ "source_hash": "6ee9316bae2dfd8c",
+ "suggested_page": "best-places-to-visit-in-china-on-a-budget",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in China on a Budget | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:01:47+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   8.6650385,
+   53.5608154,
+   73.4997347,
+   134.7734492
+  ],
+  "region_query": "China",
+  "status": "verified"
+ }
+}

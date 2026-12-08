@@ -1,0 +1,165 @@
+{
+ "best_season": "May to September for mountains; winter for skiing.",
+ "country": "Kosovo",
+ "country_codes": [
+  "xk"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Kosovo",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Prizren, Pristina, Peja, Rugova Gorge, Gjakova and Brezovica. Prizren comes first: an Ottoman old town by a river under a fortress.",
+   "question": "What are the best places to visit in Kosovo?"
+  },
+  {
+   "answer": "May to September for mountains; winter for skiing.",
+   "question": "When is the best time to visit Kosovo?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 82 km (51 mi) apart, between Rugova Gorge and Brezovica. Peja and Rugova Gorge are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kosovo?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kosovo plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kosovo?"
+  }
+ ],
+ "h1": "Best Places to Visit in Kosovo",
+ "intro": "Kosovo is small, with Ottoman towns, Serbian Orthodox monasteries and mountains.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Kosovo: Prizren, Pristina, Peja and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kosovo",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Prizren, Municipality of Prizren, District of Prizren, 20080, Kosovo",
+   "lat": 42.21302,
+   "lon": 20.73633,
+   "name": "Prizren",
+   "osm": {
+    "class": "place",
+    "id": 150906142,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "An Ottoman old town by a river under a fortress."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Pristina, Municipality of Pristina, District of Prishtina, 10000, Kosovo",
+   "lat": 42.66388,
+   "lon": 21.16408,
+   "name": "Pristina",
+   "osm": {
+    "class": "boundary",
+    "id": 19425413,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A young capital with cafés and a museum."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Pejë, Municipality of Peja, District of Peja, 39000, Kosovo",
+   "lat": 42.6594,
+   "lon": 20.28858,
+   "name": "Peja",
+   "osm": {
+    "class": "place",
+    "id": 3075195901,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A base for the Rugova Gorge."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Rugova, Shtupeq i Vogël, Municipality of Peja, District of Peja, 30000, Kosovo",
+   "lat": 42.66352,
+   "lon": 20.20866,
+   "name": "Rugova Gorge",
+   "osm": {
+    "class": "natural",
+    "id": 4275618419,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Mountain roads and hiking."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gjakova, Municipality of Gjakova, District of Gjakova, 50000, Kosovo",
+   "lat": 42.37988,
+   "lon": 20.43162,
+   "name": "Gjakova",
+   "osm": {
+    "class": "place",
+    "id": 1530391541,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A long old bazaar."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Brezovica, Municipality of Štrpce, District of Ferizaj, 73000, Kosovo",
+   "lat": 42.22033,
+   "lon": 21.0051,
+   "name": "Brezovica",
+   "osm": {
+    "class": "place",
+    "id": 4333166547,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A small ski area in the south."
+  }
+ ],
+ "plan": {
+  "where": "Kosovo"
+ },
+ "primary_query": "best places to visit in kosovo",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "kosovo",
+ "source_hash": "4bf3ad5258df05f8",
+ "suggested_page": "best-places-to-visit-in-kosovo",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Kosovo | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:42:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.8576408,
+   43.2733306,
+   20.0142844,
+   21.7899366
+  ],
+  "region_query": "Kosovo",
+  "status": "verified"
+ }
+}

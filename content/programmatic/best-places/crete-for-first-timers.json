@@ -1,0 +1,166 @@
+{
+ "best_season": "May, June, September and October for warm sea and comfortable sightseeing.",
+ "country": "Greece",
+ "country_codes": [
+  "gr"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Crete",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Chania, Heraklion, Knossos, Samaria Gorge, Rethymno and Balos. Chania comes first: a Venetian harbor and lanes full of tavernas.",
+   "question": "Where to go in Crete for first timers?"
+  },
+  {
+   "answer": "May, June, September and October for warm sea and comfortable sightseeing.",
+   "question": "When is the best time to visit Crete for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 146 km (91 mi) apart, between Knossos and Balos. Heraklion and Knossos are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Crete?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Crete plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Crete for first timers?"
+  }
+ ],
+ "h1": "Where to Go in Crete for First Timers",
+ "intro": "A first trip to Crete can mix Minoan ruins, Venetian harbors and a famous gorge in one island.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Crete for First Timers: Chania, Heraklion, Knossos and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/crete-for-first-timers",
+ "places": [
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Chania, Municipality of Chania, Chania Regional Unit, Region of Crete, 731 35, Greece",
+   "lat": 35.51208,
+   "lon": 24.01915,
+   "name": "Chania",
+   "osm": {
+    "class": "place",
+    "id": 31376615,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A Venetian harbor and lanes full of tavernas."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Heraklion, Heraklion Municipal Unit, Municipality of Heraklion, Heraklion Regional Unit, Region of Crete, 712 02, Greece",
+   "lat": 35.33908,
+   "lon": 25.13328,
+   "name": "Heraklion",
+   "osm": {
+    "class": "place",
+    "id": 29438069,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The archaeological museum and a lively center."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Knossos Palace, Κνωσσού - Πεζών, 4th Community of Heraklion - South, Heraklion Municipal Unit, Municipality of Heraklion, Heraklion Regional Unit, Region of Crete, 714 09, Greece",
+   "lat": 35.29806,
+   "lon": 25.16281,
+   "name": "Knossos",
+   "osm": {
+    "class": "historic",
+    "id": 24258942,
+    "kind": "castle",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "The Minoan palace near Heraklion."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Samaria, Municipality of Sfakia, Chania Regional Unit, Region of Crete, Greece",
+   "lat": 35.2915,
+   "lon": 23.95867,
+   "name": "Samaria Gorge",
+   "osm": {
+    "class": "place",
+    "id": 1432544825,
+    "kind": "isolated_dwelling",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A long walk down to the Libyan Sea."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Rethymno, Municipality of Rethymnon, Rethymno Regional Unit, Region of Crete, 741 32, Greece",
+   "lat": 35.36765,
+   "lon": 24.47361,
+   "name": "Rethymno",
+   "osm": {
+    "class": "place",
+    "id": 31376614,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A fortress and an old town by a long beach."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Balos, Chania Regional Unit, Region of Crete, Greece",
+   "lat": 35.58136,
+   "lon": 23.58897,
+   "name": "Balos",
+   "osm": {
+    "class": "water",
+    "id": 11342455,
+    "kind": "lagoon",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A lagoon beach on the northwest tip."
+  }
+ ],
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Crete, Greece"
+ },
+ "primary_query": "where to go in crete for first timers",
+ "query_source": "autocomplete",
+ "region": "Crete",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "crete-for-first-timers",
+ "source_hash": "8821c2dae56d0307",
+ "suggested_page": "best-places-to-visit-in-crete-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Go in Crete for First Timers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:50:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   34.9212109,
+   35.6957793,
+   23.5144812,
+   26.3189698
+  ],
+  "region_query": "Crete",
+  "status": "verified"
+ }
+}

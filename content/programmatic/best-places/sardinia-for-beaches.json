@@ -1,0 +1,156 @@
+{
+ "best_season": "June and September for warm water and quieter sand; July and August are busy.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for the best beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Sardinia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: La Pelosa, Cala Goloritzé, Chia, La Maddalena and Cala Luna. La Pelosa comes first: Shallow, very clear water on the northwest tip.",
+   "question": "Where to go in Sardinia for the best beaches?"
+  },
+  {
+   "answer": "June and September for warm water and quieter sand; July and August are busy.",
+   "question": "When is the best time to visit Sardinia for the best beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 260 km (161 mi) apart, between Chia and La Maddalena. Cala Goloritzé and Cala Luna are the closest pair, about 14 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sardinia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sardinia plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sardinia for the best beaches?"
+  }
+ ],
+ "h1": "Where to Go in Sardinia for the Best Beaches",
+ "intro": "Sardinia has some of the clearest water in the Mediterranean, from wide sandy bays to small coves reached by boat.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Sardinia for the Best Beaches: La Pelosa, Cala Goloritzé, Chia and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sardinia-for-beaches",
+ "places": [
+  {
+   "area": "Sardinia",
+   "geocoded_as": "La Pelosa, Isthintini/Stintino, Tàttari/Sassari, Sardinia, 07040, Italy",
+   "lat": 40.96528,
+   "lon": 8.20966,
+   "name": "La Pelosa",
+   "osm": {
+    "class": "natural",
+    "id": 94389477,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "Shallow, very clear water on the northwest tip."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Cala Goloritzè, Baunei, Ogliastra, Sardinia, 08040, Italy",
+   "lat": 40.10807,
+   "lon": 9.6896,
+   "name": "Cala Goloritzé",
+   "osm": {
+    "class": "natural",
+    "id": 121848768,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A cove with a rock spire, reached by boat or a steep path."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Chia, Domus De Maria, Casteddu/Cagliari, Sardinia, 09010, Italy",
+   "lat": 38.91057,
+   "lon": 8.88185,
+   "name": "Chia",
+   "osm": {
+    "class": "place",
+    "id": 358007361,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Dunes and lagoons with flamingos on the south coast."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "La Maddalena, Gallura Nord-Est Sardegna, Sardinia, 07024, Italy",
+   "lat": 41.21284,
+   "lon": 9.40549,
+   "name": "La Maddalena",
+   "osm": {
+    "class": "boundary",
+    "id": 7454306,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "An island park of small beaches."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Cala Luna, Durgali/Dorgali, Nuoro, Sardinia, 08022, Italy",
+   "lat": 40.22648,
+   "lon": 9.62592,
+   "name": "Cala Luna",
+   "osm": {
+    "class": "natural",
+    "id": 121851468,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A wide beach with caves on the Gulf of Orosei."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Sardinia, Italy"
+ },
+ "primary_query": "where to go in sardinia for best beaches",
+ "query_source": "autocomplete",
+ "region": "Sardinia",
+ "rejected_candidates": [
+  {
+   "name": "Costa Smeralda",
+   "reason": "not a place (highway=residential)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "sardinia-for-beaches",
+ "source_hash": "319266c880e84511",
+ "suggested_page": "best-places-to-visit-in-sardinia-for-beaches",
+ "supporting_queries": [],
+ "title": "Where to Go in Sardinia for the Best Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:46:00+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   38.8590846,
+   41.3131122,
+   8.1308446,
+   9.8293196
+  ],
+  "region_query": "Sardinia",
+  "status": "verified"
+ }
+}

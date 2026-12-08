@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cool, with sunny days in the south and cold nights in the desert and mountains.",
+ "country": "Morocco",
+ "country_codes": [
+  "ma"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Morocco",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Marrakech, Merzouga, Essaouira, Agadir, Fes and Ouarzazate. Marrakech comes first: Souks and gardens in pleasant weather.",
+   "question": "What are the best places to visit in Morocco in December?"
+  },
+  {
+   "answer": "December is cool, with sunny days in the south and cold nights in the desert and mountains.",
+   "question": "What is Morocco like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 588 km (365 mi) apart, between Agadir and Fes. Essaouira and Agadir are the closest pair, about 123 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Morocco?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Morocco plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Morocco in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Morocco in December",
+ "intro": "Morocco in December means mild days in the cities and clear desert nights.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Morocco in December: Marrakech, Merzouga, Essaouira and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/morocco-in-december",
+ "places": [
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Marrakesh, Pachalik de Marrakech, Marrakesh Prefecture, Marrakech-Safi, Morocco",
+   "lat": 31.62583,
+   "lon": -7.98916,
+   "name": "Marrakech",
+   "osm": {
+    "class": "boundary",
+    "id": 2799538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Souks and gardens in pleasant weather."
+  },
+  {
+   "area": "Drâa-Tafilalet",
+   "geocoded_as": "Merzouga, Taouz, Caïdat de Taouz, Cercle d'Er-Rissani, Errachidia Province, Drâa-Tafilalet, 55202, Morocco",
+   "lat": 31.09992,
+   "lon": -4.01409,
+   "name": "Merzouga",
+   "osm": {
+    "class": "place",
+    "id": 3901504169,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Desert camps under clear skies."
+  },
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Essaouira, Pachalik d'Essaouira باشوية الصويرة, Essaouira Province, Marrakech-Safi, Morocco",
+   "lat": 31.51183,
+   "lon": -9.76209,
+   "name": "Essaouira",
+   "osm": {
+    "class": "boundary",
+    "id": 2821038,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A breezy port town."
+  },
+  {
+   "area": "Souss-Massa",
+   "geocoded_as": "Agadir, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Agadir Ida-Outanane Prefecture, Souss-Massa, Morocco",
+   "lat": 30.42052,
+   "lon": -9.58385,
+   "name": "Agadir",
+   "osm": {
+    "class": "boundary",
+    "id": 2529624,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Mild beach weather."
+  },
+  {
+   "area": "Fez-Meknes",
+   "geocoded_as": "Fez, Pachalik du Fes باشوية فاس, Fez Prefecture, Fez-Meknes, Morocco",
+   "lat": 34.03465,
+   "lon": -5.01619,
+   "name": "Fes",
+   "osm": {
+    "class": "boundary",
+    "id": 2799557,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The old medina without summer heat."
+  },
+  {
+   "area": "Drâa-Tafilalet",
+   "geocoded_as": "Ouarzazate, Pachalik d'Ouarzazate باشوية ورزازات, Ouarzazate Province, Drâa-Tafilalet, Morocco",
+   "lat": 30.92019,
+   "lon": -6.91092,
+   "name": "Ouarzazate",
+   "osm": {
+    "class": "boundary",
+    "id": 2887639,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Kasbahs and film studios."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Morocco"
+ },
+ "primary_query": "best places to visit in morocco in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "morocco-in-december",
+ "source_hash": "7eb28ead376848ec",
+ "suggested_page": "best-places-to-visit-in-morocco-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Morocco in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:47:00+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   20.667252,
+   35.996545,
+   -17.3190239,
+   -0.998429
+  ],
+  "region_query": "Morocco",
+  "status": "verified"
+ }
+}

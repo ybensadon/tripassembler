@@ -1,0 +1,156 @@
+{
+ "best_season": "December has only a few hours of daylight, long nights for the aurora and snowy roads in the north.",
+ "country": "Iceland",
+ "country_codes": [
+  "is"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Iceland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Reykjavík, Thingvellir, Vík, Blue Lagoon and Akureyri. Reykjavík comes first: Christmas lights, pools and a base for day trips.",
+   "question": "What are the best places to visit in Iceland in December?"
+  },
+  {
+   "answer": "December has only a few hours of daylight, long nights for the aurora and snowy roads in the north.",
+   "question": "What is Iceland like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 287 km (178 mi) apart, between Blue Lagoon and Akureyri. Reykjavík and Blue Lagoon are the closest pair, about 38 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Iceland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Iceland plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Iceland in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Iceland in December",
+ "intro": "Iceland in December is about short bright days, northern lights and warm pools in the snow.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Iceland in December: Reykjavík, Thingvellir, Vík and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/iceland-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Reykjavik, Capital Region, Iceland",
+   "lat": 64.14598,
+   "lon": -21.94224,
+   "name": "Reykjavík",
+   "osm": {
+    "class": "boundary",
+    "id": 2580605,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Christmas lights, pools and a base for day trips."
+  },
+  {
+   "area": "Bláskógabyggð",
+   "geocoded_as": "Þingvellir National Park, Bláskógabyggð, Southern Region, Iceland",
+   "lat": 64.27861,
+   "lon": -21.08194,
+   "name": "Thingvellir",
+   "osm": {
+    "class": "boundary",
+    "id": 14737456,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Snowy rift valley on the Golden Circle."
+  },
+  {
+   "area": "Mýrdalshreppur",
+   "geocoded_as": "Vik, Mýrdalshreppur, Southern Region, 870, Iceland",
+   "lat": 63.41882,
+   "lon": -19.00547,
+   "name": "Vík",
+   "osm": {
+    "class": "place",
+    "id": 59861511,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Black sand beach and sea stacks."
+  },
+  {
+   "area": "Grindavíkurbær",
+   "geocoded_as": "Blue Lagoon, Norðurljósavegur, Grindavíkurbær, Southern Peninsula, 240, Iceland",
+   "lat": 63.87917,
+   "lon": -22.44432,
+   "name": "Blue Lagoon",
+   "osm": {
+    "class": "water",
+    "id": 6402507,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A milky geothermal pool."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Akureyri, Northeastern Region, Iceland",
+   "lat": 65.6839,
+   "lon": -18.11218,
+   "name": "Akureyri",
+   "osm": {
+    "class": "place",
+    "id": 22539492,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A northern town for aurora nights."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Iceland"
+ },
+ "primary_query": "best places to visit in iceland in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [
+  {
+   "name": "Jökulsárlón",
+   "reason": "name mismatch: Glacier Lagoon, Sveitarfélagið Hornafjörður, Southern Region"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "iceland-in-december",
+ "source_hash": "d34fabaeea489f5a",
+ "suggested_page": "best-places-to-visit-in-iceland-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Iceland in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:48:02+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   63.0859177,
+   67.353,
+   -25.0135069,
+   -12.8046162
+  ],
+  "region_query": "Iceland",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "June to October for warm water; spring and autumn for windier days.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "criterion": "water-sports",
+ "criterion_label": "for water sports",
+ "criterion_noun": "water sports",
+ "destination": "Mallorca",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Port de Pollença, Cala Ratjada, Port de Sóller, Alcúdia, Dragonera and Cala Mondragó. Port de Pollença comes first: Windsurfing and sailing in a calm bay.",
+   "question": "What are the best places in Mallorca for water sports?"
+  },
+  {
+   "answer": "June to October for warm water; spring and autumn for windier days.",
+   "question": "When is the best time to visit Mallorca for water sports?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 88 km (54 mi) apart, between Cala Ratjada and Dragonera. Port de Pollença and Alcúdia are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mallorca?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mallorca plan made for water sports, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mallorca for water sports?"
+  }
+ ],
+ "h1": "Best Places in Mallorca for Water Sports",
+ "intro": "Mallorca's coves and bays are great for snorkeling, kayaking and sailing.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Mallorca for Water Sports: Port de Pollença, Cala Ratjada and more, with why each fits, a map and when to go.",
+ "path": "/best-places/mallorca-for-water-sports",
+ "places": [
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Pollença, Serra de Tramuntana, Balearic Islands, Spain",
+   "lat": 39.87921,
+   "lon": 3.01571,
+   "name": "Port de Pollença",
+   "osm": {
+    "class": "boundary",
+    "id": 347644,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Windsurfing and sailing in a calm bay."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Cala Rajada, Capdepera, Llevant, Balearic Islands, 07590, Spain",
+   "lat": 39.71064,
+   "lon": 3.46021,
+   "name": "Cala Ratjada",
+   "osm": {
+    "class": "place",
+    "id": 35346421,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Snorkeling and diving."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Sóller, Serra de Tramuntana, Balearic Islands, Spain",
+   "lat": 39.7663,
+   "lon": 2.71505,
+   "name": "Port de Sóller",
+   "osm": {
+    "class": "boundary",
+    "id": 346488,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Kayaking along the coast."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Alcúdia, Raiguer, Balearic Islands, Spain",
+   "lat": 39.85325,
+   "lon": 3.12125,
+   "name": "Alcúdia",
+   "osm": {
+    "class": "boundary",
+    "id": 347549,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Paddleboarding in a long bay."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Dragonera, Costa de la Calma, Ses Rotes Velles, Calvià, Serra de Tramuntana, Balearic Islands, Spain",
+   "lat": 39.52086,
+   "lon": 2.46751,
+   "name": "Dragonera",
+   "osm": {
+    "class": "landuse",
+    "id": 744525724,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Diving around an island park."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cala Mondragó, Portopetro, 07691, Spain",
+   "lat": 39.34934,
+   "lon": 3.18905,
+   "name": "Cala Mondragó",
+   "osm": {
+    "class": "natural",
+    "id": 1961625020,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Calm snorkeling coves."
+  }
+ ],
+ "plan": {
+  "interests": "water sports, snorkeling, surfing",
+  "where": "Mallorca, Spain"
+ },
+ "primary_query": "best places in mallorca for snorkeling",
+ "query_source": "autocomplete",
+ "region": "Mallorca",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "mallorca-for-water-sports",
+ "source_hash": "5efcada8e00267a2",
+ "suggested_page": "best-places-to-visit-in-mallorca-for-water-sports",
+ "supporting_queries": [],
+ "title": "Best Places in Mallorca for Water Sports | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:58:02+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   39.2643359,
+   39.9625085,
+   2.3447252,
+   3.4787522
+  ],
+  "region_query": "Mallorca",
+  "status": "verified"
+ }
+}

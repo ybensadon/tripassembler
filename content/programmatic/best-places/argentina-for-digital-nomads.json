@@ -1,0 +1,166 @@
+{
+ "best_season": "Year-round in Buenos Aires; October to April for Patagonia and the lakes.",
+ "country": "Argentina",
+ "country_codes": [
+  "ar"
+ ],
+ "criterion": "digital-nomads",
+ "criterion_label": "for digital nomads",
+ "criterion_noun": "remote work",
+ "destination": "Argentina",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Buenos Aires, Córdoba, Mendoza, Bariloche, Salta and Mar del Plata. Buenos Aires comes first: Coworking, cafés and nightlife.",
+   "question": "What are the best places in Argentina for digital nomads?"
+  },
+  {
+   "answer": "Year-round in Buenos Aires; October to April for Patagonia and the lakes.",
+   "question": "When is the best time to visit Argentina for digital nomads?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,874 km (1,165 mi) apart, between Bariloche and Salta. Buenos Aires and Mar del Plata are the closest pair, about 384 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Argentina?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Argentina plan made for remote work, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Argentina for digital nomads?"
+  }
+ ],
+ "h1": "Best Places in Argentina for Digital Nomads",
+ "intro": "Argentina appeals to remote workers with a big café culture, good food and long weekends in nature.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Argentina for Digital Nomads: Buenos Aires, Córdoba, Mendoza and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/argentina-for-digital-nomads",
+ "places": [
+  {
+   "area": "Autonomous City of Buenos Aires",
+   "geocoded_as": "Buenos Aires, Comuna 1, Autonomous City of Buenos Aires, Argentina",
+   "lat": -34.60956,
+   "lon": -58.38879,
+   "name": "Buenos Aires",
+   "osm": {
+    "class": "boundary",
+    "id": 1224652,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Coworking, cafés and nightlife."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cordoba, Municipio de Córdoba, Pedanía Capital, Departamento Capital, Córdoba, X5000, Argentina",
+   "lat": -31.41669,
+   "lon": -64.18342,
+   "name": "Córdoba",
+   "osm": {
+    "class": "boundary",
+    "id": 5167559,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A university city with lower costs."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mendoza, Argentina",
+   "lat": -34.59703,
+   "lon": -68.73048,
+   "name": "Mendoza",
+   "osm": {
+    "class": "boundary",
+    "id": 153540,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Wine country under the Andes."
+  },
+  {
+   "area": "Río Negro",
+   "geocoded_as": "San Carlos de Bariloche, Municipio de San Carlos de Bariloche, Departamento Bariloche, Río Negro, 8400, Argentina",
+   "lat": -41.13348,
+   "lon": -71.31015,
+   "name": "Bariloche",
+   "osm": {
+    "class": "boundary",
+    "id": 3405247,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lakes and mountain trails."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Salta, Argentina",
+   "lat": -25.22699,
+   "lon": -64.5912,
+   "name": "Salta",
+   "osm": {
+    "class": "boundary",
+    "id": 2405230,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A colonial city in the north."
+  },
+  {
+   "area": "Buenos Aires",
+   "geocoded_as": "Mar del Plata, Partido de General Pueyrredón, Buenos Aires, Argentina",
+   "lat": -37.99762,
+   "lon": -57.54821,
+   "name": "Mar del Plata",
+   "osm": {
+    "class": "boundary",
+    "id": 3402727,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Beach city life."
+  }
+ ],
+ "plan": {
+  "interests": "remote work, coworking, longer stays",
+  "where": "Argentina"
+ },
+ "primary_query": "best cities in argentina for digital nomads",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "argentina-for-digital-nomads",
+ "source_hash": "456001127fd01933",
+ "suggested_page": "best-places-to-visit-in-argentina-for-digital-nomads",
+ "supporting_queries": [],
+ "title": "Best Places in Argentina for Digital Nomads | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:56:11+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -55.1925709,
+   -21.7808568,
+   -73.5605371,
+   -53.6374515
+  ],
+  "region_query": "Argentina",
+  "status": "verified"
+ }
+}

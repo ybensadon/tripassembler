@@ -1,0 +1,166 @@
+{
+ "best_season": "Year-round; the south is cooler from June to August and the northeast is sunny most months.",
+ "country": "Brazil",
+ "country_codes": [
+  "br"
+ ],
+ "criterion": "digital-nomads",
+ "criterion_label": "for digital nomads",
+ "criterion_noun": "remote work",
+ "destination": "Brazil",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Florianópolis, Rio de Janeiro, São Paulo, Salvador, Belo Horizonte and Jericoacoara. Florianópolis comes first: Island beaches and a big tech scene.",
+   "question": "What are the best places in Brazil for digital nomads?"
+  },
+  {
+   "answer": "Year-round; the south is cooler from June to August and the northeast is sunny most months.",
+   "question": "When is the best time to visit Brazil for digital nomads?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,878 km (1,788 mi) apart, between Florianópolis and Jericoacoara. Rio de Janeiro and São Paulo are the closest pair, about 331 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Brazil?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Brazil plan made for remote work, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Brazil for digital nomads?"
+  }
+ ],
+ "h1": "Best Places in Brazil for Digital Nomads",
+ "intro": "Brazil suits remote workers who want beach cities, coworking spaces and long stays.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Brazil for Digital Nomads: Florianópolis, Rio de Janeiro, São Paulo and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/brazil-for-digital-nomads",
+ "places": [
+  {
+   "area": "Santa Catarina",
+   "geocoded_as": "Florianópolis, Santa Catarina, South Region, Brazil",
+   "lat": -27.5973,
+   "lon": -48.54961,
+   "name": "Florianópolis",
+   "osm": {
+    "class": "boundary",
+    "id": 296561,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Island beaches and a big tech scene."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -22.93815,
+   "lon": -43.46384,
+   "name": "Rio de Janeiro",
+   "osm": {
+    "class": "boundary",
+    "id": 2697338,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Beach neighborhoods with plenty of cafés and coworking."
+  },
+  {
+   "area": "",
+   "geocoded_as": "São Paulo, Southeast Region, Brazil",
+   "lat": -23.55065,
+   "lon": -46.63338,
+   "name": "São Paulo",
+   "osm": {
+    "class": "boundary",
+    "id": 298285,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The biggest city, with fast internet and endless food."
+  },
+  {
+   "area": "Bahia",
+   "geocoded_as": "Salvador, Bahia, Northeast Region, Brazil",
+   "lat": -12.98225,
+   "lon": -38.48128,
+   "name": "Salvador",
+   "osm": {
+    "class": "boundary",
+    "id": 362362,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Colorful old town and a slower pace."
+  },
+  {
+   "area": "Minas Gerais",
+   "geocoded_as": "Belo Horizonte, Minas Gerais, Southeast Region, Brazil",
+   "lat": -19.92273,
+   "lon": -43.94509,
+   "name": "Belo Horizonte",
+   "osm": {
+    "class": "boundary",
+    "id": 368782,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An affordable inland city with a café culture."
+  },
+  {
+   "area": "Ceará",
+   "geocoded_as": "Jijoca de Jericoacoara, Ceará, Northeast Region, 62598-000, Brazil",
+   "lat": -2.89863,
+   "lon": -40.45061,
+   "name": "Jericoacoara",
+   "osm": {
+    "class": "boundary",
+    "id": 302593,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A windswept beach village for kitesurfing after work."
+  }
+ ],
+ "plan": {
+  "interests": "remote work, coworking, longer stays",
+  "where": "Brazil"
+ },
+ "primary_query": "best places in brazil for digital nomads",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "brazil-for-digital-nomads",
+ "source_hash": "b2da9f5c1c9d01ee",
+ "suggested_page": "best-places-to-visit-in-brazil-for-digital-nomads",
+ "supporting_queries": [],
+ "title": "Best Places in Brazil for Digital Nomads | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -33.8694284,
+   5.2695808,
+   -73.9830625,
+   -28.6289646
+  ],
+  "region_query": "Brazil",
+  "status": "verified"
+ }
+}

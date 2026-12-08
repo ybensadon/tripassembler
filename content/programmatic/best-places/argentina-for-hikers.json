@@ -1,0 +1,166 @@
+{
+ "best_season": "November to March for Patagonia; April to October for the northwest.",
+ "country": "Argentina",
+ "country_codes": [
+  "ar"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Argentina",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: El Chaltén, Bariloche, Ushuaia, Quebrada de Humahuaca, Aconcagua and El Calafate. El Chaltén comes first: Trails to Fitz Roy.",
+   "question": "What are the best places in Argentina for hikers?"
+  },
+  {
+   "answer": "November to March for Patagonia; April to October for the northwest.",
+   "question": "When is the best time to visit Argentina for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,523 km (2,189 mi) apart, between Ushuaia and Quebrada de Humahuaca. El Chaltén and El Calafate are the closest pair, about 120 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Argentina?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Argentina plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Argentina for hikers?"
+  }
+ ],
+ "h1": "Best Places in Argentina for Hikers",
+ "intro": "Argentina is huge for hikers, from Patagonian peaks to colorful northern canyons.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Argentina for Hikers: El Chaltén, Bariloche, Ushuaia and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/argentina-for-hikers",
+ "places": [
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "El Chalten, Municipio de El Chaltén, Lago Argentino, Santa Cruz, Argentina",
+   "lat": -49.33196,
+   "lon": -72.88604,
+   "name": "El Chaltén",
+   "osm": {
+    "class": "boundary",
+    "id": 10312049,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Trails to Fitz Roy."
+  },
+  {
+   "area": "Río Negro",
+   "geocoded_as": "San Carlos de Bariloche, Municipio de San Carlos de Bariloche, Departamento Bariloche, Río Negro, 8400, Argentina",
+   "lat": -41.13348,
+   "lon": -71.31015,
+   "name": "Bariloche",
+   "osm": {
+    "class": "boundary",
+    "id": 3405247,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Lakes and refugios."
+  },
+  {
+   "area": "Tierra del Fuego",
+   "geocoded_as": "Ushuaia, Departamento Ushuaia, Tierra del Fuego, Argentina",
+   "lat": -54.80731,
+   "lon": -68.30841,
+   "name": "Ushuaia",
+   "osm": {
+    "class": "boundary",
+    "id": 11347693,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Tierra del Fuego trails."
+  },
+  {
+   "area": "Jujuy",
+   "geocoded_as": "Municipio de Humahuaca, Departamento Humahuaca, Jujuy, Y4630, Argentina",
+   "lat": -23.20403,
+   "lon": -65.34878,
+   "name": "Quebrada de Humahuaca",
+   "osm": {
+    "class": "boundary",
+    "id": 4502115,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Colored canyon walks."
+  },
+  {
+   "area": "Mendoza",
+   "geocoded_as": "Aconcagua, Distrito Las Cuevas, Departamento Las Heras, Mendoza, Argentina",
+   "lat": -32.65315,
+   "lon": -70.01196,
+   "name": "Aconcagua",
+   "osm": {
+    "class": "natural",
+    "id": 1504741757,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The highest peak in the Americas."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "El Calafate, Lago Argentino, Santa Cruz, Argentina",
+   "lat": -50.33874,
+   "lon": -72.27372,
+   "name": "El Calafate",
+   "osm": {
+    "class": "boundary",
+    "id": 3439478,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The base for glacier treks on and around Perito Moreno."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Argentina"
+ },
+ "primary_query": "best places to hike in argentina",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "argentina-for-hikers",
+ "source_hash": "dae118f75d44cf45",
+ "suggested_page": "best-places-to-visit-in-argentina-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Argentina for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:53+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -55.1925709,
+   -21.7808568,
+   -73.5605371,
+   -53.6374515
+  ],
+  "region_query": "Argentina",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "best_season": "January is the coolest month, with sunny days in the south and snow in the High Atlas.",
+ "country": "Morocco",
+ "country_codes": [
+  "ma"
+ ],
+ "criterion": "month-january",
+ "criterion_label": "in January",
+ "criterion_noun": "a January trip",
+ "destination": "Morocco",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Marrakech, Imlil, Merzouga, Agadir, Taghazout and Chefchaouen. Marrakech comes first: Sunny days in the medina.",
+   "question": "What are the best places to visit in Morocco in January?"
+  },
+  {
+   "answer": "January is the coolest month, with sunny days in the south and snow in the High Atlas.",
+   "question": "What is Morocco like in January?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 664 km (413 mi) apart, between Agadir and Chefchaouen. Agadir and Taghazout are the closest pair, about 20 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Morocco?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Morocco plan made for a January trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Morocco in January?"
+  }
+ ],
+ "h1": "Best Places to Visit in Morocco in January",
+ "intro": "In January, Morocco has mild cities, snowy mountains and clear desert skies.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Morocco in January: Marrakech, Imlil, Merzouga and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/morocco-in-january",
+ "places": [
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Marrakesh, Pachalik de Marrakech, Marrakesh Prefecture, Marrakech-Safi, Morocco",
+   "lat": 31.62583,
+   "lon": -7.98916,
+   "name": "Marrakech",
+   "osm": {
+    "class": "boundary",
+    "id": 2799538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Sunny days in the medina."
+  },
+  {
+   "area": "Béni Mellal-Khénifra",
+   "geocoded_as": "Imlil, caïdat d'Imi-Nifri, cercle d'Oultana, Azilal Province, Béni Mellal-Khénifra, 22003, Morocco",
+   "lat": 31.75543,
+   "lon": -7.01211,
+   "name": "Imlil",
+   "osm": {
+    "class": "boundary",
+    "id": 2887275,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Snow on the High Atlas peaks."
+  },
+  {
+   "area": "Drâa-Tafilalet",
+   "geocoded_as": "Merzouga, Taouz, Caïdat de Taouz, Cercle d'Er-Rissani, Errachidia Province, Drâa-Tafilalet, 55202, Morocco",
+   "lat": 31.09992,
+   "lon": -4.01409,
+   "name": "Merzouga",
+   "osm": {
+    "class": "place",
+    "id": 3901504169,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Cold, clear desert nights."
+  },
+  {
+   "area": "Souss-Massa",
+   "geocoded_as": "Agadir, Pachalik d'Agadir ⵍⴱⴰⵛⴰⵡⵉⵢⴰ ⵏ ⴰⴳⴰⴷⵉⵔ باشوية أكادير, Agadir Ida-Outanane Prefecture, Souss-Massa, Morocco",
+   "lat": 30.42052,
+   "lon": -9.58385,
+   "name": "Agadir",
+   "osm": {
+    "class": "boundary",
+    "id": 2529624,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Mild beach weather."
+  },
+  {
+   "area": "Souss-Massa",
+   "geocoded_as": "Taghazout ⵜⴰⵖⴰⵣⵓⵜ تغازوت, caïdat de Taghazout, cercle d'Agadir-Atlantique, Agadir Ida-Outanane Prefecture, Souss-Massa, 80022, Morocco",
+   "lat": 30.58467,
+   "lon": -9.6785,
+   "name": "Taghazout",
+   "osm": {
+    "class": "boundary",
+    "id": 2758264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Winter surf season."
+  },
+  {
+   "area": "Tangier-Tetouan-Al Hoceima",
+   "geocoded_as": "Chefchaouen ⵜⵛⴻⴼⵜⵛⴰⵡⴻⵏ شفشاون, Chefchaouen, Chefchaouen Province, Tangier-Tetouan-Al Hoceima, Morocco",
+   "lat": 35.17008,
+   "lon": -5.27666,
+   "name": "Chefchaouen",
+   "osm": {
+    "class": "boundary",
+    "id": 4666456,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The blue town without crowds."
+  }
+ ],
+ "plan": {
+  "when": "January",
+  "where": "Morocco"
+ },
+ "primary_query": "best places to visit in morocco in january",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "morocco-in-january",
+ "source_hash": "814aa1a406311c2e",
+ "suggested_page": "best-places-to-visit-in-morocco-in-january",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Morocco in January | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:50:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   20.667252,
+   35.996545,
+   -17.3190239,
+   -0.998429
+  ],
+  "region_query": "Morocco",
+  "status": "verified"
+ }
+}

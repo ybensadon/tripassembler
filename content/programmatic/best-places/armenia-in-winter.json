@@ -1,0 +1,166 @@
+{
+ "best_season": "December to February is cold and snowy in the mountains, mild in Yerevan.",
+ "country": "Armenia",
+ "country_codes": [
+  "am"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Armenia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Yerevan, Tsaghkadzor, Jermuk, Dilijan, Garni and Geghard. Yerevan comes first: Cafés, museums and festive lights.",
+   "question": "What are the best places to visit in Armenia in winter?"
+  },
+  {
+   "answer": "December to February is cold and snowy in the mountains, mild in Yerevan.",
+   "question": "What is Armenia like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 121 km (75 mi) apart, between Jermuk and Dilijan. Garni and Geghard are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Armenia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Armenia plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Armenia in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Armenia in Winter",
+ "intro": "Armenia in winter brings ski slopes, snowy monasteries and warm cafés in Yerevan.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Armenia in Winter: Yerevan, Tsaghkadzor, Jermuk and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/armenia-in-winter",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Yerevan, Armenia",
+   "lat": 40.17771,
+   "lon": 44.51262,
+   "name": "Yerevan",
+   "osm": {
+    "class": "boundary",
+    "id": 364087,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Cafés, museums and festive lights."
+  },
+  {
+   "area": "Kotayk Province",
+   "geocoded_as": "Tsaghkadzor, Hrazdan community, Kotayk Province, Armenia",
+   "lat": 40.51535,
+   "lon": 44.67215,
+   "name": "Tsaghkadzor",
+   "osm": {
+    "class": "waterway",
+    "id": 1245249006,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "The main ski resort."
+  },
+  {
+   "area": "Vayots Dzor Province",
+   "geocoded_as": "Jermuk, Jermuk community, Vayots Dzor Province, 3701, Armenia",
+   "lat": 39.83882,
+   "lon": 45.67126,
+   "name": "Jermuk",
+   "osm": {
+    "class": "place",
+    "id": 177199402,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Mineral springs and snowy forests."
+  },
+  {
+   "area": "Tavush Province",
+   "geocoded_as": "Dilijan, Dilijan community, Tavush Province, Armenia",
+   "lat": 40.74171,
+   "lon": 44.87222,
+   "name": "Dilijan",
+   "osm": {
+    "class": "place",
+    "id": 177131875,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A forest town under snow."
+  },
+  {
+   "area": "Kotayk Province",
+   "geocoded_as": "Garni, Garni community, Kotayk Province, 2215, Armenia",
+   "lat": 40.11748,
+   "lon": 44.73406,
+   "name": "Garni",
+   "osm": {
+    "class": "boundary",
+    "id": 7857352,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A temple in a snowy gorge."
+  },
+  {
+   "area": "Kotayk Province",
+   "geocoded_as": "Geghard, Garni community, Kotayk Province, Armenia",
+   "lat": 40.15662,
+   "lon": 44.79926,
+   "name": "Geghard",
+   "osm": {
+    "class": "place",
+    "id": 216731947,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A rock-cut monastery."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Armenia"
+ },
+ "primary_query": "best places to visit in armenia in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "armenia-in-winter",
+ "source_hash": "3802fab89016b626",
+ "suggested_page": "best-places-to-visit-in-armenia-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Armenia in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:13+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   38.8404775,
+   41.3016463,
+   43.4471395,
+   46.6333087
+  ],
+  "region_query": "Armenia",
+  "status": "verified"
+ }
+}

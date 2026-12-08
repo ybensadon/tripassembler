@@ -1,0 +1,166 @@
+{
+ "best_season": "Year-round in the cities; summer for festivals.",
+ "country": "Denmark",
+ "country_codes": [
+  "dk"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Denmark",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Copenhagen, Aarhus, Odense, Aalborg, Roskilde and Esbjerg. Copenhagen comes first: Bars in Vesterbro and Nørrebro.",
+   "question": "What are the best places in Denmark for nightlife?"
+  },
+  {
+   "answer": "Year-round in the cities; summer for festivals.",
+   "question": "When is the best time to visit Denmark for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 260 km (161 mi) apart, between Copenhagen and Esbjerg. Copenhagen and Roskilde are the closest pair, about 31 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Denmark?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Denmark plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Denmark for nightlife?"
+  }
+ ],
+ "h1": "Best Places in Denmark for Nightlife",
+ "intro": "Denmark's nightlife centers on Copenhagen and Aarhus, with cozy bars and big festivals.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Denmark for Nightlife: Copenhagen, Aarhus, Odense and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/denmark-for-nightlife",
+ "places": [
+  {
+   "area": "Capital Region of Denmark",
+   "geocoded_as": "Copenhagen, Copenhagen Municipality, Capital Region of Denmark, 1550, Denmark",
+   "lat": 55.6761,
+   "lon": 12.56861,
+   "name": "Copenhagen",
+   "osm": {
+    "class": "place",
+    "id": 13707878,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Bars in Vesterbro and Nørrebro."
+  },
+  {
+   "area": "Central Denmark Region",
+   "geocoded_as": "Aarhus, Aarhus Municipality, Central Denmark Region, 8000, Denmark",
+   "lat": 56.14963,
+   "lon": 10.2134,
+   "name": "Aarhus",
+   "osm": {
+    "class": "place",
+    "id": 26559213,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A student city with bars and clubs."
+  },
+  {
+   "area": "Region of Southern Denmark",
+   "geocoded_as": "Odense, Odense Municipality, Region of Southern Denmark, 5000, Denmark",
+   "lat": 55.39972,
+   "lon": 10.38521,
+   "name": "Odense",
+   "osm": {
+    "class": "place",
+    "id": 26559274,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Lively student bars."
+  },
+  {
+   "area": "North Denmark Region",
+   "geocoded_as": "Aalborg, Aalborg Municipality, North Denmark Region, 9000, Denmark",
+   "lat": 57.04626,
+   "lon": 9.92153,
+   "name": "Aalborg",
+   "osm": {
+    "class": "place",
+    "id": 2247730880,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Jomfru Ane Gade's bar street."
+  },
+  {
+   "area": "Region Zealand",
+   "geocoded_as": "Roskilde, Roskilde Municipality, Region Zealand, 4000, Denmark",
+   "lat": 55.64335,
+   "lon": 12.08192,
+   "name": "Roskilde",
+   "osm": {
+    "class": "place",
+    "id": 21040334,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A big summer festival."
+  },
+  {
+   "area": "Region of Southern Denmark",
+   "geocoded_as": "Esbjerg, Esbjerg Municipality, Region of Southern Denmark, 6700, Denmark",
+   "lat": 55.46649,
+   "lon": 8.45208,
+   "name": "Esbjerg",
+   "osm": {
+    "class": "place",
+    "id": 21040360,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A harbor town with bars."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Denmark"
+ },
+ "primary_query": "best cities in denmark for nightlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "denmark-for-nightlife",
+ "source_hash": "cdc3b772fd7639f4",
+ "suggested_page": "best-places-to-visit-in-denmark-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in Denmark for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:58:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   54.4516667,
+   57.9524297,
+   7.7153255,
+   15.5530641
+  ],
+  "region_query": "Denmark",
+  "status": "verified"
+ }
+}

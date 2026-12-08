@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September for beach bars and clubs.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "criterion": "nightlife",
+ "criterion_label": "for nightlife",
+ "criterion_noun": "a night out",
+ "destination": "Algarve",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Albufeira, Lagos, Vilamoura, Portimão, Faro and Tavira. Albufeira comes first: the Strip and the old town bars.",
+   "question": "What are the best places in the Algarve for nightlife?"
+  },
+  {
+   "answer": "June to September for beach bars and clubs.",
+   "question": "When is the best time to visit Algarve for nightlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 91 km (56 mi) apart, between Lagos and Tavira. Albufeira and Vilamoura are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Algarve?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Algarve plan made for a night out, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Algarve for nightlife?"
+  }
+ ],
+ "h1": "Best Places in the Algarve for Nightlife",
+ "intro": "The Algarve's nightlife ranges from busy club strips to harbor bars.",
+ "kind": "best-places",
+ "meta_description": "Best Places in the Algarve for Nightlife: Albufeira, Lagos, Vilamoura and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/algarve-for-nightlife",
+ "places": [
+  {
+   "area": "Faro",
+   "geocoded_as": "Albufeira, Faro, Portugal",
+   "lat": 37.08824,
+   "lon": -8.25263,
+   "name": "Albufeira",
+   "osm": {
+    "class": "boundary",
+    "id": 5404101,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The Strip and the old town bars."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Lagos, Faro, Portugal",
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "osm": {
+    "class": "boundary",
+    "id": 5404104,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Backpacker bars and a lively center."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Vilamoura, Quarteira, Loulé, Faro, 8125-410, Portugal",
+   "lat": 37.07595,
+   "lon": -8.11654,
+   "name": "Vilamoura",
+   "osm": {
+    "class": "place",
+    "id": 360670837,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A marina with clubs."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Portimão, Faro, Portugal",
+   "lat": 37.13758,
+   "lon": -8.53684,
+   "name": "Portimão",
+   "osm": {
+    "class": "boundary",
+    "id": 5404106,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Praia da Rocha's seafront."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Faro, Portugal",
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "osm": {
+    "class": "boundary",
+    "id": 5404220,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Student bars in the old town."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Tavira, Faro, Portugal",
+   "lat": 37.12625,
+   "lon": -7.64991,
+   "name": "Tavira",
+   "osm": {
+    "class": "boundary",
+    "id": 5404224,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Quieter evenings by the river."
+  }
+ ],
+ "plan": {
+  "interests": "nightlife",
+  "where": "Algarve, Portugal"
+ },
+ "primary_query": "best places in algarve for nightlife",
+ "query_source": "autocomplete",
+ "region": "Algarve",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "algarve-for-nightlife",
+ "source_hash": "13ccd32cca2a2758",
+ "suggested_page": "best-places-to-visit-in-algarve-for-nightlife",
+ "supporting_queries": [],
+ "title": "Best Places in the Algarve for Nightlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:56:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   36.2449218,
+   38.2449218,
+   -9.1959563,
+   -7.1959563
+  ],
+  "region_query": "Algarve",
+  "status": "verified"
+ }
+}

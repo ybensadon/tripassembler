@@ -1,0 +1,165 @@
+{
+ "best_season": "May to June and September to October for mild weather.",
+ "country": "Bosnia and Herzegovina",
+ "country_codes": [
+  "ba"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Bosnia and Herzegovina",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Sarajevo, Mostar, Blagaj, Kravice Waterfalls, Jajce and Pocitelj. Sarajevo comes first: Bascarsija's old bazaar and layers of history.",
+   "question": "What are the best places to visit in Bosnia and Herzegovina?"
+  },
+  {
+   "answer": "May to June and September to October for mild weather.",
+   "question": "When is the best time to visit Bosnia and Herzegovina?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 139 km (86 mi) apart, between Jajce and Pocitelj. Kravice Waterfalls and Pocitelj are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bosnia and Herzegovina?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bosnia and Herzegovina plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bosnia and Herzegovina?"
+  }
+ ],
+ "h1": "Best Places to Visit in Bosnia and Herzegovina",
+ "intro": "Bosnia and Herzegovina combines Ottoman old towns, river canyons and mountain villages.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Bosnia and Herzegovina: Sarajevo, Mostar, Blagaj and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bosnia-and-herzegovina",
+ "places": [
+  {
+   "area": "Federation of Bosnia and Herzegovina",
+   "geocoded_as": "Sarajevo, Mjesna zajednica Trg oslobođenja-Centar, Centar Municipality, City of Sarajevo, Sarajevo Canton, Federation of Bosnia and Herzegovina, 71000, Bosnia and Herzegovina",
+   "lat": 43.85707,
+   "lon": 18.41261,
+   "name": "Sarajevo",
+   "osm": {
+    "class": "boundary",
+    "id": 15445108,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Bascarsija's old bazaar and layers of history."
+  },
+  {
+   "area": "Federation of Bosnia and Herzegovina",
+   "geocoded_as": "Mostar, Local community Centar II, City of Mostar, Herzegovina-Neretva County, Federation of Bosnia and Herzegovina, Bosnia and Herzegovina",
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "osm": {
+    "class": "boundary",
+    "id": 8480923,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The rebuilt Old Bridge over the Neretva."
+  },
+  {
+   "area": "Federation of Bosnia and Herzegovina",
+   "geocoded_as": "Blagaj, City of Mostar, Herzegovina-Neretva County, Federation of Bosnia and Herzegovina, 88201, Bosnia and Herzegovina",
+   "lat": 43.25759,
+   "lon": 17.89044,
+   "name": "Blagaj",
+   "osm": {
+    "class": "place",
+    "id": 311844401,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A dervish house at the source of a river."
+  },
+  {
+   "area": "Federation of Bosnia and Herzegovina",
+   "geocoded_as": "Kravica Waterfall, Zvirići, Grad Ljubuški, West Herzegovina County, Federation of Bosnia and Herzegovina, 88320, Bosnia and Herzegovina",
+   "lat": 43.15615,
+   "lon": 17.60789,
+   "name": "Kravice Waterfalls",
+   "osm": {
+    "class": "waterway",
+    "id": 4875572821,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Wide falls with swimming in summer."
+  },
+  {
+   "area": "Federation of Bosnia and Herzegovina",
+   "geocoded_as": "Jajce, Jajce Municipality, Central Bosnia Canton, Federation of Bosnia and Herzegovina, 70101, Bosnia and Herzegovina",
+   "lat": 44.33967,
+   "lon": 17.27118,
+   "name": "Jajce",
+   "osm": {
+    "class": "place",
+    "id": 2419009186,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A waterfall in the middle of town."
+  },
+  {
+   "area": "Federation of Bosnia and Herzegovina",
+   "geocoded_as": "Počitelj, City of Čapljina, Herzegovina-Neretva County, Federation of Bosnia and Herzegovina, 88300, Bosnia and Herzegovina",
+   "lat": 43.13458,
+   "lon": 17.73196,
+   "name": "Pocitelj",
+   "osm": {
+    "class": "place",
+    "id": 416898221,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A stone village on a hillside."
+  }
+ ],
+ "plan": {
+  "where": "Bosnia and Herzegovina"
+ },
+ "primary_query": "best places to visit in bosnia and herzegovina",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "bosnia-and-herzegovina",
+ "source_hash": "9395fa93d26c732c",
+ "suggested_page": "best-places-to-visit-in-bosnia-and-herzegovina",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Bosnia and Herzegovina | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:40:34+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   42.5553114,
+   45.2764141,
+   15.7286823,
+   19.6237311
+  ],
+  "region_query": "Bosnia and Herzegovina",
+  "status": "verified"
+ }
+}

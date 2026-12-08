@@ -1,0 +1,166 @@
+{
+ "best_season": "April to October is the dry season for most islands.",
+ "country": "Indonesia",
+ "country_codes": [
+  "id"
+ ],
+ "criterion": "solo",
+ "criterion_label": "for solo travelers",
+ "criterion_noun": "solo travelers",
+ "destination": "Indonesia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ubud, Gili Trawangan, Yogyakarta, Labuan Bajo, Canggu and Lombok. Ubud comes first: Yoga, rice terraces and many solo travelers.",
+   "question": "What are the best places in Indonesia for solo travelers?"
+  },
+  {
+   "answer": "April to October is the dry season for most islands.",
+   "question": "When is the best time to visit Indonesia for solo travelers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,050 km (652 mi) apart, between Yogyakarta and Labuan Bajo. Ubud and Canggu are the closest pair, about 18 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Indonesia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Indonesia plan made for solo travelers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Indonesia for solo travelers?"
+  }
+ ],
+ "h1": "Best Places in Indonesia for Solo Travelers",
+ "intro": "Indonesia is easy to explore solo, with island-hopping routes, hostels and friendly towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Indonesia for Solo Travelers: Ubud, Gili Trawangan, Yogyakarta and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/indonesia-for-solo-travelers",
+ "places": [
+  {
+   "area": "Bali",
+   "geocoded_as": "Ubud District, Gianyar, Bali, Indonesia",
+   "lat": -8.51702,
+   "lon": 115.25505,
+   "name": "Ubud",
+   "osm": {
+    "class": "boundary",
+    "id": 17824715,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Yoga, rice terraces and many solo travelers."
+  },
+  {
+   "area": "West Nusa Tenggara",
+   "geocoded_as": "Gili Trawangan, Tanjung, Lombok Utara, West Nusa Tenggara, Indonesia",
+   "lat": -8.35034,
+   "lon": 116.03626,
+   "name": "Gili Trawangan",
+   "osm": {
+    "class": "place",
+    "id": 34890127,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A small island with diving and social bars."
+  },
+  {
+   "area": "Special Region of Yogyakarta",
+   "geocoded_as": "Special Region of Yogyakarta, Indonesia",
+   "lat": -7.79535,
+   "lon": 110.36728,
+   "name": "Yogyakarta",
+   "osm": {
+    "class": "boundary",
+    "id": 5616105,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Temples, art and a student city."
+  },
+  {
+   "area": "East Nusa Tenggara",
+   "geocoded_as": "Labuan Bajo, Manggarai Barat, East Nusa Tenggara, 86554, Indonesia",
+   "lat": -8.48993,
+   "lon": 119.87646,
+   "name": "Labuan Bajo",
+   "osm": {
+    "class": "place",
+    "id": 14110180681,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Group boat trips to Komodo."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Canggu, North Kuta, Badung, Bali, 80363, Indonesia",
+   "lat": -8.6399,
+   "lon": 115.1436,
+   "name": "Canggu",
+   "osm": {
+    "class": "boundary",
+    "id": 17840125,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Surf breaks, co-working cafés and hostels that make it easy to meet people."
+  },
+  {
+   "area": "West Nusa Tenggara",
+   "geocoded_as": "Lombok, West Nusa Tenggara, Indonesia",
+   "lat": -8.58356,
+   "lon": 116.35808,
+   "name": "Lombok",
+   "osm": {
+    "class": "place",
+    "id": 7219495,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Quieter beaches and volcanoes."
+  }
+ ],
+ "plan": {
+  "where": "Indonesia",
+  "who": "Solo traveler"
+ },
+ "primary_query": "best places in indonesia for solo travel",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "indonesia-for-solo-travelers",
+ "source_hash": "6645656d45f33cd8",
+ "suggested_page": "best-places-to-visit-in-indonesia-for-solo-travelers",
+ "supporting_queries": [],
+ "title": "Best Places in Indonesia for Solo Travelers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:56:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -11.2085669,
+   6.2744496,
+   94.7717124,
+   141.0194444
+  ],
+  "region_query": "Indonesia",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "best_season": "April to October is the dry season, with clear evenings for sunsets.",
+ "country": "Indonesia",
+ "country_codes": [
+  "id"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Bali",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ubud, Uluwatu, Nusa Penida, Sidemen, Jimbaran and Amed. Ubud comes first: Jungle villas, rice terraces and spa days.",
+   "question": "What are the best places to visit in Bali for couples?"
+  },
+  {
+   "answer": "April to October is the dry season, with clear evenings for sunsets.",
+   "question": "When is the best time to visit Bali for couples?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 82 km (51 mi) apart, between Uluwatu and Amed. Uluwatu and Jimbaran are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bali?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bali plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bali for couples?"
+  }
+ ],
+ "h1": "Best Places to Visit in Bali for Couples",
+ "intro": "Bali gives couples rice terraces, cliff-top sunsets and quiet beaches within a few hours of each other.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Bali for Couples: Ubud, Uluwatu, Nusa Penida and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bali-for-couples",
+ "places": [
+  {
+   "area": "Bali",
+   "geocoded_as": "Ubud District, Gianyar, Bali, Indonesia",
+   "lat": -8.51702,
+   "lon": 115.25505,
+   "name": "Ubud",
+   "osm": {
+    "class": "boundary",
+    "id": 17824715,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Jungle villas, rice terraces and spa days."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Uluwatu, Pecatu, Kuta Selatan, Badung, Bali, 80362, Indonesia",
+   "lat": -8.82824,
+   "lon": 115.08796,
+   "name": "Uluwatu",
+   "osm": {
+    "class": "place",
+    "id": 14247078232,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Cliff-top sunsets and a temple above the sea."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Penida Island, Nusa Penida, Klungkung Regency, Bali, Indonesia",
+   "lat": -8.74559,
+   "lon": 115.53468,
+   "name": "Nusa Penida",
+   "osm": {
+    "class": "place",
+    "id": 3236970,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Dramatic cliffs and empty viewpoints for a day trip."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Sidemen, Karangasem, Bali, Indonesia",
+   "lat": -8.48443,
+   "lon": 115.43867,
+   "name": "Sidemen",
+   "osm": {
+    "class": "boundary",
+    "id": 14264425,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A quiet valley of rice fields with views of Mount Agung."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Jimbaran, Kuta Selatan, Badung, Bali, 80362, Indonesia",
+   "lat": -8.78968,
+   "lon": 115.1625,
+   "name": "Jimbaran",
+   "osm": {
+    "class": "boundary",
+    "id": 20447949,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Seafood dinners on the sand at sunset."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Amed, Purwa Kerthi, Abang, Karangasem, Bali, 80852, Indonesia",
+   "lat": -8.33458,
+   "lon": 115.64094,
+   "name": "Amed",
+   "osm": {
+    "class": "place",
+    "id": 452909699,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Calm snorkeling and a slow coastal pace."
+  }
+ ],
+ "plan": {
+  "interests": "romantic",
+  "where": "Bali, Indonesia",
+  "who": "Couple"
+ },
+ "primary_query": "best places to visit in bali for honeymoon",
+ "query_source": "autocomplete",
+ "region": "Bali",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "bali-for-couples",
+ "source_hash": "18664f91b66a18c2",
+ "suggested_page": "best-places-to-visit-in-bali-for-couples",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Bali for Couples | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:39:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -9.0502287,
+   -7.4627963,
+   114.4126778,
+   115.8324222
+  ],
+  "region_query": "Bali",
+  "status": "verified"
+ }
+}

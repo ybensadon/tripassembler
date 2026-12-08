@@ -1,0 +1,381 @@
+{
+ "best_season": "Year-round.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "San Diego, San Diego County, California, United States",
+  "label": "San Diego",
+  "lat": 32.71571,
+  "lon": -117.16383,
+  "name": "San Diego",
+  "osm": {
+   "id": 253832,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Los Angeles, good stops are Long Beach, Huntington Beach, Laguna Beach, Dana Point, San Clemente and Carlsbad. Long Beach comes first: the Queen Mary and an aquarium on the harbor.",
+   "question": "Where should I stop on the drive from Los Angeles to San Diego?"
+  },
+  {
+   "answer": "The most direct road route is about 193 km (120 mi), roughly 2 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 212 km (132 mi) and 3 h 15 min of driving.",
+   "question": "How long is the drive from Los Angeles to San Diego?"
+  },
+  {
+   "answer": "On this route, Dana Point is the stop closest to halfway, about 103 km (64 mi) from Los Angeles by road.",
+   "question": "What is halfway between Los Angeles and San Diego?"
+  },
+  {
+   "answer": "Year-round.",
+   "question": "When is the best time to drive from Los Angeles to San Diego?"
+  },
+  {
+   "answer": "Yes. Start from Los Angeles, set San Diego as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Los Angeles to San Diego road trip?"
+  }
+ ],
+ "h1": "Los Angeles to San Diego Road Trip Stops",
+ "intro": "The coastal route from Los Angeles to San Diego passes surf towns and beaches.",
+ "kind": "between",
+ "meta_description": "Los Angeles to San Diego Road Trip Stops: Long Beach, Huntington Beach, Laguna Beach and more. About 212 km with every stop, each leg mapped with drive times.",
+ "path": "/between/los-angeles-and-san-diego",
+ "plan": {
+  "interests": "Road trip with stops: Long Beach, Huntington Beach, Laguna Beach, Dana Point",
+  "origin": "Los Angeles",
+  "travel_mode": "drive",
+  "where": "San Diego"
+ },
+ "primary_query": "los angeles to san diego road trip stops",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 193099,
+  "direct_duration_s": 8571,
+  "distance_m": 211768,
+  "duration_s": 11785,
+  "geometry": [
+   [
+    -118.2423,
+    34.0534
+   ],
+   [
+    -118.2237,
+    34.0515
+   ],
+   [
+    -118.2171,
+    34.0303
+   ],
+   [
+    -118.1726,
+    34.0145
+   ],
+   [
+    -118.1714,
+    33.9409
+   ],
+   [
+    -118.2089,
+    33.8337
+   ],
+   [
+    -118.2076,
+    33.7794
+   ],
+   [
+    -118.1917,
+    33.769
+   ],
+   [
+    -118.1111,
+    33.758
+   ],
+   [
+    -118.0176,
+    33.6684
+   ],
+   [
+    -118.0,
+    33.6786
+   ],
+   [
+    -117.9886,
+    33.6721
+   ],
+   [
+    -117.987,
+    33.6477
+   ],
+   [
+    -117.9477,
+    33.6255
+   ],
+   [
+    -117.8907,
+    33.6127
+   ],
+   [
+    -117.7853,
+    33.5428
+   ],
+   [
+    -117.7101,
+    33.4662
+   ],
+   [
+    -117.6981,
+    33.467
+   ],
+   [
+    -117.6687,
+    33.4659
+   ],
+   [
+    -117.6123,
+    33.4269
+   ],
+   [
+    -117.5865,
+    33.3872
+   ],
+   [
+    -117.4844,
+    33.3227
+   ],
+   [
+    -117.3641,
+    33.1923
+   ],
+   [
+    -117.3289,
+    33.1354
+   ],
+   [
+    -117.3358,
+    33.1524
+   ],
+   [
+    -117.2584,
+    33.0039
+   ],
+   [
+    -117.2402,
+    32.9273
+   ],
+   [
+    -117.2249,
+    32.9047
+   ],
+   [
+    -117.2325,
+    32.8259
+   ],
+   [
+    -117.2082,
+    32.7941
+   ],
+   [
+    -117.2031,
+    32.7564
+   ],
+   [
+    -117.1638,
+    32.7157
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 38789,
+    "duration_s": 2024,
+    "from": "Los Angeles",
+    "to": "Long Beach"
+   },
+   {
+    "distance_m": 23900,
+    "duration_s": 1849,
+    "from": "Long Beach",
+    "to": "Huntington Beach"
+   },
+   {
+    "distance_m": 27548,
+    "duration_s": 1754,
+    "from": "Huntington Beach",
+    "to": "Laguna Beach"
+   },
+   {
+    "distance_m": 12332,
+    "duration_s": 950,
+    "from": "Laguna Beach",
+    "to": "Dana Point"
+   },
+   {
+    "distance_m": 10105,
+    "duration_s": 595,
+    "from": "Dana Point",
+    "to": "San Clemente"
+   },
+   {
+    "distance_m": 43441,
+    "duration_s": 2000,
+    "from": "San Clemente",
+    "to": "Carlsbad"
+   },
+   {
+    "distance_m": 55653,
+    "duration_s": 2612,
+    "from": "Carlsbad",
+    "to": "San Diego"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "los-angeles-and-san-diego",
+ "source_hash": "b83613ace7e4eb7c",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Los Angeles, Los Angeles County, California, United States",
+  "label": "Los Angeles",
+  "lat": 34.05369,
+  "lon": -118.24277,
+  "name": "Los Angeles",
+  "osm": {
+   "id": 207359,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "California",
+   "detour_m": 16779,
+   "geocoded_as": "Long Beach, Los Angeles County, California, United States",
+   "lat": 33.76902,
+   "lon": -118.1916,
+   "name": "Long Beach",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 112100,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Queen Mary and an aquarium on the harbor."
+  },
+  {
+   "area": "California",
+   "detour_m": 13055,
+   "geocoded_as": "Huntington Beach, Orange County, California, United States",
+   "lat": 33.67833,
+   "lon": -118.00002,
+   "name": "Huntington Beach",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 5986511,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Surf City, with a long pier and beach."
+  },
+  {
+   "area": "California",
+   "detour_m": 4101,
+   "geocoded_as": "Laguna Beach, Orange County, California, United States",
+   "lat": 33.5427,
+   "lon": -117.78537,
+   "name": "Laguna Beach",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 5972857,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Coves and galleries."
+  },
+  {
+   "area": "California",
+   "detour_m": 5671,
+   "geocoded_as": "Dana Point, Orange County, California, United States",
+   "lat": 33.46697,
+   "lon": -117.69811,
+   "name": "Dana Point",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2310548,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A harbor with whale-watching trips."
+  },
+  {
+   "area": "California",
+   "detour_m": 276,
+   "geocoded_as": "San Clemente, Orange County, California, United States",
+   "lat": 33.42703,
+   "lon": -117.61242,
+   "name": "San Clemente",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2310549,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A pier and surf beaches."
+  },
+  {
+   "area": "California",
+   "detour_m": 4527,
+   "geocoded_as": "Carlsbad, San Diego County, California, United States",
+   "lat": 33.1352,
+   "lon": -117.32913,
+   "name": "Carlsbad",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 2305279,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Flower Fields in spring and beaches."
+  }
+ ],
+ "suggested_page": "los-angeles-to-san-diego-road-trip",
+ "supporting_queries": [
+  "what is halfway between san diego and los angeles"
+ ],
+ "title": "Los Angeles to San Diego Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:17:30+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:17:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

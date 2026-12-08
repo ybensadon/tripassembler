@@ -1,0 +1,166 @@
+{
+ "best_season": "June to August.",
+ "country": "Norway",
+ "country_codes": [
+  "no"
+ ],
+ "criterion": "summer",
+ "criterion_label": "in summer",
+ "criterion_noun": "a summer trip",
+ "destination": "Norway",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Lofoten, Geiranger, Bergen, Tromsø, Flåm and Ålesund. Lofoten comes first: Midnight sun over fishing villages and peaks.",
+   "question": "What are the best places to visit in Norway in summer?"
+  },
+  {
+   "answer": "June to August.",
+   "question": "What is Norway like in summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,206 km (749 mi) apart, between Bergen and Tromsø. Geiranger and Ålesund are the closest pair, about 54 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Norway?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Norway plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Norway in summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in Norway in Summer",
+ "intro": "Norway in summer means the midnight sun, fjords and long hikes.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Norway in Summer: Lofoten, Geiranger, Bergen and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/norway-in-summer",
+ "places": [
+  {
+   "area": "Telemark",
+   "geocoded_as": "Lofoten, Notodden, Telemark, Norway",
+   "lat": 59.83031,
+   "lon": 8.86105,
+   "name": "Lofoten",
+   "osm": {
+    "class": "landuse",
+    "id": 1415520006,
+    "kind": "recreation_ground",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Midnight sun over fishing villages and peaks."
+  },
+  {
+   "area": "Møre og Romsdal",
+   "geocoded_as": "Geiranger, Stranda, Møre og Romsdal, 6216, Norway",
+   "lat": 62.10063,
+   "lon": 7.2059,
+   "name": "Geiranger",
+   "osm": {
+    "class": "place",
+    "id": 85999901,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Fjord cruises and viewpoints above the water."
+  },
+  {
+   "area": "Vestland",
+   "geocoded_as": "Bergen, Vestland, Norway",
+   "lat": 60.39431,
+   "lon": 5.32592,
+   "name": "Bergen",
+   "osm": {
+    "class": "boundary",
+    "id": 404159,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A harbor city with wooden wharf buildings and fjord trips."
+  },
+  {
+   "area": "Troms",
+   "geocoded_as": "Tromsø, Troms, Norway",
+   "lat": 69.65163,
+   "lon": 18.95586,
+   "name": "Tromsø",
+   "osm": {
+    "class": "boundary",
+    "id": 407754,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Midnight sun, boat trips and the Arctic Cathedral."
+  },
+  {
+   "area": "Vestland",
+   "geocoded_as": "Flåm, Aurland, Vestland, 5743, Norway",
+   "lat": 60.86245,
+   "lon": 7.11374,
+   "name": "Flåm",
+   "osm": {
+    "class": "place",
+    "id": 298018688,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Railway and fjords."
+  },
+  {
+   "area": "Møre og Romsdal",
+   "geocoded_as": "Ålesund, Møre og Romsdal, Norway",
+   "lat": 62.48024,
+   "lon": 6.55507,
+   "name": "Ålesund",
+   "osm": {
+    "class": "boundary",
+    "id": 16873323,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Art Nouveau buildings and the Aksla viewpoint."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "Norway"
+ },
+ "primary_query": "best places to visit in norway in summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "norway-in-summer",
+ "source_hash": "7c5d6de67a35b47b",
+ "suggested_page": "best-places-to-visit-in-norway-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Norway in Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:14+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -54.654,
+   81.0280176,
+   -9.6846279,
+   34.6889114
+  ],
+  "region_query": "Norway",
+  "status": "verified"
+ }
+}

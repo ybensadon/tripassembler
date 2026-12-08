@@ -1,0 +1,166 @@
+{
+ "best_season": "November to April is dry season on most coasts.",
+ "country": "Mexico",
+ "country_codes": [
+  "mx"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Mexico",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tulum, Holbox, Puerto Escondido, Sayulita, Isla Mujeres and Bacalar. Tulum comes first: Beaches next to Maya ruins.",
+   "question": "What are the best places in Mexico for beaches?"
+  },
+  {
+   "answer": "November to April is dry season on most coasts.",
+   "question": "When is the best time to visit Mexico for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,940 km (1,206 mi) apart, between Sayulita and Isla Mujeres. Holbox and Isla Mujeres are the closest pair, about 74 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mexico?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mexico plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mexico for beaches?"
+  }
+ ],
+ "h1": "Best Places in Mexico for Beaches",
+ "intro": "Mexico has beaches on two oceans, from Caribbean sand to Pacific surf.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Mexico for Beaches: Tulum, Holbox, Puerto Escondido and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/mexico-for-beaches",
+ "places": [
+  {
+   "area": "Quintana Roo",
+   "geocoded_as": "Tulum, Quintana Roo, Mexico",
+   "lat": 20.42965,
+   "lon": -87.65293,
+   "name": "Tulum",
+   "osm": {
+    "class": "boundary",
+    "id": 5961574,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Beaches next to Maya ruins."
+  },
+  {
+   "area": "Quintana Roo",
+   "geocoded_as": "Holbox, Lázaro Cárdenas, Quintana Roo, 77531, Mexico",
+   "lat": 21.52213,
+   "lon": -87.37831,
+   "name": "Holbox",
+   "osm": {
+    "class": "place",
+    "id": 618910702,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A sandy, car-free island with shallow water and lazy days."
+  },
+  {
+   "area": "Oaxaca",
+   "geocoded_as": "Puerto Escondido, San Pedro Mixtepec, Oaxaca, 71800, Mexico",
+   "lat": 15.86933,
+   "lon": -97.07264,
+   "name": "Puerto Escondido",
+   "osm": {
+    "class": "place",
+    "id": 458608856,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Surf beaches, including calmer coves for swimming."
+  },
+  {
+   "area": "Nayarit",
+   "geocoded_as": "Sayulita, Bahía de Banderas, Nayarit, 63132, Mexico",
+   "lat": 20.86893,
+   "lon": -105.4407,
+   "name": "Sayulita",
+   "osm": {
+    "class": "place",
+    "id": 2769366905,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A surf village with gentle waves for learners."
+  },
+  {
+   "area": "Quintana Roo",
+   "geocoded_as": "Isla Mujeres, Quintana Roo, Mexico",
+   "lat": 21.23719,
+   "lon": -86.735,
+   "name": "Isla Mujeres",
+   "osm": {
+    "class": "boundary",
+    "id": 10525366,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Calm Caribbean water."
+  },
+  {
+   "area": "Quintana Roo",
+   "geocoded_as": "Bacalar, Quintana Roo, Mexico",
+   "lat": 18.94079,
+   "lon": -88.61643,
+   "name": "Bacalar",
+   "osm": {
+    "class": "boundary",
+    "id": 5961441,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A lagoon of seven colors."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Mexico"
+ },
+ "primary_query": "best places to visit in mexico for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "mexico-for-beaches",
+ "source_hash": "66fdc651e669fe3d",
+ "suggested_page": "best-places-to-visit-in-mexico-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Mexico for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:02:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   14.3811832,
+   32.7187133,
+   -118.599188,
+   -86.493266
+  ],
+  "region_query": "Mexico",
+  "status": "verified"
+ }
+}

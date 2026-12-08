@@ -1,0 +1,166 @@
+{
+ "best_season": "June to August brings long days and the midsummer festival.",
+ "country": "Sweden",
+ "country_codes": [
+  "se"
+ ],
+ "criterion": "summer",
+ "criterion_label": "in summer",
+ "criterion_noun": "a summer trip",
+ "destination": "Sweden",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Stockholm Archipelago, Gotland, Gothenburg, Dalarna, Kiruna and Österlen. Stockholm Archipelago comes first: Island hopping by ferry among thousands of islands.",
+   "question": "What are the best places to visit in Sweden in summer?"
+  },
+  {
+   "answer": "June to August brings long days and the midsummer festival.",
+   "question": "What is Sweden like in summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,399 km (869 mi) apart, between Kiruna and Österlen. Stockholm Archipelago and Gotland are the closest pair, about 214 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sweden?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sweden plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sweden in summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in Sweden in Summer",
+ "intro": "Sweden in summer means islands, lakes and long light evenings.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Sweden in Summer: Stockholm Archipelago, Gotland, Gothenburg and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sweden-in-summer",
+ "places": [
+  {
+   "area": "Stockholm County",
+   "geocoded_as": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+   "lat": 59.32512,
+   "lon": 18.07109,
+   "name": "Stockholm Archipelago",
+   "osm": {
+    "class": "place",
+    "id": 25929985,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Island hopping by ferry among thousands of islands."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gotland, Sweden",
+   "lat": 57.41748,
+   "lon": 18.53696,
+   "name": "Gotland",
+   "osm": {
+    "class": "place",
+    "id": 5176205,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A medieval island."
+  },
+  {
+   "area": "Västra Götaland County",
+   "geocoded_as": "Gothenburg, Göteborgs Stad, Västra Götaland County, 411 10, Sweden",
+   "lat": 57.70723,
+   "lon": 11.96702,
+   "name": "Gothenburg",
+   "osm": {
+    "class": "place",
+    "id": 25930131,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "West coast islands."
+  },
+  {
+   "area": "Dalarna County",
+   "geocoded_as": "Dalarna County, Sweden",
+   "lat": 61.06038,
+   "lon": 14.21512,
+   "name": "Dalarna",
+   "osm": {
+    "class": "boundary",
+    "id": 52834,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Midsummer traditions."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Kiruna, Kiruna kommun, Norrbotten County, 981 30, Sweden",
+   "lat": 67.84961,
+   "lon": 20.30625,
+   "name": "Kiruna",
+   "osm": {
+    "class": "place",
+    "id": 12245954798,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The midnight sun."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Österlen, Sweden",
+   "lat": 55.59933,
+   "lon": 14.11411,
+   "name": "Österlen",
+   "osm": {
+    "class": "place",
+    "id": 14338641,
+    "kind": "region",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Coastal villages."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "Sweden"
+ },
+ "primary_query": "best places to visit in sweden in summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "sweden-in-summer",
+ "source_hash": "b1f1cae2ef5d92a1",
+ "suggested_page": "best-places-to-visit-in-sweden-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Sweden in Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:03:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   55.1370957,
+   69.0599735,
+   10.5935025,
+   24.177685
+  ],
+  "region_query": "Sweden",
+  "status": "verified"
+ }
+}

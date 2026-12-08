@@ -1,0 +1,166 @@
+{
+ "best_season": "May to September for longer days.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie"
+ ],
+ "criterion": "off-the-beaten-path",
+ "criterion_label": "off the beaten path",
+ "criterion_noun": "a quieter trip",
+ "destination": "Ireland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Beara Peninsula, Achill Island, Inishbofin, Sliabh Liag, Kilkee and Cobh. Beara Peninsula comes first: a quieter version of the Ring of Kerry.",
+   "question": "What are the best places in Ireland off the beaten path?"
+  },
+  {
+   "answer": "May to September for longer days.",
+   "question": "When is the best time to visit Ireland off the beaten path?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 333 km (207 mi) apart, between Beara Peninsula and Sliabh Liag. Achill Island and Inishbofin are the closest pair, about 39 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ireland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ireland plan made for a quieter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ireland off the beaten path?"
+  }
+ ],
+ "h1": "Best Places in Ireland Off the Beaten Path",
+ "intro": "Off the beaten path in Ireland means islands, quiet peninsulas and northern coasts.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Ireland Off the Beaten Path: Beara Peninsula, Achill Island and more, with why each fits, a map and when to go.",
+ "path": "/best-places/ireland-off-the-beaten-path",
+ "places": [
+  {
+   "area": "Munster",
+   "geocoded_as": "Beara, County Kerry, Munster, Ireland",
+   "lat": 51.72805,
+   "lon": -9.76791,
+   "name": "Beara Peninsula",
+   "osm": {
+    "class": "natural",
+    "id": 11247249,
+    "kind": "peninsula",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A quieter version of the Ring of Kerry."
+  },
+  {
+   "area": "Connacht",
+   "geocoded_as": "Achill Island, County Mayo, Connacht, Ireland",
+   "lat": 53.95216,
+   "lon": -10.00896,
+   "name": "Achill Island",
+   "osm": {
+    "class": "place",
+    "id": 6045364,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Cliffs and empty beaches."
+  },
+  {
+   "area": "Conamara Municipal District",
+   "geocoded_as": "Inishbofin, Conamara Municipal District, County Galway, Connacht, Ireland",
+   "lat": 53.62152,
+   "lon": -10.20954,
+   "name": "Inishbofin",
+   "osm": {
+    "class": "boundary",
+    "id": 3335659,
+    "kind": "civil_parish",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A small island off Connemara."
+  },
+  {
+   "area": "Donegal Municipal District",
+   "geocoded_as": "Slieve League, Donegal Municipal District, County Donegal, Ulster, Ireland",
+   "lat": 54.65166,
+   "lon": -8.70721,
+   "name": "Sliabh Liag",
+   "osm": {
+    "class": "natural",
+    "id": 332372782,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Big Donegal cliffs."
+  },
+  {
+   "area": "Munster",
+   "geocoded_as": "Kilkee, County Clare, Munster, Ireland",
+   "lat": 52.67917,
+   "lon": -9.64417,
+   "name": "Kilkee",
+   "osm": {
+    "class": "place",
+    "id": 14574331,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A cliff walk on the Loop Head coast."
+  },
+  {
+   "area": "Munster",
+   "geocoded_as": "Cobh, County Cork, Munster, Ireland",
+   "lat": 51.85023,
+   "lon": -8.29506,
+   "name": "Cobh",
+   "osm": {
+    "class": "place",
+    "id": 14579064,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A harbor town with colorful houses."
+  }
+ ],
+ "plan": {
+  "interests": "off the beaten path",
+  "where": "Ireland"
+ },
+ "primary_query": "best places to visit in ireland off the beaten path",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "ireland-off-the-beaten-path",
+ "source_hash": "b0cd89d738dd6d2a",
+ "suggested_page": "best-places-to-visit-in-ireland-off-the-beaten-path",
+ "supporting_queries": [],
+ "title": "Best Places in Ireland Off the Beaten Path | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   51.222,
+   55.636,
+   -11.0133788,
+   -5.6582363
+  ],
+  "region_query": "Ireland",
+  "status": "verified"
+ }
+}

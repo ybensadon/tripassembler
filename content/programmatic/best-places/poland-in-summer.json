@@ -1,0 +1,166 @@
+{
+ "best_season": "June to August for long days, lakes and the Baltic coast.",
+ "country": "Poland",
+ "country_codes": [
+  "pl"
+ ],
+ "criterion": "summer",
+ "criterion_label": "in summer",
+ "criterion_noun": "a summer trip",
+ "destination": "Poland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Gdańsk, Masurian Lakes, Zakopane, Krakow, Sopot and Hel Peninsula. Gdańsk comes first: Old town and Baltic beaches.",
+   "question": "What are the best places to visit in Poland in summer?"
+  },
+  {
+   "answer": "June to August for long days, lakes and the Baltic coast.",
+   "question": "What is Poland like in summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 606 km (376 mi) apart, between Zakopane and Hel Peninsula. Gdańsk and Sopot are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Poland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Poland plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Poland in summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in Poland in Summer",
+ "intro": "Poland in summer means Baltic beaches, mountain trails and lake districts.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Poland in Summer: Gdańsk, Masurian Lakes, Zakopane and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/poland-in-summer",
+ "places": [
+  {
+   "area": "Pomeranian Voivodeship",
+   "geocoded_as": "Gdansk, Gdańsk, Pomeranian Voivodeship, Poland",
+   "lat": 54.37069,
+   "lon": 18.61298,
+   "name": "Gdańsk",
+   "osm": {
+    "class": "boundary",
+    "id": 2597485,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Old town and Baltic beaches."
+  },
+  {
+   "area": "Warmian-Masurian Voivodeship",
+   "geocoded_as": "Masuria, gmina Pisz, Pisz County, Warmian-Masurian Voivodeship, Poland",
+   "lat": 53.75043,
+   "lon": 21.74019,
+   "name": "Masurian Lakes",
+   "osm": {
+    "class": "place",
+    "id": 14069175097,
+    "kind": "region",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Sailing and kayaking."
+  },
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Zakopane, Tatra County, Lesser Poland Voivodeship, Poland",
+   "lat": 49.29691,
+   "lon": 19.95048,
+   "name": "Zakopane",
+   "osm": {
+    "class": "boundary",
+    "id": 2431742,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Tatra mountain trails."
+  },
+  {
+   "area": "Lesser Poland Voivodeship",
+   "geocoded_as": "Kraków, Lesser Poland Voivodeship, Poland",
+   "lat": 50.06195,
+   "lon": 19.93686,
+   "name": "Krakow",
+   "osm": {
+    "class": "boundary",
+    "id": 449696,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Squares and summer festivals."
+  },
+  {
+   "area": "Pomeranian Voivodeship",
+   "geocoded_as": "Sopot, Pomeranian Voivodeship, Poland",
+   "lat": 54.44304,
+   "lon": 18.56131,
+   "name": "Sopot",
+   "osm": {
+    "class": "boundary",
+    "id": 2723262,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A beach town with a long pier."
+  },
+  {
+   "area": "Pomeranian Voivodeship",
+   "geocoded_as": "Hel Peninsula, Jastarnia, gmina Jastarnia, Puck County, Pomeranian Voivodeship, Poland",
+   "lat": 54.69147,
+   "lon": 18.70033,
+   "name": "Hel Peninsula",
+   "osm": {
+    "class": "natural",
+    "id": 14599375,
+    "kind": "isthmus",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Kitesurfing and beaches."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "Poland"
+ },
+ "primary_query": "best places to visit in poland in summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "poland-in-summer",
+ "source_hash": "bfdeb22f33e30ba7",
+ "suggested_page": "best-places-to-visit-in-poland-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Poland in Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   49.0020468,
+   55.03605,
+   14.0696389,
+   24.145783
+  ],
+  "region_query": "Poland",
+  "status": "verified"
+ }
+}

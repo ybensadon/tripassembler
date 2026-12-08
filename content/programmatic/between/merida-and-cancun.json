@@ -1,0 +1,403 @@
+{
+ "best_season": "November to April.",
+ "country": "Mexico",
+ "country_codes": [
+  "mx"
+ ],
+ "end": {
+  "country_code": "mx",
+  "geocoded_as": "Cancún, Benito Juárez, Distrito 5, Quintana Roo, Mexico",
+  "label": "Cancún",
+  "lat": 21.15275,
+  "lon": -86.84258,
+  "name": "Cancún",
+  "osm": {
+   "id": 17611454,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Mérida, good stops are Izamal, Pisté, Chichén Itzá, Valladolid, Ek Balam and Leona Vicario. Izamal comes first: a yellow-painted town with a convent.",
+   "question": "Where should I stop on the drive from Mérida to Cancún?"
+  },
+  {
+   "answer": "The most direct road route is about 309 km (192 mi), roughly 3 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 391 km (243 mi) and 6 h 05 min of driving.",
+   "question": "How long is the drive from Mérida to Cancún?"
+  },
+  {
+   "answer": "On this route, Valladolid is the stop closest to halfway, about 188 km (117 mi) from Mérida by road.",
+   "question": "What is halfway between Mérida and Cancún?"
+  },
+  {
+   "answer": "November to April.",
+   "question": "When is the best time to drive from Mérida to Cancún?"
+  },
+  {
+   "answer": "Yes. Start from Mérida, set Cancún as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Mérida to Cancún road trip?"
+  }
+ ],
+ "h1": "Cancun to Merida Road Trip",
+ "intro": "The drive from Mérida to Cancún passes Maya ruins and cenotes.",
+ "kind": "between",
+ "meta_description": "Cancun to Merida Road Trip: Izamal, Pisté, Chichén Itzá and more. About 391 km with every stop, each leg mapped with drive times.",
+ "path": "/between/merida-and-cancun",
+ "plan": {
+  "interests": "Road trip with stops: Izamal, Pisté, Chichén Itzá, Valladolid",
+  "origin": "Mérida",
+  "travel_mode": "drive",
+  "where": "Cancún"
+ },
+ "primary_query": "cancun to merida road trip",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 308585,
+  "direct_duration_s": 13793,
+  "distance_m": 390594,
+  "duration_s": 21897,
+  "geometry": [
+   [
+    -89.6243,
+    20.9672
+   ],
+   [
+    -89.5688,
+    20.9561
+   ],
+   [
+    -89.4472,
+    20.8947
+   ],
+   [
+    -89.4,
+    20.8997
+   ],
+   [
+    -89.3143,
+    20.8775
+   ],
+   [
+    -89.2459,
+    20.8839
+   ],
+   [
+    -89.1939,
+    20.8742
+   ],
+   [
+    -89.1434,
+    20.9203
+   ],
+   [
+    -89.1065,
+    20.9274
+   ],
+   [
+    -89.0908,
+    20.9475
+   ],
+   [
+    -89.0183,
+    20.9331
+   ],
+   [
+    -88.9888,
+    20.8694
+   ],
+   [
+    -89.0308,
+    20.8064
+   ],
+   [
+    -88.5897,
+    20.7305
+   ],
+   [
+    -88.5819,
+    20.7282
+   ],
+   [
+    -88.5894,
+    20.6997
+   ],
+   [
+    -88.5663,
+    20.6883
+   ],
+   [
+    -88.5608,
+    20.6718
+   ],
+   [
+    -88.5683,
+    20.6801
+   ],
+   [
+    -88.5307,
+    20.6516
+   ],
+   [
+    -88.4127,
+    20.6218
+   ],
+   [
+    -88.299,
+    20.6424
+   ],
+   [
+    -88.2212,
+    20.6904
+   ],
+   [
+    -88.2018,
+    20.6908
+   ],
+   [
+    -88.2027,
+    20.7893
+   ],
+   [
+    -88.1898,
+    20.8738
+   ],
+   [
+    -88.153,
+    20.8739
+   ],
+   [
+    -88.1454,
+    20.893
+   ],
+   [
+    -88.153,
+    20.8739
+   ],
+   [
+    -88.19,
+    20.8741
+   ],
+   [
+    -88.2037,
+    20.7402
+   ],
+   [
+    -88.0595,
+    20.7632
+   ],
+   [
+    -87.6875,
+    20.8709
+   ],
+   [
+    -87.4518,
+    20.9033
+   ],
+   [
+    -87.4393,
+    20.8936
+   ],
+   [
+    -87.2038,
+    20.9897
+   ],
+   [
+    -86.8525,
+    21.1613
+   ],
+   [
+    -86.8427,
+    21.1527
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 71989,
+    "duration_s": 4122,
+    "from": "Mérida",
+    "to": "Izamal"
+   },
+   {
+    "distance_m": 67803,
+    "duration_s": 3324,
+    "from": "Izamal",
+    "to": "Pisté"
+   },
+   {
+    "distance_m": 6229,
+    "duration_s": 485,
+    "from": "Pisté",
+    "to": "Chichén Itzá"
+   },
+   {
+    "distance_m": 42041,
+    "duration_s": 2650,
+    "from": "Chichén Itzá",
+    "to": "Valladolid"
+   },
+   {
+    "distance_m": 27718,
+    "duration_s": 2050,
+    "from": "Valladolid",
+    "to": "Ek Balam"
+   },
+   {
+    "distance_m": 131851,
+    "duration_s": 6704,
+    "from": "Ek Balam",
+    "to": "Leona Vicario"
+   },
+   {
+    "distance_m": 42962,
+    "duration_s": 2562,
+    "from": "Leona Vicario",
+    "to": "Cancún"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "merida-and-cancun",
+ "source_hash": "1f5af1faad24c3a1",
+ "start": {
+  "country_code": "mx",
+  "geocoded_as": "Mérida, Yucatán, 97000, Mexico",
+  "label": "Mérida",
+  "lat": 20.96708,
+  "lon": -89.62374,
+  "name": "Mérida",
+  "osm": {
+   "id": 269908858,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Yucatán",
+   "detour_m": 19774,
+   "geocoded_as": "Izamal, Yucatán, Mexico",
+   "lat": 20.93337,
+   "lon": -89.01827,
+   "name": "Izamal",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6267880,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A yellow-painted town with a convent."
+  },
+  {
+   "area": "Yucatán",
+   "detour_m": 6803,
+   "geocoded_as": "Pisté, Tinum, Yucatán, 97757, Mexico",
+   "lat": 20.69967,
+   "lon": -88.58925,
+   "name": "Pisté",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6267871,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town beside Chichén Itzá."
+  },
+  {
+   "area": "Yucatán",
+   "detour_m": 18824,
+   "geocoded_as": "Chichen-Itza, Carretera Mérida - Puerto Juárez, San Felipe Nuevo, Tinum, Yucatán, 97751, Mexico",
+   "lat": 20.68288,
+   "lon": -88.56872,
+   "name": "Chichén Itzá",
+   "order": 3,
+   "osm": {
+    "class": "leisure",
+    "id": 49475802,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "why": "Maya ruins and the great pyramid."
+  },
+  {
+   "area": "Yucatán",
+   "detour_m": 12043,
+   "geocoded_as": "Valladolid, Yucatán, Mexico",
+   "lat": 20.69027,
+   "lon": -88.20174,
+   "name": "Valladolid",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 5621776,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Cenotes and a colonial centre."
+  },
+  {
+   "area": "Yucatán",
+   "detour_m": 43598,
+   "geocoded_as": "Ek Balam, Temozón, Yucatán, Mexico",
+   "lat": 20.89324,
+   "lon": -88.1454,
+   "name": "Ek Balam",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 2133086710,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "Maya ruins you can climb."
+  },
+  {
+   "area": "Quintana Roo",
+   "detour_m": 1255,
+   "geocoded_as": "Leona Vicario, Puerto Morelos, Quintana Roo, Mexico",
+   "lat": 20.98968,
+   "lon": -87.20399,
+   "name": "Leona Vicario",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 2278752403,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A village for a break before Cancún."
+  }
+ ],
+ "suggested_page": "merida-to-cancun-road-trip",
+ "supporting_queries": [],
+ "title": "Cancun to Merida Road Trip | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:42:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:42:53+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

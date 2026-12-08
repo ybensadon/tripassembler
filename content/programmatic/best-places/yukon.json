@@ -1,0 +1,165 @@
+{
+ "best_season": "June to August for long days; winter for northern lights.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Yukon",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Whitehorse, Dawson City, Kluane National Park, Tombstone Territorial Park, Carcross and Haines Junction. Whitehorse comes first: the capital by the Yukon River.",
+   "question": "What are the best places to visit in the Yukon?"
+  },
+  {
+   "answer": "June to August for long days; winter for northern lights.",
+   "question": "When is the best time to visit Yukon?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 526 km (327 mi) apart, between Tombstone Territorial Park and Carcross. Whitehorse and Carcross are the closest pair, about 65 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Yukon?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Yukon plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Yukon?"
+  }
+ ],
+ "h1": "Best Places to Visit in the Yukon",
+ "intro": "Yukon is a big wild territory of rivers, gold-rush towns and mountain parks.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the Yukon: Whitehorse, Dawson City, Kluane National Park and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/yukon",
+ "places": [
+  {
+   "area": "Yukon",
+   "geocoded_as": "Whitehorse, Yukon, Canada",
+   "lat": 60.72157,
+   "lon": -135.05493,
+   "name": "Whitehorse",
+   "osm": {
+    "class": "boundary",
+    "id": 9561268,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital by the Yukon River."
+  },
+  {
+   "area": "Yukon",
+   "geocoded_as": "Dawson City, Yukon, Y0B 1G0, Canada",
+   "lat": 64.06066,
+   "lon": -139.43169,
+   "name": "Dawson City",
+   "osm": {
+    "class": "boundary",
+    "id": 9457300,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A gold-rush town with wooden sidewalks."
+  },
+  {
+   "area": "Yukon",
+   "geocoded_as": "Kluane National Park and Reserve, Yukon, Canada",
+   "lat": 60.66503,
+   "lon": -139.18986,
+   "name": "Kluane National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 9561308,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Huge peaks and icefields."
+  },
+  {
+   "area": "Yukon",
+   "geocoded_as": "Tombstone Territorial Park, Yukon, Canada",
+   "lat": 64.57339,
+   "lon": -138.41379,
+   "name": "Tombstone Territorial Park",
+   "osm": {
+    "class": "boundary",
+    "id": 9527815,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Jagged peaks on a gravel road."
+  },
+  {
+   "area": "Yukon",
+   "geocoded_as": "Carcross, Yukon, Y0B 1B0, Canada",
+   "lat": 60.16679,
+   "lon": -134.70866,
+   "name": "Carcross",
+   "osm": {
+    "class": "place",
+    "id": 2138092203,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A small town near a tiny desert."
+  },
+  {
+   "area": "Yukon",
+   "geocoded_as": "Haines Junction, Yukon, Y0B 1L0, Canada",
+   "lat": 60.75272,
+   "lon": -137.51004,
+   "name": "Haines Junction",
+   "osm": {
+    "class": "boundary",
+    "id": 9504157,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A base for Kluane."
+  }
+ ],
+ "plan": {
+  "where": "Yukon, Canada"
+ },
+ "primary_query": "best places to visit in yukon",
+ "query_source": "autocomplete",
+ "region": "Yukon",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "yukon",
+ "source_hash": "10b8056474c78eca",
+ "suggested_page": "best-places-to-visit-in-yukon",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the Yukon | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:43:21+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   59.9985416,
+   69.84588,
+   -141.00275,
+   -123.8102524
+  ],
+  "region_query": "Yukon",
+  "status": "verified"
+ }
+}

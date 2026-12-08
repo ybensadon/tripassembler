@@ -1,0 +1,409 @@
+{
+ "best_season": "April to October.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "end": {
+  "country_code": "pt",
+  "geocoded_as": "Faro, Portugal",
+  "label": "Algarve",
+  "lat": 37.01629,
+  "lon": -7.93518,
+  "name": "Algarve",
+  "osm": {
+   "id": 5404220,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Lisbon, good stops are Setúbal, Comporta, Alcácer do Sal, Grândola, Ourique and Loulé. Setúbal comes first: Seafood by the Sado estuary.",
+   "question": "What are the best stops between Lisbon and Algarve?"
+  },
+  {
+   "answer": "The most direct road route is about 278 km (173 mi), roughly 3 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 383 km (238 mi) and 5 h 20 min of driving.",
+   "question": "How long is the drive from Lisbon to Algarve?"
+  },
+  {
+   "answer": "On this route, Grândola is the stop closest to halfway, about 190 km (118 mi) from Lisbon by road.",
+   "question": "What is halfway between Lisbon and Algarve?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Lisbon to Algarve into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Lisbon to Algarve road trip?"
+  },
+  {
+   "answer": "April to October.",
+   "question": "When is the best time to drive from Lisbon to Algarve?"
+  }
+ ],
+ "h1": "Places to Stop Between Lisbon and Algarve",
+ "intro": "The drive from Lisbon to the Algarve crosses the Alentejo plains and wild Atlantic coast.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Lisbon and Algarve: Setúbal, Comporta, Alcácer do Sal and more. About 383 km with every stop, each leg mapped with drive times.",
+ "path": "/between/lisbon-and-algarve",
+ "plan": {
+  "interests": "Road trip with stops: Setúbal, Comporta, Alcácer do Sal, Grândola",
+  "origin": "Lisbon",
+  "travel_mode": "drive",
+  "where": "Algarve"
+ },
+ "primary_query": "places to stop between lisbon and algarve",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 278190,
+  "direct_duration_s": 11166,
+  "distance_m": 383130,
+  "duration_s": 19160,
+  "geometry": [
+   [
+    -9.1368,
+    38.7083
+   ],
+   [
+    -9.179,
+    38.7103
+   ],
+   [
+    -9.1636,
+    38.6441
+   ],
+   [
+    -9.0389,
+    38.5783
+   ],
+   [
+    -8.8726,
+    38.5814
+   ],
+   [
+    -8.8726,
+    38.5402
+   ],
+   [
+    -8.8932,
+    38.5245
+   ],
+   [
+    -8.8599,
+    38.5818
+   ],
+   [
+    -8.6446,
+    38.6026
+   ],
+   [
+    -8.5306,
+    38.4684
+   ],
+   [
+    -8.5126,
+    38.418
+   ],
+   [
+    -8.5234,
+    38.3613
+   ],
+   [
+    -8.5774,
+    38.3951
+   ],
+   [
+    -8.694,
+    38.4066
+   ],
+   [
+    -8.7859,
+    38.3804
+   ],
+   [
+    -8.6946,
+    38.4067
+   ],
+   [
+    -8.5774,
+    38.3951
+   ],
+   [
+    -8.5395,
+    38.3631
+   ],
+   [
+    -8.5136,
+    38.3603
+   ],
+   [
+    -8.5123,
+    38.3727
+   ],
+   [
+    -8.567,
+    38.1765
+   ],
+   [
+    -8.4801,
+    38.1311
+   ],
+   [
+    -8.4189,
+    38.1115
+   ],
+   [
+    -8.4123,
+    38.1226
+   ],
+   [
+    -8.2848,
+    38.0226
+   ],
+   [
+    -8.2448,
+    37.941
+   ],
+   [
+    -8.1992,
+    37.7265
+   ],
+   [
+    -8.1531,
+    37.6717
+   ],
+   [
+    -8.2237,
+    37.6511
+   ],
+   [
+    -8.1537,
+    37.6697
+   ],
+   [
+    -8.1916,
+    37.567
+   ],
+   [
+    -8.1836,
+    37.5154
+   ],
+   [
+    -8.2618,
+    37.404
+   ],
+   [
+    -8.2562,
+    37.2413
+   ],
+   [
+    -8.2108,
+    37.1548
+   ],
+   [
+    -8.1319,
+    37.1507
+   ],
+   [
+    -8.0533,
+    37.1196
+   ],
+   [
+    -8.0233,
+    37.14
+   ],
+   [
+    -7.9352,
+    37.0162
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 49329,
+    "duration_s": 2500,
+    "from": "Lisbon",
+    "to": "Setúbal"
+   },
+   {
+    "distance_m": 86239,
+    "duration_s": 4407,
+    "from": "Setúbal",
+    "to": "Comporta"
+   },
+   {
+    "distance_m": 30684,
+    "duration_s": 2081,
+    "from": "Comporta",
+    "to": "Alcácer do Sal"
+   },
+   {
+    "distance_m": 24183,
+    "duration_s": 1561,
+    "from": "Alcácer do Sal",
+    "to": "Grândola"
+   },
+   {
+    "distance_m": 84949,
+    "duration_s": 3705,
+    "from": "Grândola",
+    "to": "Ourique"
+   },
+   {
+    "distance_m": 90791,
+    "duration_s": 3806,
+    "from": "Ourique",
+    "to": "Loulé"
+   },
+   {
+    "distance_m": 16956,
+    "duration_s": 1099,
+    "from": "Loulé",
+    "to": "Algarve"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "lisbon-and-algarve",
+ "source_hash": "0f40a077776c5d06",
+ "start": {
+  "country_code": "pt",
+  "geocoded_as": "Lisbon, Portugal",
+  "label": "Lisbon",
+  "lat": 38.70775,
+  "lon": -9.13659,
+  "name": "Lisbon",
+  "osm": {
+   "id": 5400890,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "",
+   "detour_m": 14851,
+   "geocoded_as": "Setúbal, Portugal",
+   "lat": 38.52418,
+   "lon": -8.89323,
+   "name": "Setúbal",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 5401851,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Seafood by the Sado estuary."
+  },
+  {
+   "area": "Setúbal",
+   "detour_m": 46998,
+   "geocoded_as": "Comporta, Alcácer do Sal, Setúbal, Portugal",
+   "lat": 38.38038,
+   "lon": -8.786,
+   "name": "Comporta",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6441578,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Rice fields and beaches."
+  },
+  {
+   "area": "Setúbal",
+   "detour_m": 11162,
+   "geocoded_as": "Alcácer do Sal, Setúbal, Portugal",
+   "lat": 38.37297,
+   "lon": -8.51227,
+   "name": "Alcácer do Sal",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 5401847,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A riverside castle town."
+  },
+  {
+   "area": "Setúbal",
+   "detour_m": 10755,
+   "geocoded_as": "Grândola, Setúbal, Portugal",
+   "lat": 38.17658,
+   "lon": -8.56695,
+   "name": "Grândola",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 5401848,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An Alentejo market town."
+  },
+  {
+   "area": "Beja",
+   "detour_m": 17494,
+   "geocoded_as": "Ourique, Beja, Portugal",
+   "lat": 37.65111,
+   "lon": -8.22373,
+   "name": "Ourique",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 5403271,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on the route south."
+  },
+  {
+   "area": "Faro",
+   "detour_m": 4081,
+   "geocoded_as": "Loulé, Faro, Portugal",
+   "lat": 37.13995,
+   "lon": -8.02332,
+   "name": "Loulé",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 5404221,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A market town in the Algarve."
+  }
+ ],
+ "suggested_page": "lisbon-to-algarve-road-trip",
+ "supporting_queries": [
+  "best road trip from lisbon to algarve"
+ ],
+ "title": "Places to Stop Between Lisbon and Algarve | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:12:13+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:12:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "best_season": "December to April, with the best snow from January to March.",
+ "country": "Austria",
+ "country_codes": [
+  "at"
+ ],
+ "criterion": "skiing",
+ "criterion_label": "for skiing",
+ "criterion_noun": "a ski trip",
+ "destination": "Austria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: St. Anton am Arlberg, Ischgl, Kitzbühel, Sölden, Saalbach and Mayrhofen. St. Anton am Arlberg comes first: Big off-piste and lively après-ski.",
+   "question": "What are the best places in Austria for skiing?"
+  },
+  {
+   "answer": "December to April, with the best snow from January to March.",
+   "question": "When is the best time to visit Austria for skiing?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 384 km (239 mi) apart, between St. Anton am Arlberg and Ischgl. Kitzbühel and Saalbach are the closest pair, about 19 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Austria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Austria plan made for a ski trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Austria for skiing?"
+  }
+ ],
+ "h1": "Best Places in Austria for Skiing",
+ "intro": "Austria has ski towns for every level, many with old villages at the base.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Austria for Skiing: St. Anton am Arlberg, Ischgl, Kitzbühel and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/austria-for-skiing",
+ "places": [
+  {
+   "area": "Lower Austria",
+   "geocoded_as": "Sankt Anton an der Jeßnitz, St. Anton an der Jeßnitz, Bezirk Scheibbs, Lower Austria, 3283, Austria",
+   "lat": 47.96101,
+   "lon": 15.20674,
+   "name": "St. Anton am Arlberg",
+   "osm": {
+    "class": "place",
+    "id": 240027330,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Big off-piste and lively après-ski."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Ischgl, Bezirk Landeck, Tyrol, Austria",
+   "lat": 47.01202,
+   "lon": 10.29132,
+   "name": "Ischgl",
+   "osm": {
+    "class": "boundary",
+    "id": 77050,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Huge linked slopes."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Kitzbühel, Bezirk Kitzbühel, Tyrol, Austria",
+   "lat": 47.44636,
+   "lon": 12.39115,
+   "name": "Kitzbühel",
+   "osm": {
+    "class": "boundary",
+    "id": 85657,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A historic town with famous runs."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Sölden, Bezirk Imst, Tyrol, Austria",
+   "lat": 46.96663,
+   "lon": 11.00728,
+   "name": "Sölden",
+   "osm": {
+    "class": "boundary",
+    "id": 77772,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Two glacier ski areas and high lifts that make for a long season and reliable snow."
+  },
+  {
+   "area": "Salzburg",
+   "geocoded_as": "Saalbach, Saalbach-Hinterglemm, Bezirk Zell am See, Salzburg, 5753, Austria",
+   "lat": 47.39146,
+   "lon": 12.63645,
+   "name": "Saalbach",
+   "osm": {
+    "class": "place",
+    "id": 240047212,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A big circuit of slopes."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Mayrhofen, Bezirk Schwaz, Tyrol, Austria",
+   "lat": 47.16711,
+   "lon": 11.86419,
+   "name": "Mayrhofen",
+   "osm": {
+    "class": "boundary",
+    "id": 80064,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Steep runs in the Zillertal."
+  }
+ ],
+ "plan": {
+  "interests": "skiing",
+  "when": "Winter",
+  "where": "Austria"
+ },
+ "primary_query": "best places in austria for skiing",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "austria-for-skiing",
+ "source_hash": "7b1d5007259727f8",
+ "suggested_page": "best-places-to-visit-in-austria-for-skiing",
+ "supporting_queries": [],
+ "title": "Best Places in Austria for Skiing | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:51:44+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   46.3722987,
+   49.0205249,
+   9.5307327,
+   17.160776
+  ],
+  "region_query": "Austria",
+  "status": "verified"
+ }
+}

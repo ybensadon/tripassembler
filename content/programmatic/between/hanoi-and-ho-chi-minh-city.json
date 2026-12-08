@@ -1,0 +1,407 @@
+{
+ "best_season": "February to April is the driest stretch along most of the route.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "end": {
+  "country_code": "vn",
+  "geocoded_as": "Ho Chi Minh City, Vietnam",
+  "label": "Ho Chi Minh City",
+  "lat": 10.77373,
+  "lon": 106.7166,
+  "name": "Ho Chi Minh City",
+  "osm": {
+   "id": 1973756,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Hanoi, good stops are Ninh Binh, Phong Nha, Hue, Hoi An, Quy Nhon and Nha Trang. Ninh Binh comes first: Limestone karsts and river boat rides.",
+   "question": "Where should I stop on the drive from Hanoi to Ho Chi Minh City?"
+  },
+  {
+   "answer": "The most direct road route is about 1,496 km (930 mi), roughly 18 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 1,805 km (1,122 mi) and 24 h 50 min of driving.",
+   "question": "How long is the drive from Hanoi to Ho Chi Minh City?"
+  },
+  {
+   "answer": "On this route, Hoi An is the stop closest to halfway, about 884 km (549 mi) from Hanoi by road.",
+   "question": "What is halfway between Hanoi and Ho Chi Minh City?"
+  },
+  {
+   "answer": "February to April is the driest stretch along most of the route.",
+   "question": "When is the best time to drive from Hanoi to Ho Chi Minh City?"
+  },
+  {
+   "answer": "Yes. Start from Hanoi, set Ho Chi Minh City as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Hanoi to Ho Chi Minh City road trip?"
+  }
+ ],
+ "h1": "Vietnam Road Trip: Hanoi to Ho Chi Minh City",
+ "intro": "A road trip from Hanoi to Ho Chi Minh City runs the length of Vietnam, past karsts, old capitals and beach towns.",
+ "kind": "between",
+ "meta_description": "Vietnam Road Trip: Hanoi to Ho Chi Minh City: Ninh Binh, Phong Nha, Hue and more. About 1,805 km with every stop, each leg mapped with drive times.",
+ "path": "/between/hanoi-and-ho-chi-minh-city",
+ "plan": {
+  "interests": "Road trip with stops: Ninh Binh, Phong Nha, Hue, Hoi An",
+  "origin": "Hanoi",
+  "travel_mode": "drive",
+  "where": "Ho Chi Minh City"
+ },
+ "primary_query": "vietnam road trip hanoi to ho chi minh city",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 1496020,
+  "direct_duration_s": 68192,
+  "distance_m": 1805148,
+  "duration_s": 89532,
+  "geometry": [
+   [
+    105.8538,
+    21.0282
+   ],
+   [
+    105.9718,
+    20.2572
+   ],
+   [
+    105.8346,
+    20.1414
+   ],
+   [
+    105.6661,
+    19.7434
+   ],
+   [
+    105.7251,
+    19.2839
+   ],
+   [
+    105.5825,
+    19.0458
+   ],
+   [
+    105.7171,
+    18.5145
+   ],
+   [
+    105.9919,
+    18.2558
+   ],
+   [
+    106.4807,
+    17.9852
+   ],
+   [
+    106.4277,
+    17.6265
+   ],
+   [
+    106.1104,
+    17.6319
+   ],
+   [
+    106.428,
+    17.5946
+   ],
+   [
+    107.0048,
+    16.8263
+   ],
+   [
+    107.084,
+    16.8421
+   ],
+   [
+    107.557,
+    16.4784
+   ],
+   [
+    107.6873,
+    16.5398
+   ],
+   [
+    107.9076,
+    16.2824
+   ],
+   [
+    108.0687,
+    16.2532
+   ],
+   [
+    108.2406,
+    15.906
+   ],
+   [
+    108.332,
+    15.8797
+   ],
+   [
+    108.2839,
+    15.84
+   ],
+   [
+    108.4643,
+    15.5685
+   ],
+   [
+    108.7254,
+    15.3689
+   ],
+   [
+    109.0611,
+    14.6977
+   ],
+   [
+    109.0375,
+    14.0913
+   ],
+   [
+    109.2315,
+    13.7701
+   ],
+   [
+    109.2066,
+    13.336
+   ],
+   [
+    109.3721,
+    12.8837
+   ],
+   [
+    109.1185,
+    12.4502
+   ],
+   [
+    109.2316,
+    12.193
+   ],
+   [
+    109.17,
+    12.1893
+   ],
+   [
+    109.1927,
+    11.9693
+   ],
+   [
+    108.8758,
+    11.3383
+   ],
+   [
+    108.7085,
+    11.2201
+   ],
+   [
+    108.2901,
+    11.2003
+   ],
+   [
+    108.1438,
+    10.9733
+   ],
+   [
+    107.8606,
+    10.8727
+   ],
+   [
+    107.3989,
+    10.8988
+   ],
+   [
+    106.7164,
+    10.7737
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 94335,
+    "duration_s": 4543,
+    "from": "Hanoi",
+    "to": "Ninh Binh"
+   },
+   {
+    "distance_m": 414651,
+    "duration_s": 21160,
+    "from": "Ninh Binh",
+    "to": "Phong Nha"
+   },
+   {
+    "distance_m": 251789,
+    "duration_s": 12638,
+    "from": "Phong Nha",
+    "to": "Hue"
+   },
+   {
+    "distance_m": 122740,
+    "duration_s": 6882,
+    "from": "Hue",
+    "to": "Hoi An"
+   },
+   {
+    "distance_m": 291403,
+    "duration_s": 13344,
+    "from": "Hoi An",
+    "to": "Quy Nhon"
+   },
+   {
+    "distance_m": 222715,
+    "duration_s": 12130,
+    "from": "Quy Nhon",
+    "to": "Nha Trang"
+   },
+   {
+    "distance_m": 407515,
+    "duration_s": 18835,
+    "from": "Nha Trang",
+    "to": "Ho Chi Minh City"
+   }
+  ]
+ },
+ "selection_tier": "deferred",
+ "slug": "hanoi-and-ho-chi-minh-city",
+ "source_hash": "d9f0541629a85dde",
+ "start": {
+  "country_code": "vn",
+  "geocoded_as": "Hà Nội, Vietnam",
+  "label": "Hanoi",
+  "lat": 21.02833,
+  "lon": 105.85404,
+  "name": "Hanoi",
+  "osm": {
+   "id": 1903516,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Ninh Bình Province",
+   "detour_m": 1523,
+   "geocoded_as": "Hoa Lư Ward, Ninh Bình Province, Vietnam",
+   "lat": 20.25725,
+   "lon": 105.97189,
+   "name": "Ninh Binh",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 19539208,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Limestone karsts and river boat rides."
+  },
+  {
+   "area": "Quảng Trị Province",
+   "detour_m": 113961,
+   "geocoded_as": "Phong Nha - Ke Bang National Park, Quảng Trị Province, Vietnam",
+   "lat": 17.55526,
+   "lon": 106.1123,
+   "name": "Phong Nha",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 7039289,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "why": "Huge caves in a jungle park."
+  },
+  {
+   "area": "Huế",
+   "detour_m": 134469,
+   "geocoded_as": "Huế, Vietnam",
+   "lat": 16.55305,
+   "lon": 107.69004,
+   "name": "Hue",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1891483,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The citadel of the old imperial capital."
+  },
+  {
+   "area": "",
+   "detour_m": 150875,
+   "geocoded_as": "Hoi An, Đà Nẵng, 51319, Vietnam",
+   "lat": 15.87959,
+   "lon": 108.33194,
+   "name": "Hoi An",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 110506070,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A lantern-lit old trading town."
+  },
+  {
+   "area": "Gia Lai Province",
+   "detour_m": 200967,
+   "geocoded_as": "Phường Quy Nhơn, Quy Nhon, Gia Lai Province, Vietnam",
+   "lat": 13.77006,
+   "lon": 109.23178,
+   "name": "Quy Nhon",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 19372380,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Quiet beaches on the central coast."
+  },
+  {
+   "area": "Khánh Hòa Province",
+   "detour_m": 191789,
+   "geocoded_as": "Nha Trang, Khánh Hòa Province, Vietnam",
+   "lat": 12.2085,
+   "lon": 109.28712,
+   "name": "Nha Trang",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 7081538,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "why": "A beach city with island trips."
+  }
+ ],
+ "suggested_page": "hanoi-to-ho-chi-minh-city-road-trip",
+ "supporting_queries": [],
+ "title": "Vietnam Road Trip: Hanoi to Ho Chi Minh City | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:17:38+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:17:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

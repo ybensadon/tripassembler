@@ -1,0 +1,167 @@
+{
+ "best_season": "June and September have warm water and less heat than midsummer.",
+ "country": "Greece",
+ "country_codes": [
+  "gr"
+ ],
+ "criterion": "kids",
+ "criterion_label": "for families",
+ "criterion_noun": "families with kids",
+ "destination": "Crete",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Chania, Elafonisi, Rethymno, Knossos, Agios Nikolaos and Falasarna. Chania comes first: a Venetian harbor for evening walks and ice cream by the water.",
+   "question": "Where to go in Crete for families?"
+  },
+  {
+   "answer": "June and September have warm water and less heat than midsummer.",
+   "question": "When is the best time to visit Crete for families?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 148 km (92 mi) apart, between Elafonisi and Knossos. Rethymno and Agios Nikolaos are the closest pair, about 19 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Crete?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Crete plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Crete for families?"
+  }
+ ],
+ "h1": "Where to Go in Crete for Families",
+ "intro": "Crete has shallow sandy beaches, easy gorges and harbor towns, so families can mix beach days with short outings.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Crete for Families: Chania, Elafonisi, Rethymno and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/crete-with-kids",
+ "places": [
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Chania, Municipality of Chania, Chania Regional Unit, Region of Crete, 731 35, Greece",
+   "lat": 35.51208,
+   "lon": 24.01915,
+   "name": "Chania",
+   "osm": {
+    "class": "place",
+    "id": 31376615,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A Venetian harbor for evening walks and ice cream by the water."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Elafonisi, Elafonisi Beach, Municipality of Kissamos, Chania Regional Unit, Region of Crete, Greece",
+   "lat": 35.26945,
+   "lon": 23.53164,
+   "name": "Elafonisi",
+   "osm": {
+    "class": "place",
+    "id": 863415,
+    "kind": "islet",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Pinkish sand and very shallow lagoon water for small children."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Rethymno, Municipality of Rethymnon, Rethymno Regional Unit, Region of Crete, 741 32, Greece",
+   "lat": 35.36765,
+   "lon": 24.47361,
+   "name": "Rethymno",
+   "osm": {
+    "class": "place",
+    "id": 31376614,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A long town beach and a fortress to explore."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Knossos Palace, Κνωσσού - Πεζών, 4th Community of Heraklion - South, Heraklion Municipal Unit, Municipality of Heraklion, Heraklion Regional Unit, Region of Crete, 714 09, Greece",
+   "lat": 35.29806,
+   "lon": 25.16281,
+   "name": "Knossos",
+   "osm": {
+    "class": "historic",
+    "id": 24258942,
+    "kind": "castle",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "The palace ruins bring Greek myths to life in a short visit."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Agios Nikolaos, Georgioupoli, Municipality of Apokoronas, Chania Regional Unit, Region of Crete, 730 07, Greece",
+   "lat": 35.36586,
+   "lon": 24.26389,
+   "name": "Agios Nikolaos",
+   "osm": {
+    "class": "place",
+    "id": 5212702529,
+    "kind": "islet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A small lake in town and calm beaches nearby."
+  },
+  {
+   "area": "Region of Crete",
+   "geocoded_as": "Falasarna, Municipality of Kissamos, Chania Regional Unit, Region of Crete, Greece",
+   "lat": 35.50223,
+   "lon": 23.57974,
+   "name": "Falasarna",
+   "osm": {
+    "class": "place",
+    "id": 308367057,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A wide sandy beach with room to spread out."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Crete, Greece",
+  "who": "Family with kids"
+ },
+ "primary_query": "where to go in crete for families",
+ "query_source": "autocomplete",
+ "region": "Crete",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "crete-with-kids",
+ "source_hash": "99d7e34c988ff2aa",
+ "suggested_page": "best-places-to-visit-in-crete-with-kids",
+ "supporting_queries": [],
+ "title": "Where to Go in Crete for Families | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:39:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   34.9212109,
+   35.6957793,
+   23.5144812,
+   26.3189698
+  ],
+  "region_query": "Crete",
+  "status": "verified"
+ }
+}

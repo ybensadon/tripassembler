@@ -1,0 +1,167 @@
+{
+ "best_season": "December to February for the west coast; March to October for the east coast islands.",
+ "country": "Malaysia",
+ "country_codes": [
+  "my"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Malaysia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kuala Lumpur, Langkawi, Penang, Sepilok, Cameron Highlands and Legoland Malaysia. Kuala Lumpur comes first: an aquarium, bird park and the towers.",
+   "question": "What are the best places to visit in Malaysia with kids?"
+  },
+  {
+   "answer": "December to February for the west coast; March to October for the east coast islands.",
+   "question": "When is the best time to visit Malaysia with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,008 km (1,248 mi) apart, between Langkawi and Sepilok. Langkawi and Penang are the closest pair, about 119 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malaysia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malaysia plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malaysia with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Malaysia with Kids",
+ "intro": "Malaysia is easy with kids, with theme parks, wildlife centers and calm beaches.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Malaysia with Kids: Kuala Lumpur, Langkawi, Penang and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malaysia-with-kids",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Kuala Lumpur, Malaysia",
+   "lat": 3.1517,
+   "lon": 101.69424,
+   "name": "Kuala Lumpur",
+   "osm": {
+    "class": "boundary",
+    "id": 2939672,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "An aquarium, bird park and the towers."
+  },
+  {
+   "area": "Kedah",
+   "geocoded_as": "Langkawi, Kedah, Malaysia",
+   "lat": 6.37004,
+   "lon": 99.79286,
+   "name": "Langkawi",
+   "osm": {
+    "class": "boundary",
+    "id": 4763405,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Beaches, a cable car and mangrove boats."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Penang, Malaysia",
+   "lat": 5.4065,
+   "lon": 100.25591,
+   "name": "Penang",
+   "osm": {
+    "class": "boundary",
+    "id": 4445131,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Street art hunts and a national park."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Sungai Sepilok, Batu 14, Sandakan District, Sandakan Division, Sabah, Malaysia",
+   "lat": 5.88927,
+   "lon": 117.95296,
+   "name": "Sepilok",
+   "osm": {
+    "class": "waterway",
+    "id": 364620660,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Orangutans and sun bears."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Cameron Highlands, Pahang, Malaysia",
+   "lat": 4.47108,
+   "lon": 101.37517,
+   "name": "Cameron Highlands",
+   "osm": {
+    "class": "boundary",
+    "id": 10744325,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Strawberry farms and cool air."
+  },
+  {
+   "area": "Johor",
+   "geocoded_as": "Iskandar Puteri, Johor Bahru, Johor, Malaysia",
+   "lat": 1.45227,
+   "lon": 103.61447,
+   "name": "Legoland Malaysia",
+   "osm": {
+    "class": "boundary",
+    "id": 12337490,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A theme park near Singapore."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Malaysia",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in malaysia with kids",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "malaysia-with-kids",
+ "source_hash": "7eae0acbaef16e2b",
+ "suggested_page": "best-places-to-visit-in-malaysia-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Malaysia with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   0.8538205,
+   8.3801468,
+   98.7365109,
+   119.4699634
+  ],
+  "region_query": "Malaysia",
+  "status": "verified"
+ }
+}

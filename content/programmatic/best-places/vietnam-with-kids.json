@@ -1,0 +1,167 @@
+{
+ "best_season": "February to April is mild and mostly dry across much of the country, which suits children.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Vietnam",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Hoi An, Ha Long Bay, Phu Quoc, Da Nang, Ninh Binh and Da Lat. Hoi An comes first: Car-free old town lanes, lantern boats and an easy beach a short ride away.",
+   "question": "What are the best places to visit in Vietnam with kids?"
+  },
+  {
+   "answer": "February to April is mild and mostly dry across much of the country, which suits children.",
+   "question": "When is the best time to visit Vietnam with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,232 km (765 mi) apart, between Ha Long Bay and Phu Quoc. Hoi An and Da Nang are the closest pair, about 24 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Vietnam?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Vietnam plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Vietnam with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Vietnam with Kids",
+ "intro": "Vietnam works well with kids when you mix calm beach towns, short boat trips and cities with parks and night markets.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Vietnam with Kids: Hoi An, Ha Long Bay, Phu Quoc and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/vietnam-with-kids",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Hoi An, Đà Nẵng, 51319, Vietnam",
+   "lat": 15.87959,
+   "lon": 108.33194,
+   "name": "Hoi An",
+   "osm": {
+    "class": "place",
+    "id": 110506070,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Car-free old town lanes, lantern boats and an easy beach a short ride away."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hạ Long Bay, Quang Ninh City, Vietnam",
+   "lat": 20.90844,
+   "lon": 107.06828,
+   "name": "Ha Long Bay",
+   "osm": {
+    "class": "natural",
+    "id": 2707025319,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Overnight cruises with kayaking and caves feel like an adventure without long walks."
+  },
+  {
+   "area": "An Giang Province",
+   "geocoded_as": "Phú Quốc, Đặc khu Thổ Châu, An Giang Province, 92515, Vietnam",
+   "lat": 10.22879,
+   "lon": 104.01436,
+   "name": "Phu Quoc",
+   "osm": {
+    "class": "boundary",
+    "id": 7135978,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Calm water, long beaches and resorts with pools for slower family days."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Đà Nẵng, Vietnam",
+   "lat": 16.0685,
+   "lon": 108.22402,
+   "name": "Da Nang",
+   "osm": {
+    "class": "boundary",
+    "id": 1891418,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A city beach with lifeguards, plus the Marble Mountains caves to explore."
+  },
+  {
+   "area": "Ninh Bình Province",
+   "geocoded_as": "Hoa Lư Ward, Ninh Bình Province, Vietnam",
+   "lat": 20.25725,
+   "lon": 105.97189,
+   "name": "Ninh Binh",
+   "osm": {
+    "class": "boundary",
+    "id": 19539208,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Rowing boats through limestone karsts and flat cycling paths between rice fields."
+  },
+  {
+   "area": "Lâm Đồng Province",
+   "geocoded_as": "Da Lat, Lâm Đồng Province, 02633, Vietnam",
+   "lat": 11.94024,
+   "lon": 108.43758,
+   "name": "Da Lat",
+   "osm": {
+    "class": "place",
+    "id": 369486906,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Cool highland air, flower gardens and a lake to ride around by bike."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Vietnam",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in vietnam with family and kids",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "vietnam-with-kids",
+ "source_hash": "8285ea3ea46afe63",
+ "suggested_page": "best-places-to-visit-in-vietnam-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Vietnam with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:38:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   7.6920852,
+   23.3926918,
+   102.1438643,
+   114.8572578
+  ],
+  "region_query": "Vietnam",
+  "status": "verified"
+ }
+}

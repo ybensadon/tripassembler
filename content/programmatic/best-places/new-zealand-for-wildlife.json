@@ -1,0 +1,166 @@
+{
+ "best_season": "November to March for penguins, seabirds and calmer seas.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for wildlife",
+ "criterion_noun": "a wildlife trip",
+ "destination": "New Zealand",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kaikoura, Otago Peninsula, Stewart Island, Akaroa, Tiritiri Matangi and Ulva Island. Kaikoura comes first: Whales, dolphins and seals.",
+   "question": "What are the best places in New Zealand for wildlife?"
+  },
+  {
+   "answer": "November to March for penguins, seabirds and calmer seas.",
+   "question": "When is the best time to visit New Zealand for wildlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,292 km (803 mi) apart, between Stewart Island and Tiritiri Matangi. Stewart Island and Ulva Island are the closest pair, about 20 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in New Zealand?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom New Zealand plan made for a wildlife trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to New Zealand for wildlife?"
+  }
+ ],
+ "h1": "Best Places in New Zealand for Wildlife",
+ "intro": "New Zealand's wildlife is mostly birds and marine life, from albatrosses to dolphins.",
+ "kind": "best-places",
+ "meta_description": "Best Places in New Zealand for Wildlife: Kaikoura, Otago Peninsula, Stewart Island and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/new-zealand-for-wildlife",
+ "places": [
+  {
+   "area": "Canterbury",
+   "geocoded_as": "Kaikōura, Kaikōura District, Canterbury, 7300, New Zealand",
+   "lat": -42.4006,
+   "lon": 173.68114,
+   "name": "Kaikoura",
+   "osm": {
+    "class": "place",
+    "id": 205039578,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Whales, dolphins and seals."
+  },
+  {
+   "area": "Otago",
+   "geocoded_as": "Muaupoko / Otago Peninsula, Dunedin City, Otago, New Zealand",
+   "lat": -45.84119,
+   "lon": 170.66415,
+   "name": "Otago Peninsula",
+   "osm": {
+    "class": "natural",
+    "id": 10786752,
+    "kind": "peninsula",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Albatrosses and yellow-eyed penguins."
+  },
+  {
+   "area": "Southland",
+   "geocoded_as": "Rakiura National Park, Southland, New Zealand",
+   "lat": -46.98667,
+   "lon": 167.88211,
+   "name": "Stewart Island",
+   "osm": {
+    "class": "boundary",
+    "id": 8161791,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Kiwi in the wild."
+  },
+  {
+   "area": "Canterbury",
+   "geocoded_as": "Akaroa, Banks Peninsula Community, Christchurch City, Canterbury, New Zealand",
+   "lat": -43.80432,
+   "lon": 172.96783,
+   "name": "Akaroa",
+   "osm": {
+    "class": "boundary",
+    "id": 2726039,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Hector's dolphins in the harbor."
+  },
+  {
+   "area": "Auckland",
+   "geocoded_as": "Tiritiri Matangi Island, Hibiscus and Bays, Auckland, New Zealand",
+   "lat": -36.60015,
+   "lon": 174.88923,
+   "name": "Tiritiri Matangi",
+   "osm": {
+    "class": "place",
+    "id": 8536553,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A predator-free bird sanctuary."
+  },
+  {
+   "area": "Southland",
+   "geocoded_as": "Ulva Island, Southland, New Zealand",
+   "lat": -46.93148,
+   "lon": 168.13394,
+   "name": "Ulva Island",
+   "osm": {
+    "class": "place",
+    "id": 8161790,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Rare birds close to Stewart Island."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "New Zealand"
+ },
+ "primary_query": "best places in new zealand for wildlife",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "new-zealand-for-wildlife",
+ "source_hash": "8a93f383b0921ecc",
+ "suggested_page": "best-places-to-visit-in-new-zealand-for-wildlife",
+ "supporting_queries": [],
+ "title": "Best Places in New Zealand for Wildlife | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:57:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -52.8213687,
+   -29.0303303,
+   -179.059153,
+   179.3643594
+  ],
+  "region_query": "New Zealand",
+  "status": "verified"
+ }
+}

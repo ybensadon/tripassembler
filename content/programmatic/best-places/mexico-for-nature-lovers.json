@@ -1,0 +1,166 @@
+{
+ "best_season": "November to April for dry weather; winter for whales and butterflies.",
+ "country": "Mexico",
+ "country_codes": [
+  "mx"
+ ],
+ "criterion": "nature-scenic",
+ "criterion_label": "for nature lovers",
+ "criterion_noun": "nature lovers",
+ "destination": "Mexico",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Sian Ka'an Biosphere Reserve, Copper Canyon, Monarch Butterfly Biosphere Reserve, Bacalar, Sumidero Canyon and Loreto. Sian Ka'an Biosphere Reserve comes first: Lagoons and mangroves.",
+   "question": "What are the best places in Mexico for nature lovers?"
+  },
+  {
+   "answer": "November to April for dry weather; winter for whales and butterflies.",
+   "question": "When is the best time to visit Mexico for nature lovers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,529 km (1,571 mi) apart, between Sian Ka'an Biosphere Reserve and Loreto. Sian Ka'an Biosphere Reserve and Bacalar are the closest pair, about 127 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mexico?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mexico plan made for nature lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mexico for nature lovers?"
+  }
+ ],
+ "h1": "Best Places in Mexico for Nature Lovers",
+ "intro": "Mexico's nature ranges from cenotes and reefs to canyons and butterfly forests.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Mexico for Nature Lovers: Sian Ka'an Biosphere Reserve, Copper Canyon and more, with why each fits, a map and when to go.",
+ "path": "/best-places/mexico-for-nature-lovers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Sian Ka'an, Mexico",
+   "lat": 19.60407,
+   "lon": -87.6258,
+   "name": "Sian Ka'an Biosphere Reserve",
+   "osm": {
+    "class": "boundary",
+    "id": 7771089,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Lagoons and mangroves."
+  },
+  {
+   "area": "Chihuahua",
+   "geocoded_as": "Copper Canyon, Ruta Panoramica, Bacajipara, Urique, Chihuahua, Mexico",
+   "lat": 27.49698,
+   "lon": -107.80939,
+   "name": "Copper Canyon",
+   "osm": {
+    "class": "tourism",
+    "id": 2292398492,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A huge canyon system, best seen from the Chepe train."
+  },
+  {
+   "area": "Oaxaca",
+   "geocoded_as": "El Rosario, San Sebastián Tutla, Oaxaca, 71323, Mexico",
+   "lat": 17.04444,
+   "lon": -96.69167,
+   "name": "Monarch Butterfly Biosphere Reserve",
+   "osm": {
+    "class": "place",
+    "id": 458609004,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Butterflies in winter."
+  },
+  {
+   "area": "Quintana Roo",
+   "geocoded_as": "Bacalar, Quintana Roo, Mexico",
+   "lat": 18.94079,
+   "lon": -88.61643,
+   "name": "Bacalar",
+   "osm": {
+    "class": "boundary",
+    "id": 5961441,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A lagoon of many colors."
+  },
+  {
+   "area": "Chiapas",
+   "geocoded_as": "Cañón del Sumidero, Tuxtla Gutiérrez, Chiapas, Mexico",
+   "lat": 16.82443,
+   "lon": -93.06798,
+   "name": "Sumidero Canyon",
+   "osm": {
+    "class": "natural",
+    "id": 353313633,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Boat rides through a canyon."
+  },
+  {
+   "area": "Baja California Sur",
+   "geocoded_as": "Loreto, Municipio de Loreto, Baja California Sur, 23880, Mexico",
+   "lat": 26.00979,
+   "lon": -111.34525,
+   "name": "Loreto",
+   "osm": {
+    "class": "place",
+    "id": 303081835,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Islands and whales in Baja."
+  }
+ ],
+ "plan": {
+  "interests": "nature, scenery",
+  "where": "Mexico"
+ },
+ "primary_query": "best places to visit in mexico for nature",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "mexico-for-nature-lovers",
+ "source_hash": "3c43f8fd1c6ee3b1",
+ "suggested_page": "best-places-to-visit-in-mexico-for-nature-lovers",
+ "supporting_queries": [],
+ "title": "Best Places in Mexico for Nature Lovers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:12+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   14.3811832,
+   32.7187133,
+   -118.599188,
+   -86.493266
+  ],
+  "region_query": "Mexico",
+  "status": "verified"
+ }
+}

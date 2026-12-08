@@ -1,0 +1,166 @@
+{
+ "best_season": "December is cold and short on daylight, with Christmas markets and cozy pubs.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Ireland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dublin, Galway, Kilkenny, Killarney, Cork and Cliffs of Moher. Dublin comes first: Christmas lights, markets and pubs.",
+   "question": "What are the best places to visit in Ireland in December?"
+  },
+  {
+   "answer": "December is cold and short on daylight, with Christmas markets and cozy pubs.",
+   "question": "What is Ireland like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 261 km (162 mi) apart, between Dublin and Killarney. Galway and Cliffs of Moher are the closest pair, about 44 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ireland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ireland plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ireland in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Ireland in December",
+ "intro": "Ireland in December is about city lights, pubs with fires and wild winter coast.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Ireland in December: Dublin, Galway, Kilkenny and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/ireland-in-december",
+ "places": [
+  {
+   "area": "Leinster",
+   "geocoded_as": "Dublin, County Dublin, Leinster, Ireland",
+   "lat": 53.34938,
+   "lon": -6.26056,
+   "name": "Dublin",
+   "osm": {
+    "class": "boundary",
+    "id": 1109531,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Christmas lights, markets and pubs."
+  },
+  {
+   "area": "Connacht",
+   "geocoded_as": "Galway, County Galway, Connacht, Ireland",
+   "lat": 53.27441,
+   "lon": -9.04906,
+   "name": "Galway",
+   "osm": {
+    "class": "boundary",
+    "id": 1390623,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A Christmas market and traditional music."
+  },
+  {
+   "area": "Leinster",
+   "geocoded_as": "Kilkenny, County Kilkenny, Leinster, Ireland",
+   "lat": 52.65063,
+   "lon": -7.25144,
+   "name": "Kilkenny",
+   "osm": {
+    "class": "place",
+    "id": 5361973,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A medieval town with a castle."
+  },
+  {
+   "area": "Killarney Municipal District",
+   "geocoded_as": "Killarney, Killarney Municipal District, County Kerry, Munster, Ireland",
+   "lat": 52.05957,
+   "lon": -9.50532,
+   "name": "Killarney",
+   "osm": {
+    "class": "place",
+    "id": 14579951,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lakes and mountains near town."
+  },
+  {
+   "area": "Munster",
+   "geocoded_as": "Cork, County Cork, Munster, Ireland",
+   "lat": 51.89851,
+   "lon": -8.47264,
+   "name": "Cork",
+   "osm": {
+    "class": "boundary",
+    "id": 11797890,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Food markets and lively streets."
+  },
+  {
+   "area": "West Clare Municipal District",
+   "geocoded_as": "Cliffs of Moher, Ballysteen ED, West Clare Municipal District, County Clare, Munster, Ireland",
+   "lat": 52.95955,
+   "lon": -9.44401,
+   "name": "Cliffs of Moher",
+   "osm": {
+    "class": "natural",
+    "id": 228848010,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Wild winter views."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Ireland"
+ },
+ "primary_query": "best places to visit in ireland in december",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "ireland-in-december",
+ "source_hash": "7e3830b0e77dce9e",
+ "suggested_page": "best-places-to-visit-in-ireland-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Ireland in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:48:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   51.222,
+   55.636,
+   -11.0133788,
+   -5.6582363
+  ],
+  "region_query": "Ireland",
+  "status": "verified"
+ }
+}

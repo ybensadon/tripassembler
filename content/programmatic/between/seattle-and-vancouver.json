@@ -1,0 +1,381 @@
+{
+ "best_season": "May to September.",
+ "country": "United States",
+ "country_codes": [
+  "us",
+  "ca"
+ ],
+ "end": {
+  "country_code": "ca",
+  "geocoded_as": "Vancouver, Metro Vancouver Regional District, British Columbia, Canada",
+  "label": "Vancouver",
+  "lat": 49.26087,
+  "lon": -123.11395,
+  "name": "Vancouver",
+  "osm": {
+   "id": 1852574,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Seattle, good stops are Edmonds, Everett, La Conner, Chuckanut Drive and Bellingham. Edmonds comes first: a ferry town with a waterfront and beach walk.",
+   "question": "What are the best stops between Seattle and Vancouver?"
+  },
+  {
+   "answer": "The most direct road route is about 227 km (141 mi), roughly 3 h of driving without traffic or breaks. With every stop on this page it becomes about 257 km (160 mi) and 4 h 15 min of driving.",
+   "question": "How long is the drive from Seattle to Vancouver?"
+  },
+  {
+   "answer": "On this route, La Conner is the stop closest to halfway, about 122 km (76 mi) from Seattle by road.",
+   "question": "What is halfway between Seattle and Vancouver?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to drive from Seattle to Vancouver?"
+  },
+  {
+   "answer": "Yes. Start from Seattle, set Vancouver as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Seattle to Vancouver road trip?"
+  }
+ ],
+ "h1": "Best Places to Stop Between Seattle and Vancouver",
+ "intro": "The drive from Seattle to Vancouver passes islands, bays and farm towns.",
+ "kind": "between",
+ "meta_description": "Best Places to Stop Between Seattle and Vancouver: Edmonds, Everett, La Conner and more. About 257 km with every stop, each leg mapped with drive times.",
+ "path": "/between/seattle-and-vancouver",
+ "plan": {
+  "interests": "Road trip with stops: Edmonds, Everett, La Conner, Chuckanut Drive",
+  "origin": "Seattle",
+  "travel_mode": "drive",
+  "where": "Vancouver"
+ },
+ "primary_query": "best places to stop between seattle and vancouver",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Blaine",
+   "reason": "detour 6008 km off the A-to-B route (limit 56 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 227002,
+  "direct_duration_s": 10822,
+  "distance_m": 256928,
+  "duration_s": 15191,
+  "geometry": [
+   [
+    -122.3295,
+    47.6037
+   ],
+   [
+    -122.3158,
+    47.7783
+   ],
+   [
+    -122.3465,
+    47.7795
+   ],
+   [
+    -122.3775,
+    47.8106
+   ],
+   [
+    -122.3136,
+    47.7995
+   ],
+   [
+    -122.2635,
+    47.8295
+   ],
+   [
+    -122.1959,
+    47.9322
+   ],
+   [
+    -122.2127,
+    47.9793
+   ],
+   [
+    -122.1854,
+    47.9817
+   ],
+   [
+    -122.1738,
+    48.0
+   ],
+   [
+    -122.1927,
+    48.1751
+   ],
+   [
+    -122.2204,
+    48.2214
+   ],
+   [
+    -122.334,
+    48.3412
+   ],
+   [
+    -122.4221,
+    48.3412
+   ],
+   [
+    -122.4439,
+    48.399
+   ],
+   [
+    -122.494,
+    48.3917
+   ],
+   [
+    -122.4712,
+    48.4112
+   ],
+   [
+    -122.4713,
+    48.4474
+   ],
+   [
+    -122.4439,
+    48.446
+   ],
+   [
+    -122.4443,
+    48.5609
+   ],
+   [
+    -122.4222,
+    48.5654
+   ],
+   [
+    -122.4228,
+    48.5994
+   ],
+   [
+    -122.4897,
+    48.6487
+   ],
+   [
+    -122.4837,
+    48.6656
+   ],
+   [
+    -122.5038,
+    48.7284
+   ],
+   [
+    -122.4788,
+    48.7549
+   ],
+   [
+    -122.5864,
+    48.8577
+   ],
+   [
+    -122.5904,
+    48.888
+   ],
+   [
+    -122.7528,
+    48.9984
+   ],
+   [
+    -122.8416,
+    49.0879
+   ],
+   [
+    -123.0017,
+    49.0907
+   ],
+   [
+    -123.0647,
+    49.1131
+   ],
+   [
+    -123.0865,
+    49.1313
+   ],
+   [
+    -123.087,
+    49.1705
+   ],
+   [
+    -123.1296,
+    49.2044
+   ],
+   [
+    -123.1139,
+    49.2611
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 27831,
+    "duration_s": 1630,
+    "from": "Seattle",
+    "to": "Edmonds"
+   },
+   {
+    "distance_m": 30024,
+    "duration_s": 1836,
+    "from": "Edmonds",
+    "to": "Everett"
+   },
+   {
+    "distance_m": 64141,
+    "duration_s": 3348,
+    "from": "Everett",
+    "to": "La Conner"
+   },
+   {
+    "distance_m": 39658,
+    "duration_s": 2798,
+    "from": "La Conner",
+    "to": "Chuckanut Drive"
+   },
+   {
+    "distance_m": 12114,
+    "duration_s": 1021,
+    "from": "Chuckanut Drive",
+    "to": "Bellingham"
+   },
+   {
+    "distance_m": 83160,
+    "duration_s": 4559,
+    "from": "Bellingham",
+    "to": "Vancouver"
+   }
+  ]
+ },
+ "selection_tier": "deferred",
+ "slug": "seattle-and-vancouver",
+ "source_hash": "9d1b6447455dcf26",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Seattle, King County, Washington, United States",
+  "label": "Seattle",
+  "lat": 47.60383,
+  "lon": -122.33006,
+  "name": "Seattle",
+  "osm": {
+   "id": 237385,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Washington",
+   "detour_m": 11121,
+   "geocoded_as": "Edmonds, Snohomish County, Washington, United States",
+   "lat": 47.81057,
+   "lon": -122.3775,
+   "name": "Edmonds",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 237658,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A ferry town with a waterfront and beach walk."
+  },
+  {
+   "area": "Washington",
+   "detour_m": 2629,
+   "geocoded_as": "Everett, Snohomish County, Washington, United States",
+   "lat": 47.97934,
+   "lon": -122.2127,
+   "name": "Everett",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 237659,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A waterfront city with a marina and the Boeing factory tour."
+  },
+  {
+   "area": "Washington",
+   "detour_m": 21345,
+   "geocoded_as": "La Conner, Skagit County, Washington, United States",
+   "lat": 48.39189,
+   "lon": -122.49425,
+   "name": "La Conner",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 237861,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Tulip fields in spring and a small waterfront village."
+  },
+  {
+   "area": "Washington",
+   "detour_m": 4158,
+   "geocoded_as": "Chuckanut, Whatcom County, Washington, United States",
+   "lat": 48.66566,
+   "lon": -122.48378,
+   "name": "Chuckanut Drive",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 150938985,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A coastal road with views over the San Juan Islands."
+  },
+  {
+   "area": "Washington",
+   "detour_m": 420,
+   "geocoded_as": "Bellingham, Whatcom County, Washington, United States",
+   "lat": 48.7544,
+   "lon": -122.47884,
+   "name": "Bellingham",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 237440,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A college town with breweries and a bay."
+  }
+ ],
+ "suggested_page": "seattle-to-vancouver-road-trip",
+ "supporting_queries": [
+  "is the drive from seattle to vancouver scenic"
+ ],
+ "title": "Best Places to Stop Between Seattle and Vancouver | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:13:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:13:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

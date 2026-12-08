@@ -1,0 +1,166 @@
+{
+ "best_season": "Late June to September, when the huts are open.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Dolomites",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tre Cime di Lavaredo, Seceda, Alpe di Siusi, Lago di Braies, Val di Funes and Cinque Torri. Tre Cime di Lavaredo comes first: a loop around three huge peaks.",
+   "question": "What are the best towns in the Dolomites for hiking?"
+  },
+  {
+   "answer": "Late June to September, when the huts are open.",
+   "question": "When is the best time to visit Dolomites for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 52 km (32 mi) apart, between Tre Cime di Lavaredo and Alpe di Siusi. Seceda and Val di Funes are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Dolomites?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Dolomites plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Dolomites for hiking?"
+  }
+ ],
+ "h1": "Best Towns in the Dolomites for Hiking",
+ "intro": "The Dolomites are made for hiking, with jagged peaks, high meadows and mountain huts.",
+ "kind": "best-places",
+ "meta_description": "Best Towns in the Dolomites for Hiking: Tre Cime di Lavaredo, Seceda, Alpe di Siusi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/dolomites-for-hikers",
+ "places": [
+  {
+   "area": "Veneto",
+   "geocoded_as": "Tre Cime di Lavaredo - Drei Zinnen, Auronzo di Cadore, Pustertal - Val Pusteria, Belluno, Veneto, 32041, Italy",
+   "lat": 46.61775,
+   "lon": 12.29539,
+   "name": "Tre Cime di Lavaredo",
+   "osm": {
+    "class": "natural",
+    "id": 177435733,
+    "kind": "bare_rock",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A loop around three huge peaks."
+  },
+  {
+   "area": "Trentino – Alto Adige/Südtirol",
+   "geocoded_as": "Secëda - Monte Seceda, Santa Cristina Gherdëina - St. Christina in Gröden - Santa Cristina Valgardena, Salten-Schlern - Salto-Sciliar, South Tyrol, Trentino – Alto Adige/Südtirol, 39047, Italy",
+   "lat": 46.60059,
+   "lon": 11.72578,
+   "name": "Seceda",
+   "osm": {
+    "class": "natural",
+    "id": 457032496,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A grassy ridge with sharp views."
+  },
+  {
+   "area": "Trentino – Alto Adige/Südtirol",
+   "geocoded_as": "Seiser Alm - Mont de Sëuc - Alpe di Siusi, Kastelruth - Castelrotto, Salten-Schlern - Salto-Sciliar, South Tyrol, Trentino – Alto Adige/Südtirol, Italy",
+   "lat": 46.53106,
+   "lon": 11.62471,
+   "name": "Alpe di Siusi",
+   "osm": {
+    "class": "landuse",
+    "id": 3205367,
+    "kind": "meadow",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Europe's largest high meadow."
+  },
+  {
+   "area": "Trentino – Alto Adige/Südtirol",
+   "geocoded_as": "Pragser Wildsee - Lago di Braies, Prags - Braies, Pustertal - Val Pusteria, South Tyrol, Trentino – Alto Adige/Südtirol, Italy",
+   "lat": 46.69472,
+   "lon": 12.08584,
+   "name": "Lago di Braies",
+   "osm": {
+    "class": "water",
+    "id": 14517899,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A lake loop at the foot of cliffs."
+  },
+  {
+   "area": "Trentino – Alto Adige/Südtirol",
+   "geocoded_as": "Villnöß - Funes, Eisacktal - Valle Isarco, South Tyrol, Trentino – Alto Adige/Südtirol, Italy",
+   "lat": 46.6451,
+   "lon": 11.69684,
+   "name": "Val di Funes",
+   "osm": {
+    "class": "boundary",
+    "id": 47277,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Valley trails with church views."
+  },
+  {
+   "area": "Veneto",
+   "geocoded_as": "Cinque Torri, Cortina d'Ampezzo, Belluno, Veneto, 32043, Italy",
+   "lat": 46.50922,
+   "lon": 12.05179,
+   "name": "Cinque Torri",
+   "osm": {
+    "class": "place",
+    "id": 899333323,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Five towers and wartime trails."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Dolomites, Italy"
+ },
+ "primary_query": "best towns in dolomites for hiking",
+ "query_source": "autocomplete",
+ "region": "Dolomites",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "dolomites-for-hikers",
+ "source_hash": "2a2655a50c752e67",
+ "suggested_page": "best-places-to-visit-in-dolomites-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Towns in the Dolomites for Hiking | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:46:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.7731226,
+   46.8160366,
+   11.3887057,
+   12.5475598
+  ],
+  "region_query": "Dolomites",
+  "status": "verified"
+ }
+}

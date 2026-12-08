@@ -1,0 +1,165 @@
+{
+ "best_season": "July and August for warm beaches; September for quieter roads and harvest food.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Prince Edward Island",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Charlottetown, Cavendish, Prince Edward Island National Park, Summerside, North Rustico and Souris. Charlottetown comes first: a small capital with a lively waterfront.",
+   "question": "What are the best places to visit in Prince Edward Island?"
+  },
+  {
+   "answer": "July and August for warm beaches; September for quieter roads and harvest food.",
+   "question": "When is the best time to visit Prince Edward Island?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 118 km (73 mi) apart, between Summerside and Souris. Cavendish and North Rustico are the closest pair, about 6 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Prince Edward Island?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Prince Edward Island plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Prince Edward Island?"
+  }
+ ],
+ "h1": "Best Places to Visit in Prince Edward Island",
+ "intro": "Prince Edward Island packs red cliffs, beaches and fishing villages into an easy road-trip loop.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Prince Edward Island: Charlottetown, Cavendish and more, with why each fits, a map and when to go.",
+ "path": "/best-places/prince-edward-island",
+ "places": [
+  {
+   "area": "Prince Edward Island",
+   "geocoded_as": "Charlottetown, Queens County, Prince Edward Island, Canada",
+   "lat": 46.23542,
+   "lon": -63.12654,
+   "name": "Charlottetown",
+   "osm": {
+    "class": "boundary",
+    "id": 12033603,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A small capital with a lively waterfront."
+  },
+  {
+   "area": "Prince Edward Island",
+   "geocoded_as": "Cavendish, Resort Municipality of Stanley Bridge, Hope River, Bayview, Cavendish and North Rustico, Queens County, Prince Edward Island, Canada",
+   "lat": 46.49125,
+   "lon": -63.3785,
+   "name": "Cavendish",
+   "osm": {
+    "class": "boundary",
+    "id": 12030484,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Beaches and the Green Gables house."
+  },
+  {
+   "area": "Prince Edward Island",
+   "geocoded_as": "Prince Edward Island National Park, Blooming Point, Rural Municipality of North Shore, Resort Municipality of Stanley Bridge, Hope River, Bayview, Cavendish and North Rustico, Queens County, Prince Edward Island, Canada",
+   "lat": 46.41462,
+   "lon": -63.01066,
+   "name": "Prince Edward Island National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 10351694,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Dunes and red cliffs along the north shore."
+  },
+  {
+   "area": "Prince Edward Island",
+   "geocoded_as": "Summerside, City of Summerside, Prince County, Prince Edward Island, Canada",
+   "lat": 46.39426,
+   "lon": -63.78924,
+   "name": "Summerside",
+   "osm": {
+    "class": "boundary",
+    "id": 12139898,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A quieter harbor town with a boardwalk."
+  },
+  {
+   "area": "Prince Edward Island",
+   "geocoded_as": "North Rustico, Town of North Rustico, Queens County, Prince Edward Island, C0A 1X0, Canada",
+   "lat": 46.45834,
+   "lon": -63.31306,
+   "name": "North Rustico",
+   "osm": {
+    "class": "boundary",
+    "id": 12030494,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A fishing village with a harbor walk."
+  },
+  {
+   "area": "Prince Edward Island",
+   "geocoded_as": "Souris, Rural Municipality of Eastern Kings, Kings County, Prince Edward Island, C0A 2B0, Canada",
+   "lat": 46.35653,
+   "lon": -62.25043,
+   "name": "Souris",
+   "osm": {
+    "class": "boundary",
+    "id": 11984052,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The eastern end of the island, near quiet beaches."
+  }
+ ],
+ "plan": {
+  "where": "Prince Edward Island, Canada"
+ },
+ "primary_query": "best places to visit in prince edward island",
+ "query_source": "autocomplete",
+ "region": "Prince Edward Island",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "prince-edward-island",
+ "source_hash": "f30f092e2048a172",
+ "suggested_page": "best-places-to-visit-in-prince-edward-island",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Prince Edward Island | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:40:08+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.8494597,
+   47.6024791,
+   -64.5519125,
+   -61.3993669
+  ],
+  "region_query": "Prince Edward Island",
+  "status": "verified"
+ }
+}

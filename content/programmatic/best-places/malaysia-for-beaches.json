@@ -1,0 +1,166 @@
+{
+ "best_season": "November to April for the west; March to October for the east.",
+ "country": "Malaysia",
+ "country_codes": [
+  "my"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Malaysia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Langkawi, Perhentian Islands, Tioman Island, Redang, Pangkor and Sipadan. Langkawi comes first: Easy island beaches.",
+   "question": "What are the best places in Malaysia for beaches?"
+  },
+  {
+   "answer": "November to April for the west; March to October for the east.",
+   "question": "When is the best time to visit Malaysia for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,094 km (1,301 mi) apart, between Langkawi and Sipadan. Perhentian Islands and Redang are the closest pair, about 32 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malaysia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malaysia plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malaysia for beaches?"
+  }
+ ],
+ "h1": "Best Places in Malaysia for Beaches",
+ "intro": "Malaysia's beaches are mostly on islands, from Langkawi to the Perhentians.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Malaysia for Beaches: Langkawi, Perhentian Islands, Tioman Island and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malaysia-for-beaches",
+ "places": [
+  {
+   "area": "Kedah",
+   "geocoded_as": "Langkawi, Kedah, Malaysia",
+   "lat": 6.37004,
+   "lon": 99.79286,
+   "name": "Langkawi",
+   "osm": {
+    "class": "boundary",
+    "id": 4763405,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Easy island beaches."
+  },
+  {
+   "area": "Terengganu",
+   "geocoded_as": "Perhentian Islands, Fishermen’s Village, Besut, Terengganu, Malaysia",
+   "lat": 5.90289,
+   "lon": 102.75575,
+   "name": "Perhentian Islands",
+   "osm": {
+    "class": "place",
+    "id": 5641990,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Clear water and snorkeling."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Tioman, Rompin, Pahang, Malaysia",
+   "lat": 2.80651,
+   "lon": 104.17213,
+   "name": "Tioman Island",
+   "osm": {
+    "class": "boundary",
+    "id": 12333027,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Jungle and beaches."
+  },
+  {
+   "area": "Terengganu",
+   "geocoded_as": "Redang Island, Pulau Redang, Kuala Nerus, Terengganu, Malaysia",
+   "lat": 5.78342,
+   "lon": 103.01408,
+   "name": "Redang",
+   "osm": {
+    "class": "place",
+    "id": 3405489,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "White sand and reefs."
+  },
+  {
+   "area": "Sarawak",
+   "geocoded_as": "Pangkor, Kampung Tanjung Sap, Gedong, Samarahan Division, Sarawak, Malaysia",
+   "lat": 1.33806,
+   "lon": 110.66607,
+   "name": "Pangkor",
+   "osm": {
+    "class": "place",
+    "id": 13741486003,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Quiet island beaches."
+  },
+  {
+   "area": "Sabah",
+   "geocoded_as": "Sipadan, Jalan Causeway, Semporna, Tawau Division, Sabah, 91307, Malaysia",
+   "lat": 4.47922,
+   "lon": 118.61355,
+   "name": "Sipadan",
+   "osm": {
+    "class": "tourism",
+    "id": 1662267922,
+    "kind": "hotel",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Famous dive island."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Malaysia"
+ },
+ "primary_query": "best places to visit in malaysia for beaches",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "malaysia-for-beaches",
+ "source_hash": "f295a49c5b9d1002",
+ "suggested_page": "best-places-to-visit-in-malaysia-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Places in Malaysia for Beaches | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:00:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   0.8538205,
+   8.3801468,
+   98.7365109,
+   119.4699634
+  ],
+  "region_query": "Malaysia",
+  "status": "verified"
+ }
+}

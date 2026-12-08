@@ -1,0 +1,165 @@
+{
+ "best_season": "November to March, when days are warm rather than very hot.",
+ "country": "United Arab Emirates",
+ "country_codes": [
+  "ae"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "United Arab Emirates",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dubai, Abu Dhabi, Al Ain, Jebel Jais, Liwa Oasis and Sharjah. Dubai comes first: Big towers, old souks and the creek.",
+   "question": "What are the best places to visit in the United Arab Emirates?"
+  },
+  {
+   "answer": "November to March, when days are warm rather than very hot.",
+   "question": "When is the best time to visit United Arab Emirates?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 381 km (237 mi) apart, between Jebel Jais and Liwa Oasis. Jebel Jais and Sharjah are the closest pair, about 98 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in United Arab Emirates?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom United Arab Emirates plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to United Arab Emirates?"
+  }
+ ],
+ "h1": "Best Places to Visit in the United Arab Emirates",
+ "intro": "The UAE packs skyscrapers, deserts and mountain roads into short drives.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in the United Arab Emirates: Dubai, Abu Dhabi, Al Ain and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/united-arab-emirates",
+ "places": [
+  {
+   "area": "Dubai Emirate",
+   "geocoded_as": "Dubai, Dubai Emirate, United Arab Emirates",
+   "lat": 25.07428,
+   "lon": 55.18856,
+   "name": "Dubai",
+   "osm": {
+    "class": "boundary",
+    "id": 4479752,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Big towers, old souks and the creek."
+  },
+  {
+   "area": "Abu Dhabi Emirate",
+   "geocoded_as": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "lat": 24.45384,
+   "lon": 54.3774,
+   "name": "Abu Dhabi",
+   "osm": {
+    "class": "boundary",
+    "id": 4479763,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A grand mosque and museums."
+  },
+  {
+   "area": "Abu Dhabi Emirate",
+   "geocoded_as": "Al Ain, Al Mu'tarid, Al Ain, Abu Dhabi Emirate, United Arab Emirates",
+   "lat": 24.22487,
+   "lon": 55.74522,
+   "name": "Al Ain",
+   "osm": {
+    "class": "place",
+    "id": 82799640,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Oases and a mountain drive."
+  },
+  {
+   "area": "Ras al-Khaimah Emirate",
+   "geocoded_as": "Jebel Jais Rainbow Trail. End of the trail, Ras al-Khaimah Emirate, United Arab Emirates",
+   "lat": 25.84675,
+   "lon": 56.09867,
+   "name": "Jebel Jais",
+   "osm": {
+    "class": "leisure",
+    "id": 10602955042,
+    "kind": "park",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The highest peak with a mountain road."
+  },
+  {
+   "area": "Abu Dhabi Emirate",
+   "geocoded_as": "Liwa, Mzeerʻah, Al Dhafrah Region, Abu Dhabi Emirate, United Arab Emirates",
+   "lat": 23.13583,
+   "lon": 53.7881,
+   "name": "Liwa Oasis",
+   "osm": {
+    "class": "place",
+    "id": 1253986403,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Huge dunes at the desert's edge."
+  },
+  {
+   "area": "Sharjah Emirate",
+   "geocoded_as": "Sharjah Emirate, United Arab Emirates",
+   "lat": 24.97607,
+   "lon": 56.2536,
+   "name": "Sharjah",
+   "osm": {
+    "class": "boundary",
+    "id": 3766486,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Museums and a heritage area."
+  }
+ ],
+ "plan": {
+  "where": "United Arab Emirates"
+ },
+ "primary_query": "best places to visit in united arab emirates",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "united-arab-emirates",
+ "source_hash": "c75fe95ab503f5d9",
+ "suggested_page": "best-places-to-visit-in-united-arab-emirates",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in the United Arab Emirates | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:42:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   22.6316214,
+   26.1517219,
+   51.4160714,
+   56.6024458
+  ],
+  "region_query": "United Arab Emirates",
+  "status": "verified"
+ }
+}

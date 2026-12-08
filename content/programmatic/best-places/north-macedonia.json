@@ -1,0 +1,165 @@
+{
+ "best_season": "June to September for the lake; spring and autumn for city walks.",
+ "country": "North Macedonia",
+ "country_codes": [
+  "mk"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "North Macedonia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ohrid, Skopje, Matka Canyon, Bitola, Mavrovo National Park and Kratovo. Ohrid comes first: a lake town with old churches and a waterfront.",
+   "question": "What are the best places to visit in North Macedonia?"
+  },
+  {
+   "answer": "June to September for the lake; spring and autumn for city walks.",
+   "question": "When is the best time to visit North Macedonia?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 157 km (97 mi) apart, between Ohrid and Kratovo. Skopje and Matka Canyon are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in North Macedonia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom North Macedonia plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to North Macedonia?"
+  }
+ ],
+ "h1": "Best Places to Visit in North Macedonia",
+ "intro": "North Macedonia pairs a clear lake with old churches, mountain parks and a lively capital.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in North Macedonia: Ohrid, Skopje, Matka Canyon and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/north-macedonia",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Ohrid, Municipality of Ohrid, 6000, North Macedonia",
+   "lat": 41.11702,
+   "lon": 20.80177,
+   "name": "Ohrid",
+   "osm": {
+    "class": "boundary",
+    "id": 6483644,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A lake town with old churches and a waterfront."
+  },
+  {
+   "area": "City of Skopje",
+   "geocoded_as": "Skopje, City of Skopje, North Macedonia",
+   "lat": 41.99609,
+   "lon": 21.4317,
+   "name": "Skopje",
+   "osm": {
+    "class": "boundary",
+    "id": 6966465,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An Ottoman bazaar and a fortress."
+  },
+  {
+   "area": "City of Skopje",
+   "geocoded_as": "Matka, Municipality of Saraj, City of Skopje, North Macedonia",
+   "lat": 41.96919,
+   "lon": 21.2865,
+   "name": "Matka Canyon",
+   "osm": {
+    "class": "boundary",
+    "id": 6943844,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Kayaking and caves just outside Skopje."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bitola, Municipality of Bitola, 7000, North Macedonia",
+   "lat": 41.0316,
+   "lon": 21.33025,
+   "name": "Bitola",
+   "osm": {
+    "class": "boundary",
+    "id": 6435563,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A pedestrian street and Roman ruins."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mavrovo, Municipality of Mavrovo and Rostusha, North Macedonia",
+   "lat": 41.65178,
+   "lon": 20.73581,
+   "name": "Mavrovo National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6891015,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Mountains and a lake for hiking."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kratovo, Municipality of Kratovo, 1360, North Macedonia",
+   "lat": 42.07926,
+   "lon": 22.18022,
+   "name": "Kratovo",
+   "osm": {
+    "class": "boundary",
+    "id": 6707990,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A town inside a volcanic crater with stone bridges."
+  }
+ ],
+ "plan": {
+  "where": "North Macedonia"
+ },
+ "primary_query": "best places to visit in north macedonia",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "north-macedonia",
+ "source_hash": "49f89b6323155da7",
+ "suggested_page": "best-places-to-visit-in-north-macedonia",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in North Macedonia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:41:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   40.852478,
+   42.3739044,
+   20.4529023,
+   23.0341407
+  ],
+  "region_query": "North Macedonia",
+  "status": "verified"
+ }
+}

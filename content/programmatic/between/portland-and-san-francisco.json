@@ -1,0 +1,372 @@
+{
+ "best_season": "May to October.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "San Francisco, California, United States",
+  "label": "San Francisco",
+  "lat": 37.78794,
+  "lon": -122.40752,
+  "name": "San Francisco",
+  "osm": {
+   "id": 111968,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Portland, good stops are Salem, Eugene, Mount Shasta, Redding and Sacramento. Salem comes first: Oregon's capital.",
+   "question": "What are the best stops between Portland and San Francisco?"
+  },
+  {
+   "answer": "The most direct road route is about 1,019 km (633 mi), roughly 12 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 1,134 km (704 mi) and 14 h 10 min of driving.",
+   "question": "How long is the drive from Portland to San Francisco?"
+  },
+  {
+   "answer": "On this route, Mount Shasta is the stop closest to halfway, about 612 km (380 mi) from Portland by road.",
+   "question": "What is halfway between Portland and San Francisco?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Portland to San Francisco into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Portland to San Francisco road trip?"
+  },
+  {
+   "answer": "May to October.",
+   "question": "When is the best time to drive from Portland to San Francisco?"
+  }
+ ],
+ "h1": "Places to Stop Between Portland and San Francisco",
+ "intro": "The inland route from Portland to San Francisco passes volcanoes, lakes and valleys.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Portland and San Francisco: Salem, Eugene, Mount Shasta and more. About 1,134 km with every stop, each leg mapped with drive times.",
+ "path": "/between/portland-and-san-francisco",
+ "plan": {
+  "interests": "Road trip with stops: Salem, Eugene, Mount Shasta, Redding",
+  "origin": "Portland",
+  "travel_mode": "drive",
+  "where": "San Francisco"
+ },
+ "primary_query": "places to stop between portland and san francisco",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Ashland",
+   "reason": "detour 6870 km off the A-to-B route (limit 254 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 1019248,
+  "direct_duration_s": 44097,
+  "distance_m": 1133581,
+  "duration_s": 51006,
+  "geometry": [
+   [
+    -122.6742,
+    45.5202
+   ],
+   [
+    -123.0337,
+    44.9393
+   ],
+   [
+    -123.095,
+    44.0505
+   ],
+   [
+    -123.0059,
+    43.9958
+   ],
+   [
+    -123.0134,
+    43.8672
+   ],
+   [
+    -123.0637,
+    43.7697
+   ],
+   [
+    -123.2178,
+    43.7126
+   ],
+   [
+    -123.3307,
+    43.4915
+   ],
+   [
+    -123.3684,
+    43.0901
+   ],
+   [
+    -123.238,
+    42.8933
+   ],
+   [
+    -123.3935,
+    42.6917
+   ],
+   [
+    -123.3626,
+    42.4899
+   ],
+   [
+    -122.9413,
+    42.4052
+   ],
+   [
+    -122.6731,
+    42.1949
+   ],
+   [
+    -122.5583,
+    41.8858
+   ],
+   [
+    -122.6367,
+    41.687
+   ],
+   [
+    -122.5345,
+    41.6449
+   ],
+   [
+    -122.3327,
+    41.3318
+   ],
+   [
+    -122.2008,
+    41.3615
+   ],
+   [
+    -122.3139,
+    41.35
+   ],
+   [
+    -122.2583,
+    41.2464
+   ],
+   [
+    -122.4411,
+    40.9634
+   ],
+   [
+    -122.3133,
+    40.773
+   ],
+   [
+    -122.3917,
+    40.5863
+   ],
+   [
+    -122.2216,
+    40.1749
+   ],
+   [
+    -122.18,
+    39.2087
+   ],
+   [
+    -121.7825,
+    38.7016
+   ],
+   [
+    -121.5442,
+    38.6698
+   ],
+   [
+    -121.4937,
+    38.5816
+   ],
+   [
+    -121.7298,
+    38.5444
+   ],
+   [
+    -122.0143,
+    38.3396
+   ],
+   [
+    -122.3303,
+    37.9609
+   ],
+   [
+    -122.2946,
+    37.8289
+   ],
+   [
+    -122.4076,
+    37.7884
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 74794,
+    "duration_s": 3873,
+    "from": "Portland",
+    "to": "Salem"
+   },
+   {
+    "distance_m": 107661,
+    "duration_s": 4955,
+    "from": "Salem",
+    "to": "Eugene"
+   },
+   {
+    "distance_m": 429127,
+    "duration_s": 19412,
+    "from": "Eugene",
+    "to": "Mount Shasta"
+   },
+   {
+    "distance_m": 123163,
+    "duration_s": 5703,
+    "from": "Mount Shasta",
+    "to": "Redding"
+   },
+   {
+    "distance_m": 259743,
+    "duration_s": 10636,
+    "from": "Redding",
+    "to": "Sacramento"
+   },
+   {
+    "distance_m": 139093,
+    "duration_s": 6426,
+    "from": "Sacramento",
+    "to": "San Francisco"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "portland-and-san-francisco",
+ "source_hash": "6c42239b4b1b8547",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Portland, Multnomah County, Oregon, United States",
+  "label": "Portland",
+  "lat": 45.52025,
+  "lon": -122.67419,
+  "name": "Portland",
+  "osm": {
+   "id": 186579,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Oregon",
+   "detour_m": 3612,
+   "geocoded_as": "Salem, Marion County, Oregon, United States",
+   "lat": 44.93916,
+   "lon": -123.03312,
+   "name": "Salem",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 186479,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Oregon's capital."
+  },
+  {
+   "area": "Oregon",
+   "detour_m": 7804,
+   "geocoded_as": "Eugene, Lane County, Oregon, United States",
+   "lat": 44.05051,
+   "lon": -123.09505,
+   "name": "Eugene",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 186706,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A college town with trails and markets."
+  },
+  {
+   "area": "California",
+   "detour_m": 45764,
+   "geocoded_as": "Mount Shasta, Siskiyou County, California, United States",
+   "lat": 41.4092,
+   "lon": -122.19486,
+   "name": "Mount Shasta",
+   "order": 3,
+   "osm": {
+    "class": "natural",
+    "id": 358799623,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "why": "A small town beneath the volcano."
+  },
+  {
+   "area": "California",
+   "detour_m": 4978,
+   "geocoded_as": "Redding, Shasta County, California, United States",
+   "lat": 40.58636,
+   "lon": -122.39168,
+   "name": "Redding",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 112503,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A river town with the Sundial Bridge."
+  },
+  {
+   "area": "California",
+   "detour_m": 52174,
+   "geocoded_as": "Sacramento, Sacramento County, California, United States",
+   "lat": 38.58106,
+   "lon": -121.49389,
+   "name": "Sacramento",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 6232940,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The state capital."
+  }
+ ],
+ "suggested_page": "portland-to-san-francisco-road-trip",
+ "supporting_queries": [
+  "best road trip from portland to san francisco"
+ ],
+ "title": "Places to Stop Between Portland and San Francisco | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:17:13+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:17:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

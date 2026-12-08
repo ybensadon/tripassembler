@@ -1,0 +1,166 @@
+{
+ "best_season": "April to October is the dry season.",
+ "country": "Indonesia",
+ "country_codes": [
+  "id"
+ ],
+ "criterion": "off-the-beaten-path",
+ "criterion_label": "off the beaten track",
+ "criterion_noun": "a quieter trip",
+ "destination": "Bali",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Sidemen, Munduk, Amed, Pemuteran, Balian and Tenganan. Sidemen comes first: Rice fields and weaving villages.",
+   "question": "What are the best places to visit in Bali off the beaten track?"
+  },
+  {
+   "answer": "April to October is the dry season.",
+   "question": "When is the best time to visit Bali off the beaten track?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 111 km (69 mi) apart, between Amed and Pemuteran. Sidemen and Tenganan are the closest pair, about 15 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bali?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bali plan made for a quieter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bali off the beaten track?"
+  }
+ ],
+ "h1": "Best Places to Visit in Bali Off the Beaten Track",
+ "intro": "Off the beaten path in Bali means quiet valleys, mountain lakes and black sand coasts.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Bali Off the Beaten Track: Sidemen, Munduk, Amed and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bali-off-the-beaten-path",
+ "places": [
+  {
+   "area": "Bali",
+   "geocoded_as": "Sidemen, Karangasem, Bali, Indonesia",
+   "lat": -8.48443,
+   "lon": 115.43867,
+   "name": "Sidemen",
+   "osm": {
+    "class": "boundary",
+    "id": 14264425,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Rice fields and weaving villages."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Munduk, Banjar, Buleleng, Bali, 81152, Indonesia",
+   "lat": -8.26837,
+   "lon": 115.07771,
+   "name": "Munduk",
+   "osm": {
+    "class": "boundary",
+    "id": 20447774,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Lakes and waterfalls in the hills."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Amed, Purwa Kerthi, Abang, Karangasem, Bali, 80852, Indonesia",
+   "lat": -8.33458,
+   "lon": 115.64094,
+   "name": "Amed",
+   "osm": {
+    "class": "place",
+    "id": 452909699,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Calm snorkeling on the east coast."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Pemuteran, Gerokgak, Buleleng, Bali, 81155, Indonesia",
+   "lat": -8.17338,
+   "lon": 114.64212,
+   "name": "Pemuteran",
+   "osm": {
+    "class": "boundary",
+    "id": 20447754,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Reefs and a quiet bay in the north."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Balian, Suraberata, Bali, 82162, Indonesia",
+   "lat": -8.5027,
+   "lon": 114.96435,
+   "name": "Balian",
+   "osm": {
+    "class": "natural",
+    "id": 2952600162,
+    "kind": "beach",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A surf beach in the west."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Tenganan, Manggis, Karangasem, Bali, 80871, Indonesia",
+   "lat": -8.47647,
+   "lon": 115.57222,
+   "name": "Tenganan",
+   "osm": {
+    "class": "boundary",
+    "id": 20447510,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A traditional village."
+  }
+ ],
+ "plan": {
+  "interests": "off the beaten path",
+  "where": "Bali, Indonesia"
+ },
+ "primary_query": "best places to visit in bali off the beaten track",
+ "query_source": "autocomplete",
+ "region": "Bali",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "bali-off-the-beaten-path",
+ "source_hash": "91d6a32fa4a6a48a",
+ "suggested_page": "best-places-to-visit-in-bali-off-the-beaten-path",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Bali Off the Beaten Track | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:04:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -9.0502287,
+   -7.4627963,
+   114.4126778,
+   115.8324222
+  ],
+  "region_query": "Bali",
+  "status": "verified"
+ }
+}

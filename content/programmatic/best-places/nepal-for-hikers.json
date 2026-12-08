@@ -1,0 +1,166 @@
+{
+ "best_season": "October to November and March to May.",
+ "country": "Nepal",
+ "country_codes": [
+  "np"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Nepal",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Namche Bazaar, Annapurna Base Camp, Langtang, Poon Hill, Manang and Gokyo. Namche Bazaar comes first: the Everest region.",
+   "question": "What are the best places in Nepal for hikers?"
+  },
+  {
+   "answer": "October to November and March to May.",
+   "question": "When is the best time to visit Nepal for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 304 km (189 mi) apart, between Namche Bazaar and Poon Hill. Namche Bazaar and Gokyo are the closest pair, about 17 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Nepal?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Nepal plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Nepal for hikers?"
+  }
+ ],
+ "h1": "Best Places in Nepal for Hikers",
+ "intro": "Nepal is a trekking country, with tea houses on trails below the Himalaya.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Nepal for Hikers: Namche Bazaar, Annapurna Base Camp, Langtang and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/nepal-for-hikers",
+ "places": [
+  {
+   "area": "Koshi Province",
+   "geocoded_as": "Namche Bazaar, Khumbu Pasang Lhamu, Solukhumbu, Koshi Province, 56002, Nepal",
+   "lat": 27.80417,
+   "lon": 86.7098,
+   "name": "Namche Bazaar",
+   "osm": {
+    "class": "place",
+    "id": 274016404,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The Everest region."
+  },
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Annapurna Base Camp, Annapurna-11, Annapurna, Kaski, Gandaki Province, Nepal",
+   "lat": 28.53072,
+   "lon": 83.87778,
+   "name": "Annapurna Base Camp",
+   "osm": {
+    "class": "place",
+    "id": 620058337,
+    "kind": "hamlet",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A sanctuary of peaks."
+  },
+  {
+   "area": "Bagamati Province",
+   "geocoded_as": "Langtang, Gosaikunda-04, Gosaikunda, Rasuwa, Bagamati Province, Nepal",
+   "lat": 28.21576,
+   "lon": 85.50898,
+   "name": "Langtang",
+   "osm": {
+    "class": "place",
+    "id": 976471702,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A valley close to Kathmandu."
+  },
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Poon Hill, Ghorepani, Annapurna, Myagdi, Gandaki Province, Nepal",
+   "lat": 28.40004,
+   "lon": 83.68954,
+   "name": "Poon Hill",
+   "osm": {
+    "class": "natural",
+    "id": 316997699,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A short trek with sunrise views."
+  },
+  {
+   "area": "Gandaki Province",
+   "geocoded_as": "Manang, Gandaki Province, 33500, Nepal",
+   "lat": 28.67184,
+   "lon": 84.17089,
+   "name": "Manang",
+   "osm": {
+    "class": "boundary",
+    "id": 4588152,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Annapurna Circuit."
+  },
+  {
+   "area": "Koshi Province",
+   "geocoded_as": "Gokyo, Khumbupasanglahmu-04, Khumbu Pasang Lhamu, Solukhumbu, Koshi Province, Nepal",
+   "lat": 27.95409,
+   "lon": 86.69459,
+   "name": "Gokyo",
+   "osm": {
+    "class": "place",
+    "id": 419103128,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Turquoise lakes."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Nepal"
+ },
+ "primary_query": "best places in nepal for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "nepal-for-hikers",
+ "source_hash": "b338e1a08f666459",
+ "suggested_page": "best-places-to-visit-in-nepal-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Nepal for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:02:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   26.3477581,
+   30.446945,
+   80.0570812,
+   88.2015257
+  ],
+  "region_query": "Nepal",
+  "status": "verified"
+ }
+}

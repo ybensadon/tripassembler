@@ -1,0 +1,165 @@
+{
+ "best_season": "May to October for lakes and mountains; late November and December for Christmas markets.",
+ "country": "Germany",
+ "country_codes": [
+  "de"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Bavaria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Munich, Neuschwanstein Castle, Rothenburg ob der Tauber, Berchtesgaden, Bamberg and Garmisch-Partenkirchen. Munich comes first: Beer gardens, art museums and the English Garden in one city.",
+   "question": "Prettiest cities and towns in Bavaria?"
+  },
+  {
+   "answer": "May to October for lakes and mountains; late November and December for Christmas markets.",
+   "question": "When is the best time to visit Bavaria?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 295 km (183 mi) apart, between Berchtesgaden and Bamberg. Neuschwanstein Castle and Garmisch-Partenkirchen are the closest pair, about 27 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bavaria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bavaria plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bavaria?"
+  }
+ ],
+ "h1": "Prettiest Cities and Towns in Bavaria",
+ "intro": "Bavaria mixes Alpine lakes, fairy-tale castles and old walled towns, all linked by good roads and trains.",
+ "kind": "best-places",
+ "meta_description": "Prettiest Cities and Towns in Bavaria: Munich, Neuschwanstein Castle and more, with why each fits, a map and when to go.",
+ "path": "/best-places/bavaria",
+ "places": [
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Munich, Bavaria, Germany",
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "osm": {
+    "class": "boundary",
+    "id": 62428,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Beer gardens, art museums and the English Garden in one city."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Neuschwanstein Castle, Neuschwansteinstraße, Hohenschwangau, Schwangau, Landkreis Ostallgäu, Bavaria, 87645, Germany",
+   "lat": 47.55755,
+   "lon": 10.7497,
+   "name": "Neuschwanstein Castle",
+   "osm": {
+    "class": "historic",
+    "id": 221601969,
+    "kind": "castle",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "The famous hilltop castle above forests and lakes."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Rothenburg ob der Tauber, Ansbach (district), Bavaria, 91541, Germany",
+   "lat": 49.3658,
+   "lon": 10.16292,
+   "name": "Rothenburg ob der Tauber",
+   "osm": {
+    "class": "boundary",
+    "id": 287759,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A medieval walled town with timbered houses."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Berchtesgaden, Landkreis Berchtesgadener Land, Bavaria, Germany",
+   "lat": 47.63302,
+   "lon": 13.00201,
+   "name": "Berchtesgaden",
+   "osm": {
+    "class": "boundary",
+    "id": 941837,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Mountain views and the clear Königssee lake."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Bamberg, Bavaria, Germany",
+   "lat": 49.8916,
+   "lon": 10.88685,
+   "name": "Bamberg",
+   "osm": {
+    "class": "boundary",
+    "id": 62525,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An old town of bridges, churches and smoked beer."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Garmisch-Partenkirchen, Landkreis Garmisch-Partenkirchen, Bavaria, Germany",
+   "lat": 47.49237,
+   "lon": 11.09628,
+   "name": "Garmisch-Partenkirchen",
+   "osm": {
+    "class": "boundary",
+    "id": 939334,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A base for Alpine walks below the Zugspitze."
+  }
+ ],
+ "plan": {
+  "where": "Bavaria, Germany"
+ },
+ "primary_query": "prettiest cities in bavaria",
+ "query_source": "autocomplete",
+ "region": "Bavaria",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "bavaria",
+ "source_hash": "f1c4435255b371a7",
+ "suggested_page": "best-places-to-visit-in-bavaria",
+ "supporting_queries": [],
+ "title": "Prettiest Cities and Towns in Bavaria | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:39:08+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   47.2701114,
+   50.5647142,
+   8.9763654,
+   13.8396495
+  ],
+  "region_query": "Bavaria",
+  "status": "verified"
+ }
+}

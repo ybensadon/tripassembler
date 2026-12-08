@@ -1,0 +1,167 @@
+{
+ "best_season": "November to March is dry in much of mainland Southeast Asia; Bali is driest from April to October.",
+ "country": "Multi-country",
+ "country_codes": [
+  "th",
+  "vn",
+  "la",
+  "kh",
+  "id",
+  "my",
+  "ph"
+ ],
+ "criterion": "solo",
+ "criterion_label": "for solo travelers",
+ "criterion_noun": "solo travelers",
+ "destination": "Southeast Asia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Chiang Mai, Hoi An, Luang Prabang, Siem Reap, Ubud and Penang. Chiang Mai comes first: Cooking classes, temple walks and plenty of other travelers.",
+   "question": "What are the best places in Southeast Asia for solo travelers?"
+  },
+  {
+   "answer": "November to March is dry in much of mainland Southeast Asia; Bali is driest from April to October.",
+   "question": "When is the best time to visit Southeast Asia for solo travelers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,522 km (2,188 mi) apart, between Chiang Mai and Ubud. Chiang Mai and Luang Prabang are the closest pair, about 352 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Southeast Asia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Southeast Asia plan made for solo travelers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Southeast Asia for solo travelers?"
+  }
+ ],
+ "h1": "Best Places in Southeast Asia for Solo Travelers",
+ "intro": "Southeast Asia is easy to travel alone, with hostels, group tours and well-worn routes between towns.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Southeast Asia for Solo Travelers: Chiang Mai, Hoi An, Luang Prabang and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/southeast-asia-for-solo-travelers",
+ "places": [
+  {
+   "area": "Mueang Chiang Mai District",
+   "geocoded_as": "Chiang Mai City Municipality, Fa Ham, Mueang Chiang Mai District, Chiang Mai Province, Thailand",
+   "lat": 18.78828,
+   "lon": 98.98588,
+   "name": "Chiang Mai",
+   "osm": {
+    "class": "boundary",
+    "id": 18271830,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Cooking classes, temple walks and plenty of other travelers."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hoi An, Đà Nẵng, 51319, Vietnam",
+   "lat": 15.87959,
+   "lon": 108.33194,
+   "name": "Hoi An",
+   "osm": {
+    "class": "place",
+    "id": 110506070,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A walkable old town with tailors and bike rides."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Luang Prabang, Luang Prabang District, Luang Prabang, 10554, Laos",
+   "lat": 19.88874,
+   "lon": 102.1359,
+   "name": "Luang Prabang",
+   "osm": {
+    "class": "place",
+    "id": 116056557,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A calm river town with morning alms and night markets."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Siem Reap, 123456, Cambodia",
+   "lat": 13.36176,
+   "lon": 103.85903,
+   "name": "Siem Reap",
+   "osm": {
+    "class": "place",
+    "id": 257838557,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Angkor temples and a lively Pub Street."
+  },
+  {
+   "area": "Bali",
+   "geocoded_as": "Ubud District, Gianyar, Bali, Indonesia",
+   "lat": -8.51702,
+   "lon": 115.25505,
+   "name": "Ubud",
+   "osm": {
+    "class": "boundary",
+    "id": 17824715,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Yoga, rice terraces and cafés full of solo travelers."
+  },
+  {
+   "area": "",
+   "geocoded_as": "George Town, Penang, Malaysia",
+   "lat": 5.41416,
+   "lon": 100.32874,
+   "name": "Penang",
+   "osm": {
+    "class": "boundary",
+    "id": 11203697,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Street food and street art in a compact old town."
+  }
+ ],
+ "plan": {
+  "where": "Southeast Asia",
+  "who": "Solo traveler"
+ },
+ "primary_query": "best places in southeast asia for solo travel",
+ "query_source": "autocomplete",
+ "region": "Southeast Asia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "southeast-asia-for-solo-travelers",
+ "source_hash": "af9d67f7cc2937d4",
+ "suggested_page": "best-places-to-visit-in-southeast-asia-for-solo-travelers",
+ "supporting_queries": [],
+ "title": "Best Places in Southeast Asia for Solo Travelers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:53:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

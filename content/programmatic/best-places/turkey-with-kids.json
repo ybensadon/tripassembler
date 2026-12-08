@@ -1,0 +1,167 @@
+{
+ "best_season": "May, June and September bring warm sea water without the peak summer heat.",
+ "country": "Turkey",
+ "country_codes": [
+  "tr"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Turkey",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Antalya, Cappadocia, Istanbul, Fethiye, Bodrum and Pamukkale. Antalya comes first: Sandy beaches, a compact old harbor and waterfalls on the edge of the city.",
+   "question": "What are the best places to visit in Turkey with kids?"
+  },
+  {
+   "answer": "May, June and September bring warm sea water without the peak summer heat.",
+   "question": "When is the best time to visit Turkey with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 674 km (419 mi) apart, between Cappadocia and Bodrum. Fethiye and Pamukkale are the closest pair, about 144 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Turkey?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Turkey plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Turkey with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Turkey with Kids",
+ "intro": "Turkey gives families shallow beaches, cave houses and big bazaars, with good food that most kids like.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Turkey with Kids: Antalya, Cappadocia, Istanbul and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/turkey-with-kids",
+ "places": [
+  {
+   "area": "Mediterranean Region",
+   "geocoded_as": "Antalya, Muratpaşa, Antalya, Mediterranean Region, 07050, Turkey",
+   "lat": 36.88657,
+   "lon": 30.70302,
+   "name": "Antalya",
+   "osm": {
+    "class": "place",
+    "id": 428039517,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Sandy beaches, a compact old harbor and waterfalls on the edge of the city."
+  },
+  {
+   "area": "Central Anatolia Region",
+   "geocoded_as": "Göreme, Nevşehir, Central Anatolia Region, 50180, Turkey",
+   "lat": 38.64209,
+   "lon": 34.82962,
+   "name": "Cappadocia",
+   "osm": {
+    "class": "boundary",
+    "id": 1774221,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Cave rooms, fairy chimneys and morning balloons that children remember."
+  },
+  {
+   "area": "Marmara Region",
+   "geocoded_as": "Istanbul, Fatih, Istanbul, Marmara Region, 34122, Turkey",
+   "lat": 41.00638,
+   "lon": 28.97587,
+   "name": "Istanbul",
+   "osm": {
+    "class": "place",
+    "id": 1882099475,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Ferries across the Bosphorus, the Grand Bazaar and parks along the water."
+  },
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Fethiye, Muğla, Aegean Region, Turkey",
+   "lat": 36.62212,
+   "lon": 29.11534,
+   "name": "Fethiye",
+   "osm": {
+    "class": "boundary",
+    "id": 1827656,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A calm bay for boat days and the shallow Ölüdeniz lagoon nearby."
+  },
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Bodrum, Muğla, Aegean Region, Turkey",
+   "lat": 37.0344,
+   "lon": 27.43065,
+   "name": "Bodrum",
+   "osm": {
+    "class": "boundary",
+    "id": 1827275,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A castle on the harbor and many beach coves with gentle water."
+  },
+  {
+   "area": "Aegean Region",
+   "geocoded_as": "Pamukkale Natural Park, Pamukkale, Denizli, Aegean Region, Turkey",
+   "lat": 37.92004,
+   "lon": 29.12175,
+   "name": "Pamukkale",
+   "osm": {
+    "class": "leisure",
+    "id": 373706054,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "White travertine pools that kids can paddle in barefoot."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Turkey",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in turkey with family",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "turkey-with-kids",
+ "source_hash": "13966c983dffdef0",
+ "suggested_page": "best-places-to-visit-in-turkey-with-kids",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Turkey with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:38:47+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   35.8058974,
+   42.297,
+   25.5656305,
+   44.8176638
+  ],
+  "region_query": "Turkey",
+  "status": "verified"
+ }
+}

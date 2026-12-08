@@ -1,0 +1,167 @@
+{
+ "best_season": "November to April is dry; May to October can be cheaper with more rain.",
+ "country": "Maldives",
+ "country_codes": [
+  "mv"
+ ],
+ "criterion": "budget",
+ "criterion_label": "on a budget",
+ "criterion_noun": "a budget trip",
+ "destination": "Maldives",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Maafushi, Thulusdhoo, Dhigurah, Fulidhoo, Ukulhas and Hulhumalé. Maafushi comes first: Many guesthouses and day trips.",
+   "question": "Where to go in the Maldives on a budget?"
+  },
+  {
+   "answer": "November to April is dry; May to October can be cheaper with more rain.",
+   "question": "When is the best time to visit Maldives on a budget?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 124 km (77 mi) apart, between Thulusdhoo and Dhigurah. Thulusdhoo and Hulhumalé are the closest pair, about 22 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Maldives?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Maldives plan made for a budget trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Maldives on a budget?"
+  }
+ ],
+ "h1": "Where to Go in the Maldives on a Budget",
+ "intro": "The Maldives can be affordable on local islands with guesthouses and public ferries.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in the Maldives on a Budget: Maafushi, Thulusdhoo, Dhigurah and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/maldives-on-a-budget",
+ "places": [
+  {
+   "area": "Malé Atoll",
+   "geocoded_as": "Maafushi, Malé Atoll, 08090, Maldives",
+   "lat": 3.94116,
+   "lon": 73.49001,
+   "name": "Maafushi",
+   "osm": {
+    "class": "place",
+    "id": 9328389,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Many guesthouses and day trips."
+  },
+  {
+   "area": "Malé Atoll",
+   "geocoded_as": "Thulusdhoo, Malé Atoll, 08040, Maldives",
+   "lat": 4.3734,
+   "lon": 73.64853,
+   "name": "Thulusdhoo",
+   "osm": {
+    "class": "place",
+    "id": 19882192,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Surf and a local island feel."
+  },
+  {
+   "area": "South Ari Atoll",
+   "geocoded_as": "Dhigurah, South Ari Atoll, 00070, Maldives",
+   "lat": 3.52535,
+   "lon": 72.92298,
+   "name": "Dhigurah",
+   "osm": {
+    "class": "place",
+    "id": 19882064,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A long beach and whale shark trips."
+  },
+  {
+   "area": "Felidhu Atoll",
+   "geocoded_as": "Fulidhoo, Felidhu Atoll, 10010, Maldives",
+   "lat": 3.68027,
+   "lon": 73.4158,
+   "name": "Fulidhoo",
+   "osm": {
+    "class": "place",
+    "id": 19882002,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A small, quiet island."
+  },
+  {
+   "area": "North Ari Atoll",
+   "geocoded_as": "Ukulhas, North Ari Atoll, Maldives",
+   "lat": 4.21489,
+   "lon": 72.86447,
+   "name": "Ukulhas",
+   "osm": {
+    "class": "boundary",
+    "id": 924572747,
+    "kind": "administrative",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A clean local island."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hulhumalé, Malé, Maldives",
+   "lat": 4.21394,
+   "lon": 73.53851,
+   "name": "Hulhumalé",
+   "osm": {
+    "class": "boundary",
+    "id": 13897575,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A cheap base near the airport."
+  }
+ ],
+ "plan": {
+  "budget": "Budget",
+  "interests": "backpacking",
+  "where": "Maldives"
+ },
+ "primary_query": "where to go in maldives on a budget",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "maldives-on-a-budget",
+ "source_hash": "7b5fa8fa54688484",
+ "suggested_page": "best-places-to-visit-in-maldives-on-a-budget",
+ "supporting_queries": [],
+ "title": "Where to Go in the Maldives on a Budget | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:58:13+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -0.9074935,
+   7.3106246,
+   72.3554187,
+   73.9700962
+  ],
+  "region_query": "Maldives",
+  "status": "verified"
+ }
+}

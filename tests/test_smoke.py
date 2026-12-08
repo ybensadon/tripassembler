@@ -30,6 +30,7 @@ import social_proof
 import trip_geo
 import trip_photos
 import trip_view
+from sitemap_util import full_sitemap  # noqa: E402
 
 trip_photos.BACKGROUND_TRACKING = False  # no background pings in tests
 
@@ -1010,7 +1011,7 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn("googletagmanager.com/gtag/js", page.text)
         self.assertNotIn("MissingPlace", page.text.split("Nowhere Special")[1][:400])
 
-        sitemap = self.client.get("/sitemap.xml")
+        sitemap = full_sitemap(self.client)
         slug = body["redirect"].rsplit("/", 1)[-1]
         self.assertIn(slug, sitemap.text)
         self.assertIn("amsterdam-canal-belt-walkable", sitemap.text)
@@ -1381,7 +1382,7 @@ class SmokeTests(unittest.TestCase):
             self.assertEqual(repeat_disk.text.count('id="related-trips"'), 1)
             self.assertIn('class="site-header', repeat_legacy.text)
 
-            sitemap = self.client.get("/sitemap.xml")
+            sitemap = full_sitemap(self.client)
             self.assertEqual(sitemap.status_code, 200)
             self.assertIn("lisbon-pet-friendly", sitemap.text)
             self.assertIn("old-lisbon-weekend", sitemap.text)
@@ -1720,7 +1721,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("/pages/", missing.text)
         self.assertNotIn("hero-photo", missing.text)
 
-        sitemap = self.client.get("/sitemap.xml")
+        sitemap = full_sitemap(self.client)
         locs = re.findall(r"<loc>([^<]+)</loc>", sitemap.text)
         self.assertGreaterEqual(len(locs), 101)
         self.assertNotIn("prague-luxury-with-ocean-view", sitemap.text)
@@ -2200,7 +2201,7 @@ class SmokeTests(unittest.TestCase):
             description = self._meta_content(page.text, "description")
             self.assertLessEqual(len(description), 160, description)
             self.assertGreaterEqual(len(description), 140, description)
-        sitemap = self.client.get("/sitemap.xml")
+        sitemap = full_sitemap(self.client)
         for token in hubs:
             self.assertIn(f"/destinations/{token}", sitemap.text)
         self.assertIn("https://www.tripassembler.com/destinations<", sitemap.text)
@@ -2332,7 +2333,7 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn('alt="Ubud"', bali.text)
         self.assertIn("Nusa Dua", bali.text)
 
-        sitemap = self.client.get("/sitemap.xml")
+        sitemap = full_sitemap(self.client)
         locs = re.findall(r"<loc>([^<]+)</loc>", sitemap.text)
         hrefs = set()
         for loc in locs:
@@ -2871,7 +2872,7 @@ class SmokeTests(unittest.TestCase):
         )
 
         index = self.client.get("/destinations")
-        sitemap = self.client.get("/sitemap.xml")
+        sitemap = full_sitemap(self.client)
         for token, display, needles in (
             ("bangkok", "Bangkok", ("Kimpton", "Suvarnabhumi")),
             ("reykjavik", "Reykjavik", ("Flybus", "50 kilometers", "45 minutes", "F-roads", "midnight sun")),
@@ -3345,7 +3346,7 @@ class SmokeTests(unittest.TestCase):
         header = saved.text.split("</header>", 1)[0]
         self.assertIn('href="/saved" aria-current="page"', header)
         self.assertEqual(self.assert_breadcrumb_jsonld(saved.text, "/saved"), ["Home", "Saved"])
-        sitemap = self.client.get("/sitemap.xml")
+        sitemap = full_sitemap(self.client)
         self.assertNotIn("/saved", sitemap.text)
         for path in ("/", "/destinations", "/about", "/contact", "/privacy", "/destinations/tokyo"):
             page = self.client.get(path)
@@ -3555,7 +3556,7 @@ class SmokeTests(unittest.TestCase):
             self.assertNotIn(slug, table, slug)
             self.assertTrue(os.path.isfile(app.curated_path(slug)), slug)
 
-        sitemap = self.client.get("/sitemap.xml").text
+        sitemap = full_sitemap(self.client).text
         pages = ["/", "/destinations", "/destinations/london", "/destinations/tokyo", "/destinations/new-york",
                  "/pages/london-two-bedroom-kitchen-apartments.html", "/pages/tokyo-nishi-shinjuku-apartments.html",
                  "/pages/paris-on-foot-marais-pantheon.html", "/pages/bangkok-pet-friendly.html"]

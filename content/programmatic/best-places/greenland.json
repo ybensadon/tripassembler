@@ -1,0 +1,165 @@
+{
+ "best_season": "June to August for boats and hiking; winter for northern lights.",
+ "country": "Greenland",
+ "country_codes": [
+  "gl"
+ ],
+ "criterion": "general",
+ "criterion_label": ": best places to visit",
+ "criterion_noun": "a first look",
+ "destination": "Greenland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ilulissat, Nuuk, Kangerlussuaq, Sisimiut, Qaqortoq and Tasiilaq. Ilulissat comes first: Icebergs from a glacier fjord drift past town.",
+   "question": "Where to go in greenland: best places to visit?"
+  },
+  {
+   "answer": "June to August for boats and hiking; winter for northern lights.",
+   "question": "When is the best time to visit Greenland : best places to visit?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 974 km (605 mi) apart, between Ilulissat and Qaqortoq. Kangerlussuaq and Sisimiut are the closest pair, about 130 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Greenland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Greenland plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Greenland : best places to visit?"
+  }
+ ],
+ "h1": "Where to Go in Greenland: Best Places to Visit",
+ "intro": "Greenland is about ice, fjords and small towns, best seen by boat and on foot.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Greenland: Best Places to Visit: Ilulissat, Nuuk, Kangerlussuaq and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/greenland",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Ilulissat, Avannaata, 3952, Greenland",
+   "lat": 69.21971,
+   "lon": -51.09864,
+   "name": "Ilulissat",
+   "osm": {
+    "class": "place",
+    "id": 381460254,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Icebergs from a glacier fjord drift past town."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Nuuk, Sermersooq, 3900, Greenland",
+   "lat": 64.1767,
+   "lon": -51.73614,
+   "name": "Nuuk",
+   "osm": {
+    "class": "place",
+    "id": 992046822,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The small capital, with a fjord and a museum."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kangerlussuaq, Qeqqata, Greenland",
+   "lat": 67.00868,
+   "lon": -50.69134,
+   "name": "Kangerlussuaq",
+   "osm": {
+    "class": "place",
+    "id": 248059429,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A base for reaching the ice sheet."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sisimiut, Qeqqata, 3911, Greenland",
+   "lat": 66.93719,
+   "lon": -53.66648,
+   "name": "Sisimiut",
+   "osm": {
+    "class": "place",
+    "id": 1913331768,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Hiking and a colorful harbor."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Qaqortoq, Kujalleq, 3920, Greenland",
+   "lat": 60.7182,
+   "lon": -46.03852,
+   "name": "Qaqortoq",
+   "osm": {
+    "class": "place",
+    "id": 1894193598,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A pretty town in the south with stone art."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Tasiilaq, Sermersooq, Greenland",
+   "lat": 65.61408,
+   "lon": -37.63922,
+   "name": "Tasiilaq",
+   "osm": {
+    "class": "place",
+    "id": 880311526,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Remote east coast mountains."
+  }
+ ],
+ "plan": {
+  "where": "Greenland"
+ },
+ "primary_query": "where to go in greenland",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "greenland",
+ "source_hash": "12fd54623cc31703",
+ "suggested_page": "best-places-to-visit-in-greenland",
+ "supporting_queries": [],
+ "title": "Where to Go in Greenland: Best Places to Visit | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:40:44+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   59.515387,
+   83.875172,
+   -74.1250416,
+   -10.0288759
+  ],
+  "region_query": "Greenland",
+  "status": "verified"
+ }
+}

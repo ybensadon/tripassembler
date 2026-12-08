@@ -1,0 +1,426 @@
+{
+ "best_season": "May to September.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie"
+ ],
+ "end": {
+  "country_code": "ie",
+  "geocoded_as": "Dingle, County Kerry, Munster, Ireland",
+  "label": "Dingle",
+  "lat": 52.14078,
+  "lon": -10.26872,
+  "name": "Dingle",
+  "osm": {
+   "id": 14578391,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Galway, good stops are Lahinch, Cliffs of Moher, Tarbert and Tralee. Lahinch comes first: Surf beaches and a seaside town.",
+   "question": "What are the best stops between Galway and Dingle?"
+  },
+  {
+   "answer": "The most direct road route is about 247 km (153 mi), roughly 3 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 314 km (195 mi) and 5 h 10 min of driving.",
+   "question": "How long is the drive from Galway to Dingle?"
+  },
+  {
+   "answer": "On this route, Tarbert is the stop closest to halfway, about 219 km (136 mi) from Galway by road.",
+   "question": "What is halfway between Galway and Dingle?"
+  },
+  {
+   "answer": "Lahinch: Surf beaches and a seaside town. Cliffs of Moher: Sea cliffs and coastal paths. Tarbert: The ferry across the Shannon estuary.",
+   "question": "What is there to see between Galway and Dingle?"
+  },
+  {
+   "answer": "May to September.",
+   "question": "When is the best time to drive from Galway to Dingle?"
+  },
+  {
+   "answer": "Yes. Start from Galway, set Dingle as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Galway to Dingle road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Galway and Dingle",
+ "intro": "The drive from Galway to Dingle passes the Burren and the Shannon estuary.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Galway and Dingle: Lahinch, Cliffs of Moher, Tarbert and more. About 314 km with every stop, each leg mapped with drive times.",
+ "path": "/between/galway-and-dingle",
+ "plan": {
+  "interests": "Road trip with stops: Lahinch, Cliffs of Moher, Tarbert, Tralee",
+  "origin": "Galway",
+  "travel_mode": "drive",
+  "where": "Dingle"
+ },
+ "primary_query": "where to stop between galway and dingle",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Kinvara",
+   "reason": "detour 105 km off the A-to-B route (limit 61 km)"
+  },
+  {
+   "name": "The Burren",
+   "reason": "detour 169 km off the A-to-B route (limit 61 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 246961,
+  "direct_duration_s": 12153,
+  "distance_m": 313625,
+  "duration_s": 18648,
+  "geometry": [
+   [
+    -9.0486,
+    53.2747
+   ],
+   [
+    -8.991,
+    53.2923
+   ],
+   [
+    -8.9194,
+    53.2737
+   ],
+   [
+    -8.8675,
+    53.2079
+   ],
+   [
+    -8.9172,
+    53.1773
+   ],
+   [
+    -8.9194,
+    53.1455
+   ],
+   [
+    -9.0268,
+    53.1389
+   ],
+   [
+    -9.0659,
+    53.115
+   ],
+   [
+    -9.1009,
+    53.1369
+   ],
+   [
+    -9.1165,
+    53.1322
+   ],
+   [
+    -9.1862,
+    53.0658
+   ],
+   [
+    -9.3085,
+    53.0208
+   ],
+   [
+    -9.2853,
+    52.9521
+   ],
+   [
+    -9.2933,
+    52.9393
+   ],
+   [
+    -9.346,
+    52.9321
+   ],
+   [
+    -9.3536,
+    52.9478
+   ],
+   [
+    -9.3932,
+    52.9383
+   ],
+   [
+    -9.448,
+    52.9573
+   ],
+   [
+    -9.3932,
+    52.9383
+   ],
+   [
+    -9.3542,
+    52.9479
+   ],
+   [
+    -9.3441,
+    52.9335
+   ],
+   [
+    -9.2933,
+    52.9393
+   ],
+   [
+    -9.1584,
+    52.8678
+   ],
+   [
+    -9.0215,
+    52.8641
+   ],
+   [
+    -9.0037,
+    52.8277
+   ],
+   [
+    -8.9368,
+    52.8276
+   ],
+   [
+    -8.9167,
+    52.7607
+   ],
+   [
+    -8.8825,
+    52.7294
+   ],
+   [
+    -8.8237,
+    52.6955
+   ],
+   [
+    -8.7156,
+    52.6828
+   ],
+   [
+    -8.6695,
+    52.6464
+   ],
+   [
+    -8.7635,
+    52.6197
+   ],
+   [
+    -8.84,
+    52.6279
+   ],
+   [
+    -8.9247,
+    52.6048
+   ],
+   [
+    -9.0324,
+    52.606
+   ],
+   [
+    -9.08,
+    52.5936
+   ],
+   [
+    -9.1194,
+    52.6151
+   ],
+   [
+    -9.2856,
+    52.5718
+   ],
+   [
+    -9.3746,
+    52.5725
+   ],
+   [
+    -9.4389,
+    52.4537
+   ],
+   [
+    -9.4861,
+    52.4457
+   ],
+   [
+    -9.5284,
+    52.3925
+   ],
+   [
+    -9.6319,
+    52.3348
+   ],
+   [
+    -9.7073,
+    52.269
+   ],
+   [
+    -9.7468,
+    52.2464
+   ],
+   [
+    -9.9395,
+    52.2155
+   ],
+   [
+    -9.9327,
+    52.1968
+   ],
+   [
+    -10.0609,
+    52.1484
+   ],
+   [
+    -10.2306,
+    52.14
+   ],
+   [
+    -10.2466,
+    52.1293
+   ],
+   [
+    -10.2688,
+    52.1408
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 79300,
+    "duration_s": 4828,
+    "from": "Galway",
+    "to": "Lahinch"
+   },
+   {
+    "distance_m": 9996,
+    "duration_s": 1090,
+    "from": "Lahinch",
+    "to": "Cliffs of Moher"
+   },
+   {
+    "distance_m": 130177,
+    "duration_s": 7314,
+    "from": "Cliffs of Moher",
+    "to": "Tarbert"
+   },
+   {
+    "distance_m": 45606,
+    "duration_s": 2699,
+    "from": "Tarbert",
+    "to": "Tralee"
+   },
+   {
+    "distance_m": 48545,
+    "duration_s": 2717,
+    "from": "Tralee",
+    "to": "Dingle"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "galway-and-dingle",
+ "source_hash": "8a809ae1f1c09229",
+ "start": {
+  "country_code": "ie",
+  "geocoded_as": "Galway, County Galway, Connacht, Ireland",
+  "label": "Galway",
+  "lat": 53.27441,
+  "lon": -9.04906,
+  "name": "Galway",
+  "osm": {
+   "id": 1390623,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Munster",
+   "detour_m": 49566,
+   "geocoded_as": "Lahinch, County Clare, Munster, Ireland",
+   "lat": 52.93215,
+   "lon": -9.34591,
+   "name": "Lahinch",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 14597986,
+    "kind": "village",
+    "type": "relation"
+   },
+   "why": "Surf beaches and a seaside town."
+  },
+  {
+   "area": "West Clare Municipal District",
+   "detour_m": 58908,
+   "geocoded_as": "Cliffs of Moher, Ballysteen ED, West Clare Municipal District, County Clare, Munster, Ireland",
+   "lat": 52.95955,
+   "lon": -9.44401,
+   "name": "Cliffs of Moher",
+   "order": 2,
+   "osm": {
+    "class": "natural",
+    "id": 228848010,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "why": "Sea cliffs and coastal paths."
+  },
+  {
+   "area": "Munster",
+   "detour_m": 650,
+   "geocoded_as": "Tarbert, County Kerry, Munster, V31 WD66, Ireland",
+   "lat": 52.57259,
+   "lon": -9.37454,
+   "name": "Tarbert",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 14579585,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "The ferry across the Shannon estuary."
+  },
+  {
+   "area": "Munster",
+   "detour_m": 1412,
+   "geocoded_as": "Tralee, County Kerry, Munster, Ireland",
+   "lat": 52.26931,
+   "lon": -9.70652,
+   "name": "Tralee",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 14613890,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A town with a garden park and a break before Dingle."
+  }
+ ],
+ "suggested_page": "galway-to-dingle-road-trip",
+ "supporting_queries": [
+  "things to see between galway and dingle"
+ ],
+ "title": "Where to Stop Between Galway and Dingle | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:23:00+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:23:04+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

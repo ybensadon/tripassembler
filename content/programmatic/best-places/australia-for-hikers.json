@@ -1,0 +1,166 @@
+{
+ "best_season": "Depends on the region.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Australia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Blue Mountains, Cradle Mountain, Grampians National Park, Larapinta Trail, Wilsons Promontory and Kings Canyon. Blue Mountains comes first: Cliff trails above valleys of eucalyptus forest.",
+   "question": "What are the best places in Australia for hikers?"
+  },
+  {
+   "answer": "Depends on the region.",
+   "question": "When is the best time to visit Australia for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,350 km (1,460 mi) apart, between Cradle Mountain and Kings Canyon. Larapinta Trail and Kings Canyon are the closest pair, about 242 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Australia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Australia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Australia for hikers?"
+  }
+ ],
+ "h1": "Best Places in Australia for Hikers",
+ "intro": "Australia's hikes include rainforest, coast and red rock.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Australia for Hikers: Blue Mountains, Cradle Mountain and more, with why each fits, a map and when to go.",
+ "path": "/best-places/australia-for-hikers",
+ "places": [
+  {
+   "area": "New South Wales",
+   "geocoded_as": "Blue Mountains, New South Wales, Australia",
+   "lat": -33.60974,
+   "lon": 150.40522,
+   "name": "Blue Mountains",
+   "osm": {
+    "class": "natural",
+    "id": 889118010,
+    "kind": "mountain_range",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "Cliff trails above valleys of eucalyptus forest."
+  },
+  {
+   "area": "Tasmania",
+   "geocoded_as": "Cradle Mountain, Tasmania, Australia",
+   "lat": -41.68464,
+   "lon": 145.9513,
+   "name": "Cradle Mountain",
+   "osm": {
+    "class": "natural",
+    "id": 59141009,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Alpine Tasmania and the start of the Overland Track."
+  },
+  {
+   "area": "Victoria",
+   "geocoded_as": "Grampians, Victoria, Australia",
+   "lat": -36.71881,
+   "lon": 142.22095,
+   "name": "Grampians National Park",
+   "osm": {
+    "class": "place",
+    "id": 4246144,
+    "kind": "region",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Rock trails, lookouts and waterfalls."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Alice Springs, Northern Territory, Australia",
+   "lat": -23.69839,
+   "lon": 133.88129,
+   "name": "Larapinta Trail",
+   "osm": {
+    "class": "boundary",
+    "id": 11716659,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Red centre ridges and gorges near Alice Springs."
+  },
+  {
+   "area": "Victoria",
+   "geocoded_as": "Wilsons Promontory, Victoria, Australia",
+   "lat": -38.9567,
+   "lon": 146.35148,
+   "name": "Wilsons Promontory",
+   "osm": {
+    "class": "boundary",
+    "id": 2693245,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Coastal hikes to empty beaches."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kings Canyon, Petermann, Northern Territory, 0872, Australia",
+   "lat": -24.25031,
+   "lon": 131.57794,
+   "name": "Kings Canyon",
+   "osm": {
+    "class": "natural",
+    "id": 891118772,
+    "kind": "gorge",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "The rim walk above sheer red walls."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Australia"
+ },
+ "primary_query": "best places to hike in australia",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "australia-for-hikers",
+ "source_hash": "a27dd56e8f25a362",
+ "suggested_page": "best-places-to-visit-in-australia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Australia for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:07:44+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -55.3228175,
+   -9.0880125,
+   72.2461932,
+   168.2261259
+  ],
+  "region_query": "Australia",
+  "status": "verified"
+ }
+}

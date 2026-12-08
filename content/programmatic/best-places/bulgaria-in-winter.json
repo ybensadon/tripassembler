@@ -1,0 +1,166 @@
+{
+ "best_season": "December to March for skiing; December for festive Sofia.",
+ "country": "Bulgaria",
+ "country_codes": [
+  "bg"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Bulgaria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Bansko, Borovets, Sofia, Velingrad, Pamporovo and Plovdiv. Bansko comes first: the main ski resort.",
+   "question": "What are the best places to visit in Bulgaria in winter?"
+  },
+  {
+   "answer": "December to March for skiing; December for festive Sofia.",
+   "question": "What is Bulgaria like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 161 km (100 mi) apart, between Sofia and Pamporovo. Borovets and Velingrad are the closest pair, about 41 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bulgaria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bulgaria plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bulgaria in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Bulgaria in Winter",
+ "intro": "Bulgaria in winter means affordable skiing, spa towns and snowy monasteries.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Bulgaria in Winter: Bansko, Borovets, Sofia and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bulgaria-in-winter",
+ "places": [
+  {
+   "area": "Blagoevgrad",
+   "geocoded_as": "Bansko, Blagoevgrad, 2770, Bulgaria",
+   "lat": 41.83441,
+   "lon": 23.48417,
+   "name": "Bansko",
+   "osm": {
+    "class": "boundary",
+    "id": 21387786,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The main ski resort."
+  },
+  {
+   "area": "Sofia",
+   "geocoded_as": "Borovets, Samokov, Sofia, 2010, Bulgaria",
+   "lat": 42.26683,
+   "lon": 23.60743,
+   "name": "Borovets",
+   "osm": {
+    "class": "place",
+    "id": 5669133628,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Forest runs near Sofia."
+  },
+  {
+   "area": "Sofia-City",
+   "geocoded_as": "Sofia, Sredets District, Stolichna, Sofia-City, Bulgaria",
+   "lat": 42.6977,
+   "lon": 23.32174,
+   "name": "Sofia",
+   "osm": {
+    "class": "boundary",
+    "id": 4283101,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A capital with mountains nearby."
+  },
+  {
+   "area": "Pazardzhik",
+   "geocoded_as": "Velingrad, Pazardzhik, 4600, Bulgaria",
+   "lat": 42.02775,
+   "lon": 23.99144,
+   "name": "Velingrad",
+   "osm": {
+    "class": "place",
+    "id": 266013327,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Mineral spa town."
+  },
+  {
+   "area": "Smolyan",
+   "geocoded_as": "Pamporovo, Stoikite, Smolian, Smolyan, Bulgaria",
+   "lat": 41.64619,
+   "lon": 24.67356,
+   "name": "Pamporovo",
+   "osm": {
+    "class": "landuse",
+    "id": 98508528,
+    "kind": "winter_sports",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "Family ski slopes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Plovdiv, Tsentralen District, Plovdiv, 4000, Bulgaria",
+   "lat": 42.14185,
+   "lon": 24.74993,
+   "name": "Plovdiv",
+   "osm": {
+    "class": "place",
+    "id": 1698668366,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "An old town and Roman theater."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Bulgaria"
+ },
+ "primary_query": "best places to visit in bulgaria in winter",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "bulgaria-in-winter",
+ "source_hash": "623ab42b86fdac5e",
+ "suggested_page": "best-places-to-visit-in-bulgaria-in-winter",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Bulgaria in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:00:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.2353678,
+   44.2162232,
+   22.3571459,
+   28.8875409
+  ],
+  "region_query": "Bulgaria",
+  "status": "verified"
+ }
+}

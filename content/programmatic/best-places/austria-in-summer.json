@@ -1,0 +1,166 @@
+{
+ "best_season": "June to September.",
+ "country": "Austria",
+ "country_codes": [
+  "at"
+ ],
+ "criterion": "summer",
+ "criterion_label": "in summer",
+ "criterion_noun": "a summer trip",
+ "destination": "Austria",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Salzburg, Hallstatt, Zell am See, Wörthersee, Innsbruck and Wachau. Salzburg comes first: Summer festival.",
+   "question": "What are the best places to visit in Austria in summer?"
+  },
+  {
+   "answer": "June to September.",
+   "question": "What is Austria like in summer?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 323 km (200 mi) apart, between Innsbruck and Wachau. Salzburg and Hallstatt are the closest pair, about 51 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Austria?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Austria plan made for a summer trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Austria in summer?"
+  }
+ ],
+ "h1": "Best Places to Visit in Austria in Summer",
+ "intro": "Austria in summer is lakes, alpine meadows and music festivals.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Austria in Summer: Salzburg, Hallstatt, Zell am See and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/austria-in-summer",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Salzburg, Austria",
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "osm": {
+    "class": "boundary",
+    "id": 86538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Summer festival."
+  },
+  {
+   "area": "Upper Austria",
+   "geocoded_as": "Hallstatt, Bezirk Gmunden, Upper Austria, Austria",
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "osm": {
+    "class": "boundary",
+    "id": 546245,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A lake village between mountains, best early or late in the day."
+  },
+  {
+   "area": "Salzburg",
+   "geocoded_as": "Zell am See, Bezirk Zell am See, Salzburg, 5700, Austria",
+   "lat": 47.32396,
+   "lon": 12.79632,
+   "name": "Zell am See",
+   "osm": {
+    "class": "boundary",
+    "id": 945962,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Lakes and peaks."
+  },
+  {
+   "area": "Carinthia",
+   "geocoded_as": "Lake Wörth, Schiefling am Wörthersee, Bezirk Klagenfurt-Land, Carinthia, Austria",
+   "lat": 46.62148,
+   "lon": 14.0884,
+   "name": "Wörthersee",
+   "osm": {
+    "class": "water",
+    "id": 301560,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Warm lake swimming."
+  },
+  {
+   "area": "Tyrol",
+   "geocoded_as": "Innsbruck, Tyrol, Austria",
+   "lat": 47.26543,
+   "lon": 11.39277,
+   "name": "Innsbruck",
+   "osm": {
+    "class": "boundary",
+    "id": 4835169,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Alpine trails reached by cable car from the city."
+  },
+  {
+   "area": "Lower Austria",
+   "geocoded_as": "Wachau Cultural Landscape, Bezirk Krems, Lower Austria, Austria",
+   "lat": 48.32755,
+   "lon": 15.41165,
+   "name": "Wachau",
+   "osm": {
+    "class": "place",
+    "id": 11355339,
+    "kind": "region",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Wine and the Danube."
+  }
+ ],
+ "plan": {
+  "when": "Summer",
+  "where": "Austria"
+ },
+ "primary_query": "best places to visit in austria in summer",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "austria-in-summer",
+ "source_hash": "e09c349d91dfc4b7",
+ "suggested_page": "best-places-to-visit-in-austria-in-summer",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Austria in Summer | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:06:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   46.3722987,
+   49.0205249,
+   9.5307327,
+   17.160776
+  ],
+  "region_query": "Austria",
+  "status": "verified"
+ }
+}

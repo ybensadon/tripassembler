@@ -1,0 +1,167 @@
+{
+ "best_season": "October to March is dry and the best time for travel.",
+ "country": "India",
+ "country_codes": [
+  "in"
+ ],
+ "criterion": "budget",
+ "criterion_label": "on a budget",
+ "criterion_noun": "a budget trip",
+ "destination": "Kerala",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Varkala, Alappuzha, Fort Kochi, Munnar, Thekkady and Wayanad. Varkala comes first: Cliff-top guesthouses and a beach.",
+   "question": "What are the best places to visit in Kerala on a budget?"
+  },
+  {
+   "answer": "October to March is dry and the best time for travel.",
+   "question": "When is the best time to visit Kerala on a budget?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 338 km (210 mi) apart, between Varkala and Wayanad. Munnar and Thekkady are the closest pair, about 58 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kerala?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kerala plan made for a budget trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kerala on a budget?"
+  }
+ ],
+ "h1": "Best Places to Visit in Kerala on a Budget",
+ "intro": "Kerala can be cheap with homestays, local ferries and simple meals on banana leaves.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Kerala on a Budget: Varkala, Alappuzha, Fort Kochi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kerala-on-a-budget",
+ "places": [
+  {
+   "area": "Kerala",
+   "geocoded_as": "Varkala, Thiruvananthapuram, Kerala, 695141, India",
+   "lat": 8.73404,
+   "lon": 76.72529,
+   "name": "Varkala",
+   "osm": {
+    "class": "place",
+    "id": 1185039574,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Cliff-top guesthouses and a beach."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Alleppey Co-operative Spinning Mills Limited, Kareelakulangara, Kayamkulam, Karthikappally, Alappuzha, Kerala, India",
+   "lat": 9.19893,
+   "lon": 76.4856,
+   "name": "Alappuzha",
+   "osm": {
+    "class": "landuse",
+    "id": 476066401,
+    "kind": "industrial",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Public ferries on the backwaters."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Fort Kochi, Kochi, Ernakulam, Kerala, 682001, India",
+   "lat": 9.96757,
+   "lon": 76.24219,
+   "name": "Fort Kochi",
+   "osm": {
+    "class": "place",
+    "id": 1023203445,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Homestays in an old port town."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Munnar, Devikulam, Idukki, Kerala, 685612, India",
+   "lat": 10.087,
+   "lon": 77.06009,
+   "name": "Munnar",
+   "osm": {
+    "class": "place",
+    "id": 3870703092,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Tea hills and low-cost walks."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Thekkady, Peerumade, Idukki, Kerala, 685509, India",
+   "lat": 9.5805,
+   "lon": 77.18114,
+   "name": "Thekkady",
+   "osm": {
+    "class": "place",
+    "id": 1662853069,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Spice farms and forest walks."
+  },
+  {
+   "area": "Kerala",
+   "geocoded_as": "Wayanad, Kerala, India",
+   "lat": 11.71513,
+   "lon": 76.12712,
+   "name": "Wayanad",
+   "osm": {
+    "class": "boundary",
+    "id": 2018203,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Hills, waterfalls and homestays."
+  }
+ ],
+ "plan": {
+  "budget": "Budget",
+  "interests": "backpacking",
+  "where": "Kerala, India"
+ },
+ "primary_query": "best places to visit in kerala with low budget",
+ "query_source": "autocomplete",
+ "region": "Kerala",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "kerala-on-a-budget",
+ "source_hash": "882c9288360b4d87",
+ "suggested_page": "best-places-to-visit-in-kerala-on-a-budget",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Kerala on a Budget | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:54:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   8.2935318,
+   12.7960559,
+   74.8640682,
+   77.4123612
+  ],
+  "region_query": "Kerala",
+  "status": "verified"
+ }
+}

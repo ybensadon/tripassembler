@@ -6,6 +6,7 @@
   "kg"
  ],
  "end": {
+  "country_code": "kg",
   "geocoded_as": "Bishkek City, Kyrgyzstan",
   "label": "Bishkek",
   "lat": 42.87614,
@@ -273,7 +274,9 @@
  },
  "selection_tier": "less-popular",
  "slug": "almaty-and-bishkek",
+ "source_hash": "a7e7cd273e8b76dd",
  "start": {
+  "country_code": "kz",
   "geocoded_as": "Almaty, Kazakhstan",
   "label": "Almaty",
   "lat": 43.23639,
@@ -354,7 +357,7 @@
   },
   "min_stops": 4,
   "reasons": [
-   "only 3 stops verified near the route (minimum 4)"
+   "only 3 stops matched near the route (minimum 4)"
   ],
   "router": {
    "data": "© OpenStreetMap contributors",

@@ -1,0 +1,412 @@
+{
+ "best_season": "November to April.",
+ "country": "Thailand",
+ "country_codes": [
+  "th"
+ ],
+ "end": {
+  "country_code": "th",
+  "geocoded_as": "Phuket Province, Thailand",
+  "label": "Phuket",
+  "lat": 7.9366,
+  "lon": 98.35293,
+  "name": "Phuket",
+  "osm": {
+   "id": 2934604,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Bangkok, good stops are Phetchaburi, Hua Hin, Prachuap Khiri Khan, Chumphon and Khao Sok National Park. Phetchaburi comes first: Hill palaces and temples.",
+   "question": "What are the best stops between Bangkok and Phuket?"
+  },
+  {
+   "answer": "The most direct road route is about 830 km (516 mi), roughly 10 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 969 km (602 mi) and 15 h 50 min of driving.",
+   "question": "How long is the drive from Bangkok to Phuket?"
+  },
+  {
+   "answer": "On this route, Chumphon is the stop closest to halfway, about 550 km (342 mi) from Bangkok by road.",
+   "question": "What is halfway between Bangkok and Phuket?"
+  },
+  {
+   "answer": "November to April.",
+   "question": "When is the best time to drive from Bangkok to Phuket?"
+  },
+  {
+   "answer": "Yes. Start from Bangkok, set Phuket as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Bangkok to Phuket road trip?"
+  }
+ ],
+ "h1": "Best Places to Stop Between Bangkok and Phuket",
+ "intro": "The drive from Bangkok to Phuket runs south along the Gulf coast.",
+ "kind": "between",
+ "meta_description": "Best Places to Stop Between Bangkok and Phuket: Phetchaburi, Hua Hin, Prachuap Khiri Khan and more. About 969 km with every stop,",
+ "path": "/between/bangkok-and-phuket",
+ "plan": {
+  "interests": "Road trip with stops: Phetchaburi, Hua Hin, Prachuap Khiri Khan, Chumphon",
+  "origin": "Bangkok",
+  "travel_mode": "drive",
+  "where": "Phuket"
+ },
+ "primary_query": "best places to stop between bangkok and phuket",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Khao Lak",
+   "reason": "detour 373 km off the A-to-B route (limit 207 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 829882,
+  "direct_duration_s": 38395,
+  "distance_m": 969352,
+  "duration_s": 57074,
+  "geometry": [
+   [
+    100.4935,
+    13.7525
+   ],
+   [
+    100.4879,
+    13.6847
+   ],
+   [
+    100.3612,
+    13.5937
+   ],
+   [
+    100.1303,
+    13.5073
+   ],
+   [
+    99.942,
+    13.3586
+   ],
+   [
+    99.8317,
+    13.34
+   ],
+   [
+    99.8566,
+    13.1439
+   ],
+   [
+    99.6173,
+    13.069
+   ],
+   [
+    99.7163,
+    13.055
+   ],
+   [
+    99.7477,
+    12.9341
+   ],
+   [
+    99.9091,
+    12.9087
+   ],
+   [
+    99.9728,
+    12.8021
+   ],
+   [
+    99.9573,
+    12.5699
+   ],
+   [
+    99.9715,
+    12.4687
+   ],
+   [
+    99.8874,
+    12.3747
+   ],
+   [
+    99.8542,
+    12.0936
+   ],
+   [
+    99.7595,
+    12.0424
+   ],
+   [
+    99.8354,
+    12.0104
+   ],
+   [
+    99.7675,
+    11.7578
+   ],
+   [
+    99.4372,
+    11.2727
+   ],
+   [
+    99.3654,
+    10.9956
+   ],
+   [
+    99.2171,
+    10.837
+   ],
+   [
+    99.2017,
+    10.6646
+   ],
+   [
+    99.114,
+    10.5864
+   ],
+   [
+    99.1187,
+    10.5175
+   ],
+   [
+    99.0099,
+    10.3753
+   ],
+   [
+    99.0302,
+    10.5013
+   ],
+   [
+    98.922,
+    10.483
+   ],
+   [
+    98.8986,
+    10.5272
+   ],
+   [
+    98.8301,
+    10.5234
+   ],
+   [
+    98.5452,
+    9.6262
+   ],
+   [
+    98.5996,
+    9.5703
+   ],
+   [
+    98.4474,
+    9.4261
+   ],
+   [
+    98.3978,
+    9.3076
+   ],
+   [
+    98.3894,
+    9.1978
+   ],
+   [
+    98.4732,
+    9.0819
+   ],
+   [
+    98.4181,
+    9.0492
+   ],
+   [
+    98.4054,
+    8.8958
+   ],
+   [
+    98.2839,
+    8.8406
+   ],
+   [
+    98.2362,
+    8.6223
+   ],
+   [
+    98.2898,
+    8.5226
+   ],
+   [
+    98.2596,
+    8.3932
+   ],
+   [
+    98.379,
+    7.9628
+   ],
+   [
+    98.3522,
+    7.9384
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 145993,
+    "duration_s": 8506,
+    "from": "Bangkok",
+    "to": "Phetchaburi"
+   },
+   {
+    "distance_m": 90119,
+    "duration_s": 6563,
+    "from": "Phetchaburi",
+    "to": "Hua Hin"
+   },
+   {
+    "distance_m": 77116,
+    "duration_s": 5383,
+    "from": "Hua Hin",
+    "to": "Prachuap Khiri Khan"
+   },
+   {
+    "distance_m": 236632,
+    "duration_s": 13350,
+    "from": "Prachuap Khiri Khan",
+    "to": "Chumphon"
+   },
+   {
+    "distance_m": 255620,
+    "duration_s": 13674,
+    "from": "Chumphon",
+    "to": "Khao Sok National Park"
+   },
+   {
+    "distance_m": 163872,
+    "duration_s": 9597,
+    "from": "Khao Sok National Park",
+    "to": "Phuket"
+   }
+  ]
+ },
+ "selection_tier": "deferred",
+ "slug": "bangkok-and-phuket",
+ "source_hash": "1c46b6e08a6ce652",
+ "start": {
+  "country_code": "th",
+  "geocoded_as": "Bangkok, Thailand",
+  "label": "Bangkok",
+  "lat": 13.75249,
+  "lon": 100.49351,
+  "name": "Bangkok",
+  "osm": {
+   "id": 92277,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Phetchaburi Province",
+   "detour_m": 45340,
+   "geocoded_as": "Phetchaburi Province, Thailand",
+   "lat": 13.06929,
+   "lon": 99.60444,
+   "name": "Phetchaburi",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 1908803,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Hill palaces and temples."
+  },
+  {
+   "area": "Hua Hin District",
+   "detour_m": 3110,
+   "geocoded_as": "Hua Hin City Municipality, Hua Hin District, Prachuap Khiri Khan Province, 77110, Thailand",
+   "lat": 12.56993,
+   "lon": 99.95734,
+   "name": "Hua Hin",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 20008042,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A beach town with night markets."
+  },
+  {
+   "area": "Prachuap Khiri Khan Province",
+   "detour_m": 19999,
+   "geocoded_as": "Prachuap Khiri Khan Province, Thailand",
+   "lat": 12.04327,
+   "lon": 99.74872,
+   "name": "Prachuap Khiri Khan",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1908809,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Bays and monkeys."
+  },
+  {
+   "area": "Chumphon Province",
+   "detour_m": 12908,
+   "geocoded_as": "Chumphon Province, Thailand",
+   "lat": 10.37827,
+   "lon": 99.00777,
+   "name": "Chumphon",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1908774,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town and ferry port to Ko Tao."
+  },
+  {
+   "area": "Ban Ta Khun District",
+   "detour_m": 38405,
+   "geocoded_as": "Khao Sok National Park, Ban Ta Khun District, Surat Thani Province, Thailand",
+   "lat": 9.06869,
+   "lon": 98.5738,
+   "name": "Khao Sok National Park",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 12095603,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "why": "Rainforest and a lake with floating bungalows."
+  }
+ ],
+ "suggested_page": "bangkok-to-phuket-road-trip",
+ "supporting_queries": [
+  "bangkok to phuket car drive"
+ ],
+ "title": "Best Places to Stop Between Bangkok and Phuket | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T19:22:38+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-08T19:22:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

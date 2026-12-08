@@ -1,0 +1,166 @@
+{
+ "best_season": "July to September for the north; May to September for the south.",
+ "country": "Sweden",
+ "country_codes": [
+  "se"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hikers",
+ "criterion_noun": "hikers",
+ "destination": "Sweden",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Abisko National Park, Kebnekaise, Sarek National Park, High Coast, Fulufjället National Park and Tyresta National Park. Abisko National Park comes first: the start of the Kungsleden trail.",
+   "question": "What are the best places in Sweden for hikers?"
+  },
+  {
+   "answer": "July to September for the north; May to September for the south.",
+   "question": "When is the best time to visit Sweden for hikers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 969 km (602 mi) apart, between Abisko National Park and Tyresta National Park. Abisko National Park and Kebnekaise are the closest pair, about 52 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sweden?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sweden plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sweden for hikers?"
+  }
+ ],
+ "h1": "Best Places in Sweden for Hikers",
+ "intro": "Sweden's best hiking is in the Arctic north, with forests and coast trails further south.",
+ "kind": "best-places",
+ "meta_description": "Best Places in Sweden for Hikers: Abisko National Park, Kebnekaise and more, with why each fits, a map and when to go.",
+ "path": "/best-places/sweden-for-hikers",
+ "places": [
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Abisko, Kiruna kommun, Norrbotten County, 981 07, Sweden",
+   "lat": 68.35017,
+   "lon": 18.83001,
+   "name": "Abisko National Park",
+   "osm": {
+    "class": "place",
+    "id": 388483157,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The start of the Kungsleden trail."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Kebnekaise, Kiruna kommun, Norrbotten County, Sweden",
+   "lat": 67.90008,
+   "lon": 18.4478,
+   "name": "Kebnekaise",
+   "osm": {
+    "class": "natural",
+    "id": 123215393,
+    "kind": "arete",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Sweden's highest peak."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sarek, Sweden",
+   "lat": 67.29829,
+   "lon": 17.69415,
+   "name": "Sarek National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 62327,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Wild valleys without trails."
+  },
+  {
+   "area": "Västernorrland County",
+   "geocoded_as": "Höga Kusten Bridge, Högakustenbron, Mörtsal, Utansjö, Nora District, Kramfors kommun, Västernorrland County, 872 94, Sweden",
+   "lat": 62.79797,
+   "lon": 17.9384,
+   "name": "High Coast",
+   "osm": {
+    "class": "tourism",
+    "id": 5402129723,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "Coastal cliffs and forests."
+  },
+  {
+   "area": "Dalarna County",
+   "geocoded_as": "Fulufjället, Dalarna County, Sweden",
+   "lat": 61.53271,
+   "lon": 12.77267,
+   "name": "Fulufjället National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 1469679,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A big waterfall."
+  },
+  {
+   "area": "Uppsala County",
+   "geocoded_as": "Tyresta, Enköpings kommun, Uppsala County, 749 52, Sweden",
+   "lat": 59.66633,
+   "lon": 17.25984,
+   "name": "Tyresta National Park",
+   "osm": {
+    "class": "place",
+    "id": 7423915705,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Old forest near Stockholm."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Sweden"
+ },
+ "primary_query": "best places in sweden for hiking",
+ "query_source": "autocomplete",
+ "region": "",
+ "rejected_candidates": [],
+ "selection_tier": "fill",
+ "slug": "sweden-for-hikers",
+ "source_hash": "116dc038c644bd48",
+ "suggested_page": "best-places-to-visit-in-sweden-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Places in Sweden for Hikers | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T18:59:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   55.1370957,
+   69.0599735,
+   10.5935025,
+   24.177685
+  ],
+  "region_query": "Sweden",
+  "status": "verified"
+ }
+}
