@@ -187,7 +187,24 @@ class HubTests(unittest.TestCase):
                 return True
         other = programmatic.get(kind, slug)
         if other is None:
+            # An indexable hub with no page of its own (trip-style hub, or a country hub).
+            if hub is not None and hub["indexable"] and programmatic._hub_target(hub) == path:
+                return self._fill_relevant({"page": page, "hub": None}, {"page": None, "hub": hub})
             return False
+        # Links the earlier ranked logic chose stay acceptable; links added by the fill step must be contextual.
+        return self._legacy_relevant(page, other, kind) or \
+            self._fill_relevant({"page": page, "hub": None}, {"page": other, "hub": None})
+
+    def _fill_relevant(self, source, target):
+        relevant, _tier, _km = programmatic.related_relevance(
+            programmatic.page_country_set(source["page"]),
+            programmatic.page_points(source["page"], endpoints_only=True),
+            programmatic._criterion_slugs(source["page"]),
+            target,
+        )
+        return relevant
+
+    def _legacy_relevant(self, page, other, kind):
         codes = set(page.get("country_codes") or [])
         other_codes = set(other.get("country_codes") or [])
         if page["kind"] == "where-to-stay" and kind in ("best-places", "where-to-stay"):

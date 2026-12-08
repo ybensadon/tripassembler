@@ -9353,22 +9353,7 @@ def render_pg_hub(hub, number=1):
         rows = [(p["path"], p["h1"]) for p in children]
     else:
         rows = [(p["path"], p["h1"]) for p in children]
-    extra = []
-    if hub["type"] == "country" and kind == "between":
-        bh = programmatic.get_hub("best-places", hub["slug"])
-        if bh and bh["indexable"]:
-            extra.append(programmatic.hub_link(bh))
-    if hub["type"] == "country" and kind == "best-places":
-        rh = programmatic.get_hub("between", hub["slug"])
-        if rh and rh["indexable"]:
-            extra.append(programmatic.hub_link(rh))
-    if hub["type"] == "country":
-        for other_kind in ("best-places", "between", "where-to-stay"):
-            if other_kind == kind or (kind != "where-to-stay" and other_kind != "where-to-stay"):
-                continue
-            oh = programmatic.get_hub(other_kind, hub["slug"])
-            if oh and oh["indexable"] and programmatic.hub_link(oh) not in extra:
-                extra.append(programmatic.hub_link(oh))
+    extra = programmatic.hub_related(hub)
     items = [
         {"@type": "ListItem", "position": (number - 1) * size + index, "name": label, "url": BASE_URL + href}
         for index, (href, label) in enumerate(rows, start=1)
