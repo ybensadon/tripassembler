@@ -1,0 +1,192 @@
+{
+ "areas": [
+  {
+   "area": "North Holland",
+   "geocoded_as": "Canal Ring Area of Amsterdam, Raadhuisstraat, Grachtengordel, Centrum, Amsterdam, North Holland, Netherlands, 1016 AB, Netherlands",
+   "lat": 52.37198,
+   "lon": 4.88473,
+   "name": "Canal Ring",
+   "osm": {
+    "class": "boundary",
+    "id": 222278733,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "The 17th-century canals at the heart of the city, with canal-house hotels and the Nine Streets for shopping."
+  },
+  {
+   "area": "North Holland",
+   "geocoded_as": "Jordaan, Centrum, Amsterdam, North Holland, Netherlands",
+   "lat": 52.37542,
+   "lon": 4.8811,
+   "name": "Jordaan",
+   "osm": {
+    "class": "place",
+    "id": 12011952,
+    "kind": "quarter",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A neighbourhood of narrow canals, brown cafés and markets, just west of the Canal Ring."
+  },
+  {
+   "area": "North Holland",
+   "geocoded_as": "Museumkwartier, Oud-Zuid, Zuid, Amsterdam, North Holland, Netherlands",
+   "lat": 52.35694,
+   "lon": 4.88076,
+   "name": "Museumkwartier",
+   "osm": {
+    "class": "place",
+    "id": 17920099,
+    "kind": "quarter",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Around the Rijksmuseum, the Van Gogh Museum and Vondelpark, calmer and close to the trams."
+  },
+  {
+   "area": "North Holland",
+   "geocoded_as": "De Pijp, Zuid, Amsterdam, North Holland, Netherlands, 1073 EB, Netherlands",
+   "lat": 52.35335,
+   "lon": 4.89696,
+   "name": "De Pijp",
+   "osm": {
+    "class": "place",
+    "id": 10262832585,
+    "kind": "quarter",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A lively area south of the centre with the Albert Cuyp market and plenty of restaurants."
+  },
+  {
+   "area": "North Holland",
+   "geocoded_as": "Oud-West, West, Amsterdam, North Holland, Netherlands",
+   "lat": 52.36481,
+   "lon": 4.86976,
+   "name": "Oud-West",
+   "osm": {
+    "class": "place",
+    "id": 410270082,
+    "kind": "quarter",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A residential area by Vondelpark with cafés, the Foodhallen and good tram links."
+  }
+ ],
+ "best_season": "April to May for tulips and spring light, and June to September for long evenings. Winters are grey but quieter.",
+ "country": "Netherlands",
+ "country_codes": [
+  "nl"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Amsterdam",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Canal Ring: the 17th-century canals at the heart of the city, with canal-house hotels and the Nine Streets for shopping. Other good areas are Jordaan, Museumkwartier, De Pijp and Oud-West.",
+   "question": "What is the best area to stay in Amsterdam for first timers?"
+  },
+  {
+   "answer": "Our Amsterdam trips include Pulitzer Amsterdam (Canal Ring), Hotel Estheréa (Canal Ring) and The Hoxton, Amsterdam (Canal Ring). Each one links to its official site, where you can check current rates and rooms.",
+   "question": "Which hotels in Amsterdam appear in TripAssembler trips?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 3 km (2 mi) apart, between Jordaan and De Pijp. Canal Ring and Jordaan are the closest pair, about 1 km apart.",
+   "question": "How far apart are these areas in Amsterdam?"
+  },
+  {
+   "answer": "April to May for tulips and spring light, and June to September for long evenings. Winters are grey but quieter.",
+   "question": "When is the best time to visit Amsterdam?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Amsterdam plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Amsterdam?"
+  }
+ ],
+ "h1": "Where to Stay in Amsterdam for First Timers",
+ "hotels": [
+  {
+   "area": "Canal Ring",
+   "name": "Pulitzer Amsterdam",
+   "source": {
+    "path": "/pages/amsterdam-canal-belt-walkable.html",
+    "title": "Canal Belt Hotels, Amsterdam on Foot",
+    "trip": "amsterdam-canal-belt-walkable"
+   },
+   "trip_area": "Canal belt, Reestraat",
+   "url": "https://www.pulitzeramsterdam.com/"
+  },
+  {
+   "area": "Canal Ring",
+   "name": "Hotel Estheréa",
+   "source": {
+    "path": "/pages/amsterdam-canal-belt-walkable.html",
+    "title": "Canal Belt Hotels, Amsterdam on Foot",
+    "trip": "amsterdam-canal-belt-walkable"
+   },
+   "trip_area": "Singel",
+   "url": "https://www.estherea.nl/"
+  },
+  {
+   "area": "Canal Ring",
+   "name": "The Hoxton, Amsterdam",
+   "source": {
+    "path": "/pages/amsterdam-canal-belt-walkable.html",
+    "title": "Canal Belt Hotels, Amsterdam on Foot",
+    "trip": "amsterdam-canal-belt-walkable"
+   },
+   "trip_area": "Herengracht",
+   "url": "https://thehoxton.com/amsterdam/"
+  }
+ ],
+ "intro": "Amsterdam is compact, and the best first base is inside or just outside the ring of canals, where the museums, cafés and canal walks are all on foot or a short tram ride.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Amsterdam for First Timers: Canal Ring, Jordaan, Museumkwartier and more, with why each area fits, a map and example hotels.",
+ "path": "/where-to-stay/amsterdam-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Amsterdam, Netherlands"
+ },
+ "primary_query": "where to stay in amsterdam for first timers",
+ "query_source": "starter",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "amsterdam-for-first-timers",
+ "source_hash": "e9ad457794fecd62",
+ "suggested_page": "where-to-stay-in-amsterdam-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Amsterdam for First Timers | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:08:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   52.2781742,
+   52.4310638,
+   4.7287776,
+   5.0791622
+  ],
+  "region_query": "Amsterdam",
+  "status": "verified"
+ }
+}

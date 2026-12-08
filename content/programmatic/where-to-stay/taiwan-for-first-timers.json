@@ -1,0 +1,169 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Taipei, Taiwan",
+   "lat": 25.03752,
+   "lon": 121.56368,
+   "name": "Taipei",
+   "osm": {
+    "class": "boundary",
+    "id": 1293250,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital and the easiest landing: an MRT that goes everywhere, night markets, Taipei 101 and day trips to Jiufen and Beitou."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Tainan, Taiwan",
+   "lat": 22.99123,
+   "lon": 120.18498,
+   "name": "Tainan",
+   "osm": {
+    "class": "boundary",
+    "id": 2418506,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The old capital, full of temples, lanes and street food. A good second base on the high-speed rail line."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Taichung, Taiwan",
+   "lat": 24.16316,
+   "lon": 120.64783,
+   "name": "Taichung",
+   "osm": {
+    "class": "boundary",
+    "id": 2921154,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A central city on the high-speed rail, handy for Sun Moon Lake and the mountains."
+  },
+  {
+   "area": "Hualien County",
+   "geocoded_as": "Hualien City, Hualien County, 970, Taiwan",
+   "lat": 23.98207,
+   "lon": 121.60681,
+   "name": "Hualien",
+   "osm": {
+    "class": "boundary",
+    "id": 3410979,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The east-coast base for Taroko Gorge, reached by train along the Pacific."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kaohsiung, Taiwan",
+   "lat": 22.62033,
+   "lon": 120.31204,
+   "name": "Kaohsiung",
+   "osm": {
+    "class": "boundary",
+    "id": 2127079,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A relaxed harbour city in the south with a waterfront, art districts and the ferry to Cijin."
+  },
+  {
+   "area": "Nantou County",
+   "geocoded_as": "Sun Moon Lake, Riyue Village, Yuchi Township, Nantou County, Taiwan",
+   "lat": 23.85233,
+   "lon": 120.92861,
+   "name": "Sun Moon Lake",
+   "osm": {
+    "class": "water",
+    "id": 3858334,
+    "kind": "reservoir",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A mountain lake with lakeside hotels, cycle paths and boat crossings, for a night or two out of the cities."
+  }
+ ],
+ "best_season": "October to April is cooler and drier in the north. Summer is hot and humid, and typhoons are most likely from July to September.",
+ "country": "Taiwan",
+ "country_codes": [
+  "tw"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Taiwan",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Taipei: the capital and the easiest landing: an MRT that goes everywhere, night markets, Taipei 101 and day trips to Jiufen and Beitou. Other good areas are Tainan, Taichung, Hualien, Kaohsiung and Sun Moon Lake.",
+   "question": "What is the best area to stay in Taiwan for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 297 km (185 mi) apart, between Taipei and Kaohsiung. Tainan and Kaohsiung are the closest pair, about 43 km apart.",
+   "question": "How far apart are these areas in Taiwan?"
+  },
+  {
+   "answer": "October to April is cooler and drier in the north. Summer is hot and humid, and typhoons are most likely from July to September.",
+   "question": "When is the best time to visit Taiwan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Taiwan plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Taiwan?"
+  }
+ ],
+ "h1": "Where to Stay in Taiwan for First Timers",
+ "hotels": [],
+ "intro": "Most first trips to Taiwan split the nights between Taipei and one or two other bases down the west coast or on the east side, linked by high-speed rail and trains.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Taiwan for First Timers: Taipei, Tainan, Taichung and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/taiwan-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Taiwan"
+ },
+ "primary_query": "where to stay in taiwan for first timers",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "taiwan-for-first-timers",
+ "source_hash": "e456ae48df113ecd",
+ "suggested_page": "where-to-stay-in-taiwan-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Taiwan for First Timers | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:10:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   10.3267657,
+   26.4372222,
+   114.2857874,
+   122.3283
+  ],
+  "region_query": "Taiwan",
+  "status": "verified"
+ }
+}

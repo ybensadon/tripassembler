@@ -1,0 +1,154 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Sükhbaatar, Ulaanbaatar, Mongolia",
+   "lat": 48.05263,
+   "lon": 106.9675,
+   "name": "Sükhbaatar District",
+   "osm": {
+    "class": "boundary",
+    "id": 14669144,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The centre around the main square, with most hotels, the National Museum and Peace Avenue on foot."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Chingeltei, Ulaanbaatar, Mongolia",
+   "lat": 48.02719,
+   "lon": 106.8898,
+   "name": "Chingeltei District",
+   "osm": {
+    "class": "boundary",
+    "id": 14669145,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Just northwest of the square, with mid-range hotels and a short walk to the centre."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bayangol, Ulaanbaatar, Mongolia",
+   "lat": 47.90927,
+   "lon": 106.84812,
+   "name": "Bayangol District",
+   "osm": {
+    "class": "boundary",
+    "id": 14669146,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "West of the centre near Gandan Monastery, with good-value hotels."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Khan-Uul, Ulaanbaatar, Mongolia",
+   "lat": 47.80853,
+   "lon": 106.71924,
+   "name": "Khan-Uul District",
+   "osm": {
+    "class": "boundary",
+    "id": 14669148,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "South of the river around Zaisan, with newer hotels and towers, closer to the airport road."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bayanzürkh, Ulaanbaatar, Mongolia",
+   "lat": 47.96478,
+   "lon": 107.15072,
+   "name": "Bayanzürkh District",
+   "osm": {
+    "class": "boundary",
+    "id": 14669143,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "East of the centre, with apartments and hotels on the way out toward Terelj."
+  }
+ ],
+ "best_season": "June to September. Winters are long and very cold, and smog can be heavy in the coldest months.",
+ "country": "Mongolia",
+ "country_codes": [
+  "mn"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Ulaanbaatar",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Sükhbaatar District: the centre around the main square, with most hotels, the National Museum and Peace Avenue on foot. Other good areas are Chingeltei District, Bayangol District, Khan-Uul District and Bayanzürkh District.",
+   "question": "What is the best area to stay in Ulaanbaatar for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 37 km (23 mi) apart, between Khan-Uul District and Bayanzürkh District. Sükhbaatar District and Chingeltei District are the closest pair, about 6 km apart.",
+   "question": "How far apart are these areas in Ulaanbaatar?"
+  },
+  {
+   "answer": "June to September. Winters are long and very cold, and smog can be heavy in the coldest months.",
+   "question": "When is the best time to visit Ulaanbaatar?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ulaanbaatar plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ulaanbaatar?"
+  }
+ ],
+ "h1": "Where to Stay in Ulaanbaatar on a First Visit",
+ "hotels": [],
+ "intro": "Ulaanbaatar is spread out and the traffic is slow, so staying near Sükhbaatar Square puts the museums, restaurants and tour pickups on foot.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Ulaanbaatar on a First Visit: Sükhbaatar District, Chingeltei District and more, with why each fits and a map.",
+ "path": "/where-to-stay/ulaanbaatar-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Ulaanbaatar, Mongolia"
+ },
+ "primary_query": "where to stay in ulaanbaatar",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "ulaanbaatar-for-first-timers",
+ "source_hash": "7f739e7908181940",
+ "suggested_page": "where-to-stay-in-ulaanbaatar-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Ulaanbaatar on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:10:02+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   47.3019581,
+   48.271931,
+   106.362609,
+   108.5007801
+  ],
+  "region_query": "Ulaanbaatar",
+  "status": "verified"
+ }
+}

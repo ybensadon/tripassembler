@@ -1,0 +1,154 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Pristina, Municipality of Pristina, District of Prishtina, 10000, Kosovo",
+   "lat": 42.66388,
+   "lon": 21.16408,
+   "name": "Pristina",
+   "osm": {
+    "class": "boundary",
+    "id": 19425413,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with cafés, museums and the most hotels. A practical arrival base."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Prizren, Municipality of Prizren, District of Prizren, 20080, Kosovo",
+   "lat": 42.21302,
+   "lon": 20.73633,
+   "name": "Prizren",
+   "osm": {
+    "class": "place",
+    "id": 150906142,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "An Ottoman-era old town under a fortress, the most atmospheric place to stay."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Pejë, Municipality of Peja, District of Peja, 39000, Kosovo",
+   "lat": 42.6594,
+   "lon": 20.28858,
+   "name": "Peja",
+   "osm": {
+    "class": "place",
+    "id": 3075195901,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A town at the mouth of the Rugova Gorge, the base for hiking and the Patriarchate monastery."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gjakova, Municipality of Gjakova, District of Gjakova, 50000, Kosovo",
+   "lat": 42.37988,
+   "lon": 20.43162,
+   "name": "Gjakova",
+   "osm": {
+    "class": "place",
+    "id": 1530391541,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A town with a restored old bazaar and a slower pace, between Peja and Prizren."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Brezovica, Municipality of Štrpce, District of Ferizaj, 73000, Kosovo",
+   "lat": 42.22033,
+   "lon": 21.0051,
+   "name": "Brezovica",
+   "osm": {
+    "class": "place",
+    "id": 4333166547,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A mountain resort in the Sharr range for skiing in winter and walks in summer."
+  }
+ ],
+ "best_season": "May to September for warm weather and mountain walks. Winters are cold, with snow in the mountains.",
+ "country": "Kosovo",
+ "country_codes": [
+  "xk"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Kosovo",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Pristina: the capital, with cafés, museums and the most hotels. A practical arrival base. Other good areas are Prizren, Peja, Gjakova and Brezovica.",
+   "question": "What is the best area to stay in Kosovo for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 76 km (47 mi) apart, between Peja and Brezovica. Prizren and Brezovica are the closest pair, about 22 km apart.",
+   "question": "How far apart are these areas in Kosovo?"
+  },
+  {
+   "answer": "May to September for warm weather and mountain walks. Winters are cold, with snow in the mountains.",
+   "question": "When is the best time to visit Kosovo?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kosovo plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kosovo?"
+  }
+ ],
+ "h1": "Where to Stay in Kosovo on a First Visit",
+ "hotels": [],
+ "intro": "Kosovo is small enough to see from two or three bases. Most first trips pair the capital with Prizren and a night near the mountains.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Kosovo on a First Visit: Pristina, Prizren, Peja and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/kosovo-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Kosovo"
+ },
+ "primary_query": "where to stay in kosovo",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "kosovo-for-first-timers",
+ "source_hash": "622cefcd801e9e08",
+ "suggested_page": "where-to-stay-in-kosovo-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Kosovo on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:07:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   41.8576408,
+   43.2733306,
+   20.0142844,
+   21.7899366
+  ],
+  "region_query": "Kosovo",
+  "status": "verified"
+ }
+}

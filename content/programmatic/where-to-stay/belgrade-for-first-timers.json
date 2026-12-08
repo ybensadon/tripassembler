@@ -1,0 +1,169 @@
+{
+ "areas": [
+  {
+   "area": "City of Belgrade",
+   "geocoded_as": "Stari grad, Belgrade, Stari Grad Urban Municipality, City of Belgrade, Central Serbia, 11000, Serbia",
+   "lat": 44.81975,
+   "lon": 20.46015,
+   "name": "Stari Grad",
+   "osm": {
+    "class": "boundary",
+    "id": 10625810,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The old centre around Knez Mihailova Street and Kalemegdan fortress, with the most hotels."
+  },
+  {
+   "area": "City of Belgrade",
+   "geocoded_as": "Dorćol, Stari grad, Belgrade, Stari Grad Urban Municipality, City of Belgrade, Central Serbia, 11000, Serbia",
+   "lat": 44.82263,
+   "lon": 20.46148,
+   "name": "Dorćol",
+   "osm": {
+    "class": "place",
+    "id": 1486059453,
+    "kind": "quarter",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The old quarter running down to the Danube, with cafés, bars and apartments."
+  },
+  {
+   "area": "City of Belgrade",
+   "geocoded_as": "Vračar, Vracar Urban Municipality, City of Belgrade, Central Serbia, 11000, Serbia",
+   "lat": 44.79791,
+   "lon": 20.47219,
+   "name": "Vračar",
+   "osm": {
+    "class": "boundary",
+    "id": 10625813,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A leafy residential district around the Church of Saint Sava, with restaurants and calmer nights."
+  },
+  {
+   "area": "City of Belgrade",
+   "geocoded_as": "Savamala, МЗ Зелени венац, Savski Venac Urban Municipality, Belgrade, City of Belgrade, Central Serbia, 11000, Serbia",
+   "lat": 44.81281,
+   "lon": 20.45244,
+   "name": "Savamala",
+   "osm": {
+    "class": "place",
+    "id": 1285099304,
+    "kind": "neighbourhood",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "The riverside area on the Sava, near the main squares and the waterfront."
+  },
+  {
+   "area": "City of Belgrade",
+   "geocoded_as": "Zemun, Zemun Urban Municipality, City of Belgrade, Central Serbia, Serbia",
+   "lat": 44.8444,
+   "lon": 20.4124,
+   "name": "Zemun",
+   "osm": {
+    "class": "boundary",
+    "id": 10476357,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A former separate town on the Danube with a riverside promenade, fish restaurants and Gardoš tower."
+  },
+  {
+   "area": "City of Belgrade",
+   "geocoded_as": "New Belgrade Urban Municipality, Belgrade, City of Belgrade, Central Serbia, 11000, Serbia",
+   "lat": 44.8133,
+   "lon": 20.41834,
+   "name": "Novi Beograd",
+   "osm": {
+    "class": "boundary",
+    "id": 3085749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Across the Sava, with business hotels, big shopping centres and the river clubs."
+  }
+ ],
+ "best_season": "April to June and September to October. Summers are hot, and the river clubs are busiest then.",
+ "country": "Serbia",
+ "country_codes": [
+  "rs"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Belgrade",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Stari Grad: the old centre around Knez Mihailova Street and Kalemegdan fortress, with the most hotels. Other good areas are Dorćol, Vračar, Savamala, Zemun and Novi Beograd.",
+   "question": "What is the best area to stay in Belgrade for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 7 km (4 mi) apart, between Vračar and Zemun. Stari Grad and Dorćol are the closest pair, about 1 km apart.",
+   "question": "How far apart are these areas in Belgrade?"
+  },
+  {
+   "answer": "April to June and September to October. Summers are hot, and the river clubs are busiest then.",
+   "question": "When is the best time to visit Belgrade?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Belgrade plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Belgrade?"
+  }
+ ],
+ "h1": "Where to Stay in Belgrade, Serbia on a First Visit",
+ "hotels": [],
+ "intro": "Belgrade sits where the Sava meets the Danube. A first visit is easiest from the old centre, with the fortress, Knez Mihailova and the cafés on foot.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Belgrade, Serbia on a First Visit: Stari Grad, Dorćol, Vračar and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/belgrade-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Belgrade, Serbia"
+ },
+ "primary_query": "where to stay in belgrade serbia",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "belgrade-for-first-timers",
+ "source_hash": "b49aa7be138dba50",
+ "suggested_page": "where-to-stay-in-belgrade-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Belgrade, Serbia on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:08:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   44.6880459,
+   44.9426876,
+   20.2213764,
+   20.6232109
+  ],
+  "region_query": "Belgrade",
+  "status": "verified"
+ }
+}

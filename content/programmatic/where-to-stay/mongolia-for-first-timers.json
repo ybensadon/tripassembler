@@ -1,0 +1,154 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Ulaanbaatar, Mongolia",
+   "lat": 47.91847,
+   "lon": 106.9177,
+   "name": "Ulaanbaatar",
+   "osm": {
+    "class": "boundary",
+    "id": 270090,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with every kind of hotel, the museums and Gandan Monastery. Where every trip starts and ends."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gorkhi-Terelj National Park, 12770, Mongolia",
+   "lat": 47.88843,
+   "lon": 107.42282,
+   "name": "Gorkhi-Terelj National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 455178739,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "Granite hills and forest a short drive from the capital, with many ger camps. The easiest first night in a ger."
+  },
+  {
+   "area": "Övörkhangai",
+   "geocoded_as": "Kharkhorin, Övörkhangai, Mongolia",
+   "lat": 47.15498,
+   "lon": 103.06491,
+   "name": "Kharkhorin",
+   "osm": {
+    "class": "boundary",
+    "id": 7297912,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The site of the old imperial capital and Erdene Zuu Monastery in the Orkhon Valley, with ger camps nearby."
+  },
+  {
+   "area": "Hovsgel",
+   "geocoded_as": "Lake Khuvsgul, Hovsgel, Mongolia",
+   "lat": 51.02045,
+   "lon": 100.47857,
+   "name": "Khövsgöl Lake",
+   "osm": {
+    "class": "water",
+    "id": 1667664,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A huge clear lake in the far north, with lakeside ger camps, horse riding and reindeer herders."
+  },
+  {
+   "area": "Ömnögovi",
+   "geocoded_as": "Dalanzadgad, Ömnögovi, Mongolia",
+   "lat": 43.5717,
+   "lon": 104.42595,
+   "name": "Dalanzadgad",
+   "osm": {
+    "class": "boundary",
+    "id": 7297546,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The gateway town for the Gobi, close to the dunes, canyons and the flaming cliffs."
+  }
+ ],
+ "best_season": "June to September for the steppe and ger camps; Naadam festival is in July. Winters are very cold and many camps close.",
+ "country": "Mongolia",
+ "country_codes": [
+  "mn"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Mongolia",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Ulaanbaatar: the capital, with every kind of hotel, the museums and Gandan Monastery. Where every trip starts and ends. Other good areas are Gorkhi-Terelj National Park, Kharkhorin, Khövsgöl Lake and Dalanzadgad.",
+   "question": "What is the best area to stay in Mongolia for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 880 km (547 mi) apart, between Khövsgöl Lake and Dalanzadgad. Ulaanbaatar and Gorkhi-Terelj National Park are the closest pair, about 38 km apart.",
+   "question": "How far apart are these areas in Mongolia?"
+  },
+  {
+   "answer": "June to September for the steppe and ger camps; Naadam festival is in July. Winters are very cold and many camps close.",
+   "question": "When is the best time to visit Mongolia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mongolia plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mongolia?"
+  }
+ ],
+ "h1": "Where to Stay in Mongolia on a First Visit",
+ "hotels": [],
+ "intro": "A first Mongolia trip usually starts with a few nights in Ulaanbaatar, then moves to ger camps in the countryside. Distances are long, so pick one or two regions.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Mongolia on a First Visit: Ulaanbaatar, Gorkhi-Terelj National Park, Kharkhorin and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/mongolia-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Mongolia"
+ },
+ "primary_query": "where to stay in mongolia",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "mongolia-for-first-timers",
+ "source_hash": "1ba799cf8ba1cc35",
+ "suggested_page": "where-to-stay-in-mongolia-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Mongolia on a First Visit | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-08T21:10:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   41.5800276,
+   52.1489747,
+   87.7345852,
+   119.9322079
+  ],
+  "region_query": "Mongolia",
+  "status": "verified"
+ }
+}
