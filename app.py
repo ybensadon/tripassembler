@@ -389,11 +389,11 @@ Schema:
     "origin": "the traveler origin exactly as given",
     "mode_recommendation": {"mode": "fly, drive, or train", "reason": "why this mode fits the origin and the trip"},
     "best_airports": [
-      {"code": "LIS", "name": "Humberto Delgado Airport", "why": "why this airport fits the neighborhood"}
+      {"code": "three-letter IATA code of an airport that serves THIS trip", "name": "that airport's name", "why": "why this airport fits the neighborhood"}
     ],
     "flight_options": [
       {
-        "routing": "SFO-LIS or SFO-EWR-LIS",
+        "routing": "origin code to arrival code, with the connection hub when there is one",
         "airlines": "typical airlines that plausibly serve this routing",
         "travel_time": "about 11 to 14 hours",
         "stops": "nonstop or 1-stop",
@@ -430,7 +430,7 @@ Rules:
   Fewest stops: prefer a nonstop, then one connection.
   Shortest trip: prefer the lowest typical total travel time, including a connection that beats a long layover.
   Lowest price: you may suggest a secondary airport, a budget carrier, a cheaper day or season, or an open-jaw route. Use approximate language. Never invent a price.
-- Each flight option needs routing (for example SFO-JFK-LIS, or a nonstop), typical airlines that plausibly serve it, approximate total travel time, stops written as nonstop or 1-stop, a one-line tradeoff, and a tip such as the best connection hub or a seasonal nonstop.
+- Each flight option needs routing (IATA codes for the real origin and arrival airports, with the hub in between, or a nonstop), typical airlines that plausibly serve it, approximate total travel time, stops written as nonstop or 1-stop, a one-line tradeoff, and a tip such as the best connection hub or a seasonal nonstop.
   The right kind of tradeoff: "saves about 3 hours but usually costs more", or "usually cheaper on a low-cost carrier into a secondary airport, and it adds a connection".
 - Do not invent flight numbers, exact schedules, or exact prices. Say typical, about, or usually. Use real airports and real airlines.
 - drive_option: route, distance, hours, scenic stops, and toll or border notes when the drive or train is roughly under 8 to 10 hours, or when the traveler chose Drive. Otherwise set drive_option to null.
@@ -1190,6 +1190,20 @@ def _limit_records(records, max_points):
     return out
 
 
+# Places that appear only as examples in PROMPT's old JSON sample. If one comes
+# back for a trip that is not there, the model copied the example.
+_PROMPT_EXAMPLE_PLACES = (("humberto delgado", ("lisbon", "lisboa", "portugal")),)
+
+
+def _prompt_example_leak(label, location):
+    text = str(label or "").casefold()
+    where = str(location or "").casefold()
+    return any(
+        name in text and not any(word in where for word in homes)
+        for name, homes in _PROMPT_EXAMPLE_PLACES
+    )
+
+
 def _clean_records(raw_places, location=""):
     """Stops as labels plus an optional Wikipedia title.
 
@@ -1207,6 +1221,8 @@ def _clean_records(raw_places, location=""):
         if isinstance(item, dict):
             wiki = opt_text(item.get("wiki_title") or item.get("image_hint"), 120)
         if not label:
+            continue
+        if _prompt_example_leak(label, location):
             continue
         if location and location.lower() not in label.lower():
             label = _with_location(label, location, item)
@@ -6132,11 +6148,60 @@ def apply_listed_private():
     return changed
 
 
+def apply_page_repairs():
+    """Startup: apply the exact edits in page_repairs to stored generated pages.
+
+    Generated pages are finished HTML on the disk, so a code change does not
+    reach them. Each repair is idempotent. Returns the number of pages changed.
+    """
+    import page_repairs
+    changed = 0
+    for slug, spec in page_repairs.REPAIRS.items():
+        touched = False
+        for path in (os.path.join(PAGES_DIR, slug + ".html"), sidecar_path(slug)):
+            if not os.path.isfile(path):
+                continue
+            try:
+                document = read_text(path)
+                updated, did = page_repairs.repair_document(slug, document)
+                if did:
+                    write_text_atomic(path, updated)
+                    touched = True
+            except OSError:
+                log.warning("could not repair %s", path, exc_info=True)
+        old, new = spec.get("old_title"), spec.get("new_title")
+        if old and new:
+            try:
+                index = load_index()
+                if isinstance(index, list) and any(
+                    isinstance(item, dict) and item.get("slug") == slug and item.get("title") == old
+                    for item in index
+                ):
+                    for item in index:
+                        if isinstance(item, dict) and item.get("slug") == slug and item.get("title") == old:
+                            item["title"] = new
+                    save_index(index)
+                    touched = True
+                record = load_quality_meta().get(slug)
+                if isinstance(record, dict) and record.get("title") == old:
+                    save_quality_meta(slug, {**record, "title": new})
+                    touched = True
+            except (OSError, ValueError):
+                log.warning("could not update the index title for %s", slug, exc_info=True)
+        if touched:
+            changed += 1
+            log.info("repaired stored page %s", slug)
+    if changed:
+        _page_mem.clear()
+    return changed
+
+
 def prepare_persistent_state():
     """Startup: keep durable state on the pages disk and recover orphan trips."""
     os.makedirs(PAGES_DIR, exist_ok=True)
     migrate_legacy_state()
     recover_generated_pages()
+    apply_page_repairs()
     apply_listed_private()
 
 
