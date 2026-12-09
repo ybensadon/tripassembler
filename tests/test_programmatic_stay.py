@@ -240,7 +240,7 @@ class StayRouteTests(unittest.TestCase):
                 self.assertIn("picked with ai", aside)
                 self.assertNotRegex(json.dumps(page["hotels"]).lower(), r"\$|price|rating|stars|review")
 
-    def test_related_has_8_to_12_contextual_indexable_links(self):
+    def test_related_has_up_to_12_contextual_indexable_links(self):
         allowed = {p["path"] for p in programmatic.pages()} | {t["path"] for t in programmatic.trips()}
         for hub in programmatic.hubs():
             allowed |= {hub["merged"]["path"]} if hub.get("merged") is not None else set(programmatic.hub_paths(hub))
@@ -248,7 +248,8 @@ class StayRouteTests(unittest.TestCase):
             links = programmatic.related(page)
             with self.subTest(path=page["path"]):
                 paths = [p for p, _ in links]
-                self.assertTrue(8 <= len(links) <= programmatic.RELATED_CAP, len(links))
+                # Fewer than 8 is allowed when there aren't enough relevant pages (owner, Dec 8, 2026).
+                self.assertTrue(1 <= len(links) <= programmatic.RELATED_CAP, len(links))
                 self.assertEqual(len(paths), len(set(paths)))
                 self.assertNotIn(page["path"], paths)
                 for path in paths:

@@ -568,35 +568,19 @@ def _related_stay(page, add):
         oc = other.get("country")
         if oc == country:
             add(600, other["path"], other["h1"], "same-criterion")
-        elif oc in near or country in _neighbours(oc):
+        elif (oc in near or country in _neighbours(oc)) and _geo_tied(page, other):
             add(500, other["path"], other["h1"], "same-criterion")
-        elif region and _region(oc) == region:
+        elif region and _region(oc) == region and _geo_tied(page, other):
             add(400, other["path"], other["h1"], "same-criterion")
     for path, title in stay_trip_links(page):
         add(870, path, title, "trips")
-    # Last resort for sparse countries: the same trip style elsewhere (used only to reach RELATED_MIN).
-    for part in parts:
-        info = criterion_hub(part)
-        if not info:
-            continue
-        for hub_kind, score in (("where-to-stay", 200), ("best-places", 190)):
-            hub = get_hub(hub_kind, info[0])
-            if hub and hub["indexable"]:
-                path, label = hub_link(hub)
-                add(score, path, label, "style")
-    for other in pages("where-to-stay"):
-        if other["path"] != page["path"] and parts & set(criterion_parts(other)):
-            add(180, other["path"], other["h1"], "style")
-    for other in pages("best-places"):
-        if parts & set(criterion_parts(other)):
-            add(170, other["path"], other["h1"], "style")
     for other in pages("best-places"):
         oc = other.get("country")
         if oc == country:
             add(600, other["path"], other["h1"], "best-places")
-        elif oc in near or country in _neighbours(oc):
+        elif (oc in near or country in _neighbours(oc)) and _geo_tied(page, other):
             add(320, other["path"], other["h1"], "nearby")
-        elif region and _region(oc) == region:
+        elif region and _region(oc) == region and _geo_tied(page, other):
             add(260, other["path"], other["h1"], "nearby")
     for other in pages("where-to-stay"):
         oc = other.get("country")
@@ -604,9 +588,9 @@ def _related_stay(page, add):
             continue
         if oc == country:
             add(600, other["path"], other["h1"], "same-criterion")
-        elif oc in near or country in _neighbours(oc):
+        elif (oc in near or country in _neighbours(oc)) and _geo_tied(page, other):
             add(300, other["path"], other["h1"], "nearby")
-        elif region and _region(oc) == region:
+        elif region and _region(oc) == region and _geo_tied(page, other):
             add(240, other["path"], other["h1"], "nearby")
     for route in pages("between"):
         if codes & set(route.get("country_codes") or []):
@@ -617,9 +601,9 @@ def _related_stay(page, add):
         oc = other.get("country")
         if oc == country:
             add(550, other["path"], other["h1"], "criterion-lists")
-        elif oc in near or country in _neighbours(oc):
+        elif (oc in near or country in _neighbours(oc)) and _geo_tied(page, other):
             add(450, other["path"], other["h1"], "criterion-lists")
-        elif region and _region(oc) == region:
+        elif region and _region(oc) == region and _geo_tied(page, other):
             add(350, other["path"], other["h1"], "criterion-lists")
 
 
@@ -668,9 +652,9 @@ def related(page):
             oc = other.get("country")
             if oc == country and slugify(other.get("destination")) != dest:
                 add(600, other["path"], other["h1"], "same-criterion")
-            elif oc in near or country in _neighbours(oc):
+            elif (oc in near or country in _neighbours(oc)) and _geo_tied(page, other):
                 add(500, other["path"], other["h1"], "same-criterion")
-            elif region and _region(oc) == region:
+            elif region and _region(oc) == region and _geo_tied(page, other):
                 add(400, other["path"], other["h1"], "same-criterion")
         for stay in pages("where-to-stay"):
             if not codes & set(stay.get("country_codes") or []):
@@ -733,6 +717,16 @@ def related(page):
             if path not in have:
                 out.append((path, label))
                 have.add(path)
+    if len(out) < RELATED_MIN and is_verified(page):
+        # Too few ranked links (for example US routes, whose nearest other route is hundreds of km away):
+        # add relevant targets nearest first, by country tier, shared trip style and stored coordinates.
+        have = {page.get("path")} | {path for path, _label in out}
+        for path, label in _fill_ranked(page_country_set(page), page_points(page, endpoints_only=True),
+                                        _criterion_slugs(page), have):
+            if len(out) >= RELATED_MIN:
+                break
+            out.append((path, label))
+            have.add(path)
     return out
 
 
@@ -1138,3 +1132,322 @@ def place_stay_links(place):
         if any(path == place["path"] for path, _ in stay_place_links(page)):
             out.append((page["path"], page["h1"]))
     return out
+
+
+_hub_sources = {}
+
+
+def _hub_source(hub, own):
+    key = (hub["kind"], hub["slug"])
+    source = _hub_sources.get(key)
+    if source is None or source["hub"] is not hub:
+        source = {"path": own, "label": "", "page": None, "hub": hub}
+        _hub_sources[key] = source
+    return source
+
+
+def hub_related(hub):
+    """Related links for a hub page: the hub's own cross-links first (as before), then relevant
+    hubs and pages nearest first, up to RELATED_MIN and never more than RELATED_CAP."""
+    kind = hub["kind"]
+    out = []
+    if hub["type"] == "country" and kind == "between":
+        bh = get_hub("best-places", hub["slug"])
+        if bh and bh["indexable"]:
+            out.append(hub_link(bh))
+    if hub["type"] == "country" and kind == "best-places":
+        rh = get_hub("between", hub["slug"])
+        if rh and rh["indexable"]:
+            out.append(hub_link(rh))
+    if hub["type"] == "country":
+        for other_kind in ("best-places", "between", "where-to-stay"):
+            if other_kind == kind or (kind != "where-to-stay" and other_kind != "where-to-stay"):
+                continue
+            oh = get_hub(other_kind, hub["slug"])
+            if oh and oh["indexable"] and hub_link(oh) not in out:
+                out.append(hub_link(oh))
+    if hub["type"] == "criterion":
+        for other_kind in KINDS:
+            if other_kind == kind:
+                continue
+            oh = get_hub(other_kind, hub["slug"])
+            if oh and oh["indexable"] and oh["type"] == "criterion" and hub_link(oh) not in out:
+                out.append(hub_link(oh))
+    own = _hub_target(hub)
+    # The hub's own children are listed on the hub itself, so they are not repeated here.
+    exclude = {own} | {p["path"] for p in hub["children"]} | {p for p, _ in out}
+    source = _hub_source(hub, own)
+    source_countries = target_countries(source)
+    if hub["type"] == "criterion":
+        # A trip-style hub is about the countries its lists cover.
+        source_countries = set()
+        for child in hub["children"]:
+            source_countries |= page_country_set(child)
+    for path, label in _fill_ranked(source_countries, target_points(source), target_criteria(source),
+                                    exclude, source_is_criterion_hub=hub["type"] == "criterion"):
+        if len(out) >= RELATED_MIN:
+            break
+        out.append((path, label))
+    return out[:RELATED_CAP]
+
+
+
+# ---- Related links: distance-ranked fill for pages and hubs that have too few ----
+
+RELATED_NEAR_KM = 600.0  # a page this close by stored coordinates counts as nearby, whatever the country
+RELATED_REGION_KM = 1500.0  # a neighbouring-country or same-region link must also be this close by stored coordinates
+
+
+def page_points(page, endpoints_only=False):
+    """Stored build-time coordinates of a page: route endpoints (and stops), places or stay areas."""
+    if page.get("kind") == "between":
+        points = [page.get("start") or {}, page.get("end") or {}]
+        if not endpoints_only:
+            points += list(page.get("stops") or [])
+        return [p for p in points if p.get("lat") is not None and p.get("lon") is not None]
+    key = "areas" if page.get("kind") == "where-to-stay" else "places"
+    return [p for p in page.get(key) or [] if p.get("lat") is not None and p.get("lon") is not None]
+
+
+_rad_cache = {}
+
+
+def _radians(point):
+    import math
+    try:
+        key = (float(point["lat"]), float(point["lon"]))
+    except (KeyError, TypeError, ValueError):
+        return None
+    cached = _rad_cache.get(key)
+    if cached is None:
+        cached = (math.radians(key[0]), math.radians(key[1]))
+        _rad_cache[key] = cached
+    return cached
+
+
+def _km_rad(a, b):
+    import math
+    la1, lo1 = a
+    la2, lo2 = b
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 2 * 6371.0 * math.asin(min(1.0, math.sqrt(h)))
+
+
+_min_km_cache = {}
+
+
+def _min_km(points_a, points_b):
+    """Smallest great-circle distance between two lists of stored points (cached per list pair)."""
+    key = (id(points_a), id(points_b))
+    hit = _min_km_cache.get(key)
+    if hit is not None and hit[0] is points_a and hit[1] is points_b:
+        return hit[2]
+    rad_a = [r for r in (_radians(p) for p in points_a) if r is not None]
+    rad_b = [r for r in (_radians(p) for p in points_b) if r is not None]
+    best = None
+    for a in rad_a:
+        for b in rad_b:
+            d = _km_rad(a, b)
+            if best is None or d < best:
+                best = d
+    _min_km_cache[key] = (points_a, points_b, best)
+    return best
+
+
+def _code_countries():
+    return {info.get("cc"): name for name, info in countries().items() if info.get("cc")}
+
+
+def page_country_set(page):
+    """Every country a page is about: its country, route endpoint countries and country codes."""
+    out = set(page_countries(page))
+    lookup = _code_countries()
+    for cc in page.get("country_codes") or []:
+        if lookup.get(cc):
+            out.add(lookup[cc])
+    out.discard("")
+    region = page.get("region")
+    if page.get("country") == "Multi-country" and region:
+        out |= {name for name, info in countries().items() if info.get("region") == region}
+    return out
+
+
+def _hub_target(hub):
+    return hub["merged"]["path"] if hub.get("merged") is not None else hub["path"]
+
+
+_targets_cache = {"key": None, "data": None}
+
+
+def related_targets():
+    """Every indexable link target for Related blocks: verified pages, curated trips and indexable hubs."""
+    load_pages()
+    key = (_cache.get("stamp"), _countries_cache.get("stamp"), _trips_cache.get("stamp"))
+    if _targets_cache["key"] == key and _targets_cache["data"] is not None:
+        return _targets_cache["data"]
+    out = {}
+    for page in pages():
+        out[page["path"]] = {"path": page["path"], "label": page["h1"], "page": page, "hub": None}
+    for trip in trips():
+        out.setdefault(trip["path"], {"path": trip["path"], "label": trip["title"], "page": None, "hub": None})
+    for hub in hubs():
+        path = _hub_target(hub)
+        if path in out:
+            out[path]["hub"] = out[path]["hub"] or hub
+            continue
+        out[path] = {"path": path, "label": hub["heading"][0].upper() + hub["heading"][1:], "page": None, "hub": hub}
+    _targets_cache.update(key=key, data=out)
+    return out
+
+
+def target_countries(target):
+    hub = target.get("hub")
+    if hub is not None and hub.get("merged") is None:
+        if hub["type"] == "country":
+            return {hub.get("country")} - {None, ""}
+        return set()  # a trip-style hub spans many countries; it matches on style, not country
+    if target.get("page") is not None:
+        return page_country_set(target["page"])
+    return set()
+
+
+def target_points(target, endpoints_only=False):
+    cache = target.setdefault("_points", {})
+    if endpoints_only in cache:
+        return cache[endpoints_only]
+    hub = target.get("hub")
+    points = []
+    if hub is not None and hub.get("merged") is None:
+        for child in hub["children"]:
+            points += page_points(child, endpoints_only)
+    elif target.get("page") is not None:
+        points = page_points(target["page"], endpoints_only)
+    cache[endpoints_only] = points
+    return points
+
+
+def _all_neighbours(country):
+    """Neighbour countries from countries.json, read in both directions."""
+    out = set(_neighbours(country))
+    for name, info in countries().items():
+        if country in (info.get("neighbours") or []):
+            out.add(name)
+    out.discard(country)
+    return out
+
+
+def country_tier(mine, theirs):
+    """0 same country, 1 neighbouring country, 2 same region or neighbour of a neighbour, 3 otherwise."""
+    mine = {m for m in mine if m and m != "Multi-country"}
+    theirs = {t for t in theirs if t and t != "Multi-country"}
+    if not mine or not theirs:
+        return 3
+    if mine & theirs:
+        return 0
+    near_mine = set().union(*(_all_neighbours(m) for m in mine))
+    if theirs & near_mine:
+        return 1
+    regions = {_region(m) for m in mine} - {""}
+    if any(_region(t) in regions for t in theirs):
+        return 2
+    return 3
+
+
+def _criterion_slugs(page):
+    out = set()
+    for part in criterion_parts(page or {}):
+        info = criterion_hub(part)
+        if info:
+            out.add(info[0])
+    return out
+
+
+def target_criteria(target):
+    hub = target.get("hub")
+    if hub is not None and hub.get("merged") is None:
+        if hub["type"] == "criterion":
+            return {hub["slug"]}
+        out = set()
+        for child in hub["children"]:
+            out |= _criterion_slugs(child)
+        return out
+    if target.get("page") is not None:
+        return _criterion_slugs(target["page"])
+    return set()
+
+
+def _is_criterion_hub(target):
+    hub = target.get("hub")
+    return hub is not None and hub.get("merged") is None and hub["type"] == "criterion"
+
+
+def geo_tie(tier, km):
+    """Whether a candidate link has a geographic tie: the same country, a nearby page by stored
+    coordinates, or a neighbouring country / same region that is also within RELATED_REGION_KM."""
+    if tier == 0:
+        return True
+    if km is not None and km <= RELATED_NEAR_KM:
+        return True
+    if tier <= 2:
+        return km is None and tier == 1 or (km is not None and km <= RELATED_REGION_KM)
+    return False
+
+
+def _geo_countries(target, source_is_criterion_hub=False):
+    """Countries a link target is about. A trip-style hub is about the countries its lists cover."""
+    hub = target.get("hub")
+    if hub is not None and hub.get("merged") is None and hub["type"] == "criterion":
+        out = set()
+        for child in hub["children"]:
+            out |= page_country_set(child)
+        return out
+    return target_countries(target)
+
+
+def _geo_tied(page, other):
+    """Geographic tie between two pages, for neighbouring-country and same-region candidates."""
+    targets = related_targets()
+    ta, tb = targets.get(page.get("path")), targets.get(other.get("path"))
+    pts_a = target_points(ta, False) if ta and ta.get("page") is page else page_points(page)
+    pts_b = target_points(tb, False) if tb and tb.get("page") is other else page_points(other)
+    tier = country_tier(page_country_set(page), page_country_set(other))
+    return geo_tie(tier, _min_km(pts_a, pts_b))
+
+
+def related_relevance(source_countries, source_points, source_criteria, target, source_is_criterion_hub=False):
+    """(relevant, tier, km) for a candidate link: the same country, a neighbouring country or the same
+    region that is also reasonably close by stored coordinates, or a page nearby by coordinates. A
+    trip-style hub needs the same trip style AND a geographic tie to one of its lists. A trip-style hub
+    as the source only links lists of its own style."""
+    tier = country_tier(source_countries, _geo_countries(target))
+    km = _min_km(source_points, target_points(target))
+    style = bool(source_criteria & target_criteria(target))
+    if source_is_criterion_hub:
+        relevant = style
+    elif _is_criterion_hub(target):
+        relevant = style and geo_tie(tier, km)
+    else:
+        relevant = geo_tie(tier, km)
+    return relevant, tier, km
+
+
+def _fill_ranked(source_countries, source_points, source_criteria, exclude, source_is_criterion_hub=False):
+    ranked = []
+    for path, target in related_targets().items():
+        if path in exclude or path in INDEX_PATH.values():
+            continue
+        relevant, tier, km = related_relevance(source_countries, source_points, source_criteria, target,
+                                               source_is_criterion_hub)
+        style = 0 if source_criteria & target_criteria(target) else 1
+        if not relevant:
+            continue
+        if _is_criterion_hub(target) and not source_is_criterion_hub:
+            tier = 3  # a trip-style hub spans every country: rank it after the local pages
+        hub = target.get("hub")
+        hub_rank = 2
+        if hub is not None and hub.get("merged") is None:
+            hub_rank = 0 if hub["type"] == "country" else 1
+        ranked.append(((tier, style, km if km is not None else 1e9, hub_rank,
+                        target["label"].lower()), path, target["label"]))
+    ranked.sort(key=lambda r: r[0])
+    return [(path, label) for _key, path, label in ranked]
