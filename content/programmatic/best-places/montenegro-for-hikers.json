@@ -1,0 +1,198 @@
+{
+ "best_season": "June to September is the best window for the high mountains. Spring and autumn suit the coast and lower trails.",
+ "country": "Montenegro",
+ "country_codes": [
+  "me"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Montenegro",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Durmitor National Park, Žabljak, Biogradska Gora National Park, Prokletije National Park, Lovćen National Park, Kotor and Plav. Durmitor National Park comes first: a limestone range with glacial lakes and many trails.",
+   "question": "What are the best hikes in Montenegro?"
+  },
+  {
+   "answer": "For hiking, start with Durmitor National Park, Žabljak, Biogradska Gora National Park, Prokletije National Park and Lovćen National Park. Each one is on the map above with a note on why it fits.",
+   "question": "Day hikes in Montenegro?"
+  },
+  {
+   "answer": "For hiking, start with Durmitor National Park, Žabljak, Biogradska Gora National Park, Prokletije National Park and Lovćen National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best trails in Montenegro?"
+  },
+  {
+   "answer": "For hiking, start with Durmitor National Park, Žabljak, Biogradska Gora National Park, Prokletije National Park and Lovćen National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best day hikes in Montenegro?"
+  },
+  {
+   "answer": "June to September is the best window for the high mountains. Spring and autumn suit the coast and lower trails.",
+   "question": "When is the best time to visit Montenegro for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 99 km (61 mi) apart, between Durmitor National Park and Prokletije National Park. Prokletije National Park and Plav are the closest pair, about 6 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Montenegro?"
+  }
+ ],
+ "h1": "Best Hikes in Montenegro",
+ "intro": "Montenegro packs limestone peaks, deep canyons and old mountain villages into a small area. Trails range from easy lake walks to long, high routes.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Montenegro: Durmitor National Park, Žabljak and more, with why each fits, a map and when to go.",
+ "path": "/best-places/montenegro-for-hikers",
+ "places": [
+  {
+   "area": "Žabljak Municipality",
+   "geocoded_as": "Durmitor National Park, Žabljak Municipality, Montenegro",
+   "lat": 43.13821,
+   "lon": 19.03019,
+   "name": "Durmitor National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 10241242,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A limestone range with glacial lakes and many trails."
+  },
+  {
+   "area": "Žabljak Municipality",
+   "geocoded_as": "Žabljak, Žabljak Municipality, Montenegro",
+   "lat": 43.15675,
+   "lon": 19.13386,
+   "name": "Žabljak",
+   "osm": {
+    "class": "boundary",
+    "id": 21917333,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A mountain town and the main base for Durmitor."
+  },
+  {
+   "area": "Kolašin Municipality",
+   "geocoded_as": "Biogradska Gora National Park, Śerogošte, Kolašin Municipality, Montenegro",
+   "lat": 42.89255,
+   "lon": 19.63373,
+   "name": "Biogradska Gora National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 7126576,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A park with one of Europe's last primeval forests and a lake."
+  },
+  {
+   "area": "Plav Municipality",
+   "geocoded_as": "Prokletije National Park, Plav Municipality, Montenegro",
+   "lat": 42.54028,
+   "lon": 19.92475,
+   "name": "Prokletije National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 13996294,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A rugged range on the Albanian border with high peaks."
+  },
+  {
+   "area": "Old Royal Capital Cetinje",
+   "geocoded_as": "Lovćen National Park, Mali Bostur, Old Royal Capital Cetinje, Montenegro",
+   "lat": 42.37137,
+   "lon": 18.85571,
+   "name": "Lovćen National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 13997675,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A park above the Bay of Kotor with a mausoleum at the summit."
+  },
+  {
+   "area": "Kotor Municipality",
+   "geocoded_as": "Kotor, Kotor Municipality, 85339, Montenegro",
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "osm": {
+    "class": "boundary",
+    "id": 18452118,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A walled town where a stone stairway climbs to the fortress above."
+  },
+  {
+   "area": "Plav Municipality",
+   "geocoded_as": "Plav, Plav Municipality, Montenegro",
+   "lat": 42.5969,
+   "lon": 19.94418,
+   "name": "Plav",
+   "osm": {
+    "class": "boundary",
+    "id": 1255501570,
+    "kind": "administrative",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A lake town in the east, a base for the Prokletije mountains."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Montenegro"
+ },
+ "primary_query": "best hikes in montenegro",
+ "query_source": "autocomplete",
+ "region": "Montenegro",
+ "rejected_candidates": [
+  {
+   "name": "Tara River Canyon",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "montenegro-for-hikers",
+ "source_hash": "01bba8dd02a70299",
+ "suggested_page": "best-places-to-visit-in-montenegro-for-hikers",
+ "supporting_queries": [
+  "day hikes in montenegro",
+  "best trails in montenegro",
+  "best day hikes in montenegro"
+ ],
+ "title": "Best Hikes in Montenegro | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:22:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   41.6849866,
+   43.5585061,
+   18.4195781,
+   20.3529276
+  ],
+  "region_query": "Montenegro",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "best_season": "January to February and June to October are the driest months for hiking. The long rains, March to May, make trails slippery.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Kenya",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Mount Kenya, Mount Longonot, Hell's Gate National Park, Ngong Hills, Mount Elgon, Cherangani Hills and Chyulu Hills. Mount Kenya comes first: Africa's second-highest mountain, with Point Lenana as the best-known trekking summit.",
+   "question": "What are the best hikes in Kenya?"
+  },
+  {
+   "answer": "For hiking, start with Hell's Gate National Park. Each one is on the map above with a note on why it fits.",
+   "question": "Day hikes in Kenya?"
+  },
+  {
+   "answer": "For hiking, start with Hell's Gate National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking places in Kenya?"
+  },
+  {
+   "answer": "For hiking, start with Hell's Gate National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Kenya?"
+  },
+  {
+   "answer": "January to February and June to October are the driest months for hiking. The long rains, March to May, make trails slippery.",
+   "question": "When is the best time to visit Kenya for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 553 km (344 mi) apart, between Mount Elgon and Chyulu Hills. Mount Longonot and Hell's Gate National Park are the closest pair, about 15 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kenya?"
+  }
+ ],
+ "h1": "Best Hikes in Kenya",
+ "intro": "Kenya has volcanic peaks, rift valley craters and forest ranges, with hikes from easy day walks to a multi-day mountain trek. Some parks require a guide or ranger escort.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Kenya: Mount Kenya, Mount Longonot, Hell's Gate National Park and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kenya-for-hikers",
+ "places": [
+  {
+   "area": "Embu",
+   "geocoded_as": "Mount Kenya, Manyatta, Embu, Kenya",
+   "lat": -0.15271,
+   "lon": 37.30921,
+   "name": "Mount Kenya",
+   "osm": {
+    "class": "natural",
+    "id": 294560693,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Africa's second-highest mountain, with Point Lenana as the best-known trekking summit."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Mount Longonot, Mai Mahiu ward, Naivasha, Nakuru, Kenya",
+   "lat": -0.91617,
+   "lon": 36.44729,
+   "name": "Mount Longonot",
+   "osm": {
+    "class": "natural",
+    "id": 653558341,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A dormant volcano with a trail around its crater rim, near Naivasha."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Hell's Gate National Park, Olkaria ward, Naivasha, Nakuru, Kenya",
+   "lat": -0.88964,
+   "lon": 36.31885,
+   "name": "Hell's Gate National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 132380405,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A park where you can walk or cycle among cliffs and gorges."
+  },
+  {
+   "area": "Kajiado County",
+   "geocoded_as": "F.P. F.K. Kibiko church ngong hills, Emanyatta Road, Kibiko sublocation, Ngong, Ewuaso Oonkidong'i ward, Kajiado West, Kajiado County, Kenya",
+   "lat": -1.37384,
+   "lon": 36.6347,
+   "name": "Ngong Hills",
+   "osm": {
+    "class": "building",
+    "id": 467417586,
+    "kind": "church",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A ridge of hills near Nairobi with views over the Rift Valley."
+  },
+  {
+   "area": "Trans-Nzoia County",
+   "geocoded_as": "Mount Elgon National Park, Endebess, Trans-Nzoia County, Kenya",
+   "lat": 1.09499,
+   "lon": 34.65335,
+   "name": "Mount Elgon",
+   "osm": {
+    "class": "leisure",
+    "id": 17518554,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An extinct volcano on the Uganda border with caves and forest."
+  },
+  {
+   "area": "West Pokot",
+   "geocoded_as": "Cherangani Hills, Pokot South, West Pokot, Kenya",
+   "lat": 1.27805,
+   "lon": 35.43455,
+   "name": "Cherangani Hills",
+   "osm": {
+    "class": "natural",
+    "id": 2529826482,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A highland range in the northwest with forest and views."
+  },
+  {
+   "area": "Kajiado County",
+   "geocoded_as": "Chyulu Hills, Kuku ward, Loitokitok, Kajiado County, Kenya",
+   "lat": -2.68253,
+   "lon": 37.89308,
+   "name": "Chyulu Hills",
+   "osm": {
+    "class": "natural",
+    "id": 2529830497,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A range of green volcanic hills near Amboseli and Tsavo."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Kenya"
+ },
+ "primary_query": "best hikes in kenya",
+ "query_source": "autocomplete",
+ "region": "Kenya",
+ "rejected_candidates": [
+  {
+   "name": "Aberdare National Park",
+   "reason": "not a place (information=board)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "kenya-for-hikers",
+ "source_hash": "ad5096c2e1ca4945",
+ "suggested_page": "best-places-to-visit-in-kenya-for-hikers",
+ "supporting_queries": [
+  "day hikes in kenya",
+  "best hiking places in kenya",
+  "best hiking trails in kenya"
+ ],
+ "title": "Best Hikes in Kenya | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T14:55:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

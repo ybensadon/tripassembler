@@ -1,0 +1,319 @@
+{
+ "best_season": "Spring and autumn are the most comfortable. Summer is hot, and bluebonnets bloom in Texas in March and April.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "San Antonio, Bexar County, Texas, United States",
+  "label": "San Antonio",
+  "lat": 29.4246,
+  "lon": -98.49514,
+  "name": "San Antonio",
+  "osm": {
+   "id": 253556,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Dallas, good stops are Waco, Salado, Georgetown, Austin, San Marcos and New Braunfels. Waco comes first: a city on the Brazos River, home to Magnolia Market at the Silos and the Waco Mammoth site.",
+   "question": "Where should I stop on the drive from Dallas to San Antonio?"
+  },
+  {
+   "answer": "The most direct road route is about 439 km (273 mi), roughly 4 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 448 km (278 mi) and 5 h 25 min of driving.",
+   "question": "How long is the drive from Dallas to San Antonio?"
+  },
+  {
+   "answer": "On this route, Salado is the stop closest to halfway, about 234 km (145 mi) from Dallas by road.",
+   "question": "What is halfway between Dallas and San Antonio?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Dallas to San Antonio into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Dallas to San Antonio road trip?"
+  },
+  {
+   "answer": "Spring and autumn are the most comfortable. Summer is hot, and bluebonnets bloom in Texas in March and April.",
+   "question": "When is the best time to drive from Dallas to San Antonio?"
+  }
+ ],
+ "h1": "Dallas to San Antonio Road Trip Stops",
+ "intro": "The I-35 drive from Dallas to San Antonio passes Waco, Austin and the Hill Country edge. There are plenty of good stops to break the drive.",
+ "kind": "between",
+ "meta_description": "Dallas to San Antonio Road Trip Stops: Waco, Salado, Georgetown and more. About 448 km with every stop, each leg mapped with drive times.",
+ "path": "/between/dallas-and-san-antonio",
+ "plan": {
+  "interests": "Road trip with stops: Waco, Salado, Georgetown, Austin",
+  "origin": "Dallas",
+  "travel_mode": "drive",
+  "where": "San Antonio"
+ },
+ "primary_query": "road trip from dallas to san antonio",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 439095,
+  "direct_duration_s": 17640,
+  "distance_m": 448046,
+  "duration_s": 19550,
+  "geometry": [
+   [
+    -96.7968,
+    32.7759
+   ],
+   [
+    -96.8769,
+    32.2421
+   ],
+   [
+    -96.938,
+    32.1447
+   ],
+   [
+    -97.093,
+    32.0561
+   ],
+   [
+    -97.1193,
+    31.9688
+   ],
+   [
+    -97.0814,
+    31.8759
+   ],
+   [
+    -97.1325,
+    31.5545
+   ],
+   [
+    -97.3339,
+    31.1293
+   ],
+   [
+    -97.4658,
+    31.0475
+   ],
+   [
+    -97.5372,
+    30.9468
+   ],
+   [
+    -97.6781,
+    30.637
+   ],
+   [
+    -97.6716,
+    30.3918
+   ],
+   [
+    -97.7476,
+    30.2649
+   ],
+   [
+    -97.9405,
+    29.8823
+   ],
+   [
+    -98.1257,
+    29.7028
+   ],
+   [
+    -98.4954,
+    29.4245
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 151790,
+    "duration_s": 6131,
+    "from": "Dallas",
+    "to": "Waco"
+   },
+   {
+    "distance_m": 81880,
+    "duration_s": 3352,
+    "from": "Waco",
+    "to": "Salado"
+   },
+   {
+    "distance_m": 37881,
+    "duration_s": 1706,
+    "from": "Salado",
+    "to": "Georgetown"
+   },
+   {
+    "distance_m": 46201,
+    "duration_s": 2136,
+    "from": "Georgetown",
+    "to": "Austin"
+   },
+   {
+    "distance_m": 49303,
+    "duration_s": 2317,
+    "from": "Austin",
+    "to": "San Marcos"
+   },
+   {
+    "distance_m": 29656,
+    "duration_s": 1404,
+    "from": "San Marcos",
+    "to": "New Braunfels"
+   },
+   {
+    "distance_m": 51334,
+    "duration_s": 2504,
+    "from": "New Braunfels",
+    "to": "San Antonio"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "dallas-and-san-antonio",
+ "source_hash": "c056fceca8ba1f2e",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Dallas, Dallas County, Texas, United States",
+  "label": "Dallas",
+  "lat": 32.77627,
+  "lon": -96.79686,
+  "name": "Dallas",
+  "osm": {
+   "id": 6571629,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Texas",
+   "detour_m": 2035,
+   "geocoded_as": "Waco, McLennan County, Texas, United States",
+   "lat": 31.55451,
+   "lon": -97.13256,
+   "name": "Waco",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 113870,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city on the Brazos River, home to Magnolia Market at the Silos and the Waco Mammoth site."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 614,
+   "geocoded_as": "Salado, Bell County, Texas, 76571, United States",
+   "lat": 30.94688,
+   "lon": -97.53716,
+   "name": "Salado",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 114998,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small village with galleries, shops and creekside paths."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 1139,
+   "geocoded_as": "Georgetown, Williamson County, Texas, United States",
+   "lat": 30.63702,
+   "lon": -97.67756,
+   "name": "Georgetown",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2454416,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town with a historic courthouse square and a river park."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 2114,
+   "geocoded_as": "Austin, Travis County, Texas, United States",
+   "lat": 30.26493,
+   "lon": -97.74741,
+   "name": "Austin",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 113314,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Texas capital, known for live music, food trucks and Lady Bird Lake."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 1319,
+   "geocoded_as": "San Marcos, Hays County, Texas, 78666, United States",
+   "lat": 29.88264,
+   "lon": -97.94058,
+   "name": "San Marcos",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 113329,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A university town on the spring-fed San Marcos River."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 1731,
+   "geocoded_as": "New Braunfels, Comal County, Texas, United States",
+   "lat": 29.70283,
+   "lon": -98.12573,
+   "name": "New Braunfels",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 113600,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A German-heritage town on the Comal and Guadalupe rivers."
+  }
+ ],
+ "suggested_page": "dallas-to-san-antonio-road-trip",
+ "supporting_queries": [
+  "road trip from san antonio to dallas",
+  "scenic drive from san antonio to dallas",
+  "scenic drive from dallas to san antonio"
+ ],
+ "title": "Dallas to San Antonio Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:07:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-09T15:07:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

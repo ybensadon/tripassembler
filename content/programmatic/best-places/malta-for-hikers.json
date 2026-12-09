@@ -1,0 +1,176 @@
+{
+ "best_season": "October to May is the best time to hike. Summer is hot and exposed.",
+ "country": "Malta",
+ "country_codes": [
+  "mt"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Malta",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Dingli Cliffs, Ta' Ċenc, Mellieħa, Marsaxlokk and Għajn Tuffieħa. Dingli Cliffs comes first: the highest cliffs on Malta, with sea views and a walking path along the top.",
+   "question": "What are the best hikes in Malta?"
+  },
+  {
+   "answer": "For hiking, start with Ta' Ċenc, Mellieħa and Marsaxlokk. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best trails in Malta?"
+  },
+  {
+   "answer": "For hiking, start with Ta' Ċenc, Mellieħa and Marsaxlokk. Each one is on the map above with a note on why it fits.",
+   "question": "Good hikes in Malta?"
+  },
+  {
+   "answer": "For hiking, start with Ta' Ċenc, Mellieħa and Marsaxlokk. Each one is on the map above with a note on why it fits.",
+   "question": "Day hikes in Malta?"
+  },
+  {
+   "answer": "October to May is the best time to hike. Summer is hot and exposed.",
+   "question": "When is the best time to visit Malta for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 33 km (21 mi) apart, between Ta' Ċenc and Marsaxlokk. Mellieħa and Għajn Tuffieħa are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malta?"
+  }
+ ],
+ "h1": "Best Hikes in Malta",
+ "intro": "Malta and Gozo have coastal cliffs, small valleys and walks past old fortifications. Routes are short, so most visitors link two or three in a day.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Malta: Dingli Cliffs, Ta' Ċenc, Mellieħa and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malta-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Dingli Cliffs, Dingli, Western Region, Malta",
+   "lat": 35.85483,
+   "lon": 14.37743,
+   "name": "Dingli Cliffs",
+   "osm": {
+    "class": "natural",
+    "id": 30375276,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "The highest cliffs on Malta, with sea views and a walking path along the top."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ta' Ċenċ, Sannat, Gozo Region, SNT 1265, Malta",
+   "lat": 36.01889,
+   "lon": 14.24934,
+   "name": "Ta' Ċenc",
+   "osm": {
+    "class": "place",
+    "id": 331145822,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A high plateau on Gozo with sea cliffs and a clifftop walk."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mellieħa, Northern Region, Malta",
+   "lat": 35.95996,
+   "lon": 14.36837,
+   "name": "Mellieħa",
+   "osm": {
+    "class": "boundary",
+    "id": 6181422,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A northern town with coastal walks and viewpoints."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Marsaxlokk, Southern Region, Malta",
+   "lat": 35.84177,
+   "lon": 14.54484,
+   "name": "Marsaxlokk",
+   "osm": {
+    "class": "boundary",
+    "id": 7510571,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A fishing village on the southeast coast with coastal paths."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Għajn Tuffieħa Bay, Manikata, Malta",
+   "lat": 35.92927,
+   "lon": 14.34375,
+   "name": "Għajn Tuffieħa",
+   "osm": {
+    "class": "natural",
+    "id": 515002291,
+    "kind": "bay",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A bay on the northwest coast reached by a path down a valley."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Malta"
+ },
+ "primary_query": "best hikes in malta",
+ "query_source": "autocomplete",
+ "region": "Malta",
+ "rejected_candidates": [
+  {
+   "name": "Comino",
+   "reason": "name mismatch: Kemmuna, Malta"
+  },
+  {
+   "name": "Majjistral Nature and History Park",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Dwejra",
+   "reason": "not a place (amenity=parking)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "malta-for-hikers",
+ "source_hash": "249172ecdcaba5b5",
+ "suggested_page": "best-places-to-visit-in-malta-for-hikers",
+ "supporting_queries": [
+  "best trails in malta",
+  "good hikes in malta",
+  "day hikes in malta"
+ ],
+ "title": "Best Hikes in Malta | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:27:08+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   35.5853691,
+   36.2825455,
+   13.9360446,
+   14.822786
+  ],
+  "region_query": "Malta",
+  "status": "verified"
+ }
+}

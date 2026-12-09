@@ -1,0 +1,403 @@
+{
+ "best_season": "The dry season, roughly May to October, is the easiest for long overland drives in southern and eastern Africa. Plan weeks, not days.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke",
+  "tz",
+  "zm",
+  "mw",
+  "zw",
+  "bw",
+  "na",
+  "za",
+  "mz"
+ ],
+ "end": {
+  "country_code": "za",
+  "geocoded_as": "Cape Town, City of Cape Town, Western Cape, 8001, South Africa",
+  "label": "Cape Town",
+  "lat": -33.92883,
+  "lon": 18.41722,
+  "name": "Cape Town",
+  "osm": {
+   "id": 32675806,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Nairobi, good stops are Arusha, Dodoma, Iringa, Mbeya, Lusaka and Johannesburg. Arusha comes first: a base for northern Tanzania safaris, with Mount Meru above the town.",
+   "question": "Where should I stop on the drive from Nairobi to Cape Town?"
+  },
+  {
+   "answer": "The most direct road route is about 5,225 km (3,247 mi), roughly 64 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 5,599 km (3,479 mi) and 70 h 40 min of driving.",
+   "question": "How long is the drive from Nairobi to Cape Town?"
+  },
+  {
+   "answer": "On this route, Lusaka is the stop closest to halfway, about 2,598 km (1,614 mi) from Nairobi by road.",
+   "question": "What is halfway between Nairobi and Cape Town?"
+  },
+  {
+   "answer": "The dry season, roughly May to October, is the easiest for long overland drives in southern and eastern Africa. Plan weeks, not days.",
+   "question": "When is the best time to drive from Nairobi to Cape Town?"
+  },
+  {
+   "answer": "Yes. Start from Nairobi, set Cape Town as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Nairobi to Cape Town road trip?"
+  }
+ ],
+ "h1": "Nairobi to Cape Town Road Trip Stops",
+ "intro": "Nairobi to Cape Town is one of Africa's longest overland drives. It crosses several countries and many climates, so check border rules, insurance and road conditions for every leg.",
+ "kind": "between",
+ "meta_description": "Nairobi to Cape Town Road Trip Stops: Arusha, Dodoma, Iringa and more. About 5,599 km with every stop, each leg mapped with drive times.",
+ "path": "/between/nairobi-and-cape-town",
+ "plan": {
+  "interests": "Road trip with stops: Arusha, Dodoma, Iringa, Mbeya",
+  "origin": "Nairobi",
+  "travel_mode": "drive",
+  "where": "Cape Town"
+ },
+ "primary_query": "road trip from nairobi to cape town",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 5224774,
+  "direct_duration_s": 232379,
+  "distance_m": 5598700,
+  "duration_s": 254281,
+  "geometry": [
+   [
+    36.8288,
+    -1.3024
+   ],
+   [
+    36.6879,
+    -3.3696
+   ],
+   [
+    36.2177,
+    -3.4115
+   ],
+   [
+    35.7804,
+    -4.0011
+   ],
+   [
+    35.7469,
+    -6.1791
+   ],
+   [
+    36.0746,
+    -6.8072
+   ],
+   [
+    35.4824,
+    -7.7717
+   ],
+   [
+    34.8316,
+    -8.8398
+   ],
+   [
+    33.5436,
+    -8.9002
+   ],
+   [
+    33.3342,
+    -8.6053
+   ],
+   [
+    33.5397,
+    -8.8433
+   ],
+   [
+    32.7171,
+    -9.3574
+   ],
+   [
+    32.6656,
+    -10.1649
+   ],
+   [
+    30.898,
+    -12.8243
+   ],
+   [
+    28.6663,
+    -13.9257
+   ],
+   [
+    28.0541,
+    -14.7948
+   ],
+   [
+    28.2819,
+    -15.4163
+   ],
+   [
+    28.2414,
+    -15.8442
+   ],
+   [
+    29.1122,
+    -16.1501
+   ],
+   [
+    30.015,
+    -17.2611
+   ],
+   [
+    31.04,
+    -17.8299
+   ],
+   [
+    30.8994,
+    -19.0103
+   ],
+   [
+    30.5336,
+    -19.2933
+   ],
+   [
+    30.8345,
+    -20.0721
+   ],
+   [
+    30.7363,
+    -21.351
+   ],
+   [
+    29.9987,
+    -22.1787
+   ],
+   [
+    29.5082,
+    -23.9129
+   ],
+   [
+    28.3998,
+    -24.8425
+   ],
+   [
+    28.0497,
+    -26.2046
+   ],
+   [
+    27.0318,
+    -28.4677
+   ],
+   [
+    26.1831,
+    -29.0735
+   ],
+   [
+    25.5368,
+    -30.5322
+   ],
+   [
+    23.6172,
+    -31.5101
+   ],
+   [
+    21.5737,
+    -33.0928
+   ],
+   [
+    20.1699,
+    -33.2616
+   ],
+   [
+    18.4171,
+    -33.9287
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 268493,
+    "duration_s": 12424,
+    "from": "Nairobi",
+    "to": "Arusha"
+   },
+   {
+    "distance_m": 420752,
+    "duration_s": 25104,
+    "from": "Arusha",
+    "to": "Dodoma"
+   },
+   {
+    "distance_m": 288851,
+    "duration_s": 14574,
+    "from": "Dodoma",
+    "to": "Iringa"
+   },
+   {
+    "distance_m": 406328,
+    "duration_s": 29079,
+    "from": "Iringa",
+    "to": "Mbeya"
+   },
+   {
+    "distance_m": 1213743,
+    "duration_s": 54824,
+    "from": "Mbeya",
+    "to": "Lusaka"
+   },
+   {
+    "distance_m": 1603312,
+    "duration_s": 63572,
+    "from": "Lusaka",
+    "to": "Johannesburg"
+   },
+   {
+    "distance_m": 1397221,
+    "duration_s": 54704,
+    "from": "Johannesburg",
+    "to": "Cape Town"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "nairobi-and-cape-town",
+ "source_hash": "7bcc6bc9c292559b",
+ "start": {
+  "country_code": "ke",
+  "geocoded_as": "Nairobi, Nairobi County, Kenya",
+  "label": "Nairobi",
+  "lat": -1.3024,
+  "lon": 36.82885,
+  "name": "Nairobi",
+  "osm": {
+   "id": 9721587,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "",
+   "detour_m": 17517,
+   "geocoded_as": "Arusha, Arusha Municipal, Arusha, Northern Zone, 23103, Tanzania",
+   "lat": -3.36968,
+   "lon": 36.68808,
+   "name": "Arusha",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 255603098,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A base for northern Tanzania safaris, with Mount Meru above the town."
+  },
+  {
+   "area": "Dodoma Region",
+   "detour_m": 444,
+   "geocoded_as": "Dodoma, Dodoma City, Dodoma Region, Central Zone, 41110, Tanzania",
+   "lat": -6.17912,
+   "lon": 35.74682,
+   "name": "Dodoma",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 87841198,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "Tanzania's capital, in the centre of the country."
+  },
+  {
+   "area": "Iringa Region",
+   "detour_m": 39979,
+   "geocoded_as": "Iringa Region, Southern Highlands Zone, Tanzania",
+   "lat": -7.77427,
+   "lon": 35.48263,
+   "name": "Iringa",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1600802,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A highland town with an old German-era centre and nearby Ruaha National Park."
+  },
+  {
+   "area": "Mbeya Region",
+   "detour_m": 169701,
+   "geocoded_as": "Mbeya Region, Southern Highlands Zone, Tanzania",
+   "lat": -8.61312,
+   "lon": 33.3342,
+   "name": "Mbeya",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1600771,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A highland city in southwest Tanzania, near the Zambia border."
+  },
+  {
+   "area": "Lusaka Province",
+   "detour_m": 156410,
+   "geocoded_as": "Lusaka, Lusaka District, Lusaka Province, 10101, Zambia",
+   "lat": -15.41634,
+   "lon": 28.28184,
+   "name": "Lusaka",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 27564994,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "Zambia's capital and a hub for roads south to Livingstone and Victoria Falls."
+  },
+  {
+   "area": "Gauteng",
+   "detour_m": 720,
+   "geocoded_as": "Johannesburg, City of Johannesburg Metropolitan Municipality, Gauteng, 2001, South Africa",
+   "lat": -26.205,
+   "lon": 28.04972,
+   "name": "Johannesburg",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 261833893,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "South Africa's largest city, with the Apartheid Museum."
+  }
+ ],
+ "suggested_page": "nairobi-to-cape-town-road-trip",
+ "supporting_queries": [],
+ "title": "Nairobi to Cape Town Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T14:46:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-09T14:46:39+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

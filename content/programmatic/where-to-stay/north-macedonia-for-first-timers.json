@@ -1,0 +1,177 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Ohrid, Municipality of Ohrid, 6000, North Macedonia",
+   "lat": 41.11702,
+   "lon": 20.80177,
+   "name": "Ohrid",
+   "osm": {
+    "class": "boundary",
+    "id": 6483644,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A lakeside old town with churches, a fortress and a long promenade."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Struga, Municipality of Struga, 6330, North Macedonia",
+   "lat": 41.17703,
+   "lon": 20.67906,
+   "name": "Struga",
+   "osm": {
+    "class": "boundary",
+    "id": 6479390,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A quieter lake town on the northern shore of Lake Ohrid with a river walk."
+  },
+  {
+   "area": "City of Skopje",
+   "geocoded_as": "Skopje, City of Skopje, North Macedonia",
+   "lat": 41.99609,
+   "lon": 21.4317,
+   "name": "Skopje",
+   "osm": {
+    "class": "boundary",
+    "id": 6966465,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The capital, with an old bazaar, a stone bridge and day trips to Matka Canyon."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bitola, Municipality of Bitola, 7000, North Macedonia",
+   "lat": 41.0316,
+   "lon": 21.33025,
+   "name": "Bitola",
+   "osm": {
+    "class": "boundary",
+    "id": 6435563,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A city of old consulates and a long pedestrian street, near Pelister National Park."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mavrovo National Park, North Macedonia",
+   "lat": 41.68426,
+   "lon": 20.67737,
+   "name": "Mavrovo National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6197529,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A mountain park with a lake and a ski area."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Krushevo, Municipality of Krushevo, 7550, North Macedonia",
+   "lat": 41.37205,
+   "lon": 21.2484,
+   "name": "Krushevo",
+   "osm": {
+    "class": "place",
+    "id": 12036661,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A hill town with old houses and mountain views."
+  }
+ ],
+ "best_season": "May to September for lakes and sightseeing. Winters are cold in the mountains, which suits skiing around Mavrovo.",
+ "country": "North Macedonia",
+ "country_codes": [
+  "mk"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "North Macedonia",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Ohrid: a lakeside old town with churches, a fortress and a long promenade. Other good areas are Struga, Skopje, Bitola, Mavrovo National Park and Krushevo.",
+   "question": "What is the best area to stay in North Macedonia for first timers?"
+  },
+  {
+   "answer": "The areas on this page are Ohrid, Struga, Skopje, Bitola, Mavrovo National Park and Krushevo. Each one is on the map above with a note on why it fits a first visit.",
+   "question": "Best area to stay in North Macedonia?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 111 km (69 mi) apart, between Ohrid and Skopje. Ohrid and Struga are the closest pair, about 12 km apart.",
+   "question": "How far apart are these areas in North Macedonia?"
+  },
+  {
+   "answer": "May to September for lakes and sightseeing. Winters are cold in the mountains, which suits skiing around Mavrovo.",
+   "question": "When is the best time to visit North Macedonia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom North Macedonia plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to North Macedonia?"
+  }
+ ],
+ "h1": "Where to Stay in North Macedonia for First Timers",
+ "hotels": [],
+ "intro": "Most first trips to North Macedonia split nights between Lake Ohrid and the capital, with a day or two in the mountains or Bitola. Pick the base that fits your plans.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in North Macedonia for First Timers: Ohrid, Struga, Skopje and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/north-macedonia-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "North Macedonia"
+ },
+ "primary_query": "where to stay in north macedonia",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "north-macedonia-for-first-timers",
+ "source_hash": "07dfc0e374b1ea7c",
+ "suggested_page": "where-to-stay-in-north-macedonia-for-first-timers",
+ "supporting_queries": [
+  "best area to stay in north macedonia",
+  "places to stay in north macedonia",
+  "best places to stay in north macedonia"
+ ],
+ "title": "Where to Stay in North Macedonia for First Timers | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:11:47+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   40.852478,
+   42.3739044,
+   20.4529023,
+   23.0341407
+  ],
+  "region_query": "North Macedonia",
+  "status": "verified"
+ }
+}

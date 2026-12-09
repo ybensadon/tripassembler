@@ -1,0 +1,197 @@
+{
+ "best_season": "June to September is the swimming season. The sea is warmest in July and August.",
+ "country": "Slovenia",
+ "country_codes": [
+  "si"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Slovenia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Piran, Portorož, Izola, Strunjan, Ankaran, Lake Bohinj and Lake Bled. Piran comes first: a seaside town on a point, with Venetian-style lanes.",
+   "question": "What are the best beaches in Slovenia?"
+  },
+  {
+   "answer": "For beaches, start with Piran, Portorož, Izola, Strunjan and Ankaran. Each one is on the map above with a note on why it fits.",
+   "question": "Beautiful beaches in Slovenia?"
+  },
+  {
+   "answer": "For beaches, start with Piran, Portorož, Izola, Strunjan and Ankaran. Each one is on the map above with a note on why it fits.",
+   "question": "Good beaches in Slovenia?"
+  },
+  {
+   "answer": "June to September is the swimming season. The sea is warmest in July and August.",
+   "question": "When is the best time to visit Slovenia for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 102 km (63 mi) apart, between Portorož and Lake Bled. Portorož and Strunjan are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Slovenia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Slovenia plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Slovenia for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Slovenia",
+ "intro": "Slovenia's coast is short, but the lakes and rivers make up for it. The small seaside resorts have pebble beaches and swimming platforms.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Slovenia: Piran, Portorož, Izola and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/slovenia-for-beaches",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Piran / Pirano, Upravna enota Piran / Unità amministrativa Pirano, 6630, Slovenia",
+   "lat": 45.52849,
+   "lon": 13.56845,
+   "name": "Piran",
+   "osm": {
+    "class": "place",
+    "id": 29098903,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A seaside town on a point, with Venetian-style lanes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Portorož / Portorose, Strunjan / Strugnano, Piran / Pirano, Upravna enota Piran / Unità amministrativa Pirano, 6320, Slovenia",
+   "lat": 45.51465,
+   "lon": 13.59101,
+   "name": "Portorož",
+   "osm": {
+    "class": "boundary",
+    "id": 16522087,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A seaside resort next to Piran with a long promenade."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Izola / Isola, Upravna enota Izola / Unità amministrativa Isola, Slovenia",
+   "lat": 45.54732,
+   "lon": 13.64783,
+   "name": "Izola",
+   "osm": {
+    "class": "boundary",
+    "id": 541990,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A fishing town with a seafront and a small harbour."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Strunjan / Strugnano, Piran / Pirano, Upravna enota Piran / Unità amministrativa Pirano, 6320, Slovenia",
+   "lat": 45.52582,
+   "lon": 13.61143,
+   "name": "Strunjan",
+   "osm": {
+    "class": "place",
+    "id": 59708795,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A cliff coast with a nature reserve and a pebble beach."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ankaran / Ancarano, Upravna enota Koper / Unità amministrativa Capodistria, Slovenia",
+   "lat": 45.59443,
+   "lon": 13.70342,
+   "name": "Ankaran",
+   "osm": {
+    "class": "boundary",
+    "id": 5504660,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A quiet village on the northern coast with a long beach."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lake Bohinj, Ribčev Laz, Bohinj, 4265, Slovenia",
+   "lat": 46.28227,
+   "lon": 13.86453,
+   "name": "Lake Bohinj",
+   "osm": {
+    "class": "water",
+    "id": 11315147,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A deep Alpine lake with swimming spots and mountain views."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lake Bled, Bled, Slovenia",
+   "lat": 46.36391,
+   "lon": 14.09381,
+   "name": "Lake Bled",
+   "osm": {
+    "class": "water",
+    "id": 646,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A small lake with an island church and clifftop castle."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Slovenia"
+ },
+ "primary_query": "best beaches in slovenia",
+ "query_source": "autocomplete",
+ "region": "Slovenia",
+ "rejected_candidates": [
+  {
+   "name": "Kolpa",
+   "reason": "name mismatch: Bilpa, Spodnja Bilpa, Kočevje, Slovenia"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "slovenia-for-beaches",
+ "source_hash": "4ba04e3512303581",
+ "suggested_page": "best-places-to-visit-in-slovenia-for-beaches",
+ "supporting_queries": [
+  "beautiful beaches in slovenia",
+  "good beaches in slovenia"
+ ],
+ "title": "Best Beaches in Slovenia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:48:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   45.4214681,
+   46.8766816,
+   13.3754696,
+   16.596705
+  ],
+  "region_query": "Slovenia",
+  "status": "verified"
+ }
+}

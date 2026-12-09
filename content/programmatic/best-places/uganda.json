@@ -1,0 +1,207 @@
+{
+ "best_season": "June to August and December to February are the driest months. The rains run roughly March to May and September to November.",
+ "country": "Uganda",
+ "country_codes": [
+  "ug"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Uganda",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Kampala, Entebbe, Jinja, Murchison Falls National Park, Kibale National Park, Queen Elizabeth National Park, Bwindi Impenetrable National Park and Lake Bunyonyi. Kampala comes first: the hilly capital, with markets, museums and nightlife.",
+   "question": "Where to go in Uganda?"
+  },
+  {
+   "answer": "For a trip, start with Kampala, Entebbe, Jinja, Kibale National Park and Queen Elizabeth National Park. Each one is on the map above with a note on why it fits.",
+   "question": "Where to visit in Uganda?"
+  },
+  {
+   "answer": "For a trip, start with Kampala, Entebbe, Jinja, Kibale National Park and Queen Elizabeth National Park. Each one is on the map above with a note on why it fits.",
+   "question": "Where to travel in Uganda?"
+  },
+  {
+   "answer": "For a trip, start with Kampala, Entebbe, Jinja, Kibale National Park and Queen Elizabeth National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Uganda?"
+  },
+  {
+   "answer": "June to August and December to February are the driest months. The rains run roughly March to May and September to November.",
+   "question": "When is the best time to visit Uganda?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 456 km (283 mi) apart, between Murchison Falls National Park and Lake Bunyonyi. Kampala and Entebbe are the closest pair, about 31 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Uganda?"
+  }
+ ],
+ "h1": "Where to Go in Uganda",
+ "intro": "Uganda is known for gorilla and chimpanzee tracking, big rivers and a mix of savanna and forest parks. Most trips link Kampala with a few national parks in the west.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Uganda: Kampala, Entebbe, Jinja and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/uganda",
+ "places": [
+  {
+   "area": "Central Region",
+   "geocoded_as": "Kampala, Central Region, Uganda",
+   "lat": 0.31771,
+   "lon": 32.58135,
+   "name": "Kampala",
+   "osm": {
+    "class": "boundary",
+    "id": 5457274,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The hilly capital, with markets, museums and nightlife."
+  },
+  {
+   "area": "Central Region",
+   "geocoded_as": "Entebbe City, Central Region, Uganda",
+   "lat": 0.06117,
+   "lon": 32.46986,
+   "name": "Entebbe",
+   "osm": {
+    "class": "boundary",
+    "id": 14723820,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A lakeside town near the airport, with a botanical garden and a wildlife centre."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jinja, Eastern Region, Uganda",
+   "lat": 0.57516,
+   "lon": 33.28053,
+   "name": "Jinja",
+   "osm": {
+    "class": "boundary",
+    "id": 3498111,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A town near the source of the Nile, known for rafting."
+  },
+  {
+   "area": "Kiryandongo",
+   "geocoded_as": "Murchison Falls National Park, Kiryandongo, Western Region, Uganda",
+   "lat": 2.26472,
+   "lon": 31.89672,
+   "name": "Murchison Falls National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 2316689,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A park with a powerful waterfall on the Nile and safari boat trips."
+  },
+  {
+   "area": "Kamwenge",
+   "geocoded_as": "Kibale National Park, Kamwenge, Western Region, Uganda",
+   "lat": 0.44957,
+   "lon": 30.43014,
+   "name": "Kibale National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 220701103,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A forest park known for chimpanzee tracking."
+  },
+  {
+   "area": "Rubirizi",
+   "geocoded_as": "Queen Elizabeth National Park, Rubirizi, Western Region, Uganda",
+   "lat": -0.24995,
+   "lon": 29.88861,
+   "name": "Queen Elizabeth National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6712007,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A savanna park with lakes, crater lakes and tree-climbing lions."
+  },
+  {
+   "area": "Kanungu",
+   "geocoded_as": "Bwindi Impenetrable National Park, Mpungu Sub-County, Kanungu, Western Region, Uganda",
+   "lat": -1.00376,
+   "lon": 29.64877,
+   "name": "Bwindi Impenetrable National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 934542,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A forest park and the main place to track mountain gorillas."
+  },
+  {
+   "area": "Rubanda",
+   "geocoded_as": "Lake Bunyonyi, Hamukaaka, Rubanda, Western Region, Uganda",
+   "lat": -1.31673,
+   "lon": 29.90546,
+   "name": "Lake Bunyonyi",
+   "osm": {
+    "class": "water",
+    "id": 5650239,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "A calm lake with islands and hills in the southwest."
+  }
+ ],
+ "plan": {
+  "where": "Uganda"
+ },
+ "primary_query": "where to go in uganda",
+ "query_source": "autocomplete",
+ "region": "Uganda",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "uganda",
+ "source_hash": "a3fb2e870a6f2a2b",
+ "suggested_page": "best-places-to-visit-in-uganda",
+ "supporting_queries": [
+  "where to visit in uganda",
+  "where to travel in uganda",
+  "best places to visit in uganda"
+ ],
+ "title": "Where to Go in Uganda | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T14:56:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   -1.4823179,
+   4.2340766,
+   29.573433,
+   35.000308
+  ],
+  "region_query": "Uganda",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "best_season": "December to February and June to August are the driest months and the best for lake beaches.",
+ "country": "Uganda",
+ "country_codes": [
+  "ug"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Uganda",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ssese Islands, Lake Nabugabo, Entebbe, Ggaba, Lake Bunyonyi and Lake Albert. Ssese Islands comes first: an island group in Lake Victoria with beaches, forest and quiet resorts.",
+   "question": "What are the best beaches in Uganda?"
+  },
+  {
+   "answer": "For beaches, start with Ssese Islands, Entebbe and Ggaba. Each one is on the map above with a note on why it fits.",
+   "question": "Beautiful beaches in Uganda?"
+  },
+  {
+   "answer": "For beaches, start with Ssese Islands, Entebbe and Ggaba. Each one is on the map above with a note on why it fits.",
+   "question": "Good beaches in Uganda?"
+  },
+  {
+   "answer": "For beaches, start with Ssese Islands, Entebbe and Ggaba. Each one is on the map above with a note on why it fits.",
+   "question": "Top 10 best beaches in Uganda?"
+  },
+  {
+   "answer": "December to February and June to August are the driest months and the best for lake beaches.",
+   "question": "When is the best time to visit Uganda for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 364 km (226 mi) apart, between Lake Bunyonyi and Lake Albert. Entebbe and Ggaba are the closest pair, about 29 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Uganda?"
+  }
+ ],
+ "h1": "Best Beaches in Uganda",
+ "intro": "Uganda has no sea coast, but its lakes have sandy shores, island beaches and calm water. Check local advice on swimming, as some lakes carry waterborne health risks.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Uganda: Ssese Islands, Lake Nabugabo, Entebbe and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/uganda-for-beaches",
+ "places": [
+  {
+   "area": "Kalangala",
+   "geocoded_as": "Ssese Island, Mweri, Bujumba, Kalangala, Central Region, Uganda",
+   "lat": -0.43387,
+   "lon": 32.25088,
+   "name": "Ssese Islands",
+   "osm": {
+    "class": "place",
+    "id": 4843548325,
+    "kind": "island",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "An island group in Lake Victoria with beaches, forest and quiet resorts."
+  },
+  {
+   "area": "Masaka",
+   "geocoded_as": "Lake Nabugabo, Bale, Masaka, Central Region, Uganda",
+   "lat": -0.36551,
+   "lon": 31.90074,
+   "name": "Lake Nabugabo",
+   "osm": {
+    "class": "natural",
+    "id": 6044498,
+    "kind": "water",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A small lake near Masaka with a sandy beach."
+  },
+  {
+   "area": "Central Region",
+   "geocoded_as": "Entebbe City, Central Region, Uganda",
+   "lat": 0.06117,
+   "lon": 32.46986,
+   "name": "Entebbe",
+   "osm": {
+    "class": "boundary",
+    "id": 14723820,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A lakeside town on Lake Victoria with a public beach."
+  },
+  {
+   "area": "Central Region",
+   "geocoded_as": "Ggaba, Makindye, Kampala Capital City, Kampala, Central Region, Uganda",
+   "lat": 0.26153,
+   "lon": 32.63164,
+   "name": "Ggaba",
+   "osm": {
+    "class": "place",
+    "id": 2229107610,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A lake shore area in Kampala with a landing site and restaurants."
+  },
+  {
+   "area": "Rubanda",
+   "geocoded_as": "Lake Bunyonyi, Hamukaaka, Rubanda, Western Region, Uganda",
+   "lat": -1.31673,
+   "lon": 29.90546,
+   "name": "Lake Bunyonyi",
+   "osm": {
+    "class": "water",
+    "id": 5650239,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A calm lake in the southwest with islands and viewpoints."
+  },
+  {
+   "area": "Hoima",
+   "geocoded_as": "Lake Albert, Hoima, Western Region, Uganda",
+   "lat": 1.75609,
+   "lon": 31.03428,
+   "name": "Lake Albert",
+   "osm": {
+    "class": "water",
+    "id": 1110965,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A rift valley lake on the western border with fishing villages and beaches."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Uganda"
+ },
+ "primary_query": "best beaches in uganda",
+ "query_source": "autocomplete",
+ "region": "Uganda",
+ "rejected_candidates": [
+  {
+   "name": "Bugala Island",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "uganda-for-beaches",
+ "source_hash": "d1579ebc7cd75d55",
+ "suggested_page": "best-places-to-visit-in-uganda-for-beaches",
+ "supporting_queries": [
+  "beautiful beaches in uganda",
+  "good beaches in uganda",
+  "top 10 best beaches in uganda"
+ ],
+ "title": "Best Beaches in Uganda | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T14:56:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -1.4823179,
+   4.2340766,
+   29.573433,
+   35.000308
+  ],
+  "region_query": "Uganda",
+  "status": "verified"
+ }
+}

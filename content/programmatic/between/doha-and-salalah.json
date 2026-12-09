@@ -1,0 +1,398 @@
+{
+ "best_season": "October to April for cooler driving. In summer the heat is severe, and Dhofar is misty during the khareef monsoon.",
+ "country": "Oman",
+ "country_codes": [
+  "qa",
+  "sa",
+  "ae",
+  "om"
+ ],
+ "end": {
+  "country_code": "om",
+  "geocoded_as": "Salalah Province, Dhofar Governorate, Oman",
+  "label": "Salalah",
+  "lat": 17.01749,
+  "lon": 54.10109,
+  "name": "Salalah",
+  "osm": {
+   "id": 19582270,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Doha, good stops are Abu Dhabi, Al Buraimi, Al Ain, Ibri, Adam and Thumrait. Abu Dhabi comes first: the UAE capital, with the Sheikh Zayed Grand Mosque and the Corniche.",
+   "question": "Where should I stop on the drive from Doha to Salalah?"
+  },
+  {
+   "answer": "The most direct road route is about 1,783 km (1,108 mi), roughly 18 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 1,986 km (1,234 mi) and 21 h 45 min of driving.",
+   "question": "How long is the drive from Doha to Salalah?"
+  },
+  {
+   "answer": "On this route, Ibri is the stop closest to halfway, about 985 km (612 mi) from Doha by road.",
+   "question": "What is halfway between Doha and Salalah?"
+  },
+  {
+   "answer": "October to April for cooler driving. In summer the heat is severe, and Dhofar is misty during the khareef monsoon.",
+   "question": "When is the best time to drive from Doha to Salalah?"
+  },
+  {
+   "answer": "Yes. Start from Doha, set Salalah as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Doha to Salalah road trip?"
+  }
+ ],
+ "h1": "Doha to Salalah Road Trip Stops",
+ "intro": "Doha to Salalah is a multi-country drive that crosses Saudi Arabia and the UAE before entering Oman. Check visa, insurance and border rules for every crossing before you plan it.",
+ "kind": "between",
+ "meta_description": "Doha to Salalah Road Trip Stops: Abu Dhabi, Al Buraimi, Al Ain and more. About 1,986 km with every stop, each leg mapped with drive times.",
+ "path": "/between/doha-and-salalah",
+ "plan": {
+  "interests": "Road trip with stops: Abu Dhabi, Al Buraimi, Al Ain, Ibri",
+  "origin": "Doha",
+  "travel_mode": "drive",
+  "where": "Salalah"
+ },
+ "primary_query": "road trip from doha to salalah",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 1782736,
+  "direct_duration_s": 67858,
+  "distance_m": 1986014,
+  "duration_s": 78376,
+  "geometry": [
+   [
+    51.5089,
+    25.3122
+   ],
+   [
+    50.7314,
+    24.7185
+   ],
+   [
+    51.2374,
+    24.3608
+   ],
+   [
+    51.3316,
+    24.1828
+   ],
+   [
+    51.4926,
+    24.1899
+   ],
+   [
+    51.8982,
+    23.935
+   ],
+   [
+    52.9093,
+    24.102
+   ],
+   [
+    53.698,
+    24.0042
+   ],
+   [
+    54.0026,
+    24.0563
+   ],
+   [
+    54.6037,
+    24.3086
+   ],
+   [
+    54.3777,
+    24.4538
+   ],
+   [
+    54.726,
+    24.2429
+   ],
+   [
+    55.0774,
+    24.1692
+   ],
+   [
+    55.6088,
+    24.1761
+   ],
+   [
+    56.0016,
+    24.2857
+   ],
+   [
+    55.7451,
+    24.2246
+   ],
+   [
+    55.959,
+    23.6033
+   ],
+   [
+    56.1404,
+    23.5529
+   ],
+   [
+    56.5155,
+    23.2162
+   ],
+   [
+    56.7169,
+    23.1823
+   ],
+   [
+    57.0755,
+    22.9327
+   ],
+   [
+    57.5394,
+    22.8567
+   ],
+   [
+    57.5237,
+    22.3837
+   ],
+   [
+    57.5096,
+    22.0418
+   ],
+   [
+    57.336,
+    21.7777
+   ],
+   [
+    57.1714,
+    20.9117
+   ],
+   [
+    56.9987,
+    20.5926
+   ],
+   [
+    56.6073,
+    20.3222
+   ],
+   [
+    56.0497,
+    19.7167
+   ],
+   [
+    55.6557,
+    19.6063
+   ],
+   [
+    54.9042,
+    19.5644
+   ],
+   [
+    54.4233,
+    19.1298
+   ],
+   [
+    54.071,
+    18.6399
+   ],
+   [
+    54.0458,
+    17.6165
+   ],
+   [
+    54.1529,
+    17.1147
+   ],
+   [
+    54.1011,
+    17.0175
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 602223,
+    "duration_s": 20759,
+    "from": "Doha",
+    "to": "Abu Dhabi"
+   },
+   {
+    "distance_m": 193893,
+    "duration_s": 8170,
+    "from": "Abu Dhabi",
+    "to": "Al Buraimi"
+   },
+   {
+    "distance_m": 34004,
+    "duration_s": 2360,
+    "from": "Al Buraimi",
+    "to": "Al Ain"
+   },
+   {
+    "distance_m": 154802,
+    "duration_s": 7208,
+    "from": "Al Ain",
+    "to": "Ibri"
+   },
+   {
+    "distance_m": 181096,
+    "duration_s": 7299,
+    "from": "Ibri",
+    "to": "Adam"
+   },
+   {
+    "distance_m": 741286,
+    "duration_s": 28680,
+    "from": "Adam",
+    "to": "Thumrait"
+   },
+   {
+    "distance_m": 78712,
+    "duration_s": 3900,
+    "from": "Thumrait",
+    "to": "Salalah"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "doha-and-salalah",
+ "source_hash": "47b9bf16e6e17a3c",
+ "start": {
+  "country_code": "qa",
+  "geocoded_as": "Doha, Qatar",
+  "label": "Doha",
+  "lat": 25.31088,
+  "lon": 51.50818,
+  "name": "Doha",
+  "osm": {
+   "id": 27332,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Abu Dhabi Emirate",
+   "detour_m": 61791,
+   "geocoded_as": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "lat": 24.45384,
+   "lon": 54.3774,
+   "name": "Abu Dhabi",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 4479763,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The UAE capital, with the Sheikh Zayed Grand Mosque and the Corniche."
+  },
+  {
+   "area": "Al Buraimi Governorate",
+   "detour_m": 46636,
+   "geocoded_as": "Al Buraimi Governorate, Oman",
+   "lat": 24.30931,
+   "lon": 56.00204,
+   "name": "Al Buraimi",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 3781313,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An oasis town on the border, next to Al Ain."
+  },
+  {
+   "area": "Abu Dhabi Emirate",
+   "detour_m": 4169,
+   "geocoded_as": "Al Ain, Al Mu'tarid, Al Ain, Abu Dhabi Emirate, United Arab Emirates",
+   "lat": 24.22487,
+   "lon": 55.74522,
+   "name": "Al Ain",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 82799640,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "An oasis city in the UAE with forts, palm gardens and UNESCO-listed sites."
+  },
+  {
+   "area": "Ad Dhahirah Governorate",
+   "detour_m": 5310,
+   "geocoded_as": "Ibri Province, Ad Dhahirah Governorate, 500, Oman",
+   "lat": 23.21616,
+   "lon": 56.51535,
+   "name": "Ibri",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 19563440,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An interior town in northwest Oman, a common stop on the way south."
+  },
+  {
+   "area": "Ad Dakhiliyah Governorate",
+   "detour_m": 63694,
+   "geocoded_as": "Adam Province, Ad Dakhiliyah Governorate, Oman",
+   "lat": 22.38402,
+   "lon": 57.52402,
+   "name": "Adam",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 19563356,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A desert town where the long road south toward Dhofar begins."
+  },
+  {
+   "area": "Dhofar Governorate",
+   "detour_m": 3302,
+   "geocoded_as": "Thumrait, Thumrait Province, Dhofar Governorate, Oman",
+   "lat": 17.61677,
+   "lon": 54.04583,
+   "name": "Thumrait",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 1720597818,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town on the plateau, the last stop before the descent to Salalah."
+  }
+ ],
+ "suggested_page": "doha-to-salalah-road-trip",
+ "supporting_queries": [],
+ "title": "Doha to Salalah Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T14:44:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-09T14:44:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

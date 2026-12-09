@@ -1,0 +1,197 @@
+{
+ "best_season": "December to March and July to October are the driest times on the coast. April to June brings heavy rain.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Kenya",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Diani Beach, Watamu, Malindi, Lamu, Shela, Kilifi and Tiwi Beach. Diani Beach comes first: a long white beach south of Mombasa with resorts and water sports.",
+   "question": "What are the best beaches in Kenya?"
+  },
+  {
+   "answer": "For beaches, start with Watamu, Malindi, Lamu, Shela and Kilifi. Each one is on the map above with a note on why it fits.",
+   "question": "Beautiful beaches in Kenya?"
+  },
+  {
+   "answer": "For beaches, start with Watamu, Malindi, Lamu, Shela and Kilifi. Each one is on the map above with a note on why it fits.",
+   "question": "Are the beaches in Kenya good?"
+  },
+  {
+   "answer": "December to March and July to October are the driest times on the coast. April to June brings heavy rain.",
+   "question": "When is the best time to visit Kenya for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 271 km (168 mi) apart, between Diani Beach and Lamu. Lamu and Shela are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kenya?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kenya plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kenya for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Kenya",
+ "intro": "Kenya's coast runs from Mombasa's long south shore to the old Swahili towns of Malindi and Lamu. Resorts, reef snorkeling and island stays are all easy to find.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Kenya: Diani Beach, Watamu, Malindi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kenya-for-beaches",
+ "places": [
+  {
+   "area": "Kwale",
+   "geocoded_as": "Diani Beach, Ukunda, Ukunda ward, Msambweni, Kwale, 80401, Kenya",
+   "lat": -4.31249,
+   "lon": 39.57936,
+   "name": "Diani Beach",
+   "osm": {
+    "class": "natural",
+    "id": 16249276,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A long white beach south of Mombasa with resorts and water sports."
+  },
+  {
+   "area": "Kilifi County",
+   "geocoded_as": "Watamu, Kilifi North, Kilifi County, Kenya",
+   "lat": -3.35,
+   "lon": 40.0166,
+   "name": "Watamu",
+   "osm": {
+    "class": "place",
+    "id": 678389611,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A beach town with a marine park and coral gardens."
+  },
+  {
+   "area": "Kilifi County",
+   "geocoded_as": "Malindi, Kilifi County, 80200, Kenya",
+   "lat": -3.22959,
+   "lon": 39.97509,
+   "name": "Malindi",
+   "osm": {
+    "class": "boundary",
+    "id": 16154451,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An old coastal town with long beaches and a lively waterfront."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lamu, Lamu West, Lamu, Kenya",
+   "lat": -2.2675,
+   "lon": 40.90104,
+   "name": "Lamu",
+   "osm": {
+    "class": "place",
+    "id": 301243213,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "An island town with no cars, old Swahili buildings and nearby beaches."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Shela, Shella ward, Lamu West, Lamu, Kenya",
+   "lat": -2.2936,
+   "lon": 40.91545,
+   "name": "Shela",
+   "osm": {
+    "class": "place",
+    "id": 44915391,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A beach village on Lamu Island, with a wide stretch of sand."
+  },
+  {
+   "area": "Kilifi County",
+   "geocoded_as": "Kilifi, Kilifi North, Kilifi County, 80108, Kenya",
+   "lat": -3.6333,
+   "lon": 39.85,
+   "name": "Kilifi",
+   "osm": {
+    "class": "place",
+    "id": 677859949,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A relaxed creek-side town north of Mombasa with quiet beaches."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Tiwi beach, Gombato, Gombato Bongwe ward, Msambweni, Kwale, Kenya",
+   "lat": -4.27228,
+   "lon": 39.59772,
+   "name": "Tiwi Beach",
+   "osm": {
+    "class": "natural",
+    "id": 16249285,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A quiet beach south of Mombasa with rock pools and calm water."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Kenya"
+ },
+ "primary_query": "best beaches in kenya",
+ "query_source": "autocomplete",
+ "region": "Kenya",
+ "rejected_candidates": [
+  {
+   "name": "Funzi Island",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "kenya-for-beaches",
+ "source_hash": "57b3b9cdca34b594",
+ "suggested_page": "best-places-to-visit-in-kenya-for-beaches",
+ "supporting_queries": [
+  "beautiful beaches in kenya",
+  "are the beaches in kenya good"
+ ],
+ "title": "Best Beaches in Kenya | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T16:08:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

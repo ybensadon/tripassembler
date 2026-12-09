@@ -1,0 +1,177 @@
+{
+ "best_season": "November to June is generally the best time for dry, sunny weather. The short rainy season runs roughly August to October.",
+ "country": "Cape Verde",
+ "country_codes": [
+  "cv"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Cape Verde",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Mindelo, Praia, Cidade Velha, Santa Maria, Chã das Caldeiras and São Filipe. Mindelo comes first: a port city on São Vicente with fresh seafood and a lively music scene.",
+   "question": "Where to eat in Cape Verde?"
+  },
+  {
+   "answer": "For food, start with Mindelo, Praia, Cidade Velha, Chã das Caldeiras and São Filipe. Each one is on the map above with a note on why it fits.",
+   "question": "Food to eat in Cape Verde?"
+  },
+  {
+   "answer": "For food, start with Mindelo, Praia, Cidade Velha, Chã das Caldeiras and São Filipe. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best food to eat in Cape Verde?"
+  },
+  {
+   "answer": "November to June is generally the best time for dry, sunny weather. The short rainy season runs roughly August to October.",
+   "question": "When is the best time to visit Cape Verde for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 270 km (168 mi) apart, between Mindelo and Praia. Chã das Caldeiras and São Filipe are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cape Verde?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cape Verde plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cape Verde for food?"
+  }
+ ],
+ "h1": "Where to Eat in Cape Verde",
+ "intro": "Cape Verdean food is built on fresh fish, corn and beans, with cachupa as the national dish and grogue, a sugarcane spirit, on the islands that grow cane. These are places to eat across the islands.",
+ "kind": "best-places",
+ "meta_description": "Where to Eat in Cape Verde: Mindelo, Praia, Cidade Velha and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cape-verde-for-foodies",
+ "places": [
+  {
+   "area": "São Vicente",
+   "geocoded_as": "Mindelo, São Vicente, 2110, Cape Verde",
+   "lat": 16.88731,
+   "lon": -24.98641,
+   "name": "Mindelo",
+   "osm": {
+    "class": "place",
+    "id": 146154210,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A port city on São Vicente with fresh seafood and a lively music scene."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Praia, Platô, Praia, 7600, Cape Verde",
+   "lat": 14.91628,
+   "lon": -23.50951,
+   "name": "Praia",
+   "osm": {
+    "class": "place",
+    "id": 28095099,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The capital on Santiago, with a food market and a mix of local restaurants."
+  },
+  {
+   "area": "Ribeira Grande de Santiago",
+   "geocoded_as": "Ribeira Grande de Santiago (Cidade Velha), Ribeira Grande de Santiago, 7629, Cape Verde",
+   "lat": 14.91585,
+   "lon": -23.60484,
+   "name": "Cidade Velha",
+   "osm": {
+    "class": "place",
+    "id": 302133293,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "The first colonial town in the islands, with simple seafood places by the water."
+  },
+  {
+   "area": "Sal",
+   "geocoded_as": "Santa Maria, Sal, 4111, Cape Verde",
+   "lat": 16.59869,
+   "lon": -22.90503,
+   "name": "Santa Maria",
+   "osm": {
+    "class": "landuse",
+    "id": 14592144,
+    "kind": "residential",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A beach town on Sal with fresh grilled fish at the water's edge."
+  },
+  {
+   "area": "Santa Catarina do Fogo",
+   "geocoded_as": "Chã das Caldeiras, Santa Catarina do Fogo, Cape Verde",
+   "lat": 14.9672,
+   "lon": -24.36687,
+   "name": "Chã das Caldeiras",
+   "osm": {
+    "class": "place",
+    "id": 2668342473,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A village inside the Fogo volcano crater, known for local wine and coffee."
+  },
+  {
+   "area": "",
+   "geocoded_as": "São Filipe, 8220, Cape Verde",
+   "lat": 14.92143,
+   "lon": -24.44202,
+   "name": "São Filipe",
+   "osm": {
+    "class": "boundary",
+    "id": 4021363,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The main town on Fogo, with local cheese, coffee and rum."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Cape Verde"
+ },
+ "primary_query": "where to eat in cape verde",
+ "query_source": "autocomplete",
+ "region": "Cape Verde",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "cape-verde-for-foodies",
+ "source_hash": "99083441aff32e63",
+ "suggested_page": "best-places-to-visit-in-cape-verde-for-foodies",
+ "supporting_queries": [
+  "food to eat in cape verde",
+  "best food to eat in cape verde"
+ ],
+ "title": "Where to Eat in Cape Verde | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T14:58:28+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   14.6066229,
+   17.407117,
+   -25.5731073,
+   -22.4547752
+  ],
+  "region_query": "Cape Verde",
+  "status": "verified"
+ }
+}

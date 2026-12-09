@@ -1,0 +1,363 @@
+{
+ "best_season": "Spring and autumn are the most comfortable. Summer is hot and humid, and spring brings wildflowers along the road.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Houston, Harris County, Texas, United States",
+  "label": "Houston",
+  "lat": 29.75894,
+  "lon": -95.3677,
+  "name": "Houston",
+  "osm": {
+   "id": 2688911,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from San Antonio, good stops are Seguin, Schulenburg, Round Top, Columbus, Sealy and Katy. Seguin comes first: a town on the Guadalupe River with a huge pecan statue.",
+   "question": "What are the best stops between San Antonio and Houston?"
+  },
+  {
+   "answer": "The most direct road route is about 315 km (195 mi), roughly 3 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 405 km (252 mi) and 5 h of driving.",
+   "question": "How long is the drive from San Antonio to Houston?"
+  },
+  {
+   "answer": "On this route, Round Top is the stop closest to halfway, about 218 km (135 mi) from San Antonio by road.",
+   "question": "What is halfway between San Antonio and Houston?"
+  },
+  {
+   "answer": "Seguin: A town on the Guadalupe River with a huge pecan statue. Schulenburg: A town near the painted churches of the Texas Czech and German communities. Round Top: A tiny town known for its antiques fairs and historic buildings.",
+   "question": "What is there to see between San Antonio and Houston?"
+  },
+  {
+   "answer": "Spring and autumn are the most comfortable. Summer is hot and humid, and spring brings wildflowers along the road.",
+   "question": "When is the best time to drive from San Antonio to Houston?"
+  },
+  {
+   "answer": "Yes. Start from San Antonio, set Houston as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my San Antonio to Houston road trip?"
+  }
+ ],
+ "h1": "Stops Between San Antonio and Houston",
+ "intro": "San Antonio to Houston follows I-10 across the Texas plains. A few small-town detours give the drive some character.",
+ "kind": "between",
+ "meta_description": "Stops Between San Antonio and Houston: Seguin, Schulenburg, Round Top and more. About 405 km with every stop, each leg mapped with drive times.",
+ "path": "/between/san-antonio-and-houston",
+ "plan": {
+  "interests": "Road trip with stops: Seguin, Schulenburg, Round Top, Columbus",
+  "origin": "San Antonio",
+  "travel_mode": "drive",
+  "where": "Houston"
+ },
+ "primary_query": "stops between san antonio and houston",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 314602,
+  "direct_duration_s": 12511,
+  "distance_m": 405070,
+  "duration_s": 18139,
+  "geometry": [
+   [
+    -98.4954,
+    29.4245
+   ],
+   [
+    -98.4358,
+    29.4204
+   ],
+   [
+    -98.0136,
+    29.5711
+   ],
+   [
+    -97.9647,
+    29.5689
+   ],
+   [
+    -97.9647,
+    29.5988
+   ],
+   [
+    -97.8038,
+    29.6153
+   ],
+   [
+    -97.6719,
+    29.6516
+   ],
+   [
+    -97.487,
+    29.6493
+   ],
+   [
+    -97.139,
+    29.6963
+   ],
+   [
+    -96.9027,
+    29.6929
+   ],
+   [
+    -96.9049,
+    29.6801
+   ],
+   [
+    -96.905,
+    29.8555
+   ],
+   [
+    -96.8704,
+    29.888
+   ],
+   [
+    -96.8767,
+    29.9056
+   ],
+   [
+    -96.7765,
+    29.9656
+   ],
+   [
+    -96.6958,
+    30.0649
+   ],
+   [
+    -96.7765,
+    29.9656
+   ],
+   [
+    -96.8571,
+    29.9186
+   ],
+   [
+    -96.763,
+    29.8891
+   ],
+   [
+    -96.5397,
+    29.7065
+   ],
+   [
+    -96.168,
+    29.7599
+   ],
+   [
+    -96.1568,
+    29.7789
+   ],
+   [
+    -96.1576,
+    29.7621
+   ],
+   [
+    -95.8244,
+    29.7858
+   ],
+   [
+    -95.3761,
+    29.7789
+   ],
+   [
+    -95.3679,
+    29.7587
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 55409,
+    "duration_s": 2580,
+    "from": "San Antonio",
+    "to": "Seguin"
+   },
+   {
+    "distance_m": 109620,
+    "duration_s": 4347,
+    "from": "Seguin",
+    "to": "Schulenburg"
+   },
+   {
+    "distance_m": 52722,
+    "duration_s": 2614,
+    "from": "Schulenburg",
+    "to": "Round Top"
+   },
+   {
+    "distance_m": 63869,
+    "duration_s": 3115,
+    "from": "Round Top",
+    "to": "Columbus"
+   },
+   {
+    "distance_m": 40289,
+    "duration_s": 1699,
+    "from": "Columbus",
+    "to": "Sealy"
+   },
+   {
+    "distance_m": 36286,
+    "duration_s": 1566,
+    "from": "Sealy",
+    "to": "Katy"
+   },
+   {
+    "distance_m": 46876,
+    "duration_s": 2219,
+    "from": "Katy",
+    "to": "Houston"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "san-antonio-and-houston",
+ "source_hash": "7af12b007ade9d2d",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "San Antonio, Bexar County, Texas, United States",
+  "label": "San Antonio",
+  "lat": 29.4246,
+  "lon": -98.49514,
+  "name": "San Antonio",
+  "osm": {
+   "id": 253556,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Texas",
+   "detour_m": 2383,
+   "geocoded_as": "Seguin, Guadalupe County, Texas, United States",
+   "lat": 29.56884,
+   "lon": -97.96473,
+   "name": "Seguin",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 113376,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the Guadalupe River with a huge pecan statue."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 3227,
+   "geocoded_as": "Schulenburg, Fayette County, Texas, United States",
+   "lat": 29.68012,
+   "lon": -96.9046,
+   "name": "Schulenburg",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 9228296,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town near the painted churches of the Texas Czech and German communities."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 41714,
+   "geocoded_as": "Round Top, Fayette County, Texas, United States",
+   "lat": 30.0651,
+   "lon": -96.69554,
+   "name": "Round Top",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 9228320,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A tiny town known for its antiques fairs and historic buildings."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 1528,
+   "geocoded_as": "Columbus, Colorado County, Texas, 78934, United States",
+   "lat": 29.70662,
+   "lon": -96.5397,
+   "name": "Columbus",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 8077355,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on the Colorado River with a historic courthouse square."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 4825,
+   "geocoded_as": "Sealy, Austin County, Texas, 77474, United States",
+   "lat": 29.77899,
+   "lon": -96.15684,
+   "name": "Sealy",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 6586816,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town along the old railway line west of Houston."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 658,
+   "geocoded_as": "Katy, Fort Bend County, Texas, United States",
+   "lat": 29.78579,
+   "lon": -95.8244,
+   "name": "Katy",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 6586787,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A suburb on the western edge of Houston with a rail-themed heritage."
+  }
+ ],
+ "suggested_page": "san-antonio-to-houston-road-trip",
+ "supporting_queries": [
+  "stops between houston and san antonio",
+  "scenic drive from san antonio to houston",
+  "scenic drive from houston to san antonio"
+ ],
+ "title": "Stops Between San Antonio and Houston | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:08:30+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-09T15:08:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

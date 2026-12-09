@@ -1,0 +1,183 @@
+{
+ "best_season": "April to June and September to November are the best months. Summer is hot, and the Troodos has snow in winter.",
+ "country": "Cyprus",
+ "country_codes": [
+  "cy"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Cyprus",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Platres, Avakas Gorge, Akamas Peninsula, Cape Greco, Kykkos Monastery and Kakopetria. Platres comes first: a mountain village with waterfalls and forest paths.",
+   "question": "What are the best hikes in Cyprus?"
+  },
+  {
+   "answer": "For hiking, start with Platres, Akamas Peninsula and Kakopetria. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best trails in Cyprus?"
+  },
+  {
+   "answer": "For hiking, start with Platres, Akamas Peninsula and Kakopetria. Each one is on the map above with a note on why it fits.",
+   "question": "Good hikes in Cyprus?"
+  },
+  {
+   "answer": "For hiking, start with Platres, Akamas Peninsula and Kakopetria. Each one is on the map above with a note on why it fits.",
+   "question": "Day hikes in Cyprus?"
+  },
+  {
+   "answer": "April to June and September to November are the best months. Summer is hot, and the Troodos has snow in winter.",
+   "question": "When is the best time to visit Cyprus for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 159 km (99 mi) apart, between Avakas Gorge and Cape Greco. Avakas Gorge and Akamas Peninsula are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cyprus?"
+  }
+ ],
+ "h1": "Best Hikes in Cyprus",
+ "intro": "Cyprus has pine-covered mountains, gorges and coastal headlands. Most walks are in the Troodos range, with a few on the coast.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Cyprus: Platres, Avakas Gorge, Akamas Peninsula and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cyprus-for-hikers",
+ "places": [
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Pano Platres, Σύμπλεγμα Κοινοτήτων Τροόδους, Limassol District, Cyprus, 4820, Cyprus",
+   "lat": 34.88862,
+   "lon": 32.86486,
+   "name": "Platres",
+   "osm": {
+    "class": "boundary",
+    "id": 13044051,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A mountain village with waterfalls and forest paths."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Avakas Gorge, Peyia, Akamas, Paphos District, Cyprus, 8570, Cyprus",
+   "lat": 34.9216,
+   "lon": 32.3389,
+   "name": "Avakas Gorge",
+   "osm": {
+    "class": "natural",
+    "id": 13355284090,
+    "kind": "gorge",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A narrow limestone gorge near Paphos."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Akamas, Paphos District, Cyprus",
+   "lat": 34.9119,
+   "lon": 32.38336,
+   "name": "Akamas Peninsula",
+   "osm": {
+    "class": "boundary",
+    "id": 17728786,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A wild peninsula with coves and walking routes."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Cape Greco Lighthouse, Ayia Napa, Agia Napa Municipality, Famagusta District, Cyprus, 5330, Cyprus",
+   "lat": 34.9612,
+   "lon": 34.08416,
+   "name": "Cape Greco",
+   "osm": {
+    "class": "landuse",
+    "id": 2415480,
+    "kind": "military",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A headland with sea caves and cliff walks in the southeast."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Kykkos Monastery, E912, Kykkos, Tsakistra, North Marathasa, Nicosia District, Cyprus",
+   "lat": 34.98388,
+   "lon": 32.74123,
+   "name": "Kykkos Monastery",
+   "osm": {
+    "class": "amenity",
+    "id": 60192575,
+    "kind": "monastery",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A mountain monastery in the Troodos range."
+  },
+  {
+   "area": "Cyprus",
+   "geocoded_as": "Kakopetria, Solea, Nicosia District, Cyprus, 2800, Cyprus",
+   "lat": 34.96896,
+   "lon": 32.89939,
+   "name": "Kakopetria",
+   "osm": {
+    "class": "boundary",
+    "id": 15022767,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A mountain village with an old quarter and a river path."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Cyprus"
+ },
+ "primary_query": "best hikes in cyprus",
+ "query_source": "autocomplete",
+ "region": "Cyprus",
+ "rejected_candidates": [
+  {
+   "name": "Troodos Mountains",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "cyprus-for-hikers",
+ "source_hash": "1f18322a32f5029c",
+ "suggested_page": "best-places-to-visit-in-cyprus-for-hikers",
+ "supporting_queries": [
+  "best trails in cyprus",
+  "good hikes in cyprus",
+  "day hikes in cyprus"
+ ],
+ "title": "Best Hikes in Cyprus | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:34:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   34.4383706,
+   35.913252,
+   32.0227581,
+   34.8553182
+  ],
+  "region_query": "Cyprus",
+  "status": "verified"
+ }
+}
