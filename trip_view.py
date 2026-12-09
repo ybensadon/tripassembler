@@ -137,14 +137,122 @@ def _description_copy(name, text):
     return text
 
 
+# Words a stop heading must never end on, and words a heading may stop in front of.
+HEADING_DANGLING = frozenset(
+    "a an the of or and to with as than if when while until unless before after because so but "
+    "that which who where whom whose for from by at in on into onto over under near about around "
+    "is are was were be been it its your you their this these those not no only then too very "
+    "per via can will have has do does just also like yet nor not both either neither "
+    "they we he she them whatever whichever what how why".split()
+)
+HEADING_BOUNDARY = frozenset(
+    "and or but then if when while until unless before after because since although though that "
+    "which who where as only instead rather with without for from to at in on by into onto "
+    "toward towards through across along near about around over under beside behind between "
+    "once whenever".split()
+)
+# Weaker breaks, used only when no connecting word is in reach.
+_CLAUSE_STARTERS = frozenset("you your we they it is are was were has have had can will would should does do not".split())
+# "as soon as", "as far as", "as well as": never stop between the two halves.
+_OPEN_PHRASE_END = frozenset("soon far well long much many early late such same".split())
+# "if you need to", "want to": the "to" belongs to the verb before it.
+_TAKES_INFINITIVE = frozenset("need needs want wants have has going able try tried ready used how like".split())
+_HEADING_MAX_WORDS = 8
+_HEADING_MAX_CHARS = 52
+_HEADING_MIN_WORDS = 2
+_ABBREVIATIONS = frozenset("st mt dr mr mrs ms jr sr vs no ft approx".split())
+_CLAUSE_BREAK = re.compile(r"[,;:\u2013\u2014]|\s-\s")
+
+
+def _first_sentence_of(text):
+    """First sentence, without splitting on St. Paul or 8.30."""
+    text = _text(text)
+    start = 0
+    for match in re.finditer(r"[.!?](?=\s|$)", text):
+        head = text[start:match.start()]
+        last = re.findall(r"[A-Za-z]+$", head)
+        if last and last[0].lower() in _ABBREVIATIONS and match.group() == ".":
+            continue
+        return text[:match.start()].strip()
+    return text
+
+
+def _word_key(word):
+    return re.sub(r"[^a-z']", "", word.lower())
+
+
+_PARTICLE_ENDINGS = frozenset("in out up off back down over on".split())
+
+
+def _heading_ok(words):
+    if len(words) < _HEADING_MIN_WORDS and len(" ".join(words)) < 10:
+        return False
+    last = _word_key(words[-1])
+    # "Check in", "Dinner in": a two-word phrase ending in a particle is whole.
+    if len(words) == 2 and last in _PARTICLE_ENDINGS:
+        return True
+    return last not in HEADING_DANGLING
+
+
+def _trim_dangling(words):
+    while len(words) > 1 and _word_key(words[-1]) in HEADING_DANGLING:
+        words = words[:-1]
+    return words
+
+
 def _short_clause(text):
-    clause = re.split(r"[.!?]", text, maxsplit=1)[0].strip()
-    words = clause.split()
-    if len(words) > 8:
-        clause = " ".join(words[:8]).rstrip(" ,;:-")
-    if len(clause) > 52:
-        clause = clause[:52].rsplit(" ", 1)[0].rstrip(" ,;:-")
-    return clause or text[:52]
+    """Card title for a stop that names no known place.
+
+    The whole first sentence when it is short. Otherwise the longest leading
+    phrase that fits and ends at a clause break (comma, colon, dash) or just
+    before a connecting word, so a title never stops on "a", "as", "than" and
+    the like. The full sentence stays in the card text.
+    """
+    text = _text(text)
+    sentence = _first_sentence_of(text).rstrip(" ,;:-\u2013\u2014")
+    words = sentence.split()
+    if not words:
+        return text[:_HEADING_MAX_CHARS]
+    if len(words) <= _HEADING_MAX_WORDS and len(sentence) <= _HEADING_MAX_CHARS:
+        return sentence
+    limit_words = words[:_HEADING_MAX_WORDS + 1]
+
+    def fits(count):
+        return count <= _HEADING_MAX_WORDS and len(" ".join(words[:count])) <= _HEADING_MAX_CHARS
+
+    # 1. A comma, semicolon, colon or dash right after the phrase.
+    best = 0
+    for count in range(1, len(limit_words) + 1):
+        if not fits(count):
+            break
+        if _CLAUSE_BREAK.search(words[count - 1][-1:]) and _heading_ok(
+            [words[count - 1].rstrip(",;:")] if count == 1 else words[:count - 1] + [words[count - 1].rstrip(",;:")]
+        ):
+            best = count
+    if best:
+        return " ".join(words[:best]).rstrip(" ,;:-\u2013\u2014")
+    # 2. Just before a connecting word, when the phrase before it can stand alone.
+    #    Failing that, just before a verb or pronoun that starts a new clause.
+    for connectors in (HEADING_BOUNDARY, _CLAUSE_STARTERS):
+        best = 0
+        for count in range(1, len(limit_words)):
+            if not fits(count):
+                break
+            if (
+                _word_key(words[count]) in connectors
+                and _heading_ok(words[:count])
+                and not (_word_key(words[count]) in {"as", "that"} and _word_key(words[count - 1]) in _OPEN_PHRASE_END)
+                and not (_word_key(words[count]) == "to" and _word_key(words[count - 1]) in _TAKES_INFINITIVE)
+            ):
+                best = count
+        if best:
+            return " ".join(words[:best]).rstrip(" ,;:-\u2013\u2014")
+    # 3. No break in reach: what fits, minus any trailing connecting words.
+    count = 0
+    while count < len(words) and fits(count + 1):
+        count += 1
+    kept = _trim_dangling(words[:max(count, 1)])
+    return " ".join(kept).rstrip(" ,;:-\u2013\u2014") or text[:_HEADING_MAX_CHARS]
 
 
 # Itinerary lines that are instructions, meals, or transit, not a place.

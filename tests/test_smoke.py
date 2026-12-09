@@ -2791,8 +2791,8 @@ class SmokeTests(unittest.TestCase):
     def test_seo_batch_hubs_and_faq_jsonld(self):
         amsterdam = self.client.get("/pages/amsterdam-hotels-with-a-pool.html")
         self.assertEqual(amsterdam.status_code, 200)
-        self.assertIn("<title>Private Pool in Akersloot, or a Shared City Spa</title>", amsterdam.text)
-        self.assertIn('<h1 class="trip-title">Private Pool in Akersloot, or a Shared City Spa</h1>', amsterdam.text)
+        self.assertIn("<title>Amsterdam Hotels with a Pool: Akersloot or a Shared City Spa</title>", amsterdam.text)
+        self.assertIn('<h1 class="trip-title">Amsterdam Hotels with a Pool: Akersloot or a Shared City Spa</h1>', amsterdam.text)
         amsterdam_meta = self._meta_content(amsterdam.text, "description")
         self.assertIn("private pool", amsterdam_meta.casefold())
         self.assertIn("swimming pool", amsterdam_meta.casefold())
