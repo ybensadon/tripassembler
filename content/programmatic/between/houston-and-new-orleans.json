@@ -1,0 +1,382 @@
+{
+ "best_season": "Spring and autumn are the most comfortable. Summer is hot and humid, and hurricane season runs June to November.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "New Orleans, Orleans Parish, Louisiana, United States",
+  "label": "New Orleans",
+  "lat": 29.95747,
+  "lon": -90.06295,
+  "name": "New Orleans",
+  "osm": {
+   "id": 131885,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Houston, good stops are Beaumont, Lake Charles, Lafayette, Breaux Bridge and Baton Rouge. Beaumont comes first: a Texas Gulf Coast city with museums and a historic downtown.",
+   "question": "Where should I stop on the drive from Houston to New Orleans?"
+  },
+  {
+   "answer": "The most direct road route is about 562 km (349 mi), roughly 6 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 578 km (359 mi) and 6 h 55 min of driving.",
+   "question": "How long is the drive from Houston to New Orleans?"
+  },
+  {
+   "answer": "On this route, Lake Charles is the stop closest to halfway, about 230 km (143 mi) from Houston by road.",
+   "question": "What is halfway between Houston and New Orleans?"
+  },
+  {
+   "answer": "Beaumont: A Texas Gulf Coast city with museums and a historic downtown. Lake Charles: A Louisiana lakeside city and gateway to the Creole Nature Trail. Lafayette: The heart of Cajun country, with live music and local food.",
+   "question": "What is there to see between Houston and New Orleans?"
+  },
+  {
+   "answer": "The route on this page runs Houston, Beaumont, Lake Charles, Lafayette, Breaux Bridge, Baton Rouge, then New Orleans, about 578 km (359 mi) in total.",
+   "question": "What is the route from Houston to New Orleans?"
+  },
+  {
+   "answer": "Spring and autumn are the most comfortable. Summer is hot and humid, and hurricane season runs June to November.",
+   "question": "When is the best time to drive from Houston to New Orleans?"
+  }
+ ],
+ "h1": "Houston to New Orleans Road Trip Stops",
+ "intro": "The I-10 drive from Houston to New Orleans crosses the Texas-Louisiana line and runs through Cajun country. Food stops matter as much as sights on this route.",
+ "kind": "between",
+ "meta_description": "Houston to New Orleans Road Trip Stops: Beaumont, Lake Charles, Lafayette and more. About 578 km with every stop, each leg mapped with drive times.",
+ "path": "/between/houston-and-new-orleans",
+ "plan": {
+  "interests": "Road trip with stops: Beaumont, Lake Charles, Lafayette, Breaux Bridge",
+  "origin": "Houston",
+  "travel_mode": "drive",
+  "where": "New Orleans"
+ },
+ "primary_query": "road trip from houston to new orleans",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Atchafalaya Basin",
+   "reason": "not a place (highway=motorway)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 561666,
+  "direct_duration_s": 23464,
+  "distance_m": 578173,
+  "duration_s": 25047,
+  "geometry": [
+   [
+    -95.3679,
+    29.7587
+   ],
+   [
+    -95.2905,
+    29.7778
+   ],
+   [
+    -95.1535,
+    29.7711
+   ],
+   [
+    -94.7549,
+    29.8387
+   ],
+   [
+    -94.3923,
+    29.8277
+   ],
+   [
+    -94.0986,
+    30.0831
+   ],
+   [
+    -94.0066,
+    30.1354
+   ],
+   [
+    -93.7252,
+    30.1185
+   ],
+   [
+    -93.5635,
+    30.186
+   ],
+   [
+    -93.3241,
+    30.2162
+   ],
+   [
+    -93.2776,
+    30.2372
+   ],
+   [
+    -93.217,
+    30.2305
+   ],
+   [
+    -93.1793,
+    30.2468
+   ],
+   [
+    -93.0002,
+    30.2502
+   ],
+   [
+    -92.4847,
+    30.2307
+   ],
+   [
+    -92.2513,
+    30.2523
+   ],
+   [
+    -92.0362,
+    30.2504
+   ],
+   [
+    -92.0178,
+    30.2262
+   ],
+   [
+    -92.0042,
+    30.2641
+   ],
+   [
+    -91.9185,
+    30.2941
+   ],
+   [
+    -91.8992,
+    30.2736
+   ],
+   [
+    -91.9132,
+    30.2956
+   ],
+   [
+    -91.321,
+    30.4501
+   ],
+   [
+    -91.1793,
+    30.4395
+   ],
+   [
+    -91.187,
+    30.4494
+   ],
+   [
+    -91.0504,
+    30.3714
+   ],
+   [
+    -90.9448,
+    30.2071
+   ],
+   [
+    -90.882,
+    30.1736
+   ],
+   [
+    -90.6945,
+    30.1246
+   ],
+   [
+    -90.4996,
+    30.106
+   ],
+   [
+    -90.4049,
+    30.0777
+   ],
+   [
+    -90.3,
+    30.0083
+   ],
+   [
+    -90.1215,
+    29.9954
+   ],
+   [
+    -90.092,
+    29.9555
+   ],
+   [
+    -90.0624,
+    29.9571
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 138266,
+    "duration_s": 5820,
+    "from": "Houston",
+    "to": "Beaumont"
+   },
+   {
+    "distance_m": 91968,
+    "duration_s": 3792,
+    "from": "Beaumont",
+    "to": "Lake Charles"
+   },
+   {
+    "distance_m": 119496,
+    "duration_s": 5042,
+    "from": "Lake Charles",
+    "to": "Lafayette"
+   },
+   {
+    "distance_m": 17597,
+    "duration_s": 971,
+    "from": "Lafayette",
+    "to": "Breaux Bridge"
+   },
+   {
+    "distance_m": 78501,
+    "duration_s": 3554,
+    "from": "Breaux Bridge",
+    "to": "Baton Rouge"
+   },
+   {
+    "distance_m": 132343,
+    "duration_s": 5868,
+    "from": "Baton Rouge",
+    "to": "New Orleans"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "houston-and-new-orleans",
+ "source_hash": "dd97379ee48057f5",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Houston, Harris County, Texas, United States",
+  "label": "Houston",
+  "lat": 29.75894,
+  "lon": -95.3677,
+  "name": "Houston",
+  "osm": {
+   "id": 2688911,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Texas",
+   "detour_m": 0,
+   "geocoded_as": "Beaumont, Jefferson County, Texas, United States",
+   "lat": 30.08293,
+   "lon": -94.09843,
+   "name": "Beaumont",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 8464621,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Texas Gulf Coast city with museums and a historic downtown."
+  },
+  {
+   "area": "Louisiana",
+   "detour_m": 1208,
+   "geocoded_as": "Lake Charles, Calcasieu Parish, Louisiana, United States",
+   "lat": 30.23051,
+   "lon": -93.21698,
+   "name": "Lake Charles",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 132126,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Louisiana lakeside city and gateway to the Creole Nature Trail."
+  },
+  {
+   "area": "Louisiana",
+   "detour_m": 5763,
+   "geocoded_as": "Lafayette, Lafayette Parish, Louisiana, United States",
+   "lat": 30.22622,
+   "lon": -92.01782,
+   "name": "Lafayette",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 131949,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The heart of Cajun country, with live music and local food."
+  },
+  {
+   "area": "Louisiana",
+   "detour_m": 6303,
+   "geocoded_as": "Breaux Bridge, Saint Martin Parish, Louisiana, 70517, United States",
+   "lat": 30.27353,
+   "lon": -91.89928,
+   "name": "Breaux Bridge",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 131922,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town known for its crawfish and a bayou-side setting."
+  },
+  {
+   "area": "Louisiana",
+   "detour_m": 3619,
+   "geocoded_as": "Baton Rouge, East Baton Rouge Parish, Louisiana, United States",
+   "lat": 30.44942,
+   "lon": -91.18697,
+   "name": "Baton Rouge",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 132206,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Louisiana capital on the Mississippi River."
+  }
+ ],
+ "suggested_page": "houston-to-new-orleans-road-trip",
+ "supporting_queries": [
+  "scenic drive from houston to new orleans",
+  "stops between houston and new orleans",
+  "scenic route from houston to new orleans"
+ ],
+ "title": "Houston to New Orleans Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:08:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-09T15:09:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

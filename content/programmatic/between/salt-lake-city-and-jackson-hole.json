@@ -1,0 +1,399 @@
+{
+ "best_season": "June to September is the best. Winter can close roads and make driving slow, and Bear Lake is at its bluest in summer.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Jackson, Teton County, Wyoming, United States",
+  "label": "Jackson Hole",
+  "lat": 43.47996,
+  "lon": -110.76181,
+  "name": "Jackson Hole",
+  "osm": {
+   "id": 252274,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Salt Lake City, good stops are Ogden, Logan, Bear Lake, Afton, Alpine and Grand Teton National Park. Ogden comes first: a city at the foot of the Wasatch Mountains with an old railroad downtown.",
+   "question": "Where should I stop on the drive from Salt Lake City to Jackson Hole?"
+  },
+  {
+   "answer": "The most direct road route is about 439 km (273 mi), roughly 5 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 524 km (326 mi) and 7 h 55 min of driving.",
+   "question": "How long is the drive from Salt Lake City to Jackson Hole?"
+  },
+  {
+   "answer": "On this route, Bear Lake is the stop closest to halfway, about 202 km (126 mi) from Salt Lake City by road.",
+   "question": "What is halfway between Salt Lake City and Jackson Hole?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Salt Lake City to Jackson Hole into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Salt Lake City to Jackson Hole road trip?"
+  },
+  {
+   "answer": "Ogden: A city at the foot of the Wasatch Mountains with an old railroad downtown. Logan: A university town at the mouth of Logan Canyon. Bear Lake: A large turquoise lake on the Utah-Idaho border.",
+   "question": "What is there to see between Salt Lake City and Jackson Hole?"
+  },
+  {
+   "answer": "The route on this page runs Salt Lake City, Ogden, Logan, Bear Lake, Afton, Alpine, Grand Teton National Park, then Jackson Hole, about 524 km (326 mi) in total.",
+   "question": "What is the route from Salt Lake City to Jackson Hole?"
+  }
+ ],
+ "h1": "Scenic Drive from Salt Lake City to Jackson Hole",
+ "intro": "The scenic drive from Salt Lake City to Jackson Hole heads north through Logan Canyon, past Bear Lake and the Star Valley into the Tetons.",
+ "kind": "between",
+ "meta_description": "Scenic Drive from Salt Lake City to Jackson Hole: Ogden, Logan, Bear Lake and more. About 524 km with every stop, each leg mapped with drive times.",
+ "path": "/between/salt-lake-city-and-jackson-hole",
+ "plan": {
+  "interests": "Road trip with stops: Ogden, Logan, Bear Lake, Afton",
+  "origin": "Salt Lake City",
+  "travel_mode": "drive",
+  "where": "Jackson Hole"
+ },
+ "primary_query": "scenic drive from salt lake city to jackson hole",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 439145,
+  "direct_duration_s": 19759,
+  "distance_m": 524219,
+  "duration_s": 28428,
+  "geometry": [
+   [
+    -111.8864,
+    40.7596
+   ],
+   [
+    -111.924,
+    40.8092
+   ],
+   [
+    -111.8913,
+    40.9683
+   ],
+   [
+    -112.025,
+    41.1266
+   ],
+   [
+    -111.9739,
+    41.2228
+   ],
+   [
+    -112.0243,
+    41.261
+   ],
+   [
+    -112.0529,
+    41.4837
+   ],
+   [
+    -111.947,
+    41.5008
+   ],
+   [
+    -111.9794,
+    41.6013
+   ],
+   [
+    -111.8349,
+    41.7314
+   ],
+   [
+    -111.6421,
+    41.7813
+   ],
+   [
+    -111.5288,
+    41.9644
+   ],
+   [
+    -111.4595,
+    41.9215
+   ],
+   [
+    -111.3953,
+    41.9662
+   ],
+   [
+    -111.3982,
+    42.2878
+   ],
+   [
+    -111.2044,
+    42.3447
+   ],
+   [
+    -111.1345,
+    42.3306
+   ],
+   [
+    -111.0526,
+    42.3597
+   ],
+   [
+    -111.0465,
+    42.4011
+   ],
+   [
+    -110.9906,
+    42.4017
+   ],
+   [
+    -110.9614,
+    42.4851
+   ],
+   [
+    -110.8955,
+    42.522
+   ],
+   [
+    -110.9335,
+    42.7253
+   ],
+   [
+    -111.0126,
+    42.9537
+   ],
+   [
+    -111.0179,
+    43.1636
+   ],
+   [
+    -110.7853,
+    43.2156
+   ],
+   [
+    -110.7965,
+    43.2863
+   ],
+   [
+    -110.72,
+    43.3527
+   ],
+   [
+    -110.7932,
+    43.4668
+   ],
+   [
+    -110.7331,
+    43.5467
+   ],
+   [
+    -110.7114,
+    43.7798
+   ],
+   [
+    -110.6487,
+    43.8107
+   ],
+   [
+    -110.7244,
+    43.744
+   ],
+   [
+    -110.7078,
+    43.6509
+   ],
+   [
+    -110.7618,
+    43.4803
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 60886,
+    "duration_s": 2801,
+    "from": "Salt Lake City",
+    "to": "Ogden"
+   },
+   {
+    "distance_m": 75860,
+    "duration_s": 3432,
+    "from": "Ogden",
+    "to": "Logan"
+   },
+   {
+    "distance_m": 65714,
+    "duration_s": 3998,
+    "from": "Logan",
+    "to": "Bear Lake"
+   },
+   {
+    "distance_m": 121997,
+    "duration_s": 6138,
+    "from": "Bear Lake",
+    "to": "Afton"
+   },
+   {
+    "distance_m": 52351,
+    "duration_s": 2553,
+    "from": "Afton",
+    "to": "Alpine"
+   },
+   {
+    "distance_m": 103353,
+    "duration_s": 6390,
+    "from": "Alpine",
+    "to": "Grand Teton National Park"
+   },
+   {
+    "distance_m": 44058,
+    "duration_s": 3116,
+    "from": "Grand Teton National Park",
+    "to": "Jackson Hole"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "salt-lake-city-and-jackson-hole",
+ "source_hash": "15ba11c1bdc69614",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Salt Lake City, Salt Lake County, Utah, United States",
+  "label": "Salt Lake City",
+  "lat": 40.75962,
+  "lon": -111.8868,
+  "name": "Salt Lake City",
+  "osm": {
+   "id": 198770,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Utah",
+   "detour_m": 12364,
+   "geocoded_as": "Ogden, Weber County, Utah, United States",
+   "lat": 41.223,
+   "lon": -111.97385,
+   "name": "Ogden",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 198889,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city at the foot of the Wasatch Mountains with an old railroad downtown."
+  },
+  {
+   "area": "Utah",
+   "detour_m": 0,
+   "geocoded_as": "Logan, Cache County, Utah, United States",
+   "lat": 41.73131,
+   "lon": -111.83491,
+   "name": "Logan",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 198839,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A university town at the mouth of Logan Canyon."
+  },
+  {
+   "area": "Utah",
+   "detour_m": 0,
+   "geocoded_as": "Bear Lake, Garden City, Rich County, Utah, 84038, United States",
+   "lat": 41.98425,
+   "lon": -111.34074,
+   "name": "Bear Lake",
+   "order": 3,
+   "osm": {
+    "class": "water",
+    "id": 19626553,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "why": "A large turquoise lake on the Utah-Idaho border."
+  },
+  {
+   "area": "Wyoming",
+   "detour_m": 0,
+   "geocoded_as": "Afton, Lincoln County, Wyoming, 83110, United States",
+   "lat": 42.72528,
+   "lon": -110.9334,
+   "name": "Afton",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 252259,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town in the Star Valley, known for its elk antler arch."
+  },
+  {
+   "area": "Wyoming",
+   "detour_m": 98,
+   "geocoded_as": "Alpine, Lincoln County, Wyoming, United States",
+   "lat": 43.16365,
+   "lon": -111.01788,
+   "name": "Alpine",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 252258,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town at the confluence of the Snake and Greys rivers."
+  },
+  {
+   "area": "Wyoming",
+   "detour_m": 88066,
+   "geocoded_as": "Grand Teton National Park, Teton County, Wyoming, United States",
+   "lat": 43.81057,
+   "lon": -110.64879,
+   "name": "Grand Teton National Park",
+   "order": 6,
+   "osm": {
+    "class": "leisure",
+    "id": 1492555,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "why": "A jagged mountain range with lakes and wildlife near Jackson."
+  }
+ ],
+ "suggested_page": "salt-lake-city-to-jackson-hole-road-trip",
+ "supporting_queries": [
+  "road trip from salt lake city to jackson hole",
+  "where to stop between salt lake city and jackson hole",
+  "scenic route from salt lake city to jackson hole"
+ ],
+ "title": "Scenic Drive from Salt Lake City to Jackson Hole | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:11:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-09T15:11:44+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

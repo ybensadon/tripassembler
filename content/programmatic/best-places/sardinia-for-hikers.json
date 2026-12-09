@@ -1,0 +1,183 @@
+{
+ "best_season": "April to June and September to October for walking. Summer is hot on the coast, and trails are exposed.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Sardinia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Gola Su Gorropu, Cala Goloritzé, Supramonte, Monte Ortobene, Capo Caccia and Tiscali. Gola Su Gorropu comes first: a deep limestone gorge in the Supramonte mountains.",
+   "question": "What are the best hikes in Sardinia?"
+  },
+  {
+   "answer": "For hiking, start with Gola Su Gorropu, Cala Goloritzé, Supramonte, Monte Ortobene and Capo Caccia. Each one is on the map above with a note on why it fits.",
+   "question": "Top hikes in Sardinia?"
+  },
+  {
+   "answer": "For hiking, start with Gola Su Gorropu, Cala Goloritzé, Supramonte, Monte Ortobene and Capo Caccia. Each one is on the map above with a note on why it fits.",
+   "question": "Day hikes in Sardinia?"
+  },
+  {
+   "answer": "For hiking, start with Gola Su Gorropu, Cala Goloritzé, Supramonte, Monte Ortobene and Capo Caccia. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best trails in Sardinia?"
+  },
+  {
+   "answer": "April to June and September to October for walking. Summer is hot on the coast, and trails are exposed.",
+   "question": "When is the best time to visit Sardinia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 139 km (86 mi) apart, between Cala Goloritzé and Capo Caccia. Gola Su Gorropu and Supramonte are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sardinia?"
+  }
+ ],
+ "h1": "Best Hikes in Sardinia",
+ "intro": "Sardinia's best hiking is on the east coast and in the mountains inland, with gorges, limestone walls and rocky coves. Many trails are rough, so bring good shoes and water.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Sardinia: Gola Su Gorropu, Cala Goloritzé, Supramonte and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sardinia-for-hikers",
+ "places": [
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Gola su Gorropu, Orgòsolo/Orgosolo, Nuoro, Sardinia, 08027, Italy",
+   "lat": 40.18655,
+   "lon": 9.49606,
+   "name": "Gola Su Gorropu",
+   "osm": {
+    "class": "natural",
+    "id": 860003532,
+    "kind": "gorge",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A deep limestone gorge in the Supramonte mountains."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Cala Goloritzè, Baunei, Ogliastra, Sardinia, 08040, Italy",
+   "lat": 40.10807,
+   "lon": 9.6896,
+   "name": "Cala Goloritzé",
+   "osm": {
+    "class": "natural",
+    "id": 121848768,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A cove with a rock spire, reached by a steep path."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Supramonte di Oliena, Orgosolo e Urzulei - Su Sercone, Nuoro, Sardinia, Italy",
+   "lat": 40.19284,
+   "lon": 9.46119,
+   "name": "Supramonte",
+   "osm": {
+    "class": "leisure",
+    "id": 12868995,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A limestone plateau with caves, canyons and old shepherd paths."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Monte Ortobene, Nuoro, Sardinia, 08100, Italy",
+   "lat": 40.32205,
+   "lon": 9.3688,
+   "name": "Monte Ortobene",
+   "osm": {
+    "class": "natural",
+    "id": 4912477966,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A granite hill above Nuoro with a statue and views."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Cap de la Caça/Capo Caccia, Alghero, Tàttari/Sassari, Sardinia, Italy",
+   "lat": 40.56057,
+   "lon": 8.16351,
+   "name": "Capo Caccia",
+   "osm": {
+    "class": "natural",
+    "id": 1787067716,
+    "kind": "cape",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A sea cliff headland with a long staircase down to a cave."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Tiscali, Durgali/Dorgali, Nuoro, Sardinia, 08022, Italy",
+   "lat": 40.24137,
+   "lon": 9.4916,
+   "name": "Tiscali",
+   "osm": {
+    "class": "natural",
+    "id": 444787907,
+    "kind": "sinkhole",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A mountain doline with the remains of a Nuragic village."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Sardinia, Italy"
+ },
+ "primary_query": "best hikes in sardinia",
+ "query_source": "autocomplete",
+ "region": "Sardinia",
+ "rejected_candidates": [
+  {
+   "name": "Gennargentu National Park",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "sardinia-for-hikers",
+ "source_hash": "d407b2ce19dbf34b",
+ "suggested_page": "best-places-to-visit-in-sardinia-for-hikers",
+ "supporting_queries": [
+  "top hikes in sardinia",
+  "day hikes in sardinia",
+  "best trails in sardinia"
+ ],
+ "title": "Best Hikes in Sardinia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:24:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   38.8590846,
+   41.3131122,
+   8.1308446,
+   9.8293196
+  ],
+  "region_query": "Sardinia",
+  "status": "verified"
+ }
+}

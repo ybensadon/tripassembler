@@ -1,0 +1,383 @@
+{
+ "best_season": "Spring and autumn are the most comfortable for the drive. Summer is hot, so plan outdoor stops for the morning.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "San Antonio, Bexar County, Texas, United States",
+  "label": "San Antonio",
+  "lat": 29.4246,
+  "lon": -98.49514,
+  "name": "San Antonio",
+  "osm": {
+   "id": 253556,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Austin, good stops are Buda, San Marcos, Gruene, Landa Park, New Braunfels and Natural Bridge Caverns. Buda comes first: a small town south of Austin with a historic main street.",
+   "question": "Where should I stop on the drive from Austin to San Antonio?"
+  },
+  {
+   "answer": "The most direct road route is about 127 km (79 mi), roughly 1 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 154 km (95 mi) and 2 h 25 min of driving.",
+   "question": "How long is the drive from Austin to San Antonio?"
+  },
+  {
+   "answer": "On this route, Gruene is the stop closest to halfway, about 77 km (48 mi) from Austin by road.",
+   "question": "What is halfway between Austin and San Antonio?"
+  },
+  {
+   "answer": "Buda: A small town south of Austin with a historic main street. San Marcos: A university town on the spring-fed San Marcos River. Gruene: A historic district with an old dance hall by the Guadalupe River.",
+   "question": "What is there to see between Austin and San Antonio?"
+  },
+  {
+   "answer": "Spring and autumn are the most comfortable for the drive. Summer is hot, so plan outdoor stops for the morning.",
+   "question": "When is the best time to drive from Austin to San Antonio?"
+  },
+  {
+   "answer": "Yes. Start from Austin, set San Antonio as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Austin to San Antonio road trip?"
+  }
+ ],
+ "h1": "Scenic Drive from Austin to San Antonio",
+ "intro": "Austin to San Antonio is a short drive with a few Hill Country detours. It works well as a slow day trip with time for river swims and small towns.",
+ "kind": "between",
+ "meta_description": "Scenic Drive from Austin to San Antonio: Buda, San Marcos, Gruene and more. About 154 km with every stop, each leg mapped with drive times.",
+ "path": "/between/austin-and-san-antonio",
+ "plan": {
+  "interests": "Road trip with stops: Buda, San Marcos, Gruene, Landa Park",
+  "origin": "Austin",
+  "travel_mode": "drive",
+  "where": "San Antonio"
+ },
+ "primary_query": "scenic drive from austin to san antonio",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 127244,
+  "direct_duration_s": 5507,
+  "distance_m": 153589,
+  "duration_s": 8676,
+  "geometry": [
+   [
+    -97.7476,
+    30.2649
+   ],
+   [
+    -97.7365,
+    30.2417
+   ],
+   [
+    -97.7876,
+    30.1648
+   ],
+   [
+    -97.8191,
+    30.0894
+   ],
+   [
+    -97.8418,
+    30.0825
+   ],
+   [
+    -97.8407,
+    30.0464
+   ],
+   [
+    -97.8707,
+    29.9952
+   ],
+   [
+    -97.8805,
+    29.9468
+   ],
+   [
+    -97.9057,
+    29.9003
+   ],
+   [
+    -97.922,
+    29.8837
+   ],
+   [
+    -97.9405,
+    29.8823
+   ],
+   [
+    -97.9393,
+    29.8696
+   ],
+   [
+    -98.0207,
+    29.7962
+   ],
+   [
+    -98.0598,
+    29.7448
+   ],
+   [
+    -98.0784,
+    29.7295
+   ],
+   [
+    -98.0977,
+    29.7442
+   ],
+   [
+    -98.1043,
+    29.7385
+   ],
+   [
+    -98.1355,
+    29.7107
+   ],
+   [
+    -98.1257,
+    29.7028
+   ],
+   [
+    -98.1733,
+    29.7213
+   ],
+   [
+    -98.2258,
+    29.7096
+   ],
+   [
+    -98.3052,
+    29.7182
+   ],
+   [
+    -98.3143,
+    29.7033
+   ],
+   [
+    -98.3431,
+    29.6946
+   ],
+   [
+    -98.3067,
+    29.6589
+   ],
+   [
+    -98.2776,
+    29.6001
+   ],
+   [
+    -98.3897,
+    29.5331
+   ],
+   [
+    -98.4156,
+    29.4538
+   ],
+   [
+    -98.4445,
+    29.4396
+   ],
+   [
+    -98.4863,
+    29.4402
+   ],
+   [
+    -98.4954,
+    29.4245
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 24456,
+    "duration_s": 1336,
+    "from": "Austin",
+    "to": "Buda"
+   },
+   {
+    "distance_m": 26670,
+    "duration_s": 1425,
+    "from": "Buda",
+    "to": "San Marcos"
+   },
+   {
+    "distance_m": 25539,
+    "duration_s": 1275,
+    "from": "San Marcos",
+    "to": "Gruene"
+   },
+   {
+    "distance_m": 5326,
+    "duration_s": 537,
+    "from": "Gruene",
+    "to": "Landa Park"
+   },
+   {
+    "distance_m": 1490,
+    "duration_s": 166,
+    "from": "Landa Park",
+    "to": "New Braunfels"
+   },
+   {
+    "distance_m": 24765,
+    "duration_s": 1637,
+    "from": "New Braunfels",
+    "to": "Natural Bridge Caverns"
+   },
+   {
+    "distance_m": 45344,
+    "duration_s": 2300,
+    "from": "Natural Bridge Caverns",
+    "to": "San Antonio"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "austin-and-san-antonio",
+ "source_hash": "e69131b251e9b9b6",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Austin, Travis County, Texas, United States",
+  "label": "Austin",
+  "lat": 30.26493,
+  "lon": -97.74741,
+  "name": "Austin",
+  "osm": {
+   "id": 113314,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Texas",
+   "detour_m": 1822,
+   "geocoded_as": "Buda, Hays County, Texas, United States",
+   "lat": 30.08247,
+   "lon": -97.84171,
+   "name": "Buda",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6586487,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town south of Austin with a historic main street."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 1319,
+   "geocoded_as": "San Marcos, Hays County, Texas, 78666, United States",
+   "lat": 29.88264,
+   "lon": -97.94058,
+   "name": "San Marcos",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 113329,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A university town on the spring-fed San Marcos River."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 4594,
+   "geocoded_as": "Gruene, New Braunfels, Comal County, Texas, 78135, United States",
+   "lat": 29.73854,
+   "lon": -98.10427,
+   "name": "Gruene",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 151763945,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A historic district with an old dance hall by the Guadalupe River."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 4488,
+   "geocoded_as": "Landa Park, Landa Park Estates, New Braunfels, Comal County, Texas, United States",
+   "lat": 29.71136,
+   "lon": -98.13516,
+   "name": "Landa Park",
+   "order": 4,
+   "osm": {
+    "class": "leisure",
+    "id": 2705269,
+    "kind": "park",
+    "type": "relation"
+   },
+   "why": "A spring-fed park in New Braunfels with a swimming pool and walking paths."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 1731,
+   "geocoded_as": "New Braunfels, Comal County, Texas, United States",
+   "lat": 29.70283,
+   "lon": -98.12573,
+   "name": "New Braunfels",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 113600,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A German-heritage town on the Comal and Guadalupe rivers."
+  },
+  {
+   "area": "Texas",
+   "detour_m": 26083,
+   "geocoded_as": "Natural Bridge Caverns, 26495, Natural Bridge Caverns Road, San Antonio, Comal County, Texas, 78266, United States",
+   "lat": 29.69526,
+   "lon": -98.34441,
+   "name": "Natural Bridge Caverns",
+   "order": 6,
+   "osm": {
+    "class": "tourism",
+    "id": 1390841718,
+    "kind": "theme_park",
+    "type": "way"
+   },
+   "why": "A large cave system with guided tours, north of San Antonio."
+  }
+ ],
+ "suggested_page": "austin-to-san-antonio-road-trip",
+ "supporting_queries": [
+  "scenic drive from san antonio to austin",
+  "stops between austin and san antonio",
+  "stops between san antonio and austin"
+ ],
+ "title": "Scenic Drive from Austin to San Antonio | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:07:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-09T15:08:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

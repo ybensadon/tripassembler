@@ -4,23 +4,25 @@
    "/best-places/cotswolds-with-pets"
   ],
   "fewer than 4 stops near the route": [
+   "/between/albuquerque-and-santa-fe",
    "/between/almaty-and-bishkek",
    "/between/bilbao-and-san-sebastian",
    "/between/da-nang-and-hue",
    "/between/fes-and-chefchaouen",
    "/between/fethiye-and-antalya",
    "/between/luang-prabang-and-vang-vieng",
+   "/between/nairobi-and-arusha",
    "/between/san-jose-and-monteverde"
   ]
  },
  "hotel_drops": {},
  "item_drops": {
-  "detour": 76,
-  "name mismatch": 18,
-  "no geocoder result": 7,
+  "detour": 88,
+  "name mismatch": 22,
+  "no geocoder result": 18,
   "no road route": 1,
-  "not a place": 24,
-  "outside region bbox": 2
+  "not a place": 30,
+  "outside region bbox": 3
  },
  "not_written": [
   "/best-places/cotswolds-with-pets",
@@ -29,15 +31,15 @@
  "pages": {
   "best-places": {
    "unverified": 0,
-   "verified": 315
+   "verified": 374
   },
   "between": {
-   "unverified": 6,
-   "verified": 172
+   "unverified": 8,
+   "verified": 193
   },
   "where-to-stay": {
    "unverified": 0,
-   "verified": 22
+   "verified": 32
   }
  },
  "unknown_countries": []

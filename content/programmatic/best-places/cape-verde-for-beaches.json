@@ -1,0 +1,172 @@
+{
+ "best_season": "November to June is the best time for beaches. Wind and swell are stronger in the winter months, which suits surfing and kitesurfing.",
+ "country": "Cape Verde",
+ "country_codes": [
+  "cv"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Cape Verde",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Santa Maria, Praia de Chaves, Santa Mónica Beach, Ponta Preta, Laginha and Calhau. Santa Maria comes first: a long beach with golden sand and calm swimming near the pier.",
+   "question": "What are the best beaches in Cape Verde?"
+  },
+  {
+   "answer": "For beaches, start with Ponta Preta and Calhau. Each one is on the map above with a note on why it fits.",
+   "question": "Beautiful beaches in Cape Verde?"
+  },
+  {
+   "answer": "November to June is the best time for beaches. Wind and swell are stronger in the winter months, which suits surfing and kitesurfing.",
+   "question": "When is the best time to visit Cape Verde for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 245 km (152 mi) apart, between Santa Mónica Beach and Laginha. Santa Maria and Ponta Preta are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cape Verde?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cape Verde plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cape Verde for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Cape Verde",
+ "intro": "Cape Verde's beaches range from the long, wide shores of Sal and Boa Vista to small black-sand coves on the volcanic islands. Currents can be strong, so check local advice.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Cape Verde: Santa Maria, Praia de Chaves, Santa Mónica Beach and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cape-verde-for-beaches",
+ "places": [
+  {
+   "area": "Sal",
+   "geocoded_as": "Santa Maria, Sal, 4111, Cape Verde",
+   "lat": 16.59869,
+   "lon": -22.90503,
+   "name": "Santa Maria",
+   "osm": {
+    "class": "landuse",
+    "id": 14592144,
+    "kind": "residential",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A long beach with golden sand and calm swimming near the pier."
+  },
+  {
+   "area": "Boa Vista",
+   "geocoded_as": "Praia de Chaves, Rabil, Boa Vista, Cape Verde",
+   "lat": 16.09892,
+   "lon": -22.92676,
+   "name": "Praia de Chaves",
+   "osm": {
+    "class": "natural",
+    "id": 179938758,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A wide, quiet beach on Boa Vista backed by dunes."
+  },
+  {
+   "area": "Boa Vista",
+   "geocoded_as": "Praia de Santa Mónica, Boa Vista, Cape Verde",
+   "lat": 15.99704,
+   "lon": -22.90101,
+   "name": "Santa Mónica Beach",
+   "osm": {
+    "class": "natural",
+    "id": 334327841,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A long beach on Boa Vista with few buildings."
+  },
+  {
+   "area": "Sal",
+   "geocoded_as": "Ponta Preta, Cabocan, Sal, 1111, Cape Verde",
+   "lat": 16.60586,
+   "lon": -22.9284,
+   "name": "Ponta Preta",
+   "osm": {
+    "class": "place",
+    "id": 909163815,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A surf and kitesurf spot at the southwest tip of Sal."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Laginha, Che Guevara, Mindelo, 2110, Cape Verde",
+   "lat": 16.89492,
+   "lon": -24.99408,
+   "name": "Laginha",
+   "osm": {
+    "class": "natural",
+    "id": 4741026776,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A city beach in Mindelo, on São Vicente."
+  },
+  {
+   "area": "São Vicente",
+   "geocoded_as": "Calhau, São Vicente, Cape Verde",
+   "lat": 16.85284,
+   "lon": -24.86558,
+   "name": "Calhau",
+   "osm": {
+    "class": "place",
+    "id": 945752058,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A beach village on São Vicente."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Cape Verde"
+ },
+ "primary_query": "best beaches in cape verde",
+ "query_source": "autocomplete",
+ "region": "Cape Verde",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "cape-verde-for-beaches",
+ "source_hash": "eac823ea1a607dfa",
+ "suggested_page": "best-places-to-visit-in-cape-verde-for-beaches",
+ "supporting_queries": [
+  "beautiful beaches in cape verde"
+ ],
+ "title": "Best Beaches in Cape Verde | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T16:09:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   14.6066229,
+   17.407117,
+   -25.5731073,
+   -22.4547752
+  ],
+  "region_query": "Cape Verde",
+  "status": "verified"
+ }
+}

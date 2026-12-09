@@ -1,0 +1,177 @@
+{
+ "areas": [
+  {
+   "area": "Greater Accra Region",
+   "geocoded_as": "Accra, Korle-Klottey Municipal District, Greater Accra Region, Ghana",
+   "lat": 5.55711,
+   "lon": -0.20124,
+   "name": "Accra",
+   "osm": {
+    "class": "boundary",
+    "id": 12803764,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital and main arrival point, with the widest choice of hotels, restaurants and day trips."
+  },
+  {
+   "area": "Central Region",
+   "geocoded_as": "Cape Coast, Cape Coast Metropolitan District, Central Region, Ghana",
+   "lat": 5.10809,
+   "lon": -1.24171,
+   "name": "Cape Coast",
+   "osm": {
+    "class": "place",
+    "id": 990129709,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A base for the castle, Kakum National Park and the coast."
+  },
+  {
+   "area": "Central Region",
+   "geocoded_as": "Elmina, Komenda/Edina/Eguafo/Abirem Municipal District, Central Region, Ghana",
+   "lat": 5.08588,
+   "lon": -1.35058,
+   "name": "Elmina",
+   "osm": {
+    "class": "place",
+    "id": 240023188,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A quieter fishing town close to Cape Coast with a castle and harbour."
+  },
+  {
+   "area": "Ashanti Region",
+   "geocoded_as": "Kumasi, Kumasi Metropolitan District, Ashanti Region, AK-010-1295, Ghana",
+   "lat": 6.69856,
+   "lon": -1.62331,
+   "name": "Kumasi",
+   "osm": {
+    "class": "place",
+    "id": 261702404,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The inland Ashanti city, with markets and craft villages nearby."
+  },
+  {
+   "area": "Western Region",
+   "geocoded_as": "Busua, Ahanta West Municipal District, Western Region, Ghana",
+   "lat": 4.80666,
+   "lon": -1.93888,
+   "name": "Busua",
+   "osm": {
+    "class": "place",
+    "id": 3517909432,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A beach village in the west with guesthouses and surf lessons."
+  },
+  {
+   "area": "Savannah Region",
+   "geocoded_as": "Mole National Park, Savannah Region, Ghana",
+   "lat": 9.6569,
+   "lon": -1.86735,
+   "name": "Mole National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 164698067,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "The base for safari walks and drives in the north."
+  }
+ ],
+ "best_season": "November to March is the dry season in the south and the most comfortable for travel. The rainy seasons run roughly April to July and September to November.",
+ "country": "Ghana",
+ "country_codes": [
+  "gh"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Ghana",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Accra: the capital and main arrival point, with the widest choice of hotels, restaurants and day trips. Other good areas are Cape Coast, Elmina, Kumasi, Busua and Mole National Park.",
+   "question": "What is the best area to stay in Ghana for first timers?"
+  },
+  {
+   "answer": "The areas on this page are Accra, Cape Coast, Elmina, Kumasi, Busua and Mole National Park. Each one is on the map above with a note on why it fits a first visit.",
+   "question": "Best area to stay in Ghana?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 539 km (335 mi) apart, between Busua and Mole National Park. Cape Coast and Elmina are the closest pair, about 12 km apart.",
+   "question": "How far apart are these areas in Ghana?"
+  },
+  {
+   "answer": "November to March is the dry season in the south and the most comfortable for travel. The rainy seasons run roughly April to July and September to November.",
+   "question": "When is the best time to visit Ghana?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ghana plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ghana?"
+  }
+ ],
+ "h1": "Where to Stay in Ghana for First Timers",
+ "hotels": [],
+ "intro": "Most first trips to Ghana split nights between Accra, the historic coast and Kumasi, with an extra stop in the north for wildlife. Pick one base per region.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Ghana for First Timers: Accra, Cape Coast, Elmina and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/ghana-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Ghana"
+ },
+ "primary_query": "where to stay in ghana",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "ghana-for-first-timers",
+ "source_hash": "1ad32a2eb43c8f51",
+ "suggested_page": "where-to-stay-in-ghana-for-first-timers",
+ "supporting_queries": [
+  "best area to stay in ghana",
+  "best places to stay in ghana",
+  "where is the best place to stay in ghana"
+ ],
+ "title": "Where to Stay in Ghana for First Timers | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T14:54:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   4.5392525,
+   11.1748562,
+   -3.260786,
+   1.2732942
+  ],
+  "region_query": "Ghana",
+  "status": "verified"
+ }
+}

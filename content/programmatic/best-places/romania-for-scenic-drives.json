@@ -1,0 +1,206 @@
+{
+ "best_season": "July to September is best for the high mountain roads. Many are closed by snow in winter.",
+ "country": "Romania",
+ "country_codes": [
+  "ro"
+ ],
+ "criterion": "scenic-drives",
+ "criterion_label": "for scenic drives",
+ "criterion_noun": "scenic drives",
+ "destination": "Romania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Bâlea Lake, Curtea de Argeș, Rânca, Bicaz Gorge, Lacu Roșu, Sighișoara, Sibiu and Bran Castle. Bâlea Lake comes first: a glacial lake at the top of the Transfăgărășan road.",
+   "question": "What are the best scenic drives in Romania?"
+  },
+  {
+   "answer": "For scenic drives, start with Curtea de Argeș, Rânca, Lacu Roșu, Sighișoara and Sibiu. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best drives in Romania?"
+  },
+  {
+   "answer": "For scenic drives, start with Curtea de Argeș, Rânca, Lacu Roșu, Sighișoara and Sibiu. Each one is on the map above with a note on why it fits.",
+   "question": "Most scenic drives in Romania?"
+  },
+  {
+   "answer": "July to September is best for the high mountain roads. Many are closed by snow in winter.",
+   "question": "When is the best time to visit Romania for scenic drives?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 237 km (147 mi) apart, between Rânca and Bicaz Gorge. Bicaz Gorge and Lacu Roșu are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Romania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Romania plan made for scenic drives, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Romania for scenic drives?"
+  }
+ ],
+ "h1": "Best Scenic Drives in Romania",
+ "intro": "Romania's best drives climb the Carpathians on high mountain roads, with switchbacks, lakes and castles on the way. Roads can be slow, so allow a full day.",
+ "kind": "best-places",
+ "meta_description": "Best Scenic Drives in Romania: Bâlea Lake, Curtea de Argeș, Rânca and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/romania-for-scenic-drives",
+ "places": [
+  {
+   "area": "Sibiu",
+   "geocoded_as": "Bâlea Lake, Cârțișoara, Sibiu, Romania",
+   "lat": 45.60331,
+   "lon": 24.61705,
+   "name": "Bâlea Lake",
+   "osm": {
+    "class": "water",
+    "id": 336075756,
+    "kind": "lake",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A glacial lake at the top of the Transfăgărășan road."
+  },
+  {
+   "area": "Argeș",
+   "geocoded_as": "Curtea de Argeș, Argeș, 115300, Romania",
+   "lat": 45.14693,
+   "lon": 24.67798,
+   "name": "Curtea de Argeș",
+   "osm": {
+    "class": "place",
+    "id": 74728310,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A town with a monastery at the southern end of the Transfăgărășan."
+  },
+  {
+   "area": "Gorj",
+   "geocoded_as": "Rânca, Baia de Fier, Gorj, Romania",
+   "lat": 45.29211,
+   "lon": 23.68891,
+   "name": "Rânca",
+   "osm": {
+    "class": "place",
+    "id": 330619415,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A mountain resort on the Transalpina road."
+  },
+  {
+   "area": "Neamț",
+   "geocoded_as": "Cheile Bicazului, Bicaz-Chei, Neamț, 617061, Romania",
+   "lat": 46.8175,
+   "lon": 25.83446,
+   "name": "Bicaz Gorge",
+   "osm": {
+    "class": "natural",
+    "id": 2837609286,
+    "kind": "canyon",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A narrow limestone gorge with sheer walls."
+  },
+  {
+   "area": "Harghita",
+   "geocoded_as": "Lacu Roșu, Gheorgheni, Harghita, 535502, Romania",
+   "lat": 46.79301,
+   "lon": 25.79531,
+   "name": "Lacu Roșu",
+   "osm": {
+    "class": "place",
+    "id": 460203129,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A lake in the mountains formed by a landslide."
+  },
+  {
+   "area": "Mureș",
+   "geocoded_as": "Sighișoara, Mureș, 545400, Romania",
+   "lat": 46.2202,
+   "lon": 24.79345,
+   "name": "Sighișoara",
+   "osm": {
+    "class": "place",
+    "id": 59722301,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A medieval citadel town on a hill."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sibiu, Romania",
+   "lat": 45.79739,
+   "lon": 24.15192,
+   "name": "Sibiu",
+   "osm": {
+    "class": "boundary",
+    "id": 9846497,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A city with a pretty old town and the gateway to the mountain road."
+  },
+  {
+   "area": "Brașov",
+   "geocoded_as": "Bran Castle, 495-498, Strada General Traian Moșoiu, Predeluț, Bran, Brașov, 507025, Romania",
+   "lat": 45.51508,
+   "lon": 25.36724,
+   "name": "Bran Castle",
+   "osm": {
+    "class": "historic",
+    "id": 3300200,
+    "kind": "castle",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "A hilltop castle linked to the Dracula legend."
+  }
+ ],
+ "plan": {
+  "where": "Romania"
+ },
+ "primary_query": "scenic drives in romania",
+ "query_source": "autocomplete",
+ "region": "Romania",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "romania-for-scenic-drives",
+ "source_hash": "71ae14dc2eed5a40",
+ "suggested_page": "best-places-to-visit-in-romania-for-scenic-drives",
+ "supporting_queries": [
+  "best drives in romania",
+  "most scenic drives in romania"
+ ],
+ "title": "Best Scenic Drives in Romania | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:49:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   43.6188114,
+   48.2654738,
+   20.2619955,
+   30.0454257
+  ],
+  "region_query": "Romania",
+  "status": "verified"
+ }
+}

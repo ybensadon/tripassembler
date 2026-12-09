@@ -1005,6 +1005,49 @@
    "region": "",
    "neighbours": [],
    "label": "Multi-country regions"
+  },
+  "Gambia": {
+   "cc": "gm",
+   "region": "West Africa",
+   "neighbours": [
+    "Senegal"
+   ]
+  },
+  "Ghana": {
+   "cc": "gh",
+   "region": "West Africa",
+   "neighbours": [
+    "Ivory Coast"
+   ]
+  },
+  "Ivory Coast": {
+   "cc": "ci",
+   "region": "West Africa",
+   "neighbours": [
+    "Ghana"
+   ]
+  },
+  "Sierra Leone": {
+   "cc": "sl",
+   "region": "West Africa",
+   "neighbours": []
+  },
+  "Rwanda": {
+   "cc": "rw",
+   "region": "East Africa",
+   "neighbours": [
+    "Uganda",
+    "Tanzania"
+   ]
+  },
+  "Luxembourg": {
+   "cc": "lu",
+   "region": "Western Europe",
+   "neighbours": [
+    "Belgium",
+    "France",
+    "Germany"
+   ]
   }
  }
 }

@@ -1,0 +1,388 @@
+{
+ "best_season": "June to October is the driest time for the long drive. The long rains, March to May, slow down travel.",
+ "country": "Tanzania",
+ "country_codes": [
+  "ke",
+  "tz"
+ ],
+ "end": {
+  "country_code": "tz",
+  "geocoded_as": "Dar es Salaam, Coastal Zone, Tanzania",
+  "label": "Dar es Salaam",
+  "lat": -6.81608,
+  "lon": 39.28036,
+  "name": "Dar es Salaam",
+  "osm": {
+   "id": 7202037,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Nairobi, good stops are Namanga, Arusha, Moshi, Same, Korogwe and Bagamoyo. Namanga comes first: the border town between Kenya and Tanzania.",
+   "question": "Where should I stop on the drive from Nairobi to Dar es Salaam?"
+  },
+  {
+   "answer": "The most direct road route is about 819 km (509 mi), roughly 10 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 902 km (560 mi) and 11 h 50 min of driving.",
+   "question": "How long is the drive from Nairobi to Dar es Salaam?"
+  },
+  {
+   "answer": "On this route, Same is the stop closest to halfway, about 457 km (284 mi) from Nairobi by road.",
+   "question": "What is halfway between Nairobi and Dar es Salaam?"
+  },
+  {
+   "answer": "June to October is the driest time for the long drive. The long rains, March to May, slow down travel.",
+   "question": "When is the best time to drive from Nairobi to Dar es Salaam?"
+  },
+  {
+   "answer": "Yes. Start from Nairobi, set Dar es Salaam as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Nairobi to Dar es Salaam road trip?"
+  }
+ ],
+ "h1": "Nairobi to Dar es Salaam Road Trip Stops",
+ "intro": "Nairobi to Dar es Salaam is a long drive that crosses into Tanzania at Namanga and follows the highway past Kilimanjaro, then drops to the coast.",
+ "kind": "between",
+ "meta_description": "Nairobi to Dar es Salaam Road Trip Stops: Namanga, Arusha, Moshi and more. About 902 km with every stop, each leg mapped with drive times.",
+ "path": "/between/nairobi-and-dar-es-salaam",
+ "plan": {
+  "interests": "Road trip with stops: Namanga, Arusha, Moshi, Same",
+  "origin": "Nairobi",
+  "travel_mode": "drive",
+  "where": "Dar es Salaam"
+ },
+ "primary_query": "road trip from nairobi to dar es salaam",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 818945,
+  "direct_duration_s": 38934,
+  "distance_m": 901692,
+  "duration_s": 42742,
+  "geometry": [
+   [
+    36.8182,
+    -1.2886
+   ],
+   [
+    36.9686,
+    -1.442
+   ],
+   [
+    36.7755,
+    -1.8607
+   ],
+   [
+    36.7882,
+    -2.2276
+   ],
+   [
+    36.8508,
+    -2.3954
+   ],
+   [
+    36.844,
+    -2.5044
+   ],
+   [
+    36.7975,
+    -2.5469
+   ],
+   [
+    36.6737,
+    -2.693
+   ],
+   [
+    36.7116,
+    -2.7762
+   ],
+   [
+    36.7082,
+    -3.0957
+   ],
+   [
+    36.6061,
+    -3.2221
+   ],
+   [
+    36.6879,
+    -3.3696
+   ],
+   [
+    36.9726,
+    -3.3883
+   ],
+   [
+    37.211,
+    -3.3055
+   ],
+   [
+    37.3437,
+    -3.3485
+   ],
+   [
+    37.5213,
+    -3.4056
+   ],
+   [
+    37.6122,
+    -3.8279
+   ],
+   [
+    37.7442,
+    -4.0682
+   ],
+   [
+    37.7883,
+    -4.2956
+   ],
+   [
+    37.9572,
+    -4.59
+   ],
+   [
+    38.1016,
+    -4.673
+   ],
+   [
+    38.234,
+    -4.8199
+   ],
+   [
+    38.3422,
+    -5.0882
+   ],
+   [
+    38.4525,
+    -5.1589
+   ],
+   [
+    38.5543,
+    -5.3241
+   ],
+   [
+    38.2344,
+    -5.9115
+   ],
+   [
+    38.244,
+    -6.0846
+   ],
+   [
+    38.39,
+    -6.2045
+   ],
+   [
+    38.3935,
+    -6.3362
+   ],
+   [
+    38.8259,
+    -6.4808
+   ],
+   [
+    38.906,
+    -6.4422
+   ],
+   [
+    38.9278,
+    -6.5072
+   ],
+   [
+    39.1587,
+    -6.6343
+   ],
+   [
+    39.2803,
+    -6.816
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 161526,
+    "duration_s": 7778,
+    "from": "Nairobi",
+    "to": "Namanga"
+   },
+   {
+    "distance_m": 109574,
+    "duration_s": 4835,
+    "from": "Namanga",
+    "to": "Arusha"
+   },
+   {
+    "distance_m": 80072,
+    "duration_s": 4961,
+    "from": "Arusha",
+    "to": "Moshi"
+   },
+   {
+    "distance_m": 105456,
+    "duration_s": 4577,
+    "from": "Moshi",
+    "to": "Same"
+   },
+   {
+    "distance_m": 156164,
+    "duration_s": 7866,
+    "from": "Same",
+    "to": "Korogwe"
+   },
+   {
+    "distance_m": 222246,
+    "duration_s": 9655,
+    "from": "Korogwe",
+    "to": "Bagamoyo"
+   },
+   {
+    "distance_m": 66654,
+    "duration_s": 3069,
+    "from": "Bagamoyo",
+    "to": "Dar es Salaam"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "nairobi-and-dar-es-salaam",
+ "source_hash": "0a0af00fa60271db",
+ "start": {
+  "country_code": "ke",
+  "geocoded_as": "Nairobi, Nairobi County, Kenya",
+  "label": "Nairobi",
+  "lat": -1.289,
+  "lon": 36.81728,
+  "name": "Nairobi",
+  "osm": {
+   "id": 9185096,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Kajiado County",
+   "detour_m": 76240,
+   "geocoded_as": "Namanga, Kajiado Central, Kajiado County, Kenya",
+   "lat": -2.54671,
+   "lon": 36.79744,
+   "name": "Namanga",
+   "order": 1,
+   "osm": {
+    "class": "landuse",
+    "id": 17931929,
+    "kind": "residential",
+    "type": "relation"
+   },
+   "why": "The border town between Kenya and Tanzania."
+  },
+  {
+   "area": "",
+   "detour_m": 77429,
+   "geocoded_as": "Arusha, Arusha Municipal, Arusha, Northern Zone, 23103, Tanzania",
+   "lat": -3.36968,
+   "lon": 36.68808,
+   "name": "Arusha",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 255603098,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A base for northern Tanzania safaris, with Mount Meru above the town."
+  },
+  {
+   "area": "Kilimanjaro",
+   "detour_m": 45804,
+   "geocoded_as": "Moshi, Moshi Urban, Kilimanjaro, Northern Zone, 25107, Tanzania",
+   "lat": -3.34865,
+   "lon": 37.34352,
+   "name": "Moshi",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 255602805,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A town at the foot of Mount Kilimanjaro."
+  },
+  {
+   "area": "Kilimanjaro",
+   "detour_m": 464,
+   "geocoded_as": "Same, Kilimanjaro, Northern Zone, Tanzania",
+   "lat": -4.06816,
+   "lon": 37.74381,
+   "name": "Same",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 255611070,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town between the Pare and Usambara ranges."
+  },
+  {
+   "area": "Tanga Region",
+   "detour_m": 202,
+   "geocoded_as": "Korogwe, Korogwe Town, Tanga Region, Northern Zone, Tanzania",
+   "lat": -5.15921,
+   "lon": 38.45226,
+   "name": "Korogwe",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 255655635,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town where the road meets the coast route to Tanga and Dar es Salaam."
+  },
+  {
+   "area": "Pwani Region",
+   "detour_m": 2732,
+   "geocoded_as": "Bagamoyo, Pwani Region, Coastal Zone, Tanzania",
+   "lat": -6.44221,
+   "lon": 38.90622,
+   "name": "Bagamoyo",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 258155223,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "An old coastal trading town with historic ruins, north of Dar es Salaam."
+  }
+ ],
+ "suggested_page": "nairobi-to-dar-es-salaam-road-trip",
+ "supporting_queries": [],
+ "title": "Nairobi to Dar es Salaam Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T14:46:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-09T14:46:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

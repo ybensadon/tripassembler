@@ -1,0 +1,182 @@
+{
+ "best_season": "April to June and September to October are best. Coastal roads are slow in July and August.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "scenic-drives",
+ "criterion_label": "for scenic drives",
+ "criterion_noun": "scenic drives",
+ "destination": "Sardinia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Bosa, Alghero, Capo Caccia, Arbatax, Villasimius and Chia. Bosa comes first: a colourful river town on the west coast, start of a well-known coast road to Alghero.",
+   "question": "What are the best scenic drives in Sardinia?"
+  },
+  {
+   "answer": "For scenic drives, start with Bosa, Alghero, Arbatax, Villasimius and Chia. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best drives in Sardinia?"
+  },
+  {
+   "answer": "For scenic drives, start with Bosa, Alghero, Arbatax, Villasimius and Chia. Each one is on the map above with a note on why it fits.",
+   "question": "Most scenic drives in Sardinia?"
+  },
+  {
+   "answer": "April to June and September to October are best. Coastal roads are slow in July and August.",
+   "question": "When is the best time to visit Sardinia for scenic drives?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 196 km (122 mi) apart, between Capo Caccia and Villasimius. Alghero and Capo Caccia are the closest pair, about 13 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sardinia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sardinia plan made for scenic drives, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sardinia for scenic drives?"
+  }
+ ],
+ "h1": "Best Scenic Drives in Sardinia",
+ "intro": "Sardinia's best drives are along the coast, with cliffs, coves and long views. Allow time for stops, as the best roads are narrow and winding.",
+ "kind": "best-places",
+ "meta_description": "Best Scenic Drives in Sardinia: Bosa, Alghero, Capo Caccia and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sardinia-for-scenic-drives",
+ "places": [
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Bosa, Aristanis/Oristano, Sardinia, 08013, Italy",
+   "lat": 40.29701,
+   "lon": 8.49861,
+   "name": "Bosa",
+   "osm": {
+    "class": "boundary",
+    "id": 40405,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A colourful river town on the west coast, start of a well-known coast road to Alghero."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Alghero, Tàttari/Sassari, Sardinia, Italy",
+   "lat": 40.55873,
+   "lon": 8.31532,
+   "name": "Alghero",
+   "osm": {
+    "class": "boundary",
+    "id": 40581,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A coastal town with an old walled centre and a seafront promenade."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Cap de la Caça/Capo Caccia, Alghero, Tàttari/Sassari, Sardinia, Italy",
+   "lat": 40.56057,
+   "lon": 8.16351,
+   "name": "Capo Caccia",
+   "osm": {
+    "class": "natural",
+    "id": 1787067716,
+    "kind": "cape",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A sea cliff headland west of Alghero."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Arbatassa/Arbatax, Tortolì, Ogliastra, Sardinia, 08048, Italy",
+   "lat": 39.93609,
+   "lon": 9.70707,
+   "name": "Arbatax",
+   "osm": {
+    "class": "place",
+    "id": 2246343222,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A port on the east coast with red rock formations by the sea."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Crabonaxa/Villasimius, Casteddu/Cagliari, Sardinia, 09049, Italy",
+   "lat": 39.14314,
+   "lon": 9.52085,
+   "name": "Villasimius",
+   "osm": {
+    "class": "boundary",
+    "id": 39814,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A southeast resort town with a long beach and clear water."
+  },
+  {
+   "area": "Sardinia",
+   "geocoded_as": "Chia, Domus De Maria, Casteddu/Cagliari, Sardinia, 09010, Italy",
+   "lat": 38.91057,
+   "lon": 8.88185,
+   "name": "Chia",
+   "osm": {
+    "class": "place",
+    "id": 358007361,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A coast with dunes and wide beaches on the south shore."
+  }
+ ],
+ "plan": {
+  "where": "Sardinia, Italy"
+ },
+ "primary_query": "scenic drives in sardinia",
+ "query_source": "autocomplete",
+ "region": "Sardinia",
+ "rejected_candidates": [
+  {
+   "name": "Costa Smeralda",
+   "reason": "not a place (highway=residential)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "sardinia-for-scenic-drives",
+ "source_hash": "8131268e69931cb8",
+ "suggested_page": "best-places-to-visit-in-sardinia-for-scenic-drives",
+ "supporting_queries": [
+  "best drives in sardinia",
+  "best scenic drives in sardinia",
+  "most scenic drives in sardinia"
+ ],
+ "title": "Best Scenic Drives in Sardinia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-09T15:24:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   38.8590846,
+   41.3131122,
+   8.1308446,
+   9.8293196
+  ],
+  "region_query": "Sardinia",
+  "status": "verified"
+ }
+}

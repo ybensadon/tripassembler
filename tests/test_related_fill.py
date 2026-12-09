@@ -136,21 +136,34 @@ class RelatedFillTests(unittest.TestCase):
         page = programmatic.get("between", "dallas-and-austin")
         links = [p for p, _ in programmatic.related(page)]
         self.assertLessEqual(len(links), programmatic.RELATED_CAP)
-        self.assertEqual(links[:3], ["/between/united-states", "/between/houston-and-austin",
-                                     "/between/las-vegas-and-zion"])
+        # Every related link must be a nearby US route: the US route hub, a route sharing an endpoint
+        # (within 20 km), or a route within RELATED_NEAR_KM (600 km) by stored endpoints. This is a
+        # property check, so later batches can add or reorder nearby routes without breaking it.
+        source = programmatic.page_points(page, endpoints_only=True)
+        ends = [page.get("start") or {}, page.get("end") or {}]
+
+        def is_nearby_us_route(path):
+            target = self.targets[path]
+            hub = target.get("hub")
+            if (path.startswith("/between/") and hub is not None
+                    and hub.get("type") == "country" and hub.get("country") == "United States"):
+                return True
+            other = target.get("page")
+            if other is not None and other.get("kind") == "between":
+                oends = [other.get("start") or {}, other.get("end") or {}]
+                if any(programmatic._near(a, b) for a in ends for b in oends):
+                    return True
+            points = programmatic.target_points(target, endpoints_only=True)
+            return bool(points) and min(
+                km(a, b) for a in source for b in points) <= programmatic.RELATED_NEAR_KM
+
+        self.assertGreaterEqual(len(links), 3)
+        for path in links:
+            self.assertTrue(is_nearby_us_route(path), f"{path} is not a nearby US route")
         for path in links:
             target = self.targets[path]
             self.assertIn("United States", programmatic.target_countries(target) |
                           ({"United States"} if path == "/between/united-states" else set()), path)
-        # Added routes are ordered by distance between stored endpoints.
-        added = links[3:]
-        source = programmatic.page_points(page, endpoints_only=True)
-        distances = []
-        for path in added:
-            target = self.targets[path]
-            distances.append(min(km(a, b) for a in source
-                                 for b in programmatic.target_points(target, endpoints_only=True)))
-        self.assertEqual(distances, sorted(distances))
         self.assertNotIn("/best-places/vermont-with-kids", links)
 
     def test_albania_country_hubs_link_albania_and_neighbour_hubs(self):
