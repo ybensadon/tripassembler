@@ -9187,6 +9187,9 @@ def render_programmatic_page(page):
             + "</section>"
         )
     more = [_pg_link_list(related, "planner-links pg-related")] if related else []
+    stay_places = programmatic.stay_place_links(page)
+    place_guides = ('<section id="place-guides"><h2>Place guides</h2>'
+                    + _pg_link_list(stay_places, "planner-links pg-related") + "</section>") if stay_places else ""
     faqs = "".join(
         f"<h3>{esc(item['question'])}</h3><p>{esc(item['answer'])}</p>" for item in page.get("faqs") or []
     )
@@ -9204,6 +9207,7 @@ def render_programmatic_page(page):
         + '<article class="text-article">'
         + main
         + all_lists
+        + place_guides
         + '<section id="more"><h2>Related</h2>' + "".join(more) + "</section>"
         + '<section id="faq"><h2>Frequently asked questions</h2>' + faqs + "</section>"
         + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
@@ -9526,10 +9530,6 @@ async def where_to_stay_hub_page(slug: str, number: int):
 
 # ---- Place pages: /places and /places/{slug} ------------------------------------------
 
-# Countries that take "the" in "X is in the ...".
-PLACE_THE_COUNTRIES = {"Bahamas", "Czech Republic", "Gambia", "Maldives", "Netherlands", "Philippines",
-                       "United Arab Emirates", "United Kingdom", "United States"}
-
 PLACE_ROUTER_NOTE = "Road times are routing estimates from OSRM without traffic or breaks; airports are from OurAirports."
 
 
@@ -9620,29 +9620,24 @@ def render_place_page(place):
         'style="text-decoration:none;color:#fff">Plan a trip here →</a>'
     )
     mentions = programmatic.live_mentions(place)
-    country = place.get("country") or ""
-    if country in PLACE_THE_COUNTRIES:
-        country = "the " + country
-    where = ", ".join(bit for bit in (place.get("area"), country) if bit)
-    lede = (f"{place['name']} is in {where}. " if where else "") + (
+    location = programmatic.place_location_line(place)
+    where = programmatic.place_location_tail(place)
+    lede = (f"{location}. " if location else "") + (
         f"It is on {len(mentions)} of our best-places lists and road trips. Here is why, when to go, "
         "how to get there and what to pair it with."
     )
     blurbs = "".join(
         f'<li><a href="{esc(m["path"])}">{esc(m["h1"])}</a>: {esc(m["why"])}</li>' for m in mentions if m.get("why")
     )
-    seasons, seen = [], set()
-    for m in mentions:
-        season = (m.get("best_season") or "").strip()
-        if season and season.lower() not in seen:
-            seen.add(season.lower())
-            seasons.append(f'<li><a href="{esc(m["path"])}">{esc(m["h1"])}</a>: {esc(season)}</li>')
+    best_time = programmatic.place_best_time(place)["text"]
+    best_time_html = f'<p class="pg-best-time">{esc(best_time)}</p>' if best_time else ""
     nearby = programmatic.nearby_places(place)
     nearby_html = "".join(
         f'<li><a href="{esc(other["path"])}">{esc(other["name"])}</a>, about {esc(round(km))} km away</li>'
         for km, other in nearby
     )
-    on_pages = _pg_link_list([(m["path"], m["h1"]) for m in mentions], "planner-links pg-related")
+    on_pages = _pg_link_list([(m["path"], m["h1"]) for m in mentions] + programmatic.place_stay_links(place),
+                            "planner-links pg-related")
     toc = [("about", "About"), ("map", "Map"), ("when", "When to go"), ("getting-there", "Getting there"),
            ("nearby", "Nearby"), ("lists", "On these pages")]
     body = (
@@ -9659,10 +9654,12 @@ def render_place_page(place):
         + '<article class="text-article">'
         + f'<section id="about"><h2>Why it made our lists</h2><ul class="pg-facts">{blurbs}</ul></section>'
         + '<section id="map"><h2>Map</h2>' + _place_map_html(place) + "</section>"
-        + f'<section id="when"><h2>Best time to visit</h2><ul class="pg-facts">{"".join(seasons)}</ul></section>'
+        + '<section id="when"><h2>Best time to visit</h2>' + best_time_html + "</section>"
         + '<section id="getting-there"><h2>How to get there</h2>' + _place_getting_there(place) + "</section>"
         + f'<section id="nearby"><h2>Pair it with</h2><ul class="pg-facts">{nearby_html}</ul></section>'
-        + '<section id="lists"><h2>On these lists and road trips</h2>' + on_pages + "</section>"
+        + '<section id="lists"><h2>' + ("On these lists, road trips and where-to-stay guides"
+                                       if programmatic.place_stay_links(place) else "On these lists and road trips")
+        + "</h2>" + on_pages + "</section>"
         + '<section id="start" class="planner-start"><h2>Plan a trip here</h2>'
         + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
         + f"<p>{button}</p></section>"

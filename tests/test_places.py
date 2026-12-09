@@ -1,4 +1,5 @@
 """Place pages (/places/<slug>): built from live list and route pages, no runtime geocoding, thin pages hidden."""
+import html
 import json
 import os
 import re
@@ -172,6 +173,101 @@ class PlacePageTests(unittest.TestCase):
             for place in self.indexable[:15] + self.thin[:5]:
                 self.assertEqual(self.client.get(place["path"]).status_code, 200)
             self.assertEqual(self.client.get("/places").status_code, 200)
+
+
+def when_section(text):
+    m = re.search(r'<section id="when">(.*?)</section>', text, re.S)
+    return m.group(1) if m else ""
+
+
+def guides_section(text):
+    m = re.search(r'<section id="place-guides">(.*?)</section>', text, re.S)
+    return m.group(1) if m else ""
+
+
+def lists_section(text):
+    m = re.search(r'<section id="lists">(.*?)</section>', text, re.S)
+    return m.group(1) if m else ""
+
+
+class PlaceBestTimeAndLocationTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import app
+        from fastapi.testclient import TestClient
+        cls.client = TestClient(app.app)
+
+    def test_no_place_page_shows_two_disjoint_best_time_ranges(self):
+        for place in programmatic.places(indexable_only=False):
+            section = when_section(self.client.get(place["path"]).text)
+            shown = re.findall(r'<p class="pg-best-time">(.*?)</p>', section, re.S)
+            with self.subTest(place=place["slug"]):
+                self.assertNotIn("<li", section)
+                self.assertLessEqual(len(shown), 1)
+                if shown:
+                    text = html.unescape(shown[0])
+                    # One quoted statement. Shoulder-season wording inside it ("May, June and September",
+                    # "June and September ... than August") is still a single best-time statement.
+                    self.assertLessEqual(len(programmatic.season_clauses(text)), 1, text)
+                    self.assertNotRegex(text, r"\bor (winter|summer|spring|autumn)\b")
+                    sources = {(m.get("best_season") or "") for m in programmatic.live_mentions(place)}
+                    self.assertTrue(any(text in src for src in sources), "best time must be a source's own words")
+
+    def test_lake_bled_best_time_is_the_general_list_season(self):
+        best = programmatic.place_best_time(programmatic.get_place("lake-bled"))
+        self.assertTrue(best["text"].startswith("May, June and September"))
+        self.assertEqual(best["sources"], ["/best-places/balkans"])
+
+    def test_location_lines_are_clean(self):
+        bratislava = programmatic.get_place("bratislava")
+        self.assertEqual(programmatic.place_location_line(bratislava), "Bratislava, Slovakia")
+        for place in programmatic.places(indexable_only=False):
+            line = programmatic.place_location_line(place)
+            parts = [p.strip() for p in line.split(",")]
+            with self.subTest(place=place["slug"]):
+                self.assertEqual(parts[0], place["name"])
+                self.assertEqual(len(parts), len({programmatic._norm_name(p) for p in parts}), line)
+                self.assertNotIn("/", line.replace(place["name"], ""))
+                self.assertNotRegex(line.replace(place["name"], ""), r"(?i)capital district")
+                page = self.client.get(place["path"]).text
+                lede = re.search(r'<p class="lede">(.*?)</p>', page, re.S).group(1)
+                self.assertTrue(html.unescape(lede).startswith(line + ". "), lede)
+                self.assertNotIn(" is in ", lede)
+
+
+class StayPlaceLinkTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import app
+        from fastapi.testclient import TestClient
+        cls.client = TestClient(app.app)
+
+    def test_where_to_stay_pages_link_indexable_places_both_ways(self):
+        stay_pages = programmatic.pages("where-to-stay")
+        self.assertTrue(stay_pages)
+        linked = 0
+        for page in stay_pages:
+            links = programmatic.stay_place_links(page)
+            guides = set(hrefs(guides_section(self.client.get(page["path"]).text)))
+            for path, _name in links:
+                linked += 1
+                place = programmatic.get_place(path.rsplit("/", 1)[1])
+                with self.subTest(stay=page["slug"], place=path):
+                    self.assertTrue(programmatic.place_indexable(place))
+                    self.assertIn(path, guides)
+                    back = lists_section(self.client.get(path).text)
+                    self.assertIn(f'href="{page["path"]}"', back)
+        self.assertGreater(linked, 0)
+
+    def test_no_stay_page_links_a_thin_place_and_namesakes_far_away_do_not_match(self):
+        thin = {p["path"] for p in programmatic.places(indexable_only=False) if not programmatic.place_indexable(p)}
+        for page in programmatic.pages("where-to-stay"):
+            guides = set(hrefs(guides_section(self.client.get(page["path"]).text)))
+            with self.subTest(stay=page["slug"]):
+                self.assertFalse(guides & thin)
+        nicaragua = next(p for p in programmatic.pages("where-to-stay") if p["slug"] == "nicaragua-with-kids")
+        self.assertNotIn("/places/granada", [path for path, _ in programmatic.stay_place_links(nicaragua)])
+
 
 
 if __name__ == "__main__":
