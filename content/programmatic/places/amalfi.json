@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 44867,
+   "drive_s": 2408,
+   "iata": "QSR",
+   "lat": 40.6204,
+   "lon": 14.9113,
+   "name": "Salerno Costa d'Amalfi Airport",
+   "size": "medium",
+   "straight_km": 26.1
+  },
+  {
+   "drive_m": 64623,
+   "drive_s": 3996,
+   "iata": "NAP",
+   "lat": 40.886,
+   "lon": 14.2908,
+   "name": "Naples International Airport",
+   "size": "large",
+   "straight_km": 38.4
+  },
+  {
+   "drive_m": 176700,
+   "drive_s": 10553,
+   "iata": "FOG",
+   "lat": 41.4336,
+   "lon": 15.53457,
+   "name": "Foggia Gino Lisa Airport",
+   "size": "medium",
+   "straight_km": 118.4
+  }
+ ],
+ "area": "Campania",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 40.63367,
+ "lon": 14.60261,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm sea and easier roads than August.",
+   "h1": "Best Places to Visit on the Amalfi Coast",
+   "item": "Amalfi",
+   "kind": "best-places",
+   "path": "/best-places/amalfi-coast",
+   "role": "list",
+   "why": "The cathedral town at the center of the coast, with ferries in every direction."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Naples to Amalfi Road Trip",
+   "item": "Amalfi",
+   "kind": "between",
+   "path": "/between/naples-and-amalfi",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Amalfi",
+ "osm": [
+  "relation:40641"
+ ],
+ "path": "/places/amalfi",
+ "slug": "amalfi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:39+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 63019,
+   "drive_s": 3863,
+   "lat": 40.83588,
+   "lon": 14.24877,
+   "name": "Naples",
+   "straight_km": 37.3
+  },
+  {
+   "drive_m": 210694,
+   "drive_s": 10992,
+   "lat": 40.44764,
+   "lon": 16.47357,
+   "name": "Matera",
+   "straight_km": 159.4
+  },
+  {
+   "drive_m": 264223,
+   "drive_s": 12665,
+   "lat": 41.12578,
+   "lon": 16.86203,
+   "name": "Bari",
+   "straight_km": 197.7
+  }
+ ]
+}

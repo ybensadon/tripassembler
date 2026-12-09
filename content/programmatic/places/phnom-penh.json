@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 34637,
+   "drive_s": 2343,
+   "iata": "KTI",
+   "lat": 11.35999,
+   "lon": 104.92127,
+   "name": "Techo International Airport",
+   "size": "large",
+   "straight_km": 24.7
+  },
+  {
+   "drive_m": 205481,
+   "drive_s": 9173,
+   "iata": "KOS",
+   "lat": 10.57056,
+   "lon": 103.63207,
+   "name": "Sihanouk International Airport",
+   "size": "large",
+   "straight_km": 174.1
+  },
+  {
+   "drive_m": 218175,
+   "drive_s": 11542,
+   "iata": "VKG",
+   "lat": 9.95803,
+   "lon": 105.13238,
+   "name": "Rach Gia Airport",
+   "size": "medium",
+   "straight_km": 182.1
+  }
+ ],
+ "area": "",
+ "country": "Cambodia",
+ "kind": "places",
+ "lat": 11.57304,
+ "lon": 104.85781,
+ "mentions": [
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia for First Timers",
+   "item": "Phnom Penh",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-for-first-timers",
+   "role": "list",
+   "why": "The palace, museums and river views."
+  },
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia on a Budget",
+   "item": "Phnom Penh",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-on-a-budget",
+   "role": "list",
+   "why": "Markets, river views and cheap street food."
+  },
+  {
+   "best_season": "November to March, the dry season.",
+   "h1": "Where to Stop Between Siem Reap and Phnom Penh",
+   "item": "Phnom Penh",
+   "kind": "between",
+   "path": "/between/siem-reap-and-phnom-penh",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Phnom Penh",
+ "osm": [
+  "relation:2199033"
+ ],
+ "path": "/places/phnom-penh",
+ "slug": "phnom-penh",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:32+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 11012,
+   "drive_s": 1639,
+   "iata": "REU",
+   "lat": 41.14751,
+   "lon": 1.16835,
+   "name": "Reus Airport",
+   "size": "large",
+   "straight_km": 8.0
+  },
+  {
+   "drive_m": 88733,
+   "drive_s": 4202,
+   "iata": "BCN",
+   "lat": 41.2971,
+   "lon": 2.07846,
+   "name": "Josep Tarradellas Barcelona-El Prat Airport",
+   "size": "large",
+   "straight_km": 71.8
+  },
+  {
+   "drive_m": 116560,
+   "drive_s": 5590,
+   "iata": "ILD",
+   "lat": 41.72819,
+   "lon": 0.53502,
+   "name": "Lleida-Alguaire Airport",
+   "size": "medium",
+   "straight_km": 90.6
+  }
+ ],
+ "area": "Catalonia",
+ "country": "Spain",
+ "kind": "places",
+ "lat": 41.11724,
+ "lon": 1.25461,
+ "mentions": [
+  {
+   "best_season": "May, June and September for beaches and city walks.",
+   "h1": "Best Places to Visit in Catalonia",
+   "item": "Tarragona",
+   "kind": "best-places",
+   "path": "/best-places/catalonia",
+   "role": "list",
+   "why": "Roman ruins by the sea."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Stop Between Barcelona and Valencia",
+   "item": "Tarragona",
+   "kind": "between",
+   "path": "/between/barcelona-and-valencia",
+   "role": "stop",
+   "why": "Roman ruins, including an amphitheater by the sea."
+  }
+ ],
+ "name": "Tarragona",
+ "osm": [
+  "relation:339887"
+ ],
+ "path": "/places/tarragona",
+ "slug": "tarragona",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 97143,
+   "drive_s": 4729,
+   "lat": 41.38258,
+   "lon": 2.17707,
+   "name": "Barcelona",
+   "straight_km": 82.6
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 12196,
+   "drive_s": 1058,
+   "iata": "EVN",
+   "lat": 40.14894,
+   "lon": 44.39789,
+   "name": "Zvartnots International Airport",
+   "size": "large",
+   "straight_km": 10.3
+  },
+  {
+   "drive_m": 475004,
+   "drive_s": 24948,
+   "iata": "IGD",
+   "lat": 39.97663,
+   "lon": 43.87665,
+   "name": "Iğdır Airport",
+   "size": "medium",
+   "straight_km": 58.5
+  },
+  {
+   "drive_m": 116928,
+   "drive_s": 6164,
+   "iata": "LWN",
+   "lat": 40.7504,
+   "lon": 43.8593,
+   "name": "Shirak International Airport",
+   "size": "large",
+   "straight_km": 84.3
+  }
+ ],
+ "area": "",
+ "country": "Armenia",
+ "kind": "places",
+ "lat": 40.17771,
+ "lon": 44.51262,
+ "mentions": [
+  {
+   "best_season": "June to August. Yerevan gets hot, so mix city days with time at altitude.",
+   "h1": "Best Places to Visit in Armenia During Summer",
+   "item": "Yerevan",
+   "kind": "best-places",
+   "path": "/best-places/armenia-in-summer",
+   "role": "list",
+   "why": "Long evenings, open-air cafes and fountain shows in Republic Square."
+  },
+  {
+   "best_season": "December to February is cold and snowy in the mountains, mild in Yerevan.",
+   "h1": "Best Places to Visit in Armenia in Winter",
+   "item": "Yerevan",
+   "kind": "best-places",
+   "path": "/best-places/armenia-in-winter",
+   "role": "list",
+   "why": "Cafés, museums and festive lights."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tbilisi to Yerevan Road Trip",
+   "item": "Yerevan",
+   "kind": "between",
+   "path": "/between/tbilisi-and-yerevan",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Yerevan",
+ "osm": [
+  "relation:364087"
+ ],
+ "path": "/places/yerevan",
+ "slug": "yerevan",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 274052,
+   "drive_s": 16251,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 170.3
+  }
+ ]
+}

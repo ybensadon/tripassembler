@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 10330,
+   "drive_s": 904,
+   "iata": "CGH",
+   "lat": -23.62766,
+   "lon": -46.6546,
+   "name": "Congonhas–Deputado Freitas Nobre Airport",
+   "size": "large",
+   "straight_km": 8.8
+  },
+  {
+   "drive_m": 25856,
+   "drive_s": 1804,
+   "iata": "GRU",
+   "lat": -23.43127,
+   "lon": -46.46995,
+   "name": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+   "size": "large",
+   "straight_km": 21.3
+  },
+  {
+   "drive_m": 96013,
+   "drive_s": 4547,
+   "iata": "VCP",
+   "lat": -23.0074,
+   "lon": -47.1345,
+   "name": "Viracopos International Airport",
+   "size": "large",
+   "straight_km": 79.2
+  }
+ ],
+ "area": "",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -23.55065,
+ "lon": -46.63338,
+ "mentions": [
+  {
+   "best_season": "Year-round; the south is cooler from June to August and the northeast is sunny most months.",
+   "h1": "Best Places in Brazil for Digital Nomads",
+   "item": "São Paulo",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-digital-nomads",
+   "role": "list",
+   "why": "The biggest city, with fast internet and endless food."
+  },
+  {
+   "best_season": "Year-round; Carnival in February or March is the biggest party.",
+   "h1": "Best Places in Brazil for Nightlife",
+   "item": "São Paulo",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nightlife",
+   "role": "list",
+   "why": "Clubs and late-night bars."
+  }
+ ],
+ "name": "São Paulo",
+ "osm": [
+  "relation:298285"
+ ],
+ "path": "/places/sao-paulo",
+ "slug": "sao-paulo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:37+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

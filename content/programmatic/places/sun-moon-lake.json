@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 97557,
+   "drive_s": 5395,
+   "iata": "RMQ",
+   "lat": 24.2647,
+   "lon": 120.621,
+   "name": "Taichung International Airport / Ching Chuang Kang Air Base",
+   "size": "large",
+   "straight_km": 55.5
+  },
+  {
+   "drive_m": 102071,
+   "drive_s": 5770,
+   "iata": "CYI",
+   "lat": 23.46258,
+   "lon": 120.39054,
+   "name": "Chiayi Airport",
+   "size": "medium",
+   "straight_km": 69.9
+  },
+  {
+   "drive_m": 176484,
+   "drive_s": 11671,
+   "iata": "HUN",
+   "lat": 24.02316,
+   "lon": 121.61799,
+   "name": "Hualien Chiashan Airport",
+   "size": "large",
+   "straight_km": 72.6
+  }
+ ],
+ "area": "Nantou County",
+ "country": "Taiwan",
+ "kind": "places",
+ "lat": 23.85233,
+ "lon": 120.92861,
+ "mentions": [
+  {
+   "best_season": "October to April for cooler, drier days; avoid the typhoon months from July to September.",
+   "h1": "Best Places to Visit in Taiwan for First Timers",
+   "item": "Sun Moon Lake",
+   "kind": "best-places",
+   "path": "/best-places/taiwan-for-first-timers",
+   "role": "list",
+   "why": "Lakeside cycling and boat rides."
+  },
+  {
+   "best_season": "October to April for dry, cool hiking weather.",
+   "h1": "Best Places in Taiwan for Nature Lovers",
+   "item": "Sun Moon Lake",
+   "kind": "best-places",
+   "path": "/best-places/taiwan-for-nature-lovers",
+   "role": "list",
+   "why": "A mountain lake."
+  }
+ ],
+ "name": "Sun Moon Lake",
+ "osm": [
+  "relation:3858334"
+ ],
+ "path": "/places/sun-moon-lake",
+ "slug": "sun-moon-lake",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

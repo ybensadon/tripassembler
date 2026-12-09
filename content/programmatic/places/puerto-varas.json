@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 30077,
+   "drive_s": 1822,
+   "iata": "PMC",
+   "lat": -41.44309,
+   "lon": -73.09407,
+   "name": "El Tepual International Airport",
+   "size": "large",
+   "straight_km": 16.7
+  },
+  {
+   "drive_m": 94703,
+   "drive_s": 4205,
+   "iata": "ZOS",
+   "lat": -40.6112,
+   "lon": -73.061,
+   "name": "Cañal Bajo Carlos Hott Siebert Airport",
+   "size": "medium",
+   "straight_km": 78.8
+  },
+  {
+   "drive_m": 303924,
+   "drive_s": 15988,
+   "iata": "BRC",
+   "lat": -41.1512,
+   "lon": -71.1575,
+   "name": "Teniente Luis Candelaria International Airport",
+   "size": "large",
+   "straight_km": 153.8
+  }
+ ],
+ "area": "Los Lagos Region",
+ "country": "Chile",
+ "kind": "places",
+ "lat": -41.3178,
+ "lon": -72.98291,
+ "mentions": [
+  {
+   "best_season": "Year-round in Santiago; October to April for the coast and the south.",
+   "h1": "Best Places in Chile for Digital Nomads",
+   "item": "Puerto Varas",
+   "kind": "best-places",
+   "path": "/best-places/chile-for-digital-nomads",
+   "role": "list",
+   "why": "A lake town for slower stays."
+  },
+  {
+   "best_season": "December is early summer, with long days in Patagonia and warm weather in the center.",
+   "h1": "Best Places to Visit in Chile in December",
+   "item": "Puerto Varas",
+   "kind": "best-places",
+   "path": "/best-places/chile-in-december",
+   "role": "list",
+   "why": "Lakes and volcanoes."
+  }
+ ],
+ "name": "Puerto Varas",
+ "osm": [
+  "relation:1798888"
+ ],
+ "path": "/places/puerto-varas",
+ "slug": "puerto-varas",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:27+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

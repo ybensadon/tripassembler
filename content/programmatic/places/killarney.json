@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 17904,
+   "drive_s": 1167,
+   "iata": "KIR",
+   "lat": 52.1809,
+   "lon": -9.52378,
+   "name": "Kerry Airport",
+   "size": "medium",
+   "straight_km": 13.6
+  },
+  {
+   "drive_m": 89052,
+   "drive_s": 4391,
+   "iata": "ORK",
+   "lat": 51.8413,
+   "lon": -8.49111,
+   "name": "Cork International Airport",
+   "size": "large",
+   "straight_km": 73.6
+  },
+  {
+   "drive_m": 135165,
+   "drive_s": 7063,
+   "iata": "SNN",
+   "lat": 52.702,
+   "lon": -8.92482,
+   "name": "Shannon Airport",
+   "size": "large",
+   "straight_km": 81.6
+  }
+ ],
+ "area": "Killarney Municipal District",
+ "country": "Ireland",
+ "kind": "places",
+ "lat": 52.05957,
+ "lon": -9.50532,
+ "mentions": [
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Best Places to Visit in Ireland for First Timers",
+   "item": "Killarney",
+   "kind": "best-places",
+   "path": "/best-places/ireland-for-first-timers",
+   "role": "list",
+   "why": "Lakes and the Ring of Kerry."
+  },
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Best Places in Ireland for Nature Lovers",
+   "item": "Killarney National Park",
+   "kind": "best-places",
+   "path": "/best-places/ireland-for-nature-lovers",
+   "role": "list",
+   "why": "Lakes and old woods."
+  },
+  {
+   "best_season": "December is cold and short on daylight, with Christmas markets and cozy pubs.",
+   "h1": "Best Places to Visit in Ireland in December",
+   "item": "Killarney",
+   "kind": "best-places",
+   "path": "/best-places/ireland-in-december",
+   "role": "list",
+   "why": "Lakes and mountains near town."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places in Ireland with Kids",
+   "item": "Killarney",
+   "kind": "best-places",
+   "path": "/best-places/ireland-with-kids",
+   "role": "list",
+   "why": "Lakes and jaunting cars."
+  }
+ ],
+ "name": "Killarney",
+ "osm": [
+  "relation:14579951"
+ ],
+ "path": "/places/killarney",
+ "slug": "killarney",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 65906,
+   "drive_s": 4101,
+   "lat": 52.14078,
+   "lon": -10.26872,
+   "name": "Dingle",
+   "straight_km": 52.9
+  },
+  {
+   "drive_m": 207552,
+   "drive_s": 10017,
+   "lat": 53.27441,
+   "lon": -9.04906,
+   "name": "Galway",
+   "straight_km": 138.5
+  }
+ ]
+}

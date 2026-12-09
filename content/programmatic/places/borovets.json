@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 71398,
+   "drive_s": 6598,
+   "iata": "SOF",
+   "lat": 42.69636,
+   "lon": 23.41767,
+   "name": "Sofia Airport",
+   "size": "large",
+   "straight_km": 50.2
+  },
+  {
+   "drive_m": 140223,
+   "drive_s": 8102,
+   "iata": "PDV",
+   "lat": 42.0678,
+   "lon": 24.8508,
+   "name": "Plovdiv International Airport",
+   "size": "large",
+   "straight_km": 104.8
+  },
+  {
+   "drive_m": 214470,
+   "drive_s": 11587,
+   "iata": "SKP",
+   "lat": 41.95809,
+   "lon": 21.62258,
+   "name": "Skopje International Airport",
+   "size": "large",
+   "straight_km": 167.3
+  }
+ ],
+ "area": "Sofia",
+ "country": "Bulgaria",
+ "kind": "places",
+ "lat": 42.26683,
+ "lon": 23.60743,
+ "mentions": [
+  {
+   "best_season": "Mid December to March, with the most reliable snow in January and February.",
+   "h1": "Best Places in Bulgaria for Skiing",
+   "item": "Borovets",
+   "kind": "best-places",
+   "path": "/best-places/bulgaria-for-skiing",
+   "role": "list",
+   "why": "Forest runs near Sofia."
+  },
+  {
+   "best_season": "December to March for skiing; December for festive Sofia.",
+   "h1": "Best Places to Visit in Bulgaria in Winter",
+   "item": "Borovets",
+   "kind": "best-places",
+   "path": "/best-places/bulgaria-in-winter",
+   "role": "list",
+   "why": "Forest runs near Sofia."
+  }
+ ],
+ "name": "Borovets",
+ "osm": [
+  "node:5669133628"
+ ],
+ "path": "/places/borovets",
+ "slug": "borovets",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 280888,
+   "drive_s": 13692,
+   "lat": 40.64032,
+   "lon": 22.93527,
+   "name": "Thessaloniki",
+   "straight_km": 189.3
+  }
+ ]
+}

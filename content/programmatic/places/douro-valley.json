@@ -1,0 +1,88 @@
+{
+ "airports": [
+  {
+   "drive_m": 19007,
+   "drive_s": 1059,
+   "iata": "VRL",
+   "lat": 41.2743,
+   "lon": -7.72047,
+   "name": "Vila Real Airport",
+   "size": "medium",
+   "straight_km": 13.5
+  },
+  {
+   "drive_m": 68753,
+   "drive_s": 3218,
+   "iata": "VSE",
+   "lat": 40.7255,
+   "lon": -7.88899,
+   "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+   "size": "medium",
+   "straight_km": 49.5
+  },
+  {
+   "drive_m": 101914,
+   "drive_s": 4986,
+   "iata": "OPO",
+   "lat": 41.2481,
+   "lon": -8.68139,
+   "name": "Francisco de Sá Carneiro Airport",
+   "size": "large",
+   "straight_km": 75.4
+  }
+ ],
+ "area": "Vila Real",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 41.1637,
+ "lon": -7.78758,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in Portugal for First Timers",
+   "item": "Douro Valley",
+   "kind": "best-places",
+   "path": "/best-places/portugal-for-first-timers",
+   "role": "list",
+   "why": "Terraced vineyards along the river."
+  },
+  {
+   "best_season": "May to October; September for the harvest.",
+   "h1": "Where to Stop Between Porto and Douro Valley",
+   "item": "Peso da Régua",
+   "kind": "between",
+   "path": "/between/porto-and-douro-valley",
+   "role": "stop",
+   "why": "The Douro Museum and riverside quintas."
+  }
+ ],
+ "name": "Douro Valley",
+ "osm": [
+  "relation:4203811",
+  "relation:4204530"
+ ],
+ "path": "/places/douro-valley",
+ "slug": "douro-valley",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 94328,
+   "drive_s": 4543,
+   "lat": 41.15022,
+   "lon": -8.61035,
+   "name": "Porto",
+   "straight_km": 68.9
+  }
+ ]
+}

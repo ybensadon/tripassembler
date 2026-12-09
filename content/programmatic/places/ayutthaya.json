@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 61800,
+   "drive_s": 3825,
+   "iata": "DMK",
+   "lat": 13.9126,
+   "lon": 100.607,
+   "name": "Don Mueang International Airport",
+   "size": "large",
+   "straight_km": 46.4
+  },
+  {
+   "drive_m": 107657,
+   "drive_s": 5851,
+   "iata": "BKK",
+   "lat": 13.6811,
+   "lon": 100.747,
+   "name": "Suvarnabhumi Airport",
+   "size": "large",
+   "straight_km": 75.4
+  },
+  {
+   "drive_m": 237217,
+   "drive_s": 11428,
+   "iata": "UTP",
+   "lat": 12.6799,
+   "lon": 101.005,
+   "name": "U-Tapao–Rayong–Pattaya International Airport",
+   "size": "large",
+   "straight_km": 189.9
+  }
+ ],
+ "area": "Phra Nakhon Si Ayutthaya Province",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 14.31895,
+ "lon": 100.51117,
+ "mentions": [
+  {
+   "best_season": "November to February.",
+   "h1": "Best Places to Visit in Thailand for First Timers",
+   "item": "Ayutthaya",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-first-timers",
+   "role": "list",
+   "why": "Old capital ruins."
+  },
+  {
+   "best_season": "November to February.",
+   "h1": "Places to Stop Between Bangkok and Chiang Mai",
+   "item": "Ayutthaya",
+   "kind": "between",
+   "path": "/between/bangkok-and-chiang-mai",
+   "role": "stop",
+   "why": "Temple ruins of the old capital."
+  }
+ ],
+ "name": "Ayutthaya",
+ "osm": [
+  "relation:1908806"
+ ],
+ "path": "/places/ayutthaya",
+ "slug": "ayutthaya",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:11+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 72429,
+   "drive_s": 4157,
+   "lat": 13.75249,
+   "lon": 100.49351,
+   "name": "Bangkok",
+   "straight_km": 63.0
+  }
+ ]
+}

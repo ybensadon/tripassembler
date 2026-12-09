@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 7372,
+   "drive_s": 883,
+   "iata": "CFR",
+   "lat": 49.17678,
+   "lon": -0.45488,
+   "name": "Caen Carpiquet airport",
+   "size": "medium",
+   "straight_km": 6.7
+  },
+  {
+   "drive_m": 62609,
+   "drive_s": 3482,
+   "iata": "DOL",
+   "lat": 49.36524,
+   "lon": 0.15448,
+   "name": "Deauville Normandie airport",
+   "size": "medium",
+   "straight_km": 42.8
+  },
+  {
+   "drive_m": 240146,
+   "drive_s": 12790,
+   "iata": "JER",
+   "lat": 49.2079,
+   "lon": -2.19551,
+   "name": "Jersey Airport",
+   "size": "medium",
+   "straight_km": 133.1
+  }
+ ],
+ "area": "Normandy",
+ "country": "France",
+ "kind": "places",
+ "lat": 49.18134,
+ "lon": -0.36356,
+ "mentions": [
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Paris and Mont Saint Michel",
+   "item": "Caen",
+   "kind": "between",
+   "path": "/between/paris-and-mont-saint-michel",
+   "role": "stop",
+   "why": "The memorial museum."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places to Stop Between Paris and Normandy",
+   "item": "Caen",
+   "kind": "between",
+   "path": "/between/paris-and-normandy",
+   "role": "stop",
+   "why": "The memorial museum and William the Conqueror's castle."
+  }
+ ],
+ "name": "Caen",
+ "osm": [
+  "relation:149197"
+ ],
+ "path": "/places/caen",
+ "slug": "caen",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 30259,
+   "drive_s": 1711,
+   "lat": 49.27646,
+   "lon": -0.70247,
+   "name": "Normandy",
+   "straight_km": 26.8
+  },
+  {
+   "drive_m": 129960,
+   "drive_s": 7060,
+   "lat": 48.63595,
+   "lon": -1.51146,
+   "name": "Mont-Saint-Michel",
+   "straight_km": 103.5
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 20648,
+   "drive_s": 1671,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 12.4
+  },
+  {
+   "drive_m": 173607,
+   "drive_s": 20227,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 131.0
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.82824,
+ "lon": 115.08796,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places in Bali for Beaches",
+   "item": "Uluwatu",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-beaches",
+   "role": "list",
+   "why": "Cliff coves and surf."
+  },
+  {
+   "best_season": "April to October is the dry season, with clear evenings for sunsets.",
+   "h1": "Best Places to Visit in Bali for Couples",
+   "item": "Uluwatu",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-couples",
+   "role": "list",
+   "why": "Cliff-top sunsets and a temple above the sea."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali for First Timers",
+   "item": "Uluwatu",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-first-timers",
+   "role": "list",
+   "why": "A cliff temple and sunsets."
+  }
+ ],
+ "name": "Uluwatu",
+ "osm": [
+  "node:14247078232"
+ ],
+ "path": "/places/uluwatu",
+ "slug": "uluwatu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

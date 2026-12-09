@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 18753,
+   "drive_s": 1139,
+   "iata": "SDK",
+   "lat": 5.9009,
+   "lon": 118.059,
+   "name": "Sandakan Airport",
+   "size": "medium",
+   "straight_km": 11.8
+  },
+  {
+   "drive_m": 152647,
+   "drive_s": 7638,
+   "iata": "LDU",
+   "lat": 5.03241,
+   "lon": 118.32376,
+   "name": "Lahad Datu Airport",
+   "size": "medium",
+   "straight_km": 103.7
+  },
+  {
+   "drive_m": 265832,
+   "drive_s": 12691,
+   "iata": "TWU",
+   "lat": 4.31338,
+   "lon": 118.12152,
+   "name": "Tawau Airport",
+   "size": "medium",
+   "straight_km": 176.2
+  }
+ ],
+ "area": "Sabah",
+ "country": "Malaysia",
+ "kind": "places",
+ "lat": 5.88927,
+ "lon": 117.95296,
+ "mentions": [
+  {
+   "best_season": "March to October is drier in Sabah, with orangutans seen all year.",
+   "h1": "Where to Go in Borneo for Wildlife",
+   "item": "Sepilok",
+   "kind": "best-places",
+   "path": "/best-places/borneo-for-wildlife",
+   "role": "list",
+   "why": "An orangutan rehabilitation center with feeding platforms."
+  },
+  {
+   "best_season": "December to February for the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia with Kids",
+   "item": "Sepilok",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-with-kids",
+   "role": "list",
+   "why": "Orangutans and sun bears."
+  }
+ ],
+ "name": "Sepilok",
+ "osm": [
+  "way:364620660"
+ ],
+ "path": "/places/sepilok",
+ "slug": "sepilok",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

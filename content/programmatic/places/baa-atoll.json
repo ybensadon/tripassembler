@@ -1,0 +1,74 @@
+{
+ "airports": [
+  {
+   "iata": "NMF",
+   "lat": 5.81741,
+   "lon": 73.4684,
+   "name": "Maafaru International Airport",
+   "size": "medium",
+   "straight_km": 81.1
+  },
+  {
+   "drive_m": 10452,
+   "drive_s": 1348,
+   "iata": "MLE",
+   "lat": 4.19183,
+   "lon": 73.5291,
+   "name": "Velana International Airport",
+   "size": "large",
+   "straight_km": 120.1
+  },
+  {
+   "iata": "HAQ",
+   "lat": 6.74324,
+   "lon": 73.16707,
+   "name": "Hanimaadhoo International Airport",
+   "size": "large",
+   "straight_km": 173.4
+  }
+ ],
+ "area": "South Maalhosmadulu",
+ "country": "Maldives",
+ "kind": "places",
+ "lat": 5.18518,
+ "lon": 73.10369,
+ "mentions": [
+  {
+   "best_season": "December to April, the dry northeast monsoon.",
+   "h1": "Best Places to Visit in Maldives for Couples",
+   "item": "Baa Atoll",
+   "kind": "best-places",
+   "path": "/best-places/maldives-for-couples",
+   "role": "list",
+   "why": "A UNESCO biosphere reserve known for manta season at Hanifaru Bay."
+  },
+  {
+   "best_season": "November to April is the dry season with calm water and good visibility.",
+   "h1": "Best Places in the Maldives for Water Sports",
+   "item": "Baa Atoll",
+   "kind": "best-places",
+   "path": "/best-places/maldives-for-water-sports",
+   "role": "list",
+   "why": "Manta rays at Hanifaru Bay."
+  }
+ ],
+ "name": "Baa Atoll",
+ "osm": [
+  "relation:5993591"
+ ],
+ "path": "/places/baa-atoll",
+ "slug": "baa-atoll",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

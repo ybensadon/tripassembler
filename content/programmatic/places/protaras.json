@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 66974,
+   "drive_s": 3520,
+   "iata": "LCA",
+   "lat": 34.8751,
+   "lon": 33.6249,
+   "name": "Larnaca International Airport",
+   "size": "large",
+   "straight_km": 42.0
+  },
+  {
+   "drive_m": 70146,
+   "drive_s": 4364,
+   "iata": "ECN",
+   "lat": 35.15306,
+   "lon": 33.50735,
+   "name": "Ercan International Airport",
+   "size": "large",
+   "straight_km": 52.0
+  },
+  {
+   "drive_m": 179216,
+   "drive_s": 9036,
+   "iata": "PFO",
+   "lat": 34.718,
+   "lon": 32.4857,
+   "name": "Paphos International Airport",
+   "size": "large",
+   "straight_km": 146.8
+  }
+ ],
+ "area": "Cyprus",
+ "country": "Cyprus",
+ "kind": "places",
+ "lat": 35.01495,
+ "lon": 34.05313,
+ "mentions": [
+  {
+   "best_season": "June to September for swimming. May and October are warm and quieter.",
+   "h1": "Where to Go in Cyprus for a Beach Holiday",
+   "item": "Protaras",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-beaches",
+   "role": "list",
+   "why": "Fig Tree Bay's calm water, good for families."
+  },
+  {
+   "best_season": "May to October for open-air clubs and beach bars.",
+   "h1": "Best Places in Cyprus for Nightlife",
+   "item": "Protaras",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-nightlife",
+   "role": "list",
+   "why": "Beach bars and clubs near Ayia Napa, with a slightly calmer mood."
+  },
+  {
+   "best_season": "May, June and September for warm days without peak heat.",
+   "h1": "Best Places to Visit in Cyprus with Kids",
+   "item": "Protaras",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-with-kids",
+   "role": "list",
+   "why": "Shallow, clear beaches."
+  }
+ ],
+ "name": "Protaras",
+ "osm": [
+  "node:21422489"
+ ],
+ "path": "/places/protaras",
+ "slug": "protaras",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

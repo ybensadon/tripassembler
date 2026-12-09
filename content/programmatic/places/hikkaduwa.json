@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 33098,
+   "drive_s": 2345,
+   "iata": "KCT",
+   "lat": 5.99368,
+   "lon": 80.3203,
+   "name": "Koggala Airport",
+   "size": "medium",
+   "straight_km": 29.1
+  },
+  {
+   "drive_m": 102626,
+   "drive_s": 5679,
+   "iata": "RML",
+   "lat": 6.82164,
+   "lon": 79.88586,
+   "name": "Colombo Ratmalana International Airport",
+   "size": "large",
+   "straight_km": 79.4
+  },
+  {
+   "drive_m": 141781,
+   "drive_s": 7892,
+   "iata": "HRI",
+   "lat": 6.28388,
+   "lon": 81.12416,
+   "name": "Mattala Rajapaksa International Airport",
+   "size": "medium",
+   "straight_km": 114.0
+  }
+ ],
+ "area": "Southern Province",
+ "country": "Sri Lanka",
+ "kind": "places",
+ "lat": 6.14075,
+ "lon": 80.10282,
+ "mentions": [
+  {
+   "best_season": "December to April for the south and west; May to September for the east.",
+   "h1": "Best Places in Sri Lanka for Beaches",
+   "item": "Hikkaduwa",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-beaches",
+   "role": "list",
+   "why": "Reefs for snorkelling and surf breaks on the southwest coast."
+  },
+  {
+   "best_season": "November to April for the west and south; May to September for the east.",
+   "h1": "Where to Go in Sri Lanka for Surfing and Water Sports",
+   "item": "Hikkaduwa",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-water-sports",
+   "role": "list",
+   "why": "Reef snorkeling."
+  }
+ ],
+ "name": "Hikkaduwa",
+ "osm": [
+  "way:1153417683"
+ ],
+ "path": "/places/hikkaduwa",
+ "slug": "hikkaduwa",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 117870,
+   "drive_s": 6226,
+   "lat": 6.93886,
+   "lon": 79.8542,
+   "name": "Colombo",
+   "straight_km": 92.9
+  },
+  {
+   "drive_m": 218663,
+   "drive_s": 12231,
+   "lat": 6.87361,
+   "lon": 81.04899,
+   "name": "Ella",
+   "straight_km": 132.5
+  },
+  {
+   "drive_m": 209940,
+   "drive_s": 12159,
+   "lat": 7.29312,
+   "lon": 80.63504,
+   "name": "Kandy",
+   "straight_km": 141.0
+  }
+ ]
+}

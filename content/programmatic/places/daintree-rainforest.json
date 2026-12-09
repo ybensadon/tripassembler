@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 109144,
+   "drive_s": 6251,
+   "iata": "CNS",
+   "lat": -16.87892,
+   "lon": 145.74948,
+   "name": "Cairns International Airport",
+   "size": "large",
+   "straight_km": 82.2
+  },
+  {
+   "drive_m": 297138,
+   "drive_s": 14338,
+   "iata": "CTN",
+   "lat": -15.44365,
+   "lon": 145.18322,
+   "name": "Cooktown Airport",
+   "size": "medium",
+   "straight_km": 91.9
+  }
+ ],
+ "area": "Queensland",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -16.25732,
+ "lon": 145.33209,
+ "mentions": [
+  {
+   "best_season": "Depends on the region: the north is best in the dry season, the south in spring and autumn.",
+   "h1": "Best Places in Australia for Nature Lovers",
+   "item": "Daintree Rainforest",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-nature-lovers",
+   "role": "list",
+   "why": "Ancient rainforest by the sea."
+  },
+  {
+   "best_season": "Varies by region; the south is good in spring, the north in the dry season.",
+   "h1": "Best Places in Australia for Wildlife",
+   "item": "Daintree Rainforest",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-wildlife",
+   "role": "list",
+   "why": "Cassowaries and tropical birds."
+  }
+ ],
+ "name": "Daintree Rainforest",
+ "osm": [
+  "relation:11677348"
+ ],
+ "path": "/places/daintree-rainforest",
+ "slug": "daintree-rainforest",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 108999,
+   "drive_s": 6124,
+   "lat": -16.92067,
+   "lon": 145.77219,
+   "name": "Cairns",
+   "straight_km": 87.4
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 79074,
+   "drive_s": 4587,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 54.3
+  },
+  {
+   "drive_m": 207753,
+   "drive_s": 22021,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 142.9
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.26837,
+ "lon": 115.07771,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places in Bali for Hikers",
+   "item": "Munduk",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-hikers",
+   "role": "list",
+   "why": "Waterfall walks."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali Off the Beaten Track",
+   "item": "Munduk",
+   "kind": "best-places",
+   "path": "/best-places/bali-off-the-beaten-path",
+   "role": "list",
+   "why": "Lakes and waterfalls in the hills."
+  }
+ ],
+ "name": "Munduk",
+ "osm": [
+  "relation:20447774"
+ ],
+ "path": "/places/munduk",
+ "slug": "munduk",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

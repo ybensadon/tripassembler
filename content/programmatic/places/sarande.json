@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 127137,
+   "drive_s": 12752,
+   "iata": "CFU",
+   "lat": 39.60145,
+   "lon": 19.91218,
+   "name": "Corfu Ioannis Kapodistrias International Airport",
+   "size": "large",
+   "straight_km": 31.5
+  },
+  {
+   "drive_m": 98979,
+   "drive_s": 8265,
+   "iata": "IOA",
+   "lat": 39.6964,
+   "lon": 20.8225,
+   "name": "Ioannina King Pyrrhus National Airport",
+   "size": "medium",
+   "straight_km": 72.5
+  },
+  {
+   "drive_m": 156539,
+   "drive_s": 10738,
+   "iata": "PVK",
+   "lat": 38.9255,
+   "lon": 20.7653,
+   "name": "Aktion National Airport",
+   "size": "medium",
+   "straight_km": 124.1
+  }
+ ],
+ "area": "Vlorë County",
+ "country": "Albania",
+ "kind": "places",
+ "lat": 39.87522,
+ "lon": 20.00653,
+ "mentions": [
+  {
+   "best_season": "June to September for beach clubs; Tirana is lively all year.",
+   "h1": "Best Places in Albania for Nightlife",
+   "item": "Sarandë",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-nightlife",
+   "role": "list",
+   "why": "A seafront strip."
+  },
+  {
+   "best_season": "June and September for warm sea with fewer crowds than August.",
+   "h1": "Best Places to Visit on the Albanian Riviera",
+   "item": "Saranda",
+   "kind": "best-places",
+   "path": "/best-places/albanian-riviera",
+   "role": "list",
+   "why": "A seaside town with a long promenade."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tirana to Saranda Road Trip",
+   "item": "Sarandë",
+   "kind": "between",
+   "path": "/between/tirana-and-saranda",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Sarandë",
+ "osm": [
+  "relation:1255541"
+ ],
+ "path": "/places/sarande",
+ "slug": "sarande",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 181195,
+   "drive_s": 12061,
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "straight_km": 92.0
+  },
+  {
+   "drive_m": 259565,
+   "drive_s": 14443,
+   "lat": 39.70702,
+   "lon": 21.62794,
+   "name": "Meteora",
+   "straight_km": 139.8
+  },
+  {
+   "drive_m": 2308089,
+   "drive_s": 104911,
+   "lat": 40.15222,
+   "lon": 18.22606,
+   "name": "Lecce",
+   "straight_km": 154.7
+  }
+ ]
+}

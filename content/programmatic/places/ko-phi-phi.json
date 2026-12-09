@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 99008,
+   "drive_s": 8381,
+   "iata": "TDX",
+   "lat": 12.2746,
+   "lon": 102.319,
+   "name": "Trat Airport",
+   "size": "medium",
+   "straight_km": 52.0
+  },
+  {
+   "drive_m": 304825,
+   "drive_s": 19894,
+   "iata": "DSY",
+   "lat": 10.91424,
+   "lon": 103.22665,
+   "name": "Dara Sakor International Airport",
+   "size": "large",
+   "straight_km": 132.1
+  },
+  {
+   "drive_m": 227504,
+   "drive_s": 16853,
+   "iata": "BBM",
+   "lat": 13.0956,
+   "lon": 103.224,
+   "name": "Battambang Airport",
+   "size": "medium",
+   "straight_km": 164.7
+  }
+ ],
+ "area": "Ko Kut District",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 11.82375,
+ "lon": 102.44635,
+ "mentions": [
+  {
+   "best_season": "November to April for the Andaman coast; the Gulf islands are best from February to September.",
+   "h1": "Best Places in Thailand for Beaches",
+   "item": "Ko Phi Phi",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-beaches",
+   "role": "list",
+   "why": "Bays and snorkeling."
+  },
+  {
+   "best_season": "November to February is cool and dry in most of the country.",
+   "h1": "Best Places in Thailand for Nature Lovers",
+   "item": "Ko Phi Phi",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-nature-lovers",
+   "role": "list",
+   "why": "Island bays and snorkeling."
+  }
+ ],
+ "name": "Ko Phi Phi",
+ "osm": [
+  "way:105843166"
+ ],
+ "path": "/places/ko-phi-phi",
+ "slug": "ko-phi-phi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

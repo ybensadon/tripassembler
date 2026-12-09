@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 27018,
+   "drive_s": 1765,
+   "iata": "GOT",
+   "lat": 57.6628,
+   "lon": 12.2798,
+   "name": "Göteborg Landvetter Airport",
+   "size": "large",
+   "straight_km": 19.2
+  },
+  {
+   "drive_m": 80023,
+   "drive_s": 4256,
+   "iata": "THN",
+   "lat": 58.3181,
+   "lon": 12.345,
+   "name": "Trollhättan-Vänersborg Airport",
+   "size": "medium",
+   "straight_km": 71.5
+  },
+  {
+   "drive_m": 136106,
+   "drive_s": 6112,
+   "iata": "HAD",
+   "lat": 56.6911,
+   "lon": 12.8202,
+   "name": "Halmstad Airport",
+   "size": "medium",
+   "straight_km": 124.1
+  }
+ ],
+ "area": "Västra Götaland County",
+ "country": "Sweden",
+ "kind": "places",
+ "lat": 57.70723,
+ "lon": 11.96702,
+ "mentions": [
+  {
+   "best_season": "December is dark and cold, with Lucia celebrations and Christmas markets.",
+   "h1": "Best Places to Visit in Sweden in December",
+   "item": "Gothenburg",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-december",
+   "role": "list",
+   "why": "The Liseberg Christmas market."
+  },
+  {
+   "best_season": "June to August brings long days and the midsummer festival.",
+   "h1": "Best Places to Visit in Sweden in Summer",
+   "item": "Gothenburg",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-summer",
+   "role": "list",
+   "why": "West coast islands."
+  },
+  {
+   "best_season": "June to August for long days.",
+   "h1": "Best Places in Sweden with Kids",
+   "item": "Gothenburg",
+   "kind": "best-places",
+   "path": "/best-places/sweden-with-kids",
+   "role": "list",
+   "why": "Liseberg theme park."
+  }
+ ],
+ "name": "Gothenburg",
+ "osm": [
+  "node:25930131"
+ ],
+ "path": "/places/gothenburg",
+ "slug": "gothenburg",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

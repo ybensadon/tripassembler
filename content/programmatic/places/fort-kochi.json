@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 36794,
+   "drive_s": 3172,
+   "iata": "COK",
+   "lat": 10.15105,
+   "lon": 76.40084,
+   "name": "Cochin International Airport",
+   "size": "large",
+   "straight_km": 26.8
+  },
+  {
+   "drive_m": 161377,
+   "drive_s": 9982,
+   "iata": "CCJ",
+   "lat": 11.136,
+   "lon": 75.95515,
+   "name": "Calicut International Airport",
+   "size": "large",
+   "straight_km": 133.7
+  },
+  {
+   "drive_m": 192265,
+   "drive_s": 11464,
+   "iata": "CJB",
+   "lat": 11.03,
+   "lon": 77.0434,
+   "name": "Coimbatore International Airport",
+   "size": "large",
+   "straight_km": 147.1
+  }
+ ],
+ "area": "Kerala",
+ "country": "India",
+ "kind": "places",
+ "lat": 9.96757,
+ "lon": 76.24219,
+ "mentions": [
+  {
+   "best_season": "October to March is dry and comfortable.",
+   "h1": "Best Places in Kerala for Solo Travelers",
+   "item": "Fort Kochi",
+   "kind": "best-places",
+   "path": "/best-places/kerala-for-solo-travelers",
+   "role": "list",
+   "why": "Walks through an old port town."
+  },
+  {
+   "best_season": "October to March is dry and the best time for travel.",
+   "h1": "Best Places to Visit in Kerala on a Budget",
+   "item": "Fort Kochi",
+   "kind": "best-places",
+   "path": "/best-places/kerala-on-a-budget",
+   "role": "list",
+   "why": "Homestays in an old port town."
+  }
+ ],
+ "name": "Fort Kochi",
+ "osm": [
+  "node:1023203445"
+ ],
+ "path": "/places/fort-kochi",
+ "slug": "fort-kochi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 132498,
+   "drive_s": 8362,
+   "lat": 10.087,
+   "lon": 77.06009,
+   "name": "Munnar",
+   "straight_km": 90.5
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 13242,
+   "drive_s": 1352,
+   "iata": "ITM",
+   "lat": 34.78085,
+   "lon": 135.44083,
+   "name": "Osaka Itami International Airport",
+   "size": "large",
+   "straight_km": 11.2
+  },
+  {
+   "drive_m": 40319,
+   "drive_s": 3113,
+   "iata": "UKB",
+   "lat": 34.6328,
+   "lon": 135.224,
+   "name": "Kobe Airport",
+   "size": "large",
+   "straight_km": 26.3
+  },
+  {
+   "drive_m": 51582,
+   "drive_s": 3634,
+   "iata": "KIX",
+   "lat": 34.4273,
+   "lon": 135.244,
+   "name": "Kansai International Airport",
+   "size": "large",
+   "straight_km": 37.9
+  }
+ ],
+ "area": "",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 34.69376,
+ "lon": 135.50145,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Things to See Between Kyoto and Osaka",
+   "item": "Osaka",
+   "kind": "between",
+   "path": "/between/kyoto-and-osaka",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Stops Between Osaka and Hiroshima",
+   "item": "Osaka",
+   "kind": "between",
+   "path": "/between/osaka-and-hiroshima",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Places to Stop Between Tokyo and Osaka",
+   "item": "Osaka",
+   "kind": "between",
+   "path": "/between/tokyo-and-osaka",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Osaka",
+ "osm": [
+  "relation:358674"
+ ],
+ "path": "/places/osaka",
+ "slug": "osaka",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 31604,
+   "drive_s": 2378,
+   "lat": 34.68454,
+   "lon": 135.80484,
+   "name": "Nara",
+   "straight_km": 27.8
+  },
+  {
+   "drive_m": 50223,
+   "drive_s": 3579,
+   "lat": 35.01158,
+   "lon": 135.76814,
+   "name": "Kyoto",
+   "straight_km": 42.9
+  }
+ ]
+}

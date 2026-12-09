@@ -1,0 +1,76 @@
+{
+ "airports": [
+  {
+   "drive_m": 24565,
+   "drive_s": 1909,
+   "iata": "RSD",
+   "lat": 24.89165,
+   "lon": -76.1776,
+   "name": "Rock Sound International Airport",
+   "size": "medium",
+   "straight_km": 22.3
+  },
+  {
+   "drive_m": 31417,
+   "drive_s": 2520,
+   "iata": "GHB",
+   "lat": 25.2847,
+   "lon": -76.331,
+   "name": "Governor's Harbour Airport",
+   "size": "medium",
+   "straight_km": 29.4
+  },
+  {
+   "iata": "ATC",
+   "lat": 24.6294,
+   "lon": -75.6738,
+   "name": "Arthur's Town Airport",
+   "size": "medium",
+   "straight_km": 69.0
+  }
+ ],
+ "area": "",
+ "country": "Bahamas",
+ "kind": "places",
+ "lat": 25.08845,
+ "lon": -76.13458,
+ "mentions": [
+  {
+   "best_season": "December to April is dry and warm. Summer is hotter, with storm risk later in the season.",
+   "h1": "Best Places to Visit in Bahamas for Couples",
+   "item": "Eleuthera",
+   "kind": "best-places",
+   "path": "/best-places/bahamas-for-couples",
+   "role": "list",
+   "why": "A long, quiet island with empty beaches and the Glass Window Bridge viewpoint."
+  },
+  {
+   "best_season": "December to April for warm, dry days and calmer seas.",
+   "h1": "Best Places to Visit in Bahamas with Kids",
+   "item": "Eleuthera",
+   "kind": "best-places",
+   "path": "/best-places/bahamas-with-kids",
+   "role": "list",
+   "why": "Quiet beaches and tide pools with plenty of space to spread out."
+  }
+ ],
+ "name": "Eleuthera",
+ "osm": [
+  "relation:17135479"
+ ],
+ "path": "/places/eleuthera",
+ "slug": "eleuthera",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:25+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

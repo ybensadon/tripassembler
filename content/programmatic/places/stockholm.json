@@ -1,0 +1,114 @@
+{
+ "airports": [
+  {
+   "drive_m": 10531,
+   "drive_s": 1248,
+   "iata": "BMA",
+   "lat": 59.3544,
+   "lon": 17.9417,
+   "name": "Stockholm-Bromma Airport",
+   "size": "medium",
+   "straight_km": 8.0
+  },
+  {
+   "drive_m": 42125,
+   "drive_s": 2501,
+   "iata": "ARN",
+   "lat": 59.64849,
+   "lon": 17.92883,
+   "name": "Stockholm-Arlanda Airport",
+   "size": "large",
+   "straight_km": 36.8
+  },
+  {
+   "drive_m": 107555,
+   "drive_s": 5620,
+   "iata": "VST",
+   "lat": 59.5894,
+   "lon": 16.6336,
+   "name": "Stockholm Västerås Airport",
+   "size": "large",
+   "straight_km": 86.4
+  }
+ ],
+ "area": "Stockholm County",
+ "country": "Sweden",
+ "kind": "places",
+ "lat": 59.32512,
+ "lon": 18.07109,
+ "mentions": [
+  {
+   "best_season": "June to August for long days; winter for northern lights.",
+   "h1": "Best Places in Sweden for Nature Lovers",
+   "item": "Stockholm Archipelago",
+   "kind": "best-places",
+   "path": "/best-places/sweden-for-nature-lovers",
+   "role": "list",
+   "why": "Thousands of islands."
+  },
+  {
+   "best_season": "December is dark and cold, with Lucia celebrations and Christmas markets.",
+   "h1": "Best Places to Visit in Sweden in December",
+   "item": "Stockholm",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-december",
+   "role": "list",
+   "why": "Christmas markets in Gamla Stan."
+  },
+  {
+   "best_season": "June to August brings long days and the midsummer festival.",
+   "h1": "Best Places to Visit in Sweden in Summer",
+   "item": "Stockholm Archipelago",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-summer",
+   "role": "list",
+   "why": "Island hopping by ferry among thousands of islands."
+  },
+  {
+   "best_season": "December to March for snow, northern lights and Christmas markets.",
+   "h1": "Best Places to Visit in Sweden in Winter",
+   "item": "Stockholm",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-winter",
+   "role": "list",
+   "why": "Christmas markets."
+  },
+  {
+   "best_season": "June to August for long days.",
+   "h1": "Best Places in Sweden with Kids",
+   "item": "Stockholm",
+   "kind": "best-places",
+   "path": "/best-places/sweden-with-kids",
+   "role": "list",
+   "why": "Skansen and Junibacken."
+  },
+  {
+   "best_season": "May to September for long days and lake views.",
+   "h1": "Where to Stop Between Stockholm and Copenhagen",
+   "item": "Stockholm",
+   "kind": "between",
+   "path": "/between/stockholm-and-copenhagen",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Stockholm",
+ "osm": [
+  "node:25929985"
+ ],
+ "path": "/places/stockholm",
+ "slug": "stockholm",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

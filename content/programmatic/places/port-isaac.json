@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 35197,
+   "drive_s": 2093,
+   "iata": "NQY",
+   "lat": 50.4406,
+   "lon": -4.99541,
+   "name": "Cornwall Airport Newquay",
+   "size": "medium",
+   "straight_km": 20.7
+  },
+  {
+   "drive_m": 119293,
+   "drive_s": 5607,
+   "iata": "EXT",
+   "lat": 50.73426,
+   "lon": -3.41398,
+   "name": "Exeter International Airport",
+   "size": "medium",
+   "straight_km": 101.0
+  },
+  {
+   "drive_m": 308533,
+   "drive_s": 13608,
+   "iata": "CWL",
+   "lat": 51.3967,
+   "lon": -3.34333,
+   "name": "Cardiff International Airport",
+   "size": "large",
+   "straight_km": 137.1
+  }
+ ],
+ "area": "England",
+ "country": "United Kingdom",
+ "kind": "places",
+ "lat": 50.59388,
+ "lon": -4.82999,
+ "mentions": [
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places in Cornwall for Couples",
+   "item": "Port Isaac",
+   "kind": "best-places",
+   "path": "/best-places/cornwall-for-couples",
+   "role": "list",
+   "why": "Cliff walks and a fishing harbor."
+  },
+  {
+   "best_season": "Spring and autumn, when many beaches lift their summer dog bans.",
+   "h1": "Best Places in Cornwall with Pets",
+   "item": "Port Isaac",
+   "kind": "best-places",
+   "path": "/best-places/cornwall-with-pets",
+   "role": "list",
+   "why": "Coast walks from a tiny harbor."
+  }
+ ],
+ "name": "Port Isaac",
+ "osm": [
+  "node:280487798"
+ ],
+ "path": "/places/port-isaac",
+ "slug": "port-isaac",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:09+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

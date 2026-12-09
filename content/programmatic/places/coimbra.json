@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 101250,
+   "drive_s": 4852,
+   "iata": "VSE",
+   "lat": 40.7255,
+   "lon": -7.88899,
+   "name": "Aerodromo Goncalves Lobato (Viseu Airport)",
+   "size": "medium",
+   "straight_km": 73.2
+  },
+  {
+   "drive_m": 131608,
+   "drive_s": 5705,
+   "iata": "OPO",
+   "lat": 41.2481,
+   "lon": -8.68139,
+   "name": "Francisco de Sá Carneiro Airport",
+   "size": "large",
+   "straight_km": 117.2
+  },
+  {
+   "drive_m": 171557,
+   "drive_s": 7681,
+   "iata": "VRL",
+   "lat": 41.2743,
+   "lon": -7.72047,
+   "name": "Vila Real Airport",
+   "size": "medium",
+   "straight_km": 132.4
+  }
+ ],
+ "area": "",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 40.21119,
+ "lon": -8.42915,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in Portugal for First Timers",
+   "item": "Coimbra",
+   "kind": "best-places",
+   "path": "/best-places/portugal-for-first-timers",
+   "role": "list",
+   "why": "An old university town above the Mondego river."
+  },
+  {
+   "best_season": "April to October for warm, mostly dry days.",
+   "h1": "Lisbon to Porto Road Trip Stops",
+   "item": "Coimbra",
+   "kind": "between",
+   "path": "/between/lisbon-and-porto",
+   "role": "stop",
+   "why": "An old university on a hill."
+  }
+ ],
+ "name": "Coimbra",
+ "osm": [
+  "relation:5379538"
+ ],
+ "path": "/places/coimbra",
+ "slug": "coimbra",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 118877,
+   "drive_s": 4997,
+   "lat": 41.15022,
+   "lon": -8.61035,
+   "name": "Porto",
+   "straight_km": 105.5
+  },
+  {
+   "drive_m": 178196,
+   "drive_s": 8286,
+   "lat": 41.19105,
+   "lon": -7.546,
+   "name": "Douro Valley",
+   "straight_km": 132.0
+  },
+  {
+   "drive_m": 215012,
+   "drive_s": 8831,
+   "lat": 38.83554,
+   "lon": -9.35224,
+   "name": "Sintra",
+   "straight_km": 172.2
+  }
+ ]
+}

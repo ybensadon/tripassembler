@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 15046,
+   "drive_s": 1044,
+   "iata": "XSP",
+   "lat": 1.41555,
+   "lon": 103.86673,
+   "name": "Seletar Airport",
+   "size": "medium",
+   "straight_km": 8.2
+  },
+  {
+   "drive_m": 37716,
+   "drive_s": 2462,
+   "iata": "SIN",
+   "lat": 1.35019,
+   "lon": 103.994,
+   "name": "Singapore Changi Airport",
+   "size": "large",
+   "straight_km": 23.0
+  },
+  {
+   "drive_m": 40549,
+   "drive_s": 2538,
+   "iata": "JHB",
+   "lat": 1.64131,
+   "lon": 103.67,
+   "name": "Senai International Airport",
+   "size": "large",
+   "straight_km": 29.8
+  }
+ ],
+ "area": "",
+ "country": "Singapore",
+ "kind": "places",
+ "lat": 1.40371,
+ "lon": 103.79404,
+ "mentions": [
+  {
+   "best_season": "Any time of year. Expect heat and short showers, and plan indoor breaks.",
+   "h1": "Best Places to Visit in Singapore for First Timers",
+   "item": "Singapore Zoo",
+   "kind": "best-places",
+   "path": "/best-places/singapore-for-first-timers",
+   "role": "list",
+   "why": "Open, leafy enclosures and a night safari next door."
+  },
+  {
+   "best_season": "Year-round; February to April can be a little drier.",
+   "h1": "Best Places in Singapore with Kids",
+   "item": "Singapore Zoo",
+   "kind": "best-places",
+   "path": "/best-places/singapore-with-kids",
+   "role": "list",
+   "why": "Open exhibits and a night safari next door."
+  }
+ ],
+ "name": "Singapore Zoo",
+ "osm": [
+  "way:262885931"
+ ],
+ "path": "/places/singapore-zoo",
+ "slug": "singapore-zoo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

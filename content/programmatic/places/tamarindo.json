@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 68384,
+   "drive_s": 5802,
+   "iata": "NOB",
+   "lat": 9.97649,
+   "lon": -85.653,
+   "name": "Nosara Airport",
+   "size": "medium",
+   "straight_km": 41.2
+  },
+  {
+   "drive_m": 64630,
+   "drive_s": 5013,
+   "iata": "LIR",
+   "lat": 10.5933,
+   "lon": -85.5444,
+   "name": "Daniel Oduber Quirós International Airport",
+   "size": "large",
+   "straight_km": 46.0
+  },
+  {
+   "drive_m": 242004,
+   "drive_s": 14834,
+   "iata": "FON",
+   "lat": 10.46931,
+   "lon": -84.57907,
+   "name": "La Fortuna Arenal Airport",
+   "size": "medium",
+   "straight_km": 139.2
+  }
+ ],
+ "area": "Santa Cruz",
+ "country": "Costa Rica",
+ "kind": "places",
+ "lat": 10.29841,
+ "lon": -85.83995,
+ "mentions": [
+  {
+   "best_season": "December to April is the dry season on the Pacific coast.",
+   "h1": "Best Places in Costa Rica for Beaches",
+   "item": "Tamarindo",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-beaches",
+   "role": "list",
+   "why": "A lively beach town."
+  },
+  {
+   "best_season": "December to April is the dry season.",
+   "h1": "Best Places to Visit in Costa Rica for First Timers",
+   "item": "Tamarindo",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-first-timers",
+   "role": "list",
+   "why": "A beach town with surf lessons, easy tours and plenty of places to stay."
+  },
+  {
+   "best_season": "December is the start of the dry season on the Pacific side, though the Caribbean coast can stay wet.",
+   "h1": "Best Places to Visit in Costa Rica in December",
+   "item": "Tamarindo",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-in-december",
+   "role": "list",
+   "why": "A lively surf and beach town."
+  },
+  {
+   "best_season": "December to April is dry; June to August also works with afternoon showers.",
+   "h1": "Best Places to Visit in Costa Rica with Kids",
+   "item": "Tamarindo",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-with-kids",
+   "role": "list",
+   "why": "Surf lessons on gentle waves and easy beach days."
+  }
+ ],
+ "name": "Tamarindo",
+ "osm": [
+  "relation:6411126"
+ ],
+ "path": "/places/tamarindo",
+ "slug": "tamarindo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

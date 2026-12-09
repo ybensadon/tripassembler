@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 104427,
+   "drive_s": 5945,
+   "iata": "JCL",
+   "lat": 48.94817,
+   "lon": 14.42832,
+   "name": "České Budějovice South Bohemian Airport",
+   "size": "large",
+   "straight_km": 79.1
+  },
+  {
+   "drive_m": 124341,
+   "drive_s": 6501,
+   "iata": "BRQ",
+   "lat": 49.15128,
+   "lon": 16.69397,
+   "name": "Brno-Tuřany Airport",
+   "size": "medium",
+   "straight_km": 90.3
+  },
+  {
+   "drive_m": 121492,
+   "drive_s": 7176,
+   "iata": "PED",
+   "lat": 50.01505,
+   "lon": 15.73981,
+   "name": "Pardubice Airport",
+   "size": "large",
+   "straight_km": 94.6
+  }
+ ],
+ "area": "Vysočina Region",
+ "country": "Czech Republic",
+ "kind": "places",
+ "lat": 49.18477,
+ "lon": 15.45248,
+ "mentions": [
+  {
+   "best_season": "May to September for gardens and wine towns.",
+   "h1": "Stops Between Prague and Budapest",
+   "item": "Telč",
+   "kind": "between",
+   "path": "/between/prague-and-budapest",
+   "role": "stop",
+   "why": "A Renaissance square lined with colorful houses."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Places to Stop Between Prague and Vienna",
+   "item": "Telč",
+   "kind": "between",
+   "path": "/between/vienna-and-prague",
+   "role": "stop",
+   "why": "A Renaissance square."
+  }
+ ],
+ "name": "Telč",
+ "osm": [
+  "relation:441173"
+ ],
+ "path": "/places/telc",
+ "slug": "telc",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 160955,
+   "drive_s": 7268,
+   "lat": 50.08747,
+   "lon": 14.42125,
+   "name": "Prague",
+   "straight_km": 124.9
+  },
+  {
+   "drive_m": 154054,
+   "drive_s": 8741,
+   "lat": 48.20835,
+   "lon": 16.3725,
+   "name": "Vienna",
+   "straight_km": 127.9
+  }
+ ]
+}

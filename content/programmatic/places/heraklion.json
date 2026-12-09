@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 5475,
+   "drive_s": 484,
+   "iata": "HER",
+   "lat": 35.3397,
+   "lon": 25.1803,
+   "name": "Heraklion International Nikos Kazantzakis Airport",
+   "size": "large",
+   "straight_km": 4.3
+  },
+  {
+   "drive_m": 126733,
+   "drive_s": 8098,
+   "iata": "JSH",
+   "lat": 35.2161,
+   "lon": 26.1013,
+   "name": "Sitia Airport",
+   "size": "medium",
+   "straight_km": 88.9
+  },
+  {
+   "drive_m": 147220,
+   "drive_s": 9512,
+   "iata": "CHQ",
+   "lat": 35.53121,
+   "lon": 24.15067,
+   "name": "Chania International Airport",
+   "size": "large",
+   "straight_km": 91.6
+  }
+ ],
+ "area": "Region of Crete",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 35.33908,
+ "lon": 25.13328,
+ "mentions": [
+  {
+   "best_season": "May, June, September and October for warm sea and comfortable sightseeing.",
+   "h1": "Where to Go in Crete for First Timers",
+   "item": "Heraklion",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-first-timers",
+   "role": "list",
+   "why": "The archaeological museum and a lively center."
+  },
+  {
+   "best_season": "June to September for the beach towns.",
+   "h1": "Where to Go in Crete for Nightlife",
+   "item": "Heraklion",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-nightlife",
+   "role": "list",
+   "why": "The island's biggest city, with student bars and late cafés in the centre."
+  }
+ ],
+ "name": "Heraklion",
+ "osm": [
+  "node:29438069"
+ ],
+ "path": "/places/heraklion",
+ "slug": "heraklion",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:25+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 145986,
+   "drive_s": 8107,
+   "iata": "KUT",
+   "lat": 42.17745,
+   "lon": 42.48535,
+   "name": "David the Builder Kutaisi International Airport",
+   "size": "large",
+   "straight_km": 83.1
+  },
+  {
+   "drive_m": 213341,
+   "drive_s": 12567,
+   "iata": "LWN",
+   "lat": 40.7504,
+   "lon": 43.8593,
+   "name": "Shirak International Airport",
+   "size": "large",
+   "straight_km": 127.6
+  },
+  {
+   "drive_m": 175547,
+   "drive_s": 9378,
+   "iata": "TBS",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "name": "Tbilisi International Airport",
+   "size": "large",
+   "straight_km": 131.7
+  }
+ ],
+ "area": "Samtskhe-Javakheti",
+ "country": "Georgia",
+ "kind": "places",
+ "lat": 41.84124,
+ "lon": 43.38387,
+ "mentions": [
+  {
+   "best_season": "June to September for the high mountains; May and October for the lowlands.",
+   "h1": "Best Places in Georgia for Nature Lovers",
+   "item": "Borjomi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-nature-lovers",
+   "role": "list",
+   "why": "Forest parks and mineral springs."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Visit Between Tbilisi and Batumi",
+   "item": "Borjomi",
+   "kind": "between",
+   "path": "/between/tbilisi-and-batumi",
+   "role": "stop",
+   "why": "A spa park and mineral springs."
+  }
+ ],
+ "name": "Borjomi",
+ "osm": [
+  "relation:17409709"
+ ],
+ "path": "/places/borjomi",
+ "slug": "borjomi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 126211,
+   "drive_s": 7524,
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "straight_km": 75.5
+  },
+  {
+   "drive_m": 158961,
+   "drive_s": 8092,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 118.7
+  },
+  {
+   "drive_m": 257191,
+   "drive_s": 13982,
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Kazbegi",
+   "straight_km": 137.7
+  }
+ ]
+}

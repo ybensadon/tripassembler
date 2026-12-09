@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 10015,
+   "drive_s": 960,
+   "iata": "PEG",
+   "lat": 43.0959,
+   "lon": 12.5132,
+   "name": "Perugia San Francesco d'Assisi – Umbria International Airport",
+   "size": "large",
+   "straight_km": 8.7
+  },
+  {
+   "drive_m": 117253,
+   "drive_s": 6046,
+   "iata": "AOI",
+   "lat": 43.6163,
+   "lon": 13.3623,
+   "name": "Marche Airport",
+   "size": "medium",
+   "straight_km": 85.6
+  },
+  {
+   "drive_m": 175407,
+   "drive_s": 10088,
+   "iata": "RMI",
+   "lat": 44.02002,
+   "lon": 12.6122,
+   "name": "Federico Fellini International Airport",
+   "size": "large",
+   "straight_km": 105.5
+  }
+ ],
+ "area": "Umbria",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 43.0712,
+ "lon": 12.61467,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Best Places to Visit in Umbria",
+   "item": "Assisi",
+   "kind": "best-places",
+   "path": "/best-places/umbria",
+   "role": "list",
+   "why": "The basilica of St. Francis."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "What to See Between Assisi and Rome",
+   "item": "Assisi",
+   "kind": "between",
+   "path": "/between/rome-and-assisi",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Assisi",
+ "osm": [
+  "relation:42284"
+ ],
+ "path": "/places/assisi",
+ "slug": "assisi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 120665,
+   "drive_s": 7183,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Siena",
+   "straight_km": 93.7
+  },
+  {
+   "drive_m": 120665,
+   "drive_s": 7183,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Tuscany",
+   "straight_km": 93.7
+  },
+  {
+   "drive_m": 183124,
+   "drive_s": 8917,
+   "lat": 41.89332,
+   "lon": 12.48293,
+   "name": "Rome",
+   "straight_km": 131.4
+  }
+ ]
+}

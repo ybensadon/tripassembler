@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 35797,
+   "drive_s": 1819,
+   "iata": "LJU",
+   "lat": 46.2237,
+   "lon": 14.4576,
+   "name": "Ljubljana Jože Pučnik Airport",
+   "size": "large",
+   "straight_km": 31.2
+  },
+  {
+   "drive_m": 82689,
+   "drive_s": 3802,
+   "iata": "KLU",
+   "lat": 46.6425,
+   "lon": 14.3377,
+   "name": "Klagenfurt Airport",
+   "size": "large",
+   "straight_km": 35.1
+  },
+  {
+   "drive_m": 173223,
+   "drive_s": 6954,
+   "iata": "TRS",
+   "lat": 45.82786,
+   "lon": 13.46667,
+   "name": "Trieste Airport",
+   "size": "large",
+   "straight_km": 77.9
+  }
+ ],
+ "area": "",
+ "country": "Slovenia",
+ "kind": "places",
+ "lat": 46.36842,
+ "lon": 14.11006,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in the Balkans",
+   "item": "Lake Bled",
+   "kind": "best-places",
+   "path": "/best-places/balkans",
+   "role": "list",
+   "why": "A lake with an island church."
+  },
+  {
+   "best_season": "January is cold and quiet, with ski resorts in full season.",
+   "h1": "Best Places to Visit in Eastern Europe in January",
+   "item": "Lake Bled",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-in-january",
+   "role": "list",
+   "why": "Snow on the lake and castle."
+  },
+  {
+   "best_season": "May to October for mountain views. December brings Advent markets.",
+   "h1": "Things to See Between Ljubljana and Lake Bled",
+   "item": "Lake Bled",
+   "kind": "between",
+   "path": "/between/ljubljana-and-lake-bled",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Lake Bled",
+ "osm": [
+  "node:862116228"
+ ],
+ "path": "/places/lake-bled",
+ "slug": "lake-bled",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 55585,
+   "drive_s": 2611,
+   "lat": 46.05003,
+   "lon": 14.50693,
+   "name": "Ljubljana",
+   "straight_km": 46.8
+  },
+  {
+   "drive_m": 225580,
+   "drive_s": 10537,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 135.4
+  },
+  {
+   "drive_m": 196099,
+   "drive_s": 8180,
+   "lat": 45.8131,
+   "lon": 15.97728,
+   "name": "Zagreb",
+   "straight_km": 156.7
+  }
+ ]
+}

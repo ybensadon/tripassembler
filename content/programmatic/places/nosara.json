@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 3509,
+   "drive_s": 514,
+   "iata": "NOB",
+   "lat": 9.97649,
+   "lon": -85.653,
+   "name": "Nosara Airport",
+   "size": "medium",
+   "straight_km": 2.8
+  },
+  {
+   "drive_m": 93719,
+   "drive_s": 8309,
+   "iata": "LIR",
+   "lat": 10.5933,
+   "lon": -85.5444,
+   "name": "Daniel Oduber Quirós International Airport",
+   "size": "large",
+   "straight_km": 69.0
+  },
+  {
+   "drive_m": 246386,
+   "drive_s": 16990,
+   "iata": "FON",
+   "lat": 10.46931,
+   "lon": -84.57907,
+   "name": "La Fortuna Arenal Airport",
+   "size": "medium",
+   "straight_km": 127.1
+  }
+ ],
+ "area": "Nicoya",
+ "country": "Costa Rica",
+ "kind": "places",
+ "lat": 9.97837,
+ "lon": -85.6279,
+ "mentions": [
+  {
+   "best_season": "December to April is the dry season on the Pacific coast.",
+   "h1": "Best Places in Costa Rica for Beaches",
+   "item": "Nosara",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-beaches",
+   "role": "list",
+   "why": "Quiet surf beaches."
+  },
+  {
+   "best_season": "December is the start of the dry season on the Pacific side, though the Caribbean coast can stay wet.",
+   "h1": "Best Places to Visit in Costa Rica in December",
+   "item": "Nosara",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-in-december",
+   "role": "list",
+   "why": "Quieter surf beaches and yoga."
+  }
+ ],
+ "name": "Nosara",
+ "osm": [
+  "relation:6413263"
+ ],
+ "path": "/places/nosara",
+ "slug": "nosara",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

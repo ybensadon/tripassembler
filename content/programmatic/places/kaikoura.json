@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 136831,
+   "drive_s": 6959,
+   "iata": "BHE",
+   "lat": -41.5183,
+   "lon": 173.87,
+   "name": "Woodbourne Airport",
+   "size": "medium",
+   "straight_km": 99.3
+  },
+  {
+   "drive_m": 249416,
+   "drive_s": 13257,
+   "iata": "NSN",
+   "lat": -41.29671,
+   "lon": 173.22432,
+   "name": "Nelson Airport",
+   "size": "medium",
+   "straight_km": 128.4
+  },
+  {
+   "drive_m": 264099,
+   "drive_s": 21308,
+   "iata": "WLG",
+   "lat": -41.32684,
+   "lon": 174.80686,
+   "name": "Wellington International Airport",
+   "size": "large",
+   "straight_km": 151.5
+  }
+ ],
+ "area": "Canterbury",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -42.4006,
+ "lon": 173.68114,
+ "mentions": [
+  {
+   "best_season": "November to March for penguins, seabirds and calmer seas.",
+   "h1": "Best Places in New Zealand for Wildlife",
+   "item": "Kaikoura",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-wildlife",
+   "role": "list",
+   "why": "Whales, dolphins and seals."
+  },
+  {
+   "best_season": "December to March is summer, with long days for beaches, lakes and walks.",
+   "h1": "Best Places to Visit in New Zealand with Kids",
+   "item": "Kaikoura",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-with-kids",
+   "role": "list",
+   "why": "Seals on the rocks and boat trips to look for whales and dolphins."
+  }
+ ],
+ "name": "Kaikoura",
+ "osm": [
+  "node:205039578"
+ ],
+ "path": "/places/kaikoura",
+ "slug": "kaikoura",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 179722,
+   "drive_s": 9410,
+   "lat": -43.53095,
+   "lon": 172.63643,
+   "name": "Christchurch",
+   "straight_km": 151.7
+  },
+  {
+   "drive_m": 257988,
+   "drive_s": 20772,
+   "lat": -41.2888,
+   "lon": 174.77721,
+   "name": "Wellington",
+   "straight_km": 153.4
+  }
+ ]
+}

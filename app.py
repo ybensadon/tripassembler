@@ -4119,6 +4119,7 @@ def site_footer_html():
         '<li><a href="/best-places">Best places to visit</a></li>'
         '<li><a href="/between">Road trip stops</a></li>'
         '<li><a href="/where-to-stay">Where to stay</a></li>'
+        '<li><a href="/places">Places to visit</a></li>'
         f'<li><a href="{PLAN_HREF}">{PLAN_LABEL}</a></li>'
         '<li><a href="/saved">Saved trips</a></li></ul></div>'
         '<div><p class="site-footer-h">Site</p><ul>'
@@ -8242,10 +8243,16 @@ async def hosted_photo(name: str):
 def programmatic_sitemap_urls():
     """Verified programmatic pages by kind, plus their index and indexable hub pages.
 
-    Unverified pages and thin hubs never appear.
-    Returns {"best-places": [...], "between": [...], "where-to-stay": [...], "hubs": [...]}.
+    Unverified pages and thin hubs never appear. Indexable place pages and the /places hub too.
+    Returns {"best-places": [...], "between": [...], "where-to-stay": [...], "hubs": [...], "places": [...]}.
     """
-    out = {"best-places": [], "between": [], "where-to-stay": [], "hubs": []}
+    out = {"best-places": [], "between": [], "where-to-stay": [], "hubs": [], "places": []}
+    places = programmatic.places()
+    if places:
+        dates = [page_dates.for_programmatic("places", p["slug"]) for p in places]
+        out["hubs"].append({"loc": f"{BASE_URL}{programmatic.PLACES_PATH}", "lastmod": page_dates.max_iso(dates)})
+        for place, lastmod in zip(places, dates):
+            out["places"].append({"loc": f"{BASE_URL}{place['path']}", "lastmod": lastmod})
     for kind, (index_path, _label) in PG_INDEX.items():
         pages = programmatic.pages(kind)
         if not pages:
@@ -8263,7 +8270,7 @@ def programmatic_sitemap_urls():
     return out
 
 
-SITEMAP_PARTS = ("landing", "trips", "hubs", "best-places", "between", "where-to-stay")
+SITEMAP_PARTS = ("landing", "trips", "hubs", "best-places", "between", "where-to-stay", "places")
 
 
 def sitemap_groups():
@@ -8331,6 +8338,7 @@ def sitemap_groups():
         "best-places": programmatic_urls["best-places"],
         "between": programmatic_urls["between"],
         "where-to-stay": programmatic_urls["where-to-stay"],
+        "places": programmatic_urls["places"],
     }
 
 
@@ -8983,6 +8991,13 @@ def pg_json_ld(page, url):
     return _json_ld_script(item_list) + _json_ld_script(faq_page)
 
 
+def _pg_place_name(page, item):
+    """The item's name, as a plain link to its place page when that page is indexable."""
+    href = programmatic.place_link(page, item)
+    name = esc(item.get("name"))
+    return f'<a href="{esc(href)}">{name}</a>' if href else name
+
+
 def _pg_best_places_html(page):
     noun = page.get("criterion_noun") or "this trip"
     items = []
@@ -8990,7 +9005,7 @@ def _pg_best_places_html(page):
         area = ", ".join(bit for bit in (place.get("area"), page.get("country")) if bit and bit != place.get("name"))
         items.append(
             f'<li class="pg-item" id="place-{place["rank"]}"><span class="pg-num" aria-hidden="true">{place["rank"]}</span>'
-            f'<div><h3>{esc(place["name"])}</h3>'
+            f'<div><h3>{_pg_place_name(page, place)}</h3>'
             + (f'<p class="pg-area">{esc(area)}</p>' if area else "")
             + f'<p><strong>Why it fits {esc(noun)}:</strong> {esc(place["why"])}</p></div></li>'
         )
@@ -9052,7 +9067,7 @@ def _pg_route_html(page):
     start, end = page.get("start") or {}, page.get("end") or {}
     rows = [
         f'<li class="pg-item is-end"><span class="pg-num" aria-hidden="true">A</span>'
-        f'<div><h3>Start: {esc(start.get("name"))}</h3></div></li>'
+        f'<div><h3>Start: {_pg_place_name(page, start)}</h3></div></li>'
     ]
     stops = page.get("stops") or []
     for index, stop in enumerate(stops):
@@ -9065,7 +9080,7 @@ def _pg_route_html(page):
         area = ", ".join(bit for bit in (stop.get("area"),) if bit and bit != stop.get("name"))
         rows.append(
             f'<li class="pg-item" id="stop-{stop["order"]}"><span class="pg-num" aria-hidden="true">{stop["order"]}</span>'
-            f'<div><h3>{esc(stop["name"])}</h3>'
+            f'<div><h3>{_pg_place_name(page, stop)}</h3>'
             + (f'<p class="pg-area">{esc(area)}</p>' if area else "")
             + f'<p>{esc(stop["why"])}</p></div></li>'
         )
@@ -9077,7 +9092,7 @@ def _pg_route_html(page):
         )
     rows.append(
         f'<li class="pg-item is-end"><span class="pg-num" aria-hidden="true">B</span>'
-        f'<div><h3>End: {esc(end.get("name"))}</h3></div></li>'
+        f'<div><h3>End: {_pg_place_name(page, end)}</h3></div></li>'
     )
     return f'<ol class="pg-list pg-route">{"".join(rows)}</ol>'
 
@@ -9172,6 +9187,9 @@ def render_programmatic_page(page):
             + "</section>"
         )
     more = [_pg_link_list(related, "planner-links pg-related")] if related else []
+    stay_places = programmatic.stay_place_links(page)
+    place_guides = ('<section id="place-guides"><h2>Place guides</h2>'
+                    + _pg_link_list(stay_places, "planner-links pg-related") + "</section>") if stay_places else ""
     faqs = "".join(
         f"<h3>{esc(item['question'])}</h3><p>{esc(item['answer'])}</p>" for item in page.get("faqs") or []
     )
@@ -9189,6 +9207,7 @@ def render_programmatic_page(page):
         + '<article class="text-article">'
         + main
         + all_lists
+        + place_guides
         + '<section id="more"><h2>Related</h2>' + "".join(more) + "</section>"
         + '<section id="faq"><h2>Frequently asked questions</h2>' + faqs + "</section>"
         + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
@@ -9493,6 +9512,212 @@ async def where_to_stay_page(slug: str):
 @app.get("/where-to-stay/{slug}/page/{number:int}", response_class=HTMLResponse)
 async def where_to_stay_hub_page(slug: str, number: int):
     return _pg_paged_response("where-to-stay", slug, number)
+
+# ---- Place pages: /places and /places/{slug} ------------------------------------------
+
+PLACE_ROUTER_NOTE = "Road times are routing estimates from OSRM without traffic or breaks; airports are from OurAirports."
+
+
+def place_plan_href(place):
+    where = ", ".join(bit for bit in (place["name"], place.get("country")) if bit)
+    return "/?" + urlencode({"where": where}) + "#plan"
+
+
+def _place_title(place):
+    where = ", ".join(bit for bit in (place["name"], place.get("country")) if bit)
+    return f"{where}: When to Go and How to Get There | TripAssembler"
+
+
+def _place_meta(place):
+    count = len(programmatic.live_mentions(place))
+    where = ", ".join(bit for bit in (place["name"], place.get("country")) if bit)
+    text = (f"{where}: why it is on {count} of our lists and road trips, the best time to visit, "
+            "nearest airports, road times and places nearby.")
+    return text[:160]
+
+
+def _place_points(place):
+    points = [{"label": "A", "name": place["name"], "lat": place["lat"], "lng": place["lon"], "end": True}]
+    for index, (_km, other) in enumerate(programmatic.nearby_places(place), start=1):
+        points.append({"label": str(index), "name": other["name"], "lat": other["lat"], "lng": other["lon"]})
+    lngs = [p["lng"] for p in points]
+    if max(lngs) - min(lngs) > 180:
+        for p in points:
+            if p["lng"] < 0:
+                p["lng"] += 360
+    return {"points": points, "line": []}
+
+
+def _place_map_html(place):
+    payload = json.dumps(_place_points(place), ensure_ascii=True).replace("<", "\\u003c")
+    return (
+        f'<div class="pg-map" id="pg-map" role="region" aria-label="{esc("Map of " + place["name"])}"></div>'
+        f'<p class="pg-credit">{PG_OSM_CREDIT}Places geocoded with Nominatim.</p>'
+        f'<script type="application/json" id="pg-map-data">{payload}</script>'
+    )
+
+
+def _place_road(entry):
+    if not entry.get("drive_s"):
+        return ""
+    return (f"about {programmatic.duration_text(entry['drive_s'])} by road, "
+            f"{programmatic.distance_text(entry['drive_m'])}")
+
+
+def _place_getting_there(place):
+    parts = []
+    airports = place.get("airports") or []
+    if airports:
+        items = []
+        for a in airports:
+            road = _place_road(a)
+            line = f"<strong>{esc(a['name'])} ({esc(a['iata'])})</strong>, {esc(round(a['straight_km']))} km away in a straight line"
+            line += f", {esc(road)}" if road else ", no road route found (an island or a water crossing)"
+            items.append(f"<li>{line}</li>")
+        parts.append("<h3>Nearest airports</h3>" + f'<ul class="pg-facts">{"".join(items)}</ul>')
+    towns = [t for t in place.get("towns") or [] if t.get("drive_s")]
+    if towns:
+        items = "".join(f"<li><strong>From {esc(t['name'])}:</strong> {esc(_place_road(t))}</li>" for t in towns)
+        parts.append("<h3>Road times from nearby towns</h3>" + f'<ul class="pg-facts">{items}</ul>')
+    parts.append(f'<p class="pg-note">{esc(PLACE_ROUTER_NOTE)} Check bus and train timetables with the operator.</p>')
+    return "".join(parts)
+
+
+def place_json_ld(place, url):
+    data = {
+        "@context": "https://schema.org",
+        "@type": "TouristDestination",
+        "name": place["name"],
+        "url": url,
+        "geo": {"@type": "GeoCoordinates", "latitude": place["lat"], "longitude": place["lon"]},
+    }
+    if place.get("country"):
+        data["containedInPlace"] = {"@type": "Country", "name": place["country"]}
+    return _json_ld_script(data)
+
+
+def render_place_page(place):
+    url = BASE_URL + place["path"]
+    crumbs = programmatic.place_breadcrumbs(place)
+    plan_href = place_plan_href(place)
+    button = (
+        f'<a class="btn-pill btn-accent" href="{html.escape(plan_href, quote=True)}" '
+        'style="text-decoration:none;color:#fff">Plan a trip here →</a>'
+    )
+    mentions = programmatic.live_mentions(place)
+    location = programmatic.place_location_line(place)
+    where = programmatic.place_location_tail(place)
+    lede = (f"{location}. " if location else "") + (
+        f"It is on {len(mentions)} of our best-places lists and road trips. Here is why, when to go, "
+        "how to get there and what to pair it with."
+    )
+    blurbs = "".join(
+        f'<li><a href="{esc(m["path"])}">{esc(m["h1"])}</a>: {esc(m["why"])}</li>' for m in mentions if m.get("why")
+    )
+    best_time = programmatic.place_best_time(place)["text"]
+    best_time_html = f'<p class="pg-best-time">{esc(best_time)}</p>' if best_time else ""
+    nearby = programmatic.nearby_places(place)
+    nearby_html = "".join(
+        f'<li><a href="{esc(other["path"])}">{esc(other["name"])}</a>, about {esc(round(km))} km away</li>'
+        for km, other in nearby
+    )
+    on_pages = _pg_link_list([(m["path"], m["h1"]) for m in mentions] + programmatic.place_stay_links(place),
+                            "planner-links pg-related")
+    toc = [("about", "About"), ("map", "Map"), ("when", "When to go"), ("getting-there", "Getting there"),
+           ("nearby", "Nearby"), ("lists", "On these pages")]
+    body = (
+        '<section class="text-hero"><div class="wrap">'
+        + breadcrumb_nav_from(crumbs)
+        + f'<p class="eyebrow">{esc(where or programmatic.PLACES_LABEL)}</p>'
+        + f"<h1>{esc(place['name'])}</h1>"
+        + f'<p class="lede">{esc(lede)}</p>'
+        + page_dates.updated_line(page_dates.for_programmatic("places", place["slug"]))
+        + f'<p class="planner-cta">{button}</p>'
+        + "</div></section>"
+        + '<div class="text-layout pg-layout">'
+        + _toc_html(toc)
+        + '<article class="text-article">'
+        + f'<section id="about"><h2>Why it made our lists</h2><ul class="pg-facts">{blurbs}</ul></section>'
+        + '<section id="map"><h2>Map</h2>' + _place_map_html(place) + "</section>"
+        + '<section id="when"><h2>Best time to visit</h2>' + best_time_html + "</section>"
+        + '<section id="getting-there"><h2>How to get there</h2>' + _place_getting_there(place) + "</section>"
+        + f'<section id="nearby"><h2>Pair it with</h2><ul class="pg-facts">{nearby_html}</ul></section>'
+        + '<section id="lists"><h2>' + ("On these lists, road trips and where-to-stay guides"
+                                       if programmatic.place_stay_links(place) else "On these lists and road trips")
+        + "</h2>" + on_pages + "</section>"
+        + '<section id="start" class="planner-start"><h2>Plan a trip here</h2>'
+        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
+        + f"<p>{button}</p></section>"
+        + "</article>"
+        + '<aside><div class="aside-stack">'
+        + '<div class="aside-card is-dark"><small>AI trip planner</small>'
+        + f"Turn {esc(place['name'])} into a fresh, custom day-by-day plan."
+        + f'<a href="{html.escape(plan_href, quote=True)}" style="color:#fff">Plan it →</a></div>'
+        + '<div class="aside-card"><strong>How this page was made</strong>'
+        + "<p>Places were picked with AI for our lists and road trips, then matched to OpenStreetMap. "
+        + "Airports and road times were added from open data.</p>"
+        + '<a href="/ai-trip-planner">AI trip planner →</a></div>'
+        + "</div></aside>"
+        + "</div>"
+    )
+    head = (
+        _share_head(_place_title(place), _place_meta(place), url)
+        + place_json_ld(place, url)
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
+    robots = "" if programmatic.place_indexable(place) else _PG_ROBOTS
+    return site_shell(_place_title(place), body, head, TOC_SCRIPT + PG_MAP_SCRIPT, robots=robots)
+
+
+def render_places_hub():
+    url = BASE_URL + programmatic.PLACES_PATH
+    crumbs = [("Home", "/"), (programmatic.PLACES_LABEL, "")]
+    by_country = {}
+    for place in programmatic.places():
+        by_country.setdefault(place.get("country") or "Other", []).append((place["path"], place["name"]))
+    sections = "".join(
+        f'<h2 id="{esc(programmatic.slugify(country))}">{esc(country)}</h2>'
+        + _pg_link_list(sorted(items, key=lambda pair: pair[1].lower()), "planner-links pg-hub-list")
+        for country, items in sorted(by_country.items())
+    )
+    count = sum(len(items) for items in by_country.values())
+    title = "Places to Visit: When to Go and How to Get There | TripAssembler"
+    desc = (f"{count} places from our best-places lists and road trips, each with the best time to visit, "
+            "nearest airports, road times and places to pair it with.")[:160]
+    body = (
+        '<section class="text-hero"><div class="wrap">'
+        + breadcrumb_nav_from(crumbs)
+        + '<p class="eyebrow">Places</p>'
+        + f"<h1>{esc(programmatic.PLACES_LABEL)}</h1>"
+        + f'<p class="lede">{esc(desc)}</p>'
+        + "</div></section>"
+        + '<div class="text-layout pg-layout"><article class="text-article">'
+        + sections
+        + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
+        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p></section>'
+        + "</article></div>"
+    )
+    head = _share_head(title, desc, url) + breadcrumb_script(crumbs) + "\n"
+    return site_shell(title, body, head)
+
+
+@app.get("/places", response_class=HTMLResponse)
+async def places_hub():
+    return HTMLResponse(render_places_hub())
+
+
+@app.get("/places/{slug}", response_class=HTMLResponse)
+async def place_page(slug: str):
+    if slug != slug.lower():
+        return RedirectResponse(f"{programmatic.PLACES_PATH}/{slug.lower()}", status_code=301)
+    place = programmatic.get_place(slug)
+    if not place:
+        return HTMLResponse(render_not_found(), status_code=404)
+    response = HTMLResponse(render_place_page(place))
+    if not programmatic.place_indexable(place):
+        response.headers["X-Robots-Tag"] = _PG_ROBOTS
+    return response
 
 
 def plain_text(fragment):

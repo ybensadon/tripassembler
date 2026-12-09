@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 8119,
+   "drive_s": 917,
+   "iata": "LIN",
+   "lat": 45.4451,
+   "lon": 9.27674,
+   "name": "Milano Linate Airport",
+   "size": "large",
+   "straight_km": 7.1
+  },
+  {
+   "drive_m": 48350,
+   "drive_s": 3227,
+   "iata": "MXP",
+   "lat": 45.6306,
+   "lon": 8.72811,
+   "name": "Milan Malpensa International Airport",
+   "size": "large",
+   "straight_km": 40.4
+  },
+  {
+   "drive_m": 56740,
+   "drive_s": 3134,
+   "iata": "BGY",
+   "lat": 45.66936,
+   "lon": 9.70885,
+   "name": "Il Caravaggio International Airport",
+   "size": "large",
+   "straight_km": 46.4
+  }
+ ],
+ "area": "",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 45.46419,
+ "lon": 9.18963,
+ "mentions": [
+  {
+   "best_season": "April to October.",
+   "h1": "Milan to Lake Como Road Trip",
+   "item": "Milan",
+   "kind": "between",
+   "path": "/between/milan-and-lake-como",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Milan to Venice Road Trip",
+   "item": "Milan",
+   "kind": "between",
+   "path": "/between/milan-and-venice",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Milan",
+ "osm": [
+  "relation:44915"
+ ],
+ "path": "/places/milan",
+ "slug": "milan",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 71134,
+   "drive_s": 4416,
+   "lat": 45.93959,
+   "lon": 9.14936,
+   "name": "Lake Como",
+   "straight_km": 53.0
+  },
+  {
+   "drive_m": 229469,
+   "drive_s": 12037,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 128.5
+  },
+  {
+   "drive_m": 157452,
+   "drive_s": 7013,
+   "lat": 45.4425,
+   "lon": 10.98574,
+   "name": "Verona",
+   "straight_km": 140.1
+  }
+ ]
+}

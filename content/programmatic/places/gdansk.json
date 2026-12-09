@@ -1,0 +1,97 @@
+{
+ "airports": [
+  {
+   "drive_m": 12791,
+   "drive_s": 1209,
+   "iata": "GDN",
+   "lat": 54.3776,
+   "lon": 18.4662,
+   "name": "Gdańsk Lech Wałęsa Airport",
+   "size": "large",
+   "straight_km": 9.5
+  },
+  {
+   "drive_m": 197735,
+   "drive_s": 9828,
+   "iata": "KGD",
+   "lat": 54.89161,
+   "lon": 20.59856,
+   "name": "Khrabrovo Airport",
+   "size": "large",
+   "straight_km": 140.3
+  },
+  {
+   "drive_m": 175532,
+   "drive_s": 8091,
+   "iata": "BZG",
+   "lat": 53.0968,
+   "lon": 17.9777,
+   "name": "Ignacy Jan Paderewski Bydgoszcz Airport",
+   "size": "medium",
+   "straight_km": 147.7
+  }
+ ],
+ "area": "Pomeranian Voivodeship",
+ "country": "Poland",
+ "kind": "places",
+ "lat": 54.37069,
+ "lon": 18.61298,
+ "mentions": [
+  {
+   "best_season": "December is cold with snow possible and festive markets in the cities.",
+   "h1": "Best Places to Visit in Poland in December",
+   "item": "Gdansk",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-december",
+   "role": "list",
+   "why": "A Hanseatic old town market."
+  },
+  {
+   "best_season": "June to August for long days, lakes and the Baltic coast.",
+   "h1": "Best Places to Visit in Poland in Summer",
+   "item": "Gdańsk",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-summer",
+   "role": "list",
+   "why": "Old town and Baltic beaches."
+  },
+  {
+   "best_season": "December to February for snow and markets.",
+   "h1": "Best Places to Visit in Poland in Winter",
+   "item": "Gdańsk",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-winter",
+   "role": "list",
+   "why": "A Christmas market."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Warsaw and Gdansk",
+   "item": "Gdańsk",
+   "kind": "between",
+   "path": "/between/gdansk-and-warsaw",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Gdańsk",
+ "osm": [
+  "relation:2597485",
+  "relation:2723259"
+ ],
+ "path": "/places/gdansk",
+ "slug": "gdansk",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

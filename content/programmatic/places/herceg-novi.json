@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 27955,
+   "drive_s": 2540,
+   "iata": "TIV",
+   "lat": 42.4047,
+   "lon": 18.7233,
+   "name": "Tivat Airport",
+   "size": "medium",
+   "straight_km": 16.2
+  },
+  {
+   "drive_m": 31975,
+   "drive_s": 2904,
+   "iata": "DBV",
+   "lat": 42.56225,
+   "lon": 18.26554,
+   "name": "Dubrovnik Ruđer Bošković Airport",
+   "size": "large",
+   "straight_km": 25.4
+  },
+  {
+   "drive_m": 105782,
+   "drive_s": 8634,
+   "iata": "TGD",
+   "lat": 42.3594,
+   "lon": 19.2519,
+   "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+   "size": "large",
+   "straight_km": 59.6
+  }
+ ],
+ "area": "Herceg Novi Municipality",
+ "country": "Montenegro",
+ "kind": "places",
+ "lat": 42.45176,
+ "lon": 18.53675,
+ "mentions": [
+  {
+   "best_season": "June and September for warm water and fewer crowds.",
+   "h1": "Best Places in Montenegro for Beaches",
+   "item": "Herceg Novi",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-beaches",
+   "role": "list",
+   "why": "Coves at the bay entrance."
+  },
+  {
+   "best_season": "June to September for beach clubs and open-air bars.",
+   "h1": "Best Places in Montenegro for Nightlife",
+   "item": "Herceg Novi",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-nightlife",
+   "role": "list",
+   "why": "A relaxed seafront."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Dubrovnik and Kotor",
+   "item": "Herceg Novi",
+   "kind": "between",
+   "path": "/between/dubrovnik-and-kotor",
+   "role": "stop",
+   "why": "A town at the bay entrance."
+  }
+ ],
+ "name": "Herceg Novi",
+ "osm": [
+  "relation:2187904"
+ ],
+ "path": "/places/herceg-novi",
+ "slug": "herceg-novi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 30656,
+   "drive_s": 2842,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 19.5
+  },
+  {
+   "drive_m": 49570,
+   "drive_s": 3913,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 42.4
+  },
+  {
+   "drive_m": 155759,
+   "drive_s": 10960,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 115.6
+  }
+ ]
+}

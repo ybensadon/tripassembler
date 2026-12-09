@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 13622,
+   "drive_s": 1152,
+   "iata": "SVQ",
+   "lat": 37.418,
+   "lon": -5.89311,
+   "name": "Seville Airport",
+   "size": "large",
+   "straight_km": 9.6
+  },
+  {
+   "drive_m": 93273,
+   "drive_s": 4769,
+   "iata": "XRY",
+   "lat": 36.7446,
+   "lon": -6.06011,
+   "name": "Jerez Airport",
+   "size": "medium",
+   "straight_km": 71.8
+  },
+  {
+   "drive_m": 146429,
+   "drive_s": 6598,
+   "iata": "ODB",
+   "lat": 37.842,
+   "lon": -4.84888,
+   "name": "Córdoba Airport",
+   "size": "medium",
+   "straight_km": 112.9
+  }
+ ],
+ "area": "",
+ "country": "Spain",
+ "kind": "places",
+ "lat": 37.38863,
+ "lon": -5.99534,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Stops Between Madrid and Seville",
+   "item": "Seville",
+   "kind": "between",
+   "path": "/between/madrid-and-seville",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Stops Between Seville and Granada",
+   "item": "Seville",
+   "kind": "between",
+   "path": "/between/seville-and-granada",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Seville",
+ "osm": [
+  "relation:342563"
+ ],
+ "path": "/places/seville",
+ "slug": "seville",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 128226,
+   "drive_s": 6889,
+   "lat": 36.74213,
+   "lon": -5.16659,
+   "name": "Ronda",
+   "straight_km": 102.8
+  },
+  {
+   "drive_m": 212604,
+   "drive_s": 9578,
+   "lat": 36.76479,
+   "lon": -4.4422,
+   "name": "Málaga",
+   "straight_km": 154.3
+  },
+  {
+   "drive_m": 197350,
+   "drive_s": 8066,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "straight_km": 176.7
+  }
+ ]
+}

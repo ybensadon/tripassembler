@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 19472,
+   "drive_s": 1514,
+   "iata": "AYT",
+   "lat": 36.8987,
+   "lon": 30.8005,
+   "name": "Antalya International Airport",
+   "size": "large",
+   "straight_km": 8.8
+  },
+  {
+   "drive_m": 160235,
+   "drive_s": 8389,
+   "iata": "ISE",
+   "lat": 37.8554,
+   "lon": 30.3684,
+   "name": "Süleyman Demirel International Airport",
+   "size": "medium",
+   "straight_km": 111.7
+  },
+  {
+   "drive_m": 183807,
+   "drive_s": 11996,
+   "iata": "DNZ",
+   "lat": 37.7856,
+   "lon": 29.7013,
+   "name": "Çardak Airport",
+   "size": "medium",
+   "straight_km": 133.6
+  }
+ ],
+ "area": "Mediterranean Region",
+ "country": "Turkey",
+ "kind": "places",
+ "lat": 36.88657,
+ "lon": 30.70302,
+ "mentions": [
+  {
+   "best_season": "June to September for warm sea.",
+   "h1": "Best Places in Turkey for Beaches",
+   "item": "Antalya",
+   "kind": "best-places",
+   "path": "/best-places/turkey-for-beaches",
+   "role": "list",
+   "why": "City beaches and an old harbor in one place."
+  },
+  {
+   "best_season": "December to February is cold inland with snow, and mild on the south coast.",
+   "h1": "Best Places to Visit in Turkey in Winter",
+   "item": "Antalya",
+   "kind": "best-places",
+   "path": "/best-places/turkey-in-winter",
+   "role": "list",
+   "why": "Mild winter weather."
+  },
+  {
+   "best_season": "May, June and September bring warm sea water without the peak summer heat.",
+   "h1": "Best Places to Visit in Turkey with Kids",
+   "item": "Antalya",
+   "kind": "best-places",
+   "path": "/best-places/turkey-with-kids",
+   "role": "list",
+   "why": "Sandy beaches, a compact old harbor and waterfalls on the edge of the city."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Cappadocia and Antalya",
+   "item": "Antalya",
+   "kind": "between",
+   "path": "/between/antalya-and-cappadocia",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Antalya",
+ "osm": [
+  "node:428039517"
+ ],
+ "path": "/places/antalya",
+ "slug": "antalya",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:38+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

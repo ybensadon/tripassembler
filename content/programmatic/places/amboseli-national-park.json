@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 1503,
+   "drive_s": 242,
+   "iata": "ASV",
+   "lat": -2.64479,
+   "lon": 37.25292,
+   "name": "Amboseli Airport",
+   "size": "medium",
+   "straight_km": 1.9
+  },
+  {
+   "drive_m": 187849,
+   "drive_s": 11846,
+   "iata": "JRO",
+   "lat": -3.42705,
+   "lon": 37.07353,
+   "name": "Kilimanjaro International Airport",
+   "size": "large",
+   "straight_km": 89.2
+  },
+  {
+   "drive_m": 170561,
+   "drive_s": 11374,
+   "iata": "ARK",
+   "lat": -3.36779,
+   "lon": 36.6333,
+   "name": "Arusha Airport",
+   "size": "medium",
+   "straight_km": 104.9
+  }
+ ],
+ "area": "Kajiado County",
+ "country": "Kenya",
+ "kind": "places",
+ "lat": -2.64114,
+ "lon": 37.23623,
+ "mentions": [
+  {
+   "best_season": "June to October and January to February are the drier safari months.",
+   "h1": "Best Places to Visit in Kenya for Couples",
+   "item": "Amboseli National Park",
+   "kind": "best-places",
+   "path": "/best-places/kenya-for-couples",
+   "role": "list",
+   "why": "Elephants with Kilimanjaro rising behind them."
+  },
+  {
+   "best_season": "July to October for the migration; January to February is also dry.",
+   "h1": "Best Places to Visit in Kenya for Safari",
+   "item": "Amboseli National Park",
+   "kind": "best-places",
+   "path": "/best-places/kenya-for-wildlife",
+   "role": "list",
+   "why": "Elephants under Kilimanjaro."
+  }
+ ],
+ "name": "Amboseli National Park",
+ "osm": [
+  "relation:19372831"
+ ],
+ "path": "/places/amboseli-national-park",
+ "slug": "amboseli-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 217734,
+   "drive_s": 13951,
+   "lat": -1.289,
+   "lon": 36.81728,
+   "name": "Nairobi",
+   "straight_km": 157.4
+  }
+ ]
+}

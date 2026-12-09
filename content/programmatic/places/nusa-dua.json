@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 12144,
+   "drive_s": 892,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 8.6
+  },
+  {
+   "drive_m": 160654,
+   "drive_s": 19374,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 115.9
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.80168,
+ "lon": 115.22393,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places in Bali for Beaches",
+   "item": "Nusa Dua",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-beaches",
+   "role": "list",
+   "why": "Calm water for swimming."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali with Kids",
+   "item": "Nusa Dua",
+   "kind": "best-places",
+   "path": "/best-places/bali-with-kids",
+   "role": "list",
+   "why": "Gentle beaches and resorts with kids' clubs."
+  }
+ ],
+ "name": "Nusa Dua",
+ "osm": [
+  "node:429572571"
+ ],
+ "path": "/places/nusa-dua",
+ "slug": "nusa-dua",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

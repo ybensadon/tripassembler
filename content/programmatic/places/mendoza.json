@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 34892,
+   "drive_s": 8472,
+   "iata": "AFA",
+   "lat": -34.5883,
+   "lon": -68.4039,
+   "name": "Suboficial Ay Santiago Germano Airport",
+   "size": "medium",
+   "straight_km": 29.9
+  },
+  {
+   "drive_m": 255850,
+   "drive_s": 18477,
+   "iata": "MDZ",
+   "lat": -32.8317,
+   "lon": -68.7929,
+   "name": "Governor Francisco Gabrielli International Airport",
+   "size": "large",
+   "straight_km": 196.4
+  },
+  {
+   "drive_m": 555581,
+   "drive_s": 33932,
+   "iata": "SCL",
+   "lat": -33.39025,
+   "lon": -70.7947,
+   "name": "Comodoro Arturo Merino Benítez International Airport",
+   "size": "large",
+   "straight_km": 232.8
+  }
+ ],
+ "area": "",
+ "country": "Argentina",
+ "kind": "places",
+ "lat": -34.59703,
+ "lon": -68.73048,
+ "mentions": [
+  {
+   "best_season": "Year-round in Buenos Aires; October to April for Patagonia and the lakes.",
+   "h1": "Best Places in Argentina for Digital Nomads",
+   "item": "Mendoza",
+   "kind": "best-places",
+   "path": "/best-places/argentina-for-digital-nomads",
+   "role": "list",
+   "why": "Wine country under the Andes."
+  },
+  {
+   "best_season": "December is early summer, good for Patagonia and the lakes, hot in the north.",
+   "h1": "Best Places to Visit in Argentina in December",
+   "item": "Mendoza",
+   "kind": "best-places",
+   "path": "/best-places/argentina-in-december",
+   "role": "list",
+   "why": "Vineyards under the Andes."
+  },
+  {
+   "best_season": "March to May and September to November for mild weather.",
+   "h1": "Where to Stop Between Buenos Aires and Mendoza",
+   "item": "Mendoza",
+   "kind": "between",
+   "path": "/between/buenos-aires-and-mendoza",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "November to March; the pass can close after snow in winter.",
+   "h1": "Santiago to Mendoza Road Trip",
+   "item": "Mendoza",
+   "kind": "between",
+   "path": "/between/santiago-and-mendoza",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Mendoza",
+ "osm": [
+  "relation:153540"
+ ],
+ "path": "/places/mendoza",
+ "slug": "mendoza",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:48+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

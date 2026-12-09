@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 97472,
+   "drive_s": 8595,
+   "iata": "PNT",
+   "lat": -51.67067,
+   "lon": -72.52908,
+   "name": "Lieutenant Julio Gallardo Airport",
+   "size": "medium",
+   "straight_km": 70.9
+  },
+  {
+   "drive_m": 267795,
+   "drive_s": 19535,
+   "iata": "FTE",
+   "lat": -50.28027,
+   "lon": -72.0534,
+   "name": "El Calafate - Commander Armando Tola International Airport",
+   "size": "medium",
+   "straight_km": 108.3
+  }
+ ],
+ "area": "Magallanes and Chilean Antarctica Region",
+ "country": "Chile",
+ "kind": "places",
+ "lat": -51.08272,
+ "lon": -72.92545,
+ "mentions": [
+  {
+   "best_season": "May to September is the dry season in the central Andes; December to March for Patagonia.",
+   "h1": "Best Places in the Andes for Hikers",
+   "item": "Torres del Paine National Park",
+   "kind": "best-places",
+   "path": "/best-places/andes-for-hikers",
+   "role": "list",
+   "why": "The W trek under granite towers."
+  },
+  {
+   "best_season": "December is early summer, with long days in Patagonia and warm weather in the center.",
+   "h1": "Best Places to Visit in Chile in December",
+   "item": "Torres del Paine National Park",
+   "kind": "best-places",
+   "path": "/best-places/chile-in-december",
+   "role": "list",
+   "why": "Trails under granite towers."
+  }
+ ],
+ "name": "Torres del Paine National Park",
+ "osm": [
+  "relation:1980641"
+ ],
+ "path": "/places/torres-del-paine-national-park",
+ "slug": "torres-del-paine-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

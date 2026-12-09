@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 159817,
+   "drive_s": 10596,
+   "iata": "ETM",
+   "lat": 29.72701,
+   "lon": 35.01412,
+   "name": "Ramon International Airport",
+   "size": "large",
+   "straight_km": 77.5
+  },
+  {
+   "drive_m": 138497,
+   "drive_s": 8077,
+   "iata": "AQJ",
+   "lat": 29.6116,
+   "lon": 35.0181,
+   "name": "King Hussein International Airport",
+   "size": "large",
+   "straight_km": 89.0
+  },
+  {
+   "drive_m": 190582,
+   "drive_s": 11645,
+   "iata": "TCP",
+   "lat": 29.5945,
+   "lon": 34.77575,
+   "name": "Taba International Airport",
+   "size": "medium",
+   "straight_km": 102.0
+  }
+ ],
+ "area": "",
+ "country": "Jordan",
+ "kind": "places",
+ "lat": 30.34977,
+ "lon": 35.37648,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November for mild weather.",
+   "h1": "Where to Stop Between Amman and Petra",
+   "item": "Petra",
+   "kind": "between",
+   "path": "/between/amman-and-petra",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and September to November; desert nights get cold in winter.",
+   "h1": "What to See Between Petra and Wadi Rum",
+   "item": "Petra",
+   "kind": "between",
+   "path": "/between/petra-and-wadi-rum",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Petra",
+ "osm": [
+  "way:424506592"
+ ],
+ "path": "/places/petra",
+ "slug": "petra",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 121528,
+   "drive_s": 8112,
+   "lat": 29.51752,
+   "lon": 35.38364,
+   "name": "Wadi Rum",
+   "straight_km": 92.5
+  },
+  {
+   "drive_m": 262563,
+   "drive_s": 15307,
+   "lat": 31.77885,
+   "lon": 35.22579,
+   "name": "Jerusalem",
+   "straight_km": 159.6
+  },
+  {
+   "drive_m": 238506,
+   "drive_s": 12425,
+   "lat": 31.95157,
+   "lon": 35.92396,
+   "name": "Amman",
+   "straight_km": 185.6
+  }
+ ]
+}

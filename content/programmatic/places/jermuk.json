@@ -1,0 +1,85 @@
+{
+ "airports": [
+  {
+   "drive_m": 212998,
+   "drive_s": 13510,
+   "iata": "LHL",
+   "lat": 39.88379,
+   "lon": 46.36314,
+   "name": "Lachin International Airport",
+   "size": "medium",
+   "straight_km": 59.3
+  },
+  {
+   "iata": "NAJ",
+   "lat": 39.1888,
+   "lon": 45.4584,
+   "name": "Nakhchivan International Airport",
+   "size": "large",
+   "straight_km": 74.5
+  },
+  {
+   "drive_m": 174473,
+   "drive_s": 10038,
+   "iata": "EVN",
+   "lat": 40.14894,
+   "lon": 44.39789,
+   "name": "Zvartnots International Airport",
+   "size": "large",
+   "straight_km": 113.8
+  }
+ ],
+ "area": "Vayots Dzor Province",
+ "country": "Armenia",
+ "kind": "places",
+ "lat": 39.83882,
+ "lon": 45.67126,
+ "mentions": [
+  {
+   "best_season": "June to September for the mountains. Late spring is greenest in the valleys.",
+   "h1": "Best Places to Hike in Armenia",
+   "item": "Jermuk",
+   "kind": "best-places",
+   "path": "/best-places/armenia-for-hikers",
+   "role": "list",
+   "why": "Waterfall and forest walks around a mountain spa town."
+  },
+  {
+   "best_season": "December to February is cold and snowy in the mountains, mild in Yerevan.",
+   "h1": "Best Places to Visit in Armenia in Winter",
+   "item": "Jermuk",
+   "kind": "best-places",
+   "path": "/best-places/armenia-in-winter",
+   "role": "list",
+   "why": "Mineral springs and snowy forests."
+  }
+ ],
+ "name": "Jermuk",
+ "osm": [
+  "way:177199402"
+ ],
+ "path": "/places/jermuk",
+ "slug": "jermuk",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 170142,
+   "drive_s": 9582,
+   "lat": 40.17771,
+   "lon": 44.51262,
+   "name": "Yerevan",
+   "straight_km": 105.6
+  }
+ ]
+}

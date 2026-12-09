@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 41556,
+   "drive_s": 3047,
+   "iata": "TBS",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "name": "Tbilisi International Airport",
+   "size": "large",
+   "straight_km": 27.7
+  },
+  {
+   "drive_m": 219303,
+   "drive_s": 12905,
+   "iata": "LWN",
+   "lat": 40.7504,
+   "lon": 43.8593,
+   "name": "Shirak International Airport",
+   "size": "large",
+   "straight_km": 141.5
+  },
+  {
+   "drive_m": 203028,
+   "drive_s": 11757,
+   "iata": "OGZ",
+   "lat": 43.2051,
+   "lon": 44.6066,
+   "name": "Vladikavkaz Beslan International Airport",
+   "size": "medium",
+   "straight_km": 151.4
+  }
+ ],
+ "area": "Mtskheta-Mtianeti",
+ "country": "Georgia",
+ "kind": "places",
+ "lat": 41.84629,
+ "lon": 44.71956,
+ "mentions": [
+  {
+   "best_season": "December is cold, with ski season starting in the Caucasus and mild days in Tbilisi.",
+   "h1": "Best Places to Visit in Georgia in December",
+   "item": "Mtskheta",
+   "kind": "best-places",
+   "path": "/best-places/georgia-in-december",
+   "role": "list",
+   "why": "Old churches close to Tbilisi."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Visit Between Tbilisi and Batumi",
+   "item": "Mtskheta",
+   "kind": "between",
+   "path": "/between/tbilisi-and-batumi",
+   "role": "stop",
+   "why": "Old churches at the meeting of two rivers."
+  },
+  {
+   "best_season": "June to September; snow can close the pass in winter.",
+   "h1": "Stops Between Tbilisi and Kazbegi",
+   "item": "Mtskheta",
+   "kind": "between",
+   "path": "/between/tbilisi-and-kazbegi",
+   "role": "stop",
+   "why": "An ancient capital with old churches."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tbilisi to Kutaisi Road Trip",
+   "item": "Mtskheta",
+   "kind": "between",
+   "path": "/between/tbilisi-and-kutaisi",
+   "role": "stop",
+   "why": "An old capital with ancient churches."
+  }
+ ],
+ "name": "Mtskheta",
+ "osm": [
+  "relation:8374155"
+ ],
+ "path": "/places/mtskheta",
+ "slug": "mtskheta",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:55+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 24970,
+   "drive_s": 1760,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 18.3
+  },
+  {
+   "drive_m": 130792,
+   "drive_s": 7944,
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Kazbegi",
+   "straight_km": 90.5
+  },
+  {
+   "drive_m": 200716,
+   "drive_s": 9745,
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "straight_km": 175.9
+  }
+ ]
+}

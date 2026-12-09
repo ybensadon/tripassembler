@@ -1,0 +1,139 @@
+{
+ "airports": [
+  {
+   "drive_m": 6740,
+   "drive_s": 539,
+   "iata": "TIV",
+   "lat": 42.4047,
+   "lon": 18.7233,
+   "name": "Tivat Airport",
+   "size": "medium",
+   "straight_km": 4.5
+  },
+  {
+   "drive_m": 75126,
+   "drive_s": 5694,
+   "iata": "TGD",
+   "lat": 42.3594,
+   "lon": 19.2519,
+   "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+   "size": "large",
+   "straight_km": 40.1
+  },
+  {
+   "drive_m": 62188,
+   "drive_s": 5714,
+   "iata": "DBV",
+   "lat": 42.56225,
+   "lon": 18.26554,
+   "name": "Dubrovnik Ruđer Bošković Airport",
+   "size": "large",
+   "straight_km": 44.2
+  }
+ ],
+ "area": "Kotor Municipality",
+ "country": "Montenegro",
+ "kind": "places",
+ "lat": 42.42492,
+ "lon": 18.77133,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in the Balkans",
+   "item": "Kotor",
+   "kind": "best-places",
+   "path": "/best-places/balkans",
+   "role": "list",
+   "why": "A walled town in a fjord-like bay."
+  },
+  {
+   "best_season": "June and September for warm water and fewer crowds.",
+   "h1": "Best Places in Montenegro for Beaches",
+   "item": "Kotor",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-beaches",
+   "role": "list",
+   "why": "The bay of Kotor."
+  },
+  {
+   "best_season": "May, June and September for warm days and fewer crowds.",
+   "h1": "Best Places in Montenegro for Couples",
+   "item": "Kotor",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-couples",
+   "role": "list",
+   "why": "An old town on the bay."
+  },
+  {
+   "best_season": "June to September for beach clubs and open-air bars.",
+   "h1": "Best Places in Montenegro for Nightlife",
+   "item": "Kotor",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-nightlife",
+   "role": "list",
+   "why": "Bars in the old town walls."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Dubrovnik and Kotor",
+   "item": "Kotor",
+   "kind": "between",
+   "path": "/between/dubrovnik-and-kotor",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "May to October for coastal swimming and open mountain roads.",
+   "h1": "Tirana to Kotor Road Trip",
+   "item": "Kotor",
+   "kind": "between",
+   "path": "/between/tirana-and-kotor",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Kotor",
+ "osm": [
+  "relation:18452118"
+ ],
+ "path": "/places/kotor",
+ "slug": "kotor",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 79784,
+   "drive_s": 6722,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 60.8
+  },
+  {
+   "drive_m": 186645,
+   "drive_s": 13478,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 128.8
+  },
+  {
+   "drive_m": 197830,
+   "drive_s": 15747,
+   "lat": 41.32838,
+   "lon": 19.81798,
+   "name": "Tirana",
+   "straight_km": 149.6
+  }
+ ]
+}

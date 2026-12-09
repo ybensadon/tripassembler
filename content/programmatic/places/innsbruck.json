@@ -1,0 +1,130 @@
+{
+ "airports": [
+  {
+   "drive_m": 3980,
+   "drive_s": 395,
+   "iata": "INN",
+   "lat": 47.26028,
+   "lon": 11.34389,
+   "name": "Innsbruck Airport",
+   "size": "large",
+   "straight_km": 3.7
+  },
+  {
+   "drive_m": 125481,
+   "drive_s": 6020,
+   "iata": "BZO",
+   "lat": 46.45925,
+   "lon": 11.32612,
+   "name": "Bolzano Airport",
+   "size": "medium",
+   "straight_km": 89.8
+  },
+  {
+   "drive_m": 186524,
+   "drive_s": 8446,
+   "iata": "FMM",
+   "lat": 47.98809,
+   "lon": 10.23825,
+   "name": "Memmingen Allgau Airport",
+   "size": "large",
+   "straight_km": 118.1
+  }
+ ],
+ "area": "Tyrol",
+ "country": "Austria",
+ "kind": "places",
+ "lat": 47.26543,
+ "lon": 11.39277,
+ "mentions": [
+  {
+   "best_season": "December brings Christmas markets and the start of the ski season.",
+   "h1": "Best Places to Visit in Austria in December",
+   "item": "Innsbruck",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-december",
+   "role": "list",
+   "why": "City markets with mountains behind."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Austria in Summer",
+   "item": "Innsbruck",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-summer",
+   "role": "list",
+   "why": "Alpine trails reached by cable car from the city."
+  },
+  {
+   "best_season": "December to March. December brings Christmas markets, January and February the best snow.",
+   "h1": "Best Places to Visit in Austria in Winter",
+   "item": "Innsbruck",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-winter",
+   "role": "list",
+   "why": "An alpine city with ski slopes reached by cable car from town."
+  },
+  {
+   "best_season": "June to September or winter for snow.",
+   "h1": "Best Places in Austria with Kids",
+   "item": "Innsbruck",
+   "kind": "best-places",
+   "path": "/best-places/austria-with-kids",
+   "role": "list",
+   "why": "The alpine zoo and cable cars into the mountains."
+  },
+  {
+   "best_season": "May to October; winter for snow.",
+   "h1": "Where to Stop Between Munich and Innsbruck",
+   "item": "Innsbruck",
+   "kind": "between",
+   "path": "/between/munich-and-innsbruck",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Innsbruck",
+ "osm": [
+  "relation:4835169"
+ ],
+ "path": "/places/innsbruck",
+ "slug": "innsbruck",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 144071,
+   "drive_s": 7115,
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "straight_km": 97.9
+  },
+  {
+   "drive_m": 187991,
+   "drive_s": 8161,
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "straight_km": 137.6
+  },
+  {
+   "drive_m": 254846,
+   "drive_s": 11460,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 168.7
+  }
+ ]
+}

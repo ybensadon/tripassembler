@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 72287,
+   "drive_s": 5461,
+   "iata": "BDU",
+   "lat": 69.0558,
+   "lon": 18.5404,
+   "name": "Bardufoss Airport",
+   "size": "medium",
+   "straight_km": 50.9
+  },
+  {
+   "drive_m": 391552,
+   "drive_s": 27874,
+   "iata": "ANX",
+   "lat": 69.29519,
+   "lon": 16.13938,
+   "name": "Andøya Airport, Andenes",
+   "size": "medium",
+   "straight_km": 51.9
+  },
+  {
+   "drive_m": 189086,
+   "drive_s": 11696,
+   "iata": "TOS",
+   "lat": 69.6833,
+   "lon": 18.9189,
+   "name": "Tromsø Airport",
+   "size": "large",
+   "straight_km": 70.8
+  }
+ ],
+ "area": "",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 69.30398,
+ "lon": 17.45908,
+ "mentions": [
+  {
+   "best_season": "Late June to early September for high trails, once the snow has melted.",
+   "h1": "Best Places in Norway for Hiking",
+   "item": "Senja",
+   "kind": "best-places",
+   "path": "/best-places/norway-for-hikers",
+   "role": "list",
+   "why": "Jagged peaks above the sea, with short, steep summit hikes."
+  },
+  {
+   "best_season": "June to August for fjords and hiking; winter for auroras.",
+   "h1": "Best Places in Norway for Nature Lovers",
+   "item": "Senja",
+   "kind": "best-places",
+   "path": "/best-places/norway-for-nature-lovers",
+   "role": "list",
+   "why": "A wild Arctic island."
+  }
+ ],
+ "name": "Senja",
+ "osm": [
+  "relation:4106830"
+ ],
+ "path": "/places/senja",
+ "slug": "senja",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 184225,
+   "drive_s": 11177,
+   "lat": 69.65163,
+   "lon": 18.95586,
+   "name": "Tromsø",
+   "straight_km": 70.0
+  },
+  {
+   "drive_m": 359310,
+   "drive_s": 21805,
+   "lat": 68.23217,
+   "lon": 14.5646,
+   "name": "Lofoten",
+   "straight_km": 166.7
+  }
+ ]
+}

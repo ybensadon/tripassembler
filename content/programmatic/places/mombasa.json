@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 16827,
+   "drive_s": 2048,
+   "iata": "MBA",
+   "lat": -4.03483,
+   "lon": 39.5942,
+   "name": "Moi International Airport",
+   "size": "large",
+   "straight_km": 8.3
+  },
+  {
+   "drive_m": 114519,
+   "drive_s": 6979,
+   "iata": "MYD",
+   "lat": -3.22931,
+   "lon": 40.1017,
+   "name": "Malindi International Airport",
+   "size": "medium",
+   "straight_km": 103.3
+  },
+  {
+   "drive_m": 171034,
+   "drive_s": 8643,
+   "iata": "TGT",
+   "lat": -5.09236,
+   "lon": 39.0712,
+   "name": "Tanga Airport",
+   "size": "medium",
+   "straight_km": 133.4
+  }
+ ],
+ "area": "Mombasa County",
+ "country": "Kenya",
+ "kind": "places",
+ "lat": -4.05052,
+ "lon": 39.66717,
+ "mentions": [
+  {
+   "best_season": "June to October for dry weather. Shoulder months can mean quieter parks.",
+   "h1": "Best Places to Visit in Kenya on a Budget",
+   "item": "Mombasa",
+   "kind": "best-places",
+   "path": "/best-places/kenya-on-a-budget",
+   "role": "list",
+   "why": "The Old Town and Fort Jesus, easy to see on foot."
+  },
+  {
+   "best_season": "June to October and January to February, the drier months.",
+   "h1": "Road Trip from Nairobi to Mombasa",
+   "item": "Mombasa",
+   "kind": "between",
+   "path": "/between/nairobi-and-mombasa",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Mombasa",
+ "osm": [
+  "node:44927060"
+ ],
+ "path": "/places/mombasa",
+ "slug": "mombasa",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

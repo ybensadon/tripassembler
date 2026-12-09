@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 211468,
+   "drive_s": 13243,
+   "iata": "TIU",
+   "lat": -44.3028,
+   "lon": 171.22501,
+   "name": "Timaru Airport",
+   "size": "medium",
+   "straight_km": 117.1
+  },
+  {
+   "drive_m": 490940,
+   "drive_s": 26241,
+   "iata": "HKK",
+   "lat": -42.7136,
+   "lon": 170.985,
+   "name": "Hokitika Airfield",
+   "size": "medium",
+   "straight_km": 119.5
+  },
+  {
+   "drive_m": 206769,
+   "drive_s": 12612,
+   "iata": "WKA",
+   "lat": -44.72209,
+   "lon": 169.24629,
+   "name": "Wanaka Airport",
+   "size": "medium",
+   "straight_km": 144.3
+  }
+ ],
+ "area": "Canterbury",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -43.595,
+ "lon": 170.14217,
+ "mentions": [
+  {
+   "best_season": "December to March for summer.",
+   "h1": "Best Places to Visit in New Zealand for First Timers",
+   "item": "Aoraki / Mount Cook",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-first-timers",
+   "role": "list",
+   "why": "The highest peak."
+  },
+  {
+   "best_season": "November to April for alpine tracks.",
+   "h1": "Best Places in New Zealand for Hikers",
+   "item": "Aoraki / Mount Cook",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-hikers",
+   "role": "list",
+   "why": "The Hooker Valley track to a glacier lake beneath the highest peak."
+  },
+  {
+   "best_season": "June to August is winter, with ski fields open and crisp, clear days in the mountains.",
+   "h1": "Best Places to Visit on the South Island in Winter",
+   "item": "Aoraki / Mount Cook",
+   "kind": "best-places",
+   "path": "/best-places/south-island-in-winter",
+   "role": "list",
+   "why": "Short valley walks below snowy peaks."
+  }
+ ],
+ "name": "Aoraki / Mount Cook",
+ "osm": [
+  "node:2625064349"
+ ],
+ "path": "/places/aoraki-mount-cook",
+ "slug": "aoraki-mount-cook",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 272790,
+   "drive_s": 15886,
+   "lat": -45.03219,
+   "lon": 168.661,
+   "name": "Queenstown",
+   "straight_km": 198.6
+  }
+ ]
+}

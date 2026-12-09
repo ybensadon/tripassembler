@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 5422,
+   "drive_s": 517,
+   "iata": "AEY",
+   "lat": 65.65657,
+   "lon": -18.07202,
+   "name": "Akureyri International Airport",
+   "size": "large",
+   "straight_km": 3.6
+  },
+  {
+   "drive_m": 112244,
+   "drive_s": 13404,
+   "iata": "GRY",
+   "lat": 66.5458,
+   "lon": -18.0173,
+   "name": "Grímsey Airport",
+   "size": "medium",
+   "straight_km": 95.9
+  },
+  {
+   "drive_m": 221726,
+   "drive_s": 11616,
+   "iata": "VPN",
+   "lat": 65.7206,
+   "lon": -14.8506,
+   "name": "Vopnafjörður Airport",
+   "size": "medium",
+   "straight_km": 149.3
+  }
+ ],
+ "area": "",
+ "country": "Iceland",
+ "kind": "places",
+ "lat": 65.6839,
+ "lon": -18.11218,
+ "mentions": [
+  {
+   "best_season": "December has only a few hours of daylight, long nights for the aurora and snowy roads in the north.",
+   "h1": "Best Places to Visit in Iceland in December",
+   "item": "Akureyri",
+   "kind": "best-places",
+   "path": "/best-places/iceland-in-december",
+   "role": "list",
+   "why": "A northern town for aurora nights."
+  },
+  {
+   "best_season": "June to August for long days and open side roads.",
+   "h1": "Stops Between Reykjavik and Akureyri",
+   "item": "Akureyri",
+   "kind": "between",
+   "path": "/between/reykjavik-and-akureyri",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Akureyri",
+ "osm": [
+  "way:22539492"
+ ],
+ "path": "/places/akureyri",
+ "slug": "akureyri",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

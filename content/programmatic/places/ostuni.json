@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 39551,
+   "drive_s": 2352,
+   "iata": "BDS",
+   "lat": 40.6576,
+   "lon": 17.947,
+   "name": "Brindisi Airport",
+   "size": "large",
+   "straight_km": 31.9
+  },
+  {
+   "drive_m": 98882,
+   "drive_s": 4978,
+   "iata": "BRI",
+   "lat": 41.1389,
+   "lon": 16.7606,
+   "name": "Bari Karol Wojtyła International Airport",
+   "size": "large",
+   "straight_km": 82.6
+  },
+  {
+   "drive_m": 217360,
+   "drive_s": 10332,
+   "iata": "FOG",
+   "lat": 41.4336,
+   "lon": 15.53457,
+   "name": "Foggia Gino Lisa Airport",
+   "size": "medium",
+   "straight_km": 188.5
+  }
+ ],
+ "area": "Apulia",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 40.72778,
+ "lon": 17.57968,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Bari to Lecce Road Trip",
+   "item": "Ostuni",
+   "kind": "between",
+   "path": "/between/bari-and-lecce",
+   "role": "stop",
+   "why": "A white city on a hill."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Matera and Lecce",
+   "item": "Ostuni",
+   "kind": "between",
+   "path": "/between/matera-and-lecce",
+   "role": "stop",
+   "why": "A white city on a hill."
+  }
+ ],
+ "name": "Ostuni",
+ "osm": [
+  "relation:40666"
+ ],
+ "path": "/places/ostuni",
+ "slug": "ostuni",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:39+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 86064,
+   "drive_s": 4466,
+   "lat": 41.12578,
+   "lon": 16.86203,
+   "name": "Bari",
+   "straight_km": 74.8
+  },
+  {
+   "drive_m": 105725,
+   "drive_s": 5652,
+   "lat": 40.15222,
+   "lon": 18.22606,
+   "name": "Lecce",
+   "straight_km": 84.2
+  },
+  {
+   "drive_m": 130599,
+   "drive_s": 8006,
+   "lat": 40.44764,
+   "lon": 16.47357,
+   "name": "Matera",
+   "straight_km": 98.5
+  }
+ ]
+}

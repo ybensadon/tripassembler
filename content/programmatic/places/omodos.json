@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 54562,
+   "drive_s": 3595,
+   "iata": "PFO",
+   "lat": 34.718,
+   "lon": 32.4857,
+   "name": "Paphos International Airport",
+   "size": "large",
+   "straight_km": 32.8
+  },
+  {
+   "drive_m": 118939,
+   "drive_s": 7689,
+   "iata": "ECN",
+   "lat": 35.15306,
+   "lon": 33.50735,
+   "name": "Ercan International Airport",
+   "size": "large",
+   "straight_km": 72.2
+  },
+  {
+   "drive_m": 107240,
+   "drive_s": 5896,
+   "iata": "LCA",
+   "lat": 34.8751,
+   "lon": 33.6249,
+   "name": "Larnaca International Airport",
+   "size": "large",
+   "straight_km": 74.6
+  }
+ ],
+ "area": "Cyprus",
+ "country": "Cyprus",
+ "kind": "places",
+ "lat": 34.84809,
+ "lon": 32.80781,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm days without the summer peak.",
+   "h1": "Best Places to Visit in Cyprus for Couples",
+   "item": "Omodos",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-couples",
+   "role": "list",
+   "why": "A wine village with cobbled lanes."
+  },
+  {
+   "best_season": "December is mild by the coast, with rain on some days and snow possible on the Troodos peaks.",
+   "h1": "Best Places to Visit in Cyprus in December",
+   "item": "Omodos",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-in-december",
+   "role": "list",
+   "why": "A wine village in the hills."
+  }
+ ],
+ "name": "Omodos",
+ "osm": [
+  "relation:14996358"
+ ],
+ "path": "/places/omodos",
+ "slug": "omodos",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

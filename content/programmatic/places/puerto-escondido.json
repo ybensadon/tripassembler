@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 2475,
+   "drive_s": 233,
+   "iata": "PXM",
+   "lat": 15.87681,
+   "lon": -97.0891,
+   "name": "Puerto Escondido International Airport",
+   "size": "medium",
+   "straight_km": 1.9
+  },
+  {
+   "drive_m": 99210,
+   "drive_s": 5773,
+   "iata": "HUX",
+   "lat": 15.77544,
+   "lon": -96.26046,
+   "name": "Bahías de Huatulco International Airport",
+   "size": "large",
+   "straight_km": 87.5
+  },
+  {
+   "drive_m": 187090,
+   "drive_s": 9912,
+   "iata": "OAX",
+   "lat": 16.99877,
+   "lon": -96.72609,
+   "name": "Xoxocotlán International Airport",
+   "size": "large",
+   "straight_km": 130.9
+  }
+ ],
+ "area": "Oaxaca",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 15.86933,
+ "lon": -97.07264,
+ "mentions": [
+  {
+   "best_season": "November to April is dry season on most coasts.",
+   "h1": "Best Places in Mexico for Beaches",
+   "item": "Puerto Escondido",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-beaches",
+   "role": "list",
+   "why": "Surf beaches, including calmer coves for swimming."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places to Visit in Mexico on a Budget",
+   "item": "Puerto Escondido",
+   "kind": "best-places",
+   "path": "/best-places/mexico-on-a-budget",
+   "role": "list",
+   "why": "Surf and hostels."
+  }
+ ],
+ "name": "Puerto Escondido",
+ "osm": [
+  "node:458608856"
+ ],
+ "path": "/places/puerto-escondido",
+ "slug": "puerto-escondido",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 195628,
+   "drive_s": 10405,
+   "lat": 17.09659,
+   "lon": -96.72078,
+   "name": "Oaxaca",
+   "straight_km": 141.5
+  }
+ ]
+}

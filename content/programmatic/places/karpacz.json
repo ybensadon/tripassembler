@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 125292,
+   "drive_s": 7795,
+   "iata": "PED",
+   "lat": 50.01505,
+   "lon": 15.73981,
+   "name": "Pardubice Airport",
+   "size": "large",
+   "straight_km": 83.3
+  },
+  {
+   "drive_m": 126630,
+   "drive_s": 7573,
+   "iata": "WRO",
+   "lat": 51.10372,
+   "lon": 16.8821,
+   "name": "Copernicus Wrocław Airport",
+   "size": "large",
+   "straight_km": 88.2
+  },
+  {
+   "drive_m": 186792,
+   "drive_s": 11603,
+   "iata": "PRG",
+   "lat": 50.10087,
+   "lon": 14.25991,
+   "name": "Václav Havel Airport Prague",
+   "size": "large",
+   "straight_km": 128.5
+  }
+ ],
+ "area": "Lower Silesian Voivodeship",
+ "country": "Poland",
+ "kind": "places",
+ "lat": 50.764,
+ "lon": 15.7452,
+ "mentions": [
+  {
+   "best_season": "December to March, with the most reliable snow in January and February.",
+   "h1": "Best Places in Poland for Skiing",
+   "item": "Karpacz",
+   "kind": "best-places",
+   "path": "/best-places/poland-for-skiing",
+   "role": "list",
+   "why": "Slopes under Śnieżka."
+  },
+  {
+   "best_season": "December to February for snow and markets.",
+   "h1": "Best Places to Visit in Poland in Winter",
+   "item": "Karpacz",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-winter",
+   "role": "list",
+   "why": "Ski slopes and snowy walks in the Karkonosze."
+  }
+ ],
+ "name": "Karpacz",
+ "osm": [
+  "relation:2935505"
+ ],
+ "path": "/places/karpacz",
+ "slug": "karpacz",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 169663,
+   "drive_s": 10061,
+   "lat": 50.08747,
+   "lon": 14.42125,
+   "name": "Prague",
+   "straight_km": 120.2
+  }
+ ]
+}

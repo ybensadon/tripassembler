@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 2547,
+   "drive_s": 328,
+   "iata": "RKV",
+   "lat": 64.12873,
+   "lon": -21.93759,
+   "name": "Reykjavík Domestic Airport",
+   "size": "medium",
+   "straight_km": 1.9
+  },
+  {
+   "drive_m": 50064,
+   "drive_s": 3019,
+   "iata": "KEF",
+   "lat": 63.985,
+   "lon": -22.6056,
+   "name": "Keflavik International Airport",
+   "size": "large",
+   "straight_km": 36.9
+  },
+  {
+   "drive_m": 413544,
+   "drive_s": 21785,
+   "iata": "IFJ",
+   "lat": 66.0581,
+   "lon": -23.1353,
+   "name": "Ísafjörður Airport",
+   "size": "medium",
+   "straight_km": 219.8
+  }
+ ],
+ "area": "",
+ "country": "Iceland",
+ "kind": "places",
+ "lat": 64.14598,
+ "lon": -21.94224,
+ "mentions": [
+  {
+   "best_season": "December has only a few hours of daylight, long nights for the aurora and snowy roads in the north.",
+   "h1": "Best Places to Visit in Iceland in December",
+   "item": "Reykjavík",
+   "kind": "best-places",
+   "path": "/best-places/iceland-in-december",
+   "role": "list",
+   "why": "Christmas lights, pools and a base for day trips."
+  },
+  {
+   "best_season": "June to August for long days and open side roads.",
+   "h1": "Stops Between Reykjavik and Akureyri",
+   "item": "Reykjavik",
+   "kind": "between",
+   "path": "/between/reykjavik-and-akureyri",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to September for long days. Winter needs careful driving.",
+   "h1": "Places to Stop Between Reykjavik and Vik",
+   "item": "Reykjavik",
+   "kind": "between",
+   "path": "/between/reykjavik-and-vik",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Reykjavik",
+ "osm": [
+  "relation:2580605"
+ ],
+ "path": "/places/reykjavik",
+ "slug": "reykjavik",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 187437,
+   "drive_s": 10116,
+   "lat": 63.41882,
+   "lon": -19.00547,
+   "name": "Vík",
+   "straight_km": 165.4
+  }
+ ]
+}

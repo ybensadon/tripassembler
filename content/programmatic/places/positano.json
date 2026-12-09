@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 61628,
+   "drive_s": 4204,
+   "iata": "NAP",
+   "lat": 40.886,
+   "lon": 14.2908,
+   "name": "Naples International Airport",
+   "size": "large",
+   "straight_km": 33.0
+  },
+  {
+   "drive_m": 63495,
+   "drive_s": 4093,
+   "iata": "QSR",
+   "lat": 40.6204,
+   "lon": 14.9113,
+   "name": "Salerno Costa d'Amalfi Airport",
+   "size": "medium",
+   "straight_km": 35.9
+  },
+  {
+   "drive_m": 195329,
+   "drive_s": 12238,
+   "iata": "FOG",
+   "lat": 41.4336,
+   "lon": 15.53457,
+   "name": "Foggia Gino Lisa Airport",
+   "size": "medium",
+   "straight_km": 125.5
+  }
+ ],
+ "area": "Campania",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 40.62866,
+ "lon": 14.4855,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm sea and easier roads than August.",
+   "h1": "Best Places to Visit on the Amalfi Coast",
+   "item": "Positano",
+   "kind": "best-places",
+   "path": "/best-places/amalfi-coast",
+   "role": "list",
+   "why": "Pastel houses stacked above a beach, best seen from the water."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Naples to Amalfi Road Trip",
+   "item": "Positano",
+   "kind": "between",
+   "path": "/between/naples-and-amalfi",
+   "role": "stop",
+   "why": "Pastel houses stacked on a cliff."
+  }
+ ],
+ "name": "Positano",
+ "osm": [
+  "relation:40642"
+ ],
+ "path": "/places/positano",
+ "slug": "positano",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:15+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 60024,
+   "drive_s": 4071,
+   "lat": 40.83588,
+   "lon": 14.24877,
+   "name": "Naples",
+   "straight_km": 30.5
+  },
+  {
+   "drive_m": 229322,
+   "drive_s": 12677,
+   "lat": 40.44764,
+   "lon": 16.47357,
+   "name": "Matera",
+   "straight_km": 169.2
+  }
+ ]
+}

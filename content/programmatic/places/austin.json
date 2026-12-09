@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 13282,
+   "drive_s": 890,
+   "iata": "AUS",
+   "lat": 30.19753,
+   "lon": -97.66201,
+   "name": "Austin Bergstrom International Airport",
+   "size": "large",
+   "straight_km": 11.1
+  },
+  {
+   "drive_m": 109370,
+   "drive_s": 5285,
+   "iata": "GRK",
+   "lat": 31.0672,
+   "lon": -97.8289,
+   "name": "Killeen Regional Airport / Robert Gray Army Airfield",
+   "size": "medium",
+   "straight_km": 89.5
+  },
+  {
+   "drive_m": 117234,
+   "drive_s": 5255,
+   "iata": "SAT",
+   "lat": 29.5337,
+   "lon": -98.4698,
+   "name": "San Antonio International Airport",
+   "size": "large",
+   "straight_km": 107.1
+  }
+ ],
+ "area": "",
+ "country": "United States",
+ "kind": "places",
+ "lat": 30.26493,
+ "lon": -97.74741,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Dallas to Austin Road Trip Stops",
+   "item": "Austin",
+   "kind": "between",
+   "path": "/between/dallas-and-austin",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Places to Stop Between Houston and Austin",
+   "item": "Austin",
+   "kind": "between",
+   "path": "/between/houston-and-austin",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Austin",
+ "osm": [
+  "relation:113314"
+ ],
+ "path": "/places/austin",
+ "slug": "austin",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

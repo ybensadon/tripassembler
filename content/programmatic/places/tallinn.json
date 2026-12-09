@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 6406,
+   "drive_s": 938,
+   "iata": "TLL",
+   "lat": 59.41325,
+   "lon": 24.83264,
+   "name": "Lennart Meri Tallinn Airport",
+   "size": "large",
+   "straight_km": 5.0
+  },
+  {
+   "drive_m": 105851,
+   "drive_s": 9633,
+   "iata": "HEL",
+   "lat": 60.31836,
+   "lon": 24.96334,
+   "name": "Helsinki Vantaa Airport",
+   "size": "large",
+   "straight_km": 98.6
+  },
+  {
+   "drive_m": 132040,
+   "drive_s": 7209,
+   "iata": "EPU",
+   "lat": 58.419,
+   "lon": 24.4728,
+   "name": "Pärnu Airport",
+   "size": "medium",
+   "straight_km": 114.4
+  }
+ ],
+ "area": "Harju County",
+ "country": "Estonia",
+ "kind": "places",
+ "lat": 59.43724,
+ "lon": 24.75727,
+ "mentions": [
+  {
+   "best_season": "December is cold, with Christmas markets across the region.",
+   "h1": "Best Places to Visit in Eastern Europe in December",
+   "item": "Tallinn",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-in-december",
+   "role": "list",
+   "why": "A medieval market."
+  },
+  {
+   "best_season": "June to August for beach stops and long evenings.",
+   "h1": "Where to Stop Between Tallinn and Riga",
+   "item": "Tallinn",
+   "kind": "between",
+   "path": "/between/tallinn-and-riga",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Tallinn",
+ "osm": [
+  "relation:2164745"
+ ],
+ "path": "/places/tallinn",
+ "slug": "tallinn",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

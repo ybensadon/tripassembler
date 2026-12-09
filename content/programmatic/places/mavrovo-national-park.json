@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 107859,
+   "drive_s": 8203,
+   "iata": "OHD",
+   "lat": 41.18,
+   "lon": 20.7423,
+   "name": "Ohrid St. Paul the Apostle Airport",
+   "size": "large",
+   "straight_km": 52.5
+  },
+  {
+   "drive_m": 125473,
+   "drive_s": 6887,
+   "iata": "SKP",
+   "lat": 41.95809,
+   "lon": 21.62258,
+   "name": "Skopje International Airport",
+   "size": "large",
+   "straight_km": 81.0
+  },
+  {
+   "drive_m": 144844,
+   "drive_s": 11552,
+   "iata": "TIA",
+   "lat": 41.4147,
+   "lon": 19.7206,
+   "name": "Tirana International Airport Mother Teresa",
+   "size": "large",
+   "straight_km": 88.5
+  }
+ ],
+ "area": "",
+ "country": "North Macedonia",
+ "kind": "places",
+ "lat": 41.65178,
+ "lon": 20.73581,
+ "mentions": [
+  {
+   "best_season": "June to September for open high trails; late spring and autumn for lower routes.",
+   "h1": "Best Places in the Balkans for Hikers",
+   "item": "Mavrovo National Park",
+   "kind": "best-places",
+   "path": "/best-places/balkans-for-hikers",
+   "role": "list",
+   "why": "Ridges and waterfalls in North Macedonia."
+  },
+  {
+   "best_season": "June to September for the lake; spring and autumn for city walks.",
+   "h1": "Best Places to Visit in North Macedonia",
+   "item": "Mavrovo National Park",
+   "kind": "best-places",
+   "path": "/best-places/north-macedonia",
+   "role": "list",
+   "why": "Mountains and a lake for hiking."
+  }
+ ],
+ "name": "Mavrovo National Park",
+ "osm": [
+  "relation:6891015"
+ ],
+ "path": "/places/mavrovo-national-park",
+ "slug": "mavrovo-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 133497,
+   "drive_s": 10505,
+   "lat": 41.32838,
+   "lon": 19.81798,
+   "name": "Tirana",
+   "straight_km": 84.5
+  },
+  {
+   "drive_m": 211766,
+   "drive_s": 16746,
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "straight_km": 124.1
+  },
+  {
+   "drive_m": 316172,
+   "drive_s": 23915,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 183.6
+  }
+ ]
+}

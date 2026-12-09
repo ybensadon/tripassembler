@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 40291,
+   "drive_s": 2186,
+   "iata": "CNF",
+   "lat": -19.63571,
+   "lon": -43.96693,
+   "name": "Tancredo Neves International Airport",
+   "size": "large",
+   "straight_km": 32.0
+  },
+  {
+   "drive_m": 220938,
+   "drive_s": 13162,
+   "iata": "IPN",
+   "lat": -19.4707,
+   "lon": -42.4876,
+   "name": "Usiminas Airport",
+   "size": "medium",
+   "straight_km": 160.6
+  },
+  {
+   "drive_m": 280876,
+   "drive_s": 18155,
+   "iata": "IZA",
+   "lat": -21.51309,
+   "lon": -43.17307,
+   "name": "Presidente Itamar Franco Airport",
+   "size": "medium",
+   "straight_km": 194.2
+  }
+ ],
+ "area": "Minas Gerais",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -19.92273,
+ "lon": -43.94509,
+ "mentions": [
+  {
+   "best_season": "Year-round; the south is cooler from June to August and the northeast is sunny most months.",
+   "h1": "Best Places in Brazil for Digital Nomads",
+   "item": "Belo Horizonte",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-digital-nomads",
+   "role": "list",
+   "why": "An affordable inland city with a café culture."
+  },
+  {
+   "best_season": "Year-round; Carnival in February or March is the biggest party.",
+   "h1": "Best Places in Brazil for Nightlife",
+   "item": "Belo Horizonte",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nightlife",
+   "role": "list",
+   "why": "A famous bar culture."
+  }
+ ],
+ "name": "Belo Horizonte",
+ "osm": [
+  "relation:368782"
+ ],
+ "path": "/places/belo-horizonte",
+ "slug": "belo-horizonte",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

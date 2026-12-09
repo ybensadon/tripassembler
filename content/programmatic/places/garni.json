@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 41123,
+   "drive_s": 3167,
+   "iata": "EVN",
+   "lat": 40.14894,
+   "lon": 44.39789,
+   "name": "Zvartnots International Airport",
+   "size": "large",
+   "straight_km": 28.8
+  },
+  {
+   "drive_m": 498501,
+   "drive_s": 26736,
+   "iata": "IGD",
+   "lat": 39.97663,
+   "lon": 43.87665,
+   "name": "Iğdır Airport",
+   "size": "medium",
+   "straight_km": 74.6
+  },
+  {
+   "drive_m": 140426,
+   "drive_s": 7952,
+   "iata": "LWN",
+   "lat": 40.7504,
+   "lon": 43.8593,
+   "name": "Shirak International Airport",
+   "size": "large",
+   "straight_km": 102.1
+  }
+ ],
+ "area": "Kotayk Province",
+ "country": "Armenia",
+ "kind": "places",
+ "lat": 40.11748,
+ "lon": 44.73406,
+ "mentions": [
+  {
+   "best_season": "June to September for the mountains. Late spring is greenest in the valleys.",
+   "h1": "Best Places to Hike in Armenia",
+   "item": "Garni",
+   "kind": "best-places",
+   "path": "/best-places/armenia-for-hikers",
+   "role": "list",
+   "why": "A basalt-column gorge below a Greco-Roman temple."
+  },
+  {
+   "best_season": "December to February is cold and snowy in the mountains, mild in Yerevan.",
+   "h1": "Best Places to Visit in Armenia in Winter",
+   "item": "Garni",
+   "kind": "best-places",
+   "path": "/best-places/armenia-in-winter",
+   "role": "list",
+   "why": "A temple in a snowy gorge."
+  }
+ ],
+ "name": "Garni",
+ "osm": [
+  "relation:7857352"
+ ],
+ "path": "/places/garni",
+ "slug": "garni",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 28467,
+   "drive_s": 2128,
+   "lat": 40.17771,
+   "lon": 44.51262,
+   "name": "Yerevan",
+   "straight_km": 20.0
+  },
+  {
+   "drive_m": 298530,
+   "drive_s": 17951,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 175.3
+  }
+ ]
+}

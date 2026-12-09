@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 26331,
+   "drive_s": 2392,
+   "iata": "HKT",
+   "lat": 8.11326,
+   "lon": 98.3174,
+   "name": "Phuket International Airport",
+   "size": "large",
+   "straight_km": 20.0
+  },
+  {
+   "drive_m": 173092,
+   "drive_s": 9565,
+   "iata": "KBV",
+   "lat": 8.09559,
+   "lon": 98.98896,
+   "name": "Krabi International Airport",
+   "size": "large",
+   "straight_km": 72.2
+  },
+  {
+   "drive_m": 302507,
+   "drive_s": 14977,
+   "iata": "TST",
+   "lat": 7.50874,
+   "lon": 99.6166,
+   "name": "Trang Airport",
+   "size": "medium",
+   "straight_km": 147.1
+  }
+ ],
+ "area": "Phuket Province",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 7.9366,
+ "lon": 98.35293,
+ "mentions": [
+  {
+   "best_season": "November to February.",
+   "h1": "Best Places to Visit in Thailand for First Timers",
+   "item": "Phuket",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-first-timers",
+   "role": "list",
+   "why": "Beaches, island trips and plenty of places to stay."
+  },
+  {
+   "best_season": "December is cool and dry in most of Thailand, a busy month for the beaches.",
+   "h1": "Best Places to Visit in Thailand in December",
+   "item": "Phuket",
+   "kind": "best-places",
+   "path": "/best-places/thailand-in-december",
+   "role": "list",
+   "why": "Calm Andaman beaches in the dry season."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places to Stop Between Bangkok and Phuket",
+   "item": "Phuket",
+   "kind": "between",
+   "path": "/between/bangkok-and-phuket",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Phuket",
+ "osm": [
+  "relation:2934604"
+ ],
+ "path": "/places/phuket",
+ "slug": "phuket",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 199643,
+   "drive_s": 11611,
+   "lat": 8.11117,
+   "lon": 99.10973,
+   "name": "Krabi",
+   "straight_km": 85.6
+  },
+  {
+   "drive_m": 256552,
+   "drive_s": 15840,
+   "lat": 7.55984,
+   "lon": 99.05729,
+   "name": "Ko Lanta",
+   "straight_km": 88.2
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 21029,
+   "drive_s": 1619,
+   "iata": "FTE",
+   "lat": -50.28027,
+   "lon": -72.0534,
+   "name": "El Calafate - Commander Armando Tola International Airport",
+   "size": "medium",
+   "straight_km": 16.9
+  },
+  {
+   "drive_m": 272601,
+   "drive_s": 17144,
+   "iata": "PNT",
+   "lat": -51.67067,
+   "lon": -72.52908,
+   "name": "Lieutenant Julio Gallardo Airport",
+   "size": "medium",
+   "straight_km": 149.2
+  }
+ ],
+ "area": "Santa Cruz",
+ "country": "Argentina",
+ "kind": "places",
+ "lat": -50.33874,
+ "lon": -72.27372,
+ "mentions": [
+  {
+   "best_season": "November to March for Patagonia; April to October for the northwest.",
+   "h1": "Best Places in Argentina for Hikers",
+   "item": "El Calafate",
+   "kind": "best-places",
+   "path": "/best-places/argentina-for-hikers",
+   "role": "list",
+   "why": "The base for glacier treks on and around Perito Moreno."
+  },
+  {
+   "best_season": "December is early summer, good for Patagonia and the lakes, hot in the north.",
+   "h1": "Best Places to Visit in Argentina in December",
+   "item": "El Calafate",
+   "kind": "best-places",
+   "path": "/best-places/argentina-in-december",
+   "role": "list",
+   "why": "The Perito Moreno Glacier."
+  }
+ ],
+ "name": "El Calafate",
+ "osm": [
+  "relation:3439478"
+ ],
+ "path": "/places/el-calafate",
+ "slug": "el-calafate",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

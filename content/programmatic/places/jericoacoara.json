@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 12582,
+   "drive_s": 1030,
+   "iata": "JJD",
+   "lat": -2.90643,
+   "lon": -40.35734,
+   "name": "Comandante Ariston Pessoa Airport",
+   "size": "medium",
+   "straight_km": 10.4
+  },
+  {
+   "drive_m": 199827,
+   "drive_s": 10040,
+   "iata": "PHB",
+   "lat": -2.89375,
+   "lon": -41.732,
+   "name": "Parnaíba - Prefeito Doutor João Silva Filho International Airport",
+   "size": "medium",
+   "straight_km": 142.3
+  },
+  {
+   "drive_m": 277570,
+   "drive_s": 15956,
+   "iata": "FOR",
+   "lat": -3.77618,
+   "lon": -38.5332,
+   "name": "Pinto Martins International Airport",
+   "size": "large",
+   "straight_km": 234.1
+  }
+ ],
+ "area": "Ceará",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -2.89863,
+ "lon": -40.45061,
+ "mentions": [
+  {
+   "best_season": "September to March for most of the coast. The northeast stays warm year-round.",
+   "h1": "Best Places to Visit in Brazil for Beaches",
+   "item": "Jericoacoara",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-beaches",
+   "role": "list",
+   "why": "A dune village with lagoons and windsurfing."
+  },
+  {
+   "best_season": "Year-round; the south is cooler from June to August and the northeast is sunny most months.",
+   "h1": "Best Places in Brazil for Digital Nomads",
+   "item": "Jericoacoara",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-digital-nomads",
+   "role": "list",
+   "why": "A windswept beach village for kitesurfing after work."
+  }
+ ],
+ "name": "Jericoacoara",
+ "osm": [
+  "relation:302593"
+ ],
+ "path": "/places/jericoacoara",
+ "slug": "jericoacoara",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

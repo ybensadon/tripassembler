@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 51253,
+   "drive_s": 3467,
+   "iata": "FLR",
+   "lat": 43.80856,
+   "lon": 11.20282,
+   "name": "Florence Airport, Peretola",
+   "size": "large",
+   "straight_km": 38.3
+  },
+  {
+   "drive_m": 103386,
+   "drive_s": 6828,
+   "iata": "PSA",
+   "lat": 43.6839,
+   "lon": 10.3927,
+   "name": "Pisa International Airport",
+   "size": "large",
+   "straight_km": 75.9
+  },
+  {
+   "drive_m": 151331,
+   "drive_s": 9301,
+   "iata": "FRL",
+   "lat": 44.1948,
+   "lon": 12.0701,
+   "name": "Forlì-Luigi Ridolfi International Airport",
+   "size": "medium",
+   "straight_km": 102.2
+  }
+ ],
+ "area": "Tuscany",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 43.46918,
+ "lon": 11.28729,
+ "mentions": [
+  {
+   "best_season": "September and October for the harvest; May and June for green vineyards.",
+   "h1": "Best Places in Tuscany for Wine Lovers",
+   "item": "Castellina in Chianti",
+   "kind": "best-places",
+   "path": "/best-places/tuscany-for-wine-lovers",
+   "role": "list",
+   "why": "A wine village on a ridge."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Stops Between Florence and Siena",
+   "item": "Castellina in Chianti",
+   "kind": "between",
+   "path": "/between/florence-and-siena",
+   "role": "stop",
+   "why": "A hill village with an Etruscan tomb."
+  }
+ ],
+ "name": "Castellina in Chianti",
+ "osm": [
+  "relation:42442"
+ ],
+ "path": "/places/castellina-in-chianti",
+ "slug": "castellina-in-chianti",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:13+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 28278,
+   "drive_s": 2465,
+   "lat": 43.4678,
+   "lon": 11.04321,
+   "name": "San Gimignano",
+   "straight_km": 19.7
+  },
+  {
+   "drive_m": 47944,
+   "drive_s": 3207,
+   "lat": 43.7698,
+   "lon": 11.25564,
+   "name": "Florence",
+   "straight_km": 33.5
+  },
+  {
+   "drive_m": 46656,
+   "drive_s": 3631,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Siena",
+   "straight_km": 36.6
+  }
+ ]
+}

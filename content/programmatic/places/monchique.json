@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 27994,
+   "drive_s": 1891,
+   "iata": "PRM",
+   "lat": 37.1493,
+   "lon": -8.58396,
+   "name": "Portimão Airport",
+   "size": "medium",
+   "straight_km": 18.9
+  },
+  {
+   "drive_m": 89098,
+   "drive_s": 5054,
+   "iata": "FAO",
+   "lat": 37.01591,
+   "lon": -7.97094,
+   "name": "Faro - Gago Coutinho International Airport",
+   "size": "large",
+   "straight_km": 61.8
+  },
+  {
+   "drive_m": 255684,
+   "drive_s": 11101,
+   "iata": "LIS",
+   "lat": 38.7813,
+   "lon": -9.13592,
+   "name": "Lisbon Humberto Delgado Airport",
+   "size": "large",
+   "straight_km": 170.5
+  }
+ ],
+ "area": "Faro",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 37.31797,
+ "lon": -8.55587,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm days and quiet beaches.",
+   "h1": "Best Places in the Algarve for Couples",
+   "item": "Monchique",
+   "kind": "best-places",
+   "path": "/best-places/algarve-for-couples",
+   "role": "list",
+   "why": "Hills, spa waters and quiet stays away from the coast."
+  },
+  {
+   "best_season": "October to May.",
+   "h1": "Best Places in the Algarve for Hikers",
+   "item": "Monchique",
+   "kind": "best-places",
+   "path": "/best-places/algarve-for-hikers",
+   "role": "list",
+   "why": "A climb to Fóia peak, the Algarve's highest point."
+  }
+ ],
+ "name": "Monchique",
+ "osm": [
+  "relation:5404105"
+ ],
+ "path": "/places/monchique",
+ "slug": "monchique",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:32+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 40824,
+   "drive_s": 2562,
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "straight_km": 26.1
+  },
+  {
+   "drive_m": 85332,
+   "drive_s": 4132,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "straight_km": 64.4
+  },
+  {
+   "drive_m": 85332,
+   "drive_s": 4132,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Algarve",
+   "straight_km": 64.4
+  }
+ ]
+}

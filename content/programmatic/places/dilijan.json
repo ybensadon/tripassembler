@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 109665,
+   "drive_s": 6679,
+   "iata": "EVN",
+   "lat": 40.14894,
+   "lon": 44.39789,
+   "name": "Zvartnots International Airport",
+   "size": "large",
+   "straight_km": 77.2
+  },
+  {
+   "drive_m": 106726,
+   "drive_s": 6279,
+   "iata": "LWN",
+   "lat": 40.7504,
+   "lon": 43.8593,
+   "name": "Shirak International Airport",
+   "size": "large",
+   "straight_km": 85.3
+  },
+  {
+   "drive_m": 197603,
+   "drive_s": 12812,
+   "iata": "TBS",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "name": "Tbilisi International Airport",
+   "size": "large",
+   "straight_km": 103.4
+  }
+ ],
+ "area": "Tavush Province",
+ "country": "Armenia",
+ "kind": "places",
+ "lat": 40.74171,
+ "lon": 44.87222,
+ "mentions": [
+  {
+   "best_season": "June to August. Yerevan gets hot, so mix city days with time at altitude.",
+   "h1": "Best Places to Visit in Armenia During Summer",
+   "item": "Dilijan",
+   "kind": "best-places",
+   "path": "/best-places/armenia-in-summer",
+   "role": "list",
+   "why": "A cool forest town for a break from the heat."
+  },
+  {
+   "best_season": "December to February is cold and snowy in the mountains, mild in Yerevan.",
+   "h1": "Best Places to Visit in Armenia in Winter",
+   "item": "Dilijan",
+   "kind": "best-places",
+   "path": "/best-places/armenia-in-winter",
+   "role": "list",
+   "why": "A forest town under snow."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tbilisi to Yerevan Road Trip",
+   "item": "Dilijan",
+   "kind": "between",
+   "path": "/between/tbilisi-and-yerevan",
+   "role": "stop",
+   "why": "A forest town with old craft streets."
+  }
+ ],
+ "name": "Dilijan",
+ "osm": [
+  "way:177131875"
+ ],
+ "path": "/places/dilijan",
+ "slug": "dilijan",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 97782,
+   "drive_s": 5639,
+   "lat": 40.17771,
+   "lon": 44.51262,
+   "name": "Yerevan",
+   "straight_km": 69.7
+  },
+  {
+   "drive_m": 187241,
+   "drive_s": 11914,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 106.0
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 73904,
+   "drive_s": 3651,
+   "iata": "PHH",
+   "lat": 28.1838,
+   "lon": 84.0147,
+   "name": "Pokhara International Airport",
+   "size": "large",
+   "straight_km": 47.2
+  },
+  {
+   "drive_m": 74483,
+   "drive_s": 3615,
+   "iata": "PKR",
+   "lat": 28.20062,
+   "lon": 83.9812,
+   "name": "Pokhara Domestic Airport",
+   "size": "medium",
+   "straight_km": 50.9
+  },
+  {
+   "drive_m": 151569,
+   "drive_s": 8893,
+   "iata": "KTM",
+   "lat": 27.6966,
+   "lon": 85.3591,
+   "name": "Tribhuvan International Airport",
+   "size": "large",
+   "straight_km": 97.4
+  }
+ ],
+ "area": "Gandaki Province",
+ "country": "Nepal",
+ "kind": "places",
+ "lat": 27.93802,
+ "lon": 84.4067,
+ "mentions": [
+  {
+   "best_season": "October to November and March to April.",
+   "h1": "Best Places in Nepal for Couples",
+   "item": "Bandipur",
+   "kind": "best-places",
+   "path": "/best-places/nepal-for-couples",
+   "role": "list",
+   "why": "A quiet hilltop town."
+  },
+  {
+   "best_season": "October to November and March to April for clear skies and trekking.",
+   "h1": "Best Places in Nepal for Solo Travelers",
+   "item": "Bandipur",
+   "kind": "best-places",
+   "path": "/best-places/nepal-for-solo-travelers",
+   "role": "list",
+   "why": "A quiet hilltop town."
+  },
+  {
+   "best_season": "December is dry and clear, cold at altitude and mild in the lowlands.",
+   "h1": "Best Places to Visit in Nepal in December",
+   "item": "Bandipur",
+   "kind": "best-places",
+   "path": "/best-places/nepal-in-december",
+   "role": "list",
+   "why": "A hilltop village with views."
+  },
+  {
+   "best_season": "October to November and March to May for clear views.",
+   "h1": "Where to Stop Between Kathmandu and Pokhara",
+   "item": "Bandipur",
+   "kind": "between",
+   "path": "/between/kathmandu-and-pokhara",
+   "role": "stop",
+   "why": "A preserved Newari hill town."
+  }
+ ],
+ "name": "Bandipur",
+ "osm": [
+  "relation:12405037"
+ ],
+ "path": "/places/bandipur",
+ "slug": "bandipur",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:39+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 73250,
+   "drive_s": 3586,
+   "lat": 28.20954,
+   "lon": 83.9914,
+   "name": "Pokhara",
+   "straight_km": 50.7
+  },
+  {
+   "drive_m": 144266,
+   "drive_s": 8600,
+   "lat": 27.70832,
+   "lon": 85.32058,
+   "name": "Kathmandu",
+   "straight_km": 93.4
+  }
+ ]
+}

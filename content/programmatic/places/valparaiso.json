@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 165016,
+   "drive_s": 11045,
+   "iata": "SCL",
+   "lat": -33.39025,
+   "lon": -70.7947,
+   "name": "Comodoro Arturo Merino Benítez International Airport",
+   "size": "large",
+   "straight_km": 88.3
+  },
+  {
+   "drive_m": 369492,
+   "drive_s": 21332,
+   "iata": "MDZ",
+   "lat": -32.8317,
+   "lon": -68.7929,
+   "name": "Governor Francisco Gabrielli International Airport",
+   "size": "large",
+   "straight_km": 194.5
+  }
+ ],
+ "area": "Valparaiso Region",
+ "country": "Chile",
+ "kind": "places",
+ "lat": -32.59761,
+ "lon": -70.85298,
+ "mentions": [
+  {
+   "best_season": "Year-round in Santiago; October to April for the coast and the south.",
+   "h1": "Best Places in Chile for Digital Nomads",
+   "item": "Valparaíso",
+   "kind": "best-places",
+   "path": "/best-places/chile-for-digital-nomads",
+   "role": "list",
+   "why": "A creative port city."
+  },
+  {
+   "best_season": "December is early summer, with long days in Patagonia and warm weather in the center.",
+   "h1": "Best Places to Visit in Chile in December",
+   "item": "Valparaíso",
+   "kind": "best-places",
+   "path": "/best-places/chile-in-december",
+   "role": "list",
+   "why": "A hill port of murals."
+  }
+ ],
+ "name": "Valparaíso",
+ "osm": [
+  "relation:198847"
+ ],
+ "path": "/places/valparaiso",
+ "slug": "valparaiso",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 157958,
+   "drive_s": 10440,
+   "lat": -33.4377,
+   "lon": -70.65107,
+   "name": "Santiago",
+   "straight_km": 95.3
+  }
+ ]
+}

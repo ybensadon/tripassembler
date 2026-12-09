@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 11556,
+   "drive_s": 1137,
+   "iata": "YVR",
+   "lat": 49.1939,
+   "lon": -123.184,
+   "name": "Vancouver International Airport",
+   "size": "large",
+   "straight_km": 9.0
+  },
+  {
+   "drive_m": 115468,
+   "drive_s": 11775,
+   "iata": "YCD",
+   "lat": 49.05497,
+   "lon": -123.86986,
+   "name": "Nanaimo Airport",
+   "size": "medium",
+   "straight_km": 59.5
+  },
+  {
+   "drive_m": 66600,
+   "drive_s": 3868,
+   "iata": "YXX",
+   "lat": 49.0253,
+   "lon": -122.361,
+   "name": "Abbotsford International Airport",
+   "size": "medium",
+   "straight_km": 60.7
+  }
+ ],
+ "area": "",
+ "country": "Canada",
+ "kind": "places",
+ "lat": 49.26087,
+ "lon": -123.11395,
+ "mentions": [
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places to Stop Between Seattle and Vancouver",
+   "item": "Vancouver",
+   "kind": "between",
+   "path": "/between/seattle-and-vancouver",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Places to Stop Between Vancouver and Banff",
+   "item": "Vancouver",
+   "kind": "between",
+   "path": "/between/vancouver-and-banff",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Vancouver",
+ "osm": [
+  "relation:1852574"
+ ],
+ "path": "/places/vancouver",
+ "slug": "vancouver",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:25+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 227002,
+   "drive_s": 10822,
+   "lat": 47.60383,
+   "lon": -122.33006,
+   "name": "Seattle",
+   "straight_km": 193.1
+  }
+ ]
+}

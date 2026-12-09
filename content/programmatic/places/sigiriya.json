@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 102797,
+   "drive_s": 7452,
+   "iata": "TRR",
+   "lat": 8.53916,
+   "lon": 81.18128,
+   "name": "China Bay Airport",
+   "size": "medium",
+   "straight_km": 81.1
+  },
+  {
+   "drive_m": 153047,
+   "drive_s": 10735,
+   "iata": "BTC",
+   "lat": 7.70507,
+   "lon": 81.67716,
+   "name": "Batticaloa International Airport",
+   "size": "medium",
+   "straight_km": 106.1
+  },
+  {
+   "drive_m": 149880,
+   "drive_s": 10159,
+   "iata": "CMB",
+   "lat": 7.18076,
+   "lon": 79.8841,
+   "name": "Bandaranaike International Colombo Airport",
+   "size": "large",
+   "straight_km": 127.9
+  }
+ ],
+ "area": "Central Province",
+ "country": "Sri Lanka",
+ "kind": "places",
+ "lat": 7.94981,
+ "lon": 80.74635,
+ "mentions": [
+  {
+   "best_season": "December to April for the south and hill country.",
+   "h1": "Best Places in Sri Lanka for Couples",
+   "item": "Sigiriya",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-couples",
+   "role": "list",
+   "why": "A rock fortress at sunrise."
+  },
+  {
+   "best_season": "December to April for the south and west; May to September for the east coast.",
+   "h1": "Best Places in Sri Lanka for Solo Travelers",
+   "item": "Sigiriya",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-solo-travelers",
+   "role": "list",
+   "why": "The rock fortress and nearby village stays."
+  }
+ ],
+ "name": "Sigiriya",
+ "osm": [
+  "node:2051197997"
+ ],
+ "path": "/places/sigiriya",
+ "slug": "sigiriya",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 87287,
+   "drive_s": 6318,
+   "lat": 7.29312,
+   "lon": 80.63504,
+   "name": "Kandy",
+   "straight_km": 74.0
+  },
+  {
+   "drive_m": 182724,
+   "drive_s": 13935,
+   "lat": 6.87361,
+   "lon": 81.04899,
+   "name": "Ella",
+   "straight_km": 124.2
+  },
+  {
+   "drive_m": 164333,
+   "drive_s": 10535,
+   "lat": 6.93886,
+   "lon": 79.8542,
+   "name": "Colombo",
+   "straight_km": 149.4
+  }
+ ]
+}

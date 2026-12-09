@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 50362,
+   "drive_s": 2908,
+   "iata": "INN",
+   "lat": 47.26028,
+   "lon": 11.34389,
+   "name": "Innsbruck Airport",
+   "size": "large",
+   "straight_km": 31.8
+  },
+  {
+   "drive_m": 137356,
+   "drive_s": 6252,
+   "iata": "FMM",
+   "lat": 47.98809,
+   "lon": 10.23825,
+   "name": "Memmingen Allgau Airport",
+   "size": "large",
+   "straight_km": 84.6
+  },
+  {
+   "drive_m": 135110,
+   "drive_s": 5634,
+   "iata": "MUC",
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "name": "Munich Airport",
+   "size": "large",
+   "straight_km": 108.7
+  }
+ ],
+ "area": "Bavaria",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 47.49237,
+ "lon": 11.09628,
+ "mentions": [
+  {
+   "best_season": "May to October for lakes and mountains; late November and December for Christmas markets.",
+   "h1": "Prettiest Cities and Towns in Bavaria",
+   "item": "Garmisch-Partenkirchen",
+   "kind": "best-places",
+   "path": "/best-places/bavaria",
+   "role": "list",
+   "why": "A base for Alpine walks below the Zugspitze."
+  },
+  {
+   "best_season": "May to October; winter for snow.",
+   "h1": "Where to Stop Between Munich and Innsbruck",
+   "item": "Garmisch-Partenkirchen",
+   "kind": "between",
+   "path": "/between/munich-and-innsbruck",
+   "role": "stop",
+   "why": "The Zugspitze, Germany's highest peak."
+  }
+ ],
+ "name": "Garmisch-Partenkirchen",
+ "osm": [
+  "relation:939334"
+ ],
+ "path": "/places/garmisch-partenkirchen",
+ "slug": "garmisch-partenkirchen",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 55154,
+   "drive_s": 3213,
+   "lat": 47.26543,
+   "lon": 11.39277,
+   "name": "Innsbruck",
+   "straight_km": 33.7
+  },
+  {
+   "drive_m": 89564,
+   "drive_s": 3965,
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "straight_km": 80.1
+  },
+  {
+   "drive_m": 193157,
+   "drive_s": 8691,
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "straight_km": 150.0
+  }
+ ]
+}

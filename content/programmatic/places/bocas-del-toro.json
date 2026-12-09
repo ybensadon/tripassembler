@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 56948,
+   "drive_s": 16934,
+   "iata": "BOC",
+   "lat": 9.34085,
+   "lon": -82.2508,
+   "name": "Bocas del Toro \"Isla Colón\" International Airport",
+   "size": "medium",
+   "straight_km": 33.2
+  },
+  {
+   "drive_m": 62616,
+   "drive_s": 5006,
+   "iata": "CHX",
+   "lat": 9.45896,
+   "lon": -82.51506,
+   "name": "Changuinola Captain Manuel Niño International Airport",
+   "size": "medium",
+   "straight_km": 64.8
+  },
+  {
+   "drive_m": 168112,
+   "drive_s": 11790,
+   "iata": "DAV",
+   "lat": 8.38898,
+   "lon": -82.43642,
+   "name": "Enrique Malek International Airport",
+   "size": "medium",
+   "straight_km": 111.0
+  }
+ ],
+ "area": "",
+ "country": "Panama",
+ "kind": "places",
+ "lat": 9.26752,
+ "lon": -81.95754,
+ "mentions": [
+  {
+   "best_season": "December to April is the dry season.",
+   "h1": "Best Places in Panama for Digital Nomads",
+   "item": "Bocas del Toro",
+   "kind": "best-places",
+   "path": "/best-places/panama-for-digital-nomads",
+   "role": "list",
+   "why": "Caribbean island life with water taxis, cafés and guesthouses for longer stays."
+  },
+  {
+   "best_season": "December to April is the dry season; turtle nesting peaks from spring to autumn.",
+   "h1": "Best Places in Panama for Wildlife",
+   "item": "Bocas del Toro",
+   "kind": "best-places",
+   "path": "/best-places/panama-for-wildlife",
+   "role": "list",
+   "why": "Sloths, frogs and dolphins."
+  }
+ ],
+ "name": "Bocas del Toro",
+ "osm": [
+  "relation:3420383"
+ ],
+ "path": "/places/bocas-del-toro",
+ "slug": "bocas-del-toro",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

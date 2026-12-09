@@ -1,0 +1,122 @@
+{
+ "airports": [
+  {
+   "drive_m": 10879,
+   "drive_s": 1144,
+   "iata": "LGK",
+   "lat": 6.32973,
+   "lon": 99.7287,
+   "name": "Langkawi International Airport",
+   "size": "large",
+   "straight_km": 8.4
+  },
+  {
+   "drive_m": 110474,
+   "drive_s": 12746,
+   "iata": "AOR",
+   "lat": 6.18967,
+   "lon": 100.398,
+   "name": "Sultan Abdul Halim Airport",
+   "size": "medium",
+   "straight_km": 69.8
+  },
+  {
+   "drive_m": 163884,
+   "drive_s": 14594,
+   "iata": "HDY",
+   "lat": 6.93321,
+   "lon": 100.393,
+   "name": "Hat Yai International Airport",
+   "size": "large",
+   "straight_km": 91.2
+  }
+ ],
+ "area": "Kedah",
+ "country": "Malaysia",
+ "kind": "places",
+ "lat": 6.37004,
+ "lon": 99.79286,
+ "mentions": [
+  {
+   "best_season": "November to April for the west; March to October for the east.",
+   "h1": "Best Places in Malaysia for Beaches",
+   "item": "Langkawi",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-beaches",
+   "role": "list",
+   "why": "Easy island beaches."
+  },
+  {
+   "best_season": "Depends on the coast; the west is driest from November to April.",
+   "h1": "Best Places in Malaysia for Couples",
+   "item": "Langkawi",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-couples",
+   "role": "list",
+   "why": "Island sunsets, a cable car and quiet beach resorts."
+  },
+  {
+   "best_season": "December to February is drier on the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia for First Timers",
+   "item": "Langkawi",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-first-timers",
+   "role": "list",
+   "why": "Beaches and a cable car."
+  },
+  {
+   "best_season": "December is dry on the west coast and in Borneo's Sabah lowlands, while the east coast of the peninsula has its monsoon.",
+   "h1": "Best Places to Visit in Malaysia in December",
+   "item": "Langkawi",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-in-december",
+   "role": "list",
+   "why": "Calm west coast beaches in the dry season."
+  },
+  {
+   "best_season": "December to February for the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia with Kids",
+   "item": "Langkawi",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-with-kids",
+   "role": "list",
+   "why": "Beaches, a cable car and mangrove boats."
+  }
+ ],
+ "name": "Langkawi",
+ "osm": [
+  "relation:4763405"
+ ],
+ "path": "/places/langkawi",
+ "slug": "langkawi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 215155,
+   "drive_s": 17170,
+   "lat": 5.41416,
+   "lon": 100.32874,
+   "name": "Penang",
+   "straight_km": 121.7
+  },
+  {
+   "drive_m": 200756,
+   "drive_s": 17238,
+   "lat": 7.55984,
+   "lon": 99.05729,
+   "name": "Ko Lanta",
+   "straight_km": 155.2
+  }
+ ]
+}

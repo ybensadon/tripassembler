@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 7547,
+   "drive_s": 961,
+   "iata": "ANR",
+   "lat": 51.19067,
+   "lon": 4.46315,
+   "name": "Antwerp International Airport (Deurne)",
+   "size": "medium",
+   "straight_km": 5.6
+  },
+  {
+   "drive_m": 44901,
+   "drive_s": 2152,
+   "iata": "BRU",
+   "lat": 50.9014,
+   "lon": 4.48444,
+   "name": "Brussels Airport",
+   "size": "large",
+   "straight_km": 36.0
+  },
+  {
+   "drive_m": 90271,
+   "drive_s": 4343,
+   "iata": "EIN",
+   "lat": 51.4501,
+   "lon": 5.37453,
+   "name": "Eindhoven Airport",
+   "size": "large",
+   "straight_km": 72.3
+  }
+ ],
+ "area": "",
+ "country": "Belgium",
+ "kind": "places",
+ "lat": 51.22111,
+ "lon": 4.39971,
+ "mentions": [
+  {
+   "best_season": "December is cold and dark early, with big Christmas markets and lights.",
+   "h1": "Best Places to Visit in Belgium in December",
+   "item": "Antwerp",
+   "kind": "best-places",
+   "path": "/best-places/belgium-in-december",
+   "role": "list",
+   "why": "Shopping streets and lights."
+  },
+  {
+   "best_season": "April to October; spring adds tulip fields near the start of the drive.",
+   "h1": "Where to Stop Between Amsterdam and Brussels",
+   "item": "Antwerp",
+   "kind": "between",
+   "path": "/between/amsterdam-and-brussels",
+   "role": "stop",
+   "why": "The cathedral, diamond quarter and a grand railway station."
+  }
+ ],
+ "name": "Antwerp",
+ "osm": [
+  "relation:59518"
+ ],
+ "path": "/places/antwerp",
+ "slug": "antwerp",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 55738,
+   "drive_s": 2972,
+   "lat": 50.84674,
+   "lon": 4.35249,
+   "name": "Brussels",
+   "straight_km": 41.8
+  },
+  {
+   "drive_m": 160528,
+   "drive_s": 7835,
+   "lat": 52.37308,
+   "lon": 4.89245,
+   "name": "Amsterdam",
+   "straight_km": 132.5
+  },
+  {
+   "drive_m": 206488,
+   "drive_s": 8940,
+   "lat": 50.93836,
+   "lon": 6.95997,
+   "name": "Cologne",
+   "straight_km": 181.6
+  }
+ ]
+}

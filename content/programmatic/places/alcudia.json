@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 66637,
+   "drive_s": 4519,
+   "iata": "PMI",
+   "lat": 39.5517,
+   "lon": 2.73881,
+   "name": "Palma de Mallorca Airport",
+   "size": "large",
+   "straight_km": 46.8
+  },
+  {
+   "drive_m": 115082,
+   "drive_s": 49121,
+   "iata": "MAH",
+   "lat": 39.8626,
+   "lon": 4.21865,
+   "name": "Menorca Airport",
+   "size": "large",
+   "straight_km": 93.7
+  },
+  {
+   "drive_m": 219061,
+   "drive_s": 24871,
+   "iata": "BCN",
+   "lat": 41.2971,
+   "lon": 2.07846,
+   "name": "Josep Tarradellas Barcelona-El Prat Airport",
+   "size": "large",
+   "straight_km": 183.1
+  }
+ ],
+ "area": "Balearic Islands",
+ "country": "Spain",
+ "kind": "places",
+ "lat": 39.85325,
+ "lon": 3.12125,
+ "mentions": [
+  {
+   "best_season": "June to September for the clubs and beach bars.",
+   "h1": "Best Places in Mallorca for Nightlife",
+   "item": "Alcúdia",
+   "kind": "best-places",
+   "path": "/best-places/mallorca-for-nightlife",
+   "role": "list",
+   "why": "Lively resort bars."
+  },
+  {
+   "best_season": "June to October for warm water; spring and autumn for windier days.",
+   "h1": "Best Places in Mallorca for Water Sports",
+   "item": "Alcúdia",
+   "kind": "best-places",
+   "path": "/best-places/mallorca-for-water-sports",
+   "role": "list",
+   "why": "Paddleboarding in a long bay."
+  }
+ ],
+ "name": "Alcúdia",
+ "osm": [
+  "relation:347549"
+ ],
+ "path": "/places/alcudia",
+ "slug": "alcudia",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 207212,
+   "drive_s": 24196,
+   "lat": 41.38258,
+   "lon": 2.17707,
+   "name": "Barcelona",
+   "straight_km": 187.8
+  }
+ ]
+}

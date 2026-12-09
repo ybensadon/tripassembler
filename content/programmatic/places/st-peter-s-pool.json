@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 6620,
+   "drive_s": 573,
+   "iata": "MLA",
+   "lat": 35.84593,
+   "lon": 14.49155,
+   "name": "Malta International Airport",
+   "size": "large",
+   "straight_km": 4.8
+  },
+  {
+   "drive_m": 139747,
+   "drive_s": 10017,
+   "iata": "CIY",
+   "lat": 36.99583,
+   "lon": 14.60889,
+   "name": "Comiso Airport",
+   "size": "medium",
+   "straight_km": 128.5
+  },
+  {
+   "drive_m": 469075,
+   "drive_s": 177320,
+   "iata": "LMP",
+   "lat": 35.4979,
+   "lon": 12.6181,
+   "name": "Lampedusa Airport",
+   "size": "medium",
+   "straight_km": 178.2
+  }
+ ],
+ "area": "",
+ "country": "Malta",
+ "kind": "places",
+ "lat": 35.84177,
+ "lon": 14.54484,
+ "mentions": [
+  {
+   "best_season": "June to September for warm water; late September has fewer crowds.",
+   "h1": "Best Places in Malta for a Beach Holiday",
+   "item": "St. Peter's Pool",
+   "kind": "best-places",
+   "path": "/best-places/malta-for-beaches",
+   "role": "list",
+   "why": "A rocky swimming spot."
+  },
+  {
+   "best_season": "May to June and September to October for a warm sea and fewer crowds.",
+   "h1": "Best Places to Visit in Malta for Couples",
+   "item": "Marsaxlokk",
+   "kind": "best-places",
+   "path": "/best-places/malta-for-couples",
+   "role": "list",
+   "why": "A fishing village with colorful boats and seafood lunches."
+  }
+ ],
+ "name": "St. Peter's Pool",
+ "osm": [
+  "relation:7510571"
+ ],
+ "path": "/places/st-peter-s-pool",
+ "slug": "st-peter-s-pool",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

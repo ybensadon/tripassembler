@@ -1,0 +1,133 @@
+{
+ "airports": [
+  {
+   "drive_m": 14935,
+   "drive_s": 1203,
+   "iata": "KRK",
+   "lat": 50.0777,
+   "lon": 19.7848,
+   "name": "Kraków John Paul II International Airport",
+   "size": "large",
+   "straight_km": 11.0
+  },
+  {
+   "drive_m": 105763,
+   "drive_s": 4590,
+   "iata": "KTW",
+   "lat": 50.47601,
+   "lon": 19.0807,
+   "name": "Katowice Wojciech Korfanty International Airport",
+   "size": "large",
+   "straight_km": 76.3
+  },
+  {
+   "drive_m": 156891,
+   "drive_s": 8937,
+   "iata": "TAT",
+   "lat": 49.07099,
+   "lon": 20.24139,
+   "name": "Poprad-Tatry Airport",
+   "size": "medium",
+   "straight_km": 112.4
+  }
+ ],
+ "area": "Lesser Poland Voivodeship",
+ "country": "Poland",
+ "kind": "places",
+ "lat": 50.06195,
+ "lon": 19.93686,
+ "mentions": [
+  {
+   "best_season": "Year-round; summer brings open-air clubs and festivals.",
+   "h1": "Best Places in Eastern Europe for Nightlife",
+   "item": "Krakow",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-for-nightlife",
+   "role": "list",
+   "why": "Cellar bars in the old town."
+  },
+  {
+   "best_season": "December is cold, with Christmas markets across the region.",
+   "h1": "Best Places to Visit in Eastern Europe in December",
+   "item": "Krakow",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-in-december",
+   "role": "list",
+   "why": "A market in the main square."
+  },
+  {
+   "best_season": "December to February is cold, with snow in the mountains and festive markets in the cities.",
+   "h1": "Best Places to Visit in Eastern Europe in Winter",
+   "item": "Krakow",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-in-winter",
+   "role": "list",
+   "why": "Christmas markets and a castle."
+  },
+  {
+   "best_season": "December is cold with snow possible and festive markets in the cities.",
+   "h1": "Best Places to Visit in Poland in December",
+   "item": "Krakow",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-december",
+   "role": "list",
+   "why": "A Christmas market in the main square."
+  },
+  {
+   "best_season": "June to August for long days, lakes and the Baltic coast.",
+   "h1": "Best Places to Visit in Poland in Summer",
+   "item": "Krakow",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-summer",
+   "role": "list",
+   "why": "Squares and summer festivals."
+  },
+  {
+   "best_season": "December to February for snow and markets.",
+   "h1": "Best Places to Visit in Poland in Winter",
+   "item": "Krakow",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-winter",
+   "role": "list",
+   "why": "Winter markets in the main square and a historic old town."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Krakow and Prague",
+   "item": "Kraków",
+   "kind": "between",
+   "path": "/between/krakow-and-prague",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Krakow and Warsaw",
+   "item": "Kraków",
+   "kind": "between",
+   "path": "/between/krakow-and-warsaw",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Krakow",
+ "osm": [
+  "relation:2768922",
+  "relation:449696"
+ ],
+ "path": "/places/krakow",
+ "slug": "krakow",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

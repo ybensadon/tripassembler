@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 19823,
+   "drive_s": 1617,
+   "iata": "PUS",
+   "lat": 35.1795,
+   "lon": 128.938,
+   "name": "Gimhae International Airport",
+   "size": "large",
+   "straight_km": 12.5
+  },
+  {
+   "drive_m": 58359,
+   "drive_s": 3345,
+   "iata": "USN",
+   "lat": 35.5935,
+   "lon": 129.35201,
+   "name": "Ulsan Airport",
+   "size": "medium",
+   "straight_km": 52.4
+  },
+  {
+   "drive_m": 110961,
+   "drive_s": 5461,
+   "iata": "TAE",
+   "lat": 35.89439,
+   "lon": 128.65699,
+   "name": "Daegu International Airport",
+   "size": "large",
+   "straight_km": 88.0
+  }
+ ],
+ "area": "",
+ "country": "South Korea",
+ "kind": "places",
+ "lat": 35.17995,
+ "lon": 129.07524,
+ "mentions": [
+  {
+   "best_season": "April to June and September to November.",
+   "h1": "Best Places to Visit in South Korea for First Timers",
+   "item": "Busan",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-first-timers",
+   "role": "list",
+   "why": "Beaches and temples by the sea."
+  },
+  {
+   "best_season": "Spring and autumn for markets and street food; winter for hot stews.",
+   "h1": "Best Places in South Korea for Foodies",
+   "item": "Busan",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-foodies",
+   "role": "list",
+   "why": "The Jagalchi fish market and pork soup."
+  },
+  {
+   "best_season": "December is cold and dry, with ski season starting and winter lights in the cities.",
+   "h1": "Best Places to Visit in South Korea in December",
+   "item": "Busan",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-december",
+   "role": "list",
+   "why": "Mild coastal weather."
+  },
+  {
+   "best_season": "December to February is cold and dry with snow in the mountains.",
+   "h1": "Best Places to Visit in South Korea in Winter",
+   "item": "Busan",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-winter",
+   "role": "list",
+   "why": "Milder winter weather, beaches and seafood markets."
+  },
+  {
+   "best_season": "April to May and October to November for mild weather.",
+   "h1": "Stops Between Seoul and Busan",
+   "item": "Busan",
+   "kind": "between",
+   "path": "/between/seoul-and-busan",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Busan",
+ "osm": [
+  "relation:2396450"
+ ],
+ "path": "/places/busan",
+ "slug": "busan",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

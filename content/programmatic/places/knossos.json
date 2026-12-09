@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 7516,
+   "drive_s": 580,
+   "iata": "HER",
+   "lat": 35.3397,
+   "lon": 25.1803,
+   "name": "Heraklion International Nikos Kazantzakis Airport",
+   "size": "large",
+   "straight_km": 4.9
+  },
+  {
+   "drive_m": 127783,
+   "drive_s": 8106,
+   "iata": "JSH",
+   "lat": 35.2161,
+   "lon": 26.1013,
+   "name": "Sitia Airport",
+   "size": "medium",
+   "straight_km": 85.7
+  },
+  {
+   "drive_m": 151153,
+   "drive_s": 9730,
+   "iata": "CHQ",
+   "lat": 35.53121,
+   "lon": 24.15067,
+   "name": "Chania International Airport",
+   "size": "large",
+   "straight_km": 95.3
+  }
+ ],
+ "area": "Region of Crete",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 35.29806,
+ "lon": 25.16281,
+ "mentions": [
+  {
+   "best_season": "May, June, September and October for warm sea and comfortable sightseeing.",
+   "h1": "Where to Go in Crete for First Timers",
+   "item": "Knossos",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-first-timers",
+   "role": "list",
+   "why": "The Minoan palace near Heraklion."
+  },
+  {
+   "best_season": "June and September have warm water and less heat than midsummer.",
+   "h1": "Where to Go in Crete for Families",
+   "item": "Knossos",
+   "kind": "best-places",
+   "path": "/best-places/crete-with-kids",
+   "role": "list",
+   "why": "The palace ruins bring Greek myths to life in a short visit."
+  }
+ ],
+ "name": "Knossos",
+ "osm": [
+  "way:24258942"
+ ],
+ "path": "/places/knossos",
+ "slug": "knossos",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

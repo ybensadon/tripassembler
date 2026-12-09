@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 108341,
+   "drive_s": 7507,
+   "iata": "BGO",
+   "lat": 60.2934,
+   "lon": 5.21814,
+   "name": "Bergen Airport, Flesland",
+   "size": "large",
+   "straight_km": 78.3
+  },
+  {
+   "drive_m": 208591,
+   "drive_s": 14006,
+   "iata": "SRP",
+   "lat": 59.7919,
+   "lon": 5.34085,
+   "name": "Stord Airport, Sørstokken",
+   "size": "medium",
+   "straight_km": 115.3
+  },
+  {
+   "drive_m": 237587,
+   "drive_s": 15823,
+   "iata": "FRO",
+   "lat": 61.5836,
+   "lon": 5.02472,
+   "name": "Florø Airport",
+   "size": "medium",
+   "straight_km": 124.6
+  }
+ ],
+ "area": "Vestland",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 60.68371,
+ "lon": 6.40791,
+ "mentions": [
+  {
+   "best_season": "May to September.",
+   "h1": "Things to See Between Bergen and Flam",
+   "item": "Voss",
+   "kind": "between",
+   "path": "/between/bergen-and-flam",
+   "role": "stop",
+   "why": "Adventure sports."
+  },
+  {
+   "best_season": "June to September, when mountain roads are open.",
+   "h1": "Places to Stop Between Oslo and Bergen",
+   "item": "Voss",
+   "kind": "between",
+   "path": "/between/oslo-and-bergen",
+   "role": "stop",
+   "why": "Adventure town between fjords."
+  }
+ ],
+ "name": "Voss",
+ "osm": [
+  "relation:10150615"
+ ],
+ "path": "/places/voss",
+ "slug": "voss",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:38+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 63981,
+   "drive_s": 4188,
+   "lat": 60.86245,
+   "lon": 7.11374,
+   "name": "Flåm",
+   "straight_km": 43.2
+  },
+  {
+   "drive_m": 104399,
+   "drive_s": 6759,
+   "lat": 60.39431,
+   "lon": 5.32592,
+   "name": "Bergen",
+   "straight_km": 67.4
+  }
+ ]
+}

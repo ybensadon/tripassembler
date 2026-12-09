@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 41725,
+   "drive_s": 2448,
+   "iata": "NQY",
+   "lat": 50.4406,
+   "lon": -4.99541,
+   "name": "Cornwall Airport Newquay",
+   "size": "medium",
+   "straight_km": 28.0
+  },
+  {
+   "drive_m": 131408,
+   "drive_s": 5804,
+   "iata": "EXT",
+   "lat": 50.73426,
+   "lon": -3.41398,
+   "name": "Exeter International Airport",
+   "size": "medium",
+   "straight_km": 97.1
+  },
+  {
+   "drive_m": 320648,
+   "drive_s": 13805,
+   "iata": "CWL",
+   "lat": 51.3967,
+   "lon": -3.34333,
+   "name": "Cardiff International Airport",
+   "size": "large",
+   "straight_km": 148.8
+  }
+ ],
+ "area": "England",
+ "country": "United Kingdom",
+ "kind": "places",
+ "lat": 50.33578,
+ "lon": -4.6366,
+ "mentions": [
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places in Cornwall for Couples",
+   "item": "Fowey",
+   "kind": "best-places",
+   "path": "/best-places/cornwall-for-couples",
+   "role": "list",
+   "why": "A river town with harbor walks and ferries."
+  },
+  {
+   "best_season": "Spring and autumn, when many beaches lift their summer dog bans.",
+   "h1": "Best Places in Cornwall with Pets",
+   "item": "Fowey",
+   "kind": "best-places",
+   "path": "/best-places/cornwall-with-pets",
+   "role": "list",
+   "why": "River walks and ferries that allow dogs."
+  }
+ ],
+ "name": "Fowey",
+ "osm": [
+  "relation:5828035"
+ ],
+ "path": "/places/fowey",
+ "slug": "fowey",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:38+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

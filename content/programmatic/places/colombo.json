@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 16479,
+   "drive_s": 1360,
+   "iata": "RML",
+   "lat": 6.82164,
+   "lon": 79.88586,
+   "name": "Colombo Ratmalana International Airport",
+   "size": "large",
+   "straight_km": 13.5
+  },
+  {
+   "drive_m": 38819,
+   "drive_s": 2598,
+   "iata": "CMB",
+   "lat": 7.18076,
+   "lon": 79.8841,
+   "name": "Bandaranaike International Colombo Airport",
+   "size": "large",
+   "straight_km": 27.1
+  },
+  {
+   "drive_m": 138163,
+   "drive_s": 7011,
+   "iata": "KCT",
+   "lat": 5.99368,
+   "lon": 80.3203,
+   "name": "Koggala Airport",
+   "size": "medium",
+   "straight_km": 117.0
+  }
+ ],
+ "area": "Western Province",
+ "country": "Sri Lanka",
+ "kind": "places",
+ "lat": 6.93886,
+ "lon": 79.8542,
+ "mentions": [
+  {
+   "best_season": "December to April for the south coast; May to September for the east.",
+   "h1": "Best Places in Sri Lanka for Digital Nomads",
+   "item": "Colombo",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-digital-nomads",
+   "role": "list",
+   "why": "The capital, with the fastest internet."
+  },
+  {
+   "best_season": "December to April for drier weather.",
+   "h1": "Things to See Between Colombo and Kandy",
+   "item": "Colombo",
+   "kind": "between",
+   "path": "/between/colombo-and-kandy",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Colombo",
+ "osm": [
+  "relation:16132"
+ ],
+ "path": "/places/colombo",
+ "slug": "colombo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 112794,
+   "drive_s": 7769,
+   "lat": 7.29312,
+   "lon": 80.63504,
+   "name": "Kandy",
+   "straight_km": 94.7
+  },
+  {
+   "drive_m": 208244,
+   "drive_s": 13130,
+   "lat": 6.87361,
+   "lon": 81.04899,
+   "name": "Ella",
+   "straight_km": 132.1
+  }
+ ]
+}

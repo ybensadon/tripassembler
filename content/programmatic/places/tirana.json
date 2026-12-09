@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 15114,
+   "drive_s": 1633,
+   "iata": "TIA",
+   "lat": 41.4147,
+   "lon": 19.7206,
+   "name": "Tirana International Airport Mother Teresa",
+   "size": "large",
+   "straight_km": 12.6
+  },
+  {
+   "drive_m": 129752,
+   "drive_s": 9591,
+   "iata": "OHD",
+   "lat": 41.18,
+   "lon": 20.7423,
+   "name": "Ohrid St. Paul the Apostle Airport",
+   "size": "large",
+   "straight_km": 79.0
+  },
+  {
+   "drive_m": 160161,
+   "drive_s": 12635,
+   "iata": "TGD",
+   "lat": 42.3594,
+   "lon": 19.2519,
+   "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+   "size": "large",
+   "straight_km": 123.9
+  }
+ ],
+ "area": "Tirana County",
+ "country": "Albania",
+ "kind": "places",
+ "lat": 41.32838,
+ "lon": 19.81798,
+ "mentions": [
+  {
+   "best_season": "June to September for beach clubs; Tirana is lively all year.",
+   "h1": "Best Places in Albania for Nightlife",
+   "item": "Tirana",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-nightlife",
+   "role": "list",
+   "why": "The Blloku area bars."
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Where to Stop Between Tirana and Berat",
+   "item": "Tirana",
+   "kind": "between",
+   "path": "/between/tirana-and-berat",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October for coastal swimming and open mountain roads.",
+   "h1": "Tirana to Kotor Road Trip",
+   "item": "Tirana",
+   "kind": "between",
+   "path": "/between/tirana-and-kotor",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tirana to Saranda Road Trip",
+   "item": "Tirana",
+   "kind": "between",
+   "path": "/between/tirana-and-saranda",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Tirana",
+ "osm": [
+  "relation:1250106"
+ ],
+ "path": "/places/tirana",
+ "slug": "tirana",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 123706,
+   "drive_s": 7186,
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "straight_km": 70.7
+  },
+  {
+   "drive_m": 197880,
+   "drive_s": 15523,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 149.6
+  },
+  {
+   "drive_m": 251266,
+   "drive_s": 14677,
+   "lat": 39.87522,
+   "lon": 20.00653,
+   "name": "Sarandë",
+   "straight_km": 162.4
+  }
+ ]
+}

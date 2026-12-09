@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 10792,
+   "drive_s": 919,
+   "iata": "NKM",
+   "lat": 35.25576,
+   "lon": 136.92409,
+   "name": "Nagoya Airport / JASDF Komaki Air Base",
+   "size": "medium",
+   "straight_km": 8.2
+  },
+  {
+   "drive_m": 46435,
+   "drive_s": 3283,
+   "iata": "NGO",
+   "lat": 34.8584,
+   "lon": 136.80499,
+   "name": "Chubu Centrair International Airport",
+   "size": "large",
+   "straight_km": 37.3
+  },
+  {
+   "drive_m": 152978,
+   "drive_s": 7470,
+   "iata": "FSZ",
+   "lat": 34.79502,
+   "lon": 138.19098,
+   "name": "Mount Fuji Shizuoka Airport",
+   "size": "large",
+   "straight_km": 125.4
+  }
+ ],
+ "area": "Aichi Prefecture",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 35.1851,
+ "lon": 136.89984,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November for blossoms or autumn color.",
+   "h1": "Places to Stop Between Tokyo and Kyoto",
+   "item": "Nagoya",
+   "kind": "between",
+   "path": "/between/tokyo-and-kyoto",
+   "role": "stop",
+   "why": "A castle and the Atsuta shrine."
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Places to Stop Between Tokyo and Osaka",
+   "item": "Nagoya",
+   "kind": "between",
+   "path": "/between/tokyo-and-osaka",
+   "role": "stop",
+   "why": "A rebuilt castle and food like miso katsu."
+  }
+ ],
+ "name": "Nagoya",
+ "osm": [
+  "relation:4576938"
+ ],
+ "path": "/places/nagoya",
+ "slug": "nagoya",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:55+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 138222,
+   "drive_s": 7122,
+   "lat": 35.01158,
+   "lon": 135.76814,
+   "name": "Kyoto",
+   "straight_km": 104.7
+  },
+  {
+   "drive_m": 153779,
+   "drive_s": 6995,
+   "lat": 36.13962,
+   "lon": 137.25103,
+   "name": "Takayama",
+   "straight_km": 110.8
+  },
+  {
+   "drive_m": 151733,
+   "drive_s": 7714,
+   "lat": 34.68454,
+   "lon": 135.80484,
+   "name": "Nara",
+   "straight_km": 114.3
+  }
+ ]
+}

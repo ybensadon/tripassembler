@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 62959,
+   "drive_s": 4807,
+   "iata": "AGA",
+   "lat": 30.32248,
+   "lon": -9.412,
+   "name": "Al Massira Airport",
+   "size": "large",
+   "straight_km": 38.8
+  },
+  {
+   "drive_m": 150125,
+   "drive_s": 9271,
+   "iata": "ESU",
+   "lat": 31.3975,
+   "lon": -9.68167,
+   "name": "Essaouira-Mogador Airport",
+   "size": "medium",
+   "straight_km": 90.4
+  },
+  {
+   "drive_m": 278071,
+   "drive_s": 12658,
+   "iata": "RAK",
+   "lat": 31.60481,
+   "lon": -8.03579,
+   "name": "Marrakesh Menara Airport",
+   "size": "large",
+   "straight_km": 193.2
+  }
+ ],
+ "area": "Souss-Massa",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 30.58467,
+ "lon": -9.6785,
+ "mentions": [
+  {
+   "best_season": "June to September for warm sea; the Atlantic stays breezy and cool.",
+   "h1": "Where to Go in Morocco for a Beach Holiday",
+   "item": "Taghazout",
+   "kind": "best-places",
+   "path": "/best-places/morocco-for-beaches",
+   "role": "list",
+   "why": "A relaxed surf village."
+  },
+  {
+   "best_season": "September to April for Atlantic swells; summer for steady kite winds.",
+   "h1": "Best Places in Morocco for Water Sports",
+   "item": "Taghazout",
+   "kind": "best-places",
+   "path": "/best-places/morocco-for-water-sports",
+   "role": "list",
+   "why": "Surf breaks and surf camps."
+  },
+  {
+   "best_season": "January is the coolest month, with sunny days in the south and snow in the High Atlas.",
+   "h1": "Best Places to Visit in Morocco in January",
+   "item": "Taghazout",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-january",
+   "role": "list",
+   "why": "Winter surf season."
+  }
+ ],
+ "name": "Taghazout",
+ "osm": [
+  "relation:2758264"
+ ],
+ "path": "/places/taghazout",
+ "slug": "taghazout",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 277336,
+   "drive_s": 12681,
+   "lat": 31.62583,
+   "lon": -7.98916,
+   "name": "Marrakech",
+   "straight_km": 198.2
+  }
+ ]
+}

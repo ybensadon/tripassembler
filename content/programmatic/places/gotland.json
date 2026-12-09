@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 35177,
+   "drive_s": 2685,
+   "iata": "VBY",
+   "lat": 57.6628,
+   "lon": 18.3462,
+   "name": "Visby Airport",
+   "size": "large",
+   "straight_km": 29.6
+  },
+  {
+   "drive_m": 231542,
+   "drive_s": 17076,
+   "iata": "KLR",
+   "lat": 56.6855,
+   "lon": 16.2876,
+   "name": "Kalmar Airport",
+   "size": "medium",
+   "straight_km": 158.5
+  },
+  {
+   "drive_m": 394941,
+   "drive_s": 25300,
+   "iata": "NYO",
+   "lat": 58.78966,
+   "lon": 16.91148,
+   "name": "Stockholm Skavsta Airport",
+   "size": "large",
+   "straight_km": 180.0
+  }
+ ],
+ "area": "",
+ "country": "Sweden",
+ "kind": "places",
+ "lat": 57.41748,
+ "lon": 18.53696,
+ "mentions": [
+  {
+   "best_season": "June to August for long days; winter for northern lights.",
+   "h1": "Best Places in Sweden for Nature Lovers",
+   "item": "Gotland",
+   "kind": "best-places",
+   "path": "/best-places/sweden-for-nature-lovers",
+   "role": "list",
+   "why": "Limestone sea stacks, quiet beaches and cycling between old churches."
+  },
+  {
+   "best_season": "June to August brings long days and the midsummer festival.",
+   "h1": "Best Places to Visit in Sweden in Summer",
+   "item": "Gotland",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-summer",
+   "role": "list",
+   "why": "A medieval island."
+  },
+  {
+   "best_season": "June to August for long days.",
+   "h1": "Best Places in Sweden with Kids",
+   "item": "Gotland",
+   "kind": "best-places",
+   "path": "/best-places/sweden-with-kids",
+   "role": "list",
+   "why": "Beaches, cycling and a walled medieval town."
+  }
+ ],
+ "name": "Gotland",
+ "osm": [
+  "relation:5176205"
+ ],
+ "path": "/places/gotland",
+ "slug": "gotland",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

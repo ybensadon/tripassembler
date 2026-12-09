@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 24423,
+   "drive_s": 1426,
+   "iata": "UDR",
+   "lat": 24.6177,
+   "lon": 73.8961,
+   "name": "Maharana Pratap Airport",
+   "size": "medium",
+   "straight_km": 21.7
+  },
+  {
+   "drive_m": 251549,
+   "drive_s": 11292,
+   "iata": "JDH",
+   "lat": 26.2511,
+   "lon": 73.0489,
+   "name": "Jodhpur Airport",
+   "size": "medium",
+   "straight_km": 196.7
+  },
+  {
+   "drive_m": 242697,
+   "drive_s": 10732,
+   "iata": "AMD",
+   "lat": 23.0772,
+   "lon": 72.6347,
+   "name": "Sardar Vallabh Patel International Airport",
+   "size": "large",
+   "straight_km": 198.3
+  }
+ ],
+ "area": "Rajasthan",
+ "country": "India",
+ "kind": "places",
+ "lat": 24.57872,
+ "lon": 73.68626,
+ "mentions": [
+  {
+   "best_season": "December is cool and dry, with warm days and chilly nights in the desert.",
+   "h1": "Best Places to Visit in Rajasthan in December",
+   "item": "Udaipur",
+   "kind": "best-places",
+   "path": "/best-places/rajasthan-in-december",
+   "role": "list",
+   "why": "Lake palaces and rooftop dinners."
+  },
+  {
+   "best_season": "December is cool and dry, with warm days for forts and chilly nights for campfires.",
+   "h1": "Best Places to Visit in Rajasthan with Kids in December",
+   "item": "Udaipur",
+   "kind": "best-places",
+   "path": "/best-places/rajasthan-with-kids-in-december",
+   "role": "list",
+   "why": "Lake boat rides and a city palace."
+  },
+  {
+   "best_season": "October to March, when days are warm and nights cool.",
+   "h1": "Where to Stop Between Jaipur and Udaipur",
+   "item": "Udaipur",
+   "kind": "between",
+   "path": "/between/jaipur-and-udaipur",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Udaipur",
+ "osm": [
+  "node:2409551371"
+ ],
+ "path": "/places/udaipur",
+ "slug": "udaipur",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 5487,
+   "drive_s": 612,
+   "iata": "TOS",
+   "lat": 69.6833,
+   "lon": 18.9189,
+   "name": "Tromsø Airport",
+   "size": "large",
+   "straight_km": 3.8
+  },
+  {
+   "drive_m": 135283,
+   "drive_s": 8401,
+   "iata": "BDU",
+   "lat": 69.0558,
+   "lon": 18.5404,
+   "name": "Bardufoss Airport",
+   "size": "medium",
+   "straight_km": 68.2
+  },
+  {
+   "drive_m": 217030,
+   "drive_s": 13093,
+   "iata": "SOJ",
+   "lat": 69.7868,
+   "lon": 20.9594,
+   "name": "Sørkjosen Airport",
+   "size": "medium",
+   "straight_km": 78.7
+  }
+ ],
+ "area": "Troms",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 69.65163,
+ "lon": 18.95586,
+ "mentions": [
+  {
+   "best_season": "December is dark in the north with the aurora; the south has short days and Christmas markets.",
+   "h1": "Best Places to Visit in Norway in December",
+   "item": "Tromsø",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-december",
+   "role": "list",
+   "why": "Northern lights and dog sledding."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places to Visit in Norway in Summer",
+   "item": "Tromsø",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-summer",
+   "role": "list",
+   "why": "Midnight sun, boat trips and the Arctic Cathedral."
+  },
+  {
+   "best_season": "June to August for the midnight sun; February to March for snow and auroras.",
+   "h1": "Tromso to Lofoten Road Trip",
+   "item": "Tromsø",
+   "kind": "between",
+   "path": "/between/tromso-and-lofoten",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Tromsø",
+ "osm": [
+  "relation:407754"
+ ],
+ "path": "/places/troms",
+ "slug": "troms",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

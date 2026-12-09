@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 51051,
+   "drive_s": 2801,
+   "iata": "BRI",
+   "lat": 41.1389,
+   "lon": 16.7606,
+   "name": "Bari Karol Wojtyła International Airport",
+   "size": "large",
+   "straight_km": 41.9
+  },
+  {
+   "drive_m": 77547,
+   "drive_s": 3680,
+   "iata": "BDS",
+   "lat": 40.6576,
+   "lon": 17.947,
+   "name": "Brindisi Airport",
+   "size": "large",
+   "straight_km": 71.5
+  },
+  {
+   "drive_m": 169528,
+   "drive_s": 8155,
+   "iata": "FOG",
+   "lat": 41.4336,
+   "lon": 15.53457,
+   "name": "Foggia Gino Lisa Airport",
+   "size": "medium",
+   "straight_km": 149.4
+  }
+ ],
+ "area": "Apulia",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 40.99445,
+ "lon": 17.22249,
+ "mentions": [
+  {
+   "best_season": "June and September for warm water; August is busy.",
+   "h1": "Best Places in Puglia for Beaches",
+   "item": "Polignano a Mare",
+   "kind": "best-places",
+   "path": "/best-places/puglia-for-beaches",
+   "role": "list",
+   "why": "A cove under cliffs."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Bari to Lecce Road Trip",
+   "item": "Polignano a Mare",
+   "kind": "between",
+   "path": "/between/bari-and-lecce",
+   "role": "stop",
+   "why": "Cliffs and a beach in a cove."
+  }
+ ],
+ "name": "Polignano a Mare",
+ "osm": [
+  "relation:40908"
+ ],
+ "path": "/places/polignano-a-mare",
+ "slug": "polignano-a-mare",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 38233,
+   "drive_s": 2289,
+   "lat": 41.12578,
+   "lon": 16.86203,
+   "name": "Bari",
+   "straight_km": 33.6
+  },
+  {
+   "drive_m": 140126,
+   "drive_s": 8578,
+   "lat": 40.44764,
+   "lon": 16.47357,
+   "name": "Matera",
+   "straight_km": 87.6
+  },
+  {
+   "drive_m": 143721,
+   "drive_s": 6980,
+   "lat": 40.15222,
+   "lon": 18.22606,
+   "name": "Lecce",
+   "straight_km": 126.3
+  }
+ ]
+}

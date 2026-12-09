@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 21656,
+   "drive_s": 2720,
+   "iata": "LAS",
+   "lat": 36.08336,
+   "lon": -115.15182,
+   "name": "Harry Reid International Airport",
+   "size": "large",
+   "straight_km": 9.4
+  },
+  {
+   "drive_m": 42799,
+   "drive_s": 2188,
+   "iata": "BLD",
+   "lat": 35.94716,
+   "lon": -114.8588,
+   "name": "Boulder City Municipal Airport",
+   "size": "medium",
+   "straight_km": 35.7
+  },
+  {
+   "drive_m": 196444,
+   "drive_s": 8152,
+   "iata": "SGU",
+   "lat": 37.03639,
+   "lon": -113.51031,
+   "name": "St George Regional Airport",
+   "size": "medium",
+   "straight_km": 175.3
+  }
+ ],
+ "area": "",
+ "country": "United States",
+ "kind": "places",
+ "lat": 36.16743,
+ "lon": -115.14841,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Places to Stop Between Las Vegas and Zion National Park",
+   "item": "Las Vegas",
+   "kind": "between",
+   "path": "/between/las-vegas-and-zion",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "October to April for cooler desert weather.",
+   "h1": "Los Angeles to Las Vegas Road Trip Stops",
+   "item": "Las Vegas",
+   "kind": "between",
+   "path": "/between/los-angeles-and-las-vegas",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Las Vegas",
+ "osm": [
+  "relation:170117"
+ ],
+ "path": "/places/las-vegas",
+ "slug": "las-vegas",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

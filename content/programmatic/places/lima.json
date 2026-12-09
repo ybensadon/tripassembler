@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 11922,
+   "drive_s": 1211,
+   "iata": "LIM",
+   "lat": -12.0219,
+   "lon": -77.11431,
+   "name": "Jorge Chávez International Airport",
+   "size": "large",
+   "straight_km": 9.5
+  },
+  {
+   "drive_m": 260053,
+   "drive_s": 20421,
+   "iata": "JAU",
+   "lat": -11.7831,
+   "lon": -75.4734,
+   "name": "Francisco Carle Airport",
+   "size": "medium",
+   "straight_km": 171.9
+  }
+ ],
+ "area": "",
+ "country": "Peru",
+ "kind": "places",
+ "lat": -12.04598,
+ "lon": -77.03059,
+ "mentions": [
+  {
+   "best_season": "December is the start of the rainy season in the Andes, while the coast is warm and dry.",
+   "h1": "Best Places to Visit in Peru in December",
+   "item": "Lima",
+   "kind": "best-places",
+   "path": "/best-places/peru-in-december",
+   "role": "list",
+   "why": "Food and a clifftop seafront."
+  },
+  {
+   "best_season": "May to October, the dry season in the Andes.",
+   "h1": "Where to Stop Between Lima and Cusco",
+   "item": "Lima",
+   "kind": "between",
+   "path": "/between/lima-and-cusco",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Lima",
+ "osm": [
+  "node:4289361265"
+ ],
+ "path": "/places/lima",
+ "slug": "lima",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 57132,
+   "drive_s": 4176,
+   "lat": -11.83675,
+   "lon": -76.62344,
+   "name": "Machu Picchu",
+   "straight_km": 50.0
+  }
+ ]
+}

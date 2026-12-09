@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 80829,
+   "drive_s": 4899,
+   "iata": "TOY",
+   "lat": 36.64842,
+   "lon": 137.18736,
+   "name": "Toyama Kitokito Airport",
+   "size": "medium",
+   "straight_km": 56.9
+  },
+  {
+   "drive_m": 83539,
+   "drive_s": 4502,
+   "iata": "MMJ",
+   "lat": 36.1668,
+   "lon": 137.923,
+   "name": "Shinshu-Matsumoto Airport",
+   "size": "medium",
+   "straight_km": 60.4
+  },
+  {
+   "drive_m": 163474,
+   "drive_s": 7859,
+   "iata": "KMQ",
+   "lat": 36.39341,
+   "lon": 136.40689,
+   "name": "Komatsu Airport / JASDF Komatsu Air Base",
+   "size": "large",
+   "straight_km": 80.8
+  }
+ ],
+ "area": "Gifu Prefecture",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 36.13962,
+ "lon": 137.25103,
+ "mentions": [
+  {
+   "best_season": "April to November.",
+   "h1": "What to See Between Takayama and Kanazawa",
+   "item": "Takayama",
+   "kind": "between",
+   "path": "/between/kanazawa-and-takayama",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and October to November.",
+   "h1": "Stops Between Tokyo and Kanazawa",
+   "item": "Takayama",
+   "kind": "between",
+   "path": "/between/tokyo-and-kanazawa",
+   "role": "stop",
+   "why": "Old merchant streets and morning markets."
+  }
+ ],
+ "name": "Takayama",
+ "osm": [
+  "relation:4716819"
+ ],
+ "path": "/places/takayama",
+ "slug": "takayama",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:39+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 121165,
+   "drive_s": 6344,
+   "lat": 36.56163,
+   "lon": 136.65688,
+   "name": "Kanazawa",
+   "straight_km": 70.9
+  },
+  {
+   "drive_m": 250895,
+   "drive_s": 13116,
+   "lat": 35.01158,
+   "lon": 135.76814,
+   "name": "Kyoto",
+   "straight_km": 183.6
+  }
+ ]
+}

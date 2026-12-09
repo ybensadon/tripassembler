@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 70662,
+   "drive_s": 3971,
+   "iata": "GRJ",
+   "lat": -34.0056,
+   "lon": 22.3789,
+   "name": "George Airport",
+   "size": "large",
+   "straight_km": 61.8
+  },
+  {
+   "drive_m": 275556,
+   "drive_s": 12233,
+   "iata": "PLZ",
+   "lat": -33.98971,
+   "lon": 25.61735,
+   "name": "Chief Dawid Stuurman International Airport",
+   "size": "large",
+   "straight_km": 236.8
+  }
+ ],
+ "area": "Western Cape",
+ "country": "South Africa",
+ "kind": "places",
+ "lat": -34.03573,
+ "lon": 23.04848,
+ "mentions": [
+  {
+   "best_season": "October to April for the Cape; May to September for safaris.",
+   "h1": "Best Places in South Africa for Couples",
+   "item": "Knysna",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-for-couples",
+   "role": "list",
+   "why": "A lagoon town with oysters, forest walks and sunset cruises."
+  },
+  {
+   "best_season": "January is summer: hot and dry in the Western Cape, green and rainy in the north.",
+   "h1": "Best Places to Visit in South Africa in January",
+   "item": "Knysna",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-in-january",
+   "role": "list",
+   "why": "A lagoon town on the Garden Route."
+  },
+  {
+   "best_season": "October to April.",
+   "h1": "Towns Between Cape Town and Port Elizabeth",
+   "item": "Knysna",
+   "kind": "between",
+   "path": "/between/cape-town-and-port-elizabeth",
+   "role": "stop",
+   "why": "A lagoon town with oysters and forest walks."
+  }
+ ],
+ "name": "Knysna",
+ "osm": [
+  "node:1490089707"
+ ],
+ "path": "/places/knysna",
+ "slug": "knysna",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,58 @@
+{
+ "airports": [
+  {
+   "drive_m": 24158,
+   "drive_s": 1497,
+   "iata": "GRJ",
+   "lat": -34.0056,
+   "lon": 22.3789,
+   "name": "George Airport",
+   "size": "large",
+   "straight_km": 18.5
+  }
+ ],
+ "area": "Western Cape",
+ "country": "South Africa",
+ "kind": "places",
+ "lat": -33.99324,
+ "lon": 22.57863,
+ "mentions": [
+  {
+   "best_season": "April to May and September to October for lower prices and good weather.",
+   "h1": "Best Places to Visit in South Africa on a Budget",
+   "item": "Wilderness",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-on-a-budget",
+   "role": "list",
+   "why": "A Garden Route village."
+  },
+  {
+   "best_season": "October to April.",
+   "h1": "Towns Between Cape Town and Port Elizabeth",
+   "item": "Wilderness",
+   "kind": "between",
+   "path": "/between/cape-town-and-port-elizabeth",
+   "role": "stop",
+   "why": "Lagoons, beaches and forest trails."
+  }
+ ],
+ "name": "Wilderness",
+ "osm": [
+  "node:26308367"
+ ],
+ "path": "/places/wilderness",
+ "slug": "wilderness",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

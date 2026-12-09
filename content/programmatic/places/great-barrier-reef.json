@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 111350,
+   "drive_s": 6180,
+   "iata": "CNS",
+   "lat": -16.87892,
+   "lon": 145.74948,
+   "name": "Cairns International Airport",
+   "size": "large",
+   "straight_km": 128.9
+  },
+  {
+   "drive_m": 257508,
+   "drive_s": 12888,
+   "iata": "TSV",
+   "lat": -19.2529,
+   "lon": 146.76651,
+   "name": "Townsville Airport / RAAF Base Townsville",
+   "size": "medium",
+   "straight_km": 182.2
+  }
+ ],
+ "area": "",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -17.61591,
+ "lon": 146.68622,
+ "mentions": [
+  {
+   "best_season": "Depends on the region: the north is best in the dry season, the south in spring and autumn.",
+   "h1": "Best Places in Australia for Nature Lovers",
+   "item": "Great Barrier Reef",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-nature-lovers",
+   "role": "list",
+   "why": "Snorkeling over coral."
+  },
+  {
+   "best_season": "Varies by region; the south is good in spring, the north in the dry season.",
+   "h1": "Best Places in Australia for Wildlife",
+   "item": "Great Barrier Reef",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-wildlife",
+   "role": "list",
+   "why": "Turtles and reef fish."
+  }
+ ],
+ "name": "Great Barrier Reef",
+ "osm": [
+  "relation:16623818"
+ ],
+ "path": "/places/great-barrier-reef",
+ "slug": "great-barrier-reef",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 104687,
+   "drive_s": 5557,
+   "lat": -16.92067,
+   "lon": 145.77219,
+   "name": "Cairns",
+   "straight_km": 124.1
+  }
+ ]
+}

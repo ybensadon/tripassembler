@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 107576,
+   "drive_s": 18273,
+   "iata": "BWK",
+   "lat": 43.28445,
+   "lon": 16.67836,
+   "name": "Brač Airport",
+   "size": "medium",
+   "straight_km": 49.5
+  },
+  {
+   "drive_m": 85210,
+   "drive_s": 14108,
+   "iata": "SPU",
+   "lat": 43.5389,
+   "lon": 16.298,
+   "name": "Split Saint Jerome Airport",
+   "size": "large",
+   "straight_km": 56.1
+  },
+  {
+   "drive_m": 205467,
+   "drive_s": 18568,
+   "iata": "ZAD",
+   "lat": 44.09699,
+   "lon": 15.35356,
+   "name": "Zadar Airport",
+   "size": "large",
+   "straight_km": 134.2
+  }
+ ],
+ "area": "Split-Dalmatia County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 43.04342,
+ "lon": 16.16551,
+ "mentions": [
+  {
+   "best_season": "June to September for swimming. Late May and early October are quieter and still warm.",
+   "h1": "Best Places to Visit in Croatia for Beaches",
+   "item": "Vis",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-beaches",
+   "role": "list",
+   "why": "Remote coves like Stiniva and quieter waters."
+  },
+  {
+   "best_season": "May, June and September.",
+   "h1": "Best Places in Croatia for Couples",
+   "item": "Vis",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-couples",
+   "role": "list",
+   "why": "A quiet island with coves and good food."
+  }
+ ],
+ "name": "Vis",
+ "osm": [
+  "relation:2853086"
+ ],
+ "path": "/places/vis",
+ "slug": "vis",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 63044,
+   "drive_s": 12664,
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "straight_km": 56.6
+  },
+  {
+   "drive_m": 236400,
+   "drive_s": 20318,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 137.2
+  },
+  {
+   "drive_m": 218314,
+   "drive_s": 19325,
+   "lat": 44.11686,
+   "lon": 15.23533,
+   "name": "Zadar",
+   "straight_km": 140.9
+  }
+ ]
+}

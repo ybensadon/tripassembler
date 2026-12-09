@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 9920,
+   "drive_s": 578,
+   "iata": "WKA",
+   "lat": -44.72209,
+   "lon": 169.24629,
+   "name": "Wanaka Airport",
+   "size": "medium",
+   "straight_km": 9.2
+  },
+  {
+   "drive_m": 64014,
+   "drive_s": 4250,
+   "iata": "ZQN",
+   "lat": -45.0192,
+   "lon": 168.74638,
+   "name": "Queenstown Airport",
+   "size": "large",
+   "straight_km": 47.5
+  },
+  {
+   "drive_m": 253144,
+   "drive_s": 12370,
+   "iata": "DUD",
+   "lat": -45.92902,
+   "lon": 170.19776,
+   "name": "Dunedin International Airport",
+   "size": "medium",
+   "straight_km": 160.4
+  }
+ ],
+ "area": "Otago",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -44.69417,
+ "lon": 169.13646,
+ "mentions": [
+  {
+   "best_season": "December to March for summer.",
+   "h1": "Best Places to Visit in New Zealand for First Timers",
+   "item": "Wanaka",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-first-timers",
+   "role": "list",
+   "why": "Lake views, mountain walks and a calmer pace than Queenstown."
+  },
+  {
+   "best_season": "November to April for alpine tracks.",
+   "h1": "Best Places in New Zealand for Hikers",
+   "item": "Wanaka",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-hikers",
+   "role": "list",
+   "why": "The steep Roys Peak track and lake views."
+  },
+  {
+   "best_season": "June to August is winter, with ski fields open and crisp, clear days in the mountains.",
+   "h1": "Best Places to Visit on the South Island in Winter",
+   "item": "Wanaka",
+   "kind": "best-places",
+   "path": "/best-places/south-island-in-winter",
+   "role": "list",
+   "why": "A calmer lake town close to Cardrona and Treble Cone."
+  }
+ ],
+ "name": "Wanaka",
+ "osm": [
+  "node:175803613"
+ ],
+ "path": "/places/wanaka",
+ "slug": "wanaka",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 68952,
+   "drive_s": 4598,
+   "lat": -45.03219,
+   "lon": 168.661,
+   "name": "Queenstown",
+   "straight_km": 53.1
+  },
+  {
+   "drive_m": 344049,
+   "drive_s": 17593,
+   "lat": -44.61902,
+   "lon": 167.86876,
+   "name": "Milford Sound",
+   "straight_km": 100.6
+  }
+ ]
+}

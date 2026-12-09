@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 17510,
+   "drive_s": 1449,
+   "iata": "CGN",
+   "lat": 50.8659,
+   "lon": 7.14274,
+   "name": "Cologne Bonn Airport",
+   "size": "large",
+   "straight_km": 15.1
+  },
+  {
+   "drive_m": 66853,
+   "drive_s": 3015,
+   "iata": "DUS",
+   "lat": 51.2895,
+   "lon": 6.76678,
+   "name": "Düsseldorf Airport",
+   "size": "large",
+   "straight_km": 41.3
+  },
+  {
+   "drive_m": 104193,
+   "drive_s": 4485,
+   "iata": "DTM",
+   "lat": 51.5183,
+   "lon": 7.61224,
+   "name": "Dortmund Airport",
+   "size": "large",
+   "straight_km": 78.9
+  }
+ ],
+ "area": "North Rhine-Westphalia",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 50.93836,
+ "lon": 6.95997,
+ "mentions": [
+  {
+   "best_season": "May to September for long days; December for Christmas markets.",
+   "h1": "Best Places to Visit in Germany for First Timers",
+   "item": "Cologne",
+   "kind": "best-places",
+   "path": "/best-places/germany-for-first-timers",
+   "role": "list",
+   "why": "The cathedral by the Rhine."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Frankfurt and Cologne",
+   "item": "Cologne",
+   "kind": "between",
+   "path": "/between/cologne-and-frankfurt",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Cologne",
+ "osm": [
+  "relation:62578"
+ ],
+ "path": "/places/cologne",
+ "slug": "cologne",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 190206,
+   "drive_s": 7500,
+   "lat": 50.11064,
+   "lon": 8.68209,
+   "name": "Frankfurt",
+   "straight_km": 152.6
+  },
+  {
+   "drive_m": 212029,
+   "drive_s": 8852,
+   "lat": 50.84674,
+   "lon": 4.35249,
+   "name": "Brussels",
+   "straight_km": 183.2
+  }
+ ]
+}

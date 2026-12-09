@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 91212,
+   "drive_s": 5526,
+   "iata": "AVV",
+   "lat": -38.04027,
+   "lon": 144.4672,
+   "name": "Melbourne Avalon International Airport",
+   "size": "large",
+   "straight_km": 70.3
+  },
+  {
+   "drive_m": 162486,
+   "drive_s": 9172,
+   "iata": "MBW",
+   "lat": -37.97776,
+   "lon": 145.0998,
+   "name": "Melbourne Moorabbin Airport",
+   "size": "medium",
+   "straight_km": 116.5
+  },
+  {
+   "drive_m": 148888,
+   "drive_s": 8068,
+   "iata": "MEB",
+   "lat": -37.7281,
+   "lon": 144.90199,
+   "name": "Melbourne Essendon Airport",
+   "size": "medium",
+   "straight_km": 121.4
+  }
+ ],
+ "area": "Victoria",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -38.54117,
+ "lon": 143.97482,
+ "mentions": [
+  {
+   "best_season": "September to November and March to May are comfortable in most places.",
+   "h1": "Best Places to Visit in Australia for First Timers",
+   "item": "Great Ocean Road",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-first-timers",
+   "role": "list",
+   "why": "A coastal drive."
+  },
+  {
+   "best_season": "October to April.",
+   "h1": "Stops Between Melbourne and Adelaide",
+   "item": "Lorne",
+   "kind": "between",
+   "path": "/between/melbourne-and-adelaide",
+   "role": "stop",
+   "why": "A beach town on the Great Ocean Road."
+  }
+ ],
+ "name": "Great Ocean Road",
+ "osm": [
+  "relation:2732599"
+ ],
+ "path": "/places/great-ocean-road",
+ "slug": "great-ocean-road",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 141731,
+   "drive_s": 7784,
+   "lat": -37.81425,
+   "lon": 144.96317,
+   "name": "Melbourne",
+   "straight_km": 118.3
+  }
+ ]
+}

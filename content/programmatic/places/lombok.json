@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 29413,
+   "drive_s": 2283,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 21.5
+  },
+  {
+   "drive_m": 171436,
+   "drive_s": 19826,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 132.2
+  }
+ ],
+ "area": "West Nusa Tenggara",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.58356,
+ "lon": 116.35808,
+ "mentions": [
+  {
+   "best_season": "April to October is dry season for most islands.",
+   "h1": "Best Places in Indonesia for Couples",
+   "item": "Lombok",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-couples",
+   "role": "list",
+   "why": "Quiet beaches and the Gili Islands nearby."
+  },
+  {
+   "best_season": "April to October is the dry season for most islands.",
+   "h1": "Best Places in Indonesia for Solo Travelers",
+   "item": "Lombok",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-solo-travelers",
+   "role": "list",
+   "why": "Quieter beaches and volcanoes."
+  }
+ ],
+ "name": "Lombok",
+ "osm": [
+  "relation:7219495"
+ ],
+ "path": "/places/lombok",
+ "slug": "lombok",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

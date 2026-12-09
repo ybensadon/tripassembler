@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 20809,
+   "drive_s": 2035,
+   "iata": "FAO",
+   "lat": 37.01591,
+   "lon": -7.97094,
+   "name": "Faro - Gago Coutinho International Airport",
+   "size": "large",
+   "straight_km": 14.6
+  },
+  {
+   "drive_m": 58846,
+   "drive_s": 2555,
+   "iata": "PRM",
+   "lat": 37.1493,
+   "lon": -8.58396,
+   "name": "Portimão Airport",
+   "size": "medium",
+   "straight_km": 49.7
+  },
+  {
+   "drive_m": 294014,
+   "drive_s": 12369,
+   "iata": "XRY",
+   "lat": 36.7446,
+   "lon": -6.06011,
+   "name": "Jerez Airport",
+   "size": "medium",
+   "straight_km": 179.9
+  }
+ ],
+ "area": "Faro",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 37.13995,
+ "lon": -8.02332,
+ "mentions": [
+  {
+   "best_season": "April to October.",
+   "h1": "Where to Stop Between Faro and Lagos",
+   "item": "Loulé",
+   "kind": "between",
+   "path": "/between/faro-and-lagos",
+   "role": "stop",
+   "why": "A market hall and old town."
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Places to Stop Between Lisbon and Algarve",
+   "item": "Loulé",
+   "kind": "between",
+   "path": "/between/lisbon-and-algarve",
+   "role": "stop",
+   "why": "A market town in the Algarve."
+  }
+ ],
+ "name": "Loulé",
+ "osm": [
+  "relation:5404221"
+ ],
+ "path": "/places/loule",
+ "slug": "loule",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 17044,
+   "drive_s": 1113,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "straight_km": 15.8
+  },
+  {
+   "drive_m": 17044,
+   "drive_s": 1113,
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Algarve",
+   "straight_km": 15.8
+  },
+  {
+   "drive_m": 71676,
+   "drive_s": 3226,
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "straight_km": 57.7
+  }
+ ]
+}

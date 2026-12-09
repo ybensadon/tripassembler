@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 37722,
+   "drive_s": 1973,
+   "iata": "DUR",
+   "lat": -29.61338,
+   "lon": 31.11794,
+   "name": "King Shaka International Airport",
+   "size": "large",
+   "straight_km": 29.5
+  },
+  {
+   "drive_m": 76401,
+   "drive_s": 3370,
+   "iata": "PZB",
+   "lat": -29.649,
+   "lon": 30.3987,
+   "name": "Pietermaritzburg Airport",
+   "size": "medium",
+   "straight_km": 63.6
+  },
+  {
+   "drive_m": 135657,
+   "drive_s": 5632,
+   "iata": "MGH",
+   "lat": -30.8574,
+   "lon": 30.343,
+   "name": "Margate Airport",
+   "size": "medium",
+   "straight_km": 127.9
+  }
+ ],
+ "area": "KwaZulu-Natal",
+ "country": "South Africa",
+ "kind": "places",
+ "lat": -29.86181,
+ "lon": 31.00991,
+ "mentions": [
+  {
+   "best_season": "January is summer: hot and dry in the Western Cape, green and rainy in the north.",
+   "h1": "Best Places to Visit in South Africa in January",
+   "item": "Durban",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-in-january",
+   "role": "list",
+   "why": "Warm Indian Ocean beaches."
+  },
+  {
+   "best_season": "April to May and September to October for lower prices and good weather.",
+   "h1": "Best Places to Visit in South Africa on a Budget",
+   "item": "Durban",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-on-a-budget",
+   "role": "list",
+   "why": "Beaches and curry."
+  }
+ ],
+ "name": "Durban",
+ "osm": [
+  "node:27564996"
+ ],
+ "path": "/places/durban",
+ "slug": "durban",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

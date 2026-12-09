@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 139254,
+   "drive_s": 8422,
+   "iata": "GIG",
+   "lat": -22.81,
+   "lon": -43.25056,
+   "name": "Rio de Janeiro Galeão – Tom Jobim International Airport",
+   "size": "large",
+   "straight_km": 107.8
+  },
+  {
+   "drive_m": 148229,
+   "drive_s": 8965,
+   "iata": "SDU",
+   "lat": -22.9104,
+   "lon": -43.16282,
+   "name": "Santos Dumont Airport",
+   "size": "large",
+   "straight_km": 113.0
+  },
+  {
+   "drive_m": 327580,
+   "drive_s": 16959,
+   "iata": "SJK",
+   "lat": -23.2292,
+   "lon": -45.8615,
+   "name": "Professor Urbano Ernesto Stumpf Airport",
+   "size": "medium",
+   "straight_km": 166.5
+  }
+ ],
+ "area": "Rio de Janeiro",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -23.15554,
+ "lon": -44.23448,
+ "mentions": [
+  {
+   "best_season": "September to March for most of the coast. The northeast stays warm year-round.",
+   "h1": "Best Places to Visit in Brazil for Beaches",
+   "item": "Ilha Grande",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-beaches",
+   "role": "list",
+   "why": "A car-free island with forest trails between beaches."
+  },
+  {
+   "best_season": "April to September is drier in most hiking regions.",
+   "h1": "Best Places in Brazil for Hikers",
+   "item": "Ilha Grande",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-hikers",
+   "role": "list",
+   "why": "Rainforest trails to beaches."
+  }
+ ],
+ "name": "Ilha Grande",
+ "osm": [
+  "relation:3766465"
+ ],
+ "path": "/places/ilha-grande",
+ "slug": "ilha-grande",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

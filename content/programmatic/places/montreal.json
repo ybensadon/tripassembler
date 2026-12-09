@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 16712,
+   "drive_s": 1391,
+   "iata": "YHU",
+   "lat": 45.5175,
+   "lon": -73.4169,
+   "name": "Montréal / Saint-Hubert Metropolitan Airport",
+   "size": "medium",
+   "straight_km": 12.0
+  },
+  {
+   "drive_m": 18280,
+   "drive_s": 1387,
+   "iata": "YUL",
+   "lat": 45.46784,
+   "lon": -73.74229,
+   "name": "Montreal / Pierre Elliott Trudeau International Airport",
+   "size": "large",
+   "straight_km": 14.0
+  },
+  {
+   "drive_m": 55383,
+   "drive_s": 2934,
+   "iata": "YMX",
+   "lat": 45.6795,
+   "lon": -74.0387,
+   "name": "Montreal Mirabel International Airport",
+   "size": "medium",
+   "straight_km": 41.4
+  }
+ ],
+ "area": "",
+ "country": "Canada",
+ "kind": "places",
+ "lat": 45.50318,
+ "lon": -73.56981,
+ "mentions": [
+  {
+   "best_season": "May to October; winter for snow and the carnival.",
+   "h1": "Places to Stop Between Montreal and Quebec City",
+   "item": "Montreal",
+   "kind": "between",
+   "path": "/between/montreal-and-quebec-city",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Toronto to Montreal Road Trip Stops",
+   "item": "Montreal",
+   "kind": "between",
+   "path": "/between/toronto-and-montreal",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Montreal",
+ "osm": [
+  "relation:1634158"
+ ],
+ "path": "/places/montreal",
+ "slug": "montreal",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:42+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

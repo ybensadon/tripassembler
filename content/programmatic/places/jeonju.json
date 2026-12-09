@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 55171,
+   "drive_s": 3496,
+   "iata": "KUV",
+   "lat": 35.9038,
+   "lon": 126.616,
+   "name": "Gunsan Airport / Gunsan Air Base",
+   "size": "medium",
+   "straight_km": 48.7
+  },
+  {
+   "drive_m": 103020,
+   "drive_s": 5540,
+   "iata": "KWJ",
+   "lat": 35.12317,
+   "lon": 126.80544,
+   "name": "Gwangju Airport",
+   "size": "medium",
+   "straight_km": 83.8
+  },
+  {
+   "drive_m": 132208,
+   "drive_s": 6971,
+   "iata": "CJJ",
+   "lat": 36.71556,
+   "lon": 127.50029,
+   "name": "Cheongju International Airport",
+   "size": "large",
+   "straight_km": 104.1
+  }
+ ],
+ "area": "Jeonbuk-do",
+ "country": "South Korea",
+ "kind": "places",
+ "lat": 35.82376,
+ "lon": 127.14728,
+ "mentions": [
+  {
+   "best_season": "April to June and September to November.",
+   "h1": "Best Places to Visit in South Korea for First Timers",
+   "item": "Jeonju",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-first-timers",
+   "role": "list",
+   "why": "A hanok village."
+  },
+  {
+   "best_season": "Spring and autumn for markets and street food; winter for hot stews.",
+   "h1": "Best Places in South Korea for Foodies",
+   "item": "Jeonju",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-foodies",
+   "role": "list",
+   "why": "The home of bibimbap and a hanok village."
+  },
+  {
+   "best_season": "December is cold and dry, with ski season starting and winter lights in the cities.",
+   "h1": "Best Places to Visit in South Korea in December",
+   "item": "Jeonju",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-december",
+   "role": "list",
+   "why": "A hanok village and warm bibimbap."
+  }
+ ],
+ "name": "Jeonju",
+ "osm": [
+  "relation:7619919"
+ ],
+ "path": "/places/jeonju",
+ "slug": "jeonju",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:37+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 233215,
+   "drive_s": 11502,
+   "lat": 35.17995,
+   "lon": 129.07524,
+   "name": "Busan",
+   "straight_km": 188.6
+  },
+  {
+   "drive_m": 212271,
+   "drive_s": 9791,
+   "lat": 37.56668,
+   "lon": 126.97829,
+   "name": "Seoul",
+   "straight_km": 194.4
+  }
+ ]
+}

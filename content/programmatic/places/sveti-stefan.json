@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 28405,
+   "drive_s": 2403,
+   "iata": "TIV",
+   "lat": 42.4047,
+   "lon": 18.7233,
+   "name": "Tivat Airport",
+   "size": "medium",
+   "straight_km": 21.5
+  },
+  {
+   "drive_m": 57433,
+   "drive_s": 4516,
+   "iata": "TGD",
+   "lat": 42.3594,
+   "lon": 19.2519,
+   "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+   "size": "large",
+   "straight_km": 31.8
+  },
+  {
+   "drive_m": 83854,
+   "drive_s": 7578,
+   "iata": "DBV",
+   "lat": 42.56225,
+   "lon": 18.26554,
+   "name": "Dubrovnik Ruđer Bošković Airport",
+   "size": "large",
+   "straight_km": 61.6
+  }
+ ],
+ "area": "Budva Municipality",
+ "country": "Montenegro",
+ "kind": "places",
+ "lat": 42.2559,
+ "lon": 18.89118,
+ "mentions": [
+  {
+   "best_season": "June and September for warm water and fewer crowds.",
+   "h1": "Best Places in Montenegro for Beaches",
+   "item": "Sveti Stefan",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-beaches",
+   "role": "list",
+   "why": "An island village with pink sand."
+  },
+  {
+   "best_season": "May, June and September for warm days and fewer crowds.",
+   "h1": "Best Places in Montenegro for Couples",
+   "item": "Sveti Stefan",
+   "kind": "best-places",
+   "path": "/best-places/montenegro-for-couples",
+   "role": "list",
+   "why": "An island village."
+  },
+  {
+   "best_season": "May to October for coastal swimming and open mountain roads.",
+   "h1": "Tirana to Kotor Road Trip",
+   "item": "Sveti Stefan",
+   "kind": "between",
+   "path": "/between/tirana-and-kotor",
+   "role": "stop",
+   "why": "The island village by the beach."
+  }
+ ],
+ "name": "Sveti Stefan",
+ "osm": [
+  "relation:14861567"
+ ],
+ "path": "/places/sveti-stefan",
+ "slug": "sveti-stefan",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 31301,
+   "drive_s": 2727,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 21.2
+  },
+  {
+   "drive_m": 101449,
+   "drive_s": 8586,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 78.7
+  },
+  {
+   "drive_m": 169633,
+   "drive_s": 13539,
+   "lat": 41.32838,
+   "lon": 19.81798,
+   "name": "Tirana",
+   "straight_km": 128.6
+  }
+ ]
+}

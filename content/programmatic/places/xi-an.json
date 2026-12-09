@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 37746,
+   "drive_s": 1748,
+   "iata": "XIY",
+   "lat": 34.44221,
+   "lon": 108.76238,
+   "name": "Xi'an Xianyang International Airport",
+   "size": "large",
+   "straight_km": 26.1
+  },
+  {
+   "drive_m": 253537,
+   "drive_s": 10925,
+   "iata": "HZG",
+   "lat": 33.13353,
+   "lon": 107.20382,
+   "name": "Hanzhong Chenggu Airport",
+   "size": "medium",
+   "straight_km": 203.9
+  },
+  {
+   "drive_m": 276865,
+   "drive_s": 11514,
+   "iata": "IQN",
+   "lat": 35.80264,
+   "lon": 107.5989,
+   "name": "Qingyang Xifeng Airport",
+   "size": "medium",
+   "straight_km": 210.6
+  }
+ ],
+ "area": "Shaanxi",
+ "country": "China",
+ "kind": "places",
+ "lat": 34.261,
+ "lon": 108.94234,
+ "mentions": [
+  {
+   "best_season": "April to May and September to October for mild weather in most regions.",
+   "h1": "Best Places to Visit in China for First Timers",
+   "item": "Xi'an",
+   "kind": "best-places",
+   "path": "/best-places/china-for-first-timers",
+   "role": "list",
+   "why": "The Terracotta Army and a bike ride on the old city walls."
+  },
+  {
+   "best_season": "Spring and autumn for comfortable street-food walks.",
+   "h1": "Best Places to Visit in China for Food",
+   "item": "Xi'an",
+   "kind": "best-places",
+   "path": "/best-places/china-for-foodies",
+   "role": "list",
+   "why": "Muslim Quarter noodles, flatbreads and lamb skewers."
+  },
+  {
+   "best_season": "April to May and September to October.",
+   "h1": "Best Places to Visit in China on a Budget",
+   "item": "Xi'an",
+   "kind": "best-places",
+   "path": "/best-places/china-on-a-budget",
+   "role": "list",
+   "why": "The Terracotta Army and street food."
+  }
+ ],
+ "name": "Xi'an",
+ "osm": [
+  "relation:3226004"
+ ],
+ "path": "/places/xi-an",
+ "slug": "xi-an",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:06+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

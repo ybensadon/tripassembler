@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 151650,
+   "drive_s": 9680,
+   "iata": "IXM",
+   "lat": 9.83451,
+   "lon": 78.0934,
+   "name": "Madurai Airport",
+   "size": "medium",
+   "straight_km": 103.9
+  },
+  {
+   "drive_m": 148885,
+   "drive_s": 8479,
+   "iata": "COK",
+   "lat": 10.15105,
+   "lon": 76.40084,
+   "name": "Cochin International Airport",
+   "size": "large",
+   "straight_km": 106.5
+  },
+  {
+   "drive_m": 212907,
+   "drive_s": 13192,
+   "iata": "TRV",
+   "lat": 8.48189,
+   "lon": 76.92003,
+   "name": "Thiruvananthapuram International Airport",
+   "size": "large",
+   "straight_km": 125.5
+  }
+ ],
+ "area": "Kerala",
+ "country": "India",
+ "kind": "places",
+ "lat": 9.5805,
+ "lon": 77.18114,
+ "mentions": [
+  {
+   "best_season": "October to March is dry and the best time for travel.",
+   "h1": "Best Places to Visit in Kerala on a Budget",
+   "item": "Thekkady",
+   "kind": "best-places",
+   "path": "/best-places/kerala-on-a-budget",
+   "role": "list",
+   "why": "Spice farms and forest walks."
+  },
+  {
+   "best_season": "October to March is dry and less humid than the monsoon months.",
+   "h1": "Best Places to Visit in Kerala with Kids",
+   "item": "Thekkady",
+   "kind": "best-places",
+   "path": "/best-places/kerala-with-kids",
+   "role": "list",
+   "why": "Boat rides on Periyar Lake and spice garden walks."
+  }
+ ],
+ "name": "Thekkady",
+ "osm": [
+  "node:1662853069"
+ ],
+ "path": "/places/thekkady",
+ "slug": "thekkady",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 86633,
+   "drive_s": 5762,
+   "lat": 10.087,
+   "lon": 77.06009,
+   "name": "Munnar",
+   "straight_km": 57.9
+  },
+  {
+   "drive_m": 162502,
+   "drive_s": 9720,
+   "lat": 9.9679,
+   "lon": 76.24444,
+   "name": "Kochi",
+   "straight_km": 111.3
+  }
+ ]
+}

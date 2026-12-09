@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 8939,
+   "drive_s": 770,
+   "iata": "MLA",
+   "lat": 35.84593,
+   "lon": 14.49155,
+   "name": "Malta International Airport",
+   "size": "large",
+   "straight_km": 6.2
+  },
+  {
+   "drive_m": 133532,
+   "drive_s": 9570,
+   "iata": "CIY",
+   "lat": 36.99583,
+   "lon": 14.60889,
+   "name": "Comiso Airport",
+   "size": "medium",
+   "straight_km": 122.3
+  },
+  {
+   "drive_m": 462860,
+   "drive_s": 176872,
+   "iata": "LMP",
+   "lat": 35.4979,
+   "lon": 12.6181,
+   "name": "Lampedusa Airport",
+   "size": "medium",
+   "straight_km": 176.9
+  }
+ ],
+ "area": "",
+ "country": "Malta",
+ "kind": "places",
+ "lat": 35.899,
+ "lon": 14.51366,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October for a warm sea and fewer crowds.",
+   "h1": "Best Places to Visit in Malta for Couples",
+   "item": "Valletta",
+   "kind": "best-places",
+   "path": "/best-places/malta-for-couples",
+   "role": "list",
+   "why": "Baroque streets and the Upper Barrakka Gardens view over the harbor."
+  },
+  {
+   "best_season": "June to September for open-air clubs; Valletta is lively all year.",
+   "h1": "Where to Go in Malta for Nightlife",
+   "item": "Valletta",
+   "kind": "best-places",
+   "path": "/best-places/malta-for-nightlife",
+   "role": "list",
+   "why": "Wine bars in old streets."
+  }
+ ],
+ "name": "Valletta",
+ "osm": [
+  "relation:7510580"
+ ],
+ "path": "/places/valletta",
+ "slug": "valletta",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

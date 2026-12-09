@@ -1,0 +1,148 @@
+{
+ "airports": [
+  {
+   "drive_m": 6062,
+   "drive_s": 778,
+   "iata": "SZG",
+   "lat": 47.7933,
+   "lon": 13.0043,
+   "name": "Salzburg Airport",
+   "size": "large",
+   "straight_km": 3.2
+  },
+  {
+   "drive_m": 128566,
+   "drive_s": 5417,
+   "iata": "LNZ",
+   "lat": 48.23536,
+   "lon": 14.18813,
+   "name": "Linz-Hörsching Airport",
+   "size": "large",
+   "straight_km": 97.8
+  },
+  {
+   "drive_m": 185003,
+   "drive_s": 7120,
+   "iata": "MUC",
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "name": "Munich Airport",
+   "size": "large",
+   "straight_km": 112.2
+  }
+ ],
+ "area": "",
+ "country": "Austria",
+ "kind": "places",
+ "lat": 47.79813,
+ "lon": 13.04648,
+ "mentions": [
+  {
+   "best_season": "December brings Christmas markets and the start of the ski season.",
+   "h1": "Best Places to Visit in Austria in December",
+   "item": "Salzburg",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-december",
+   "role": "list",
+   "why": "A market below the fortress."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Austria in Summer",
+   "item": "Salzburg",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-summer",
+   "role": "list",
+   "why": "Summer festival."
+  },
+  {
+   "best_season": "December to March. December brings Christmas markets, January and February the best snow.",
+   "h1": "Best Places to Visit in Austria in Winter",
+   "item": "Salzburg",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-winter",
+   "role": "list",
+   "why": "A snowy old town and Advent markets below the fortress."
+  },
+  {
+   "best_season": "June to September or winter for snow.",
+   "h1": "Best Places in Austria with Kids",
+   "item": "Salzburg",
+   "kind": "best-places",
+   "path": "/best-places/austria-with-kids",
+   "role": "list",
+   "why": "Hellbrunn's trick fountains."
+  },
+  {
+   "best_season": "May to October; December for Christmas markets.",
+   "h1": "Places to Stop Between Munich and Salzburg",
+   "item": "Salzburg",
+   "kind": "between",
+   "path": "/between/munich-and-salzburg",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Things to See Between Salzburg and Hallstatt",
+   "item": "Salzburg",
+   "kind": "between",
+   "path": "/between/salzburg-and-hallstatt",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October for the Wachau and lake country.",
+   "h1": "Places to Stop Between Vienna and Salzburg",
+   "item": "Salzburg",
+   "kind": "between",
+   "path": "/between/vienna-and-salzburg",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Salzburg",
+ "osm": [
+  "relation:86538"
+ ],
+ "path": "/places/salzburg",
+ "slug": "salzburg",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:27+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 80656,
+   "drive_s": 4778,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 50.7
+  },
+  {
+   "drive_m": 145329,
+   "drive_s": 6146,
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "straight_km": 115.8
+  },
+  {
+   "drive_m": 186694,
+   "drive_s": 8195,
+   "lat": 47.26543,
+   "lon": 11.39277,
+   "name": "Innsbruck",
+   "straight_km": 137.6
+  }
+ ]
+}

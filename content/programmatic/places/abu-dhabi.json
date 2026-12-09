@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 39564,
+   "drive_s": 1994,
+   "iata": "AUH",
+   "lat": 24.44097,
+   "lon": 54.64924,
+   "name": "Zayed International Airport",
+   "size": "large",
+   "straight_km": 27.6
+  },
+  {
+   "drive_m": 119864,
+   "drive_s": 5224,
+   "iata": "DWC",
+   "lat": 24.89617,
+   "lon": 55.16235,
+   "name": "Al Maktoum International Airport",
+   "size": "large",
+   "straight_km": 93.3
+  },
+  {
+   "drive_m": 143273,
+   "drive_s": 5494,
+   "iata": "AAN",
+   "lat": 24.2617,
+   "lon": 55.6092,
+   "name": "Al Ain International Airport",
+   "size": "large",
+   "straight_km": 126.6
+  }
+ ],
+ "area": "Abu Dhabi Emirate",
+ "country": "United Arab Emirates",
+ "kind": "places",
+ "lat": 24.45384,
+ "lon": 54.3774,
+ "mentions": [
+  {
+   "best_season": "November to March, when days are warm rather than very hot.",
+   "h1": "Best Places to Visit in the United Arab Emirates",
+   "item": "Abu Dhabi",
+   "kind": "best-places",
+   "path": "/best-places/united-arab-emirates",
+   "role": "list",
+   "why": "A grand mosque and museums."
+  },
+  {
+   "best_season": "November to March for pleasant weather.",
+   "h1": "Things to See Between Dubai and Abu Dhabi",
+   "item": "Abu Dhabi",
+   "kind": "between",
+   "path": "/between/dubai-and-abu-dhabi",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Abu Dhabi",
+ "osm": [
+  "relation:4479763"
+ ],
+ "path": "/places/abu-dhabi",
+ "slug": "abu-dhabi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:16+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 124512,
+   "drive_s": 4681,
+   "lat": 25.07428,
+   "lon": 55.18856,
+   "name": "Dubai",
+   "straight_km": 107.1
+  }
+ ]
+}

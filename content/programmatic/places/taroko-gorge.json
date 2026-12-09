@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 39716,
+   "drive_s": 2540,
+   "iata": "HUN",
+   "lat": 24.02316,
+   "lon": 121.61799,
+   "name": "Hualien Chiashan Airport",
+   "size": "large",
+   "straight_km": 24.8
+  },
+  {
+   "drive_m": 195623,
+   "drive_s": 11843,
+   "iata": "RMQ",
+   "lat": 24.2647,
+   "lon": 120.621,
+   "name": "Taichung International Airport / Ching Chuang Kang Air Base",
+   "size": "large",
+   "straight_km": 88.3
+  },
+  {
+   "drive_m": 163007,
+   "drive_s": 11282,
+   "iata": "TSA",
+   "lat": 25.06724,
+   "lon": 121.55282,
+   "name": "Taipei Songshan International Airport",
+   "size": "large",
+   "straight_km": 95.1
+  }
+ ],
+ "area": "Hualien County",
+ "country": "Taiwan",
+ "kind": "places",
+ "lat": 24.21344,
+ "lon": 121.4903,
+ "mentions": [
+  {
+   "best_season": "October to April for cooler, drier days; avoid the typhoon months from July to September.",
+   "h1": "Best Places to Visit in Taiwan for First Timers",
+   "item": "Taroko Gorge",
+   "kind": "best-places",
+   "path": "/best-places/taiwan-for-first-timers",
+   "role": "list",
+   "why": "Marble cliffs and river trails."
+  },
+  {
+   "best_season": "October to April for dry, cool hiking weather.",
+   "h1": "Best Places in Taiwan for Nature Lovers",
+   "item": "Taroko Gorge",
+   "kind": "best-places",
+   "path": "/best-places/taiwan-for-nature-lovers",
+   "role": "list",
+   "why": "Marble canyons and trails."
+  }
+ ],
+ "name": "Taroko Gorge",
+ "osm": [
+  "relation:5240045"
+ ],
+ "path": "/places/taroko-gorge",
+ "slug": "taroko-gorge",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 90559,
+   "drive_s": 4084,
+   "iata": "BEG",
+   "lat": 44.8184,
+   "lon": 20.3091,
+   "name": "Belgrade Nikola Tesla Airport",
+   "size": "large",
+   "straight_km": 60.7
+  },
+  {
+   "drive_m": 108379,
+   "drive_s": 8037,
+   "iata": "OSI",
+   "lat": 45.46236,
+   "lon": 18.81128,
+   "name": "Osijek Airport",
+   "size": "medium",
+   "straight_km": 84.0
+  },
+  {
+   "drive_m": 180532,
+   "drive_s": 10462,
+   "iata": "TZL",
+   "lat": 44.45986,
+   "lon": 18.72363,
+   "name": "Tuzla International Airport",
+   "size": "large",
+   "straight_km": 125.0
+  }
+ ],
+ "area": "South Backa Administrative District",
+ "country": "Serbia",
+ "kind": "places",
+ "lat": 45.25513,
+ "lon": 19.84518,
+ "mentions": [
+  {
+   "best_season": "May to June and September for warm days and festivals.",
+   "h1": "Best Places to Visit in Serbia",
+   "item": "Novi Sad",
+   "kind": "best-places",
+   "path": "/best-places/serbia",
+   "role": "list",
+   "why": "Petrovaradin Fortress and a lively center."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Drive from Belgrade to Novi Sad: Stops Along the Way",
+   "item": "Novi Sad",
+   "kind": "between",
+   "path": "/between/belgrade-and-novi-sad",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Novi Sad",
+ "osm": [
+  "relation:9273976"
+ ],
+ "path": "/places/novi-sad",
+ "slug": "novi-sad",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 94259,
+   "drive_s": 4226,
+   "lat": 44.81533,
+   "lon": 20.44566,
+   "name": "Belgrade",
+   "straight_km": 68.0
+  },
+  {
+   "drive_m": 279429,
+   "drive_s": 15941,
+   "lat": 43.85707,
+   "lon": 18.41261,
+   "name": "Sarajevo",
+   "straight_km": 192.5
+  }
+ ]
+}

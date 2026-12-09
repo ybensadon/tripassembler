@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 36446,
+   "drive_s": 3138,
+   "iata": "COK",
+   "lat": 10.15105,
+   "lon": 76.40084,
+   "name": "Cochin International Airport",
+   "size": "large",
+   "straight_km": 26.6
+  },
+  {
+   "drive_m": 161030,
+   "drive_s": 9948,
+   "iata": "CCJ",
+   "lat": 11.136,
+   "lon": 75.95515,
+   "name": "Calicut International Airport",
+   "size": "large",
+   "straight_km": 133.7
+  },
+  {
+   "drive_m": 191918,
+   "drive_s": 11430,
+   "iata": "CJB",
+   "lat": 11.03,
+   "lon": 77.0434,
+   "name": "Coimbatore International Airport",
+   "size": "large",
+   "straight_km": 146.9
+  }
+ ],
+ "area": "Kerala",
+ "country": "India",
+ "kind": "places",
+ "lat": 9.9679,
+ "lon": 76.24444,
+ "mentions": [
+  {
+   "best_season": "October to March is dry and less humid than the monsoon months.",
+   "h1": "Best Places to Visit in Kerala with Kids",
+   "item": "Kochi",
+   "kind": "best-places",
+   "path": "/best-places/kerala-with-kids",
+   "role": "list",
+   "why": "Chinese fishing nets, ferries and an old town to wander."
+  },
+  {
+   "best_season": "September to March, after the monsoon.",
+   "h1": "Things to See Between Kochi and Munnar",
+   "item": "Kochi",
+   "kind": "between",
+   "path": "/between/kochi-and-munnar",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Kochi",
+ "osm": [
+  "node:3862624198"
+ ],
+ "path": "/places/kochi",
+ "slug": "kochi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 132359,
+   "drive_s": 8351,
+   "lat": 10.087,
+   "lon": 77.06009,
+   "name": "Munnar",
+   "straight_km": 90.3
+  }
+ ]
+}

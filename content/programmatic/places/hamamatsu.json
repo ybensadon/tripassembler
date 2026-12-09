@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 55224,
+   "drive_s": 2976,
+   "iata": "FSZ",
+   "lat": 34.79502,
+   "lon": 138.19098,
+   "name": "Mount Fuji Shizuoka Airport",
+   "size": "large",
+   "straight_km": 43.5
+  },
+  {
+   "drive_m": 115800,
+   "drive_s": 6468,
+   "iata": "NGO",
+   "lat": 34.8584,
+   "lon": 136.80499,
+   "name": "Chubu Centrair International Airport",
+   "size": "large",
+   "straight_km": 85.7
+  },
+  {
+   "drive_m": 125235,
+   "drive_s": 6012,
+   "iata": "NKM",
+   "lat": 35.25576,
+   "lon": 136.92409,
+   "name": "Nagoya Airport / JASDF Komaki Air Base",
+   "size": "medium",
+   "straight_km": 94.9
+  }
+ ],
+ "area": "Shizuoka Prefecture",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 34.71098,
+ "lon": 137.72594,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November for blossoms or autumn color.",
+   "h1": "Places to Stop Between Tokyo and Kyoto",
+   "item": "Hamamatsu",
+   "kind": "between",
+   "path": "/between/tokyo-and-kyoto",
+   "role": "stop",
+   "why": "Lake Hamana and eel."
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Places to Stop Between Tokyo and Osaka",
+   "item": "Hamamatsu",
+   "kind": "between",
+   "path": "/between/tokyo-and-osaka",
+   "role": "stop",
+   "why": "Lake Hamana and eel dishes."
+  }
+ ],
+ "name": "Hamamatsu",
+ "osm": [
+  "relation:4674741"
+ ],
+ "path": "/places/hamamatsu",
+ "slug": "hamamatsu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 255480,
+   "drive_s": 11685,
+   "lat": 36.13962,
+   "lon": 137.25103,
+   "name": "Takayama",
+   "straight_km": 164.6
+  },
+  {
+   "drive_m": 246910,
+   "drive_s": 11743,
+   "lat": 34.68454,
+   "lon": 135.80484,
+   "name": "Nara",
+   "straight_km": 175.7
+  },
+  {
+   "drive_m": 233399,
+   "drive_s": 11151,
+   "lat": 35.01158,
+   "lon": 135.76814,
+   "name": "Kyoto",
+   "straight_km": 181.7
+  }
+ ]
+}

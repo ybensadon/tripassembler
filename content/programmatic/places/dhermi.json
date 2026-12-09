@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 190150,
+   "drive_s": 18492,
+   "iata": "CFU",
+   "lat": 39.60145,
+   "lon": 19.91218,
+   "name": "Corfu Ioannis Kapodistrias International Airport",
+   "size": "large",
+   "straight_km": 65.4
+  },
+  {
+   "drive_m": 161992,
+   "drive_s": 14005,
+   "iata": "IOA",
+   "lat": 39.6964,
+   "lon": 20.8225,
+   "name": "Ioannina King Pyrrhus National Airport",
+   "size": "medium",
+   "straight_km": 112.7
+  },
+  {
+   "drive_m": 199416,
+   "drive_s": 11450,
+   "iata": "TIA",
+   "lat": 41.4147,
+   "lon": 19.7206,
+   "name": "Tirana International Airport Mother Teresa",
+   "size": "large",
+   "straight_km": 140.7
+  }
+ ],
+ "area": "Vlorë County",
+ "country": "Albania",
+ "kind": "places",
+ "lat": 40.1512,
+ "lon": 19.64141,
+ "mentions": [
+  {
+   "best_season": "June and September for warm water and fewer crowds.",
+   "h1": "Best Places in Albania for Beaches",
+   "item": "Dhërmi",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-beaches",
+   "role": "list",
+   "why": "White pebble beaches and clear water below the Ceraunian Mountains."
+  },
+  {
+   "best_season": "June to September for beach clubs; Tirana is lively all year.",
+   "h1": "Best Places in Albania for Nightlife",
+   "item": "Dhërmi",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-nightlife",
+   "role": "list",
+   "why": "Summer beach parties and bars on the Riviera, livelier in July and August."
+  },
+  {
+   "best_season": "June and September for warm sea with fewer crowds than August.",
+   "h1": "Best Places to Visit on the Albanian Riviera",
+   "item": "Dhermi",
+   "kind": "best-places",
+   "path": "/best-places/albanian-riviera",
+   "role": "list",
+   "why": "White pebble beaches below the mountains."
+  }
+ ],
+ "name": "Dhërmi",
+ "osm": [
+  "node:713605581"
+ ],
+ "path": "/places/dhermi",
+ "slug": "dhermi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 68848,
+   "drive_s": 6139,
+   "lat": 39.87522,
+   "lon": 20.00653,
+   "name": "Sarandë",
+   "straight_km": 43.7
+  },
+  {
+   "drive_m": 148562,
+   "drive_s": 9450,
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "straight_km": 66.8
+  },
+  {
+   "drive_m": 2256908,
+   "drive_s": 101694,
+   "lat": 40.15222,
+   "lon": 18.22606,
+   "name": "Lecce",
+   "straight_km": 120.3
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 57110,
+   "drive_s": 3895,
+   "iata": "BZG",
+   "lat": 53.0968,
+   "lon": 17.9777,
+   "name": "Ignacy Jan Paderewski Bydgoszcz Airport",
+   "size": "medium",
+   "straight_km": 42.4
+  },
+  {
+   "drive_m": 201522,
+   "drive_s": 10898,
+   "iata": "POZ",
+   "lat": 52.4216,
+   "lon": 16.82336,
+   "name": "Poznań-Ławica Airport",
+   "size": "large",
+   "straight_km": 136.4
+  },
+  {
+   "drive_m": 173539,
+   "drive_s": 6774,
+   "iata": "GDN",
+   "lat": 54.3776,
+   "lon": 18.4662,
+   "name": "Gdańsk Lech Wałęsa Airport",
+   "size": "large",
+   "straight_km": 151.8
+  }
+ ],
+ "area": "Kuyavian-Pomeranian Voivodeship",
+ "country": "Poland",
+ "kind": "places",
+ "lat": 53.01454,
+ "lon": 18.59658,
+ "mentions": [
+  {
+   "best_season": "December is cold with snow possible and festive markets in the cities.",
+   "h1": "Best Places to Visit in Poland in December",
+   "item": "Torun",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-december",
+   "role": "list",
+   "why": "Gingerbread and Gothic streets."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Warsaw and Gdansk",
+   "item": "Toruń",
+   "kind": "between",
+   "path": "/between/gdansk-and-warsaw",
+   "role": "stop",
+   "why": "Gingerbread and a Gothic old town."
+  }
+ ],
+ "name": "Torun",
+ "osm": [
+  "relation:2633746"
+ ],
+ "path": "/places/torun",
+ "slug": "torun",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 173800,
+   "drive_s": 6948,
+   "lat": 54.37069,
+   "lon": 18.61298,
+   "name": "Gdańsk",
+   "straight_km": 150.8
+  },
+  {
+   "drive_m": 242816,
+   "drive_s": 12598,
+   "lat": 52.23337,
+   "lon": 21.07115,
+   "name": "Warsaw",
+   "straight_km": 188.3
+  }
+ ]
+}

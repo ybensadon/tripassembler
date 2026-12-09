@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 68767,
+   "drive_s": 3834,
+   "iata": "BRN",
+   "lat": 46.91274,
+   "lon": 7.49882,
+   "name": "Bern Airport",
+   "size": "medium",
+   "straight_km": 52.0
+  },
+  {
+   "drive_m": 203872,
+   "drive_s": 10918,
+   "iata": "LUG",
+   "lat": 46.0043,
+   "lon": 8.91058,
+   "name": "Lugano Airport",
+   "size": "medium",
+   "straight_km": 96.2
+  },
+  {
+   "drive_m": 150816,
+   "drive_s": 8071,
+   "iata": "ZRH",
+   "lat": 47.45806,
+   "lon": 8.54806,
+   "name": "Zürich Airport",
+   "size": "large",
+   "straight_km": 100.5
+  }
+ ],
+ "area": "Bern",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 46.62427,
+ "lon": 8.03675,
+ "mentions": [
+  {
+   "best_season": "June to September for hiking; December to April for snow.",
+   "h1": "Best Places to Visit in the Swiss Alps",
+   "item": "Grindelwald",
+   "kind": "best-places",
+   "path": "/best-places/swiss-alps",
+   "role": "list",
+   "why": "Eiger views and trails."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Switzerland for Hiking",
+   "item": "Grindelwald",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-for-hikers",
+   "role": "list",
+   "why": "Trails beneath the Eiger with lifts to high paths."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Switzerland in Summer",
+   "item": "Grindelwald",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-in-summer",
+   "role": "list",
+   "why": "Trails and cable cars beneath the Eiger."
+  },
+  {
+   "best_season": "December to March for snow; Christmas markets run through December.",
+   "h1": "Best Places to Visit in Switzerland in Winter for Non Skiers",
+   "item": "Grindelwald",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-in-winter-for-non-skiers",
+   "role": "list",
+   "why": "Long sledding runs and winter hiking trails at First, beneath the Eiger."
+  }
+ ],
+ "name": "Grindelwald",
+ "osm": [
+  "relation:1682457"
+ ],
+ "path": "/places/grindelwald",
+ "slug": "grindelwald",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 19996,
+   "drive_s": 1517,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 15.2
+  },
+  {
+   "drive_m": 86736,
+   "drive_s": 5227,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 51.8
+  },
+  {
+   "drive_m": 169630,
+   "drive_s": 10834,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 65.0
+  }
+ ]
+}

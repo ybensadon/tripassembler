@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 91357,
+   "drive_s": 4196,
+   "iata": "JZH",
+   "lat": 32.85333,
+   "lon": 103.68222,
+   "name": "Jiuzhai Huanglong Airport",
+   "size": "medium",
+   "straight_km": 55.6
+  },
+  {
+   "drive_m": 320912,
+   "drive_s": 13726,
+   "iata": "LNL",
+   "lat": 33.78992,
+   "lon": 105.79001,
+   "name": "Longnan Chengzhou Airport",
+   "size": "medium",
+   "straight_km": 180.3
+  },
+  {
+   "drive_m": 272455,
+   "drive_s": 11948,
+   "iata": "GYS",
+   "lat": 32.39025,
+   "lon": 105.69457,
+   "name": "Guangyuan Panlong Airport",
+   "size": "medium",
+   "straight_km": 193.6
+  }
+ ],
+ "area": "Sichuan",
+ "country": "China",
+ "kind": "places",
+ "lat": 33.30716,
+ "lon": 103.9326,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Best Places in China for Hikers",
+   "item": "Jiuzhaigou",
+   "kind": "best-places",
+   "path": "/best-places/china-for-hikers",
+   "role": "list",
+   "why": "Lakes and waterfalls."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Best Places in China for Nature Lovers",
+   "item": "Jiuzhaigou",
+   "kind": "best-places",
+   "path": "/best-places/china-for-nature-lovers",
+   "role": "list",
+   "why": "Lakes and waterfalls."
+  }
+ ],
+ "name": "Jiuzhaigou",
+ "osm": [
+  "relation:2111958"
+ ],
+ "path": "/places/jiuzhaigou",
+ "slug": "jiuzhaigou",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

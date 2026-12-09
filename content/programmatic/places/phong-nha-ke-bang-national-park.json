@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 64355,
+   "drive_s": 4249,
+   "iata": "VDH",
+   "lat": 17.515,
+   "lon": 106.59056,
+   "name": "Dong Hoi Airport",
+   "size": "medium",
+   "straight_km": 50.9
+  },
+  {
+   "drive_m": 220114,
+   "drive_s": 11941,
+   "iata": "VII",
+   "lat": 18.7376,
+   "lon": 105.671,
+   "name": "Vinh Airport",
+   "size": "medium",
+   "straight_km": 139.5
+  },
+  {
+   "drive_m": 283080,
+   "drive_s": 15606,
+   "iata": "KOP",
+   "lat": 17.3838,
+   "lon": 104.643,
+   "name": "Nakhon Phanom Airport",
+   "size": "medium",
+   "straight_km": 157.0
+  }
+ ],
+ "area": "Quảng Trị Province",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 17.55526,
+ "lon": 106.1123,
+ "mentions": [
+  {
+   "best_season": "Spring and autumn suit the north. The south is driest from December to April.",
+   "h1": "Best Places to Visit in Vietnam for Nature Lovers",
+   "item": "Phong Nha-Ke Bang National Park",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-for-nature-lovers",
+   "role": "list",
+   "why": "Huge caves and jungle rivers."
+  },
+  {
+   "best_season": "February to April is the driest stretch along most of the route.",
+   "h1": "Vietnam Road Trip: Hanoi to Ho Chi Minh City",
+   "item": "Phong Nha",
+   "kind": "between",
+   "path": "/between/hanoi-and-ho-chi-minh-city",
+   "role": "stop",
+   "why": "Huge caves in a jungle park."
+  }
+ ],
+ "name": "Phong Nha-Ke Bang National Park",
+ "osm": [
+  "relation:7039289"
+ ],
+ "path": "/places/phong-nha-ke-bang-national-park",
+ "slug": "phong-nha-ke-bang-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

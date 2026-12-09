@@ -1,4 +1,6 @@
-"""Related blocks: 8 to 12 contextual, indexable links on every indexable programmatic page and hub."""
+"""Related blocks: up to 12 contextual, indexable links on every indexable programmatic page and hub.
+
+A page may show fewer than 8 links when there are not enough relevant ones: there is no distant fallback."""
 import math
 import os
 import re
@@ -86,12 +88,11 @@ class RelatedFillTests(unittest.TestCase):
         )
         return relevant
 
-    def test_every_indexable_page_has_8_to_12_related_links(self):
+    def test_every_indexable_page_has_at_most_12_contextual_related_links(self):
         for page in programmatic.pages():
             links = programmatic.related(page)
             paths = [p for p, _ in links]
             with self.subTest(path=page["path"]):
-                self.assertGreaterEqual(len(links), programmatic.RELATED_MIN)
                 self.assertLessEqual(len(links), programmatic.RELATED_CAP)
                 self.assertEqual(len(paths), len(set(paths)))
                 self.assertNotIn(page["path"], paths)
@@ -101,7 +102,7 @@ class RelatedFillTests(unittest.TestCase):
                         kept = self.baseline.get(page["path"], [])
                         self.assertTrue(self._contextual(page["path"], path, kept=kept), f"{page['path']} -> {path}")
 
-    def test_every_indexable_hub_has_8_to_12_related_links(self):
+    def test_every_indexable_hub_has_at_most_12_contextual_related_links(self):
         for hub in standalone_hubs():
             links = programmatic.hub_related(hub)
             paths = [p for p, _ in links]
@@ -113,7 +114,6 @@ class RelatedFillTests(unittest.TestCase):
                 for child in hub["children"]:
                     source_countries |= programmatic.page_country_set(child)
             with self.subTest(hub=own):
-                self.assertGreaterEqual(len(links), programmatic.RELATED_MIN)
                 self.assertLessEqual(len(links), programmatic.RELATED_CAP)
                 self.assertEqual(len(paths), len(set(paths)))
                 self.assertNotIn(own, paths)
@@ -135,7 +135,7 @@ class RelatedFillTests(unittest.TestCase):
     def test_us_routes_link_nearby_us_routes(self):
         page = programmatic.get("between", "dallas-and-austin")
         links = [p for p, _ in programmatic.related(page)]
-        self.assertGreaterEqual(len(links), 8)
+        self.assertLessEqual(len(links), programmatic.RELATED_CAP)
         self.assertEqual(links[:3], ["/between/united-states", "/between/houston-and-austin",
                                      "/between/las-vegas-and-zion"])
         for path in links:
@@ -158,8 +158,97 @@ class RelatedFillTests(unittest.TestCase):
             hub = programmatic.get_hub(kind, "albania")
             links = [p for p, _ in programmatic.hub_related(hub)]
             with self.subTest(hub=hub["path"]):
-                self.assertGreaterEqual(len(links), 8)
+                self.assertLessEqual(len(links), programmatic.RELATED_CAP)
                 self.assertEqual(links[0], other)
+
+    def _all_related(self):
+        for page in programmatic.pages():
+            yield page["path"], page, [p for p, _ in programmatic.related(page)]
+        for hub in standalone_hubs():
+            yield programmatic._hub_target(hub), hub, [p for p, _ in programmatic.hub_related(hub)]
+
+    def test_mexico_does_not_link_the_vermont_list(self):
+        vermont = "/best-places/vermont-with-kids"
+        self.assertIn(vermont, self.targets)
+        mexico = [p for p in programmatic.pages() if p.get("country") == "Mexico"]
+        self.assertTrue(mexico)
+        for page in mexico:
+            with self.subTest(path=page["path"]):
+                self.assertNotIn(vermont, [p for p, _ in programmatic.related(page)])
+        for kind in ("best-places", "between"):
+            hub = programmatic.get_hub(kind, "mexico")
+            with self.subTest(hub=hub["path"]):
+                self.assertNotIn(vermont, [p for p, _ in programmatic.hub_related(hub)])
+        # Neighbouring-country or same-region lists need to be reasonably close, not just share a trip style.
+        for path, source, links in self._all_related():
+            if path in ("/best-places/bahamas-with-kids", "/best-places/bahamas"):
+                self.assertNotIn(vermont, links, path)
+
+    def test_no_link_comes_from_the_continent_fallback(self):
+        self.assertFalse(hasattr(programmatic, "_same_continent"))
+        self.assertFalse(hasattr(programmatic, "CONTINENTS"))
+        self.assertFalse(hasattr(programmatic, "RELATED_FALLBACK_KM"))
+        for path, links in (("/best-places/senegal", {"/best-places/morocco", "/best-places/morocco-in-december",
+                                                      "/best-places/morocco-for-water-sports"}),
+                            ("/best-places/ethiopia", {"/best-places/egypt", "/between/egypt"})):
+            page = programmatic.get("best-places", path.rsplit("/", 1)[1])
+            self.assertFalse(links & {p for p, _ in programmatic.related(page)}, path)
+        for page in programmatic.pages():
+            if page.get("country") == "Jamaica":
+                got = {p for p, _ in programmatic.related(page)}
+                self.assertFalse([p for p in got if p.startswith("/between/") and "jamaica" not in p], page["path"])
+                self.assertNotIn("/between/united-states", got)
+
+    def test_every_link_has_a_geographic_tie(self):
+        for path, source, links in self._all_related():
+            is_hub = "children" in source
+            if is_hub and source["type"] == "criterion":
+                continue  # a trip-style hub links lists of its own style
+            src = self.targets[path]
+            countries = programmatic.target_countries(src) if is_hub else programmatic.page_country_set(source)
+            points = programmatic.target_points(src)
+            for link in links:
+                target = self.targets[link]
+                if link in self.trips or target.get("page") is None and target.get("hub") is None:
+                    continue
+                if not is_hub and source["kind"] == "where-to-stay" and link in {
+                        p for p, _ in programmatic.stay_trip_links(source)}:
+                    continue
+                with self.subTest(source=path, link=link):
+                    tier = programmatic.country_tier(countries, programmatic._geo_countries(target))
+                    dist = programmatic._min_km(points, programmatic.target_points(target))
+                    same_place = target.get("page") is not None and source.get("destination") and                         programmatic.slugify(source.get("destination")) ==                         programmatic.slugify(target["page"].get("destination"))
+                    multi = "Multi-country" in (countries | programmatic.target_countries(target))
+                    self.assertTrue(programmatic.geo_tie(tier, dist) or same_place or multi,
+                                    f"{path} -> {link}: tier {tier}, {dist} km")
+
+    def test_related_is_computed_from_the_live_page_set(self):
+        """A page added to the data later shows up in the Related block with no code or list change."""
+        import json
+        import shutil
+        real = programmatic.DATA_DIR
+        tmp = os.path.join(TMP, "live-data")
+        shutil.copytree(real, tmp)
+        src = os.path.join(tmp, "best-places", "fiji-with-kids.json")
+        with open(src, encoding="utf-8") as handle:
+            page = json.load(handle)
+        page.update(slug="fiji-for-hikers", path="/best-places/fiji-for-hikers", criterion="hiking")
+        os.makedirs(os.path.join(tmp, "best-places"), exist_ok=True)
+        try:
+            programmatic.DATA_DIR = tmp
+            before = [p for p, _ in programmatic.related(programmatic.get("best-places", "fiji-for-couples"))]
+            self.assertNotIn("/best-places/fiji-for-hikers", before)
+            with open(os.path.join(tmp, "best-places", "fiji-for-hikers.json"), "w", encoding="utf-8") as handle:
+                json.dump(page, handle)
+            programmatic.load_pages()
+            fresh = programmatic.get("best-places", "fiji-for-hikers")
+            self.assertTrue(programmatic.is_verified(fresh))
+            after = [p for p, _ in programmatic.related(programmatic.get("best-places", "fiji-for-couples"))]
+            self.assertIn("/best-places/fiji-for-hikers", after)
+            self.assertLessEqual(len(after), programmatic.RELATED_CAP)
+        finally:
+            programmatic.DATA_DIR = real
+            programmatic.load_pages()
 
 
 if __name__ == "__main__":

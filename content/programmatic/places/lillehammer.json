@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 150150,
+   "drive_s": 6965,
+   "iata": "OSL",
+   "lat": 60.1939,
+   "lon": 11.1004,
+   "name": "Oslo Airport",
+   "size": "large",
+   "straight_km": 110.7
+  },
+  {
+   "drive_m": 188393,
+   "drive_s": 10687,
+   "iata": "SCR",
+   "lat": 61.16508,
+   "lon": 12.83352,
+   "name": "Scandinavian Mountains Airport",
+   "size": "large",
+   "straight_km": 129.2
+  },
+  {
+   "drive_m": 238109,
+   "drive_s": 14239,
+   "iata": "RRS",
+   "lat": 62.5784,
+   "lon": 11.3423,
+   "name": "Røros Airport",
+   "size": "medium",
+   "straight_km": 167.7
+  }
+ ],
+ "area": "Innlandet",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 61.13334,
+ "lon": 10.42659,
+ "mentions": [
+  {
+   "best_season": "December is dark in the north with the aurora; the south has short days and Christmas markets.",
+   "h1": "Best Places to Visit in Norway in December",
+   "item": "Lillehammer",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-december",
+   "role": "list",
+   "why": "Skiing and winter sports."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Oslo and Trondheim",
+   "item": "Lillehammer",
+   "kind": "between",
+   "path": "/between/oslo-and-trondheim",
+   "role": "stop",
+   "why": "Olympic sites and an open-air museum."
+  }
+ ],
+ "name": "Lillehammer",
+ "osm": [
+  "relation:412416"
+ ],
+ "path": "/places/lillehammer",
+ "slug": "lillehammer",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 190110,
+   "drive_s": 8936,
+   "lat": 59.91333,
+   "lon": 10.73897,
+   "name": "Oslo",
+   "straight_km": 136.7
+  },
+  {
+   "drive_m": 266400,
+   "drive_s": 15979,
+   "lat": 60.86245,
+   "lon": 7.11374,
+   "name": "Flåm",
+   "straight_km": 181.1
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 6244,
+   "drive_s": 517,
+   "iata": "LPQ",
+   "lat": 19.90427,
+   "lon": 102.16719,
+   "name": "Luang Phabang International Airport",
+   "size": "large",
+   "straight_km": 3.7
+  },
+  {
+   "drive_m": 292114,
+   "drive_s": 15299,
+   "iata": "NNT",
+   "lat": 18.8079,
+   "lon": 100.783,
+   "name": "Nan Airport",
+   "size": "medium",
+   "straight_km": 186.0
+  },
+  {
+   "drive_m": 397023,
+   "drive_s": 17181,
+   "iata": "DIN",
+   "lat": 21.3975,
+   "lon": 103.008,
+   "name": "Dien Bien Phu Airport",
+   "size": "medium",
+   "straight_km": 190.7
+  }
+ ],
+ "area": "",
+ "country": "Laos",
+ "kind": "places",
+ "lat": 19.88874,
+ "lon": 102.1359,
+ "mentions": [
+  {
+   "best_season": "November to February for dry, cooler weather.",
+   "h1": "Best Places to Visit in Laos for Backpackers",
+   "item": "Luang Prabang",
+   "kind": "best-places",
+   "path": "/best-places/laos-on-a-budget",
+   "role": "list",
+   "why": "Temples, a night market and the morning alms walk in a small riverside town."
+  },
+  {
+   "best_season": "November to March is dry in much of mainland Southeast Asia; Bali is driest from April to October.",
+   "h1": "Best Places in Southeast Asia for Solo Travelers",
+   "item": "Luang Prabang",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-solo-travelers",
+   "role": "list",
+   "why": "A calm river town with morning alms and night markets."
+  }
+ ],
+ "name": "Luang Prabang",
+ "osm": [
+  "node:116056557"
+ ],
+ "path": "/places/luang-prabang",
+ "slug": "luang-prabang",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

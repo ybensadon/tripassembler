@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 33060,
+   "drive_s": 2469,
+   "iata": "FON",
+   "lat": 10.46931,
+   "lon": -84.57907,
+   "name": "La Fortuna Arenal Airport",
+   "size": "medium",
+   "straight_km": 16.4
+  },
+  {
+   "drive_m": 115050,
+   "drive_s": 9141,
+   "iata": "SJO",
+   "lat": 9.99386,
+   "lon": -84.2088,
+   "name": "Juan Santamaría International Airport",
+   "size": "large",
+   "straight_km": 68.4
+  },
+  {
+   "drive_m": 130099,
+   "drive_s": 9988,
+   "iata": "SYQ",
+   "lat": 9.95705,
+   "lon": -84.1398,
+   "name": "Tobías Bolaños International Airport",
+   "size": "medium",
+   "straight_km": 75.4
+  }
+ ],
+ "area": "Alajuela Province",
+ "country": "Costa Rica",
+ "kind": "places",
+ "lat": 10.55794,
+ "lon": -84.45898,
+ "mentions": [
+  {
+   "best_season": "December to April is the dry season on the Pacific coast.",
+   "h1": "Best Places in Costa Rica for Beaches",
+   "item": "Santa Teresa",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-beaches",
+   "role": "list",
+   "why": "Surf and sunsets."
+  },
+  {
+   "best_season": "December is the start of the dry season on the Pacific side, though the Caribbean coast can stay wet.",
+   "h1": "Best Places to Visit in Costa Rica in December",
+   "item": "Santa Teresa",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-in-december",
+   "role": "list",
+   "why": "Sunset beaches on the Nicoya Peninsula."
+  }
+ ],
+ "name": "Santa Teresa",
+ "osm": [
+  "node:6223945321"
+ ],
+ "path": "/places/santa-teresa",
+ "slug": "santa-teresa",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

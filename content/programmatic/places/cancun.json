@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 17804,
+   "drive_s": 1389,
+   "iata": "CUN",
+   "lat": 21.04082,
+   "lon": -86.87347,
+   "name": "Cancún International Airport",
+   "size": "large",
+   "straight_km": 12.9
+  },
+  {
+   "drive_m": 98619,
+   "drive_s": 18614,
+   "iata": "CZM",
+   "lat": 20.51492,
+   "lon": -86.92854,
+   "name": "Cozumel International Airport",
+   "size": "large",
+   "straight_km": 71.5
+  },
+  {
+   "drive_m": 170824,
+   "drive_s": 9064,
+   "iata": "TQO",
+   "lat": 20.1721,
+   "lon": -87.66027,
+   "name": "Felipe Carrillo Puerto International Airport Tulum",
+   "size": "large",
+   "straight_km": 138.3
+  }
+ ],
+ "area": "",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 21.15275,
+ "lon": -86.84258,
+ "mentions": [
+  {
+   "best_season": "December to April.",
+   "h1": "Things to Do Between Cancun and Tulum",
+   "item": "Cancún",
+   "kind": "between",
+   "path": "/between/cancun-and-tulum",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Cancun to Merida Road Trip",
+   "item": "Cancún",
+   "kind": "between",
+   "path": "/between/merida-and-cancun",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Cancún",
+ "osm": [
+  "relation:17611454"
+ ],
+ "path": "/places/cancun",
+ "slug": "cancun",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 144644,
+   "drive_s": 7410,
+   "lat": 20.42965,
+   "lon": -87.65293,
+   "name": "Tulum",
+   "straight_km": 116.5
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 91647,
+   "drive_s": 47116,
+   "iata": "SUG",
+   "lat": 9.75584,
+   "lon": 125.48095,
+   "name": "Surigao Airport",
+   "size": "medium",
+   "straight_km": 64.6
+  },
+  {
+   "drive_m": 213736,
+   "drive_s": 55594,
+   "iata": "BXU",
+   "lat": 8.9515,
+   "lon": 125.4788,
+   "name": "Bancasi Airport",
+   "size": "medium",
+   "straight_km": 123.1
+  },
+  {
+   "drive_m": 358151,
+   "drive_s": 72416,
+   "iata": "CGM",
+   "lat": 9.25389,
+   "lon": 124.70911,
+   "name": "Camiguin Airport",
+   "size": "medium",
+   "straight_km": 163.9
+  }
+ ],
+ "area": "Surigao del Norte",
+ "country": "Philippines",
+ "kind": "places",
+ "lat": 9.90376,
+ "lon": 126.05074,
+ "mentions": [
+  {
+   "best_season": "December to May, the dry season in most of the country.",
+   "h1": "Best Places to Visit in Philippines for Beaches",
+   "item": "Siargao",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-beaches",
+   "role": "list",
+   "why": "Surf breaks, lagoons and palm-lined roads."
+  },
+  {
+   "best_season": "December to May for dry weather. Batanes is best in spring.",
+   "h1": "Best Places to Visit in Philippines for Couples",
+   "item": "Siargao",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-couples",
+   "role": "list",
+   "why": "Surf by day, laid-back dinners by night."
+  },
+  {
+   "best_season": "December to May is the dry season.",
+   "h1": "Best Places in the Philippines for Digital Nomads",
+   "item": "Siargao",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-digital-nomads",
+   "role": "list",
+   "why": "Surf town cafés and coworking."
+  },
+  {
+   "best_season": "December to May for beach towns.",
+   "h1": "Best Places in the Philippines for Nightlife",
+   "item": "Siargao",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-nightlife",
+   "role": "list",
+   "why": "Surf town parties."
+  },
+  {
+   "best_season": "Year-round; plan around the wet seasons, which vary across the region.",
+   "h1": "Best Places in Southeast Asia for Digital Nomads",
+   "item": "Siargao",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-digital-nomads",
+   "role": "list",
+   "why": "Island life with a growing remote work scene."
+  }
+ ],
+ "name": "Siargao",
+ "osm": [
+  "relation:4480162"
+ ],
+ "path": "/places/siargao",
+ "slug": "siargao",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

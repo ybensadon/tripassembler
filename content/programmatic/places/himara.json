@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 173964,
+   "drive_s": 16688,
+   "iata": "CFU",
+   "lat": 39.60145,
+   "lon": 19.91218,
+   "name": "Corfu Ioannis Kapodistrias International Airport",
+   "size": "large",
+   "straight_km": 57.4
+  },
+  {
+   "drive_m": 145805,
+   "drive_s": 12201,
+   "iata": "IOA",
+   "lat": 39.6964,
+   "lon": 20.8225,
+   "name": "Ioannina King Pyrrhus National Airport",
+   "size": "medium",
+   "straight_km": 102.2
+  },
+  {
+   "drive_m": 215663,
+   "drive_s": 13295,
+   "iata": "TIA",
+   "lat": 41.4147,
+   "lon": 19.7206,
+   "name": "Tirana International Airport Mother Teresa",
+   "size": "large",
+   "straight_km": 146.0
+  }
+ ],
+ "area": "Vlorë County",
+ "country": "Albania",
+ "kind": "places",
+ "lat": 40.10216,
+ "lon": 19.7473,
+ "mentions": [
+  {
+   "best_season": "June and September for warm water and fewer crowds.",
+   "h1": "Best Places in Albania for Beaches",
+   "item": "Himara",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-beaches",
+   "role": "list",
+   "why": "Quiet bays and a small seafront town between the bigger resorts."
+  },
+  {
+   "best_season": "June to August is hot and sunny; the mountains stay cooler.",
+   "h1": "Best Places to Visit in Albania in Summer",
+   "item": "Himara",
+   "kind": "best-places",
+   "path": "/best-places/albania-in-summer",
+   "role": "list",
+   "why": "Riviera bays with clear water and a relaxed town."
+  },
+  {
+   "best_season": "June and September for warm sea with fewer crowds than August.",
+   "h1": "Best Places to Visit on the Albanian Riviera",
+   "item": "Himara",
+   "kind": "best-places",
+   "path": "/best-places/albanian-riviera",
+   "role": "list",
+   "why": "A beach town with an old castle village above."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tirana to Saranda Road Trip",
+   "item": "Himara",
+   "kind": "between",
+   "path": "/between/tirana-and-saranda",
+   "role": "stop",
+   "why": "Beaches and an old upper village."
+  }
+ ],
+ "name": "Himara",
+ "osm": [
+  "relation:1255539"
+ ],
+ "path": "/places/himara",
+ "slug": "himara",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 52661,
+   "drive_s": 4335,
+   "lat": 39.87522,
+   "lon": 20.00653,
+   "name": "Sarandë",
+   "straight_km": 33.5
+  },
+  {
+   "drive_m": 164809,
+   "drive_s": 11295,
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "straight_km": 69.0
+  },
+  {
+   "drive_m": 2273155,
+   "drive_s": 103539,
+   "lat": 40.15222,
+   "lon": 18.22606,
+   "name": "Lecce",
+   "straight_km": 129.5
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 16084,
+   "drive_s": 2057,
+   "iata": "VRN",
+   "lat": 45.39496,
+   "lon": 10.8873,
+   "name": "Verona Villafranca Valerio Catullo Airport",
+   "size": "large",
+   "straight_km": 9.3
+  },
+  {
+   "drive_m": 66564,
+   "drive_s": 4120,
+   "iata": "VBS",
+   "lat": 45.4289,
+   "lon": 10.3306,
+   "name": "Brescia Gabriele d'Annunzio Airport",
+   "size": "medium",
+   "straight_km": 51.1
+  },
+  {
+   "drive_m": 149964,
+   "drive_s": 6243,
+   "iata": "PMF",
+   "lat": 44.82635,
+   "lon": 10.29705,
+   "name": "Parma Airport",
+   "size": "medium",
+   "straight_km": 87.2
+  }
+ ],
+ "area": "Veneto",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 45.4425,
+ "lon": 10.98574,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Milan to Venice Road Trip",
+   "item": "Verona",
+   "kind": "between",
+   "path": "/between/milan-and-venice",
+   "role": "stop",
+   "why": "A Roman arena and old town."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "What to See Between Verona and Venice",
+   "item": "Verona",
+   "kind": "between",
+   "path": "/between/venice-and-verona",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Verona",
+ "osm": [
+  "relation:44107"
+ ],
+ "path": "/places/verona",
+ "slug": "verona",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:27+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 123210,
+   "drive_s": 5309,
+   "lat": 45.43719,
+   "lon": 12.33459,
+   "name": "Venice",
+   "straight_km": 105.2
+  },
+  {
+   "drive_m": 158153,
+   "drive_s": 7105,
+   "lat": 45.46419,
+   "lon": 9.18963,
+   "name": "Milan",
+   "straight_km": 140.1
+  },
+  {
+   "drive_m": 184643,
+   "drive_s": 9665,
+   "lat": 45.93959,
+   "lon": 9.14936,
+   "name": "Lake Como",
+   "straight_km": 153.0
+  }
+ ]
+}

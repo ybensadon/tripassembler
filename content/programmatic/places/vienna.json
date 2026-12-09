@@ -1,0 +1,114 @@
+{
+ "airports": [
+  {
+   "drive_m": 20484,
+   "drive_s": 1565,
+   "iata": "VIE",
+   "lat": 48.1103,
+   "lon": 16.5697,
+   "name": "Vienna International Airport",
+   "size": "large",
+   "straight_km": 18.2
+  },
+  {
+   "drive_m": 88592,
+   "drive_s": 4167,
+   "iata": "BTS",
+   "lat": 48.1702,
+   "lon": 17.2127,
+   "name": "M. R. Štefánik Airport",
+   "size": "large",
+   "straight_km": 62.4
+  },
+  {
+   "drive_m": 135895,
+   "drive_s": 7013,
+   "iata": "BRQ",
+   "lat": 49.15128,
+   "lon": 16.69397,
+   "name": "Brno-Tuřany Airport",
+   "size": "medium",
+   "straight_km": 107.5
+  }
+ ],
+ "area": "",
+ "country": "Austria",
+ "kind": "places",
+ "lat": 48.20835,
+ "lon": 16.3725,
+ "mentions": [
+  {
+   "best_season": "December brings Christmas markets and the start of the ski season.",
+   "h1": "Best Places to Visit in Austria in December",
+   "item": "Vienna",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-december",
+   "role": "list",
+   "why": "Christmas markets and coffee houses."
+  },
+  {
+   "best_season": "December to March. December brings Christmas markets, January and February the best snow.",
+   "h1": "Best Places to Visit in Austria in Winter",
+   "item": "Vienna",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-winter",
+   "role": "list",
+   "why": "Christmas markets, coffeehouses and the season of balls."
+  },
+  {
+   "best_season": "June to September or winter for snow.",
+   "h1": "Best Places in Austria with Kids",
+   "item": "Vienna",
+   "kind": "best-places",
+   "path": "/best-places/austria-with-kids",
+   "role": "list",
+   "why": "The zoo at Schönbrunn and the Prater rides."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Stops Between Vienna and Budapest",
+   "item": "Vienna",
+   "kind": "between",
+   "path": "/between/vienna-and-budapest",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Places to Stop Between Prague and Vienna",
+   "item": "Vienna",
+   "kind": "between",
+   "path": "/between/vienna-and-prague",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October for the Wachau and lake country.",
+   "h1": "Places to Stop Between Vienna and Salzburg",
+   "item": "Vienna",
+   "kind": "between",
+   "path": "/between/vienna-and-salzburg",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Vienna",
+ "osm": [
+  "relation:109166"
+ ],
+ "path": "/places/vienna",
+ "slug": "vienna",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 114591,
+   "drive_s": 7844,
+   "iata": "BTC",
+   "lat": 7.70507,
+   "lon": 81.67716,
+   "name": "Batticaloa International Airport",
+   "size": "medium",
+   "straight_km": 96.9
+  },
+  {
+   "drive_m": 166303,
+   "drive_s": 12063,
+   "iata": "HRI",
+   "lat": 6.28388,
+   "lon": 81.12416,
+   "name": "Mattala Rajapaksa International Airport",
+   "size": "medium",
+   "straight_km": 100.1
+  },
+  {
+   "drive_m": 269685,
+   "drive_s": 15875,
+   "iata": "KCT",
+   "lat": 5.99368,
+   "lon": 80.3203,
+   "name": "Koggala Airport",
+   "size": "medium",
+   "straight_km": 192.0
+  }
+ ],
+ "area": "Eastern Province",
+ "country": "Sri Lanka",
+ "kind": "places",
+ "lat": 6.84685,
+ "lon": 81.8307,
+ "mentions": [
+  {
+   "best_season": "December to April for the south and west; May to September for the east.",
+   "h1": "Best Places in Sri Lanka for Beaches",
+   "item": "Arugam Bay",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-beaches",
+   "role": "list",
+   "why": "Surf in the east."
+  },
+  {
+   "best_season": "December to April for the south and west; May to September for the east coast.",
+   "h1": "Best Places in Sri Lanka for Solo Travelers",
+   "item": "Arugam Bay",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-solo-travelers",
+   "role": "list",
+   "why": "A surf town on the east coast."
+  },
+  {
+   "best_season": "November to April for the west and south; May to September for the east.",
+   "h1": "Where to Go in Sri Lanka for Surfing and Water Sports",
+   "item": "Arugam Bay",
+   "kind": "best-places",
+   "path": "/best-places/sri-lanka-for-water-sports",
+   "role": "list",
+   "why": "World-famous surf."
+  }
+ ],
+ "name": "Arugam Bay",
+ "osm": [
+  "node:1874239446"
+ ],
+ "path": "/places/arugam-bay",
+ "slug": "arugam-bay",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 133129,
+   "drive_s": 8920,
+   "lat": 6.87361,
+   "lon": 81.04899,
+   "name": "Ella",
+   "straight_km": 86.4
+  },
+  {
+   "drive_m": 212462,
+   "drive_s": 15016,
+   "lat": 7.29312,
+   "lon": 80.63504,
+   "name": "Kandy",
+   "straight_km": 141.0
+  }
+ ]
+}

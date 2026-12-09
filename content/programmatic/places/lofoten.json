@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 155148,
+   "drive_s": 11264,
+   "iata": "TRF",
+   "lat": 59.1867,
+   "lon": 10.2586,
+   "name": "Sandefjord Airport, Torp",
+   "size": "large",
+   "straight_km": 106.5
+  },
+  {
+   "drive_m": 204298,
+   "drive_s": 12819,
+   "iata": "OSL",
+   "lat": 60.1939,
+   "lon": 11.1004,
+   "name": "Oslo Airport",
+   "size": "large",
+   "straight_km": 130.9
+  },
+  {
+   "drive_m": 252840,
+   "drive_s": 16973,
+   "iata": "KRS",
+   "lat": 58.2042,
+   "lon": 8.08537,
+   "name": "Kristiansand Airport",
+   "size": "large",
+   "straight_km": 186.2
+  }
+ ],
+ "area": "Telemark",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 59.83031,
+ "lon": 8.86105,
+ "mentions": [
+  {
+   "best_season": "June to August for fjords and hiking; winter for auroras.",
+   "h1": "Best Places in Norway for Nature Lovers",
+   "item": "Lofoten",
+   "kind": "best-places",
+   "path": "/best-places/norway-for-nature-lovers",
+   "role": "list",
+   "why": "Peaks above fishing villages."
+  },
+  {
+   "best_season": "December is dark in the north with the aurora; the south has short days and Christmas markets.",
+   "h1": "Best Places to Visit in Norway in December",
+   "item": "Lofoten",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-december",
+   "role": "list",
+   "why": "Snowy peaks over fishing villages."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places to Visit in Norway in Summer",
+   "item": "Lofoten",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-summer",
+   "role": "list",
+   "why": "Midnight sun over fishing villages and peaks."
+  }
+ ],
+ "name": "Lofoten",
+ "osm": [
+  "node:1415520006"
+ ],
+ "path": "/places/lofoten",
+ "slug": "lofoten",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 154834,
+   "drive_s": 10413,
+   "lat": 59.91333,
+   "lon": 10.73897,
+   "name": "Oslo",
+   "straight_km": 105.2
+  },
+  {
+   "drive_m": 253038,
+   "drive_s": 16930,
+   "lat": 60.86245,
+   "lon": 7.11374,
+   "name": "Flåm",
+   "straight_km": 149.7
+  }
+ ]
+}

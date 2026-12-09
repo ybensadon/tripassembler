@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 17642,
+   "drive_s": 1612,
+   "iata": "AGP",
+   "lat": 36.67823,
+   "lon": -4.50021,
+   "name": "Málaga-Costa del Sol Airport",
+   "size": "large",
+   "straight_km": 10.9
+  },
+  {
+   "drive_m": 118624,
+   "drive_s": 5497,
+   "iata": "GRX",
+   "lat": 37.1887,
+   "lon": -3.77736,
+   "name": "F.G.L. Airport Granada-Jaén Airport",
+   "size": "medium",
+   "straight_km": 75.6
+  },
+  {
+   "drive_m": 135278,
+   "drive_s": 6403,
+   "iata": "GIB",
+   "lat": 36.15168,
+   "lon": -5.34978,
+   "name": "Gibraltar Airport",
+   "size": "large",
+   "straight_km": 106.0
+  }
+ ],
+ "area": "",
+ "country": "Spain",
+ "kind": "places",
+ "lat": 36.76479,
+ "lon": -4.4422,
+ "mentions": [
+  {
+   "best_season": "March to June and September to November.",
+   "h1": "Stops Between Granada and Malaga",
+   "item": "Málaga",
+   "kind": "between",
+   "path": "/between/granada-and-malaga",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "March to June and September to November.",
+   "h1": "Malaga to Ronda Road Trip",
+   "item": "Málaga",
+   "kind": "between",
+   "path": "/between/malaga-and-ronda",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Málaga",
+ "osm": [
+  "relation:340746"
+ ],
+ "path": "/places/malaga",
+ "slug": "malaga",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 106767,
+   "drive_s": 6556,
+   "lat": 36.74213,
+   "lon": -5.16659,
+   "name": "Ronda",
+   "straight_km": 64.6
+  },
+  {
+   "drive_m": 130874,
+   "drive_s": 6415,
+   "lat": 37.1735,
+   "lon": -3.59953,
+   "name": "Granada",
+   "straight_km": 87.6
+  },
+  {
+   "drive_m": 212857,
+   "drive_s": 9665,
+   "lat": 37.38863,
+   "lon": -5.99534,
+   "name": "Seville",
+   "straight_km": 154.3
+  }
+ ]
+}

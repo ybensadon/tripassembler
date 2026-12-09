@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 85372,
+   "drive_s": 5827,
+   "iata": "LBS",
+   "lat": -16.4667,
+   "lon": 179.34,
+   "name": "Labasa Airport",
+   "size": "medium",
+   "straight_km": 34.9
+  },
+  {
+   "drive_m": 271997,
+   "drive_s": 70665,
+   "iata": "SUV",
+   "lat": -18.04423,
+   "lon": 178.56149,
+   "name": "Nausori International Airport",
+   "size": "large",
+   "straight_km": 162.6
+  },
+  {
+   "drive_m": 474982,
+   "drive_s": 82329,
+   "iata": "NAN",
+   "lat": -17.76182,
+   "lon": 177.43784,
+   "name": "Nadi International Airport",
+   "size": "large",
+   "straight_km": 228.9
+  }
+ ],
+ "area": "Northern",
+ "country": "Fiji",
+ "kind": "places",
+ "lat": -16.78022,
+ "lon": 179.3329,
+ "mentions": [
+  {
+   "best_season": "May to October is the dry season with cooler nights.",
+   "h1": "Best Places in Fiji for Couples",
+   "item": "Savusavu",
+   "kind": "best-places",
+   "path": "/best-places/fiji-for-couples",
+   "role": "list",
+   "why": "A quiet bay town on Vanua Levu."
+  },
+  {
+   "best_season": "May to October for drier weather and fewer showers.",
+   "h1": "Best Places to Visit in Fiji with Kids",
+   "item": "Savusavu",
+   "kind": "best-places",
+   "path": "/best-places/fiji-with-kids",
+   "role": "list",
+   "why": "A sheltered bay and easy snorkeling on Vanua Levu."
+  }
+ ],
+ "name": "Savusavu",
+ "osm": [
+  "node:511971991"
+ ],
+ "path": "/places/savusavu",
+ "slug": "savusavu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:53+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

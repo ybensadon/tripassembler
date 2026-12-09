@@ -1,0 +1,130 @@
+{
+ "airports": [
+  {
+   "drive_m": 23415,
+   "drive_s": 1646,
+   "iata": "SPU",
+   "lat": 43.5389,
+   "lon": 16.298,
+   "name": "Split Saint Jerome Airport",
+   "size": "large",
+   "straight_km": 11.8
+  },
+  {
+   "drive_m": 49936,
+   "drive_s": 6313,
+   "iata": "BWK",
+   "lat": 43.28445,
+   "lon": 16.67836,
+   "name": "Brač Airport",
+   "size": "medium",
+   "straight_km": 31.8
+  },
+  {
+   "drive_m": 143672,
+   "drive_s": 6105,
+   "iata": "ZAD",
+   "lat": 44.09699,
+   "lon": 15.35356,
+   "name": "Zadar Airport",
+   "size": "large",
+   "straight_km": 108.8
+  }
+ ],
+ "area": "Split-Dalmatia County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 43.51164,
+ "lon": 16.43997,
+ "mentions": [
+  {
+   "best_season": "May to June and September.",
+   "h1": "Best Places to Visit in Croatia for First Timers",
+   "item": "Split",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-first-timers",
+   "role": "list",
+   "why": "Diocletian's Palace."
+  },
+  {
+   "best_season": "December is quiet and cool on the coast, colder inland, with Advent markets.",
+   "h1": "Best Places to Visit in Croatia in December",
+   "item": "Split",
+   "kind": "best-places",
+   "path": "/best-places/croatia-in-december",
+   "role": "list",
+   "why": "Diocletian's Palace in winter light."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Stop Between Split and Dubrovnik",
+   "item": "Split",
+   "kind": "between",
+   "path": "/between/split-and-dubrovnik",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zadar and Split",
+   "item": "Split",
+   "kind": "between",
+   "path": "/between/zadar-and-split",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zagreb and Split",
+   "item": "Split",
+   "kind": "between",
+   "path": "/between/zagreb-and-split",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Split",
+ "osm": [
+  "relation:11153757"
+ ],
+ "path": "/places/split",
+ "slug": "split",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 174605,
+   "drive_s": 7855,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 112.0
+  },
+  {
+   "drive_m": 156518,
+   "drive_s": 6862,
+   "lat": 44.11686,
+   "lon": 15.23533,
+   "name": "Zadar",
+   "straight_km": 117.8
+  },
+  {
+   "drive_m": 238997,
+   "drive_s": 13992,
+   "lat": 43.85707,
+   "lon": 18.41261,
+   "name": "Sarajevo",
+   "straight_km": 163.2
+  }
+ ]
+}

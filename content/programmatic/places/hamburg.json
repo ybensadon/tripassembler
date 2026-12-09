@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 12195,
+   "drive_s": 1381,
+   "iata": "HAM",
+   "lat": 53.6304,
+   "lon": 9.98823,
+   "name": "Hamburg Helmut Schmidt Airport",
+   "size": "large",
+   "straight_km": 9.0
+  },
+  {
+   "drive_m": 72702,
+   "drive_s": 3402,
+   "iata": "LBC",
+   "lat": 53.8054,
+   "lon": 10.7192,
+   "name": "Lübeck Blankensee Airport",
+   "size": "medium",
+   "straight_km": 55.1
+  },
+  {
+   "drive_m": 205143,
+   "drive_s": 8547,
+   "iata": "FCN",
+   "lat": 53.76769,
+   "lon": 8.6592,
+   "name": "Sea-Airport Cuxhaven/Nordholz / Nordholz Naval Airbase",
+   "size": "medium",
+   "straight_km": 91.7
+  }
+ ],
+ "area": "",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 53.55017,
+ "lon": 10.00132,
+ "mentions": [
+  {
+   "best_season": "May to September for long days; December for Christmas markets.",
+   "h1": "Best Places to Visit in Germany for First Timers",
+   "item": "Hamburg",
+   "kind": "best-places",
+   "path": "/best-places/germany-for-first-timers",
+   "role": "list",
+   "why": "A harbor city with canals and warehouses."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Things to See Between Hamburg and Berlin",
+   "item": "Hamburg",
+   "kind": "between",
+   "path": "/between/hamburg-and-berlin",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Hamburg",
+ "osm": [
+  "relation:62782"
+ ],
+ "path": "/places/hamburg",
+ "slug": "hamburg",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

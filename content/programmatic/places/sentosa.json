@@ -1,0 +1,76 @@
+{
+ "airports": [
+  {
+   "drive_m": 23568,
+   "drive_s": 1523,
+   "iata": "XSP",
+   "lat": 1.41555,
+   "lon": 103.86673,
+   "name": "Seletar Airport",
+   "size": "medium",
+   "straight_km": 18.9
+  },
+  {
+   "drive_m": 29436,
+   "drive_s": 2078,
+   "iata": "SIN",
+   "lat": 1.35019,
+   "lon": 103.994,
+   "name": "Singapore Changi Airport",
+   "size": "large",
+   "straight_km": 21.4
+  },
+  {
+   "iata": "BTH",
+   "lat": 1.12103,
+   "lon": 104.119,
+   "name": "Hang Nadim International Airport",
+   "size": "large",
+   "straight_km": 35.2
+  }
+ ],
+ "area": "",
+ "country": "Singapore",
+ "kind": "places",
+ "lat": 1.24969,
+ "lon": 103.82975,
+ "mentions": [
+  {
+   "best_season": "Any time of year. Expect heat and short showers, and plan indoor breaks.",
+   "h1": "Best Places to Visit in Singapore for First Timers",
+   "item": "Sentosa",
+   "kind": "best-places",
+   "path": "/best-places/singapore-for-first-timers",
+   "role": "list",
+   "why": "Beaches and attractions on an island linked by cable car."
+  },
+  {
+   "best_season": "Year-round; February to April can be a little drier.",
+   "h1": "Best Places in Singapore with Kids",
+   "item": "Sentosa",
+   "kind": "best-places",
+   "path": "/best-places/singapore-with-kids",
+   "role": "list",
+   "why": "Beaches and theme parks."
+  }
+ ],
+ "name": "Sentosa",
+ "osm": [
+  "relation:19910279"
+ ],
+ "path": "/places/sentosa",
+ "slug": "sentosa",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

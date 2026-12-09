@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 53840,
+   "drive_s": 3708,
+   "iata": "TLN",
+   "lat": 43.0973,
+   "lon": 6.14603,
+   "name": "Toulon-Hyères Airport",
+   "size": "medium",
+   "straight_km": 44.6
+  },
+  {
+   "drive_m": 108150,
+   "drive_s": 5776,
+   "iata": "NCE",
+   "lat": 43.6584,
+   "lon": 7.21587,
+   "name": "Nice-Côte d'Azur Airport",
+   "size": "large",
+   "straight_km": 63.2
+  },
+  {
+   "drive_m": 146838,
+   "drive_s": 7574,
+   "iata": "MRS",
+   "lat": 43.43809,
+   "lon": 5.2125,
+   "name": "Marseille Provence Airport",
+   "size": "large",
+   "straight_km": 116.9
+  }
+ ],
+ "area": "Provence-Alpes-Côte d'Azur",
+ "country": "France",
+ "kind": "places",
+ "lat": 43.27272,
+ "lon": 6.64052,
+ "mentions": [
+  {
+   "best_season": "June to September for warm water on the Mediterranean; July and August on the Atlantic.",
+   "h1": "Best Places in France for Beaches",
+   "item": "Saint-Tropez",
+   "kind": "best-places",
+   "path": "/best-places/france-for-beaches",
+   "role": "list",
+   "why": "Famous beaches and coves."
+  },
+  {
+   "best_season": "May to June and September for warm seas without peak traffic.",
+   "h1": "Where to Stop Between Nice and Marseille",
+   "item": "Saint-Tropez",
+   "kind": "between",
+   "path": "/between/nice-and-marseille",
+   "role": "stop",
+   "why": "A small harbor town."
+  }
+ ],
+ "name": "Saint-Tropez",
+ "osm": [
+  "relation:970823"
+ ],
+ "path": "/places/saint-tropez",
+ "slug": "saint-tropez",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:42+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 112605,
+   "drive_s": 6042,
+   "lat": 43.70094,
+   "lon": 7.26839,
+   "name": "Nice",
+   "straight_km": 69.5
+  },
+  {
+   "drive_m": 149999,
+   "drive_s": 7256,
+   "lat": 43.2964,
+   "lon": 5.37779,
+   "name": "Marseille",
+   "straight_km": 102.2
+  }
+ ]
+}

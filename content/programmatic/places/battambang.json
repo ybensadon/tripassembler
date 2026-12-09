@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 36326,
+   "drive_s": 3078,
+   "iata": "BBM",
+   "lat": 13.0956,
+   "lon": 103.224,
+   "name": "Battambang Airport",
+   "size": "medium",
+   "straight_km": 18.9
+  },
+  {
+   "drive_m": 249161,
+   "drive_s": 13771,
+   "iata": "SAI",
+   "lat": 13.36974,
+   "lon": 104.22383,
+   "name": "Siem Reap-Angkor International Airport",
+   "size": "large",
+   "straight_km": 118.2
+  },
+  {
+   "drive_m": 168416,
+   "drive_s": 12150,
+   "iata": "TDX",
+   "lat": 12.2746,
+   "lon": 102.319,
+   "name": "Trat Airport",
+   "size": "medium",
+   "straight_km": 122.7
+  }
+ ],
+ "area": "",
+ "country": "Cambodia",
+ "kind": "places",
+ "lat": 12.92568,
+ "lon": 103.23171,
+ "mentions": [
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia for First Timers",
+   "item": "Battambang",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-for-first-timers",
+   "role": "list",
+   "why": "Countryside and a bamboo train."
+  },
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia on a Budget",
+   "item": "Battambang",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-on-a-budget",
+   "role": "list",
+   "why": "A bamboo train and laid-back cafés."
+  }
+ ],
+ "name": "Battambang",
+ "osm": [
+  "relation:6608542"
+ ],
+ "path": "/places/battambang",
+ "slug": "battambang",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 199385,
+   "drive_s": 10185,
+   "lat": 13.36176,
+   "lon": 103.85903,
+   "name": "Siem Reap",
+   "straight_km": 83.5
+  }
+ ]
+}

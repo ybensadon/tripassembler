@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 16630,
+   "drive_s": 1633,
+   "iata": "CIA",
+   "lat": 41.79877,
+   "lon": 12.59533,
+   "name": "Ciampino–G. B. Pastine International Airport",
+   "size": "large",
+   "straight_km": 14.0
+  },
+  {
+   "drive_m": 31409,
+   "drive_s": 2886,
+   "iata": "FCO",
+   "lat": 41.80453,
+   "lon": 12.252,
+   "name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+   "size": "large",
+   "straight_km": 21.5
+  },
+  {
+   "drive_m": 180883,
+   "drive_s": 8564,
+   "iata": "PEG",
+   "lat": 43.0959,
+   "lon": 12.5132,
+   "name": "Perugia San Francesco d'Assisi – Umbria International Airport",
+   "size": "large",
+   "straight_km": 133.7
+  }
+ ],
+ "area": "",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 41.89332,
+ "lon": 12.48293,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "What to See Between Assisi and Rome",
+   "item": "Rome",
+   "kind": "between",
+   "path": "/between/rome-and-assisi",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Places to Stop Between Rome and Florence",
+   "item": "Rome",
+   "kind": "between",
+   "path": "/between/rome-and-florence",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Stops Between Rome and Naples",
+   "item": "Rome",
+   "kind": "between",
+   "path": "/between/rome-and-naples",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Rome and Tuscany",
+   "item": "Rome",
+   "kind": "between",
+   "path": "/between/rome-and-tuscany",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Rome",
+ "osm": [
+  "relation:41485"
+ ],
+ "path": "/places/rome",
+ "slug": "rome",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:09+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 188702,
+   "drive_s": 9102,
+   "lat": 43.0712,
+   "lon": 12.61467,
+   "name": "Assisi",
+   "straight_km": 131.4
+  },
+  {
+   "drive_m": 229720,
+   "drive_s": 10599,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Siena",
+   "straight_km": 164.3
+  },
+  {
+   "drive_m": 229720,
+   "drive_s": 10599,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Tuscany",
+   "straight_km": 164.3
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 104379,
+   "drive_s": 7665,
+   "iata": "CNX",
+   "lat": 18.7668,
+   "lon": 98.9626,
+   "name": "Chiang Mai International Airport",
+   "size": "large",
+   "straight_km": 53.8
+  },
+  {
+   "drive_m": 195722,
+   "drive_s": 12380,
+   "iata": "HGN",
+   "lat": 19.3013,
+   "lon": 97.9758,
+   "name": "Mae Hong Son Airport",
+   "size": "medium",
+   "straight_km": 95.8
+  },
+  {
+   "drive_m": 162653,
+   "drive_s": 10628,
+   "iata": "LPT",
+   "lat": 18.2709,
+   "lon": 99.5042,
+   "name": "Lampang Airport",
+   "size": "medium",
+   "straight_km": 112.9
+  }
+ ],
+ "area": "Mae Chaem District",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 18.58848,
+ "lon": 98.48746,
+ "mentions": [
+  {
+   "best_season": "November to March is dry in much of mainland Southeast Asia.",
+   "h1": "Best Places in Southeast Asia for Hikers",
+   "item": "Doi Inthanon",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-hikers",
+   "role": "list",
+   "why": "Thailand's highest peak."
+  },
+  {
+   "best_season": "November to February is cool and dry in most of the country.",
+   "h1": "Best Places in Thailand for Nature Lovers",
+   "item": "Doi Inthanon",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-nature-lovers",
+   "role": "list",
+   "why": "The highest peak, with cloud forest and waterfalls."
+  }
+ ],
+ "name": "Doi Inthanon",
+ "osm": [
+  "node:259288817"
+ ],
+ "path": "/places/doi-inthanon",
+ "slug": "doi-inthanon",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:00+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 102645,
+   "drive_s": 7186,
+   "lat": 18.78828,
+   "lon": 98.98588,
+   "name": "Chiang Mai",
+   "straight_km": 57.0
+  },
+  {
+   "drive_m": 184618,
+   "drive_s": 13840,
+   "lat": 19.35811,
+   "lon": 98.44058,
+   "name": "Pai",
+   "straight_km": 85.7
+  }
+ ]
+}

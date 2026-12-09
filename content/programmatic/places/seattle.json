@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 10479,
+   "drive_s": 777,
+   "iata": "BFI",
+   "lat": 47.52704,
+   "lon": -122.29995,
+   "name": "King County International Airport - Boeing Field",
+   "size": "medium",
+   "straight_km": 8.8
+  },
+  {
+   "drive_m": 22547,
+   "drive_s": 1379,
+   "iata": "SEA",
+   "lat": 47.44794,
+   "lon": -122.31028,
+   "name": "Seattle–Tacoma International Airport",
+   "size": "large",
+   "straight_km": 17.4
+  },
+  {
+   "drive_m": 38418,
+   "drive_s": 2060,
+   "iata": "PAE",
+   "lat": 47.9063,
+   "lon": -122.282,
+   "name": "Seattle Paine Field International Airport",
+   "size": "medium",
+   "straight_km": 33.8
+  }
+ ],
+ "area": "",
+ "country": "United States",
+ "kind": "places",
+ "lat": 47.60383,
+ "lon": -122.33006,
+ "mentions": [
+  {
+   "best_season": "May to September for dry weather.",
+   "h1": "Seattle to Portland Road Trip Stops",
+   "item": "Seattle",
+   "kind": "between",
+   "path": "/between/seattle-and-portland",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places to Stop Between Seattle and Vancouver",
+   "item": "Seattle",
+   "kind": "between",
+   "path": "/between/seattle-and-vancouver",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Seattle",
+ "osm": [
+  "relation:237385"
+ ],
+ "path": "/places/seattle",
+ "slug": "seattle",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:55+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 227283,
+   "drive_s": 10795,
+   "lat": 49.26087,
+   "lon": -123.11395,
+   "name": "Vancouver",
+   "straight_km": 193.1
+  }
+ ]
+}

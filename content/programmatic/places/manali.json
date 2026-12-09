@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 50397,
+   "drive_s": 2863,
+   "iata": "KUU",
+   "lat": 31.8767,
+   "lon": 77.1544,
+   "name": "Kullu Manali Airport",
+   "size": "medium",
+   "straight_km": 41.1
+  },
+  {
+   "drive_m": 232487,
+   "drive_s": 16797,
+   "iata": "DHM",
+   "lat": 32.1649,
+   "lon": 76.26302,
+   "name": "Kangra Airport",
+   "size": "medium",
+   "straight_km": 87.4
+  },
+  {
+   "drive_m": 391974,
+   "drive_s": 19922,
+   "iata": "IXP",
+   "lat": 32.23361,
+   "lon": 75.63444,
+   "name": "Pathankot Airport",
+   "size": "medium",
+   "straight_km": 146.1
+  }
+ ],
+ "area": "Himachal Pradesh",
+ "country": "India",
+ "kind": "places",
+ "lat": 32.24546,
+ "lon": 77.18729,
+ "mentions": [
+  {
+   "best_season": "March to June and September to November for open passes and clear skies.",
+   "h1": "Best Places in Himachal Pradesh for Adventure",
+   "item": "Manali",
+   "kind": "best-places",
+   "path": "/best-places/himachal-pradesh-for-adventure",
+   "role": "list",
+   "why": "Rafting, climbing and a base for passes."
+  },
+  {
+   "best_season": "April to June is hot on the plains, so the hills and the far north are the places to be.",
+   "h1": "Best Places to Visit in India in Summer",
+   "item": "Manali",
+   "kind": "best-places",
+   "path": "/best-places/india-in-summer",
+   "role": "list",
+   "why": "Pine valleys and river walks."
+  }
+ ],
+ "name": "Manali",
+ "osm": [
+  "node:245773022"
+ ],
+ "path": "/places/manali",
+ "slug": "manali",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

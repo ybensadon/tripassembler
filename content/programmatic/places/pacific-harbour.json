@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 68370,
+   "drive_s": 4833,
+   "iata": "SUV",
+   "lat": -18.04423,
+   "lon": 178.56149,
+   "name": "Nausori International Airport",
+   "size": "large",
+   "straight_km": 55.6
+  },
+  {
+   "drive_m": 146702,
+   "drive_s": 8223,
+   "iata": "NAN",
+   "lat": -17.76182,
+   "lon": 177.43784,
+   "name": "Nadi International Airport",
+   "size": "large",
+   "straight_km": 85.8
+  },
+  {
+   "drive_m": 326790,
+   "drive_s": 74795,
+   "iata": "LBS",
+   "lat": -16.4667,
+   "lon": 179.34,
+   "name": "Labasa Airport",
+   "size": "medium",
+   "straight_km": 238.3
+  }
+ ],
+ "area": "Central",
+ "country": "Fiji",
+ "kind": "places",
+ "lat": -18.23815,
+ "lon": 178.07633,
+ "mentions": [
+  {
+   "best_season": "May to October is the dry season with cooler nights.",
+   "h1": "Best Places in Fiji for Couples",
+   "item": "Pacific Harbour",
+   "kind": "best-places",
+   "path": "/best-places/fiji-for-couples",
+   "role": "list",
+   "why": "Diving and river trips."
+  },
+  {
+   "best_season": "May to October for drier weather and fewer showers.",
+   "h1": "Best Places to Visit in Fiji with Kids",
+   "item": "Pacific Harbour",
+   "kind": "best-places",
+   "path": "/best-places/fiji-with-kids",
+   "role": "list",
+   "why": "River trips and cultural shows on the south coast."
+  }
+ ],
+ "name": "Pacific Harbour",
+ "osm": [
+  "node:2067995636"
+ ],
+ "path": "/places/pacific-harbour",
+ "slug": "pacific-harbour",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

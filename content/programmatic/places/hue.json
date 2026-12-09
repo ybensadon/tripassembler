@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 29323,
+   "drive_s": 2027,
+   "iata": "HUI",
+   "lat": 16.40058,
+   "lon": 107.70409,
+   "name": "Phu Bai International Airport",
+   "size": "large",
+   "straight_km": 17.0
+  },
+  {
+   "drive_m": 97890,
+   "drive_s": 5926,
+   "iata": "DAD",
+   "lat": 16.0439,
+   "lon": 108.199,
+   "name": "Da Nang International Airport",
+   "size": "large",
+   "straight_km": 78.5
+  },
+  {
+   "drive_m": 187832,
+   "drive_s": 9408,
+   "iata": "VDH",
+   "lat": 17.515,
+   "lon": 106.59056,
+   "name": "Dong Hoi Airport",
+   "size": "medium",
+   "straight_km": 158.4
+  }
+ ],
+ "area": "Huế",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 16.55305,
+ "lon": 107.69004,
+ "mentions": [
+  {
+   "best_season": "February to April is the driest stretch along most of the route.",
+   "h1": "Vietnam Road Trip: Hanoi to Ho Chi Minh City",
+   "item": "Hue",
+   "kind": "between",
+   "path": "/between/hanoi-and-ho-chi-minh-city",
+   "role": "stop",
+   "why": "The citadel of the old imperial capital."
+  },
+  {
+   "best_season": "February to August for drier weather.",
+   "h1": "Where to Stop Between Hue and Hoi An",
+   "item": "Hue",
+   "kind": "between",
+   "path": "/between/hue-and-hoi-an",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Hue",
+ "osm": [
+  "relation:1891483"
+ ],
+ "path": "/places/hue",
+ "slug": "hue",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:37+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 122646,
+   "drive_s": 6879,
+   "lat": 15.87959,
+   "lon": 108.33194,
+   "name": "Hoi An",
+   "straight_km": 101.5
+  }
+ ]
+}

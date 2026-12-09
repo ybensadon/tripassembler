@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 9565,
+   "drive_s": 1382,
+   "iata": "BRQ",
+   "lat": 49.15128,
+   "lon": 16.69397,
+   "name": "Brno-Tuřany Airport",
+   "size": "medium",
+   "straight_km": 7.5
+  },
+  {
+   "drive_m": 147018,
+   "drive_s": 7726,
+   "iata": "PED",
+   "lat": 50.01505,
+   "lon": 15.73981,
+   "name": "Pardubice Airport",
+   "size": "large",
+   "straight_km": 111.0
+  },
+  {
+   "drive_m": 147159,
+   "drive_s": 7061,
+   "iata": "VIE",
+   "lat": 48.1103,
+   "lon": 16.5697,
+   "name": "Vienna International Airport",
+   "size": "large",
+   "straight_km": 120.3
+  }
+ ],
+ "area": "South Moravian Region",
+ "country": "Czech Republic",
+ "kind": "places",
+ "lat": 49.19224,
+ "lon": 16.61134,
+ "mentions": [
+  {
+   "best_season": "December is cold, with Christmas markets from late November and snow in the mountains.",
+   "h1": "Best Places to Visit in the Czech Republic in December",
+   "item": "Brno",
+   "kind": "best-places",
+   "path": "/best-places/czech-republic-in-december",
+   "role": "list",
+   "why": "Several markets and a lively student city."
+  },
+  {
+   "best_season": "May to September for gardens and wine towns.",
+   "h1": "Stops Between Prague and Budapest",
+   "item": "Brno",
+   "kind": "between",
+   "path": "/between/prague-and-budapest",
+   "role": "stop",
+   "why": "A lively Moravian city with a castle."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Places to Stop Between Prague and Vienna",
+   "item": "Brno",
+   "kind": "between",
+   "path": "/between/vienna-and-prague",
+   "role": "stop",
+   "why": "A lively city with cafés and a castle on a hill."
+  }
+ ],
+ "name": "Brno",
+ "osm": [
+  "relation:438171"
+ ],
+ "path": "/places/brno",
+ "slug": "brno",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 137611,
+   "drive_s": 6589,
+   "lat": 48.20835,
+   "lon": 16.3725,
+   "name": "Vienna",
+   "straight_km": 110.8
+  },
+  {
+   "drive_m": 209723,
+   "drive_s": 8073,
+   "lat": 50.08747,
+   "lon": 14.42125,
+   "name": "Prague",
+   "straight_km": 186.5
+  }
+ ]
+}

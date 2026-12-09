@@ -1,0 +1,94 @@
+{
+ "airports": [
+  {
+   "drive_m": 20177,
+   "drive_s": 1403,
+   "iata": "XSP",
+   "lat": 1.41555,
+   "lon": 103.86673,
+   "name": "Seletar Airport",
+   "size": "medium",
+   "straight_km": 14.9
+  },
+  {
+   "drive_m": 23576,
+   "drive_s": 1697,
+   "iata": "SIN",
+   "lat": 1.35019,
+   "lon": 103.994,
+   "name": "Singapore Changi Airport",
+   "size": "large",
+   "straight_km": 16.3
+  },
+  {
+   "iata": "BTH",
+   "lat": 1.12103,
+   "lon": 104.119,
+   "name": "Hang Nadim International Airport",
+   "size": "large",
+   "straight_km": 33.4
+  }
+ ],
+ "area": "",
+ "country": "Singapore",
+ "kind": "places",
+ "lat": 1.28115,
+ "lon": 103.86496,
+ "mentions": [
+  {
+   "best_season": "Any time of year. February to April tends to be a little drier.",
+   "h1": "Best Places to Visit in Singapore for Couples",
+   "item": "Gardens by the Bay",
+   "kind": "best-places",
+   "path": "/best-places/singapore-for-couples",
+   "role": "list",
+   "why": "The Supertrees light up at night, with a skyway walk among them."
+  },
+  {
+   "best_season": "Any time of year. Expect heat and short showers, and plan indoor breaks.",
+   "h1": "Best Places to Visit in Singapore for First Timers",
+   "item": "Gardens by the Bay",
+   "kind": "best-places",
+   "path": "/best-places/singapore-for-first-timers",
+   "role": "list",
+   "why": "Glass conservatories and the Supertree Grove next to the bay."
+  },
+  {
+   "best_season": "February to April is a little drier; showers can come any month.",
+   "h1": "Best Places in Singapore for Nature Lovers",
+   "item": "Gardens by the Bay",
+   "kind": "best-places",
+   "path": "/best-places/singapore-for-nature-lovers",
+   "role": "list",
+   "why": "Supertrees and cloud forest domes."
+  },
+  {
+   "best_season": "Year-round; February to April can be a little drier.",
+   "h1": "Best Places in Singapore with Kids",
+   "item": "Gardens by the Bay",
+   "kind": "best-places",
+   "path": "/best-places/singapore-with-kids",
+   "role": "list",
+   "why": "Supertrees and a children's garden."
+  }
+ ],
+ "name": "Gardens by the Bay",
+ "osm": [
+  "relation:10231144"
+ ],
+ "path": "/places/gardens-by-the-bay",
+ "slug": "gardens-by-the-bay",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

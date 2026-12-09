@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 84888,
+   "drive_s": 5774,
+   "iata": "MBJ",
+   "lat": 18.50342,
+   "lon": -77.91323,
+   "name": "Sangster International Airport",
+   "size": "large",
+   "straight_km": 52.4
+  },
+  {
+   "drive_m": 194252,
+   "drive_s": 12845,
+   "iata": "OCJ",
+   "lat": 18.40408,
+   "lon": -76.96975,
+   "name": "Ian Fleming International Airport",
+   "size": "medium",
+   "straight_km": 146.3
+  },
+  {
+   "drive_m": 218258,
+   "drive_s": 13378,
+   "iata": "KTP",
+   "lat": 17.9886,
+   "lon": -76.8238,
+   "name": "Tinson Pen Airport",
+   "size": "medium",
+   "straight_km": 164.4
+  }
+ ],
+ "area": "Westmoreland",
+ "country": "Jamaica",
+ "kind": "places",
+ "lat": 18.27795,
+ "lon": -78.34948,
+ "mentions": [
+  {
+   "best_season": "Mid-December to April for dry weather. Summer is hotter, with storm risk later in the season.",
+   "h1": "Best Places to Visit in Jamaica for Couples",
+   "item": "Negril",
+   "kind": "best-places",
+   "path": "/best-places/jamaica-for-couples",
+   "role": "list",
+   "why": "Seven Mile Beach and the West End cliffs for sunsets and swims."
+  },
+  {
+   "best_season": "Mid-December to April for dry weather and calmer seas.",
+   "h1": "Best Places to Visit in Jamaica for Families",
+   "item": "Negril",
+   "kind": "best-places",
+   "path": "/best-places/jamaica-with-kids",
+   "role": "list",
+   "why": "Shallow, gentle water along Seven Mile Beach."
+  }
+ ],
+ "name": "Negril",
+ "osm": [
+  "node:290111762"
+ ],
+ "path": "/places/negril",
+ "slug": "negril",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 5969,
+   "drive_s": 545,
+   "iata": "BOS",
+   "lat": 42.36197,
+   "lon": -71.0079,
+   "name": "Boston Logan International Airport",
+   "size": "large",
+   "straight_km": 4.1
+  },
+  {
+   "drive_m": 31226,
+   "drive_s": 2097,
+   "iata": "BED",
+   "lat": 42.47,
+   "lon": -71.289,
+   "name": "Laurence G Hanscom Field",
+   "size": "medium",
+   "straight_km": 22.6
+  },
+  {
+   "drive_m": 78761,
+   "drive_s": 4120,
+   "iata": "ORH",
+   "lat": 42.2673,
+   "lon": -71.8757,
+   "name": "Worcester Regional Airport",
+   "size": "medium",
+   "straight_km": 68.0
+  }
+ ],
+ "area": "",
+ "country": "United States",
+ "kind": "places",
+ "lat": 42.35883,
+ "lon": -71.05783,
+ "mentions": [
+  {
+   "best_season": "June to October.",
+   "h1": "What to Do on a Road Trip from Boston to Portland, Maine",
+   "item": "Boston",
+   "kind": "between",
+   "path": "/between/boston-and-portland-maine",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "New York to Boston Road Trip Stops",
+   "item": "Boston",
+   "kind": "between",
+   "path": "/between/new-york-and-boston",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Boston",
+ "osm": [
+  "relation:2315704"
+ ],
+ "path": "/places/boston",
+ "slug": "boston",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 170813,
+   "drive_s": 7876,
+   "lat": 43.65736,
+   "lon": -70.25866,
+   "name": "Portland",
+   "straight_km": 158.3
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "airports": [
+  {
+   "drive_m": 30066,
+   "drive_s": 1866,
+   "iata": "DAD",
+   "lat": 16.0439,
+   "lon": 108.199,
+   "name": "Da Nang International Airport",
+   "size": "large",
+   "straight_km": 23.1
+  },
+  {
+   "drive_m": 110253,
+   "drive_s": 5821,
+   "iata": "HUI",
+   "lat": 16.40058,
+   "lon": 107.70409,
+   "name": "Phu Bai International Airport",
+   "size": "large",
+   "straight_km": 88.6
+  },
+  {
+   "drive_m": 357488,
+   "drive_s": 15801,
+   "iata": "PXU",
+   "lat": 14.0045,
+   "lon": 108.017,
+   "name": "Pleiku Airport",
+   "size": "medium",
+   "straight_km": 211.2
+  }
+ ],
+ "area": "",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 15.87959,
+ "lon": 108.33194,
+ "mentions": [
+  {
+   "best_season": "November to March is dry in much of mainland Southeast Asia; Bali is driest from April to October.",
+   "h1": "Best Places in Southeast Asia for Solo Travelers",
+   "item": "Hoi An",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-solo-travelers",
+   "role": "list",
+   "why": "A walkable old town with tailors and bike rides."
+  },
+  {
+   "best_season": "February to August for the central coast; November to April for the south.",
+   "h1": "Best Places in Vietnam for Beaches",
+   "item": "Hoi An",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-for-beaches",
+   "role": "list",
+   "why": "An Bang Beach, a short ride from the old town."
+  },
+  {
+   "best_season": "February to April is mild and mostly dry across much of the country, which suits children.",
+   "h1": "Best Places to Visit in Vietnam with Kids",
+   "item": "Hoi An",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-with-kids",
+   "role": "list",
+   "why": "Car-free old town lanes, lantern boats and an easy beach a short ride away."
+  },
+  {
+   "best_season": "February to April is the driest stretch along most of the route.",
+   "h1": "Vietnam Road Trip: Hanoi to Ho Chi Minh City",
+   "item": "Hoi An",
+   "kind": "between",
+   "path": "/between/hanoi-and-ho-chi-minh-city",
+   "role": "stop",
+   "why": "A lantern-lit old trading town."
+  },
+  {
+   "best_season": "February to August for drier weather.",
+   "h1": "Where to Stop Between Hue and Hoi An",
+   "item": "Hoi An",
+   "kind": "between",
+   "path": "/between/hue-and-hoi-an",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Hoi An",
+ "osm": [
+  "node:110506070"
+ ],
+ "path": "/places/hoi-an",
+ "slug": "hoi-an",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 122694,
+   "drive_s": 6848,
+   "lat": 16.55305,
+   "lon": 107.69004,
+   "name": "Hue",
+   "straight_km": 101.5
+  }
+ ]
+}

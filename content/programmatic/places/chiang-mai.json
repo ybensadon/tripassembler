@@ -1,0 +1,132 @@
+{
+ "airports": [
+  {
+   "drive_m": 5617,
+   "drive_s": 866,
+   "iata": "CNX",
+   "lat": 18.7668,
+   "lon": 98.9626,
+   "name": "Chiang Mai International Airport",
+   "size": "large",
+   "straight_km": 3.4
+  },
+  {
+   "drive_m": 104271,
+   "drive_s": 5572,
+   "iata": "LPT",
+   "lat": 18.2709,
+   "lon": 99.5042,
+   "name": "Lampang Airport",
+   "size": "medium",
+   "straight_km": 79.3
+  },
+  {
+   "drive_m": 236264,
+   "drive_s": 15493,
+   "iata": "HGN",
+   "lat": 19.3013,
+   "lon": 97.9758,
+   "name": "Mae Hong Son Airport",
+   "size": "medium",
+   "straight_km": 120.5
+  }
+ ],
+ "area": "Mueang Chiang Mai District",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 18.78828,
+ "lon": 98.98588,
+ "mentions": [
+  {
+   "best_season": "Year-round; plan around the wet seasons, which vary across the region.",
+   "h1": "Best Places in Southeast Asia for Digital Nomads",
+   "item": "Chiang Mai",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-digital-nomads",
+   "role": "list",
+   "why": "Many coworking spaces and a big nomad community."
+  },
+  {
+   "best_season": "November to March is dry in much of mainland Southeast Asia; Bali is driest from April to October.",
+   "h1": "Best Places in Southeast Asia for Solo Travelers",
+   "item": "Chiang Mai",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-solo-travelers",
+   "role": "list",
+   "why": "Cooking classes, temple walks and plenty of other travelers."
+  },
+  {
+   "best_season": "November to February is cool and dry.",
+   "h1": "Best Places in Thailand for Couples",
+   "item": "Chiang Mai",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-couples",
+   "role": "list",
+   "why": "Temples and cooking classes."
+  },
+  {
+   "best_season": "November to February.",
+   "h1": "Best Places to Visit in Thailand for First Timers",
+   "item": "Chiang Mai",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-first-timers",
+   "role": "list",
+   "why": "Temples and night markets."
+  },
+  {
+   "best_season": "December is cool and dry in most of Thailand, a busy month for the beaches.",
+   "h1": "Best Places to Visit in Thailand in December",
+   "item": "Chiang Mai",
+   "kind": "best-places",
+   "path": "/best-places/thailand-in-december",
+   "role": "list",
+   "why": "Cool mornings and temple walks."
+  },
+  {
+   "best_season": "November to February.",
+   "h1": "Places to Stop Between Bangkok and Chiang Mai",
+   "item": "Chiang Mai",
+   "kind": "between",
+   "path": "/between/bangkok-and-chiang-mai",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "November to February for cool, dry weather.",
+   "h1": "Places to Stop Between Chiang Mai and Pai",
+   "item": "Chiang Mai",
+   "kind": "between",
+   "path": "/between/chiang-mai-and-pai",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Chiang Mai",
+ "osm": [
+  "relation:18271830"
+ ],
+ "path": "/places/chiang-mai",
+ "slug": "chiang-mai",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 129908,
+   "drive_s": 8357,
+   "lat": 19.35811,
+   "lon": 98.44058,
+   "name": "Pai",
+   "straight_km": 85.4
+  }
+ ]
+}

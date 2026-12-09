@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 58545,
+   "drive_s": 3416,
+   "iata": "BRN",
+   "lat": 46.91274,
+   "lon": 7.49882,
+   "name": "Bern Airport",
+   "size": "medium",
+   "straight_km": 49.2
+  },
+  {
+   "drive_m": 229504,
+   "drive_s": 12430,
+   "iata": "LUG",
+   "lat": 46.0043,
+   "lon": 8.91058,
+   "name": "Lugano Airport",
+   "size": "medium",
+   "straight_km": 106.3
+  },
+  {
+   "drive_m": 164942,
+   "drive_s": 7855,
+   "iata": "BSL",
+   "lat": 47.60068,
+   "lon": 7.52112,
+   "name": "EuroAirport Basel–Mulhouse–Freiburg",
+   "size": "large",
+   "straight_km": 123.5
+  }
+ ],
+ "area": "Bern",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 46.4985,
+ "lon": 7.72684,
+ "mentions": [
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Switzerland for Hiking",
+   "item": "Oeschinensee",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-for-hikers",
+   "role": "list",
+   "why": "An alpine lake above Kandersteg, reached by gondola and trail."
+  },
+  {
+   "best_season": "June to September for alpine scenery.",
+   "h1": "Best Places in Switzerland for Nature Lovers",
+   "item": "Oeschinensee",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-for-nature-lovers",
+   "role": "list",
+   "why": "An alpine lake ringed by cliffs above Kandersteg."
+  }
+ ],
+ "name": "Oeschinensee",
+ "osm": [
+  "way:4806832"
+ ],
+ "path": "/places/oeschinensee",
+ "slug": "oeschinensee",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 43758,
+   "drive_s": 2925,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 23.1
+  },
+  {
+   "drive_m": 70544,
+   "drive_s": 4429,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 48.1
+  },
+  {
+   "drive_m": 112369,
+   "drive_s": 6739,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 75.7
+  }
+ ]
+}
