@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 15009,
+   "drive_s": 1359,
+   "iata": "ZAG",
+   "lat": 45.7429,
+   "lon": 16.0688,
+   "name": "Zagreb Franjo Tuđman International Airport",
+   "size": "large",
+   "straight_km": 10.6
+  },
+  {
+   "drive_m": 108627,
+   "drive_s": 5109,
+   "iata": "MBX",
+   "lat": 46.47986,
+   "lon": 15.68613,
+   "name": "Maribor Edvard Rusjan Airport",
+   "size": "medium",
+   "straight_km": 77.5
+  },
+  {
+   "drive_m": 169442,
+   "drive_s": 7304,
+   "iata": "LJU",
+   "lat": 46.2237,
+   "lon": 14.4576,
+   "name": "Ljubljana Jože Pučnik Airport",
+   "size": "large",
+   "straight_km": 125.9
+  }
+ ],
+ "area": "",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 45.8131,
+ "lon": 15.97728,
+ "mentions": [
+  {
+   "best_season": "May to June and September.",
+   "h1": "Best Places to Visit in Croatia for First Timers",
+   "item": "Zagreb",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-first-timers",
+   "role": "list",
+   "why": "The capital, with cafés, museums and an upper town."
+  },
+  {
+   "best_season": "December is quiet and cool on the coast, colder inland, with Advent markets.",
+   "h1": "Best Places to Visit in Croatia in December",
+   "item": "Zagreb",
+   "kind": "best-places",
+   "path": "/best-places/croatia-in-december",
+   "role": "list",
+   "why": "One of Europe's well-known Advent markets."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zagreb and Ljubljana",
+   "item": "Zagreb",
+   "kind": "between",
+   "path": "/between/zagreb-and-ljubljana",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zagreb and Split",
+   "item": "Zagreb",
+   "kind": "between",
+   "path": "/between/zagreb-and-split",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Zagreb",
+ "osm": [
+  "relation:226224"
+ ],
+ "path": "/places/zagreb",
+ "slug": "zagreb",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 140101,
+   "drive_s": 6235,
+   "lat": 46.05003,
+   "lon": 14.50693,
+   "name": "Ljubljana",
+   "straight_km": 116.7
+  },
+  {
+   "drive_m": 196124,
+   "drive_s": 8157,
+   "lat": 46.36842,
+   "lon": 14.11006,
+   "name": "Lake Bled",
+   "straight_km": 156.7
+  },
+  {
+   "drive_m": 286848,
+   "drive_s": 12305,
+   "lat": 44.11686,
+   "lon": 15.23533,
+   "name": "Zadar",
+   "straight_km": 197.4
+  }
+ ]
+}

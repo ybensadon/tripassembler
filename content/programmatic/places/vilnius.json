@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 8276,
+   "drive_s": 945,
+   "iata": "VNO",
+   "lat": 54.6341,
+   "lon": 25.2858,
+   "name": "Vilnius International Airport",
+   "size": "large",
+   "straight_km": 5.9
+  },
+  {
+   "drive_m": 99621,
+   "drive_s": 4525,
+   "iata": "KUN",
+   "lat": 54.96397,
+   "lon": 24.08582,
+   "name": "Kaunas International Airport",
+   "size": "large",
+   "straight_km": 82.6
+  },
+  {
+   "drive_m": 229661,
+   "drive_s": 11428,
+   "iata": "MSQ",
+   "lat": 53.88807,
+   "lon": 28.03996,
+   "name": "Minsk National Airport",
+   "size": "large",
+   "straight_km": 199.8
+  }
+ ],
+ "area": "Vilnius County",
+ "country": "Lithuania",
+ "kind": "places",
+ "lat": 54.68705,
+ "lon": 25.28291,
+ "mentions": [
+  {
+   "best_season": "December is cold, with Christmas markets across the region.",
+   "h1": "Best Places to Visit in Eastern Europe in December",
+   "item": "Vilnius",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-in-december",
+   "role": "list",
+   "why": "A big tree in the cathedral square."
+  },
+  {
+   "best_season": "December to February for snow and festive markets. Days are short, so plan sights around the light.",
+   "h1": "Best Places to Visit in Lithuania in Winter",
+   "item": "Vilnius",
+   "kind": "best-places",
+   "path": "/best-places/lithuania-in-winter",
+   "role": "list",
+   "why": "The Old Town's Christmas tree and lantern-lit streets in December."
+  },
+  {
+   "best_season": "May to September for long days and open palace gardens.",
+   "h1": "Riga to Vilnius Road Trip with Sightseeing Stops",
+   "item": "Vilnius",
+   "kind": "between",
+   "path": "/between/riga-and-vilnius",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Vilnius",
+ "osm": [
+  "relation:1529146"
+ ],
+ "path": "/places/vilnius",
+ "slug": "vilnius",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

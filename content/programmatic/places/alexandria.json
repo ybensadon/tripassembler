@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 49292,
+   "drive_s": 2586,
+   "iata": "HBE",
+   "lat": 30.93249,
+   "lon": 29.69644,
+   "name": "Alexandria International Airport",
+   "size": "large",
+   "straight_km": 35.2
+  },
+  {
+   "drive_m": 165210,
+   "drive_s": 8423,
+   "iata": "DBB",
+   "lat": 30.92432,
+   "lon": 28.46161,
+   "name": "El Alamein International Airport",
+   "size": "large",
+   "straight_km": 139.9
+  },
+  {
+   "drive_m": 178569,
+   "drive_s": 7615,
+   "iata": "SPX",
+   "lat": 30.10818,
+   "lon": 30.89573,
+   "name": "Sphinx International Airport",
+   "size": "large",
+   "straight_km": 154.5
+  }
+ ],
+ "area": "",
+ "country": "Egypt",
+ "kind": "places",
+ "lat": 31.19918,
+ "lon": 29.89517,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November for warm water without the summer heat.",
+   "h1": "Where to Go in Egypt for a Beach Holiday",
+   "item": "Alexandria",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-beaches",
+   "role": "list",
+   "why": "Mediterranean city beaches."
+  },
+  {
+   "best_season": "October to April, when days are warm rather than hot.",
+   "h1": "Best Places in Egypt for History Lovers",
+   "item": "Alexandria",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-history-lovers",
+   "role": "list",
+   "why": "Roman ruins and a modern library."
+  }
+ ],
+ "name": "Alexandria",
+ "osm": [
+  "node:27565020"
+ ],
+ "path": "/places/alexandria",
+ "slug": "alexandria",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 217618,
+   "drive_s": 8757,
+   "lat": 30.04439,
+   "lon": 31.23573,
+   "name": "Cairo",
+   "straight_km": 181.5
+  }
+ ]
+}

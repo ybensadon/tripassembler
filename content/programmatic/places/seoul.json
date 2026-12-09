@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 25734,
+   "drive_s": 2102,
+   "iata": "GMP",
+   "lat": 37.5583,
+   "lon": 126.791,
+   "name": "Seoul Gimpo International Airport",
+   "size": "large",
+   "straight_km": 16.5
+  },
+  {
+   "drive_m": 57829,
+   "drive_s": 3843,
+   "iata": "ICN",
+   "lat": 37.4691,
+   "lon": 126.451,
+   "name": "Incheon International Airport",
+   "size": "large",
+   "straight_km": 47.8
+  },
+  {
+   "drive_m": 107122,
+   "drive_s": 5553,
+   "iata": "WJU",
+   "lat": 37.43711,
+   "lon": 127.96005,
+   "name": "Wonju Airport / Hoengseong Air Base (K-38/K-46)",
+   "size": "medium",
+   "straight_km": 87.8
+  }
+ ],
+ "area": "",
+ "country": "South Korea",
+ "kind": "places",
+ "lat": 37.56668,
+ "lon": 126.97829,
+ "mentions": [
+  {
+   "best_season": "April to June and September to November.",
+   "h1": "Best Places to Visit in South Korea for First Timers",
+   "item": "Seoul",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-first-timers",
+   "role": "list",
+   "why": "Palaces, markets and neighborhoods."
+  },
+  {
+   "best_season": "Spring and autumn for markets and street food; winter for hot stews.",
+   "h1": "Best Places in South Korea for Foodies",
+   "item": "Seoul",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-foodies",
+   "role": "list",
+   "why": "Gwangjang Market and late-night barbecue."
+  },
+  {
+   "best_season": "December is cold and dry, with ski season starting and winter lights in the cities.",
+   "h1": "Best Places to Visit in South Korea in December",
+   "item": "Seoul",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-december",
+   "role": "list",
+   "why": "Winter lights and street food."
+  },
+  {
+   "best_season": "December to February is cold and dry with snow in the mountains.",
+   "h1": "Best Places to Visit in South Korea in Winter",
+   "item": "Seoul",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-in-winter",
+   "role": "list",
+   "why": "Winter lights and palaces."
+  },
+  {
+   "best_season": "April to May and October to November for mild weather.",
+   "h1": "Stops Between Seoul and Busan",
+   "item": "Seoul",
+   "kind": "between",
+   "path": "/between/seoul-and-busan",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Seoul",
+ "osm": [
+  "relation:2297418"
+ ],
+ "path": "/places/seoul",
+ "slug": "seoul",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

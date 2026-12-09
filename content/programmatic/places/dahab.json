@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 91507,
+   "drive_s": 4366,
+   "iata": "SSH",
+   "lat": 27.97727,
+   "lon": 34.39472,
+   "name": "Sharm El Sheikh International Airport",
+   "size": "large",
+   "straight_km": 58.9
+  },
+  {
+   "drive_m": 399852,
+   "drive_s": 18832,
+   "iata": "NUM",
+   "lat": 27.92426,
+   "lon": 35.29358,
+   "name": "Neom Bay Airport",
+   "size": "large",
+   "straight_km": 99.4
+  },
+  {
+   "drive_m": 161358,
+   "drive_s": 7928,
+   "iata": "TCP",
+   "lat": 29.5945,
+   "lon": 34.77575,
+   "name": "Taba International Airport",
+   "size": "medium",
+   "straight_km": 124.7
+  }
+ ],
+ "area": "South Sinai",
+ "country": "Egypt",
+ "kind": "places",
+ "lat": 28.49636,
+ "lon": 34.51457,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November for warm water without the summer heat.",
+   "h1": "Where to Go in Egypt for a Beach Holiday",
+   "item": "Dahab",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-beaches",
+   "role": "list",
+   "why": "A relaxed bay town with shore diving."
+  },
+  {
+   "best_season": "April to June and September to November for warm water and steady winds.",
+   "h1": "Best Places in Egypt for Water Sports",
+   "item": "Dahab",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-water-sports",
+   "role": "list",
+   "why": "The Blue Hole and kitesurfing."
+  }
+ ],
+ "name": "Dahab",
+ "osm": [
+  "node:27043265"
+ ],
+ "path": "/places/dahab",
+ "slug": "dahab",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 232315,
+   "drive_s": 11773,
+   "lat": 29.51752,
+   "lon": 35.38364,
+   "name": "Wadi Rum",
+   "straight_km": 141.5
+  }
+ ]
+}

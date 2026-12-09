@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 21696,
+   "drive_s": 1246,
+   "iata": "KLU",
+   "lat": 46.6425,
+   "lon": 14.3377,
+   "name": "Klagenfurt Airport",
+   "size": "large",
+   "straight_km": 19.2
+  },
+  {
+   "drive_m": 75414,
+   "drive_s": 3824,
+   "iata": "LJU",
+   "lat": 46.2237,
+   "lon": 14.4576,
+   "name": "Ljubljana Jože Pučnik Airport",
+   "size": "large",
+   "straight_km": 52.5
+  },
+  {
+   "drive_m": 185567,
+   "drive_s": 7142,
+   "iata": "TRS",
+   "lat": 45.82786,
+   "lon": 13.46667,
+   "name": "Trieste Airport",
+   "size": "large",
+   "straight_km": 100.4
+  }
+ ],
+ "area": "Carinthia",
+ "country": "Austria",
+ "kind": "places",
+ "lat": 46.62148,
+ "lon": 14.0884,
+ "mentions": [
+  {
+   "best_season": "June to September.",
+   "h1": "Best Places to Visit in Austria in Summer",
+   "item": "Wörthersee",
+   "kind": "best-places",
+   "path": "/best-places/austria-in-summer",
+   "role": "list",
+   "why": "Warm lake swimming."
+  },
+  {
+   "best_season": "June to September or winter for snow.",
+   "h1": "Best Places in Austria with Kids",
+   "item": "Wörthersee",
+   "kind": "best-places",
+   "path": "/best-places/austria-with-kids",
+   "role": "list",
+   "why": "Warm lake swimming and beaches."
+  }
+ ],
+ "name": "Wörthersee",
+ "osm": [
+  "relation:301560"
+ ],
+ "path": "/places/worthersee",
+ "slug": "worthersee",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 49061,
+   "drive_s": 2804,
+   "lat": 46.36842,
+   "lon": 14.11006,
+   "name": "Lake Bled",
+   "straight_km": 28.2
+  },
+  {
+   "drive_m": 95202,
+   "drive_s": 4616,
+   "lat": 46.05003,
+   "lon": 14.50693,
+   "name": "Ljubljana",
+   "straight_km": 71.2
+  },
+  {
+   "drive_m": 198226,
+   "drive_s": 9260,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 108.1
+  }
+ ]
+}

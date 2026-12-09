@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 13961,
+   "drive_s": 1308,
+   "iata": "BTS",
+   "lat": 48.1702,
+   "lon": 17.2127,
+   "name": "M. R. Štefánik Airport",
+   "size": "large",
+   "straight_km": 8.3
+  },
+  {
+   "drive_m": 63546,
+   "drive_s": 2958,
+   "iata": "VIE",
+   "lat": 48.1103,
+   "lon": 16.5697,
+   "name": "Vienna International Airport",
+   "size": "large",
+   "straight_km": 40.1
+  },
+  {
+   "drive_m": 129601,
+   "drive_s": 5820,
+   "iata": "BRQ",
+   "lat": 49.15128,
+   "lon": 16.69397,
+   "name": "Brno-Tuřany Airport",
+   "size": "medium",
+   "straight_km": 116.1
+  }
+ ],
+ "area": "Region of Bratislava",
+ "country": "Slovakia",
+ "kind": "places",
+ "lat": 48.1435,
+ "lon": 17.10829,
+ "mentions": [
+  {
+   "best_season": "May to September for gardens and wine towns.",
+   "h1": "Stops Between Prague and Budapest",
+   "item": "Bratislava",
+   "kind": "between",
+   "path": "/between/prague-and-budapest",
+   "role": "stop",
+   "why": "An old town on the Danube."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Stops Between Vienna and Budapest",
+   "item": "Bratislava",
+   "kind": "between",
+   "path": "/between/vienna-and-budapest",
+   "role": "stop",
+   "why": "A castle above the Danube and a compact old town."
+  }
+ ],
+ "name": "Bratislava",
+ "osm": [
+  "node:6218094232",
+  "relation:1702499"
+ ],
+ "path": "/places/bratislava",
+ "slug": "bratislava",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 80130,
+   "drive_s": 3651,
+   "lat": 48.20835,
+   "lon": 16.3725,
+   "name": "Vienna",
+   "straight_km": 55.0
+  },
+  {
+   "drive_m": 200216,
+   "drive_s": 7648,
+   "lat": 47.49788,
+   "lon": 19.04024,
+   "name": "Budapest",
+   "straight_km": 161.1
+  }
+ ]
+}

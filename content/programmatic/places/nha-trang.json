@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 38860,
+   "drive_s": 3368,
+   "iata": "CXR",
+   "lat": 11.9982,
+   "lon": 109.219,
+   "name": "Cam Ranh International Airport / Cam Ranh Air Base",
+   "size": "large",
+   "straight_km": 24.5
+  },
+  {
+   "drive_m": 122445,
+   "drive_s": 7364,
+   "iata": "TBB",
+   "lat": 13.0496,
+   "lon": 109.334,
+   "name": "Dong Tac Airport",
+   "size": "medium",
+   "straight_km": 93.7
+  },
+  {
+   "drive_m": 180965,
+   "drive_s": 10597,
+   "iata": "DLI",
+   "lat": 11.75056,
+   "lon": 108.367,
+   "name": "Lien Khuong Airport",
+   "size": "medium",
+   "straight_km": 112.3
+  }
+ ],
+ "area": "Khánh Hòa Province",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 12.2085,
+ "lon": 109.28712,
+ "mentions": [
+  {
+   "best_season": "February to August for the central coast; November to April for the south.",
+   "h1": "Best Places in Vietnam for Beaches",
+   "item": "Nha Trang",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-for-beaches",
+   "role": "list",
+   "why": "A city beach with islands and diving offshore."
+  },
+  {
+   "best_season": "February to April is the driest stretch along most of the route.",
+   "h1": "Vietnam Road Trip: Hanoi to Ho Chi Minh City",
+   "item": "Nha Trang",
+   "kind": "between",
+   "path": "/between/hanoi-and-ho-chi-minh-city",
+   "role": "stop",
+   "why": "A beach city with island trips."
+  }
+ ],
+ "name": "Nha Trang",
+ "osm": [
+  "relation:7081538"
+ ],
+ "path": "/places/nha-trang",
+ "slug": "nha-trang",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

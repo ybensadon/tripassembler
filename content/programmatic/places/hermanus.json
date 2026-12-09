@@ -1,0 +1,85 @@
+{
+ "airports": [
+  {
+   "drive_m": 103683,
+   "drive_s": 5498,
+   "iata": "CPT",
+   "lat": -33.97403,
+   "lon": 18.60433,
+   "name": "Cape Town International Airport",
+   "size": "large",
+   "straight_km": 76.2
+  }
+ ],
+ "area": "Western Cape",
+ "country": "South Africa",
+ "kind": "places",
+ "lat": -34.4175,
+ "lon": 19.23611,
+ "mentions": [
+  {
+   "best_season": "October to April for the Cape; May to September for safaris.",
+   "h1": "Best Places in South Africa for Couples",
+   "item": "Hermanus",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-for-couples",
+   "role": "list",
+   "why": "Clifftop walks above the bay, with whales offshore in season."
+  },
+  {
+   "best_season": "May to September for dry-season safaris.",
+   "h1": "Where to Go in South Africa for Safari",
+   "item": "Hermanus",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-for-wildlife",
+   "role": "list",
+   "why": "Shore-based whale watching in season, from cliff paths."
+  },
+  {
+   "best_season": "January is summer: hot and dry in the Western Cape, green and rainy in the north.",
+   "h1": "Best Places to Visit in South Africa in January",
+   "item": "Hermanus",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-in-january",
+   "role": "list",
+   "why": "Clifftop walks above the bay."
+  },
+  {
+   "best_season": "October to April.",
+   "h1": "Towns Between Cape Town and Port Elizabeth",
+   "item": "Hermanus",
+   "kind": "between",
+   "path": "/between/cape-town-and-port-elizabeth",
+   "role": "stop",
+   "why": "Shore-based whale watching in season."
+  }
+ ],
+ "name": "Hermanus",
+ "osm": [
+  "node:29162331"
+ ],
+ "path": "/places/hermanus",
+ "slug": "hermanus",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 119101,
+   "drive_s": 5815,
+   "lat": -33.92883,
+   "lon": 18.41722,
+   "name": "Cape Town",
+   "straight_km": 92.9
+  }
+ ]
+}

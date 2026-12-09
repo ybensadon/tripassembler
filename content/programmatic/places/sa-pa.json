@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 278005,
+   "drive_s": 12872,
+   "iata": "DIN",
+   "lat": 21.3975,
+   "lon": 103.008,
+   "name": "Dien Bien Phu Airport",
+   "size": "medium",
+   "straight_km": 133.4
+  },
+  {
+   "drive_m": 302776,
+   "drive_s": 15604,
+   "iata": "HAN",
+   "lat": 21.2212,
+   "lon": 105.807,
+   "name": "Noi Bai International Airport",
+   "size": "large",
+   "straight_km": 236.8
+  }
+ ],
+ "area": "Lào Cai Province",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 22.31539,
+ "lon": 103.83998,
+ "mentions": [
+  {
+   "best_season": "November to March is dry in much of mainland Southeast Asia.",
+   "h1": "Best Places in Southeast Asia for Hikers",
+   "item": "Sapa",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-hikers",
+   "role": "list",
+   "why": "Rice terraces and villages."
+  },
+  {
+   "best_season": "Spring and autumn suit the north. The south is driest from December to April.",
+   "h1": "Best Places to Visit in Vietnam for Nature Lovers",
+   "item": "Sa Pa",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-for-nature-lovers",
+   "role": "list",
+   "why": "Rice terraces and trails to hill villages."
+  },
+  {
+   "best_season": "March to May and September to November for clear mountain views.",
+   "h1": "Places to Stop Between Hanoi and Sapa",
+   "item": "Sa Pa",
+   "kind": "between",
+   "path": "/between/hanoi-and-sapa",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Sa Pa",
+ "osm": [
+  "relation:7097141"
+ ],
+ "path": "/places/sa-pa",
+ "slug": "sa-pa",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:00+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 36970,
+   "drive_s": 3454,
+   "iata": "PJM",
+   "lat": 8.53333,
+   "lon": -83.3,
+   "name": "Puerto Jimenez Airport",
+   "size": "medium",
+   "straight_km": 29.6
+  },
+  {
+   "drive_m": 89203,
+   "drive_s": 7422,
+   "iata": "GLF",
+   "lat": 8.65401,
+   "lon": -83.1822,
+   "name": "Golfito Airport",
+   "size": "medium",
+   "straight_km": 44.2
+  },
+  {
+   "drive_m": 192616,
+   "drive_s": 11728,
+   "iata": "XQP",
+   "lat": 9.44316,
+   "lon": -84.1298,
+   "name": "Quepos Managua Airport",
+   "size": "medium",
+   "straight_km": 117.3
+  }
+ ],
+ "area": "Puerto Jiménez",
+ "country": "Costa Rica",
+ "kind": "places",
+ "lat": 8.54518,
+ "lon": -83.56917,
+ "mentions": [
+  {
+   "best_season": "December to April is the dry season.",
+   "h1": "Best Places in Costa Rica for Hikers",
+   "item": "Corcovado National Park",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-hikers",
+   "role": "list",
+   "why": "Rainforest trails."
+  },
+  {
+   "best_season": "December to April for dry trails.",
+   "h1": "Best Places in Costa Rica for Nature Lovers",
+   "item": "Corcovado National Park",
+   "kind": "best-places",
+   "path": "/best-places/costa-rica-for-nature-lovers",
+   "role": "list",
+   "why": "Rainforest wildlife."
+  }
+ ],
+ "name": "Corcovado National Park",
+ "osm": [
+  "relation:1308865"
+ ],
+ "path": "/places/corcovado-national-park",
+ "slug": "corcovado-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

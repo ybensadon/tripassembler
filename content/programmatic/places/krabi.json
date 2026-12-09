@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 27170,
+   "drive_s": 2526,
+   "iata": "KBV",
+   "lat": 8.09559,
+   "lon": 98.98896,
+   "name": "Krabi International Airport",
+   "size": "large",
+   "straight_km": 13.4
+  },
+  {
+   "drive_m": 133398,
+   "drive_s": 6924,
+   "iata": "TST",
+   "lat": 7.50874,
+   "lon": 99.6166,
+   "name": "Trang Airport",
+   "size": "medium",
+   "straight_km": 87.2
+  },
+  {
+   "drive_m": 178603,
+   "drive_s": 10930,
+   "iata": "HKT",
+   "lat": 8.11326,
+   "lon": 98.3174,
+   "name": "Phuket International Airport",
+   "size": "large",
+   "straight_km": 87.2
+  }
+ ],
+ "area": "Krabi Province",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 8.11117,
+ "lon": 99.10973,
+ "mentions": [
+  {
+   "best_season": "November to February.",
+   "h1": "Best Places to Visit in Thailand for First Timers",
+   "item": "Krabi",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-first-timers",
+   "role": "list",
+   "why": "Cliffs and islands."
+  },
+  {
+   "best_season": "December is cool and dry in most of Thailand, a busy month for the beaches.",
+   "h1": "Best Places to Visit in Thailand in December",
+   "item": "Krabi",
+   "kind": "best-places",
+   "path": "/best-places/thailand-in-december",
+   "role": "list",
+   "why": "Limestone cliffs and island hopping."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Drive from Krabi to Koh Lanta: Stops Along the Way",
+   "item": "Krabi",
+   "kind": "between",
+   "path": "/between/krabi-and-koh-lanta",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Krabi",
+ "osm": [
+  "relation:1908779"
+ ],
+ "path": "/places/krabi",
+ "slug": "krabi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 87442,
+   "drive_s": 7788,
+   "lat": 7.55984,
+   "lon": 99.05729,
+   "name": "Ko Lanta",
+   "straight_km": 61.6
+  },
+  {
+   "drive_m": 199192,
+   "drive_s": 11708,
+   "lat": 7.9366,
+   "lon": 98.35293,
+   "name": "Phuket",
+   "straight_km": 85.6
+  }
+ ]
+}

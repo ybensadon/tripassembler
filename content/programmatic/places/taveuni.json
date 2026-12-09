@@ -1,0 +1,64 @@
+{
+ "airports": [
+  {
+   "iata": "LBS",
+   "lat": -16.4667,
+   "lon": 179.34,
+   "name": "Labasa Airport",
+   "size": "medium",
+   "straight_km": 86.9
+  },
+  {
+   "iata": "SUV",
+   "lat": -18.04423,
+   "lon": 178.56149,
+   "name": "Nausori International Airport",
+   "size": "large",
+   "straight_km": 209.2
+  }
+ ],
+ "area": "Northern",
+ "country": "Fiji",
+ "kind": "places",
+ "lat": -16.82615,
+ "lon": -179.93546,
+ "mentions": [
+  {
+   "best_season": "May to October is the dry season with cooler nights.",
+   "h1": "Best Places in Fiji for Couples",
+   "item": "Taveuni",
+   "kind": "best-places",
+   "path": "/best-places/fiji-for-couples",
+   "role": "list",
+   "why": "A green island with waterfalls."
+  },
+  {
+   "best_season": "May to October, the drier and cooler season.",
+   "h1": "Best Places to Visit in Fiji for First Timers",
+   "item": "Taveuni",
+   "kind": "best-places",
+   "path": "/best-places/fiji-for-first-timers",
+   "role": "list",
+   "why": "The garden island, with waterfalls and diving on the Rainbow Reef."
+  }
+ ],
+ "name": "Taveuni",
+ "osm": [
+  "relation:3237101"
+ ],
+ "path": "/places/taveuni",
+ "slug": "taveuni",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:48+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 6704,
+   "drive_s": 608,
+   "iata": "SKD",
+   "lat": 39.70184,
+   "lon": 66.98147,
+   "name": "Samarkand International Airport",
+   "size": "large",
+   "straight_km": 5.2
+  },
+  {
+   "drive_m": 170182,
+   "drive_s": 9205,
+   "iata": "OMN",
+   "lat": 40.01402,
+   "lon": 68.41103,
+   "name": "Zomin Airport",
+   "size": "medium",
+   "straight_km": 128.9
+  },
+  {
+   "drive_m": 173041,
+   "drive_s": 10186,
+   "iata": "NVI",
+   "lat": 40.1176,
+   "lon": 65.17266,
+   "name": "Navoi International Airport",
+   "size": "medium",
+   "straight_km": 162.2
+  }
+ ],
+ "area": "Samarqand Region",
+ "country": "Uzbekistan",
+ "kind": "places",
+ "lat": 39.655,
+ "lon": 66.9757,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather in the cities and open mountain roads.",
+   "h1": "Best Places to Visit in Central Asia",
+   "item": "Samarkand",
+   "kind": "best-places",
+   "path": "/best-places/central-asia",
+   "role": "list",
+   "why": "The Registan square and blue-tiled madrasas."
+  },
+  {
+   "best_season": "April to May and September to October for mild weather.",
+   "h1": "Tashkent to Samarkand Road Trip",
+   "item": "Samarkand",
+   "kind": "between",
+   "path": "/between/tashkent-and-samarkand",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Samarkand",
+ "osm": [
+  "relation:15589846"
+ ],
+ "path": "/places/samarkand",
+ "slug": "samarkand",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 29030,
+   "drive_s": 2609,
+   "iata": "KBV",
+   "lat": 8.09559,
+   "lon": 98.98896,
+   "name": "Krabi International Airport",
+   "size": "large",
+   "straight_km": 19.0
+  },
+  {
+   "drive_m": 155990,
+   "drive_s": 9183,
+   "iata": "HKT",
+   "lat": 8.11326,
+   "lon": 98.3174,
+   "name": "Phuket International Airport",
+   "size": "large",
+   "straight_km": 58.6
+  },
+  {
+   "drive_m": 158446,
+   "drive_s": 8021,
+   "iata": "TST",
+   "lat": 7.50874,
+   "lon": 99.6166,
+   "name": "Trang Airport",
+   "size": "medium",
+   "straight_km": 102.2
+  }
+ ],
+ "area": "Mueang Krabi District",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 8.01068,
+ "lon": 98.83966,
+ "mentions": [
+  {
+   "best_season": "November to April for the Andaman coast; the Gulf islands are best from February to September.",
+   "h1": "Best Places in Thailand for Beaches",
+   "item": "Railay",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-beaches",
+   "role": "list",
+   "why": "Limestone cliffs."
+  },
+  {
+   "best_season": "November to February is cool and dry.",
+   "h1": "Best Places in Thailand for Couples",
+   "item": "Railay",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-couples",
+   "role": "list",
+   "why": "Limestone cliffs."
+  },
+  {
+   "best_season": "November to February is cool and dry in most of the country.",
+   "h1": "Best Places in Thailand for Nature Lovers",
+   "item": "Railay",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-nature-lovers",
+   "role": "list",
+   "why": "Limestone cliffs on a beach you reach by boat."
+  }
+ ],
+ "name": "Railay",
+ "osm": [
+  "node:2421053017"
+ ],
+ "path": "/places/railay",
+ "slug": "railay",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:39+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 55581,
+   "drive_s": 4656,
+   "lat": 8.11117,
+   "lon": 99.10973,
+   "name": "Krabi",
+   "straight_km": 31.8
+  },
+  {
+   "drive_m": 176579,
+   "drive_s": 9962,
+   "lat": 7.9366,
+   "lon": 98.35293,
+   "name": "Phuket",
+   "straight_km": 54.2
+  },
+  {
+   "drive_m": 112490,
+   "drive_s": 8885,
+   "lat": 7.55984,
+   "lon": 99.05729,
+   "name": "Ko Lanta",
+   "straight_km": 55.6
+  }
+ ]
+}

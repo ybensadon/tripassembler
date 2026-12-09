@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 9493,
+   "drive_s": 908,
+   "iata": "NCE",
+   "lat": 43.6584,
+   "lon": 7.21587,
+   "name": "Nice-Côte d'Azur Airport",
+   "size": "large",
+   "straight_km": 6.3
+  },
+  {
+   "drive_m": 146830,
+   "drive_s": 9711,
+   "iata": "CUF",
+   "lat": 44.54746,
+   "lon": 7.62305,
+   "name": "Cuneo International Airport",
+   "size": "medium",
+   "straight_km": 98.3
+  },
+  {
+   "drive_m": 152745,
+   "drive_s": 6538,
+   "iata": "TLN",
+   "lat": 43.0973,
+   "lon": 6.14603,
+   "name": "Toulon-Hyères Airport",
+   "size": "medium",
+   "straight_km": 112.8
+  }
+ ],
+ "area": "Provence-Alpes-Côte d'Azur",
+ "country": "France",
+ "kind": "places",
+ "lat": 43.70094,
+ "lon": 7.26839,
+ "mentions": [
+  {
+   "best_season": "June to September for warm water on the Mediterranean; July and August on the Atlantic.",
+   "h1": "Best Places in France for Beaches",
+   "item": "Nice",
+   "kind": "best-places",
+   "path": "/best-places/france-for-beaches",
+   "role": "list",
+   "why": "Pebble beaches along the Promenade des Anglais."
+  },
+  {
+   "best_season": "Year-round; autumn for harvest food and wine.",
+   "h1": "Best Places to Visit in France for Food",
+   "item": "Nice",
+   "kind": "best-places",
+   "path": "/best-places/france-for-foodies",
+   "role": "list",
+   "why": "Niçoise dishes and the Cours Saleya market."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places to Visit in France in Summer",
+   "item": "Nice",
+   "kind": "best-places",
+   "path": "/best-places/france-in-summer",
+   "role": "list",
+   "why": "The Riviera, a seafront promenade and an old town."
+  },
+  {
+   "best_season": "May to June and September for warm seas without peak traffic.",
+   "h1": "Where to Stop Between Nice and Marseille",
+   "item": "Nice",
+   "kind": "between",
+   "path": "/between/nice-and-marseille",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Nice",
+ "osm": [
+  "relation:170100"
+ ],
+ "path": "/places/nice",
+ "slug": "nice",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 205551,
+   "drive_s": 8478,
+   "lat": 43.2964,
+   "lon": 5.37779,
+   "name": "Marseille",
+   "straight_km": 159.0
+  },
+  {
+   "drive_m": 282141,
+   "drive_s": 13106,
+   "lat": 44.14652,
+   "lon": 9.65556,
+   "name": "Cinque Terre",
+   "straight_km": 197.5
+  }
+ ]
+}

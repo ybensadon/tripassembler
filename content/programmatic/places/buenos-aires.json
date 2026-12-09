@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 15104,
+   "drive_s": 908,
+   "iata": "AEP",
+   "lat": -34.55942,
+   "lon": -58.41554,
+   "name": "Aeroparque Jorge Newbery",
+   "size": "large",
+   "straight_km": 6.1
+  },
+  {
+   "drive_m": 30559,
+   "drive_s": 1694,
+   "iata": "EZE",
+   "lat": -34.8222,
+   "lon": -58.5358,
+   "name": "Ezeiza International Airport - Ministro Pistarini",
+   "size": "large",
+   "straight_km": 27.2
+  },
+  {
+   "drive_m": 595318,
+   "drive_s": 28452,
+   "iata": "MVD",
+   "lat": -34.83565,
+   "lon": -56.0265,
+   "name": "Carrasco General Cesáreo L. Berisso International Airport",
+   "size": "large",
+   "straight_km": 217.4
+  }
+ ],
+ "area": "Autonomous City of Buenos Aires",
+ "country": "Argentina",
+ "kind": "places",
+ "lat": -34.60956,
+ "lon": -58.38879,
+ "mentions": [
+  {
+   "best_season": "Year-round in Buenos Aires; October to April for Patagonia and the lakes.",
+   "h1": "Best Places in Argentina for Digital Nomads",
+   "item": "Buenos Aires",
+   "kind": "best-places",
+   "path": "/best-places/argentina-for-digital-nomads",
+   "role": "list",
+   "why": "Coworking, cafés and nightlife."
+  },
+  {
+   "best_season": "December is early summer, good for Patagonia and the lakes, hot in the north.",
+   "h1": "Best Places to Visit in Argentina in December",
+   "item": "Buenos Aires",
+   "kind": "best-places",
+   "path": "/best-places/argentina-in-december",
+   "role": "list",
+   "why": "Long summer evenings and tango."
+  },
+  {
+   "best_season": "March to May and September to November for mild weather.",
+   "h1": "Where to Stop Between Buenos Aires and Mendoza",
+   "item": "Buenos Aires",
+   "kind": "between",
+   "path": "/between/buenos-aires-and-mendoza",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Buenos Aires",
+ "osm": [
+  "relation:1224652"
+ ],
+ "path": "/places/buenos-aires",
+ "slug": "buenos-aires",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

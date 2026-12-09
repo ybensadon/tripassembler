@@ -1,0 +1,58 @@
+{
+ "airports": [
+  {
+   "drive_m": 3214,
+   "drive_s": 292,
+   "iata": "VIL",
+   "lat": 23.7183,
+   "lon": -15.932,
+   "name": "Dakhla Airport",
+   "size": "large",
+   "straight_km": 2.9
+  }
+ ],
+ "area": "Dakhla-Oued Ed-Dahab",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 23.69407,
+ "lon": -15.94313,
+ "mentions": [
+  {
+   "best_season": "June to September for warm sea; the Atlantic stays breezy and cool.",
+   "h1": "Where to Go in Morocco for a Beach Holiday",
+   "item": "Dakhla",
+   "kind": "best-places",
+   "path": "/best-places/morocco-for-beaches",
+   "role": "list",
+   "why": "A lagoon beach in the far south."
+  },
+  {
+   "best_season": "September to April for Atlantic swells; summer for steady kite winds.",
+   "h1": "Best Places in Morocco for Water Sports",
+   "item": "Dakhla",
+   "kind": "best-places",
+   "path": "/best-places/morocco-for-water-sports",
+   "role": "list",
+   "why": "A lagoon for kitesurfing."
+  }
+ ],
+ "name": "Dakhla",
+ "osm": [
+  "relation:3594851"
+ ],
+ "path": "/places/dakhla",
+ "slug": "dakhla",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

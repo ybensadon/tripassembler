@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 1,
+   "drive_s": 0,
+   "iata": "GGT",
+   "lat": 23.5626,
+   "lon": -75.878,
+   "name": "Exuma International Airport",
+   "size": "medium",
+   "straight_km": 0.4
+  },
+  {
+   "drive_m": 84424,
+   "drive_s": 16947,
+   "iata": "SML",
+   "lat": 23.58303,
+   "lon": -75.26887,
+   "name": "Stella Maris Airport",
+   "size": "medium",
+   "straight_km": 62.4
+  },
+  {
+   "drive_m": 112526,
+   "drive_s": 19404,
+   "iata": "LGI",
+   "lat": 23.179,
+   "lon": -75.0936,
+   "name": "Deadman's Cay Airport",
+   "size": "medium",
+   "straight_km": 91.1
+  }
+ ],
+ "area": "",
+ "country": "Bahamas",
+ "kind": "places",
+ "lat": 23.56541,
+ "lon": -75.88045,
+ "mentions": [
+  {
+   "best_season": "December to April is dry and warm. Summer is hotter, with storm risk later in the season.",
+   "h1": "Best Places to Visit in Bahamas for Couples",
+   "item": "Great Exuma",
+   "kind": "best-places",
+   "path": "/best-places/bahamas-for-couples",
+   "role": "list",
+   "why": "Turquoise sandbars and boat days through the Exuma Cays."
+  },
+  {
+   "best_season": "December to April for warm, dry days and calmer seas.",
+   "h1": "Best Places to Visit in Bahamas with Kids",
+   "item": "Great Exuma",
+   "kind": "best-places",
+   "path": "/best-places/bahamas-with-kids",
+   "role": "list",
+   "why": "Boat trips to the swimming pigs and the shallow sandbars around the cays."
+  }
+ ],
+ "name": "Great Exuma",
+ "osm": [
+  "relation:4087736"
+ ],
+ "path": "/places/great-exuma",
+ "slug": "great-exuma",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

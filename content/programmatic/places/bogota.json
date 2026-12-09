@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 10895,
+   "drive_s": 891,
+   "iata": "BOG",
+   "lat": 4.70159,
+   "lon": -74.1469,
+   "name": "El Dorado International Airport",
+   "size": "large",
+   "straight_km": 8.8
+  },
+  {
+   "drive_m": 120107,
+   "drive_s": 6203,
+   "iata": "VVC",
+   "lat": 4.16787,
+   "lon": -73.6138,
+   "name": "Vanguardia Airport",
+   "size": "medium",
+   "straight_km": 75.0
+  },
+  {
+   "drive_m": 187516,
+   "drive_s": 11407,
+   "iata": "IBE",
+   "lat": 4.42161,
+   "lon": -75.1333,
+   "name": "Perales Airport",
+   "size": "medium",
+   "straight_km": 119.2
+  }
+ ],
+ "area": "Bogota, Capital District",
+ "country": "Colombia",
+ "kind": "places",
+ "lat": 4.65338,
+ "lon": -74.08363,
+ "mentions": [
+  {
+   "best_season": "December to March is the driest time in much of the country.",
+   "h1": "Best Places to Visit in Colombia for First Timers",
+   "item": "Bogotá",
+   "kind": "best-places",
+   "path": "/best-places/colombia-for-first-timers",
+   "role": "list",
+   "why": "Museums and a mountain view."
+  },
+  {
+   "best_season": "December starts the dry season in much of Colombia, with holiday lights and festivals.",
+   "h1": "Best Places to Visit in Colombia in December",
+   "item": "Bogotá",
+   "kind": "best-places",
+   "path": "/best-places/colombia-in-december",
+   "role": "list",
+   "why": "Christmas lights in Monserrate and the center."
+  },
+  {
+   "best_season": "December to March.",
+   "h1": "Where to Stop Between Bogota and Medellin",
+   "item": "Bogotá",
+   "kind": "between",
+   "path": "/between/bogota-and-medellin",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Bogotá",
+ "osm": [
+  "relation:7426387"
+ ],
+ "path": "/places/bogota",
+ "slug": "bogota",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

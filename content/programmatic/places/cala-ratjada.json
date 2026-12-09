@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 82424,
+   "drive_s": 5805,
+   "iata": "PMI",
+   "lat": 39.5517,
+   "lon": 2.73881,
+   "name": "Palma de Mallorca Airport",
+   "size": "large",
+   "straight_km": 64.3
+  },
+  {
+   "drive_m": 157107,
+   "drive_s": 51660,
+   "iata": "MAH",
+   "lat": 39.8626,
+   "lon": 4.21865,
+   "name": "Menorca Airport",
+   "size": "large",
+   "straight_km": 67.0
+  },
+  {
+   "drive_m": 228434,
+   "drive_s": 17006,
+   "iata": "IBZ",
+   "lat": 38.8729,
+   "lon": 1.37312,
+   "name": "Ibiza Airport",
+   "size": "large",
+   "straight_km": 202.3
+  }
+ ],
+ "area": "Balearic Islands",
+ "country": "Spain",
+ "kind": "places",
+ "lat": 39.71064,
+ "lon": 3.46021,
+ "mentions": [
+  {
+   "best_season": "June to September for the clubs and beach bars.",
+   "h1": "Best Places in Mallorca for Nightlife",
+   "item": "Cala Ratjada",
+   "kind": "best-places",
+   "path": "/best-places/mallorca-for-nightlife",
+   "role": "list",
+   "why": "Summer clubs in the east."
+  },
+  {
+   "best_season": "June to October for warm water; spring and autumn for windier days.",
+   "h1": "Best Places in Mallorca for Water Sports",
+   "item": "Cala Ratjada",
+   "kind": "best-places",
+   "path": "/best-places/mallorca-for-water-sports",
+   "role": "list",
+   "why": "Snorkeling and diving."
+  }
+ ],
+ "name": "Cala Ratjada",
+ "osm": [
+  "node:35346421"
+ ],
+ "path": "/places/cala-ratjada",
+ "slug": "cala-ratjada",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:04+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

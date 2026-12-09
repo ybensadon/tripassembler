@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 36865,
+   "drive_s": 2136,
+   "iata": "BJV",
+   "lat": 37.24931,
+   "lon": 27.66401,
+   "name": "Milas Bodrum International Airport",
+   "size": "large",
+   "straight_km": 31.6
+  },
+  {
+   "drive_m": 370041,
+   "drive_s": 105832,
+   "iata": "KGS",
+   "lat": 36.79452,
+   "lon": 27.09115,
+   "name": "Kos International Airport \"Ippokratis\"",
+   "size": "large",
+   "straight_km": 40.3
+  },
+  {
+   "drive_m": 446346,
+   "drive_s": 77455,
+   "iata": "SMI",
+   "lat": 37.69,
+   "lon": 26.9117,
+   "name": "Samos Airport",
+   "size": "medium",
+   "straight_km": 86.1
+  }
+ ],
+ "area": "Aegean Region",
+ "country": "Turkey",
+ "kind": "places",
+ "lat": 37.0344,
+ "lon": 27.43065,
+ "mentions": [
+  {
+   "best_season": "June to September for warm sea.",
+   "h1": "Best Places in Turkey for Beaches",
+   "item": "Bodrum",
+   "kind": "best-places",
+   "path": "/best-places/turkey-for-beaches",
+   "role": "list",
+   "why": "Many coves and beach clubs around the peninsula."
+  },
+  {
+   "best_season": "May, June and September bring warm sea water without the peak summer heat.",
+   "h1": "Best Places to Visit in Turkey with Kids",
+   "item": "Bodrum",
+   "kind": "best-places",
+   "path": "/best-places/turkey-with-kids",
+   "role": "list",
+   "why": "A castle on the harbor and many beach coves with gentle water."
+  }
+ ],
+ "name": "Bodrum",
+ "osm": [
+  "relation:1827275"
+ ],
+ "path": "/places/bodrum",
+ "slug": "bodrum",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:38+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 234212,
+   "drive_s": 11061,
+   "lat": 38.41925,
+   "lon": 27.12847,
+   "name": "Izmir",
+   "straight_km": 156.3
+  }
+ ]
+}

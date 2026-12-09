@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 41178,
+   "drive_s": 2988,
+   "iata": "PED",
+   "lat": 50.01505,
+   "lon": 15.73981,
+   "name": "Pardubice Airport",
+   "size": "large",
+   "straight_km": 34.5
+  },
+  {
+   "drive_m": 91377,
+   "drive_s": 5751,
+   "iata": "PRG",
+   "lat": 50.10087,
+   "lon": 14.25991,
+   "name": "Václav Havel Airport Prague",
+   "size": "large",
+   "straight_km": 74.0
+  },
+  {
+   "drive_m": 153129,
+   "drive_s": 8303,
+   "iata": "JCL",
+   "lat": 48.94817,
+   "lon": 14.42832,
+   "name": "České Budějovice South Bohemian Airport",
+   "size": "large",
+   "straight_km": 126.7
+  }
+ ],
+ "area": "Central Bohemian Region",
+ "country": "Czech Republic",
+ "kind": "places",
+ "lat": 49.94866,
+ "lon": 15.26811,
+ "mentions": [
+  {
+   "best_season": "December is cold, with Christmas markets from late November and snow in the mountains.",
+   "h1": "Best Places to Visit in the Czech Republic in December",
+   "item": "Kutná Hora",
+   "kind": "best-places",
+   "path": "/best-places/czech-republic-in-december",
+   "role": "list",
+   "why": "A Gothic cathedral and a bone chapel."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Krakow and Prague",
+   "item": "Kutná Hora",
+   "kind": "between",
+   "path": "/between/krakow-and-prague",
+   "role": "stop",
+   "why": "St. Barbara's Cathedral and the bone chapel."
+  },
+  {
+   "best_season": "May to September for gardens and wine towns.",
+   "h1": "Stops Between Prague and Budapest",
+   "item": "Kutná Hora",
+   "kind": "between",
+   "path": "/between/prague-and-budapest",
+   "role": "stop",
+   "why": "The bone chapel and a Gothic cathedral."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Places to Stop Between Prague and Vienna",
+   "item": "Kutná Hora",
+   "kind": "between",
+   "path": "/between/vienna-and-prague",
+   "role": "stop",
+   "why": "A Gothic cathedral."
+  }
+ ],
+ "name": "Kutná Hora",
+ "osm": [
+  "relation:441804"
+ ],
+ "path": "/places/kutna-hora",
+ "slug": "kutna-hora",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 82380,
+   "drive_s": 4317,
+   "lat": 50.08747,
+   "lon": 14.42125,
+   "name": "Prague",
+   "straight_km": 62.4
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "airports": [
+  {
+   "drive_m": 9002,
+   "drive_s": 769,
+   "iata": "ZQN",
+   "lat": -45.0192,
+   "lon": 168.74638,
+   "name": "Queenstown Airport",
+   "size": "large",
+   "straight_km": 6.9
+  },
+  {
+   "drive_m": 72834,
+   "drive_s": 4857,
+   "iata": "WKA",
+   "lat": -44.72209,
+   "lon": 169.24629,
+   "name": "Wanaka Airport",
+   "size": "medium",
+   "straight_km": 57.6
+  },
+  {
+   "drive_m": 191192,
+   "drive_s": 9772,
+   "iata": "IVC",
+   "lat": -46.4124,
+   "lon": 168.313,
+   "name": "Invercargill Airport",
+   "size": "medium",
+   "straight_km": 155.8
+  }
+ ],
+ "area": "Otago",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -45.03219,
+ "lon": 168.661,
+ "mentions": [
+  {
+   "best_season": "December to March for summer.",
+   "h1": "Best Places to Visit in New Zealand for First Timers",
+   "item": "Queenstown",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-first-timers",
+   "role": "list",
+   "why": "Adventure and lakes."
+  },
+  {
+   "best_season": "December to March is summer, with long days for beaches, lakes and walks.",
+   "h1": "Best Places to Visit in New Zealand with Kids",
+   "item": "Queenstown",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-with-kids",
+   "role": "list",
+   "why": "A gondola, lakeside playgrounds and the luge track above town."
+  },
+  {
+   "best_season": "June to August is winter, with ski fields open and crisp, clear days in the mountains.",
+   "h1": "Best Places to Visit on the South Island in Winter",
+   "item": "Queenstown",
+   "kind": "best-places",
+   "path": "/best-places/south-island-in-winter",
+   "role": "list",
+   "why": "Four ski fields within reach and lively evenings in town."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Places to Stop Between Christchurch and Queenstown",
+   "item": "Queenstown",
+   "kind": "between",
+   "path": "/between/christchurch-and-queenstown",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "November to April, when the Milford Road is less likely to close for snow.",
+   "h1": "Places to Stop Between Queenstown and Milford Sound",
+   "item": "Queenstown",
+   "kind": "between",
+   "path": "/between/queenstown-and-milford-sound",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Queenstown",
+ "osm": [
+  "node:175734291"
+ ],
+ "path": "/places/queenstown",
+ "slug": "queenstown",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:27+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 287986,
+   "drive_s": 14030,
+   "lat": -44.61902,
+   "lon": 167.86876,
+   "name": "Milford Sound",
+   "straight_km": 77.6
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 91875,
+   "drive_s": 4059,
+   "iata": "NCY",
+   "lat": 45.92895,
+   "lon": 6.0987,
+   "name": "Annecy Meythet airport",
+   "size": "medium",
+   "straight_km": 59.7
+  },
+  {
+   "drive_m": 90367,
+   "drive_s": 5246,
+   "iata": "GVA",
+   "lat": 46.2381,
+   "lon": 6.10895,
+   "name": "Geneva International Airport",
+   "size": "large",
+   "straight_km": 68.4
+  },
+  {
+   "drive_m": 139292,
+   "drive_s": 6362,
+   "iata": "CMF",
+   "lat": 45.6381,
+   "lon": 5.88023,
+   "name": "Chambéry Aix les Bains airport",
+   "size": "medium",
+   "straight_km": 83.0
+  }
+ ],
+ "area": "Auvergne-Rhône-Alpes",
+ "country": "France",
+ "kind": "places",
+ "lat": 45.9231,
+ "lon": 6.87,
+ "mentions": [
+  {
+   "best_season": "May to September for most of these, with the high mountains best from late June.",
+   "h1": "Best Places to Visit in France for Nature Lovers",
+   "item": "Chamonix",
+   "kind": "best-places",
+   "path": "/best-places/france-for-nature-lovers",
+   "role": "list",
+   "why": "Glaciers and trails under Mont Blanc."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places to Visit in France in Summer",
+   "item": "Chamonix",
+   "kind": "best-places",
+   "path": "/best-places/france-in-summer",
+   "role": "list",
+   "why": "Alpine hikes and cable cars toward Mont Blanc."
+  }
+ ],
+ "name": "Chamonix",
+ "osm": [
+  "relation:104836"
+ ],
+ "path": "/places/chamonix",
+ "slug": "chamonix",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 81590,
+   "drive_s": 3787,
+   "lat": 46.20176,
+   "lon": 6.1466,
+   "name": "Geneva",
+   "straight_km": 63.8
+  },
+  {
+   "drive_m": 143974,
+   "drive_s": 7873,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 71.9
+  },
+  {
+   "drive_m": 232971,
+   "drive_s": 10856,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 113.8
+  }
+ ]
+}

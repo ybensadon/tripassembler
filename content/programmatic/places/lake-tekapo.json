@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 113381,
+   "drive_s": 7296,
+   "iata": "TIU",
+   "lat": -44.3028,
+   "lon": 171.22501,
+   "name": "Timaru Airport",
+   "size": "medium",
+   "straight_km": 72.1
+  },
+  {
+   "drive_m": 392853,
+   "drive_s": 20295,
+   "iata": "HKK",
+   "lat": -42.7136,
+   "lon": 170.985,
+   "name": "Hokitika Airfield",
+   "size": "medium",
+   "straight_km": 136.4
+  },
+  {
+   "drive_m": 209145,
+   "drive_s": 11361,
+   "iata": "WKA",
+   "lat": -44.72209,
+   "lon": 169.24629,
+   "name": "Wanaka Airport",
+   "size": "medium",
+   "straight_km": 137.2
+  }
+ ],
+ "area": "Canterbury",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -43.89345,
+ "lon": 170.52402,
+ "mentions": [
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places in New Zealand for Nature Lovers",
+   "item": "Lake Tekapo",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-nature-lovers",
+   "role": "list",
+   "why": "A turquoise lake and dark skies for stargazing."
+  },
+  {
+   "best_season": "June to August is winter, with ski fields open and crisp, clear days in the mountains.",
+   "h1": "Best Places to Visit on the South Island in Winter",
+   "item": "Lake Tekapo",
+   "kind": "best-places",
+   "path": "/best-places/south-island-in-winter",
+   "role": "list",
+   "why": "Hot pools and some of the clearest night skies in the country."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Places to Stop Between Christchurch and Queenstown",
+   "item": "Lake Tekapo",
+   "kind": "between",
+   "path": "/between/christchurch-and-queenstown",
+   "role": "stop",
+   "why": "A turquoise lake and the Church of the Good Shepherd."
+  }
+ ],
+ "name": "Lake Tekapo",
+ "osm": [
+  "relation:5232747"
+ ],
+ "path": "/places/lake-tekapo",
+ "slug": "lake-tekapo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 241660,
+   "drive_s": 13420,
+   "lat": -43.53095,
+   "lon": 172.63643,
+   "name": "Christchurch",
+   "straight_km": 174.5
+  },
+  {
+   "drive_m": 275167,
+   "drive_s": 14635,
+   "lat": -45.03219,
+   "lon": 168.661,
+   "name": "Queenstown",
+   "straight_km": 194.7
+  }
+ ]
+}

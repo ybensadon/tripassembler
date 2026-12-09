@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 130784,
+   "drive_s": 6555,
+   "iata": "KLX",
+   "lat": 37.0683,
+   "lon": 22.0255,
+   "name": "Kalamata Airport",
+   "size": "medium",
+   "straight_km": 97.7
+  },
+  {
+   "drive_m": 151283,
+   "drive_s": 6984,
+   "iata": "ATH",
+   "lat": 37.9364,
+   "lon": 23.9445,
+   "name": "Athens Eleftherios Venizelos International Airport",
+   "size": "large",
+   "straight_km": 107.0
+  },
+  {
+   "drive_m": 208644,
+   "drive_s": 9687,
+   "iata": "GPA",
+   "lat": 38.1511,
+   "lon": 21.4256,
+   "name": "Patras Araxos Agamemnon Airport",
+   "size": "medium",
+   "straight_km": 125.6
+  }
+ ],
+ "area": "Peloponnese Region",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 37.7292,
+ "lon": 22.75442,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm days without the heat.",
+   "h1": "Best Places to Visit in the Peloponnese",
+   "item": "Mycenae",
+   "kind": "best-places",
+   "path": "/best-places/peloponnese",
+   "role": "list",
+   "why": "Ruins of the Bronze Age citadel and its Lion Gate."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Athens and Nafplio",
+   "item": "Mycenae",
+   "kind": "between",
+   "path": "/between/athens-and-nafplio",
+   "role": "stop",
+   "why": "Bronze Age ruins."
+  }
+ ],
+ "name": "Mycenae",
+ "osm": [
+  "way:30109566"
+ ],
+ "path": "/places/mycenae",
+ "slug": "mycenae",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:48+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 24410,
+   "drive_s": 1809,
+   "lat": 37.56592,
+   "lon": 22.80688,
+   "name": "Nafplio",
+   "straight_km": 18.7
+  },
+  {
+   "drive_m": 232725,
+   "drive_s": 14217,
+   "lat": 38.48115,
+   "lon": 22.50055,
+   "name": "Delphi",
+   "straight_km": 86.5
+  },
+  {
+   "drive_m": 121178,
+   "drive_s": 6244,
+   "lat": 37.97556,
+   "lon": 23.73483,
+   "name": "Athens",
+   "straight_km": 90.3
+  }
+ ]
+}

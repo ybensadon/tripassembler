@@ -1,0 +1,88 @@
+{
+ "airports": [
+  {
+   "drive_m": 103406,
+   "drive_s": 6782,
+   "iata": "WIL",
+   "lat": -1.32172,
+   "lon": 36.8148,
+   "name": "Nairobi Wilson Airport",
+   "size": "medium",
+   "straight_km": 80.8
+  },
+  {
+   "drive_m": 114138,
+   "drive_s": 7443,
+   "iata": "NBO",
+   "lat": -1.31889,
+   "lon": 36.92823,
+   "name": "Jomo Kenyatta International Airport",
+   "size": "large",
+   "straight_km": 89.1
+  },
+  {
+   "drive_m": 196914,
+   "drive_s": 12435,
+   "iata": "NYK",
+   "lat": -0.06235,
+   "lon": 37.0413,
+   "name": "Nanyuki Civil Airport",
+   "size": "medium",
+   "straight_km": 108.7
+  }
+ ],
+ "area": "Nakuru",
+ "country": "Kenya",
+ "kind": "places",
+ "lat": -0.75864,
+ "lon": 36.35538,
+ "mentions": [
+  {
+   "best_season": "June to October and January to February are the drier safari months.",
+   "h1": "Best Places to Visit in Kenya for Couples",
+   "item": "Lake Naivasha",
+   "kind": "best-places",
+   "path": "/best-places/kenya-for-couples",
+   "role": "list",
+   "why": "Boat rides and walks among giraffes on Crescent Island."
+  },
+  {
+   "best_season": "July to October for the migration; January to February is also dry.",
+   "h1": "Best Places to Visit in Kenya for Safari",
+   "item": "Lake Naivasha",
+   "kind": "best-places",
+   "path": "/best-places/kenya-for-wildlife",
+   "role": "list",
+   "why": "Hippos and boat rides."
+  }
+ ],
+ "name": "Lake Naivasha",
+ "osm": [
+  "relation:5609597",
+  "way:158930927"
+ ],
+ "path": "/places/lake-naivasha",
+ "slug": "lake-naivasha",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:39+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 98982,
+   "drive_s": 6384,
+   "lat": -1.289,
+   "lon": 36.81728,
+   "name": "Nairobi",
+   "straight_km": 78.2
+  }
+ ]
+}

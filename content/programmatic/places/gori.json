@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 101466,
+   "drive_s": 5460,
+   "iata": "TBS",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "name": "Tbilisi International Airport",
+   "size": "large",
+   "straight_km": 78.0
+  },
+  {
+   "drive_m": 162177,
+   "drive_s": 7961,
+   "iata": "KUT",
+   "lat": 42.17745,
+   "lon": 42.48535,
+   "name": "David the Builder Kutaisi International Airport",
+   "size": "large",
+   "straight_km": 136.0
+  },
+  {
+   "drive_m": 279212,
+   "drive_s": 15318,
+   "iata": "LWN",
+   "lat": 40.7504,
+   "lon": 43.8593,
+   "name": "Shirak International Airport",
+   "size": "large",
+   "straight_km": 138.5
+  }
+ ],
+ "area": "Shida Kartli",
+ "country": "Georgia",
+ "kind": "places",
+ "lat": 41.98185,
+ "lon": 44.11178,
+ "mentions": [
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Visit Between Tbilisi and Batumi",
+   "item": "Gori",
+   "kind": "between",
+   "path": "/between/tbilisi-and-batumi",
+   "role": "stop",
+   "why": "A cave town nearby."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Tbilisi to Kutaisi Road Trip",
+   "item": "Gori",
+   "kind": "between",
+   "path": "/between/tbilisi-and-kutaisi",
+   "role": "stop",
+   "why": "Uplistsikhe cave town nearby."
+  }
+ ],
+ "name": "Gori",
+ "osm": [
+  "relation:8374250"
+ ],
+ "path": "/places/gori",
+ "slug": "gori",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 84879,
+   "drive_s": 4173,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 65.5
+  },
+  {
+   "drive_m": 183110,
+   "drive_s": 10063,
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Kazbegi",
+   "straight_km": 86.9
+  },
+  {
+   "drive_m": 142403,
+   "drive_s": 7378,
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "straight_km": 123.4
+  }
+ ]
+}

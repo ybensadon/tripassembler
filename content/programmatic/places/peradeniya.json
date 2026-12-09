@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 101659,
+   "drive_s": 7589,
+   "iata": "CMB",
+   "lat": 7.18076,
+   "lon": 79.8841,
+   "name": "Bandaranaike International Colombo Airport",
+   "size": "large",
+   "straight_km": 78.8
+  },
+  {
+   "drive_m": 123644,
+   "drive_s": 8283,
+   "iata": "RML",
+   "lat": 6.82164,
+   "lon": 79.88586,
+   "name": "Colombo Ratmalana International Airport",
+   "size": "large",
+   "straight_km": 92.3
+  },
+  {
+   "drive_m": 214754,
+   "drive_s": 16176,
+   "iata": "HRI",
+   "lat": 6.28388,
+   "lon": 81.12416,
+   "name": "Mattala Rajapaksa International Airport",
+   "size": "medium",
+   "straight_km": 123.8
+  }
+ ],
+ "area": "Central Province",
+ "country": "Sri Lanka",
+ "kind": "places",
+ "lat": 7.26421,
+ "lon": 80.59307,
+ "mentions": [
+  {
+   "best_season": "December to April for drier weather.",
+   "h1": "Things to See Between Colombo and Kandy",
+   "item": "Peradeniya",
+   "kind": "between",
+   "path": "/between/colombo-and-kandy",
+   "role": "stop",
+   "why": "The royal botanic gardens."
+  },
+  {
+   "best_season": "January to April for drier weather in the hills.",
+   "h1": "Places to Stop Between Kandy and Ella",
+   "item": "Peradeniya",
+   "kind": "between",
+   "path": "/between/kandy-and-ella",
+   "role": "stop",
+   "why": "Botanical gardens."
+  }
+ ],
+ "name": "Peradeniya",
+ "osm": [
+  "node:264605806"
+ ],
+ "path": "/places/peradeniya",
+ "slug": "peradeniya",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 122941,
+   "drive_s": 9250,
+   "lat": 6.87361,
+   "lon": 81.04899,
+   "name": "Ella",
+   "straight_km": 66.5
+  },
+  {
+   "drive_m": 107177,
+   "drive_s": 7336,
+   "lat": 6.93886,
+   "lon": 79.8542,
+   "name": "Colombo",
+   "straight_km": 89.2
+  }
+ ]
+}

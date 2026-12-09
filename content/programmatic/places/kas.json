@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 283902,
+   "drive_s": 27633,
+   "iata": "DLM",
+   "lat": 36.7131,
+   "lon": 28.7925,
+   "name": "Dalaman International Airport",
+   "size": "large",
+   "straight_km": 95.0
+  },
+  {
+   "drive_m": 517942,
+   "drive_s": 39223,
+   "iata": "AYT",
+   "lat": 36.8987,
+   "lon": 30.8005,
+   "name": "Antalya International Airport",
+   "size": "large",
+   "straight_km": 129.5
+  },
+  {
+   "drive_m": 154152,
+   "drive_s": 19510,
+   "iata": "RHO",
+   "lat": 36.4054,
+   "lon": 28.0862,
+   "name": "Rhodes International Airport \"Diagoras\"",
+   "size": "large",
+   "straight_km": 141.2
+  }
+ ],
+ "area": "Mediterranean Region",
+ "country": "Turkey",
+ "kind": "places",
+ "lat": 36.19938,
+ "lon": 29.64134,
+ "mentions": [
+  {
+   "best_season": "June to September for warm sea.",
+   "h1": "Best Places in Turkey for Beaches",
+   "item": "Kaş",
+   "kind": "best-places",
+   "path": "/best-places/turkey-for-beaches",
+   "role": "list",
+   "why": "Clear coves and diving off a small harbor town."
+  },
+  {
+   "best_season": "April to June and September to October for warm days without the peak heat.",
+   "h1": "Best Places to Visit in Turkey for Couples",
+   "item": "Kaş",
+   "kind": "best-places",
+   "path": "/best-places/turkey-for-couples",
+   "role": "list",
+   "why": "A small harbor town with sea kayaking and sunsets."
+  }
+ ],
+ "name": "Kaş",
+ "osm": [
+  "relation:1727265"
+ ],
+ "path": "/places/kas",
+ "slug": "kas",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 504390,
+   "drive_s": 38025,
+   "lat": 36.88657,
+   "lon": 30.70302,
+   "name": "Antalya",
+   "straight_km": 121.8
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 164830,
+   "drive_s": 9812,
+   "iata": "BDU",
+   "lat": 69.0558,
+   "lon": 18.5404,
+   "name": "Bardufoss Airport",
+   "size": "medium",
+   "straight_km": 79.3
+  },
+  {
+   "drive_m": 101274,
+   "drive_s": 5257,
+   "iata": "KRN",
+   "lat": 67.822,
+   "lon": 20.3368,
+   "name": "Kiruna Airport",
+   "size": "large",
+   "straight_km": 85.8
+  },
+  {
+   "drive_m": 122730,
+   "drive_s": 6945,
+   "iata": "EVE",
+   "lat": 68.4913,
+   "lon": 16.6781,
+   "name": "Harstad/Narvik Airport",
+   "size": "large",
+   "straight_km": 89.4
+  }
+ ],
+ "area": "Norrbotten County",
+ "country": "Sweden",
+ "kind": "places",
+ "lat": 68.35017,
+ "lon": 18.83001,
+ "mentions": [
+  {
+   "best_season": "July to September for the north; May to September for the south.",
+   "h1": "Best Places in Sweden for Hikers",
+   "item": "Abisko National Park",
+   "kind": "best-places",
+   "path": "/best-places/sweden-for-hikers",
+   "role": "list",
+   "why": "The start of the Kungsleden trail."
+  },
+  {
+   "best_season": "June to August for long days; winter for northern lights.",
+   "h1": "Best Places in Sweden for Nature Lovers",
+   "item": "Abisko National Park",
+   "kind": "best-places",
+   "path": "/best-places/sweden-for-nature-lovers",
+   "role": "list",
+   "why": "Mountains and auroras."
+  },
+  {
+   "best_season": "December is dark and cold, with Lucia celebrations and Christmas markets.",
+   "h1": "Best Places to Visit in Sweden in December",
+   "item": "Abisko",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-december",
+   "role": "list",
+   "why": "A small Lapland village known for clear skies and aurora nights over Lake Torneträsk."
+  },
+  {
+   "best_season": "December to March for snow, northern lights and Christmas markets.",
+   "h1": "Best Places to Visit in Sweden in Winter",
+   "item": "Abisko",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-winter",
+   "role": "list",
+   "why": "Clear aurora skies."
+  }
+ ],
+ "name": "Abisko National Park",
+ "osm": [
+  "node:388483157"
+ ],
+ "path": "/places/abisko-national-park",
+ "slug": "abisko-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 296696,
+   "drive_s": 17046,
+   "lat": 69.65163,
+   "lon": 18.95586,
+   "name": "Tromsø",
+   "straight_km": 144.8
+  },
+  {
+   "drive_m": 287231,
+   "drive_s": 16627,
+   "lat": 68.23217,
+   "lon": 14.5646,
+   "name": "Lofoten",
+   "straight_km": 175.9
+  }
+ ]
+}

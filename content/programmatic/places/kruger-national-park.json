@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 40173,
+   "drive_s": 3608,
+   "iata": "PHW",
+   "lat": -23.9372,
+   "lon": 31.1554,
+   "name": "Hendrik Van Eck Airport",
+   "size": "medium",
+   "straight_km": 35.9
+  },
+  {
+   "drive_m": 130909,
+   "drive_s": 10547,
+   "iata": "HDS",
+   "lat": -24.36186,
+   "lon": 31.05292,
+   "name": "Eastgate Airport / Air Force Base Hoedspruit",
+   "size": "medium",
+   "straight_km": 66.2
+  },
+  {
+   "drive_m": 172287,
+   "drive_s": 15710,
+   "iata": "SZK",
+   "lat": -24.96085,
+   "lon": 31.58859,
+   "name": "Skukuza Airport",
+   "size": "medium",
+   "straight_km": 114.3
+  }
+ ],
+ "area": "Limpopo",
+ "country": "South Africa",
+ "kind": "places",
+ "lat": -23.93578,
+ "lon": 31.50837,
+ "mentions": [
+  {
+   "best_season": "October to April for the Cape; May to September for safaris.",
+   "h1": "Best Places in South Africa for Couples",
+   "item": "Kruger National Park",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-for-couples",
+   "role": "list",
+   "why": "Safari lodges and game drives, from rustic camps to private reserves."
+  },
+  {
+   "best_season": "May to September for dry-season safaris.",
+   "h1": "Where to Go in South Africa for Safari",
+   "item": "Kruger National Park",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-for-wildlife",
+   "role": "list",
+   "why": "Big game safaris."
+  }
+ ],
+ "name": "Kruger National Park",
+ "osm": [
+  "relation:1752987"
+ ],
+ "path": "/places/kruger-national-park",
+ "slug": "kruger-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

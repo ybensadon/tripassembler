@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 22930,
+   "drive_s": 1736,
+   "iata": "YVV",
+   "lat": 44.7458,
+   "lon": -81.1072,
+   "name": "Wiarton Airport",
+   "size": "medium",
+   "straight_km": 16.3
+  },
+  {
+   "drive_m": 186575,
+   "drive_s": 12056,
+   "iata": "YLK",
+   "lat": 44.48506,
+   "lon": -79.55466,
+   "name": "Barrie-Lake Simcoe Regional Airport",
+   "size": "medium",
+   "straight_km": 135.9
+  },
+  {
+   "drive_m": 237330,
+   "drive_s": 14705,
+   "iata": "YQA",
+   "lat": 44.97538,
+   "lon": -79.30655,
+   "name": "Muskoka Airport",
+   "size": "medium",
+   "straight_km": 147.8
+  }
+ ],
+ "area": "Ontario",
+ "country": "Canada",
+ "kind": "places",
+ "lat": 44.88325,
+ "lon": -81.17995,
+ "mentions": [
+  {
+   "best_season": "June to September for paddling and climbing; winter for snow sports.",
+   "h1": "Best Places in Ontario for Adventure",
+   "item": "Bruce Peninsula National Park",
+   "kind": "best-places",
+   "path": "/best-places/ontario-for-adventure",
+   "role": "list",
+   "why": "Cliffs, caves and the Grotto."
+  },
+  {
+   "best_season": "Late September to mid October for peak fall color in most areas.",
+   "h1": "Best Places to Visit in Ontario in Autumn",
+   "item": "Bruce Peninsula",
+   "kind": "best-places",
+   "path": "/best-places/ontario-in-autumn",
+   "role": "list",
+   "why": "Cliffs and coastal paths."
+  }
+ ],
+ "name": "Bruce Peninsula National Park",
+ "osm": [
+  "relation:15543489"
+ ],
+ "path": "/places/bruce-peninsula-national-park",
+ "slug": "bruce-peninsula-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:53+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 240122,
+   "drive_s": 14108,
+   "lat": 43.65348,
+   "lon": -79.38393,
+   "name": "Toronto",
+   "straight_km": 197.9
+  }
+ ]
+}

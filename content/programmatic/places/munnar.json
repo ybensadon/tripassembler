@@ -1,0 +1,114 @@
+{
+ "airports": [
+  {
+   "drive_m": 103467,
+   "drive_s": 6748,
+   "iata": "COK",
+   "lat": 10.15105,
+   "lon": 76.40084,
+   "name": "Cochin International Airport",
+   "size": "large",
+   "straight_km": 72.5
+  },
+  {
+   "drive_m": 161282,
+   "drive_s": 12319,
+   "iata": "CJB",
+   "lat": 11.03,
+   "lon": 77.0434,
+   "name": "Coimbatore International Airport",
+   "size": "large",
+   "straight_km": 104.9
+  },
+  {
+   "drive_m": 198942,
+   "drive_s": 12579,
+   "iata": "IXM",
+   "lat": 9.83451,
+   "lon": 78.0934,
+   "name": "Madurai Airport",
+   "size": "medium",
+   "straight_km": 116.6
+  }
+ ],
+ "area": "Kerala",
+ "country": "India",
+ "kind": "places",
+ "lat": 10.087,
+ "lon": 77.06009,
+ "mentions": [
+  {
+   "best_season": "April to June is hot on the plains, so the hills and the far north are the places to be.",
+   "h1": "Best Places to Visit in India in Summer",
+   "item": "Munnar",
+   "kind": "best-places",
+   "path": "/best-places/india-in-summer",
+   "role": "list",
+   "why": "Cool tea hills in the south."
+  },
+  {
+   "best_season": "October to March is dry and comfortable.",
+   "h1": "Best Places in Kerala for Solo Travelers",
+   "item": "Munnar",
+   "kind": "best-places",
+   "path": "/best-places/kerala-for-solo-travelers",
+   "role": "list",
+   "why": "Walks through tea hills and cool air, with easy guided treks and homestays."
+  },
+  {
+   "best_season": "October to March is dry and the best time for travel.",
+   "h1": "Best Places to Visit in Kerala on a Budget",
+   "item": "Munnar",
+   "kind": "best-places",
+   "path": "/best-places/kerala-on-a-budget",
+   "role": "list",
+   "why": "Tea hills and low-cost walks."
+  },
+  {
+   "best_season": "October to March is dry and less humid than the monsoon months.",
+   "h1": "Best Places to Visit in Kerala with Kids",
+   "item": "Munnar",
+   "kind": "best-places",
+   "path": "/best-places/kerala-with-kids",
+   "role": "list",
+   "why": "Cool tea hills and short walks with wide views."
+  },
+  {
+   "best_season": "September to March, after the monsoon.",
+   "h1": "Things to See Between Kochi and Munnar",
+   "item": "Munnar",
+   "kind": "between",
+   "path": "/between/kochi-and-munnar",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Munnar",
+ "osm": [
+  "node:3870703092"
+ ],
+ "path": "/places/munnar",
+ "slug": "munnar",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 131141,
+   "drive_s": 8335,
+   "lat": 9.9679,
+   "lon": 76.24444,
+   "name": "Kochi",
+   "straight_km": 90.3
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 74201,
+   "drive_s": 5178,
+   "iata": "TUO",
+   "lat": -38.7397,
+   "lon": 176.084,
+   "name": "Taupo Airport",
+   "size": "medium",
+   "straight_km": 58.2
+  },
+  {
+   "drive_m": 158376,
+   "drive_s": 9054,
+   "iata": "WAG",
+   "lat": -39.96347,
+   "lon": 175.02444,
+   "name": "Wanganui Airport",
+   "size": "medium",
+   "straight_km": 106.5
+  },
+  {
+   "drive_m": 210075,
+   "drive_s": 12307,
+   "iata": "NPE",
+   "lat": -39.4658,
+   "lon": 176.86999,
+   "name": "Hawke's Bay Airport",
+   "size": "medium",
+   "straight_km": 112.6
+  }
+ ],
+ "area": "Manawatū-Whanganui",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -39.12988,
+ "lon": 175.63537,
+ "mentions": [
+  {
+   "best_season": "November to April for alpine tracks.",
+   "h1": "Best Places in New Zealand for Hikers",
+   "item": "Tongariro National Park",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-hikers",
+   "role": "list",
+   "why": "The Alpine Crossing."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places in New Zealand for Nature Lovers",
+   "item": "Tongariro National Park",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-nature-lovers",
+   "role": "list",
+   "why": "Volcanoes and the Tongariro Alpine Crossing."
+  },
+  {
+   "best_season": "November to April for warm, long days.",
+   "h1": "Best Stops Between Auckland and Wellington",
+   "item": "Tongariro National Park",
+   "kind": "between",
+   "path": "/between/auckland-and-wellington",
+   "role": "stop",
+   "why": "Volcanoes along the Desert Road."
+  }
+ ],
+ "name": "Tongariro National Park",
+ "osm": [
+  "node:377569196"
+ ],
+ "path": "/places/tongariro-national-park",
+ "slug": "tongariro-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 6757,
+   "drive_s": 711,
+   "iata": "CNS",
+   "lat": -16.87892,
+   "lon": 145.74948,
+   "name": "Cairns International Airport",
+   "size": "large",
+   "straight_km": 5.2
+  },
+  {
+   "drive_m": 330459,
+   "drive_s": 16337,
+   "iata": "CTN",
+   "lat": -15.44365,
+   "lon": 145.18322,
+   "name": "Cooktown Airport",
+   "size": "medium",
+   "straight_km": 175.9
+  }
+ ],
+ "area": "Queensland",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -16.92067,
+ "lon": 145.77219,
+ "mentions": [
+  {
+   "best_season": "September to November and March to May are comfortable in most places.",
+   "h1": "Best Places to Visit in Australia for First Timers",
+   "item": "Cairns",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-first-timers",
+   "role": "list",
+   "why": "The Great Barrier Reef."
+  },
+  {
+   "best_season": "Spring and autumn for the south; May to October for the north.",
+   "h1": "Best Places in Australia for Solo Travelers",
+   "item": "Cairns",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-solo-travelers",
+   "role": "list",
+   "why": "Reef tours with other travelers."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Stop Between Brisbane and Cairns",
+   "item": "Cairns",
+   "kind": "between",
+   "path": "/between/brisbane-and-cairns",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Cairns",
+ "osm": [
+  "node:29405229"
+ ],
+ "path": "/places/cairns",
+ "slug": "cairns",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 25639,
+   "drive_s": 1573,
+   "iata": "CFR",
+   "lat": 49.17678,
+   "lon": -0.45488,
+   "name": "Caen Carpiquet airport",
+   "size": "medium",
+   "straight_km": 21.1
+  },
+  {
+   "drive_m": 91616,
+   "drive_s": 4811,
+   "iata": "DOL",
+   "lat": 49.36524,
+   "lon": 0.15448,
+   "name": "Deauville Normandie airport",
+   "size": "medium",
+   "straight_km": 62.9
+  },
+  {
+   "drive_m": 239145,
+   "drive_s": 13329,
+   "iata": "JER",
+   "lat": 49.2079,
+   "lon": -2.19551,
+   "name": "Jersey Airport",
+   "size": "medium",
+   "straight_km": 108.7
+  }
+ ],
+ "area": "Normandy",
+ "country": "France",
+ "kind": "places",
+ "lat": 49.27646,
+ "lon": -0.70247,
+ "mentions": [
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Paris and Mont Saint Michel",
+   "item": "Bayeux",
+   "kind": "between",
+   "path": "/between/paris-and-mont-saint-michel",
+   "role": "stop",
+   "why": "The Bayeux Tapestry."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Best Places to Stop Between Paris and Normandy",
+   "item": "Normandy",
+   "kind": "between",
+   "path": "/between/paris-and-normandy",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Bayeux",
+ "osm": [
+  "relation:145776"
+ ],
+ "path": "/places/bayeux",
+ "slug": "bayeux",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 128959,
+   "drive_s": 7599,
+   "lat": 48.63595,
+   "lon": -1.51146,
+   "name": "Mont-Saint-Michel",
+   "straight_km": 92.5
+  }
+ ]
+}

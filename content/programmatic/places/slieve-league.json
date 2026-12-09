@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 74979,
+   "drive_s": 4745,
+   "iata": "CFN",
+   "lat": 55.0442,
+   "lon": -8.341,
+   "name": "Donegal Airport",
+   "size": "medium",
+   "straight_km": 49.5
+  },
+  {
+   "drive_m": 169337,
+   "drive_s": 9378,
+   "iata": "NOC",
+   "lat": 53.91044,
+   "lon": -8.817,
+   "name": "Ireland West Airport Knock",
+   "size": "large",
+   "straight_km": 82.7
+  },
+  {
+   "drive_m": 140242,
+   "drive_s": 7893,
+   "iata": "LDY",
+   "lat": 55.0428,
+   "lon": -7.16111,
+   "name": "City of Derry Airport",
+   "size": "medium",
+   "straight_km": 108.1
+  }
+ ],
+ "area": "Donegal Municipal District",
+ "country": "Ireland",
+ "kind": "places",
+ "lat": 54.65166,
+ "lon": -8.70721,
+ "mentions": [
+  {
+   "best_season": "May to September for longer, drier days.",
+   "h1": "Best Places to Visit in Ireland for Hiking",
+   "item": "Slieve League",
+   "kind": "best-places",
+   "path": "/best-places/ireland-for-hikers",
+   "role": "list",
+   "why": "Huge sea cliffs in Donegal."
+  },
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Best Places in Ireland Off the Beaten Path",
+   "item": "Sliabh Liag",
+   "kind": "best-places",
+   "path": "/best-places/ireland-off-the-beaten-path",
+   "role": "list",
+   "why": "Big Donegal cliffs."
+  }
+ ],
+ "name": "Slieve League",
+ "osm": [
+  "node:332372782"
+ ],
+ "path": "/places/slieve-league",
+ "slug": "slieve-league",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:25+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 252424,
+   "drive_s": 13520,
+   "lat": 53.27441,
+   "lon": -9.04906,
+   "name": "Galway",
+   "straight_km": 154.8
+  },
+  {
+   "drive_m": 222143,
+   "drive_s": 11062,
+   "lat": 54.59639,
+   "lon": -5.93018,
+   "name": "Belfast",
+   "straight_km": 178.9
+  }
+ ]
+}

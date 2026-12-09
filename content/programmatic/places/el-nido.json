@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 162500,
+   "drive_s": 101129,
+   "iata": "USU",
+   "lat": 12.12186,
+   "lon": 120.1008,
+   "name": "Francisco B. Reyes (Busuanga) Airport",
+   "size": "medium",
+   "straight_km": 130.2
+  },
+  {
+   "drive_m": 267792,
+   "drive_s": 14993,
+   "iata": "PPS",
+   "lat": 9.74204,
+   "lon": 118.75911,
+   "name": "Puerto Princesa International Airport / PAF Antonio Bautista Air Base",
+   "size": "large",
+   "straight_km": 174.2
+  },
+  {
+   "drive_m": 775136,
+   "drive_s": 328151,
+   "iata": "SJI",
+   "lat": 12.3615,
+   "lon": 121.047,
+   "name": "San Jose Airport",
+   "size": "medium",
+   "straight_km": 223.1
+  }
+ ],
+ "area": "Palawan",
+ "country": "Philippines",
+ "kind": "places",
+ "lat": 11.18004,
+ "lon": 119.3905,
+ "mentions": [
+  {
+   "best_season": "December to May, the dry season in most of the country.",
+   "h1": "Best Places to Visit in Philippines for Beaches",
+   "item": "El Nido",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-beaches",
+   "role": "list",
+   "why": "Limestone lagoons and island-hopping boat days."
+  },
+  {
+   "best_season": "December to May is the dry season.",
+   "h1": "Best Places in the Philippines for Digital Nomads",
+   "item": "El Nido",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-digital-nomads",
+   "role": "list",
+   "why": "Island weekends."
+  },
+  {
+   "best_season": "December to May for beach towns.",
+   "h1": "Best Places in the Philippines for Nightlife",
+   "item": "El Nido",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-nightlife",
+   "role": "list",
+   "why": "Beach bars and sunset drinks after island-hopping days."
+  }
+ ],
+ "name": "El Nido",
+ "osm": [
+  "relation:16029725"
+ ],
+ "path": "/places/el-nido",
+ "slug": "el-nido",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 34878,
+   "drive_s": 2193,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 27.5
+  },
+  {
+   "drive_m": 140239,
+   "drive_s": 18550,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 115.7
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.51702,
+ "lon": 115.25505,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season, with clear evenings for sunsets.",
+   "h1": "Best Places to Visit in Bali for Couples",
+   "item": "Ubud",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-couples",
+   "role": "list",
+   "why": "Jungle villas, rice terraces and spa days."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali for First Timers",
+   "item": "Ubud",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-first-timers",
+   "role": "list",
+   "why": "Rice terraces, temples and art markets."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali with Kids",
+   "item": "Ubud",
+   "kind": "best-places",
+   "path": "/best-places/bali-with-kids",
+   "role": "list",
+   "why": "The Monkey Forest and rice terrace walks."
+  },
+  {
+   "best_season": "April to October is dry season for most islands.",
+   "h1": "Best Places in Indonesia for Couples",
+   "item": "Ubud",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-couples",
+   "role": "list",
+   "why": "Jungle villas, rice terraces and spa days."
+  },
+  {
+   "best_season": "April to October is the dry season for most islands.",
+   "h1": "Best Places in Indonesia for Solo Travelers",
+   "item": "Ubud",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-solo-travelers",
+   "role": "list",
+   "why": "Yoga, rice terraces and many solo travelers."
+  },
+  {
+   "best_season": "November to March is dry in much of mainland Southeast Asia; Bali is driest from April to October.",
+   "h1": "Best Places in Southeast Asia for Solo Travelers",
+   "item": "Ubud",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-solo-travelers",
+   "role": "list",
+   "why": "Yoga, rice terraces and cafés full of solo travelers."
+  }
+ ],
+ "name": "Ubud",
+ "osm": [
+  "relation:17824715"
+ ],
+ "path": "/places/ubud",
+ "slug": "ubud",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

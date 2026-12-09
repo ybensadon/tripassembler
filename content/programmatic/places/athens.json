@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 33526,
+   "drive_s": 2071,
+   "iata": "ATH",
+   "lat": 37.9364,
+   "lon": 23.9445,
+   "name": "Athens Eleftherios Venizelos International Airport",
+   "size": "large",
+   "straight_km": 18.9
+  },
+  {
+   "drive_m": 179441,
+   "drive_s": 38458,
+   "iata": "JSI",
+   "lat": 39.1771,
+   "lon": 23.5037,
+   "name": "Skiathos Island National Airport",
+   "size": "medium",
+   "straight_km": 135.1
+  },
+  {
+   "drive_m": 176909,
+   "drive_s": 104028,
+   "iata": "JMK",
+   "lat": 37.4351,
+   "lon": 25.3481,
+   "name": "Mykonos Island National Airport",
+   "size": "medium",
+   "straight_km": 154.1
+  }
+ ],
+ "area": "",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 37.97556,
+ "lon": 23.73483,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Places to Stop Between Athens and Delphi",
+   "item": "Athens",
+   "kind": "between",
+   "path": "/between/athens-and-delphi",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Stops Between Athens and Meteora",
+   "item": "Athens",
+   "kind": "between",
+   "path": "/between/athens-and-meteora",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Athens and Nafplio",
+   "item": "Athens",
+   "kind": "between",
+   "path": "/between/athens-and-nafplio",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Athens",
+ "osm": [
+  "node:441183"
+ ],
+ "path": "/places/athens",
+ "slug": "athens",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 140179,
+   "drive_s": 7496,
+   "lat": 37.56592,
+   "lon": 22.80688,
+   "name": "Nafplio",
+   "straight_km": 93.4
+  },
+  {
+   "drive_m": 181092,
+   "drive_s": 9938,
+   "lat": 38.48115,
+   "lon": 22.50055,
+   "name": "Delphi",
+   "straight_km": 121.6
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 341128,
+   "drive_s": 25096,
+   "iata": "CEN",
+   "lat": 27.3926,
+   "lon": -109.833,
+   "name": "Ciudad Obregón International Airport",
+   "size": "medium",
+   "straight_km": 200.0
+  },
+  {
+   "drive_m": 320528,
+   "drive_s": 17450,
+   "iata": "CUU",
+   "lat": 28.70265,
+   "lon": -105.96376,
+   "name": "General Roberto Fierro Villalobos International Airport",
+   "size": "large",
+   "straight_km": 225.3
+  },
+  {
+   "drive_m": 443364,
+   "drive_s": 29475,
+   "iata": "LMM",
+   "lat": 25.6855,
+   "lon": -109.08116,
+   "name": "Valle del Fuerte International Airport",
+   "size": "medium",
+   "straight_km": 237.8
+  }
+ ],
+ "area": "Chihuahua",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 27.49698,
+ "lon": -107.80939,
+ "mentions": [
+  {
+   "best_season": "October to April is dry.",
+   "h1": "Best Places to Visit in Mexico for Hiking",
+   "item": "Copper Canyon",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-hikers",
+   "role": "list",
+   "why": "Deep canyons and trails reached by the Chepe train."
+  },
+  {
+   "best_season": "November to April for dry weather; winter for whales and butterflies.",
+   "h1": "Best Places in Mexico for Nature Lovers",
+   "item": "Copper Canyon",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-nature-lovers",
+   "role": "list",
+   "why": "A huge canyon system, best seen from the Chepe train."
+  }
+ ],
+ "name": "Copper Canyon",
+ "osm": [
+  "node:2292398492"
+ ],
+ "path": "/places/copper-canyon",
+ "slug": "copper-canyon",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 95481,
+   "drive_s": 5404,
+   "iata": "DPO",
+   "lat": -41.1697,
+   "lon": 146.42999,
+   "name": "Devonport Airport",
+   "size": "medium",
+   "straight_km": 69.8
+  },
+  {
+   "drive_m": 124291,
+   "drive_s": 7358,
+   "iata": "BWT",
+   "lat": -40.99704,
+   "lon": 145.726,
+   "name": "Wynyard Airport",
+   "size": "medium",
+   "straight_km": 78.7
+  },
+  {
+   "drive_m": 155418,
+   "drive_s": 7777,
+   "iata": "LST",
+   "lat": -41.54494,
+   "lon": 147.21078,
+   "name": "Launceston Airport",
+   "size": "medium",
+   "straight_km": 105.8
+  }
+ ],
+ "area": "Tasmania",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -41.68464,
+ "lon": 145.9513,
+ "mentions": [
+  {
+   "best_season": "Depends on the region.",
+   "h1": "Best Places in Australia for Hikers",
+   "item": "Cradle Mountain",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-hikers",
+   "role": "list",
+   "why": "Alpine Tasmania and the start of the Overland Track."
+  },
+  {
+   "best_season": "Depends on the region: the north is best in the dry season, the south in spring and autumn.",
+   "h1": "Best Places in Australia for Nature Lovers",
+   "item": "Cradle Mountain",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-nature-lovers",
+   "role": "list",
+   "why": "Lakes and peaks in Tasmania."
+  },
+  {
+   "best_season": "December to March for the warmest weather and long days.",
+   "h1": "Best Places to Visit in Tasmania with Kids",
+   "item": "Cradle Mountain",
+   "kind": "best-places",
+   "path": "/best-places/tasmania-with-kids",
+   "role": "list",
+   "why": "Short boardwalks and wombats grazing near the trails."
+  }
+ ],
+ "name": "Cradle Mountain",
+ "osm": [
+  "node:59141009"
+ ],
+ "path": "/places/cradle-mountain",
+ "slug": "cradle-mountain",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 84445,
+   "drive_s": 5168,
+   "iata": "PEG",
+   "lat": 43.0959,
+   "lon": 12.5132,
+   "name": "Perugia San Francesco d'Assisi – Umbria International Airport",
+   "size": "large",
+   "straight_km": 53.3
+  },
+  {
+   "drive_m": 157387,
+   "drive_s": 7457,
+   "iata": "FCO",
+   "lat": 41.80453,
+   "lon": 12.252,
+   "name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+   "size": "large",
+   "straight_km": 102.3
+  },
+  {
+   "drive_m": 136433,
+   "drive_s": 5667,
+   "iata": "CIA",
+   "lat": 41.79877,
+   "lon": 12.59533,
+   "name": "Ciampino–G. B. Pastine International Airport",
+   "size": "large",
+   "straight_km": 109.8
+  }
+ ],
+ "area": "Umbria",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 42.71862,
+ "lon": 12.10879,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Best Places to Visit in Umbria",
+   "item": "Orvieto",
+   "kind": "best-places",
+   "path": "/best-places/umbria",
+   "role": "list",
+   "why": "A cathedral on a rock."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Places to Stop Between Rome and Florence",
+   "item": "Orvieto",
+   "kind": "between",
+   "path": "/between/rome-and-florence",
+   "role": "stop",
+   "why": "A cathedral on a rock."
+  }
+ ],
+ "name": "Orvieto",
+ "osm": [
+  "relation:42117"
+ ],
+ "path": "/places/orvieto",
+ "slug": "orvieto",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:38+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 92264,
+   "drive_s": 5705,
+   "lat": 43.0712,
+   "lon": 12.61467,
+   "name": "Assisi",
+   "straight_km": 56.9
+  },
+  {
+   "drive_m": 119275,
+   "drive_s": 6280,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Siena",
+   "straight_km": 72.2
+  },
+  {
+   "drive_m": 119275,
+   "drive_s": 6280,
+   "lat": 43.16721,
+   "lon": 11.46756,
+   "name": "Tuscany",
+   "straight_km": 72.2
+  }
+ ]
+}

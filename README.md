@@ -151,3 +151,17 @@ intro: One or two sentences.
 
 Blurbs are AI-drafted from general knowledge: no invented statistics, and no claims that
 places or hotels were visited or verified in person.
+
+## Place pages (/places, /places/<slug>)
+
+Built by `scripts/programmatic/build_places.py` after `build.py`, into `content/programmatic/places/`:
+
+    env -u UNSPLASH_ACCESS_KEY python3 scripts/programmatic/build_places.py [--limit 600] [--offline]
+    python page_dates.py
+
+- Places are the list places, route stops and route endpoints on verified /best-places and /between pages that at least two pages mention. They are merged across pages by OpenStreetMap object, or by the same name within 30 km. They reuse those pages' build-time coordinates, and nothing is geocoded.
+- The descriptions are the AI-written "why" lines from the lists and routes that mention the place, each linked to its page. The best time to visit comes from those pages' seasons.
+- Nearest airports with scheduled service come from OurAirports (public domain). Road times from those airports and from nearby route towns come from one cached OSRM table request per place. All of this runs at build time and none of it on the web server. No bus data source is used.
+- The gate is in `programmatic.place_problems`. A place needs at least 2 live mentions, at least 2 descriptions, a road time from an airport or a town, and at least 2 indexable places within 150 km. A thin place still renders but is noindex. It stays out of the sitemap and the /places hub, and no other page links to it.
+- List and route pages link each item to its place page when that page is indexable, and the place page links back to every live page that mentions it. The footer links /places, and the hub links every indexable place.
+

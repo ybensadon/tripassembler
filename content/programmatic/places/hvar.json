@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 133720,
+   "drive_s": 16014,
+   "iata": "BWK",
+   "lat": 43.28445,
+   "lon": 16.67836,
+   "name": "Brač Airport",
+   "size": "medium",
+   "straight_km": 15.8
+  },
+  {
+   "drive_m": 197186,
+   "drive_s": 15806,
+   "iata": "SPU",
+   "lat": 43.5389,
+   "lon": 16.298,
+   "name": "Split Saint Jerome Airport",
+   "size": "large",
+   "straight_km": 45.6
+  },
+  {
+   "drive_m": 161142,
+   "drive_s": 14454,
+   "iata": "OMO",
+   "lat": 43.28249,
+   "lon": 17.8461,
+   "name": "Mostar International Airport",
+   "size": "large",
+   "straight_km": 105.2
+  }
+ ],
+ "area": "Split-Dalmatia County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 43.17394,
+ "lon": 16.55652,
+ "mentions": [
+  {
+   "best_season": "June to September for swimming. Late May and early October are quieter and still warm.",
+   "h1": "Best Places to Visit in Croatia for Beaches",
+   "item": "Hvar",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-beaches",
+   "role": "list",
+   "why": "Pine-backed coves and the Pakleni islands by boat."
+  },
+  {
+   "best_season": "May, June and September.",
+   "h1": "Best Places in Croatia for Couples",
+   "item": "Hvar",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-couples",
+   "role": "list",
+   "why": "Island town and lavender."
+  },
+  {
+   "best_season": "May to June and September.",
+   "h1": "Best Places to Visit in Croatia for First Timers",
+   "item": "Hvar",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-first-timers",
+   "role": "list",
+   "why": "An island town with a harbor, fortress and beaches nearby."
+  }
+ ],
+ "name": "Hvar",
+ "osm": [
+  "relation:6114691"
+ ],
+ "path": "/places/hvar",
+ "slug": "hvar",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 184187,
+   "drive_s": 15061,
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "straight_km": 38.7
+  },
+  {
+   "drive_m": 164072,
+   "drive_s": 14652,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 103.1
+  },
+  {
+   "drive_m": 199269,
+   "drive_s": 16986,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 138.1
+  }
+ ]
+}

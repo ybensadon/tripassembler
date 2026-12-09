@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 58952,
+   "drive_s": 3970,
+   "iata": "DOL",
+   "lat": 49.36524,
+   "lon": 0.15448,
+   "name": "Deauville Normandie airport",
+   "size": "medium",
+   "straight_km": 38.2
+  },
+  {
+   "drive_m": 123719,
+   "drive_s": 5932,
+   "iata": "CFR",
+   "lat": 49.17678,
+   "lon": -0.45488,
+   "name": "Caen Carpiquet airport",
+   "size": "medium",
+   "straight_km": 75.8
+  },
+  {
+   "drive_m": 172139,
+   "drive_s": 9110,
+   "iata": "BVA",
+   "lat": 49.4544,
+   "lon": 2.11278,
+   "name": "Beauvais-Tillé airport",
+   "size": "large",
+   "straight_km": 140.5
+  }
+ ],
+ "area": "Normandy",
+ "country": "France",
+ "kind": "places",
+ "lat": 49.70746,
+ "lon": 0.20319,
+ "mentions": [
+  {
+   "best_season": "June to September for warm water on the Mediterranean; July and August on the Atlantic.",
+   "h1": "Best Places in France for Beaches",
+   "item": "Étretat",
+   "kind": "best-places",
+   "path": "/best-places/france-for-beaches",
+   "role": "list",
+   "why": "White cliffs and a pebble bay."
+  },
+  {
+   "best_season": "May to September for most of these, with the high mountains best from late June.",
+   "h1": "Best Places to Visit in France for Nature Lovers",
+   "item": "Étretat",
+   "kind": "best-places",
+   "path": "/best-places/france-for-nature-lovers",
+   "role": "list",
+   "why": "Chalk arches and cliff-top paths on the Normandy coast."
+  }
+ ],
+ "name": "Étretat",
+ "osm": [
+  "relation:2673357"
+ ],
+ "path": "/places/etretat",
+ "slug": "etretat",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 144649,
+   "drive_s": 6720,
+   "lat": 49.27646,
+   "lon": -0.70247,
+   "name": "Normandy",
+   "straight_km": 81.1
+  },
+  {
+   "drive_m": 244030,
+   "drive_s": 11985,
+   "lat": 48.63595,
+   "lon": -1.51146,
+   "name": "Mont-Saint-Michel",
+   "straight_km": 172.4
+  },
+  {
+   "drive_m": 204867,
+   "drive_s": 9684,
+   "lat": 48.8535,
+   "lon": 2.34839,
+   "name": "Paris",
+   "straight_km": 182.3
+  }
+ ]
+}

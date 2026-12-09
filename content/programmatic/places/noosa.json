@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 53564,
+   "drive_s": 3018,
+   "iata": "MCY",
+   "lat": -26.59332,
+   "lon": 153.08319,
+   "name": "Sunshine Coast Airport",
+   "size": "large",
+   "straight_km": 34.1
+  },
+  {
+   "drive_m": 165709,
+   "drive_s": 8380,
+   "iata": "HVB",
+   "lat": -25.32013,
+   "lon": 152.88066,
+   "name": "Hervey Bay Airport",
+   "size": "medium",
+   "straight_km": 111.1
+  },
+  {
+   "drive_m": 148265,
+   "drive_s": 6689,
+   "iata": "BNE",
+   "lat": -27.3842,
+   "lon": 153.117,
+   "name": "Brisbane International Airport",
+   "size": "large",
+   "straight_km": 120.0
+  }
+ ],
+ "area": "Queensland",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -26.31824,
+ "lon": 152.9308,
+ "mentions": [
+  {
+   "best_season": "Spring and autumn for the south; May to October for the north.",
+   "h1": "Best Places in Australia for Solo Travelers",
+   "item": "Noosa",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-solo-travelers",
+   "role": "list",
+   "why": "Coastal walks and surf."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Stop Between Brisbane and Cairns",
+   "item": "Noosa",
+   "kind": "between",
+   "path": "/between/brisbane-and-cairns",
+   "role": "stop",
+   "why": "Beaches and a coastal national park."
+  }
+ ],
+ "name": "Noosa",
+ "osm": [
+  "relation:11676212"
+ ],
+ "path": "/places/noosa",
+ "slug": "noosa",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:16+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 147234,
+   "drive_s": 7068,
+   "lat": -27.46896,
+   "lon": 153.0235,
+   "name": "Brisbane",
+   "straight_km": 128.3
+  }
+ ]
+}

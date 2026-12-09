@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 19332,
+   "drive_s": 1185,
+   "iata": "PDX",
+   "lat": 45.5887,
+   "lon": -122.598,
+   "name": "Portland International Airport",
+   "size": "large",
+   "straight_km": 9.7
+  },
+  {
+   "drive_m": 80492,
+   "drive_s": 3983,
+   "iata": "SLE",
+   "lat": 44.9095,
+   "lon": -123.003,
+   "name": "Salem-Willamette Valley Airport/McNary Field",
+   "size": "medium",
+   "straight_km": 72.6
+  },
+  {
+   "drive_m": 178428,
+   "drive_s": 8744,
+   "iata": "EUG",
+   "lat": 44.1246,
+   "lon": -123.212,
+   "name": "Eugene Airport",
+   "size": "medium",
+   "straight_km": 160.9
+  }
+ ],
+ "area": "",
+ "country": "United States",
+ "kind": "places",
+ "lat": 45.52025,
+ "lon": -122.67419,
+ "mentions": [
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Stop Between Portland and San Francisco",
+   "item": "Portland",
+   "kind": "between",
+   "path": "/between/portland-and-san-francisco",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to September for dry weather.",
+   "h1": "Seattle to Portland Road Trip Stops",
+   "item": "Portland",
+   "kind": "between",
+   "path": "/between/seattle-and-portland",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Portland",
+ "osm": [
+  "relation:186579"
+ ],
+ "path": "/places/portland",
+ "slug": "portland",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:13+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

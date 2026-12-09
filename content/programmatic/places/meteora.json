@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 115800,
+   "drive_s": 5556,
+   "iata": "KZI",
+   "lat": 40.2861,
+   "lon": 21.8408,
+   "name": "Kozani National Airport Filippos",
+   "size": "medium",
+   "straight_km": 66.9
+  },
+  {
+   "drive_m": 127549,
+   "drive_s": 6670,
+   "iata": "IOA",
+   "lat": 39.6964,
+   "lon": 20.8225,
+   "name": "Ioannina King Pyrrhus National Airport",
+   "size": "medium",
+   "straight_km": 68.9
+  },
+  {
+   "drive_m": 154600,
+   "drive_s": 7454,
+   "iata": "VOL",
+   "lat": 39.2196,
+   "lon": 22.7943,
+   "name": "Nea Anchialos National Airport",
+   "size": "medium",
+   "straight_km": 113.9
+  }
+ ],
+ "area": "",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 39.70702,
+ "lon": 21.62794,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Stops Between Athens and Meteora",
+   "item": "Meteora",
+   "kind": "between",
+   "path": "/between/athens-and-meteora",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Thessaloniki to Meteora Road Trip",
+   "item": "Meteora",
+   "kind": "between",
+   "path": "/between/thessaloniki-and-meteora",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Meteora",
+ "osm": [
+  "node:130250606"
+ ],
+ "path": "/places/meteora",
+ "slug": "meteora",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 258682,
+   "drive_s": 14325,
+   "lat": 39.87522,
+   "lon": 20.00653,
+   "name": "Sarandë",
+   "straight_km": 139.8
+  },
+  {
+   "drive_m": 226366,
+   "drive_s": 9081,
+   "lat": 40.64032,
+   "lon": 22.93527,
+   "name": "Thessaloniki",
+   "straight_km": 152.0
+  },
+  {
+   "drive_m": 218523,
+   "drive_s": 11388,
+   "lat": 38.48115,
+   "lon": 22.50055,
+   "name": "Delphi",
+   "straight_km": 155.7
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 65086,
+   "drive_s": 5628,
+   "iata": "EVN",
+   "lat": 40.14894,
+   "lon": 44.39789,
+   "name": "Zvartnots International Airport",
+   "size": "large",
+   "straight_km": 46.9
+  },
+  {
+   "drive_m": 131538,
+   "drive_s": 9481,
+   "iata": "LWN",
+   "lat": 40.7504,
+   "lon": 43.8593,
+   "name": "Shirak International Airport",
+   "size": "large",
+   "straight_km": 73.4
+  },
+  {
+   "drive_m": 484199,
+   "drive_s": 28114,
+   "iata": "IGD",
+   "lat": 39.97663,
+   "lon": 43.87665,
+   "name": "Iğdır Airport",
+   "size": "medium",
+   "straight_km": 90.3
+  }
+ ],
+ "area": "Kotayk Province",
+ "country": "Armenia",
+ "kind": "places",
+ "lat": 40.51535,
+ "lon": 44.67215,
+ "mentions": [
+  {
+   "best_season": "June to August. Yerevan gets hot, so mix city days with time at altitude.",
+   "h1": "Best Places to Visit in Armenia During Summer",
+   "item": "Tsaghkadzor",
+   "kind": "best-places",
+   "path": "/best-places/armenia-in-summer",
+   "role": "list",
+   "why": "A mountain resort with a summer chairlift and hikes."
+  },
+  {
+   "best_season": "December to February is cold and snowy in the mountains, mild in Yerevan.",
+   "h1": "Best Places to Visit in Armenia in Winter",
+   "item": "Tsaghkadzor",
+   "kind": "best-places",
+   "path": "/best-places/armenia-in-winter",
+   "role": "list",
+   "why": "The main ski resort."
+  }
+ ],
+ "name": "Tsaghkadzor",
+ "osm": [
+  "way:1245249006"
+ ],
+ "path": "/places/tsaghkadzor",
+ "slug": "tsaghkadzor",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:13+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 53203,
+   "drive_s": 4588,
+   "lat": 40.17771,
+   "lon": 44.51262,
+   "name": "Yerevan",
+   "straight_km": 39.9
+  },
+  {
+   "drive_m": 250940,
+   "drive_s": 16934,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 131.4
+  }
+ ]
+}

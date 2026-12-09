@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 178611,
+   "drive_s": 11188,
+   "iata": "URT",
+   "lat": 9.1326,
+   "lon": 99.1356,
+   "name": "Surat Thani Airport",
+   "size": "medium",
+   "straight_km": 62.1
+  },
+  {
+   "drive_m": 115195,
+   "drive_s": 6166,
+   "iata": "UNN",
+   "lat": 9.77762,
+   "lon": 98.5855,
+   "name": "Ranong Airport",
+   "size": "medium",
+   "straight_km": 78.8
+  },
+  {
+   "drive_m": 677631,
+   "drive_s": 34217,
+   "iata": "KAW",
+   "lat": 10.0493,
+   "lon": 98.538,
+   "name": "Kawthoung Airport",
+   "size": "medium",
+   "straight_km": 109.1
+  }
+ ],
+ "area": "Ban Ta Khun District",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 9.06869,
+ "lon": 98.5738,
+ "mentions": [
+  {
+   "best_season": "November to February is cool and dry in most of the country.",
+   "h1": "Best Places in Thailand for Nature Lovers",
+   "item": "Khao Sok National Park",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-nature-lovers",
+   "role": "list",
+   "why": "Rainforest and a lake ringed by karsts."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places to Stop Between Bangkok and Phuket",
+   "item": "Khao Sok National Park",
+   "kind": "between",
+   "path": "/between/bangkok-and-phuket",
+   "role": "stop",
+   "why": "Rainforest and a lake with floating bungalows."
+  }
+ ],
+ "name": "Khao Sok National Park",
+ "osm": [
+  "relation:12095603"
+ ],
+ "path": "/places/khao-sok-national-park",
+ "slug": "khao-sok-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 207506,
+   "drive_s": 13288,
+   "lat": 8.11117,
+   "lon": 99.10973,
+   "name": "Krabi",
+   "straight_km": 121.7
+  },
+  {
+   "drive_m": 164966,
+   "drive_s": 9399,
+   "lat": 7.9366,
+   "lon": 98.35293,
+   "name": "Phuket",
+   "straight_km": 128.2
+  },
+  {
+   "drive_m": 264415,
+   "drive_s": 17517,
+   "lat": 7.55984,
+   "lon": 99.05729,
+   "name": "Ko Lanta",
+   "straight_km": 176.0
+  }
+ ]
+}

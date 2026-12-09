@@ -1,0 +1,122 @@
+{
+ "airports": [
+  {
+   "drive_m": 14700,
+   "drive_s": 1290,
+   "iata": "DUB",
+   "lat": 53.42871,
+   "lon": -6.26212,
+   "name": "Dublin Airport",
+   "size": "large",
+   "straight_km": 8.8
+  },
+  {
+   "drive_m": 512056,
+   "drive_s": 39814,
+   "iata": "IOM",
+   "lat": 54.08308,
+   "lon": -4.62387,
+   "name": "Isle of Man Airport",
+   "size": "large",
+   "straight_km": 135.1
+  },
+  {
+   "drive_m": 174280,
+   "drive_s": 7664,
+   "iata": "BHD",
+   "lat": 54.6181,
+   "lon": -5.8725,
+   "name": "George Best Belfast City Airport",
+   "size": "medium",
+   "straight_km": 143.3
+  }
+ ],
+ "area": "Leinster",
+ "country": "Ireland",
+ "kind": "places",
+ "lat": 53.34938,
+ "lon": -6.26056,
+ "mentions": [
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Best Places to Visit in Ireland for First Timers",
+   "item": "Dublin",
+   "kind": "best-places",
+   "path": "/best-places/ireland-for-first-timers",
+   "role": "list",
+   "why": "Pubs, museums and history."
+  },
+  {
+   "best_season": "December is cold and short on daylight, with Christmas markets and cozy pubs.",
+   "h1": "Best Places to Visit in Ireland in December",
+   "item": "Dublin",
+   "kind": "best-places",
+   "path": "/best-places/ireland-in-december",
+   "role": "list",
+   "why": "Christmas lights, markets and pubs."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places in Ireland with Kids",
+   "item": "Dublin",
+   "kind": "best-places",
+   "path": "/best-places/ireland-with-kids",
+   "role": "list",
+   "why": "Zoo and museums."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Places to Stop Between Dublin and Belfast",
+   "item": "Dublin",
+   "kind": "between",
+   "path": "/between/dublin-and-belfast",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to September for longer days.",
+   "h1": "Drive from Dublin to Galway: Best Stops",
+   "item": "Dublin",
+   "kind": "between",
+   "path": "/between/dublin-and-galway",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Dublin",
+ "osm": [
+  "relation:1109531"
+ ],
+ "path": "/places/dublin",
+ "slug": "dublin",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 168231,
+   "drive_s": 7115,
+   "lat": 54.59639,
+   "lon": -5.93018,
+   "name": "Belfast",
+   "straight_km": 140.3
+  },
+  {
+   "drive_m": 207132,
+   "drive_s": 8796,
+   "lat": 53.27441,
+   "lon": -9.04906,
+   "name": "Galway",
+   "straight_km": 185.4
+  }
+ ]
+}

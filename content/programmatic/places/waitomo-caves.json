@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 61690,
+   "drive_s": 3332,
+   "iata": "HLZ",
+   "lat": -37.86696,
+   "lon": 175.33195,
+   "name": "Hamilton International Airport",
+   "size": "medium",
+   "straight_km": 47.9
+  },
+  {
+   "drive_m": 164580,
+   "drive_s": 8038,
+   "iata": "TUO",
+   "lat": -38.7397,
+   "lon": 176.084,
+   "name": "Taupo Airport",
+   "size": "medium",
+   "straight_km": 100.1
+  },
+  {
+   "drive_m": 149474,
+   "drive_s": 7939,
+   "iata": "ROT",
+   "lat": -38.1092,
+   "lon": 176.317,
+   "name": "Rotorua Regional Airport",
+   "size": "medium",
+   "straight_km": 106.8
+  }
+ ],
+ "area": "Waikato",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -38.26109,
+ "lon": 175.11032,
+ "mentions": [
+  {
+   "best_season": "December to March is summer, with long days for beaches, lakes and walks.",
+   "h1": "Best Places to Visit in New Zealand with Kids",
+   "item": "Waitomo Caves",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-with-kids",
+   "role": "list",
+   "why": "Boat rides under glowworms in a quiet cave."
+  },
+  {
+   "best_season": "November to April for warm, long days.",
+   "h1": "Best Stops Between Auckland and Wellington",
+   "item": "Waitomo",
+   "kind": "between",
+   "path": "/between/auckland-and-wellington",
+   "role": "stop",
+   "why": "Glowworm caves a short detour west."
+  }
+ ],
+ "name": "Waitomo Caves",
+ "osm": [
+  "node:293889084"
+ ],
+ "path": "/places/waitomo-caves",
+ "slug": "waitomo-caves",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:42+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 193869,
+   "drive_s": 9099,
+   "lat": -36.85209,
+   "lon": 174.76318,
+   "name": "Auckland",
+   "straight_km": 159.6
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 97037,
+   "drive_s": 4738,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 69.5
+  },
+  {
+   "drive_m": 147097,
+   "drive_s": 18729,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 84.5
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.33458,
+ "lon": 115.64094,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places in Bali for Beaches",
+   "item": "Amed",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-beaches",
+   "role": "list",
+   "why": "Black sand and snorkeling."
+  },
+  {
+   "best_season": "April to October is the dry season, with clear evenings for sunsets.",
+   "h1": "Best Places to Visit in Bali for Couples",
+   "item": "Amed",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-couples",
+   "role": "list",
+   "why": "Calm snorkeling and a slow coastal pace."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali Off the Beaten Track",
+   "item": "Amed",
+   "kind": "best-places",
+   "path": "/best-places/bali-off-the-beaten-path",
+   "role": "list",
+   "why": "Calm snorkeling on the east coast."
+  }
+ ],
+ "name": "Amed",
+ "osm": [
+  "node:452909699"
+ ],
+ "path": "/places/amed",
+ "slug": "amed",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

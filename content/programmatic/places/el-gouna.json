@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 40213,
+   "drive_s": 2428,
+   "iata": "HRG",
+   "lat": 27.17678,
+   "lon": 33.79669,
+   "name": "Hurghada International Airport",
+   "size": "large",
+   "straight_km": 27.5
+  },
+  {
+   "drive_m": 737671,
+   "drive_s": 31632,
+   "iata": "SSH",
+   "lat": 27.97727,
+   "lon": 34.39472,
+   "name": "Sharm El Sheikh International Airport",
+   "size": "large",
+   "straight_km": 95.8
+  },
+  {
+   "drive_m": 903828,
+   "drive_s": 42913,
+   "iata": "NUM",
+   "lat": 27.92426,
+   "lon": 35.29358,
+   "name": "Neom Bay Airport",
+   "size": "large",
+   "straight_km": 169.8
+  }
+ ],
+ "area": "Red Sea",
+ "country": "Egypt",
+ "kind": "places",
+ "lat": 27.39893,
+ "lon": 33.67416,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November for warm water without the summer heat.",
+   "h1": "Where to Go in Egypt for a Beach Holiday",
+   "item": "El Gouna",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-beaches",
+   "role": "list",
+   "why": "A lagoon town with calm water."
+  },
+  {
+   "best_season": "April to June and September to November for warm water and steady winds.",
+   "h1": "Best Places in Egypt for Water Sports",
+   "item": "El Gouna",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-water-sports",
+   "role": "list",
+   "why": "Kitesurfing lagoons."
+  }
+ ],
+ "name": "El Gouna",
+ "osm": [
+  "node:27133981"
+ ],
+ "path": "/places/el-gouna",
+ "slug": "el-gouna",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

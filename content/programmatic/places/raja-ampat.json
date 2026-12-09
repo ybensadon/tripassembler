@@ -1,0 +1,58 @@
+{
+ "airports": [
+  {
+   "drive_m": 121384,
+   "drive_s": 31280,
+   "iata": "SOQ",
+   "lat": -0.894,
+   "lon": 131.287,
+   "name": "Domine Eduard Osok Airport",
+   "size": "medium",
+   "straight_km": 111.2
+  }
+ ],
+ "area": "Southwest Papua",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -0.71256,
+ "lon": 130.30345,
+ "mentions": [
+  {
+   "best_season": "April to October is dry season for most islands.",
+   "h1": "Best Places in Indonesia for Couples",
+   "item": "Raja Ampat",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-couples",
+   "role": "list",
+   "why": "Remote islands and reefs for liveaboards or homestays."
+  },
+  {
+   "best_season": "April to October is the dry season in most of Indonesia.",
+   "h1": "Best Places in Indonesia for Water Sports",
+   "item": "Raja Ampat",
+   "kind": "best-places",
+   "path": "/best-places/indonesia-for-water-sports",
+   "role": "list",
+   "why": "Reef diving with rich marine life."
+  }
+ ],
+ "name": "Raja Ampat",
+ "osm": [
+  "relation:14954983"
+ ],
+ "path": "/places/raja-ampat",
+ "slug": "raja-ampat",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

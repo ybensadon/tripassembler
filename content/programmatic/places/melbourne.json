@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 17592,
+   "drive_s": 1356,
+   "iata": "MEB",
+   "lat": -37.7281,
+   "lon": 144.90199,
+   "name": "Melbourne Essendon Airport",
+   "size": "medium",
+   "straight_km": 11.0
+  },
+  {
+   "drive_m": 25010,
+   "drive_s": 1595,
+   "iata": "MEL",
+   "lat": -37.67073,
+   "lon": 144.8379,
+   "name": "Melbourne Airport",
+   "size": "large",
+   "straight_km": 19.4
+  },
+  {
+   "drive_m": 24048,
+   "drive_s": 1826,
+   "iata": "MBW",
+   "lat": -37.97776,
+   "lon": 145.0998,
+   "name": "Melbourne Moorabbin Airport",
+   "size": "medium",
+   "straight_km": 21.8
+  }
+ ],
+ "area": "Victoria",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -37.81425,
+ "lon": 144.96317,
+ "mentions": [
+  {
+   "best_season": "September to November and March to May are comfortable in most places.",
+   "h1": "Best Places to Visit in Australia for First Timers",
+   "item": "Melbourne",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-first-timers",
+   "role": "list",
+   "why": "Laneways and food."
+  },
+  {
+   "best_season": "Spring and autumn for the south; May to October for the north.",
+   "h1": "Best Places in Australia for Solo Travelers",
+   "item": "Melbourne",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-solo-travelers",
+   "role": "list",
+   "why": "Laneway cafés and live music."
+  },
+  {
+   "best_season": "October to April.",
+   "h1": "Stops Between Melbourne and Adelaide",
+   "item": "Melbourne",
+   "kind": "between",
+   "path": "/between/melbourne-and-adelaide",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "September to April for warm coastal weather.",
+   "h1": "Stops Between Sydney and Melbourne",
+   "item": "Melbourne",
+   "kind": "between",
+   "path": "/between/sydney-and-melbourne",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Melbourne",
+ "osm": [
+  "relation:4246124"
+ ],
+ "path": "/places/melbourne",
+ "slug": "melbourne",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

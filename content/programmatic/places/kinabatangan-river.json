@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 58909,
+   "drive_s": 4572,
+   "iata": "LDU",
+   "lat": 5.03241,
+   "lon": 118.32376,
+   "name": "Lahad Datu Airport",
+   "size": "medium",
+   "straight_km": 40.2
+  },
+  {
+   "drive_m": 145716,
+   "drive_s": 9123,
+   "iata": "SDK",
+   "lat": 5.9009,
+   "lon": 118.059,
+   "name": "Sandakan Airport",
+   "size": "medium",
+   "straight_km": 63.6
+  },
+  {
+   "drive_m": 172094,
+   "drive_s": 9625,
+   "iata": "TWU",
+   "lat": 4.31338,
+   "lon": 118.12152,
+   "name": "Tawau Airport",
+   "size": "medium",
+   "straight_km": 113.3
+  }
+ ],
+ "area": "Sabah",
+ "country": "Malaysia",
+ "kind": "places",
+ "lat": 5.33265,
+ "lon": 118.12129,
+ "mentions": [
+  {
+   "best_season": "March to October is drier in Sabah, with orangutans seen all year.",
+   "h1": "Where to Go in Borneo for Wildlife",
+   "item": "Kinabatangan River",
+   "kind": "best-places",
+   "path": "/best-places/borneo-for-wildlife",
+   "role": "list",
+   "why": "River cruises past monkeys and hornbills."
+  },
+  {
+   "best_season": "March to October for Borneo and east coast islands.",
+   "h1": "Best Places in Malaysia for Nature Lovers",
+   "item": "Kinabatangan River",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-nature-lovers",
+   "role": "list",
+   "why": "Wildlife cruises."
+  }
+ ],
+ "name": "Kinabatangan River",
+ "osm": [
+  "relation:15974771"
+ ],
+ "path": "/places/kinabatangan-river",
+ "slug": "kinabatangan-river",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

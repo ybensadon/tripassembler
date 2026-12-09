@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 4557,
+   "drive_s": 476,
+   "iata": "CTG",
+   "lat": 10.4424,
+   "lon": -75.513,
+   "name": "Rafael Nuñez International Airport",
+   "size": "large",
+   "straight_km": 3.8
+  },
+  {
+   "drive_m": 133508,
+   "drive_s": 6985,
+   "iata": "BAQ",
+   "lat": 10.8896,
+   "lon": -74.7808,
+   "name": "Ernesto Cortissoz International Airport",
+   "size": "large",
+   "straight_km": 98.0
+  },
+  {
+   "drive_m": 176145,
+   "drive_s": 8690,
+   "iata": "CZU",
+   "lat": 9.33274,
+   "lon": -75.2856,
+   "name": "Las Brujas Airport",
+   "size": "medium",
+   "straight_km": 124.9
+  }
+ ],
+ "area": "Bolívar",
+ "country": "Colombia",
+ "kind": "places",
+ "lat": 10.42656,
+ "lon": -75.54417,
+ "mentions": [
+  {
+   "best_season": "December to March is the driest time in much of the country.",
+   "h1": "Best Places to Visit in Colombia for First Timers",
+   "item": "Cartagena",
+   "kind": "best-places",
+   "path": "/best-places/colombia-for-first-timers",
+   "role": "list",
+   "why": "A walled old town."
+  },
+  {
+   "best_season": "December starts the dry season in much of Colombia, with holiday lights and festivals.",
+   "h1": "Best Places to Visit in Colombia in December",
+   "item": "Cartagena",
+   "kind": "best-places",
+   "path": "/best-places/colombia-in-december",
+   "role": "list",
+   "why": "Caribbean warmth and old town nights."
+  },
+  {
+   "best_season": "January is dry season in much of the country.",
+   "h1": "Best Places to Visit in Colombia in January",
+   "item": "Cartagena",
+   "kind": "best-places",
+   "path": "/best-places/colombia-in-january",
+   "role": "list",
+   "why": "A walled old town by the sea."
+  },
+  {
+   "best_season": "December to March.",
+   "h1": "Where to Stop Between Medellin and Cartagena",
+   "item": "Cartagena",
+   "kind": "between",
+   "path": "/between/medellin-and-cartagena",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Cartagena",
+ "osm": [
+  "relation:1343457"
+ ],
+ "path": "/places/cartagena",
+ "slug": "cartagena",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:53+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

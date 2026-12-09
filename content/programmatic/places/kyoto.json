@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 48828,
+   "drive_s": 3372,
+   "iata": "ITM",
+   "lat": 34.78085,
+   "lon": 135.44083,
+   "name": "Osaka Itami International Airport",
+   "size": "large",
+   "straight_km": 39.4
+  },
+  {
+   "drive_m": 79622,
+   "drive_s": 5507,
+   "iata": "UKB",
+   "lat": 34.6328,
+   "lon": 135.224,
+   "name": "Kobe Airport",
+   "size": "large",
+   "straight_km": 65.1
+  },
+  {
+   "drive_m": 101603,
+   "drive_s": 6852,
+   "iata": "KIX",
+   "lat": 34.4273,
+   "lon": 135.244,
+   "name": "Kansai International Airport",
+   "size": "large",
+   "straight_km": 80.7
+  }
+ ],
+ "area": "Kyoto Prefecture",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 35.01158,
+ "lon": 135.76814,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Things to Do Between Nara and Kyoto",
+   "item": "Kyoto",
+   "kind": "between",
+   "path": "/between/kyoto-and-nara",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Things to See Between Kyoto and Osaka",
+   "item": "Kyoto",
+   "kind": "between",
+   "path": "/between/kyoto-and-osaka",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and October to November for blossoms or autumn color.",
+   "h1": "Places to Stop Between Tokyo and Kyoto",
+   "item": "Kyoto",
+   "kind": "between",
+   "path": "/between/tokyo-and-kyoto",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Places to Stop Between Tokyo and Osaka",
+   "item": "Kyoto",
+   "kind": "between",
+   "path": "/between/tokyo-and-osaka",
+   "role": "stop",
+   "why": "Temples, shrines and old streets."
+  }
+ ],
+ "name": "Kyoto",
+ "osm": [
+  "relation:357794"
+ ],
+ "path": "/places/kyoto",
+ "slug": "kyoto",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 42347,
+   "drive_s": 3127,
+   "lat": 34.68454,
+   "lon": 135.80484,
+   "name": "Nara",
+   "straight_km": 36.5
+  },
+  {
+   "drive_m": 50800,
+   "drive_s": 3601,
+   "lat": 34.69376,
+   "lon": 135.50145,
+   "name": "Osaka",
+   "straight_km": 42.9
+  },
+  {
+   "drive_m": 252046,
+   "drive_s": 13129,
+   "lat": 36.13962,
+   "lon": 137.25103,
+   "name": "Takayama",
+   "straight_km": 183.6
+  }
+ ]
+}

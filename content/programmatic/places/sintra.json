@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 17992,
+   "drive_s": 1103,
+   "iata": "CAT",
+   "lat": 38.725,
+   "lon": -9.35523,
+   "name": "Cascais Airport",
+   "size": "medium",
+   "straight_km": 12.3
+  },
+  {
+   "drive_m": 33993,
+   "drive_s": 1898,
+   "iata": "LIS",
+   "lat": 38.7813,
+   "lon": -9.13592,
+   "name": "Lisbon Humberto Delgado Airport",
+   "size": "large",
+   "straight_km": 19.7
+  },
+  {
+   "drive_m": 306968,
+   "drive_s": 12286,
+   "iata": "PRM",
+   "lat": 37.1493,
+   "lon": -8.58396,
+   "name": "Portimão Airport",
+   "size": "medium",
+   "straight_km": 199.2
+  }
+ ],
+ "area": "Lisbon",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 38.83554,
+ "lon": -9.35224,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in Portugal for First Timers",
+   "item": "Sintra",
+   "kind": "best-places",
+   "path": "/best-places/portugal-for-first-timers",
+   "role": "list",
+   "why": "Hilltop palaces in a misty forest near Lisbon."
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Lisbon to Sintra Road Trip",
+   "item": "Sintra",
+   "kind": "between",
+   "path": "/between/lisbon-and-sintra",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Sintra",
+ "osm": [
+  "relation:5400893"
+ ],
+ "path": "/places/sintra",
+ "slug": "sintra",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 32843,
+   "drive_s": 1716,
+   "lat": 38.70775,
+   "lon": -9.13659,
+   "name": "Lisbon",
+   "straight_km": 23.5
+  },
+  {
+   "drive_m": 156600,
+   "drive_s": 6778,
+   "lat": 38.57077,
+   "lon": -7.90928,
+   "name": "Évora",
+   "straight_km": 128.6
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 27110,
+   "drive_s": 4478,
+   "iata": "MXX",
+   "lat": 60.9579,
+   "lon": 14.5114,
+   "name": "Mora Airport",
+   "size": "medium",
+   "straight_km": 19.6
+  },
+  {
+   "drive_m": 115170,
+   "drive_s": 9645,
+   "iata": "SCR",
+   "lat": 61.16508,
+   "lon": 12.83352,
+   "name": "Scandinavian Mountains Airport",
+   "size": "large",
+   "straight_km": 75.1
+  },
+  {
+   "drive_m": 132192,
+   "drive_s": 10214,
+   "iata": "BLE",
+   "lat": 60.422,
+   "lon": 15.5152,
+   "name": "Dala Airport",
+   "size": "medium",
+   "straight_km": 100.2
+  }
+ ],
+ "area": "Dalarna County",
+ "country": "Sweden",
+ "kind": "places",
+ "lat": 61.06038,
+ "lon": 14.21512,
+ "mentions": [
+  {
+   "best_season": "June to August for long days; winter for northern lights.",
+   "h1": "Best Places in Sweden for Nature Lovers",
+   "item": "Dalarna",
+   "kind": "best-places",
+   "path": "/best-places/sweden-for-nature-lovers",
+   "role": "list",
+   "why": "Lakes and forests."
+  },
+  {
+   "best_season": "June to August brings long days and the midsummer festival.",
+   "h1": "Best Places to Visit in Sweden in Summer",
+   "item": "Dalarna",
+   "kind": "best-places",
+   "path": "/best-places/sweden-in-summer",
+   "role": "list",
+   "why": "Midsummer traditions."
+  }
+ ],
+ "name": "Dalarna",
+ "osm": [
+  "relation:52834"
+ ],
+ "path": "/places/dalarna",
+ "slug": "dalarna",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:49+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

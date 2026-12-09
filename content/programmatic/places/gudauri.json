@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 104057,
+   "drive_s": 5396,
+   "iata": "OGZ",
+   "lat": 43.2051,
+   "lon": 44.6066,
+   "name": "Vladikavkaz Beslan International Airport",
+   "size": "medium",
+   "straight_km": 81.7
+  },
+  {
+   "drive_m": 137016,
+   "drive_s": 8643,
+   "iata": "TBS",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "name": "Tbilisi International Airport",
+   "size": "large",
+   "straight_km": 98.0
+  },
+  {
+   "drive_m": 131727,
+   "drive_s": 6893,
+   "iata": "IGT",
+   "lat": 43.32327,
+   "lon": 45.01257,
+   "name": "Magas Airport",
+   "size": "medium",
+   "straight_km": 103.8
+  }
+ ],
+ "area": "Mtskheta-Mtianeti",
+ "country": "Georgia",
+ "kind": "places",
+ "lat": 42.47656,
+ "lon": 44.47703,
+ "mentions": [
+  {
+   "best_season": "December is cold, with ski season starting in the Caucasus and mild days in Tbilisi.",
+   "h1": "Best Places to Visit in Georgia in December",
+   "item": "Gudauri",
+   "kind": "best-places",
+   "path": "/best-places/georgia-in-december",
+   "role": "list",
+   "why": "The main ski resort."
+  },
+  {
+   "best_season": "December to March for skiing.",
+   "h1": "Best Places to Visit in Georgia in Winter",
+   "item": "Gudauri",
+   "kind": "best-places",
+   "path": "/best-places/georgia-in-winter",
+   "role": "list",
+   "why": "Ski slopes on the Military Road with wide open runs."
+  },
+  {
+   "best_season": "June to September; snow can close the pass in winter.",
+   "h1": "Stops Between Tbilisi and Kazbegi",
+   "item": "Gudauri",
+   "kind": "between",
+   "path": "/between/tbilisi-and-kazbegi",
+   "role": "stop",
+   "why": "A ski resort and viewpoint."
+  }
+ ],
+ "name": "Gudauri",
+ "osm": [
+  "way:537488614"
+ ],
+ "path": "/places/gudauri",
+ "slug": "gudauri",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 31821,
+   "drive_s": 1584,
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Kazbegi",
+   "straight_km": 24.2
+  },
+  {
+   "drive_m": 120430,
+   "drive_s": 7356,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 91.1
+  },
+  {
+   "drive_m": 289655,
+   "drive_s": 15101,
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "straight_km": 150.9
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 10034,
+   "drive_s": 875,
+   "iata": "SGN",
+   "lat": 10.8188,
+   "lon": 106.652,
+   "name": "Tan Son Nhat International Airport",
+   "size": "large",
+   "straight_km": 8.7
+  },
+  {
+   "drive_m": 184492,
+   "drive_s": 8744,
+   "iata": "VCA",
+   "lat": 10.0834,
+   "lon": 105.70937,
+   "name": "Can Tho International Airport",
+   "size": "large",
+   "straight_km": 134.3
+  },
+  {
+   "drive_m": 231561,
+   "drive_s": 10894,
+   "iata": "VKG",
+   "lat": 9.95803,
+   "lon": 105.13238,
+   "name": "Rach Gia Airport",
+   "size": "medium",
+   "straight_km": 195.6
+  }
+ ],
+ "area": "",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 10.77373,
+ "lon": 106.7166,
+ "mentions": [
+  {
+   "best_season": "Year-round; plan around the wet seasons, which vary across the region.",
+   "h1": "Best Places in Southeast Asia for Digital Nomads",
+   "item": "Ho Chi Minh City",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-digital-nomads",
+   "role": "list",
+   "why": "A big, buzzing city with cafés."
+  },
+  {
+   "best_season": "February to April is the driest stretch along most of the route.",
+   "h1": "Vietnam Road Trip: Hanoi to Ho Chi Minh City",
+   "item": "Ho Chi Minh City",
+   "kind": "between",
+   "path": "/between/hanoi-and-ho-chi-minh-city",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Ho Chi Minh City",
+ "osm": [
+  "relation:1973756"
+ ],
+ "path": "/places/ho-chi-minh-city",
+ "slug": "ho-chi-minh-city",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

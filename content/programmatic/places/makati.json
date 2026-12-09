@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 8804,
+   "drive_s": 677,
+   "iata": "MNL",
+   "lat": 14.5086,
+   "lon": 121.02,
+   "name": "Ninoy Aquino International Airport",
+   "size": "large",
+   "straight_km": 5.4
+  },
+  {
+   "drive_m": 135302,
+   "drive_s": 7771,
+   "iata": "SFS",
+   "lat": 14.79483,
+   "lon": 120.27188,
+   "name": "Subic Bay International Airport / Naval Air Station Cubi Point",
+   "size": "large",
+   "straight_km": 84.8
+  },
+  {
+   "drive_m": 99927,
+   "drive_s": 5423,
+   "iata": "CRK",
+   "lat": 15.186,
+   "lon": 120.56,
+   "name": "Clark International Airport / Clark Air Base",
+   "size": "large",
+   "straight_km": 85.7
+  }
+ ],
+ "area": "Metro Manila",
+ "country": "Philippines",
+ "kind": "places",
+ "lat": 14.55679,
+ "lon": 121.02112,
+ "mentions": [
+  {
+   "best_season": "December to May is the dry season.",
+   "h1": "Best Places in the Philippines for Digital Nomads",
+   "item": "Makati",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-digital-nomads",
+   "role": "list",
+   "why": "Manila's business district and coworking."
+  },
+  {
+   "best_season": "December to May for beach towns.",
+   "h1": "Best Places in the Philippines for Nightlife",
+   "item": "Makati",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-nightlife",
+   "role": "list",
+   "why": "Poblacion's bars and small clubs, the heart of Manila nightlife."
+  }
+ ],
+ "name": "Makati",
+ "osm": [
+  "relation:103716"
+ ],
+ "path": "/places/makati",
+ "slug": "makati",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

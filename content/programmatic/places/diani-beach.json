@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 50761,
+   "drive_s": 3631,
+   "iata": "MBA",
+   "lat": -4.03483,
+   "lon": 39.5942,
+   "name": "Moi International Airport",
+   "size": "large",
+   "straight_km": 30.9
+  },
+  {
+   "drive_m": 146682,
+   "drive_s": 7217,
+   "iata": "TGT",
+   "lat": -5.09236,
+   "lon": 39.0712,
+   "name": "Tanga Airport",
+   "size": "medium",
+   "straight_km": 103.4
+  },
+  {
+   "drive_m": 167690,
+   "drive_s": 8752,
+   "iata": "MYD",
+   "lat": -3.22931,
+   "lon": 40.1017,
+   "name": "Malindi International Airport",
+   "size": "medium",
+   "straight_km": 133.7
+  }
+ ],
+ "area": "Kwale",
+ "country": "Kenya",
+ "kind": "places",
+ "lat": -4.31249,
+ "lon": 39.57936,
+ "mentions": [
+  {
+   "best_season": "June to October and January to February are the drier safari months.",
+   "h1": "Best Places to Visit in Kenya for Couples",
+   "item": "Diani Beach",
+   "kind": "best-places",
+   "path": "/best-places/kenya-for-couples",
+   "role": "list",
+   "why": "A long white beach south of Mombasa."
+  },
+  {
+   "best_season": "June to October for dry weather. Shoulder months can mean quieter parks.",
+   "h1": "Best Places to Visit in Kenya on a Budget",
+   "item": "Diani Beach",
+   "kind": "best-places",
+   "path": "/best-places/kenya-on-a-budget",
+   "role": "list",
+   "why": "Simple guesthouses near a long white beach."
+  }
+ ],
+ "name": "Diani Beach",
+ "osm": [
+  "relation:16249276"
+ ],
+ "path": "/places/diani-beach",
+ "slug": "diani-beach",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 34871,
+   "drive_s": 2231,
+   "lat": -4.05052,
+   "lon": 39.66717,
+   "name": "Mombasa",
+   "straight_km": 30.7
+  }
+ ]
+}

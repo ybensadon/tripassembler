@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 29173,
+   "drive_s": 2428,
+   "iata": "DWC",
+   "lat": 24.89617,
+   "lon": 55.16235,
+   "name": "Al Maktoum International Airport",
+   "size": "large",
+   "straight_km": 20.0
+  },
+  {
+   "drive_m": 36519,
+   "drive_s": 2518,
+   "iata": "DXB",
+   "lat": 25.24979,
+   "lon": 55.37099,
+   "name": "Dubai International Airport",
+   "size": "large",
+   "straight_km": 26.8
+  },
+  {
+   "drive_m": 54551,
+   "drive_s": 2599,
+   "iata": "SHJ",
+   "lat": 25.3286,
+   "lon": 55.5172,
+   "name": "Sharjah International Airport",
+   "size": "large",
+   "straight_km": 43.5
+  }
+ ],
+ "area": "Dubai Emirate",
+ "country": "United Arab Emirates",
+ "kind": "places",
+ "lat": 25.07428,
+ "lon": 55.18856,
+ "mentions": [
+  {
+   "best_season": "November to March, when days are warm rather than very hot.",
+   "h1": "Best Places to Visit in the United Arab Emirates",
+   "item": "Dubai",
+   "kind": "best-places",
+   "path": "/best-places/united-arab-emirates",
+   "role": "list",
+   "why": "Big towers, old souks and the creek."
+  },
+  {
+   "best_season": "November to March for pleasant weather.",
+   "h1": "Things to See Between Dubai and Abu Dhabi",
+   "item": "Dubai",
+   "kind": "between",
+   "path": "/between/dubai-and-abu-dhabi",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Dubai",
+ "osm": [
+  "relation:4479752"
+ ],
+ "path": "/places/dubai",
+ "slug": "dubai",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 125450,
+   "drive_s": 4702,
+   "lat": 24.45384,
+   "lon": 54.3774,
+   "name": "Abu Dhabi",
+   "straight_km": 107.1
+  }
+ ]
+}

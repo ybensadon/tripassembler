@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 74224,
+   "drive_s": 4562,
+   "iata": "BSL",
+   "lat": 47.60068,
+   "lon": 7.52112,
+   "name": "EuroAirport Basel–Mulhouse–Freiburg",
+   "size": "large",
+   "straight_km": 52.3
+  },
+  {
+   "drive_m": 82084,
+   "drive_s": 4835,
+   "iata": "ZRH",
+   "lat": 47.45806,
+   "lon": 8.54806,
+   "name": "Zürich Airport",
+   "size": "large",
+   "straight_km": 56.0
+  },
+  {
+   "drive_m": 125233,
+   "drive_s": 5874,
+   "iata": "SXB",
+   "lat": 48.5383,
+   "lon": 7.62823,
+   "name": "Strasbourg Airport",
+   "size": "large",
+   "straight_km": 83.0
+  }
+ ],
+ "area": "Baden-Württemberg",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 47.8621,
+ "lon": 8.10194,
+ "mentions": [
+  {
+   "best_season": "May to October for walking; December for Christmas markets.",
+   "h1": "Best Places to Visit in the Black Forest",
+   "item": "Feldberg",
+   "kind": "best-places",
+   "path": "/best-places/black-forest",
+   "role": "list",
+   "why": "The highest peak, with trails in summer and skiing in winter."
+  },
+  {
+   "best_season": "May to October for trails, with autumn colors in October.",
+   "h1": "Best Places to Hike in Black Forest",
+   "item": "Feldberg",
+   "kind": "best-places",
+   "path": "/best-places/black-forest-for-hikers",
+   "role": "list",
+   "why": "The region's highest summit, with wide views to the Alps on clear days."
+  }
+ ],
+ "name": "Feldberg",
+ "osm": [
+  "relation:317609"
+ ],
+ "path": "/places/feldberg",
+ "slug": "feldberg",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 92012,
+   "drive_s": 5096,
+   "lat": 47.37445,
+   "lon": 8.54104,
+   "name": "Zurich",
+   "straight_km": 63.4
+  },
+  {
+   "drive_m": 126311,
+   "drive_s": 6907,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 91.4
+  },
+  {
+   "drive_m": 197529,
+   "drive_s": 9938,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 132.1
+  }
+ ]
+}

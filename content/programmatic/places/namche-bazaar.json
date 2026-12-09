@@ -1,0 +1,85 @@
+{
+ "airports": [
+  {
+   "iata": "LUA",
+   "lat": 27.68677,
+   "lon": 86.72948,
+   "name": "Tenzing-Hillary Airport",
+   "size": "medium",
+   "straight_km": 13.2
+  },
+  {
+   "drive_m": 1110809,
+   "drive_s": 60150,
+   "iata": "DDR",
+   "lat": 28.60457,
+   "lon": 86.798,
+   "name": "Shigatse Tingri Airport",
+   "size": "medium",
+   "straight_km": 89.4
+  },
+  {
+   "drive_m": 621340,
+   "drive_s": 44795,
+   "iata": "TPJ",
+   "lat": 27.3509,
+   "lon": 87.69525,
+   "name": "Taplejung Airport",
+   "size": "medium",
+   "straight_km": 109.4
+  }
+ ],
+ "area": "Koshi Province",
+ "country": "Nepal",
+ "kind": "places",
+ "lat": 27.80417,
+ "lon": 86.7098,
+ "mentions": [
+  {
+   "best_season": "October to November and March to May.",
+   "h1": "Best Places in Nepal for Hikers",
+   "item": "Namche Bazaar",
+   "kind": "best-places",
+   "path": "/best-places/nepal-for-hikers",
+   "role": "list",
+   "why": "The Everest region."
+  },
+  {
+   "best_season": "October to November and March to April for clear skies and trekking.",
+   "h1": "Best Places in Nepal for Solo Travelers",
+   "item": "Namche Bazaar",
+   "kind": "best-places",
+   "path": "/best-places/nepal-for-solo-travelers",
+   "role": "list",
+   "why": "The Everest region's hub."
+  }
+ ],
+ "name": "Namche Bazaar",
+ "osm": [
+  "node:274016404"
+ ],
+ "path": "/places/namche-bazaar",
+ "slug": "namche-bazaar",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 359309,
+   "drive_s": 27597,
+   "lat": 27.70832,
+   "lon": 85.32058,
+   "name": "Kathmandu",
+   "straight_km": 137.1
+  }
+ ]
+}

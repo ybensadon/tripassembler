@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 90164,
+   "drive_s": 5014,
+   "iata": "ZCO",
+   "lat": -38.9259,
+   "lon": -72.6515,
+   "name": "La Araucanía International Airport",
+   "size": "large",
+   "straight_km": 69.8
+  },
+  {
+   "drive_m": 123275,
+   "drive_s": 6648,
+   "iata": "ZAL",
+   "lat": -39.65,
+   "lon": -73.0861,
+   "name": "Pichoy Airport",
+   "size": "medium",
+   "straight_km": 104.0
+  },
+  {
+   "drive_m": 174831,
+   "drive_s": 12914,
+   "iata": "CPC",
+   "lat": -40.0754,
+   "lon": -71.1373,
+   "name": "Aviador C. Campos Airport",
+   "size": "medium",
+   "straight_km": 114.6
+  }
+ ],
+ "area": "Araucania Region",
+ "country": "Chile",
+ "kind": "places",
+ "lat": -39.27312,
+ "lon": -71.97776,
+ "mentions": [
+  {
+   "best_season": "Year-round in Santiago; October to April for the coast and the south.",
+   "h1": "Best Places in Chile for Digital Nomads",
+   "item": "Pucón",
+   "kind": "best-places",
+   "path": "/best-places/chile-for-digital-nomads",
+   "role": "list",
+   "why": "Outdoor adventures after work."
+  },
+  {
+   "best_season": "December is early summer, with long days in Patagonia and warm weather in the center.",
+   "h1": "Best Places to Visit in Chile in December",
+   "item": "Pucón",
+   "kind": "best-places",
+   "path": "/best-places/chile-in-december",
+   "role": "list",
+   "why": "Lake beaches and volcano hikes."
+  }
+ ],
+ "name": "Pucón",
+ "osm": [
+  "relation:1734577"
+ ],
+ "path": "/places/pucon",
+ "slug": "pucon",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 69466,
+   "drive_s": 5046,
+   "iata": "CHQ",
+   "lat": 35.53121,
+   "lon": 24.15067,
+   "name": "Chania International Airport",
+   "size": "large",
+   "straight_km": 34.4
+  },
+  {
+   "drive_m": 82805,
+   "drive_s": 5002,
+   "iata": "HER",
+   "lat": 35.3397,
+   "lon": 25.1803,
+   "name": "Heraklion International Nikos Kazantzakis Airport",
+   "size": "large",
+   "straight_km": 64.2
+  },
+  {
+   "drive_m": 214683,
+   "drive_s": 13231,
+   "iata": "JTR",
+   "lat": 36.40004,
+   "lon": 25.47864,
+   "name": "Santorini International Airport",
+   "size": "large",
+   "straight_km": 146.2
+  }
+ ],
+ "area": "Region of Crete",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 35.36765,
+ "lon": 24.47361,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October for warm seas and quieter villages.",
+   "h1": "Best Places to Visit in Crete for Couples",
+   "item": "Rethymno",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-couples",
+   "role": "list",
+   "why": "Old town lanes and a long town beach."
+  },
+  {
+   "best_season": "May, June, September and October for warm sea and comfortable sightseeing.",
+   "h1": "Where to Go in Crete for First Timers",
+   "item": "Rethymno",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-first-timers",
+   "role": "list",
+   "why": "A fortress and an old town by a long beach."
+  },
+  {
+   "best_season": "June to September for the beach towns.",
+   "h1": "Where to Go in Crete for Nightlife",
+   "item": "Rethymno",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-nightlife",
+   "role": "list",
+   "why": "Old town nightlife."
+  },
+  {
+   "best_season": "June and September have warm water and less heat than midsummer.",
+   "h1": "Where to Go in Crete for Families",
+   "item": "Rethymno",
+   "kind": "best-places",
+   "path": "/best-places/crete-with-kids",
+   "role": "list",
+   "why": "A long town beach and a fortress to explore."
+  }
+ ],
+ "name": "Rethymno",
+ "osm": [
+  "node:31376614"
+ ],
+ "path": "/places/rethymno",
+ "slug": "rethymno",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

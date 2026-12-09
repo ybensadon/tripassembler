@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 9554,
+   "drive_s": 853,
+   "iata": "ROT",
+   "lat": -38.1092,
+   "lon": 176.317,
+   "name": "Rotorua Regional Airport",
+   "size": "medium",
+   "straight_km": 6.4
+  },
+  {
+   "drive_m": 68658,
+   "drive_s": 3740,
+   "iata": "TRG",
+   "lat": -37.6719,
+   "lon": 176.196,
+   "name": "Tauranga Airport",
+   "size": "medium",
+   "straight_km": 51.9
+  },
+  {
+   "drive_m": 103008,
+   "drive_s": 5864,
+   "iata": "WHK",
+   "lat": -37.92222,
+   "lon": 176.91696,
+   "name": "Whakatāne Airport",
+   "size": "medium",
+   "straight_km": 62.9
+  }
+ ],
+ "area": "Bay of Plenty",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -38.13607,
+ "lon": 176.25254,
+ "mentions": [
+  {
+   "best_season": "December to March for summer.",
+   "h1": "Best Places to Visit in New Zealand for First Timers",
+   "item": "Rotorua",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-first-timers",
+   "role": "list",
+   "why": "Geysers and culture."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places in New Zealand for Nature Lovers",
+   "item": "Rotorua",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-nature-lovers",
+   "role": "list",
+   "why": "Geothermal parks."
+  },
+  {
+   "best_season": "December to March is summer, with long days for beaches, lakes and walks.",
+   "h1": "Best Places to Visit in New Zealand with Kids",
+   "item": "Rotorua",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-with-kids",
+   "role": "list",
+   "why": "Bubbling mud pools, geysers and a forest canopy walk."
+  },
+  {
+   "best_season": "November to April for warm, long days.",
+   "h1": "Best Stops Between Auckland and Wellington",
+   "item": "Rotorua",
+   "kind": "between",
+   "path": "/between/auckland-and-wellington",
+   "role": "stop",
+   "why": "Geysers and Māori culture."
+  }
+ ],
+ "name": "Rotorua",
+ "osm": [
+  "way:1447662046"
+ ],
+ "path": "/places/rotorua",
+ "slug": "rotorua",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:11+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 225898,
+   "drive_s": 10343,
+   "lat": -36.85209,
+   "lon": 174.76318,
+   "name": "Auckland",
+   "straight_km": 194.0
+  }
+ ]
+}

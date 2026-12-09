@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 114792,
+   "drive_s": 6792,
+   "iata": "PEG",
+   "lat": 43.0959,
+   "lon": 12.5132,
+   "name": "Perugia San Francesco d'Assisi – Umbria International Airport",
+   "size": "large",
+   "straight_km": 83.2
+  },
+  {
+   "drive_m": 152154,
+   "drive_s": 7676,
+   "iata": "FLR",
+   "lat": 43.80856,
+   "lon": 11.20282,
+   "name": "Florence Airport, Peretola",
+   "size": "large",
+   "straight_km": 86.7
+  },
+  {
+   "drive_m": 182745,
+   "drive_s": 10900,
+   "iata": "EBA",
+   "lat": 42.76087,
+   "lon": 10.23981,
+   "name": "Marina di Campo Airport",
+   "size": "medium",
+   "straight_km": 107.1
+  }
+ ],
+ "area": "Tuscany",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 43.05756,
+ "lon": 11.49028,
+ "mentions": [
+  {
+   "best_season": "September and October for the harvest; May and June for green vineyards.",
+   "h1": "Best Places in Tuscany for Wine Lovers",
+   "item": "Montalcino",
+   "kind": "best-places",
+   "path": "/best-places/tuscany-for-wine-lovers",
+   "role": "list",
+   "why": "Home of Brunello."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Rome and Tuscany",
+   "item": "Montalcino",
+   "kind": "between",
+   "path": "/between/rome-and-tuscany",
+   "role": "stop",
+   "why": "The Brunello wine town on a hill."
+  }
+ ],
+ "name": "Montalcino",
+ "osm": [
+  "relation:42262"
+ ],
+ "path": "/places/montalcino",
+ "slug": "montalcino",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 81791,
+   "drive_s": 6084,
+   "lat": 43.4678,
+   "lon": 11.04321,
+   "name": "San Gimignano",
+   "straight_km": 58.2
+  },
+  {
+   "drive_m": 138314,
+   "drive_s": 7050,
+   "lat": 43.7698,
+   "lon": 11.25564,
+   "name": "Florence",
+   "straight_km": 81.4
+  },
+  {
+   "drive_m": 122611,
+   "drive_s": 7329,
+   "lat": 43.0712,
+   "lon": 12.61467,
+   "name": "Assisi",
+   "straight_km": 91.4
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 52510,
+   "drive_s": 4495,
+   "iata": "DAV",
+   "lat": 8.38898,
+   "lon": -82.43642,
+   "name": "Enrique Malek International Airport",
+   "size": "medium",
+   "straight_km": 39.5
+  },
+  {
+   "drive_m": 159332,
+   "drive_s": 25214,
+   "iata": "BOC",
+   "lat": 9.34085,
+   "lon": -82.2508,
+   "name": "Bocas del Toro \"Isla Colón\" International Airport",
+   "size": "medium",
+   "straight_km": 68.3
+  },
+  {
+   "drive_m": 165000,
+   "drive_s": 13287,
+   "iata": "CHX",
+   "lat": 9.45896,
+   "lon": -82.51506,
+   "name": "Changuinola Captain Manuel Niño International Airport",
+   "size": "medium",
+   "straight_km": 81.1
+  }
+ ],
+ "area": "Chiriquí",
+ "country": "Panama",
+ "kind": "places",
+ "lat": 8.74075,
+ "lon": -82.38538,
+ "mentions": [
+  {
+   "best_season": "December to April is the dry season.",
+   "h1": "Best Places in Panama for Digital Nomads",
+   "item": "Boquete",
+   "kind": "best-places",
+   "path": "/best-places/panama-for-digital-nomads",
+   "role": "list",
+   "why": "A cool mountain town with a remote-work crowd."
+  },
+  {
+   "best_season": "December to April is the dry season; turtle nesting peaks from spring to autumn.",
+   "h1": "Best Places in Panama for Wildlife",
+   "item": "Boquete",
+   "kind": "best-places",
+   "path": "/best-places/panama-for-wildlife",
+   "role": "list",
+   "why": "Cloud forest and quetzals."
+  }
+ ],
+ "name": "Boquete",
+ "osm": [
+  "relation:8400067"
+ ],
+ "path": "/places/boquete",
+ "slug": "boquete",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:42+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

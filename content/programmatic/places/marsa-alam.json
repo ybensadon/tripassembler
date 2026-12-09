@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 68040,
+   "drive_s": 2952,
+   "iata": "RMF",
+   "lat": 25.55555,
+   "lon": 34.59245,
+   "name": "Marsa Alam International Airport",
+   "size": "large",
+   "straight_km": 61.9
+  },
+  {
+   "drive_m": 1427446,
+   "drive_s": 63943,
+   "iata": "EJH",
+   "lat": 26.1986,
+   "lon": 36.4764,
+   "name": "Al Wajh Domestic Airport",
+   "size": "medium",
+   "straight_km": 202.3
+  },
+  {
+   "drive_m": 1532548,
+   "drive_s": 68319,
+   "iata": "RSI",
+   "lat": 25.62797,
+   "lon": 37.08891,
+   "name": "Red Sea International Airport",
+   "size": "large",
+   "straight_km": 229.1
+  }
+ ],
+ "area": "Red Sea",
+ "country": "Egypt",
+ "kind": "places",
+ "lat": 25.06999,
+ "lon": 34.89382,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November for warm water without the summer heat.",
+   "h1": "Where to Go in Egypt for a Beach Holiday",
+   "item": "Marsa Alam",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-beaches",
+   "role": "list",
+   "why": "Quiet beaches and dugongs."
+  },
+  {
+   "best_season": "April to June and September to November for warm water and steady winds.",
+   "h1": "Best Places in Egypt for Water Sports",
+   "item": "Marsa Alam",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-water-sports",
+   "role": "list",
+   "why": "Dugongs and dolphin reefs."
+  }
+ ],
+ "name": "Marsa Alam",
+ "osm": [
+  "way:756293880"
+ ],
+ "path": "/places/marsa-alam",
+ "slug": "marsa-alam",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 71027,
+   "drive_s": 4918,
+   "iata": "PFO",
+   "lat": 34.718,
+   "lon": 32.4857,
+   "name": "Paphos International Airport",
+   "size": "large",
+   "straight_km": 42.4
+  },
+  {
+   "drive_m": 104318,
+   "drive_s": 6588,
+   "iata": "ECN",
+   "lat": 35.15306,
+   "lon": 33.50735,
+   "name": "Ercan International Airport",
+   "size": "large",
+   "straight_km": 62.8
+  },
+  {
+   "drive_m": 111046,
+   "drive_s": 6817,
+   "iata": "LCA",
+   "lat": 34.8751,
+   "lon": 33.6249,
+   "name": "Larnaca International Airport",
+   "size": "large",
+   "straight_km": 68.4
+  }
+ ],
+ "area": "Cyprus",
+ "country": "Cyprus",
+ "kind": "places",
+ "lat": 34.92332,
+ "lon": 32.87761,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm days without the summer peak.",
+   "h1": "Best Places to Visit in Cyprus for Couples",
+   "item": "Troodos",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-for-couples",
+   "role": "list",
+   "why": "Cool mountain villages and painted churches."
+  },
+  {
+   "best_season": "December is mild by the coast, with rain on some days and snow possible on the Troodos peaks.",
+   "h1": "Best Places to Visit in Cyprus in December",
+   "item": "Troodos Mountains",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-in-december",
+   "role": "list",
+   "why": "Painted churches and winter snow."
+  },
+  {
+   "best_season": "May, June and September for warm days without peak heat.",
+   "h1": "Best Places to Visit in Cyprus with Kids",
+   "item": "Troodos Mountains",
+   "kind": "best-places",
+   "path": "/best-places/cyprus-with-kids",
+   "role": "list",
+   "why": "Cool pine forests and short nature trails for summer days."
+  }
+ ],
+ "name": "Troodos Mountains",
+ "osm": [
+  "relation:13043881"
+ ],
+ "path": "/places/troodos-mountains",
+ "slug": "troodos-mountains",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

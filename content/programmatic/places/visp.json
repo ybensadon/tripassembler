@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 203812,
+   "drive_s": 9050,
+   "iata": "BRN",
+   "lat": 46.91274,
+   "lon": 7.49882,
+   "name": "Bern Airport",
+   "size": "medium",
+   "straight_km": 75.0
+  },
+  {
+   "drive_m": 166454,
+   "drive_s": 9038,
+   "iata": "LUG",
+   "lat": 46.0043,
+   "lon": 8.91058,
+   "name": "Lugano Airport",
+   "size": "medium",
+   "straight_km": 85.5
+  },
+  {
+   "drive_m": 169947,
+   "drive_s": 9308,
+   "iata": "MXP",
+   "lat": 45.6306,
+   "lon": 8.72811,
+   "name": "Milan Malpensa International Airport",
+   "size": "large",
+   "straight_km": 98.4
+  }
+ ],
+ "area": "Valais/Wallis",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 46.29131,
+ "lon": 7.88119,
+ "mentions": [
+  {
+   "best_season": "June to September.",
+   "h1": "Things to Do Between Zermatt and Geneva",
+   "item": "Visp",
+   "kind": "between",
+   "path": "/between/geneva-and-zermatt",
+   "role": "stop",
+   "why": "A valley town where you change for Zermatt."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Zurich to Zermatt Road Trip",
+   "item": "Visp",
+   "kind": "between",
+   "path": "/between/zurich-and-zermatt",
+   "role": "stop",
+   "why": "A valley town where you change for Zermatt."
+  }
+ ],
+ "name": "Visp",
+ "osm": [
+  "relation:1685398"
+ ],
+ "path": "/places/visp",
+ "slug": "visp",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 30367,
+   "drive_s": 2100,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 26.1
+  },
+  {
+   "drive_m": 123215,
+   "drive_s": 7928,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 43.9
+  },
+  {
+   "drive_m": 160054,
+   "drive_s": 9286,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 90.6
+  }
+ ]
+}

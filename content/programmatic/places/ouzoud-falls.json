@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 107436,
+   "drive_s": 8093,
+   "iata": "BEM",
+   "lat": 32.4019,
+   "lon": -6.3159,
+   "name": "Beni Mellal Airport",
+   "size": "large",
+   "straight_km": 57.3
+  },
+  {
+   "drive_m": 216468,
+   "drive_s": 14772,
+   "iata": "OZZ",
+   "lat": 30.9391,
+   "lon": -6.90943,
+   "name": "Ouarzazate International Airport",
+   "size": "large",
+   "straight_km": 121.0
+  },
+  {
+   "drive_m": 164076,
+   "drive_s": 11347,
+   "iata": "RAK",
+   "lat": 31.60481,
+   "lon": -8.03579,
+   "name": "Marrakesh Menara Airport",
+   "size": "large",
+   "straight_km": 132.5
+  }
+ ],
+ "area": "Béni Mellal-Khénifra",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 32.01535,
+ "lon": -6.71923,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November for comfortable temperatures.",
+   "h1": "Best Places to Visit in Morocco with Kids",
+   "item": "Ouzoud Falls",
+   "kind": "best-places",
+   "path": "/best-places/morocco-with-kids",
+   "role": "list",
+   "why": "Waterfalls with boat rides and monkeys nearby."
+  },
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Where to Stop Between Fes and Marrakech",
+   "item": "Ouzoud Falls",
+   "kind": "between",
+   "path": "/between/marrakech-and-fes",
+   "role": "stop",
+   "why": "Waterfalls in a gorge, often with monkeys nearby."
+  }
+ ],
+ "name": "Ouzoud Falls",
+ "osm": [
+  "node:621580700"
+ ],
+ "path": "/places/ouzoud-falls",
+ "slug": "ouzoud-falls",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 160250,
+   "drive_s": 10991,
+   "lat": 31.62583,
+   "lon": -7.98916,
+   "name": "Marrakech",
+   "straight_km": 127.6
+  },
+  {
+   "drive_m": 257548,
+   "drive_s": 13728,
+   "lat": 33.59451,
+   "lon": -7.62003,
+   "name": "Casablanca",
+   "straight_km": 194.7
+  }
+ ]
+}

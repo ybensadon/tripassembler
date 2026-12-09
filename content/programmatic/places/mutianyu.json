@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 59546,
+   "drive_s": 3551,
+   "iata": "PEK",
+   "lat": 40.07735,
+   "lon": 116.5967,
+   "name": "Beijing Capital International Airport",
+   "size": "large",
+   "straight_km": 39.8
+  },
+  {
+   "drive_m": 129050,
+   "drive_s": 6746,
+   "iata": "PKX",
+   "lat": 39.50129,
+   "lon": 116.41397,
+   "name": "Beijing Daxing International Airport",
+   "size": "large",
+   "straight_km": 104.5
+  },
+  {
+   "drive_m": 202215,
+   "drive_s": 9711,
+   "iata": "ZQZ",
+   "lat": 40.73866,
+   "lon": 114.9334,
+   "name": "Zhangjiakou Ningyuan Airport",
+   "size": "medium",
+   "straight_km": 141.5
+  }
+ ],
+ "area": "",
+ "country": "China",
+ "kind": "places",
+ "lat": 40.43452,
+ "lon": 116.56058,
+ "mentions": [
+  {
+   "best_season": "April to May and September to October for mild weather in most regions.",
+   "h1": "Best Places to Visit in China for First Timers",
+   "item": "Mutianyu",
+   "kind": "best-places",
+   "path": "/best-places/china-for-first-timers",
+   "role": "list",
+   "why": "A restored section of the Great Wall with forested ridges."
+  },
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Best Places in China for Hikers",
+   "item": "Mutianyu",
+   "kind": "best-places",
+   "path": "/best-places/china-for-hikers",
+   "role": "list",
+   "why": "A restored Great Wall section."
+  }
+ ],
+ "name": "Mutianyu",
+ "osm": [
+  "way:756859585"
+ ],
+ "path": "/places/mutianyu",
+ "slug": "mutianyu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

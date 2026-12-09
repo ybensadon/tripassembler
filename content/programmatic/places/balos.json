@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 71190,
+   "drive_s": 6256,
+   "iata": "CHQ",
+   "lat": 35.53121,
+   "lon": 24.15067,
+   "name": "Chania International Airport",
+   "size": "large",
+   "straight_km": 51.1
+  },
+  {
+   "drive_m": 191130,
+   "drive_s": 12732,
+   "iata": "HER",
+   "lat": 35.3397,
+   "lon": 25.1803,
+   "name": "Heraklion International Nikos Kazantzakis Airport",
+   "size": "large",
+   "straight_km": 146.6
+  },
+  {
+   "drive_m": 323008,
+   "drive_s": 20962,
+   "iata": "JTR",
+   "lat": 36.40004,
+   "lon": 25.47864,
+   "name": "Santorini International Airport",
+   "size": "large",
+   "straight_km": 192.8
+  }
+ ],
+ "area": "Region of Crete",
+ "country": "Greece",
+ "kind": "places",
+ "lat": 35.58136,
+ "lon": 23.58897,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October for warm seas and quieter villages.",
+   "h1": "Best Places to Visit in Crete for Couples",
+   "item": "Balos",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-couples",
+   "role": "list",
+   "why": "A shallow lagoon with pale sand and turquoise water."
+  },
+  {
+   "best_season": "May, June, September and October for warm sea and comfortable sightseeing.",
+   "h1": "Where to Go in Crete for First Timers",
+   "item": "Balos",
+   "kind": "best-places",
+   "path": "/best-places/crete-for-first-timers",
+   "role": "list",
+   "why": "A lagoon beach on the northwest tip."
+  }
+ ],
+ "name": "Balos",
+ "osm": [
+  "relation:11342455"
+ ],
+ "path": "/places/balos",
+ "slug": "balos",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

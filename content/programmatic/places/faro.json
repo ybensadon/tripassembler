@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 9967,
+   "drive_s": 1469,
+   "iata": "FAO",
+   "lat": 37.01591,
+   "lon": -7.97094,
+   "name": "Faro - Gago Coutinho International Airport",
+   "size": "large",
+   "straight_km": 3.2
+  },
+  {
+   "drive_m": 71721,
+   "drive_s": 3236,
+   "iata": "PRM",
+   "lat": 37.1493,
+   "lon": -8.58396,
+   "name": "Portimão Airport",
+   "size": "medium",
+   "straight_km": 59.4
+  },
+  {
+   "drive_m": 288539,
+   "drive_s": 12460,
+   "iata": "XRY",
+   "lat": 36.7446,
+   "lon": -6.06011,
+   "name": "Jerez Airport",
+   "size": "medium",
+   "straight_km": 169.5
+  }
+ ],
+ "area": "",
+ "country": "Portugal",
+ "kind": "places",
+ "lat": 37.01629,
+ "lon": -7.93518,
+ "mentions": [
+  {
+   "best_season": "June to September for beach bars and clubs.",
+   "h1": "Best Places in the Algarve for Nightlife",
+   "item": "Faro",
+   "kind": "best-places",
+   "path": "/best-places/algarve-for-nightlife",
+   "role": "list",
+   "why": "Student bars in the old town."
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Where to Stop Between Faro and Lagos",
+   "item": "Faro",
+   "kind": "between",
+   "path": "/between/faro-and-lagos",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Places to Stop Between Lisbon and Algarve",
+   "item": "Algarve",
+   "kind": "between",
+   "path": "/between/lisbon-and-algarve",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Faro",
+ "osm": [
+  "relation:5404220"
+ ],
+ "path": "/places/faro",
+ "slug": "faro",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 84551,
+   "drive_s": 3907,
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "straight_km": 66.2
+  },
+  {
+   "drive_m": 226458,
+   "drive_s": 10662,
+   "lat": 38.57077,
+   "lon": -7.90928,
+   "name": "Évora",
+   "straight_km": 172.9
+  },
+  {
+   "drive_m": 197098,
+   "drive_s": 8125,
+   "lat": 37.38863,
+   "lon": -5.99534,
+   "name": "Seville",
+   "straight_km": 176.7
+  }
+ ]
+}

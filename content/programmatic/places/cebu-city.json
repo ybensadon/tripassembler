@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 54291,
+   "drive_s": 4837,
+   "iata": "CEB",
+   "lat": 10.30926,
+   "lon": 123.97974,
+   "name": "Mactan Cebu International Airport",
+   "size": "large",
+   "straight_km": 24.2
+  },
+  {
+   "drive_m": 399849,
+   "drive_s": 27718,
+   "iata": "BCD",
+   "lat": 10.77624,
+   "lon": 123.01888,
+   "name": "Bacolod-Silay International Airport",
+   "size": "large",
+   "straight_km": 95.0
+  },
+  {
+   "drive_m": 150016,
+   "drive_s": 37916,
+   "iata": "TAG",
+   "lat": 9.57305,
+   "lon": 123.77014,
+   "name": "Bohol-Panglao International Airport",
+   "size": "large",
+   "straight_km": 100.0
+  }
+ ],
+ "area": "Cebu",
+ "country": "Philippines",
+ "kind": "places",
+ "lat": 10.47,
+ "lon": 123.83,
+ "mentions": [
+  {
+   "best_season": "December to May is the dry season.",
+   "h1": "Best Places in the Philippines for Digital Nomads",
+   "item": "Cebu City",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-digital-nomads",
+   "role": "list",
+   "why": "A big city with fast internet."
+  },
+  {
+   "best_season": "December to May for beach towns.",
+   "h1": "Best Places in the Philippines for Nightlife",
+   "item": "Cebu City",
+   "kind": "best-places",
+   "path": "/best-places/philippines-for-nightlife",
+   "role": "list",
+   "why": "Bars and clubs in the island's main city."
+  }
+ ],
+ "name": "Cebu City",
+ "osm": [
+  "relation:1506936"
+ ],
+ "path": "/places/cebu-city",
+ "slug": "cebu-city",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:17+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

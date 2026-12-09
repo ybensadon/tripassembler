@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 40050,
+   "drive_s": 2659,
+   "iata": "JSA",
+   "lat": 26.8887,
+   "lon": 70.865,
+   "name": "Jaisalmer Airport",
+   "size": "medium",
+   "straight_km": 17.6
+  },
+  {
+   "drive_m": 1489708,
+   "drive_s": 63474,
+   "iata": "RYK",
+   "lat": 28.3839,
+   "lon": 70.2796,
+   "name": "Shaikh Zaid Airport",
+   "size": "medium",
+   "straight_km": 158.7
+  },
+  {
+   "drive_m": 1655480,
+   "drive_s": 69059,
+   "iata": "SKZ",
+   "lat": 27.722,
+   "lon": 68.7917,
+   "name": "Begum Nusrat Bhutto International Airport Sukkur",
+   "size": "medium",
+   "straight_km": 210.8
+  }
+ ],
+ "area": "Rajasthan",
+ "country": "India",
+ "kind": "places",
+ "lat": 27.02642,
+ "lon": 70.77751,
+ "mentions": [
+  {
+   "best_season": "December is cool and dry, with warm days and chilly nights in the desert.",
+   "h1": "Best Places to Visit in Rajasthan in December",
+   "item": "Jaisalmer",
+   "kind": "best-places",
+   "path": "/best-places/rajasthan-in-december",
+   "role": "list",
+   "why": "A golden fort and desert camps."
+  },
+  {
+   "best_season": "December is cool and dry, with warm days for forts and chilly nights for campfires.",
+   "h1": "Best Places to Visit in Rajasthan with Kids in December",
+   "item": "Jaisalmer",
+   "kind": "best-places",
+   "path": "/best-places/rajasthan-with-kids-in-december",
+   "role": "list",
+   "why": "Camel rides and desert camps."
+  }
+ ],
+ "name": "Jaisalmer",
+ "osm": [
+  "relation:1798847"
+ ],
+ "path": "/places/jaisalmer",
+ "slug": "jaisalmer",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:50+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

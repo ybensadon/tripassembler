@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 10623,
+   "drive_s": 738,
+   "iata": "TXN",
+   "lat": 29.7333,
+   "lon": 118.256,
+   "name": "Huangshan Tunxi International Airport",
+   "size": "large",
+   "straight_km": 7.6
+  },
+  {
+   "drive_m": 149797,
+   "drive_s": 7176,
+   "iata": "JUZ",
+   "lat": 28.96613,
+   "lon": 118.89879,
+   "name": "Quzhou Airport",
+   "size": "medium",
+   "straight_km": 99.9
+  },
+  {
+   "drive_m": 156809,
+   "drive_s": 6676,
+   "iata": "JDZ",
+   "lat": 29.3386,
+   "lon": 117.176,
+   "name": "Jingdezhen Luojia Airport",
+   "size": "medium",
+   "straight_km": 119.6
+  }
+ ],
+ "area": "Anhui",
+ "country": "China",
+ "kind": "places",
+ "lat": 29.71726,
+ "lon": 118.33248,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Best Places in China for Hikers",
+   "item": "Huangshan",
+   "kind": "best-places",
+   "path": "/best-places/china-for-hikers",
+   "role": "list",
+   "why": "Granite peaks and pines."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Best Places in China for Nature Lovers",
+   "item": "Huangshan",
+   "kind": "best-places",
+   "path": "/best-places/china-for-nature-lovers",
+   "role": "list",
+   "why": "Granite peaks, twisted pines and sea-of-cloud views on stone stair trails."
+  }
+ ],
+ "name": "Huangshan",
+ "osm": [
+  "relation:2992498"
+ ],
+ "path": "/places/huangshan",
+ "slug": "huangshan",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

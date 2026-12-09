@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 101356,
+   "drive_s": 6248,
+   "iata": "FLR",
+   "lat": 43.80856,
+   "lon": 11.20282,
+   "name": "Florence Airport, Peretola",
+   "size": "large",
+   "straight_km": 74.4
+  },
+  {
+   "drive_m": 116632,
+   "drive_s": 6772,
+   "iata": "PEG",
+   "lat": 43.0959,
+   "lon": 12.5132,
+   "name": "Perugia San Francesco d'Assisi – Umbria International Airport",
+   "size": "large",
+   "straight_km": 85.2
+  },
+  {
+   "drive_m": 143463,
+   "drive_s": 9191,
+   "iata": "PSA",
+   "lat": 43.6839,
+   "lon": 10.3927,
+   "name": "Pisa International Airport",
+   "size": "large",
+   "straight_km": 104.1
+  }
+ ],
+ "area": "",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 43.16721,
+ "lon": 11.46756,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Stops Between Florence and Siena",
+   "item": "Siena",
+   "kind": "between",
+   "path": "/between/florence-and-siena",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Rome and Tuscany",
+   "item": "Tuscany",
+   "kind": "between",
+   "path": "/between/rome-and-tuscany",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "What to See Between Siena and San Gimignano",
+   "item": "Siena",
+   "kind": "between",
+   "path": "/between/siena-and-san-gimignano",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Siena",
+ "osm": [
+  "relation:42172"
+ ],
+ "path": "/places/siena",
+ "slug": "siena",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 64846,
+   "drive_s": 4549,
+   "lat": 43.4678,
+   "lon": 11.04321,
+   "name": "San Gimignano",
+   "straight_km": 47.9
+  },
+  {
+   "drive_m": 98047,
+   "drive_s": 5988,
+   "lat": 43.7698,
+   "lon": 11.25564,
+   "name": "Florence",
+   "straight_km": 69.2
+  },
+  {
+   "drive_m": 124451,
+   "drive_s": 7310,
+   "lat": 43.0712,
+   "lon": 12.61467,
+   "name": "Assisi",
+   "straight_km": 93.7
+  }
+ ]
+}

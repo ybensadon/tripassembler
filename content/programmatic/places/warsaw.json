@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 22888,
+   "drive_s": 2225,
+   "iata": "WAW",
+   "lat": 52.1657,
+   "lon": 20.9671,
+   "name": "Warsaw Chopin Airport",
+   "size": "large",
+   "straight_km": 10.3
+  },
+  {
+   "drive_m": 45066,
+   "drive_s": 3822,
+   "iata": "WMI",
+   "lat": 52.4511,
+   "lon": 20.6518,
+   "name": "Warsaw Modlin Airport",
+   "size": "large",
+   "straight_km": 37.4
+  },
+  {
+   "drive_m": 115595,
+   "drive_s": 5825,
+   "iata": "RDO",
+   "lat": 51.38937,
+   "lon": 21.21474,
+   "name": "Warsaw Radom Airport",
+   "size": "medium",
+   "straight_km": 94.4
+  }
+ ],
+ "area": "Masovian Voivodeship",
+ "country": "Poland",
+ "kind": "places",
+ "lat": 52.23337,
+ "lon": 21.07115,
+ "mentions": [
+  {
+   "best_season": "December is cold with snow possible and festive markets in the cities.",
+   "h1": "Best Places to Visit in Poland in December",
+   "item": "Warsaw",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-december",
+   "role": "list",
+   "why": "Royal Route lights."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Warsaw and Gdansk",
+   "item": "Warsaw",
+   "kind": "between",
+   "path": "/between/gdansk-and-warsaw",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Krakow and Warsaw",
+   "item": "Warsaw",
+   "kind": "between",
+   "path": "/between/krakow-and-warsaw",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Warsaw",
+ "osm": [
+  "relation:336074"
+ ],
+ "path": "/places/warsaw",
+ "slug": "warsaw",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

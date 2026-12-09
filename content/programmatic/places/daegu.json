@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 8982,
+   "drive_s": 995,
+   "iata": "TAE",
+   "lat": 35.89439,
+   "lon": 128.65699,
+   "name": "Daegu International Airport",
+   "size": "large",
+   "straight_km": 5.6
+  },
+  {
+   "drive_m": 102381,
+   "drive_s": 5501,
+   "iata": "USN",
+   "lat": 35.5935,
+   "lon": 129.35201,
+   "name": "Ulsan Airport",
+   "size": "medium",
+   "straight_km": 74.4
+  },
+  {
+   "drive_m": 88064,
+   "drive_s": 4686,
+   "iata": "KPO",
+   "lat": 35.98795,
+   "lon": 129.42038,
+   "name": "Pohang Airport (G-815/K-3)",
+   "size": "medium",
+   "straight_km": 74.8
+  }
+ ],
+ "area": "",
+ "country": "South Korea",
+ "kind": "places",
+ "lat": 35.8713,
+ "lon": 128.6018,
+ "mentions": [
+  {
+   "best_season": "Spring and autumn for markets and street food; winter for hot stews.",
+   "h1": "Best Places in South Korea for Foodies",
+   "item": "Daegu",
+   "kind": "best-places",
+   "path": "/best-places/south-korea-for-foodies",
+   "role": "list",
+   "why": "Famous for spicy dishes and markets."
+  },
+  {
+   "best_season": "April to May and October to November for mild weather.",
+   "h1": "Stops Between Seoul and Busan",
+   "item": "Daegu",
+   "kind": "between",
+   "path": "/between/seoul-and-busan",
+   "role": "stop",
+   "why": "Markets and a lively food scene."
+  }
+ ],
+ "name": "Daegu",
+ "osm": [
+  "relation:2395674"
+ ],
+ "path": "/places/daegu",
+ "slug": "daegu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:38+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 105897,
+   "drive_s": 4871,
+   "lat": 35.17995,
+   "lon": 129.07524,
+   "name": "Busan",
+   "straight_km": 88.0
+  }
+ ]
+}

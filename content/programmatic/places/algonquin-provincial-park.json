@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 122005,
+   "drive_s": 6634,
+   "iata": "YQA",
+   "lat": 44.97538,
+   "lon": -79.30655,
+   "name": "Muskoka Airport",
+   "size": "medium",
+   "straight_km": 98.6
+  },
+  {
+   "drive_m": 208339,
+   "drive_s": 11343,
+   "iata": "YYB",
+   "lat": 46.3636,
+   "lon": -79.4228,
+   "name": "North Bay Jack Garland Airport",
+   "size": "medium",
+   "straight_km": 106.1
+  },
+  {
+   "drive_m": 188292,
+   "drive_s": 10076,
+   "iata": "YLK",
+   "lat": 44.48506,
+   "lon": -79.55466,
+   "name": "Barrie-Lake Simcoe Regional Airport",
+   "size": "medium",
+   "straight_km": 154.4
+  }
+ ],
+ "area": "Ontario",
+ "country": "Canada",
+ "kind": "places",
+ "lat": 45.65714,
+ "lon": -78.49954,
+ "mentions": [
+  {
+   "best_season": "June to September for paddling and climbing; winter for snow sports.",
+   "h1": "Best Places in Ontario for Adventure",
+   "item": "Algonquin Provincial Park",
+   "kind": "best-places",
+   "path": "/best-places/ontario-for-adventure",
+   "role": "list",
+   "why": "Multi-day canoe trips."
+  },
+  {
+   "best_season": "Late September to mid October for peak fall color in most areas.",
+   "h1": "Best Places to Visit in Ontario in Autumn",
+   "item": "Algonquin Provincial Park",
+   "kind": "best-places",
+   "path": "/best-places/ontario-in-autumn",
+   "role": "list",
+   "why": "Maple forests and lakes in peak color."
+  }
+ ],
+ "name": "Algonquin Provincial Park",
+ "osm": [
+  "relation:910784"
+ ],
+ "path": "/places/algonquin-provincial-park",
+ "slug": "algonquin-provincial-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 8232,
+   "drive_s": 694,
+   "iata": "RKE",
+   "lat": 55.5856,
+   "lon": 12.1314,
+   "name": "Copenhagen Roskilde Airport",
+   "size": "medium",
+   "straight_km": 7.1
+  },
+  {
+   "drive_m": 43938,
+   "drive_s": 2624,
+   "iata": "CPH",
+   "lat": 55.6179,
+   "lon": 12.656,
+   "name": "Copenhagen Kastrup Airport",
+   "size": "large",
+   "straight_km": 36.1
+  },
+  {
+   "drive_m": 93505,
+   "drive_s": 4530,
+   "iata": "MMX",
+   "lat": 55.53556,
+   "lon": 13.37633,
+   "name": "Malmö Sturup Airport",
+   "size": "large",
+   "straight_km": 82.2
+  }
+ ],
+ "area": "Region Zealand",
+ "country": "Denmark",
+ "kind": "places",
+ "lat": 55.64335,
+ "lon": 12.08192,
+ "mentions": [
+  {
+   "best_season": "Year-round in the cities; summer for festivals.",
+   "h1": "Best Places in Denmark for Nightlife",
+   "item": "Roskilde",
+   "kind": "best-places",
+   "path": "/best-places/denmark-for-nightlife",
+   "role": "list",
+   "why": "A big summer festival."
+  },
+  {
+   "best_season": "December to February. Days are short, and December brings Christmas markets.",
+   "h1": "Best Places to Visit in Denmark in Winter",
+   "item": "Roskilde",
+   "kind": "best-places",
+   "path": "/best-places/denmark-in-winter",
+   "role": "list",
+   "why": "The Viking Ship Museum and a royal cathedral."
+  }
+ ],
+ "name": "Roskilde",
+ "osm": [
+  "node:21040334"
+ ],
+ "path": "/places/roskilde",
+ "slug": "roskilde",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:38+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 35199,
+   "drive_s": 2190,
+   "lat": 55.6761,
+   "lon": 12.56861,
+   "name": "Copenhagen",
+   "straight_km": 30.7
+  }
+ ]
+}

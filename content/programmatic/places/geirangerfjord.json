@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 138713,
+   "drive_s": 8387,
+   "iata": "HOV",
+   "lat": 62.18,
+   "lon": 6.0741,
+   "name": "Ørsta-Volda Airport, Hovden",
+   "size": "medium",
+   "straight_km": 59.5
+  },
+  {
+   "drive_m": 138575,
+   "drive_s": 9686,
+   "iata": "MOL",
+   "lat": 62.7447,
+   "lon": 7.2625,
+   "name": "Molde Airport, Årø",
+   "size": "medium",
+   "straight_km": 71.7
+  },
+  {
+   "drive_m": 123457,
+   "drive_s": 8344,
+   "iata": "AES",
+   "lat": 62.56044,
+   "lon": 6.11085,
+   "name": "Ålesund Airport",
+   "size": "large",
+   "straight_km": 76.2
+  }
+ ],
+ "area": "Møre og Romsdal",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 62.10063,
+ "lon": 7.2059,
+ "mentions": [
+  {
+   "best_season": "June to August for fjords and hiking; winter for auroras.",
+   "h1": "Best Places in Norway for Nature Lovers",
+   "item": "Geirangerfjord",
+   "kind": "best-places",
+   "path": "/best-places/norway-for-nature-lovers",
+   "role": "list",
+   "why": "A famous fjord with waterfalls dropping from steep cliffs."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places to Visit in Norway in Summer",
+   "item": "Geiranger",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-summer",
+   "role": "list",
+   "why": "Fjord cruises and viewpoints above the water."
+  }
+ ],
+ "name": "Geirangerfjord",
+ "osm": [
+  "node:85999901"
+ ],
+ "path": "/places/geirangerfjord",
+ "slug": "geirangerfjord",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 279897,
+   "drive_s": 17358,
+   "lat": 60.86245,
+   "lon": 7.11374,
+   "name": "Flåm",
+   "straight_km": 137.8
+  }
+ ]
+}

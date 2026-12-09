@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 45314,
+   "drive_s": 3073,
+   "iata": "ITM",
+   "lat": 34.78085,
+   "lon": 135.44083,
+   "name": "Osaka Itami International Airport",
+   "size": "large",
+   "straight_km": 37.2
+  },
+  {
+   "drive_m": 76109,
+   "drive_s": 5208,
+   "iata": "UKB",
+   "lat": 34.6328,
+   "lon": 135.224,
+   "name": "Kobe Airport",
+   "size": "large",
+   "straight_km": 62.9
+  },
+  {
+   "drive_m": 97693,
+   "drive_s": 6572,
+   "iata": "KIX",
+   "lat": 34.4273,
+   "lon": 135.244,
+   "name": "Kansai International Airport",
+   "size": "large",
+   "straight_km": 77.5
+  }
+ ],
+ "area": "Kyoto Prefecture",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 34.96752,
+ "lon": 135.77971,
+ "mentions": [
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Things to Do Between Nara and Kyoto",
+   "item": "Fushimi Inari Taisha",
+   "kind": "between",
+   "path": "/between/kyoto-and-nara",
+   "role": "stop",
+   "why": "Thousands of red torii gates."
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Things to See Between Kyoto and Osaka",
+   "item": "Fushimi Inari Taisha",
+   "kind": "between",
+   "path": "/between/kyoto-and-osaka",
+   "role": "stop",
+   "why": "Thousands of red torii gates up a hillside."
+  }
+ ],
+ "name": "Fushimi Inari Taisha",
+ "osm": [
+  "way:96291583"
+ ],
+ "path": "/places/fushimi-inari-taisha",
+ "slug": "fushimi-inari-taisha",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 38437,
+   "drive_s": 2846,
+   "lat": 34.68454,
+   "lon": 135.80484,
+   "name": "Nara",
+   "straight_km": 31.5
+  },
+  {
+   "drive_m": 46890,
+   "drive_s": 3320,
+   "lat": 34.69376,
+   "lon": 135.50145,
+   "name": "Osaka",
+   "straight_km": 39.6
+  },
+  {
+   "drive_m": 253169,
+   "drive_s": 13222,
+   "lat": 36.13962,
+   "lon": 137.25103,
+   "name": "Takayama",
+   "straight_km": 186.3
+  }
+ ]
+}

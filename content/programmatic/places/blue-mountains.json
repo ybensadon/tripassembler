@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 87044,
+   "drive_s": 6046,
+   "iata": "WSI",
+   "lat": -33.88346,
+   "lon": 150.71298,
+   "name": "Western Sydney International (Nancy-Bird Walton) Airport",
+   "size": "large",
+   "straight_km": 41.7
+  },
+  {
+   "drive_m": 86084,
+   "drive_s": 4788,
+   "iata": "BHS",
+   "lat": -33.40682,
+   "lon": 149.65116,
+   "name": "Bathurst Airport",
+   "size": "medium",
+   "straight_km": 73.5
+  },
+  {
+   "drive_m": 117943,
+   "drive_s": 6817,
+   "iata": "SYD",
+   "lat": -33.9461,
+   "lon": 151.177,
+   "name": "Sydney Kingsford Smith International Airport",
+   "size": "large",
+   "straight_km": 80.5
+  }
+ ],
+ "area": "New South Wales",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -33.60974,
+ "lon": 150.40522,
+ "mentions": [
+  {
+   "best_season": "Depends on the region.",
+   "h1": "Best Places in Australia for Hikers",
+   "item": "Blue Mountains",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-hikers",
+   "role": "list",
+   "why": "Cliff trails above valleys of eucalyptus forest."
+  },
+  {
+   "best_season": "Depends on the region: the north is best in the dry season, the south in spring and autumn.",
+   "h1": "Best Places in Australia for Nature Lovers",
+   "item": "Blue Mountains",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-nature-lovers",
+   "role": "list",
+   "why": "Cliffs and eucalyptus valleys near Sydney."
+  }
+ ],
+ "name": "Blue Mountains",
+ "osm": [
+  "way:889118010"
+ ],
+ "path": "/places/blue-mountains",
+ "slug": "blue-mountains",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 113465,
+   "drive_s": 6668,
+   "lat": -33.86984,
+   "lon": 151.20828,
+   "name": "Sydney",
+   "straight_km": 79.7
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 28956,
+   "drive_s": 1396,
+   "iata": "KWL",
+   "lat": 25.21983,
+   "lon": 110.03955,
+   "name": "Guilin Liangjiang International Airport",
+   "size": "large",
+   "straight_km": 26.1
+  },
+  {
+   "drive_m": 178629,
+   "drive_s": 8066,
+   "iata": "LZH",
+   "lat": 24.2075,
+   "lon": 109.391,
+   "name": "Liuzhou Bailian Airport / Bailian Air Base",
+   "size": "medium",
+   "straight_km": 149.8
+  },
+  {
+   "drive_m": 239255,
+   "drive_s": 10187,
+   "iata": "HZH",
+   "lat": 26.32217,
+   "lon": 109.1499,
+   "name": "Liping Airport",
+   "size": "medium",
+   "straight_km": 162.9
+  }
+ ],
+ "area": "Guangxi",
+ "country": "China",
+ "kind": "places",
+ "lat": 25.27799,
+ "lon": 110.29106,
+ "mentions": [
+  {
+   "best_season": "April to May and September to October for mild weather in most regions.",
+   "h1": "Best Places to Visit in China for First Timers",
+   "item": "Guilin",
+   "kind": "best-places",
+   "path": "/best-places/china-for-first-timers",
+   "role": "list",
+   "why": "Karst peaks and the Li River boat trip."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Best Places in China for Nature Lovers",
+   "item": "Guilin",
+   "kind": "best-places",
+   "path": "/best-places/china-for-nature-lovers",
+   "role": "list",
+   "why": "Karst hills and the Li River."
+  }
+ ],
+ "name": "Guilin",
+ "osm": [
+  "relation:3471982"
+ ],
+ "path": "/places/guilin",
+ "slug": "guilin",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

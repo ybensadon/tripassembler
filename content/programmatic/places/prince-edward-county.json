@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 142863,
+   "drive_s": 7406,
+   "iata": "YPQ",
+   "lat": 44.23225,
+   "lon": -78.36205,
+   "name": "Peterborough Regional Airport",
+   "size": "medium",
+   "straight_km": 91.7
+  },
+  {
+   "drive_m": 190574,
+   "drive_s": 9046,
+   "iata": "ART",
+   "lat": 43.9919,
+   "lon": -76.0217,
+   "name": "Watertown International Airport",
+   "size": "medium",
+   "straight_km": 98.1
+  },
+  {
+   "drive_m": 426261,
+   "drive_s": 19495,
+   "iata": "ROC",
+   "lat": 43.1189,
+   "lon": -77.6724,
+   "name": "Frederick Douglass Greater Rochester International Airport",
+   "size": "large",
+   "straight_km": 107.1
+  }
+ ],
+ "area": "Ontario",
+ "country": "Canada",
+ "kind": "places",
+ "lat": 44.03183,
+ "lon": -77.24693,
+ "mentions": [
+  {
+   "best_season": "Late September to mid October for peak fall color in most areas.",
+   "h1": "Best Places to Visit in Ontario in Autumn",
+   "item": "Prince Edward County",
+   "kind": "best-places",
+   "path": "/best-places/ontario-in-autumn",
+   "role": "list",
+   "why": "Farms and wineries by the lake."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Toronto to Montreal Road Trip Stops",
+   "item": "Prince Edward County",
+   "kind": "between",
+   "path": "/between/toronto-and-montreal",
+   "role": "stop",
+   "why": "Wineries, beaches and farm stands on a lakeside detour."
+  }
+ ],
+ "name": "Prince Edward County",
+ "osm": [
+  "relation:3776364"
+ ],
+ "path": "/places/prince-edward-county",
+ "slug": "prince-edward-county",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 211623,
+   "drive_s": 9736,
+   "lat": 43.65348,
+   "lon": -79.38393,
+   "name": "Toronto",
+   "straight_km": 176.5
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 85762,
+   "drive_s": 6823,
+   "iata": "KBV",
+   "lat": 8.09559,
+   "lon": 98.98896,
+   "name": "Krabi International Airport",
+   "size": "large",
+   "straight_km": 60.0
+  },
+  {
+   "drive_m": 145556,
+   "drive_s": 9247,
+   "iata": "TST",
+   "lat": 7.50874,
+   "lon": 99.6166,
+   "name": "Trang Airport",
+   "size": "medium",
+   "straight_km": 61.9
+  },
+  {
+   "drive_m": 237195,
+   "drive_s": 15226,
+   "iata": "HKT",
+   "lat": 8.11326,
+   "lon": 98.3174,
+   "name": "Phuket International Airport",
+   "size": "large",
+   "straight_km": 102.1
+  }
+ ],
+ "area": "Ko Lanta District",
+ "country": "Thailand",
+ "kind": "places",
+ "lat": 7.55984,
+ "lon": 99.05729,
+ "mentions": [
+  {
+   "best_season": "November to April for the Andaman coast; the Gulf islands are best from February to September.",
+   "h1": "Best Places in Thailand for Beaches",
+   "item": "Ko Lanta",
+   "kind": "best-places",
+   "path": "/best-places/thailand-for-beaches",
+   "role": "list",
+   "why": "Quiet beaches and a relaxed island pace."
+  },
+  {
+   "best_season": "December is cool and dry in most of Thailand, a busy month for the beaches.",
+   "h1": "Best Places to Visit in Thailand in December",
+   "item": "Ko Lanta",
+   "kind": "best-places",
+   "path": "/best-places/thailand-in-december",
+   "role": "list",
+   "why": "A quieter island with long beaches."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Drive from Krabi to Koh Lanta: Stops Along the Way",
+   "item": "Ko Lanta",
+   "kind": "between",
+   "path": "/between/krabi-and-koh-lanta",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Ko Lanta",
+ "osm": [
+  "way:51250144"
+ ],
+ "path": "/places/ko-lanta",
+ "slug": "ko-lanta",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 86080,
+   "drive_s": 7717,
+   "lat": 8.11117,
+   "lon": 99.10973,
+   "name": "Krabi",
+   "straight_km": 61.6
+  },
+  {
+   "drive_m": 257784,
+   "drive_s": 16005,
+   "lat": 7.9366,
+   "lon": 98.35293,
+   "name": "Phuket",
+   "straight_km": 88.2
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 16480,
+   "drive_s": 1259,
+   "iata": "FLN",
+   "lat": -27.67028,
+   "lon": -48.5525,
+   "name": "Hercílio Luz International Airport",
+   "size": "large",
+   "straight_km": 8.1
+  },
+  {
+   "drive_m": 101939,
+   "drive_s": 5638,
+   "iata": "NVT",
+   "lat": -26.87943,
+   "lon": -48.65098,
+   "name": "Ministro Victor Konder International Airport",
+   "size": "large",
+   "straight_km": 80.5
+  },
+  {
+   "drive_m": 189988,
+   "drive_s": 9574,
+   "iata": "JOI",
+   "lat": -26.2245,
+   "lon": -48.7974,
+   "name": "Lauro Carneiro de Loyola Airport",
+   "size": "medium",
+   "straight_km": 154.6
+  }
+ ],
+ "area": "Santa Catarina",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -27.5973,
+ "lon": -48.54961,
+ "mentions": [
+  {
+   "best_season": "September to March for most of the coast. The northeast stays warm year-round.",
+   "h1": "Best Places to Visit in Brazil for Beaches",
+   "item": "Florianópolis",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-beaches",
+   "role": "list",
+   "why": "An island with dozens of beaches for every mood."
+  },
+  {
+   "best_season": "Year-round; the south is cooler from June to August and the northeast is sunny most months.",
+   "h1": "Best Places in Brazil for Digital Nomads",
+   "item": "Florianópolis",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-digital-nomads",
+   "role": "list",
+   "why": "Island beaches and a big tech scene."
+  },
+  {
+   "best_season": "Year-round; Carnival in February or March is the biggest party.",
+   "h1": "Best Places in Brazil for Nightlife",
+   "item": "Florianópolis",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nightlife",
+   "role": "list",
+   "why": "Beach clubs and island bars, busiest in the summer season."
+  }
+ ],
+ "name": "Florianópolis",
+ "osm": [
+  "relation:296561"
+ ],
+ "path": "/places/florianopolis",
+ "slug": "florianopolis",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

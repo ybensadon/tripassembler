@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 304119,
+   "drive_s": 14377,
+   "iata": "DRW",
+   "lat": -12.41497,
+   "lon": 130.88185,
+   "name": "Darwin International Airport / RAAF Darwin",
+   "size": "large",
+   "straight_km": 189.6
+  },
+  {
+   "drive_m": 317762,
+   "drive_s": 19374,
+   "iata": "MNG",
+   "lat": -12.0561,
+   "lon": 134.23399,
+   "name": "Maningrida Airport",
+   "size": "medium",
+   "straight_km": 210.1
+  }
+ ],
+ "area": "",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -12.96359,
+ "lon": 132.53626,
+ "mentions": [
+  {
+   "best_season": "Depends on the region: the north is best in the dry season, the south in spring and autumn.",
+   "h1": "Best Places in Australia for Nature Lovers",
+   "item": "Kakadu National Park",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-nature-lovers",
+   "role": "list",
+   "why": "Wetlands and rock art."
+  },
+  {
+   "best_season": "Varies by region; the south is good in spring, the north in the dry season.",
+   "h1": "Best Places in Australia for Wildlife",
+   "item": "Kakadu National Park",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-wildlife",
+   "role": "list",
+   "why": "Crocodiles and birds."
+  }
+ ],
+ "name": "Kakadu National Park",
+ "osm": [
+  "relation:11716611"
+ ],
+ "path": "/places/kakadu-national-park",
+ "slug": "kakadu-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

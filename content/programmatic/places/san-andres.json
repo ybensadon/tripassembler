@@ -1,0 +1,76 @@
+{
+ "airports": [
+  {
+   "drive_m": 2203,
+   "drive_s": 285,
+   "iata": "ADZ",
+   "lat": 12.5836,
+   "lon": -81.7112,
+   "name": "Gustavo Rojas Pinilla International Airport",
+   "size": "large",
+   "straight_km": 1.5
+  },
+  {
+   "drive_m": 2460,
+   "drive_s": 220,
+   "iata": "PVA",
+   "lat": 13.35746,
+   "lon": -81.35798,
+   "name": "El Embrujo Airport",
+   "size": "medium",
+   "straight_km": 93.6
+  },
+  {
+   "iata": "BEF",
+   "lat": 11.991,
+   "lon": -83.7741,
+   "name": "Bluefields Airport",
+   "size": "medium",
+   "straight_km": 235.0
+  }
+ ],
+ "area": "Archipelago of San Andrés, Providencia and Santa Catalina",
+ "country": "Colombia",
+ "kind": "places",
+ "lat": 12.58301,
+ "lon": -81.69757,
+ "mentions": [
+  {
+   "best_season": "December to April is the driest time on the Caribbean coast.",
+   "h1": "Best Places in Colombia for Beaches",
+   "item": "San Andrés",
+   "kind": "best-places",
+   "path": "/best-places/colombia-for-beaches",
+   "role": "list",
+   "why": "Turquoise water."
+  },
+  {
+   "best_season": "January is dry season in much of the country.",
+   "h1": "Best Places to Visit in Colombia in January",
+   "item": "San Andrés",
+   "kind": "best-places",
+   "path": "/best-places/colombia-in-january",
+   "role": "list",
+   "why": "Caribbean island waters."
+  }
+ ],
+ "name": "San Andrés",
+ "osm": [
+  "node:306381625"
+ ],
+ "path": "/places/san-andres",
+ "slug": "san-andres",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:16:48+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

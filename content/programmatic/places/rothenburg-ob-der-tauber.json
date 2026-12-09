@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 84444,
+   "drive_s": 4840,
+   "iata": "NUE",
+   "lat": 49.4987,
+   "lon": 11.07806,
+   "name": "Nuremberg Airport",
+   "size": "large",
+   "straight_km": 67.8
+  },
+  {
+   "drive_m": 152110,
+   "drive_s": 6614,
+   "iata": "STR",
+   "lat": 48.6899,
+   "lon": 9.22196,
+   "name": "Stuttgart Airport",
+   "size": "large",
+   "straight_km": 101.8
+  },
+  {
+   "drive_m": 160628,
+   "drive_s": 6680,
+   "iata": "MHG",
+   "lat": 49.47306,
+   "lon": 8.51417,
+   "name": "Mannheim-City Airport",
+   "size": "medium",
+   "straight_km": 119.9
+  }
+ ],
+ "area": "Bavaria",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 49.3658,
+ "lon": 10.16292,
+ "mentions": [
+  {
+   "best_season": "May to October for lakes and mountains; late November and December for Christmas markets.",
+   "h1": "Prettiest Cities and Towns in Bavaria",
+   "item": "Rothenburg ob der Tauber",
+   "kind": "best-places",
+   "path": "/best-places/bavaria",
+   "role": "list",
+   "why": "A medieval walled town with timbered houses."
+  },
+  {
+   "best_season": "May to September for long days; December for Christmas markets.",
+   "h1": "Best Places to Visit in Germany for First Timers",
+   "item": "Rothenburg ob der Tauber",
+   "kind": "best-places",
+   "path": "/best-places/germany-for-first-timers",
+   "role": "list",
+   "why": "A walled medieval town."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Frankfurt and Munich",
+   "item": "Rothenburg ob der Tauber",
+   "kind": "between",
+   "path": "/between/frankfurt-and-munich",
+   "role": "stop",
+   "why": "Medieval walls you can walk."
+  }
+ ],
+ "name": "Rothenburg ob der Tauber",
+ "osm": [
+  "relation:287759"
+ ],
+ "path": "/places/rothenburg-ob-der-tauber",
+ "slug": "rothenburg-ob-der-tauber",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 183597,
+   "drive_s": 6788,
+   "lat": 50.11064,
+   "lon": 8.68209,
+   "name": "Frankfurt",
+   "straight_km": 134.8
+  },
+  {
+   "drive_m": 244604,
+   "drive_s": 9188,
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "straight_km": 171.4
+  }
+ ]
+}

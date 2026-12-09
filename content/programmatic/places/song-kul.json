@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 320961,
+   "drive_s": 19794,
+   "iata": "BSZ",
+   "lat": 43.0613,
+   "lon": 74.4776,
+   "name": "Manas International Airport",
+   "size": "large",
+   "straight_km": 146.6
+  },
+  {
+   "drive_m": 215513,
+   "drive_s": 15108,
+   "iata": "IKU",
+   "lat": 42.58558,
+   "lon": 76.70118,
+   "name": "Issyk-Kul International Airport",
+   "size": "large",
+   "straight_km": 151.8
+  },
+  {
+   "drive_m": 512580,
+   "drive_s": 28782,
+   "iata": "ALA",
+   "lat": 43.35427,
+   "lon": 77.04283,
+   "name": "Almaty International Airport",
+   "size": "large",
+   "straight_km": 228.4
+  }
+ ],
+ "area": "Naryn Region",
+ "country": "Kyrgyzstan",
+ "kind": "places",
+ "lat": 41.84137,
+ "lon": 75.15518,
+ "mentions": [
+  {
+   "best_season": "July is hot on the plains and in the cities, so the mountains and high lakes are the best places to be.",
+   "h1": "Best Places to Visit in Central Asia in July",
+   "item": "Song-Kul",
+   "kind": "best-places",
+   "path": "/best-places/central-asia-in-july",
+   "role": "list",
+   "why": "Yurt camps on a high lake."
+  },
+  {
+   "best_season": "June to September for open mountain roads and yurt camps.",
+   "h1": "Best Places to Visit in Kyrgyzstan",
+   "item": "Song-Kul",
+   "kind": "best-places",
+   "path": "/best-places/kyrgyzstan",
+   "role": "list",
+   "why": "A high lake with yurt camps."
+  }
+ ],
+ "name": "Song-Kul",
+ "osm": [
+  "relation:15576907"
+ ],
+ "path": "/places/song-kul",
+ "slug": "song-kul",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:27+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

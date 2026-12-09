@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 18662,
+   "drive_s": 1099,
+   "iata": "HBA",
+   "lat": -42.83703,
+   "lon": 147.51302,
+   "name": "Hobart International Airport",
+   "size": "large",
+   "straight_km": 15.9
+  },
+  {
+   "drive_m": 185369,
+   "drive_s": 8453,
+   "iata": "LST",
+   "lat": -41.54494,
+   "lon": 147.21078,
+   "name": "Launceston Airport",
+   "size": "medium",
+   "straight_km": 149.0
+  },
+  {
+   "drive_m": 279313,
+   "drive_s": 12489,
+   "iata": "DPO",
+   "lat": -41.1697,
+   "lon": 146.42999,
+   "name": "Devonport Airport",
+   "size": "medium",
+   "straight_km": 204.4
+  }
+ ],
+ "area": "Tasmania",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -42.88251,
+ "lon": 147.32812,
+ "mentions": [
+  {
+   "best_season": "Spring and autumn for the south; May to October for the north.",
+   "h1": "Best Places in Australia for Solo Travelers",
+   "item": "Hobart",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-solo-travelers",
+   "role": "list",
+   "why": "A small, friendly city."
+  },
+  {
+   "best_season": "December to March for the warmest weather and long days.",
+   "h1": "Best Places to Visit in Tasmania with Kids",
+   "item": "Hobart",
+   "kind": "best-places",
+   "path": "/best-places/tasmania-with-kids",
+   "role": "list",
+   "why": "The Salamanca Market and a waterfront that kids enjoy exploring."
+  }
+ ],
+ "name": "Hobart",
+ "osm": [
+  "relation:10632745"
+ ],
+ "path": "/places/hobart",
+ "slug": "hobart",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:32+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

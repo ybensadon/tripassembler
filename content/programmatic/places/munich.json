@@ -1,0 +1,148 @@
+{
+ "airports": [
+  {
+   "drive_m": 38737,
+   "drive_s": 2171,
+   "iata": "MUC",
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "name": "Munich Airport",
+   "size": "large",
+   "straight_km": 28.7
+  },
+  {
+   "drive_m": 138725,
+   "drive_s": 6721,
+   "iata": "INN",
+   "lat": 47.26028,
+   "lon": 11.34389,
+   "name": "Innsbruck Airport",
+   "size": "large",
+   "straight_km": 99.0
+  },
+  {
+   "drive_m": 115855,
+   "drive_s": 4946,
+   "iata": "FMM",
+   "lat": 47.98809,
+   "lon": 10.23825,
+   "name": "Memmingen Allgau Airport",
+   "size": "large",
+   "straight_km": 100.7
+  }
+ ],
+ "area": "Bavaria",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 48.13711,
+ "lon": 11.57538,
+ "mentions": [
+  {
+   "best_season": "May to October for lakes and mountains; late November and December for Christmas markets.",
+   "h1": "Prettiest Cities and Towns in Bavaria",
+   "item": "Munich",
+   "kind": "best-places",
+   "path": "/best-places/bavaria",
+   "role": "list",
+   "why": "Beer gardens, art museums and the English Garden in one city."
+  },
+  {
+   "best_season": "May to September for long days; December for Christmas markets.",
+   "h1": "Best Places to Visit in Germany for First Timers",
+   "item": "Munich",
+   "kind": "best-places",
+   "path": "/best-places/germany-for-first-timers",
+   "role": "list",
+   "why": "Beer gardens and a gateway to the Alps."
+  },
+  {
+   "best_season": "April to October for longer opening hours; memorial sites are open most of the year.",
+   "h1": "Where to Go in Germany for WW2 History",
+   "item": "Munich",
+   "kind": "best-places",
+   "path": "/best-places/germany-for-history-lovers",
+   "role": "list",
+   "why": "The NS-Dokumentationszentrum on the site of the former Nazi party headquarters."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Frankfurt and Munich",
+   "item": "Munich",
+   "kind": "between",
+   "path": "/between/frankfurt-and-munich",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "May to October, plus December for Christmas markets.",
+   "h1": "Best Stops Between Munich and Berlin",
+   "item": "Munich",
+   "kind": "between",
+   "path": "/between/munich-and-berlin",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October; winter for snow.",
+   "h1": "Where to Stop Between Munich and Innsbruck",
+   "item": "Munich",
+   "kind": "between",
+   "path": "/between/munich-and-innsbruck",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October; December for Christmas markets.",
+   "h1": "Places to Stop Between Munich and Salzburg",
+   "item": "Munich",
+   "kind": "between",
+   "path": "/between/munich-and-salzburg",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Munich",
+ "osm": [
+  "relation:62428"
+ ],
+ "path": "/places/munich",
+ "slug": "munich",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:25+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 143517,
+   "drive_s": 7026,
+   "lat": 47.26543,
+   "lon": 11.39277,
+   "name": "Innsbruck",
+   "straight_km": 97.9
+  },
+  {
+   "drive_m": 145892,
+   "drive_s": 6142,
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "straight_km": 115.8
+  },
+  {
+   "drive_m": 212748,
+   "drive_s": 9441,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 165.2
+  }
+ ]
+}

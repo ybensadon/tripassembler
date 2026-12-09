@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 21841,
+   "drive_s": 1174,
+   "iata": "HHR",
+   "lat": 33.9228,
+   "lon": -118.335,
+   "name": "Jack Northrop Field Hawthorne Municipal Airport",
+   "size": "medium",
+   "straight_km": 16.9
+  },
+  {
+   "drive_m": 30327,
+   "drive_s": 1624,
+   "iata": "LAX",
+   "lat": 33.9425,
+   "lon": -118.408,
+   "name": "Los Angeles International Airport",
+   "size": "large",
+   "straight_km": 19.6
+  },
+  {
+   "drive_m": 24590,
+   "drive_s": 1566,
+   "iata": "BUR",
+   "lat": 34.20283,
+   "lon": -118.35805,
+   "name": "Hollywood Burbank/Bob Hope Airport",
+   "size": "large",
+   "straight_km": 19.7
+  }
+ ],
+ "area": "",
+ "country": "United States",
+ "kind": "places",
+ "lat": 34.05369,
+ "lon": -118.24277,
+ "mentions": [
+  {
+   "best_season": "October to April for cooler desert weather.",
+   "h1": "Los Angeles to Las Vegas Road Trip Stops",
+   "item": "Los Angeles",
+   "kind": "between",
+   "path": "/between/los-angeles-and-las-vegas",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "Year-round.",
+   "h1": "Los Angeles to San Diego Road Trip Stops",
+   "item": "Los Angeles",
+   "kind": "between",
+   "path": "/between/los-angeles-and-san-diego",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to October for clear coast views.",
+   "h1": "San Francisco to Los Angeles Road Trip",
+   "item": "Los Angeles",
+   "kind": "between",
+   "path": "/between/san-francisco-and-los-angeles",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Los Angeles",
+ "osm": [
+  "relation:207359"
+ ],
+ "path": "/places/los-angeles",
+ "slug": "los-angeles",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:01+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 193602,
+   "drive_s": 8558,
+   "lat": 32.71571,
+   "lon": -117.16383,
+   "name": "San Diego",
+   "straight_km": 179.4
+  }
+ ]
+}

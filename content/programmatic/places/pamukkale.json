@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 70216,
+   "drive_s": 4197,
+   "iata": "DNZ",
+   "lat": 37.7856,
+   "lon": 29.7013,
+   "name": "Çardak Airport",
+   "size": "medium",
+   "straight_km": 53.0
+  },
+  {
+   "drive_m": 152700,
+   "drive_s": 8141,
+   "iata": "ISE",
+   "lat": 37.8554,
+   "lon": 30.3684,
+   "name": "Süleyman Demirel International Airport",
+   "size": "medium",
+   "straight_km": 109.6
+  },
+  {
+   "drive_m": 211333,
+   "drive_s": 11314,
+   "iata": "DLM",
+   "lat": 36.7131,
+   "lon": 28.7925,
+   "name": "Dalaman International Airport",
+   "size": "large",
+   "straight_km": 137.3
+  }
+ ],
+ "area": "Aegean Region",
+ "country": "Turkey",
+ "kind": "places",
+ "lat": 37.92004,
+ "lon": 29.12175,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm days without the peak heat.",
+   "h1": "Best Places to Visit in Turkey for Couples",
+   "item": "Pamukkale",
+   "kind": "best-places",
+   "path": "/best-places/turkey-for-couples",
+   "role": "list",
+   "why": "White travertine terraces and warm pools."
+  },
+  {
+   "best_season": "December to February is cold inland with snow, and mild on the south coast.",
+   "h1": "Best Places to Visit in Turkey in Winter",
+   "item": "Pamukkale",
+   "kind": "best-places",
+   "path": "/best-places/turkey-in-winter",
+   "role": "list",
+   "why": "Travertines without the crowds."
+  },
+  {
+   "best_season": "May, June and September bring warm sea water without the peak summer heat.",
+   "h1": "Best Places to Visit in Turkey with Kids",
+   "item": "Pamukkale",
+   "kind": "best-places",
+   "path": "/best-places/turkey-with-kids",
+   "role": "list",
+   "why": "White travertine pools that kids can paddle in barefoot."
+  }
+ ],
+ "name": "Pamukkale",
+ "osm": [
+  "way:373706054"
+ ],
+ "path": "/places/pamukkale",
+ "slug": "pamukkale",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 235180,
+   "drive_s": 11501,
+   "lat": 36.88657,
+   "lon": 30.70302,
+   "name": "Antalya",
+   "straight_km": 180.9
+  },
+  {
+   "drive_m": 246110,
+   "drive_s": 8898,
+   "lat": 38.41925,
+   "lon": 27.12847,
+   "name": "Izmir",
+   "straight_km": 182.9
+  }
+ ]
+}

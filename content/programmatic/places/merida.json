@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 7247,
+   "drive_s": 548,
+   "iata": "MID",
+   "lat": 20.93049,
+   "lon": -89.64546,
+   "name": "Manuel Crescencio Rejón International Airport",
+   "size": "large",
+   "straight_km": 4.7
+  },
+  {
+   "drive_m": 174929,
+   "drive_s": 7966,
+   "iata": "CPE",
+   "lat": 19.81597,
+   "lon": -90.50012,
+   "name": "Ingeniero Alberto Acuña Ongay International Airport",
+   "size": "medium",
+   "straight_km": 157.2
+  },
+  {
+   "drive_m": 302002,
+   "drive_s": 15052,
+   "iata": "TQO",
+   "lat": 20.1721,
+   "lon": -87.66027,
+   "name": "Felipe Carrillo Puerto International Airport Tulum",
+   "size": "large",
+   "straight_km": 222.7
+  }
+ ],
+ "area": "Yucatán",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 20.96708,
+ "lon": -89.62374,
+ "mentions": [
+  {
+   "best_season": "Year-round; October to April is dry and comfortable in most food cities.",
+   "h1": "Best Places to Visit in Mexico for Food",
+   "item": "Mérida",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-foodies",
+   "role": "list",
+   "why": "Yucatán dishes like cochinita pibil."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places to Visit in Mexico on a Budget",
+   "item": "Mérida",
+   "kind": "best-places",
+   "path": "/best-places/mexico-on-a-budget",
+   "role": "list",
+   "why": "Cheap eats, free events and an easy base for cenotes."
+  },
+  {
+   "best_season": "November to April.",
+   "h1": "Cancun to Merida Road Trip",
+   "item": "Mérida",
+   "kind": "between",
+   "path": "/between/merida-and-cancun",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Mérida",
+ "osm": [
+  "node:269908858"
+ ],
+ "path": "/places/merida",
+ "slug": "merida",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:15+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

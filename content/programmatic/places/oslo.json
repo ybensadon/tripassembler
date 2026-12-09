@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 52082,
+   "drive_s": 2755,
+   "iata": "OSL",
+   "lat": 60.1939,
+   "lon": 11.1004,
+   "name": "Oslo Airport",
+   "size": "large",
+   "straight_km": 37.1
+  },
+  {
+   "drive_m": 113487,
+   "drive_s": 5968,
+   "iata": "TRF",
+   "lat": 59.1867,
+   "lon": 10.2586,
+   "name": "Sandefjord Airport, Torp",
+   "size": "large",
+   "straight_km": 85.2
+  },
+  {
+   "drive_m": 176464,
+   "drive_s": 10236,
+   "iata": "TYF",
+   "lat": 60.1576,
+   "lon": 12.9913,
+   "name": "Torsby Airport",
+   "size": "medium",
+   "straight_km": 128.0
+  }
+ ],
+ "area": "",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 59.91333,
+ "lon": 10.73897,
+ "mentions": [
+  {
+   "best_season": "May to September, when Viking centres and open-air museums run their full programmes.",
+   "h1": "Where to Go in Norway for Viking History",
+   "item": "Oslo",
+   "kind": "best-places",
+   "path": "/best-places/norway-for-history-lovers",
+   "role": "list",
+   "why": "Viking-age finds in the city's museums and an easy base for the Oslofjord sites."
+  },
+  {
+   "best_season": "December is dark in the north with the aurora; the south has short days and Christmas markets.",
+   "h1": "Best Places to Visit in Norway in December",
+   "item": "Oslo",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-december",
+   "role": "list",
+   "why": "Christmas markets and museums."
+  },
+  {
+   "best_season": "June to September, when mountain roads are open.",
+   "h1": "Places to Stop Between Oslo and Bergen",
+   "item": "Oslo",
+   "kind": "between",
+   "path": "/between/oslo-and-bergen",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Where to Stop Between Oslo and Trondheim",
+   "item": "Oslo",
+   "kind": "between",
+   "path": "/between/oslo-and-trondheim",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Oslo",
+ "osm": [
+  "relation:406091"
+ ],
+ "path": "/places/oslo",
+ "slug": "oslo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

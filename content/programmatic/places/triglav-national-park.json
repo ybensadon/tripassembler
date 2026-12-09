@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 80132,
+   "drive_s": 4430,
+   "iata": "KLU",
+   "lat": 46.6425,
+   "lon": 14.3377,
+   "name": "Klagenfurt Airport",
+   "size": "large",
+   "straight_km": 48.3
+  },
+  {
+   "drive_m": 62937,
+   "drive_s": 3631,
+   "iata": "LJU",
+   "lat": 46.2237,
+   "lon": 14.4576,
+   "name": "Ljubljana Jože Pučnik Airport",
+   "size": "large",
+   "straight_km": 50.7
+  },
+  {
+   "drive_m": 176539,
+   "drive_s": 8615,
+   "iata": "TRS",
+   "lat": 45.82786,
+   "lon": 13.46667,
+   "name": "Trieste Airport",
+   "size": "large",
+   "straight_km": 67.5
+  }
+ ],
+ "area": "",
+ "country": "Slovenia",
+ "kind": "places",
+ "lat": 46.3783,
+ "lon": 13.83658,
+ "mentions": [
+  {
+   "best_season": "June to September for open high trails; late spring and autumn for lower routes.",
+   "h1": "Best Places in the Balkans for Hikers",
+   "item": "Triglav National Park",
+   "kind": "best-places",
+   "path": "/best-places/balkans-for-hikers",
+   "role": "list",
+   "why": "Slovenia's high Julian Alps."
+  },
+  {
+   "best_season": "June to September for high trails. Spring and autumn suit the lower valleys.",
+   "h1": "Best Places in Slovenia for Hiking",
+   "item": "Triglav National Park",
+   "kind": "best-places",
+   "path": "/best-places/slovenia-for-hikers",
+   "role": "list",
+   "why": "The Julian Alps' main hiking area, from hut-to-hut routes to the summit of Triglav."
+  }
+ ],
+ "name": "Triglav National Park",
+ "osm": [
+  "node:26864958",
+  "relation:2868142"
+ ],
+ "path": "/places/triglav-national-park",
+ "slug": "triglav-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 36584,
+   "drive_s": 2612,
+   "lat": 46.36842,
+   "lon": 14.11006,
+   "name": "Lake Bled",
+   "straight_km": 21.0
+  },
+  {
+   "drive_m": 82724,
+   "drive_s": 4423,
+   "lat": 46.05003,
+   "lon": 14.50693,
+   "name": "Ljubljana",
+   "straight_km": 63.2
+  },
+  {
+   "drive_m": 223023,
+   "drive_s": 11165,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 129.9
+  }
+ ]
+}

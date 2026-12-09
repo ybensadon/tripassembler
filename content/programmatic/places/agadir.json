@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 33170,
+   "drive_s": 2962,
+   "iata": "AGA",
+   "lat": 30.32248,
+   "lon": -9.412,
+   "name": "Al Massira Airport",
+   "size": "large",
+   "straight_km": 19.8
+  },
+  {
+   "drive_m": 168494,
+   "drive_s": 10058,
+   "iata": "ESU",
+   "lat": 31.3975,
+   "lon": -9.68167,
+   "name": "Essaouira-Mogador Airport",
+   "size": "medium",
+   "straight_km": 109.0
+  },
+  {
+   "drive_m": 247832,
+   "drive_s": 10760,
+   "iata": "RAK",
+   "lat": 31.60481,
+   "lon": -8.03579,
+   "name": "Marrakesh Menara Airport",
+   "size": "large",
+   "straight_km": 197.7
+  }
+ ],
+ "area": "Souss-Massa",
+ "country": "Morocco",
+ "kind": "places",
+ "lat": 30.42052,
+ "lon": -9.58385,
+ "mentions": [
+  {
+   "best_season": "June to September for warm sea; the Atlantic stays breezy and cool.",
+   "h1": "Where to Go in Morocco for a Beach Holiday",
+   "item": "Agadir",
+   "kind": "best-places",
+   "path": "/best-places/morocco-for-beaches",
+   "role": "list",
+   "why": "A long city beach with a promenade."
+  },
+  {
+   "best_season": "September to April for Atlantic swells; summer for steady kite winds.",
+   "h1": "Best Places in Morocco for Water Sports",
+   "item": "Agadir",
+   "kind": "best-places",
+   "path": "/best-places/morocco-for-water-sports",
+   "role": "list",
+   "why": "A long sandy bay with surf schools for beginners and nearby breaks for improvers."
+  },
+  {
+   "best_season": "December is cool, with sunny days in the south and cold nights in the desert and mountains.",
+   "h1": "Best Places to Visit in Morocco in December",
+   "item": "Agadir",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-december",
+   "role": "list",
+   "why": "Mild beach weather."
+  },
+  {
+   "best_season": "January is the coolest month, with sunny days in the south and snow in the High Atlas.",
+   "h1": "Best Places to Visit in Morocco in January",
+   "item": "Agadir",
+   "kind": "best-places",
+   "path": "/best-places/morocco-in-january",
+   "role": "list",
+   "why": "Mild beach weather."
+  }
+ ],
+ "name": "Agadir",
+ "osm": [
+  "relation:2529624"
+ ],
+ "path": "/places/agadir",
+ "slug": "agadir",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:36+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

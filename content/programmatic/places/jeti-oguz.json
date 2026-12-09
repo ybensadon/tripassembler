@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 22150,
+   "drive_s": 1598,
+   "iata": "IKG",
+   "lat": 42.5081,
+   "lon": 78.4078,
+   "name": "Karakol International Airport",
+   "size": "medium",
+   "straight_km": 18.1
+  },
+  {
+   "drive_m": 204262,
+   "drive_s": 13930,
+   "iata": "IKU",
+   "lat": 42.58558,
+   "lon": 76.70118,
+   "name": "Issyk-Kul International Airport",
+   "size": "large",
+   "straight_km": 125.2
+  },
+  {
+   "drive_m": 388668,
+   "drive_s": 22568,
+   "iata": "ALA",
+   "lat": 43.35427,
+   "lon": 77.04283,
+   "name": "Almaty International Airport",
+   "size": "large",
+   "straight_km": 140.2
+  }
+ ],
+ "area": "Issyk-Kul Region",
+ "country": "Kyrgyzstan",
+ "kind": "places",
+ "lat": 42.43073,
+ "lon": 78.21397,
+ "mentions": [
+  {
+   "best_season": "June to September for open mountain roads and yurt camps.",
+   "h1": "Best Places to Visit in Kyrgyzstan",
+   "item": "Jeti-Oguz",
+   "kind": "best-places",
+   "path": "/best-places/kyrgyzstan",
+   "role": "list",
+   "why": "Red rock cliffs and valleys."
+  },
+  {
+   "best_season": "December to March for snow. Mid-winter is the heart of the ski season around Karakol.",
+   "h1": "Best Places to Visit in Kyrgyzstan in Winter",
+   "item": "Jeti-Ögüz",
+   "kind": "best-places",
+   "path": "/best-places/kyrgyzstan-in-winter",
+   "role": "list",
+   "why": "Red rock formations and hot springs near Karakol."
+  }
+ ],
+ "name": "Jeti-Oguz",
+ "osm": [
+  "way:121900676"
+ ],
+ "path": "/places/jeti-oguz",
+ "slug": "jeti-oguz",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 149104,
+   "drive_s": 9724,
+   "iata": "BGO",
+   "lat": 60.2934,
+   "lon": 5.21814,
+   "name": "Bergen Airport, Flesland",
+   "size": "large",
+   "straight_km": 109.9
+  },
+  {
+   "drive_m": 249817,
+   "drive_s": 15697,
+   "iata": "FRO",
+   "lat": 61.5836,
+   "lon": 5.02472,
+   "name": "Florø Airport",
+   "size": "medium",
+   "straight_km": 124.8
+  },
+  {
+   "drive_m": 249355,
+   "drive_s": 16224,
+   "iata": "SRP",
+   "lat": 59.7919,
+   "lon": 5.34085,
+   "name": "Stord Airport, Sørstokken",
+   "size": "medium",
+   "straight_km": 146.3
+  }
+ ],
+ "area": "Vestland",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 60.87911,
+ "lon": 6.83963,
+ "mentions": [
+  {
+   "best_season": "May to September, when Viking centres and open-air museums run their full programmes.",
+   "h1": "Where to Go in Norway for Viking History",
+   "item": "Gudvangen",
+   "kind": "best-places",
+   "path": "/best-places/norway-for-history-lovers",
+   "role": "list",
+   "why": "Njardarheimr, a reconstructed Viking village at the end of the Nærøyfjord."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Things to See Between Bergen and Flam",
+   "item": "Gudvangen",
+   "kind": "between",
+   "path": "/between/bergen-and-flam",
+   "role": "stop",
+   "why": "A fjord village at the end of Nærøyfjord."
+  }
+ ],
+ "name": "Gudvangen",
+ "osm": [
+  "node:2372711321"
+ ],
+ "path": "/places/gudvangen",
+ "slug": "gudvangen",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 145162,
+   "drive_s": 8977,
+   "lat": 60.39431,
+   "lon": 5.32592,
+   "name": "Bergen",
+   "straight_km": 98.6
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "airports": [
+  {
+   "drive_m": 23734,
+   "drive_s": 1841,
+   "iata": "PEN",
+   "lat": 5.2963,
+   "lon": 100.27618,
+   "name": "Penang International Airport",
+   "size": "large",
+   "straight_km": 12.5
+  },
+  {
+   "drive_m": 128106,
+   "drive_s": 7264,
+   "iata": "AOR",
+   "lat": 6.18967,
+   "lon": 100.398,
+   "name": "Sultan Abdul Halim Airport",
+   "size": "medium",
+   "straight_km": 88.5
+  },
+  {
+   "drive_m": 233837,
+   "drive_s": 17936,
+   "iata": "LGK",
+   "lat": 6.32973,
+   "lon": 99.7287,
+   "name": "Langkawi International Airport",
+   "size": "large",
+   "straight_km": 118.1
+  }
+ ],
+ "area": "",
+ "country": "Malaysia",
+ "kind": "places",
+ "lat": 5.4065,
+ "lon": 100.25591,
+ "mentions": [
+  {
+   "best_season": "Depends on the coast; the west is driest from November to April.",
+   "h1": "Best Places in Malaysia for Couples",
+   "item": "Penang",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-couples",
+   "role": "list",
+   "why": "Street food and heritage walks."
+  },
+  {
+   "best_season": "December to February is drier on the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia for First Timers",
+   "item": "Penang",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-first-timers",
+   "role": "list",
+   "why": "Street food and old shophouses."
+  },
+  {
+   "best_season": "December is dry on the west coast and in Borneo's Sabah lowlands, while the east coast of the peninsula has its monsoon.",
+   "h1": "Best Places to Visit in Malaysia in December",
+   "item": "Penang",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-in-december",
+   "role": "list",
+   "why": "Street food and the old town of George Town."
+  },
+  {
+   "best_season": "December to February for the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia with Kids",
+   "item": "Penang",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-with-kids",
+   "role": "list",
+   "why": "Street art hunts and a national park."
+  },
+  {
+   "best_season": "November to March is dry in much of mainland Southeast Asia; Bali is driest from April to October.",
+   "h1": "Best Places in Southeast Asia for Solo Travelers",
+   "item": "Penang",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-solo-travelers",
+   "role": "list",
+   "why": "Street food and street art in a compact old town."
+  },
+  {
+   "best_season": "December to February.",
+   "h1": "Kuala Lumpur to Penang Road Trip",
+   "item": "Penang",
+   "kind": "between",
+   "path": "/between/kuala-lumpur-and-penang",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Penang",
+ "osm": [
+  "relation:11203697",
+  "relation:4445131"
+ ],
+ "path": "/places/penang",
+ "slug": "penang",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:44+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

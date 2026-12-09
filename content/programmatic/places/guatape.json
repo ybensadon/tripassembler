@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 44454,
+   "drive_s": 4750,
+   "iata": "MDE",
+   "lat": 6.16454,
+   "lon": -75.4231,
+   "name": "Jose Maria Córdova International Airport",
+   "size": "large",
+   "straight_km": 29.9
+  },
+  {
+   "drive_m": 72892,
+   "drive_s": 6791,
+   "iata": "EOH",
+   "lat": 6.21969,
+   "lon": -75.5906,
+   "name": "Enrique Olaya Herrera Airport",
+   "size": "medium",
+   "straight_km": 47.4
+  },
+  {
+   "drive_m": 289927,
+   "drive_s": 20089,
+   "iata": "MZL",
+   "lat": 5.0296,
+   "lon": -75.4647,
+   "name": "La Nubia Airport",
+   "size": "medium",
+   "straight_km": 138.1
+  }
+ ],
+ "area": "Antioquia",
+ "country": "Colombia",
+ "kind": "places",
+ "lat": 6.23422,
+ "lon": -75.16175,
+ "mentions": [
+  {
+   "best_season": "December to March is the driest time in much of the country.",
+   "h1": "Best Places to Visit in Colombia for First Timers",
+   "item": "Guatapé",
+   "kind": "best-places",
+   "path": "/best-places/colombia-for-first-timers",
+   "role": "list",
+   "why": "Bright painted houses and the El Peñol rock above a lake."
+  },
+  {
+   "best_season": "December starts the dry season in much of Colombia, with holiday lights and festivals.",
+   "h1": "Best Places to Visit in Colombia in December",
+   "item": "Guatapé",
+   "kind": "best-places",
+   "path": "/best-places/colombia-in-december",
+   "role": "list",
+   "why": "Bright houses and a big rock."
+  },
+  {
+   "best_season": "December to March.",
+   "h1": "Where to Stop Between Bogota and Medellin",
+   "item": "Guatapé",
+   "kind": "between",
+   "path": "/between/bogota-and-medellin",
+   "role": "stop",
+   "why": "Bright painted houses and El Peñol rock."
+  }
+ ],
+ "name": "Guatapé",
+ "osm": [
+  "relation:1350599"
+ ],
+ "path": "/places/guatape",
+ "slug": "guatape",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 75265,
+   "drive_s": 6987,
+   "lat": 6.26973,
+   "lon": -75.60256,
+   "name": "Medellín",
+   "straight_km": 48.9
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "airports": [
+  {
+   "drive_m": 27519,
+   "drive_s": 1930,
+   "iata": "AYQ",
+   "lat": -25.18591,
+   "lon": 130.97703,
+   "name": "Ayers Rock Connellan Airport",
+   "size": "medium",
+   "straight_km": 18.5
+  }
+ ],
+ "area": "",
+ "country": "Australia",
+ "kind": "places",
+ "lat": -25.34486,
+ "lon": 131.03252,
+ "mentions": [
+  {
+   "best_season": "September to November and March to May are comfortable in most places.",
+   "h1": "Best Places to Visit in Australia for First Timers",
+   "item": "Uluru",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-first-timers",
+   "role": "list",
+   "why": "The red centre and the great rock at sunrise and sunset."
+  },
+  {
+   "best_season": "Depends on the region: the north is best in the dry season, the south in spring and autumn.",
+   "h1": "Best Places in Australia for Nature Lovers",
+   "item": "Uluru",
+   "kind": "best-places",
+   "path": "/best-places/australia-for-nature-lovers",
+   "role": "list",
+   "why": "The great red rock at sunrise."
+  }
+ ],
+ "name": "Uluru",
+ "osm": [
+  "node:2251425855"
+ ],
+ "path": "/places/uluru",
+ "slug": "uluru",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:18+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

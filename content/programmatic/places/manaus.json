@@ -1,0 +1,58 @@
+{
+ "airports": [
+  {
+   "drive_m": 17758,
+   "drive_s": 1354,
+   "iata": "MAO",
+   "lat": -3.03861,
+   "lon": -60.0497,
+   "name": "Eduardo Gomes International Airport",
+   "size": "large",
+   "straight_km": 12.8
+  }
+ ],
+ "area": "Amazonas",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -3.13163,
+ "lon": -59.9825,
+ "mentions": [
+  {
+   "best_season": "September to November and March to May avoid the busiest peaks and much of the heat.",
+   "h1": "Best Places to Visit in Brazil for First Timers",
+   "item": "Manaus",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-first-timers",
+   "role": "list",
+   "why": "The gateway to the Amazon by river boat."
+  },
+  {
+   "best_season": "Depends on the region; the Pantanal is best from July to October.",
+   "h1": "Best Places in Brazil for Nature Lovers",
+   "item": "Amazon",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nature-lovers",
+   "role": "list",
+   "why": "The rainforest gateway."
+  }
+ ],
+ "name": "Manaus",
+ "osm": [
+  "relation:332493"
+ ],
+ "path": "/places/manaus",
+ "slug": "manaus",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:14:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

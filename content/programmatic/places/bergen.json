@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 19830,
+   "drive_s": 1709,
+   "iata": "BGO",
+   "lat": 60.2934,
+   "lon": 5.21814,
+   "name": "Bergen Airport, Flesland",
+   "size": "large",
+   "straight_km": 12.7
+  },
+  {
+   "drive_m": 171292,
+   "drive_s": 11687,
+   "iata": "SRP",
+   "lat": 59.7919,
+   "lon": 5.34085,
+   "name": "Stord Airport, Sørstokken",
+   "size": "medium",
+   "straight_km": 67.0
+  },
+  {
+   "drive_m": 229509,
+   "drive_s": 15298,
+   "iata": "HAU",
+   "lat": 59.3453,
+   "lon": 5.20836,
+   "name": "Haugesund Airport, Karmøy",
+   "size": "medium",
+   "straight_km": 116.8
+  }
+ ],
+ "area": "Vestland",
+ "country": "Norway",
+ "kind": "places",
+ "lat": 60.39431,
+ "lon": 5.32592,
+ "mentions": [
+  {
+   "best_season": "December is dark in the north with the aurora; the south has short days and Christmas markets.",
+   "h1": "Best Places to Visit in Norway in December",
+   "item": "Bergen",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-december",
+   "role": "list",
+   "why": "A gingerbread town exhibit in December and harbor lights on the old wharf."
+  },
+  {
+   "best_season": "June to August.",
+   "h1": "Best Places to Visit in Norway in Summer",
+   "item": "Bergen",
+   "kind": "best-places",
+   "path": "/best-places/norway-in-summer",
+   "role": "list",
+   "why": "A harbor city with wooden wharf buildings and fjord trips."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Things to See Between Bergen and Flam",
+   "item": "Bergen",
+   "kind": "between",
+   "path": "/between/bergen-and-flam",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "June to September, when mountain roads are open.",
+   "h1": "Places to Stop Between Oslo and Bergen",
+   "item": "Bergen",
+   "kind": "between",
+   "path": "/between/oslo-and-bergen",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Bergen",
+ "osm": [
+  "relation:404159"
+ ],
+ "path": "/places/bergen",
+ "slug": "bergen",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:47+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 167352,
+   "drive_s": 10259,
+   "lat": 60.86245,
+   "lon": 7.11374,
+   "name": "Flåm",
+   "straight_km": 110.5
+  }
+ ]
+}

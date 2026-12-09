@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 8242,
+   "drive_s": 809,
+   "iata": "HRG",
+   "lat": 27.17678,
+   "lon": 33.79669,
+   "name": "Hurghada International Airport",
+   "size": "large",
+   "straight_km": 6.1
+  },
+  {
+   "drive_m": 757275,
+   "drive_s": 32424,
+   "iata": "SSH",
+   "lat": 27.97727,
+   "lon": 34.39472,
+   "name": "Sharm El Sheikh International Airport",
+   "size": "large",
+   "straight_km": 100.7
+  },
+  {
+   "drive_m": 923432,
+   "drive_s": 43705,
+   "iata": "NUM",
+   "lat": 27.92426,
+   "lon": 35.29358,
+   "name": "Neom Bay Airport",
+   "size": "large",
+   "straight_km": 163.9
+  }
+ ],
+ "area": "Red Sea",
+ "country": "Egypt",
+ "kind": "places",
+ "lat": 27.22256,
+ "lon": 33.83071,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November for warm water without the summer heat.",
+   "h1": "Where to Go in Egypt for a Beach Holiday",
+   "item": "Hurghada",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-beaches",
+   "role": "list",
+   "why": "Easy reef trips and long beaches."
+  },
+  {
+   "best_season": "April to June and September to November for warm water and steady winds.",
+   "h1": "Best Places in Egypt for Water Sports",
+   "item": "Hurghada",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-water-sports",
+   "role": "list",
+   "why": "Reef trips and kiting."
+  }
+ ],
+ "name": "Hurghada",
+ "osm": [
+  "node:27084072"
+ ],
+ "path": "/places/hurghada",
+ "slug": "hurghada",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:39+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

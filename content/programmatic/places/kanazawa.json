@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 34816,
+   "drive_s": 2136,
+   "iata": "KMQ",
+   "lat": 36.39341,
+   "lon": 136.40689,
+   "name": "Komatsu Airport / JASDF Komatsu Air Base",
+   "size": "large",
+   "straight_km": 29.1
+  },
+  {
+   "drive_m": 66475,
+   "drive_s": 3806,
+   "iata": "TOY",
+   "lat": 36.64842,
+   "lon": 137.18736,
+   "name": "Toyama Kitokito Airport",
+   "size": "medium",
+   "straight_km": 48.3
+  },
+  {
+   "drive_m": 104351,
+   "drive_s": 6462,
+   "iata": "NTQ",
+   "lat": 37.2931,
+   "lon": 136.96201,
+   "name": "Noto Satoyama Airport",
+   "size": "medium",
+   "straight_km": 85.7
+  }
+ ],
+ "area": "",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 36.56163,
+ "lon": 136.65688,
+ "mentions": [
+  {
+   "best_season": "April to November.",
+   "h1": "What to See Between Takayama and Kanazawa",
+   "item": "Kanazawa",
+   "kind": "between",
+   "path": "/between/kanazawa-and-takayama",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and October to November.",
+   "h1": "Stops Between Tokyo and Kanazawa",
+   "item": "Kanazawa",
+   "kind": "between",
+   "path": "/between/tokyo-and-kanazawa",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Kanazawa",
+ "osm": [
+  "relation:4800041"
+ ],
+ "path": "/places/kanazawa",
+ "slug": "kanazawa",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 121082,
+   "drive_s": 6331,
+   "lat": 36.13962,
+   "lon": 137.25103,
+   "name": "Takayama",
+   "straight_km": 70.9
+  },
+  {
+   "drive_m": 259501,
+   "drive_s": 12404,
+   "lat": 35.01158,
+   "lon": 135.76814,
+   "name": "Kyoto",
+   "straight_km": 190.1
+  }
+ ]
+}

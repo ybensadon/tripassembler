@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 140309,
+   "drive_s": 6928,
+   "iata": "HKK",
+   "lat": -42.7136,
+   "lon": 170.985,
+   "name": "Hokitika Airfield",
+   "size": "medium",
+   "straight_km": 106.1
+  },
+  {
+   "drive_m": 457964,
+   "drive_s": 22178,
+   "iata": "TIU",
+   "lat": -44.3028,
+   "lon": 171.22501,
+   "name": "Timaru Airport",
+   "size": "medium",
+   "straight_km": 123.4
+  },
+  {
+   "drive_m": 291794,
+   "drive_s": 13972,
+   "iata": "WKA",
+   "lat": -44.72209,
+   "lon": 169.24629,
+   "name": "Wanaka Airport",
+   "size": "medium",
+   "straight_km": 158.1
+  }
+ ],
+ "area": "West Coast",
+ "country": "New Zealand",
+ "kind": "places",
+ "lat": -43.47574,
+ "lon": 170.19814,
+ "mentions": [
+  {
+   "best_season": "November to April.",
+   "h1": "Best Places in New Zealand for Nature Lovers",
+   "item": "Franz Josef",
+   "kind": "best-places",
+   "path": "/best-places/new-zealand-for-nature-lovers",
+   "role": "list",
+   "why": "Glaciers reaching toward rainforest."
+  },
+  {
+   "best_season": "June to August is winter, with ski fields open and crisp, clear days in the mountains.",
+   "h1": "Best Places to Visit on the South Island in Winter",
+   "item": "Franz Josef",
+   "kind": "best-places",
+   "path": "/best-places/south-island-in-winter",
+   "role": "list",
+   "why": "Glacier valley walks and heli-hikes on clear days."
+  }
+ ],
+ "name": "Franz Josef",
+ "osm": [
+  "relation:8443128"
+ ],
+ "path": "/places/franz-josef",
+ "slug": "franz-josef",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 385016,
+   "drive_s": 19130,
+   "lat": -43.53095,
+   "lon": 172.63643,
+   "name": "Christchurch",
+   "straight_km": 196.7
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 53764,
+   "drive_s": 3292,
+   "iata": "DPS",
+   "lat": -8.74841,
+   "lon": 115.16712,
+   "name": "Denpasar I Gusti Ngurah Rai International Airport",
+   "size": "large",
+   "straight_km": 41.9
+  },
+  {
+   "drive_m": 128536,
+   "drive_s": 18311,
+   "iata": "LOP",
+   "lat": -8.75996,
+   "lon": 116.27817,
+   "name": "Lombok International Airport",
+   "size": "large",
+   "straight_km": 97.2
+  }
+ ],
+ "area": "Bali",
+ "country": "Indonesia",
+ "kind": "places",
+ "lat": -8.48443,
+ "lon": 115.43867,
+ "mentions": [
+  {
+   "best_season": "April to October is the dry season, with clear evenings for sunsets.",
+   "h1": "Best Places to Visit in Bali for Couples",
+   "item": "Sidemen",
+   "kind": "best-places",
+   "path": "/best-places/bali-for-couples",
+   "role": "list",
+   "why": "A quiet valley of rice fields with views of Mount Agung."
+  },
+  {
+   "best_season": "April to October is the dry season.",
+   "h1": "Best Places to Visit in Bali Off the Beaten Track",
+   "item": "Sidemen",
+   "kind": "best-places",
+   "path": "/best-places/bali-off-the-beaten-path",
+   "role": "list",
+   "why": "Rice fields and weaving villages."
+  }
+ ],
+ "name": "Sidemen",
+ "osm": [
+  "relation:14264425"
+ ],
+ "path": "/places/sidemen",
+ "slug": "sidemen",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:16+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 7904,
+   "drive_s": 549,
+   "iata": "BUS",
+   "lat": 41.60939,
+   "lon": 41.60032,
+   "name": "Alexander Kartveli Batumi International Airport",
+   "size": "large",
+   "straight_km": 5.5
+  },
+  {
+   "drive_m": 99691,
+   "drive_s": 5794,
+   "iata": "RZV",
+   "lat": 41.17977,
+   "lon": 40.8488,
+   "name": "Rize–Artvin Airport",
+   "size": "medium",
+   "straight_km": 84.0
+  },
+  {
+   "drive_m": 123721,
+   "drive_s": 6876,
+   "iata": "KUT",
+   "lat": 42.17745,
+   "lon": 42.48535,
+   "name": "David the Builder Kutaisi International Airport",
+   "size": "large",
+   "straight_km": 91.5
+  }
+ ],
+ "area": "Autonomous Republic of Adjara",
+ "country": "Georgia",
+ "kind": "places",
+ "lat": 41.65095,
+ "lon": 41.63601,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October.",
+   "h1": "Best Places in Georgia for Couples",
+   "item": "Batumi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-couples",
+   "role": "list",
+   "why": "Black Sea evenings."
+  },
+  {
+   "best_season": "December is cold, with ski season starting in the Caucasus and mild days in Tbilisi.",
+   "h1": "Best Places to Visit in Georgia in December",
+   "item": "Batumi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-in-december",
+   "role": "list",
+   "why": "Mild weather on the Black Sea."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Visit Between Tbilisi and Batumi",
+   "item": "Batumi",
+   "kind": "between",
+   "path": "/between/tbilisi-and-batumi",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Batumi",
+ "osm": [
+  "relation:2009237"
+ ],
+ "path": "/places/batumi",
+ "slug": "batumi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:42+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 150220,
+   "drive_s": 8090,
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "straight_km": 108.6
+  }
+ ]
+}

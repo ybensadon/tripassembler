@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 1267662,
+   "drive_s": 74014,
+   "iata": "AKU",
+   "lat": 41.2625,
+   "lon": 80.2917,
+   "name": "Aksu Hongqipo Airport",
+   "size": "medium",
+   "straight_km": 112.5
+  },
+  {
+   "drive_m": 179509,
+   "drive_s": 24493,
+   "iata": "IKG",
+   "lat": 42.5081,
+   "lon": 78.4078,
+   "name": "Karakol International Airport",
+   "size": "medium",
+   "straight_km": 125.0
+  },
+  {
+   "drive_m": 463837,
+   "drive_s": 41259,
+   "iata": "YIN",
+   "lat": 43.9558,
+   "lon": 81.3303,
+   "name": "Ili Yining International Airport",
+   "size": "medium",
+   "straight_km": 225.4
+  }
+ ],
+ "area": "Issyk-Kul Region",
+ "country": "Kyrgyzstan",
+ "kind": "places",
+ "lat": 42.22665,
+ "lon": 79.88039,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather in the cities and open mountain roads.",
+   "h1": "Best Places to Visit in Central Asia",
+   "item": "Issyk-Kul",
+   "kind": "best-places",
+   "path": "/best-places/central-asia",
+   "role": "list",
+   "why": "A huge mountain lake with beaches and hot springs."
+  },
+  {
+   "best_season": "July is hot on the plains and in the cities, so the mountains and high lakes are the best places to be.",
+   "h1": "Best Places to Visit in Central Asia in July",
+   "item": "Issyk-Kul",
+   "kind": "best-places",
+   "path": "/best-places/central-asia-in-july",
+   "role": "list",
+   "why": "Beaches and mountain views."
+  },
+  {
+   "best_season": "June to September for open mountain roads and yurt camps.",
+   "h1": "Best Places to Visit in Kyrgyzstan",
+   "item": "Issyk-Kul",
+   "kind": "best-places",
+   "path": "/best-places/kyrgyzstan",
+   "role": "list",
+   "why": "A huge mountain lake with beaches."
+  }
+ ],
+ "name": "Issyk-Kul",
+ "osm": [
+  "way:27426748"
+ ],
+ "path": "/places/issyk-kul",
+ "slug": "issyk-kul",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:05:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,139 @@
+{
+ "airports": [
+  {
+   "drive_m": 20349,
+   "drive_s": 1927,
+   "iata": "DBV",
+   "lat": 42.56225,
+   "lon": 18.26554,
+   "name": "Dubrovnik Ruđer Bošković Airport",
+   "size": "large",
+   "straight_km": 17.0
+  },
+  {
+   "drive_m": 75742,
+   "drive_s": 6199,
+   "iata": "TIV",
+   "lat": 42.4047,
+   "lon": 18.7233,
+   "name": "Tivat Airport",
+   "size": "medium",
+   "straight_km": 58.3
+  },
+  {
+   "drive_m": 142901,
+   "drive_s": 8798,
+   "iata": "OMO",
+   "lat": 43.28249,
+   "lon": 17.8461,
+   "name": "Mostar International Airport",
+   "size": "large",
+   "straight_km": 73.3
+  }
+ ],
+ "area": "Dubrovnik-Neretva County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 42.6491,
+ "lon": 18.09395,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in the Balkans",
+   "item": "Dubrovnik",
+   "kind": "best-places",
+   "path": "/best-places/balkans",
+   "role": "list",
+   "why": "City walls above the sea."
+  },
+  {
+   "best_season": "May, June and September.",
+   "h1": "Best Places in Croatia for Couples",
+   "item": "Dubrovnik",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-couples",
+   "role": "list",
+   "why": "City walls at sunset."
+  },
+  {
+   "best_season": "May to June and September.",
+   "h1": "Best Places to Visit in Croatia for First Timers",
+   "item": "Dubrovnik",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-first-timers",
+   "role": "list",
+   "why": "Walls and old town."
+  },
+  {
+   "best_season": "December is quiet and cool on the coast, colder inland, with Advent markets.",
+   "h1": "Best Places to Visit in Croatia in December",
+   "item": "Dubrovnik",
+   "kind": "best-places",
+   "path": "/best-places/croatia-in-december",
+   "role": "list",
+   "why": "City walls without crowds."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Dubrovnik and Kotor",
+   "item": "Dubrovnik",
+   "kind": "between",
+   "path": "/between/dubrovnik-and-kotor",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Stop Between Split and Dubrovnik",
+   "item": "Dubrovnik",
+   "kind": "between",
+   "path": "/between/split-and-dubrovnik",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Dubrovnik",
+ "osm": [
+  "relation:8796464"
+ ],
+ "path": "/places/dubrovnik",
+ "slug": "dubrovnik",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:35+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 78442,
+   "drive_s": 6501,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 60.8
+  },
+  {
+   "drive_m": 145831,
+   "drive_s": 8996,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 80.7
+  },
+  {
+   "drive_m": 269369,
+   "drive_s": 16572,
+   "lat": 43.85707,
+   "lon": 18.41261,
+   "name": "Sarajevo",
+   "straight_km": 136.8
+  }
+ ]
+}

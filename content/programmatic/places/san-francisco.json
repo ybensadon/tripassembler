@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 32302,
+   "drive_s": 1950,
+   "iata": "OAK",
+   "lat": 37.72008,
+   "lon": -122.22118,
+   "name": "Oakland San Francisco Bay Airport",
+   "size": "large",
+   "straight_km": 18.0
+  },
+  {
+   "drive_m": 23575,
+   "drive_s": 1466,
+   "iata": "SFO",
+   "lat": 37.61981,
+   "lon": -122.37482,
+   "name": "San Francisco International Airport",
+   "size": "large",
+   "straight_km": 18.9
+  },
+  {
+   "drive_m": 40288,
+   "drive_s": 2056,
+   "iata": "SQL",
+   "lat": 37.51313,
+   "lon": -122.25084,
+   "name": "San Carlos Airport",
+   "size": "medium",
+   "straight_km": 33.5
+  }
+ ],
+ "area": "",
+ "country": "United States",
+ "kind": "places",
+ "lat": 37.78794,
+ "lon": -122.40752,
+ "mentions": [
+  {
+   "best_season": "May to October.",
+   "h1": "Places to Stop Between Portland and San Francisco",
+   "item": "San Francisco",
+   "kind": "between",
+   "path": "/between/portland-and-san-francisco",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to October for clear coast views.",
+   "h1": "San Francisco to Los Angeles Road Trip",
+   "item": "San Francisco",
+   "kind": "between",
+   "path": "/between/san-francisco-and-los-angeles",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "San Francisco to Yosemite Road Trip Stops",
+   "item": "San Francisco",
+   "kind": "between",
+   "path": "/between/san-francisco-and-yosemite",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "San Francisco",
+ "osm": [
+  "relation:111968"
+ ],
+ "path": "/places/san-francisco",
+ "slug": "san-francisco",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

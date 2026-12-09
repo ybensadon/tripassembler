@@ -14,6 +14,7 @@ the hub links and the sibling lists.
 from __future__ import annotations
 
 import json
+import math
 import os
 import re
 
@@ -734,3 +735,406 @@ def related(page):
                 have.add(path)
     return out
 
+
+# ---- Place pages: /places/<slug> -------------------------------------------------------
+# Built by scripts/programmatic/build_places.py from the verified list and route pages, reusing
+# their build-time coordinates. Getting-there data is precomputed; nothing is geocoded or routed here.
+
+PLACES_DIR = os.path.join(DATA_DIR, "places")
+PLACES_PATH = "/places"
+PLACES_LABEL = "Places to visit"
+PLACE_MIN_MENTIONS = 2
+PLACE_MIN_BLURBS = 2
+PLACE_MIN_NEARBY = 2
+PLACE_NEARBY_KM = 150.0
+PLACE_NEARBY_CAP = 6
+_place_cache = {"stamp": None, "places": None, "derived": None}
+
+
+def _place_stamp():
+    parts = []
+    if os.path.isdir(PLACES_DIR):
+        for name in sorted(os.listdir(PLACES_DIR)):
+            if name.endswith(".json"):
+                try:
+                    st = os.stat(os.path.join(PLACES_DIR, name))
+                except OSError:
+                    continue
+                parts.append((name, st.st_mtime_ns, st.st_size))
+    return (tuple(parts), _stamp())
+
+
+def load_places():
+    """{slug: place}, cached until a place or page data file changes."""
+    stamp = _place_stamp()
+    if _place_cache["stamp"] == stamp and _place_cache["places"] is not None:
+        return _place_cache["places"]
+    out = {}
+    if os.path.isdir(PLACES_DIR):
+        for name in sorted(os.listdir(PLACES_DIR)):
+            slug = name[:-5]
+            if not name.endswith(".json") or not SLUG_RE.match(slug):
+                continue
+            try:
+                with open(os.path.join(PLACES_DIR, name), encoding="utf-8") as handle:
+                    place = json.load(handle)
+            except (OSError, ValueError):
+                continue
+            if isinstance(place, dict) and place.get("kind") == "places" and place.get("slug") == slug \
+                    and _coord_ok(place):
+                out[slug] = place
+    _place_cache.update(stamp=stamp, places=out, derived=None)
+    return out
+
+
+def _km(a, b):
+    lat1, lon1, lat2, lon2 = map(math.radians, (a["lat"], a["lon"], b["lat"], b["lon"]))
+    h = math.sin((lat2 - lat1) / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin((lon2 - lon1) / 2) ** 2
+    return 6371.0 * 2 * math.asin(min(1.0, math.sqrt(h)))
+
+
+def live_mentions(place):
+    """The place's mentions on list and route pages that are live (verified) right now."""
+    live = {page["path"]: page for page in pages()}
+    return [m for m in place.get("mentions") or [] if m.get("path") in live]
+
+
+def _base_problems(place):
+    found = []
+    mentions = live_mentions(place)
+    if len(mentions) < PLACE_MIN_MENTIONS:
+        found.append(f"mentioned on fewer than {PLACE_MIN_MENTIONS} live pages")
+    if len([m for m in mentions if m.get("why")]) < PLACE_MIN_BLURBS:
+        found.append(f"fewer than {PLACE_MIN_BLURBS} descriptions")
+    if not any(a.get("drive_s") for a in place.get("airports") or []) and not place.get("towns"):
+        found.append("no road time from an airport or nearby town")
+    return found
+
+
+def _derived():
+    places = load_places()
+    if _place_cache["derived"] is not None:
+        return _place_cache["derived"]
+    base = {slug: _base_problems(p) for slug, p in places.items()}
+    good = {slug for slug in places if not base[slug]}
+
+    def near(slug, pool):
+        place = places[slug]
+        found = sorted(((round(_km(place, places[o]), 1), places[o]) for o in pool if o != slug),
+                       key=lambda pair: (pair[0], pair[1]["slug"]))
+        return [(d, o) for d, o in found if d <= PLACE_NEARBY_KM][:PLACE_NEARBY_CAP]
+
+    # A thin place is never linked, so it cannot count as a neighbour; drop places until every
+    # remaining one still has enough indexable neighbours.
+    while True:
+        lonely = {slug for slug in good if len(near(slug, good)) < PLACE_MIN_NEARBY}
+        if not lonely:
+            break
+        good -= lonely
+    nearby, problems_by = {}, {}
+    for slug in places:
+        nearby[slug] = near(slug, good)
+        found = list(base[slug])
+        if slug not in good and not found:
+            found.append(f"fewer than {PLACE_MIN_NEARBY} nearby places")
+        problems_by[slug] = found
+    by_item = {}
+    for slug, place in places.items():
+        if problems_by[slug]:
+            continue
+        for m in live_mentions(place):
+            by_item[(m["path"], slugify(m.get("item") or place["name"]))] = place
+    derived = {"problems": problems_by, "nearby": nearby, "by_item": by_item}
+    _place_cache["derived"] = derived
+    return derived
+
+
+def place_problems(place):
+    """Reasons a place page is thin (noindex, out of the sitemap, never linked). Empty means indexable."""
+    return list(_derived()["problems"].get(place.get("slug"), ["unknown place"]))
+
+
+def place_indexable(place):
+    return bool(place) and not place_problems(place)
+
+
+def places(indexable_only=True):
+    found = sorted(load_places().values(), key=lambda p: (p.get("country") or "", p["name"].lower()))
+    return [p for p in found if place_indexable(p)] if indexable_only else found
+
+
+def get_place(slug):
+    return load_places().get(slug)
+
+
+def nearby_places(place):
+    """[(km in a straight line, place)] for indexable places within PLACE_NEARBY_KM, nearest first."""
+    return list(_derived()["nearby"].get(place.get("slug")) or [])
+
+
+def place_link(page, item):
+    """Path of the indexable place page for a list place, route stop or endpoint on page, or ''."""
+    place = _derived()["by_item"].get((page.get("path"), slugify((item or {}).get("name"))))
+    return place["path"] if place else ""
+
+
+def place_breadcrumbs(place):
+    return [("Home", "/"), (PLACES_LABEL, PLACES_PATH), (place["name"], "")]
+
+
+# ---- Place pages: one best-time range, clean location line, where-to-stay links ----------
+
+_MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+                "October", "November", "December"]
+_MONTH_INDEX = {m.lower(): i + 1 for i, m in enumerate(_MONTH_NAMES)}
+_MON = "(January|February|March|April|May|June|July|August|September|October|November|December)"
+_PREFIX = r"(?:(?:late|early|mid)[ -]?)?"
+_RANGE_RE = re.compile(_PREFIX + _MON + r"\s+(?:to|through|until)\s+" + _PREFIX + _MON, re.I)
+_ONE_RE = re.compile(_MON, re.I)
+_SEASON_WORDS = {"spring": {3, 4, 5}, "summer": {6, 7, 8}, "autumn": {9, 10, 11}, "fall": {9, 10, 11},
+                 "winter": {12, 1, 2}}
+_CLAUSE_SPLIT = re.compile(r"[.;]|\bplus\b|\balso\b|\bwhile\b|\bthough\b")
+_TIME_THEMED = ("month-", "winter", "summer", "autumn", "spring")
+_SKI_RE = re.compile(r"\bski", re.I)
+_ACTIVITY_NOTES = ((_SKI_RE, "skiing"),)
+_GENERAL_CRITS = ("general", "first-timers", "route")
+
+
+def _month_span(a, b):
+    out, m = set(), a
+    while True:
+        out.add(m)
+        if m == b:
+            break
+        m = m % 12 + 1
+    return out
+
+
+def season_months(text):
+    """Months a season phrase names, with 'A to B' expanded (wrapping over December)."""
+    out, covered = set(), []
+    for m in _RANGE_RE.finditer(text or ""):
+        out |= _month_span(_MONTH_INDEX[m.group(1).lower()], _MONTH_INDEX[m.group(2).lower()])
+        covered.append(m.span())
+    for m in _ONE_RE.finditer(text or ""):
+        if not any(s <= m.start() < e for s, e in covered):
+            out.add(_MONTH_INDEX[m.group(1).lower()])
+    if not out:
+        for word, months in _SEASON_WORDS.items():
+            if re.search(r"\b" + word + r"\b", text or "", re.I):
+                out |= months
+    if re.search(r"year[- ]round|any time of year|all year", text or "", re.I):
+        out = set(range(1, 13))
+    return out
+
+
+def season_clauses(text):
+    return [c.strip(" ,") for c in _CLAUSE_SPLIT.split(text or "") if c.strip(" ,")]
+
+
+def disjoint_ranges(text):
+    """How many separate (non-touching) month ranges a text names, on the circular year."""
+    months = season_months(text)
+    if not months:
+        return 0
+    if len(months) == 12:
+        return 1
+    return sum(1 for m in months if (m - 2) % 12 + 1 not in months)
+
+
+def _season_word(months, text=""):
+    months = set(months)
+    named = [w for w in ("winter", "summer", "spring", "autumn") if re.search(r"\b" + w + r"\b", text or "", re.I)]
+    if len(named) == 1:
+        return named[0].capitalize()
+    if not months:
+        return None
+    if months <= {12, 1, 2}:
+        return "Winter"
+    if months <= {6, 7, 8}:
+        return "Summer"
+    if months <= {3, 4, 5}:
+        return "Spring"
+    if months <= {9, 10, 11}:
+        return "Autumn"
+    if len(months) == 1:
+        return _MONTH_NAMES[next(iter(months)) - 1]
+    return None
+
+
+def _page_criterion(path):
+    for page in pages(verified_only=False):
+        if page.get("path") == path:
+            return page.get("criterion") or ("route" if page.get("kind") == "between" else "general")
+    return "general"
+
+
+def season_candidates(place):
+    out = []
+    for m in live_mentions(place):
+        text = (m.get("best_season") or "").strip()
+        if not text:
+            continue
+        crit = _page_criterion(m["path"])
+        parts = season_clauses(text)
+        primary = parts[0] if parts else text
+        extra = parts[1:]
+        alt = re.split(r"\s+or\s+", primary, maxsplit=1)
+        if len(alt) == 2 and season_months(alt[1]) and not (season_months(alt[0]) & season_months(alt[1])):
+            primary, extra = alt[0].strip(" ,"), extra + [alt[1].strip(" ,")]
+        out.append({
+            "path": m["path"], "crit": crit, "text": text, "primary": primary, "extra": extra,
+            "months": frozenset(season_months(primary)),
+            "ski": bool(_SKI_RE.search(text)) or "skiing" in crit,
+            "themed": any(t in crit for t in _TIME_THEMED),
+        })
+    return out
+
+
+def place_best_time(place):
+    """{"text", "sources"}: one best-time phrase quoted from the source pages.
+
+    Seasons tied to skiing are set aside. Seasons from month-, winter- or summer-themed lists are used
+    only when no general list or route mentions the place. The remaining candidates are clustered by
+    overlapping months; the cluster most sources agree on wins, and inside it the exact month set most
+    sources share. Ties go to a general or first-timer list. The text is always a source's own words.
+    """
+    cands = season_candidates(place)
+    if not cands:
+        return {"text": "", "sources": []}
+    pool = [c for c in cands if not c["ski"]] or cands
+    pool = [c for c in pool if not c["themed"]] or pool
+    clusters = []
+    for c in pool:
+        hits = [g for g in clusters if any(c["months"] & o["months"] for o in g)]
+        merged = [c]
+        for g in hits:
+            merged += g
+            clusters.remove(g)
+        clusters.append(merged)
+
+    def rank(group):
+        return (-len(group), 0 if any(c["crit"] in ("general", "first-timers") for c in group) else 1)
+
+    win = sorted(clusters, key=rank)[0]
+    exact = {}
+    for c in win:
+        exact.setdefault(c["months"], []).append(c)
+    win = sorted(exact.values(), key=rank)[0]
+    rep = sorted(win, key=lambda c: 0 if c["crit"] in ("general", "first-timers") else 1)[0]
+    return {"text": rep["primary"], "sources": [c["path"] for c in win]}
+
+
+def place_season_conflict(place):
+    """True when the source pages give two best-time ranges that do not overlap at all."""
+    sets = [c["months"] for c in season_candidates(place) if c["months"]]
+    return any(not (a & b) for i, a in enumerate(sets) for b in sets[i + 1:])
+
+
+_THE_COUNTRIES = {"Bahamas", "Czech Republic", "Gambia", "Maldives", "Netherlands", "Philippines",
+                  "United Arab Emirates", "United Kingdom", "United States"}
+_ADMIN = r"(gun|region|county|province|district|municipality|prefecture|emirate|voivodeship|oblast|canton|department|state)"
+_PREFIXES = (r"(region of|city of|province of|county of|district of|municipality of|autonomous city of|"
+             r"autonomous region of|special region of|metropolitan city of|prefecture of|emirate of)")
+_JUNK_AREAS = {"capital district"}
+
+
+def _norm_name(text):
+    import unicodedata
+    text = unicodedata.normalize("NFKD", str(text or "")).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", text).strip()
+
+
+def clean_area(area, name, country):
+    """The admin area for a location line, or '' when it only repeats the place or the country or is junk.
+
+    Drops "Region of X" / "X County" / "X Municipality" when X is the place, an area equal to the
+    country, "Federation of <country>", "Capital District" left over from "Bogota, Capital District",
+    and the second half of slash pairs such as "Valais/Wallis".
+    """
+    area = (area or "").strip()
+    if not area:
+        return ""
+    if "/" in area:
+        area = area.split("/")[0].strip()
+    kept = []
+    nn, nc = _norm_name(name), _norm_name(country)
+    for part in [p.strip() for p in area.split(",") if p.strip()]:
+        if _norm_name(part) in _JUNK_AREAS:
+            continue
+        core = re.sub(r"^" + _PREFIXES + r"\s+", "", _norm_name(part))
+        core = re.sub(r"\s+" + _ADMIN + r"$", "", core)
+        core = re.sub(r"^" + _ADMIN + r"\s+", "", core)
+        if not core or core == nn or core == nc:
+            continue
+        if nn and re.search(r"(^| )" + re.escape(nn) + r"( |$)", core):
+            continue
+        if nc and core in ("federation of " + nc, "republic of " + nc, "kingdom of " + nc):
+            continue
+        kept.append(part)
+    return ", ".join(kept)
+
+
+def place_location_parts(place):
+    """[place name, cleaned admin area?, country with 'the' where English needs it]."""
+    country = place.get("country") or ""
+    area = clean_area(place.get("area"), place.get("name"), country)
+    if country in _THE_COUNTRIES:
+        country = "the " + country
+    return [bit for bit in (place.get("name"), area, country) if bit]
+
+
+def place_location_line(place):
+    """'Bratislava, Slovakia'."""
+    return ", ".join(place_location_parts(place))
+
+
+def place_location_tail(place):
+    """The location line without the place name, for the eyebrow above the heading."""
+    return ", ".join(place_location_parts(place)[1:])
+
+
+STAY_MATCH_KM = 30.0
+
+
+def _stay_centroid(page):
+    pts = [a for a in page.get("areas") or [] if isinstance(a.get("lat"), (int, float))]
+    if not pts:
+        return None
+    return {"lat": sum(a["lat"] for a in pts) / len(pts), "lon": sum(a["lon"] for a in pts) / len(pts)}
+
+
+def stay_place_links(page):
+    """Indexable place pages for a where-to-stay page's destination or its areas, as [(path, name)].
+
+    A match is by name, and it must be within STAY_MATCH_KM of the stay page's areas, so a namesake
+    on another continent (Granada in Nicaragua vs Spain) never links.
+    """
+    if page.get("kind") != "where-to-stay":
+        return []
+    by_slug = load_places()
+    centre = _stay_centroid(page)
+    found = []
+    cands = [(page.get("destination") or "", centre)]
+    cands += [(a.get("name") or "", a if isinstance(a.get("lat"), (int, float)) else centre)
+              for a in page.get("areas") or []]
+    for name, at in cands:
+        place = by_slug.get(slugify(name))
+        if not place or not place_indexable(place) or at is None:
+            continue
+        if _km(at, place) > STAY_MATCH_KM:
+            continue
+        if all(place["path"] != path for path, _ in found):
+            found.append((place["path"], place["name"]))
+    return found
+
+
+def place_stay_links(place):
+    """Live where-to-stay pages whose destination or areas are this place, as [(path, h1)]."""
+    if not place_indexable(place):
+        return []
+    out = []
+    for page in pages("where-to-stay"):
+        if any(path == place["path"] for path, _ in stay_place_links(page)):
+            out.append((page["path"], page["h1"]))
+    return out

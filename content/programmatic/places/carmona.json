@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 25415,
+   "drive_s": 1346,
+   "iata": "SVQ",
+   "lat": 37.418,
+   "lon": -5.89311,
+   "name": "Seville Airport",
+   "size": "large",
+   "straight_km": 23.0
+  },
+  {
+   "drive_m": 110797,
+   "drive_s": 4981,
+   "iata": "ODB",
+   "lat": 37.842,
+   "lon": -4.84888,
+   "name": "Córdoba Airport",
+   "size": "medium",
+   "straight_km": 81.0
+  },
+  {
+   "drive_m": 117614,
+   "drive_s": 5679,
+   "iata": "XRY",
+   "lat": 36.7446,
+   "lon": -6.06011,
+   "name": "Jerez Airport",
+   "size": "medium",
+   "straight_km": 89.0
+  }
+ ],
+ "area": "Andalusia",
+ "country": "Spain",
+ "kind": "places",
+ "lat": 37.47179,
+ "lon": -5.64129,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Stops Between Madrid and Seville",
+   "item": "Carmona",
+   "kind": "between",
+   "path": "/between/madrid-and-seville",
+   "role": "stop",
+   "why": "A hilltop town with Roman roots."
+  },
+  {
+   "best_season": "March to May and September to November.",
+   "h1": "Stops Between Seville and Granada",
+   "item": "Carmona",
+   "kind": "between",
+   "path": "/between/seville-and-granada",
+   "role": "stop",
+   "why": "A Roman town with a necropolis."
+  }
+ ],
+ "name": "Carmona",
+ "osm": [
+  "relation:346147"
+ ],
+ "path": "/places/carmona",
+ "slug": "carmona",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:11+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 37532,
+   "drive_s": 2157,
+   "lat": 37.38863,
+   "lon": -5.99534,
+   "name": "Seville",
+   "straight_km": 32.6
+  },
+  {
+   "drive_m": 147654,
+   "drive_s": 7430,
+   "lat": 36.74213,
+   "lon": -5.16659,
+   "name": "Ronda",
+   "straight_km": 91.4
+  },
+  {
+   "drive_m": 188830,
+   "drive_s": 9057,
+   "lat": 36.76479,
+   "lon": -4.4422,
+   "name": "Málaga",
+   "straight_km": 132.2
+  }
+ ]
+}

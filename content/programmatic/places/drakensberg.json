@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 142310,
+   "drive_s": 9614,
+   "iata": "PZB",
+   "lat": -29.649,
+   "lon": 30.3987,
+   "name": "Pietermaritzburg Airport",
+   "size": "medium",
+   "straight_km": 85.5
+  },
+  {
+   "drive_m": 242662,
+   "drive_s": 13527,
+   "iata": "DUR",
+   "lat": -29.61338,
+   "lon": 31.11794,
+   "name": "King Shaka International Airport",
+   "size": "large",
+   "straight_km": 152.6
+  },
+  {
+   "drive_m": 326024,
+   "drive_s": 17194,
+   "iata": "MGH",
+   "lat": -30.8574,
+   "lon": 30.343,
+   "name": "Margate Airport",
+   "size": "medium",
+   "straight_km": 177.3
+  }
+ ],
+ "area": "KwaZulu-Natal",
+ "country": "South Africa",
+ "kind": "places",
+ "lat": -29.41473,
+ "lon": 29.5574,
+ "mentions": [
+  {
+   "best_season": "January is summer: hot and dry in the Western Cape, green and rainy in the north.",
+   "h1": "Best Places to Visit in South Africa in January",
+   "item": "Drakensberg",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-in-january",
+   "role": "list",
+   "why": "Green mountains and trails."
+  },
+  {
+   "best_season": "April to May and September to October for lower prices and good weather.",
+   "h1": "Best Places to Visit in South Africa on a Budget",
+   "item": "Drakensberg",
+   "kind": "best-places",
+   "path": "/best-places/south-africa-on-a-budget",
+   "role": "list",
+   "why": "Hikes and camping."
+  }
+ ],
+ "name": "Drakensberg",
+ "osm": [
+  "relation:1443024"
+ ],
+ "path": "/places/drakensberg",
+ "slug": "drakensberg",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

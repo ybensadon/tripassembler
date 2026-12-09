@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 11984,
+   "drive_s": 888,
+   "iata": "ZAD",
+   "lat": 44.09699,
+   "lon": 15.35356,
+   "name": "Zadar Airport",
+   "size": "large",
+   "straight_km": 9.7
+  },
+  {
+   "drive_m": 128764,
+   "drive_s": 6178,
+   "iata": "SPU",
+   "lat": 43.5389,
+   "lon": 16.298,
+   "name": "Split Saint Jerome Airport",
+   "size": "large",
+   "straight_km": 106.8
+  },
+  {
+   "drive_m": 224033,
+   "drive_s": 12233,
+   "iata": "RJK",
+   "lat": 45.21638,
+   "lon": 14.57085,
+   "name": "Rijeka Airport",
+   "size": "large",
+   "straight_km": 133.1
+  }
+ ],
+ "area": "Zadar County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 44.11686,
+ "lon": 15.23533,
+ "mentions": [
+  {
+   "best_season": "May to June and September.",
+   "h1": "Best Places to Visit in Croatia for First Timers",
+   "item": "Zadar",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-first-timers",
+   "role": "list",
+   "why": "The Sea Organ and sunsets on the waterfront."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zadar and Split",
+   "item": "Zadar",
+   "kind": "between",
+   "path": "/between/zadar-and-split",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zagreb and Split",
+   "item": "Zadar",
+   "kind": "between",
+   "path": "/between/zagreb-and-split",
+   "role": "stop",
+   "why": "The Sea Organ and Roman forum."
+  }
+ ],
+ "name": "Zadar",
+ "osm": [
+  "relation:12597837"
+ ],
+ "path": "/places/zadar",
+ "slug": "zadar",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 157083,
+   "drive_s": 6888,
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "straight_km": 117.8
+  },
+  {
+   "drive_m": 285715,
+   "drive_s": 12253,
+   "lat": 45.8131,
+   "lon": 15.97728,
+   "name": "Zagreb",
+   "straight_km": 197.4
+  }
+ ]
+}

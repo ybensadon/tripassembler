@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 25604,
+   "drive_s": 1827,
+   "iata": "BER",
+   "lat": 52.36174,
+   "lon": 13.50234,
+   "name": "Berlin Brandenburg Airport",
+   "size": "large",
+   "straight_km": 18.8
+  },
+  {
+   "drive_m": 172773,
+   "drive_s": 6722,
+   "iata": "LEJ",
+   "lat": 51.42066,
+   "lon": 12.2327,
+   "name": "Leipzig/Halle Airport",
+   "size": "large",
+   "straight_km": 145.6
+  },
+  {
+   "drive_m": 190660,
+   "drive_s": 7836,
+   "iata": "SZZ",
+   "lat": 53.5847,
+   "lon": 14.9022,
+   "name": "Solidarity Szczecin–Goleniów Airport",
+   "size": "large",
+   "straight_km": 155.7
+  }
+ ],
+ "area": "",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 52.51739,
+ "lon": 13.39513,
+ "mentions": [
+  {
+   "best_season": "May to September for long days; December for Christmas markets.",
+   "h1": "Best Places to Visit in Germany for First Timers",
+   "item": "Berlin",
+   "kind": "best-places",
+   "path": "/best-places/germany-for-first-timers",
+   "role": "list",
+   "why": "History, museums and nightlife in the capital."
+  },
+  {
+   "best_season": "April to October for longer opening hours; memorial sites are open most of the year.",
+   "h1": "Where to Go in Germany for WW2 History",
+   "item": "Berlin",
+   "kind": "best-places",
+   "path": "/best-places/germany-for-history-lovers",
+   "role": "list",
+   "why": "The Topography of Terror, the Memorial to the Murdered Jews of Europe and the Reichstag."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Things to See Between Hamburg and Berlin",
+   "item": "Berlin",
+   "kind": "between",
+   "path": "/between/hamburg-and-berlin",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "May to October, plus December for Christmas markets.",
+   "h1": "Best Stops Between Munich and Berlin",
+   "item": "Berlin",
+   "kind": "between",
+   "path": "/between/munich-and-berlin",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Berlin",
+ "osm": [
+  "relation:62422"
+ ],
+ "path": "/places/berlin",
+ "slug": "berlin",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:48+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

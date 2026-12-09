@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 9938,
+   "drive_s": 1687,
+   "iata": "GVA",
+   "lat": 46.2381,
+   "lon": 6.10895,
+   "name": "Geneva International Airport",
+   "size": "large",
+   "straight_km": 5.0
+  },
+  {
+   "drive_m": 38176,
+   "drive_s": 1981,
+   "iata": "NCY",
+   "lat": 45.92895,
+   "lon": 6.0987,
+   "name": "Annecy Meythet airport",
+   "size": "medium",
+   "straight_km": 30.6
+  },
+  {
+   "drive_m": 85593,
+   "drive_s": 4284,
+   "iata": "CMF",
+   "lat": 45.6381,
+   "lon": 5.88023,
+   "name": "Chambéry Aix les Bains airport",
+   "size": "medium",
+   "straight_km": 66.0
+  }
+ ],
+ "area": "",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 46.20176,
+ "lon": 6.1466,
+ "mentions": [
+  {
+   "best_season": "June to September for mountains; December to March for snow.",
+   "h1": "Best Places to Visit in Switzerland for First Timers",
+   "item": "Geneva",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-for-first-timers",
+   "role": "list",
+   "why": "Lake Geneva, the Jet d'Eau and an easy old town."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Things to Do Between Zermatt and Geneva",
+   "item": "Geneva",
+   "kind": "between",
+   "path": "/between/geneva-and-zermatt",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Geneva",
+ "osm": [
+  "relation:1685488"
+ ],
+ "path": "/places/geneva",
+ "slug": "geneva",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 233526,
+   "drive_s": 10553,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 126.5
+  },
+  {
+   "drive_m": 216421,
+   "drive_s": 9366,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 141.8
+  },
+  {
+   "drive_m": 265497,
+   "drive_s": 10975,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 190.1
+  }
+ ]
+}

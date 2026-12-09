@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 142888,
+   "drive_s": 8440,
+   "iata": "ZAD",
+   "lat": 44.09699,
+   "lon": 15.35356,
+   "name": "Zadar Airport",
+   "size": "large",
+   "straight_km": 86.1
+  },
+  {
+   "drive_m": 130583,
+   "drive_s": 10135,
+   "iata": "RJK",
+   "lat": 45.21638,
+   "lon": 14.57085,
+   "name": "Rijeka Airport",
+   "size": "large",
+   "straight_km": 89.8
+  },
+  {
+   "drive_m": 156306,
+   "drive_s": 10034,
+   "iata": "ZAG",
+   "lat": 45.7429,
+   "lon": 16.0688,
+   "name": "Zagreb Franjo Tuđman International Airport",
+   "size": "large",
+   "straight_km": 105.9
+  }
+ ],
+ "area": "Lika-Senj County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 44.8523,
+ "lon": 15.59035,
+ "mentions": [
+  {
+   "best_season": "May, June and September.",
+   "h1": "Best Places in Croatia for Couples",
+   "item": "Plitvice Lakes National Park",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-couples",
+   "role": "list",
+   "why": "Lakes and waterfalls."
+  },
+  {
+   "best_season": "May to June and September.",
+   "h1": "Best Places to Visit in Croatia for First Timers",
+   "item": "Plitvice Lakes National Park",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-first-timers",
+   "role": "list",
+   "why": "Lakes and waterfalls on wooden boardwalks."
+  },
+  {
+   "best_season": "December is quiet and cool on the coast, colder inland, with Advent markets.",
+   "h1": "Best Places to Visit in Croatia in December",
+   "item": "Plitvice Lakes National Park",
+   "kind": "best-places",
+   "path": "/best-places/croatia-in-december",
+   "role": "list",
+   "why": "Frozen waterfalls."
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Zagreb and Split",
+   "item": "Plitvice Lakes National Park",
+   "kind": "between",
+   "path": "/between/zagreb-and-split",
+   "role": "stop",
+   "why": "Lakes and waterfalls on boardwalks."
+  }
+ ],
+ "name": "Plitvice Lakes National Park",
+ "osm": [
+  "relation:10047860"
+ ],
+ "path": "/places/plitvice-lakes-national-park",
+ "slug": "plitvice-lakes-national-park",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:03+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 143755,
+   "drive_s": 8954,
+   "lat": 44.11686,
+   "lon": 15.23533,
+   "name": "Zadar",
+   "straight_km": 86.5
+  },
+  {
+   "drive_m": 146760,
+   "drive_s": 9902,
+   "lat": 45.8131,
+   "lon": 15.97728,
+   "name": "Zagreb",
+   "straight_km": 111.0
+  },
+  {
+   "drive_m": 248403,
+   "drive_s": 13322,
+   "lat": 46.05003,
+   "lon": 14.50693,
+   "name": "Ljubljana",
+   "straight_km": 157.7
+  }
+ ]
+}

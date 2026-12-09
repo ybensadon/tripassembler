@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 27053,
+   "drive_s": 2105,
+   "iata": "SZB",
+   "lat": 3.13058,
+   "lon": 101.549,
+   "name": "Sultan Abdul Aziz Shah International Airport",
+   "size": "large",
+   "straight_km": 16.3
+  },
+  {
+   "drive_m": 57732,
+   "drive_s": 3688,
+   "iata": "KUL",
+   "lat": 2.74558,
+   "lon": 101.71,
+   "name": "Kuala Lumpur International Airport",
+   "size": "large",
+   "straight_km": 45.2
+  },
+  {
+   "drive_m": 138790,
+   "drive_s": 6248,
+   "iata": "MKZ",
+   "lat": 2.26561,
+   "lon": 102.25278,
+   "name": "Malacca International Airport",
+   "size": "medium",
+   "straight_km": 116.4
+  }
+ ],
+ "area": "",
+ "country": "Malaysia",
+ "kind": "places",
+ "lat": 3.1517,
+ "lon": 101.69424,
+ "mentions": [
+  {
+   "best_season": "December to February is drier on the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia for First Timers",
+   "item": "Kuala Lumpur",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-first-timers",
+   "role": "list",
+   "why": "The towers, food courts and Batu Caves."
+  },
+  {
+   "best_season": "December is dry on the west coast and in Borneo's Sabah lowlands, while the east coast of the peninsula has its monsoon.",
+   "h1": "Best Places to Visit in Malaysia in December",
+   "item": "Kuala Lumpur",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-in-december",
+   "role": "list",
+   "why": "Christmas lights in the malls and markets."
+  },
+  {
+   "best_season": "December to February for the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia with Kids",
+   "item": "Kuala Lumpur",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-with-kids",
+   "role": "list",
+   "why": "An aquarium, bird park and the towers."
+  },
+  {
+   "best_season": "Year-round; plan around the wet seasons, which vary across the region.",
+   "h1": "Best Places in Southeast Asia for Digital Nomads",
+   "item": "Kuala Lumpur",
+   "kind": "best-places",
+   "path": "/best-places/southeast-asia-for-digital-nomads",
+   "role": "list",
+   "why": "A modern city with fast connections."
+  },
+  {
+   "best_season": "December to February.",
+   "h1": "Kuala Lumpur to Penang Road Trip",
+   "item": "Kuala Lumpur",
+   "kind": "between",
+   "path": "/between/kuala-lumpur-and-penang",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Kuala Lumpur",
+ "osm": [
+  "relation:2939672"
+ ],
+ "path": "/places/kuala-lumpur",
+ "slug": "kuala-lumpur",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:02:10+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 19524,
+   "drive_s": 1199,
+   "iata": "CTU",
+   "lat": 30.55826,
+   "lon": 103.94597,
+   "name": "Chengdu Shuangliu International Airport",
+   "size": "large",
+   "straight_km": 15.9
+  },
+  {
+   "drive_m": 64500,
+   "drive_s": 2992,
+   "iata": "TFU",
+   "lat": 30.31252,
+   "lon": 104.44128,
+   "name": "Chengdu Tianfu International Airport",
+   "size": "large",
+   "straight_km": 52.9
+  },
+  {
+   "drive_m": 127749,
+   "drive_s": 5577,
+   "iata": "MIG",
+   "lat": 31.4281,
+   "lon": 104.741,
+   "name": "Mianyang Nanjiao Airport",
+   "size": "medium",
+   "straight_km": 107.1
+  }
+ ],
+ "area": "Sichuan",
+ "country": "China",
+ "kind": "places",
+ "lat": 30.65987,
+ "lon": 104.06332,
+ "mentions": [
+  {
+   "best_season": "April to May and September to October for mild weather in most regions.",
+   "h1": "Best Places to Visit in China for First Timers",
+   "item": "Chengdu",
+   "kind": "best-places",
+   "path": "/best-places/china-for-first-timers",
+   "role": "list",
+   "why": "Giant pandas and fiery Sichuan cooking."
+  },
+  {
+   "best_season": "Spring and autumn for comfortable street-food walks.",
+   "h1": "Best Places to Visit in China for Food",
+   "item": "Chengdu",
+   "kind": "best-places",
+   "path": "/best-places/china-for-foodies",
+   "role": "list",
+   "why": "Sichuan hot pot, mapo tofu and dan dan noodles at the source."
+  },
+  {
+   "best_season": "April to May and September to October.",
+   "h1": "Best Places to Visit in China on a Budget",
+   "item": "Chengdu",
+   "kind": "best-places",
+   "path": "/best-places/china-on-a-budget",
+   "role": "list",
+   "why": "Pandas, teahouses and cheap food."
+  }
+ ],
+ "name": "Chengdu",
+ "osm": [
+  "relation:2110264"
+ ],
+ "path": "/places/chengdu",
+ "slug": "chengdu",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

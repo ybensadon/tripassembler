@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 40186,
+   "drive_s": 2222,
+   "iata": "NAV",
+   "lat": 38.7719,
+   "lon": 34.5345,
+   "name": "Nevşehir Kapadokya Airport",
+   "size": "large",
+   "straight_km": 29.4
+  },
+  {
+   "drive_m": 78256,
+   "drive_s": 4104,
+   "iata": "ASR",
+   "lat": 38.7704,
+   "lon": 35.4954,
+   "name": "Kayseri Erkilet International Airport",
+   "size": "large",
+   "straight_km": 59.5
+  },
+  {
+   "drive_m": 250807,
+   "drive_s": 10815,
+   "iata": "COV",
+   "lat": 36.89148,
+   "lon": 35.07124,
+   "name": "Çukurova International Airport",
+   "size": "large",
+   "straight_km": 195.8
+  }
+ ],
+ "area": "Central Anatolia Region",
+ "country": "Turkey",
+ "kind": "places",
+ "lat": 38.64209,
+ "lon": 34.82962,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for warm days without the peak heat.",
+   "h1": "Best Places to Visit in Turkey for Couples",
+   "item": "Göreme",
+   "kind": "best-places",
+   "path": "/best-places/turkey-for-couples",
+   "role": "list",
+   "why": "Cappadocia's hot-air balloons at sunrise and cave hotels."
+  },
+  {
+   "best_season": "December to February is cold inland with snow, and mild on the south coast.",
+   "h1": "Best Places to Visit in Turkey in Winter",
+   "item": "Cappadocia",
+   "kind": "best-places",
+   "path": "/best-places/turkey-in-winter",
+   "role": "list",
+   "why": "Snow on fairy chimneys."
+  },
+  {
+   "best_season": "May, June and September bring warm sea water without the peak summer heat.",
+   "h1": "Best Places to Visit in Turkey with Kids",
+   "item": "Cappadocia",
+   "kind": "best-places",
+   "path": "/best-places/turkey-with-kids",
+   "role": "list",
+   "why": "Cave rooms, fairy chimneys and morning balloons that children remember."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Where to Stop Between Cappadocia and Antalya",
+   "item": "Cappadocia",
+   "kind": "between",
+   "path": "/between/antalya-and-cappadocia",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and September to October for mild weather.",
+   "h1": "Where to Stop Between Istanbul and Cappadocia",
+   "item": "Göreme",
+   "kind": "between",
+   "path": "/between/istanbul-and-cappadocia",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Cappadocia",
+ "osm": [
+  "relation:1774221"
+ ],
+ "path": "/places/cappadocia",
+ "slug": "cappadocia",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

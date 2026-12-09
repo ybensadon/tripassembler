@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 50793,
+   "drive_s": 2923,
+   "iata": "TSF",
+   "lat": 45.6484,
+   "lon": 12.1944,
+   "name": "Treviso Airport",
+   "size": "large",
+   "straight_km": 36.3
+  },
+  {
+   "drive_m": 45524,
+   "drive_s": 2510,
+   "iata": "VCE",
+   "lat": 45.5053,
+   "lon": 12.3519,
+   "name": "Venice Marco Polo Airport",
+   "size": "large",
+   "straight_km": 37.5
+  },
+  {
+   "drive_m": 104158,
+   "drive_s": 5212,
+   "iata": "VRN",
+   "lat": 45.39496,
+   "lon": 10.8873,
+   "name": "Verona Villafranca Valerio Catullo Airport",
+   "size": "large",
+   "straight_km": 78.7
+  }
+ ],
+ "area": "Veneto",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 45.39844,
+ "lon": 11.89568,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Places to Stop Between Florence and Venice",
+   "item": "Padua",
+   "kind": "between",
+   "path": "/between/florence-and-venice",
+   "role": "stop",
+   "why": "Frescoes and a big square."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Milan to Venice Road Trip",
+   "item": "Padua",
+   "kind": "between",
+   "path": "/between/milan-and-venice",
+   "role": "stop",
+   "why": "Giotto's frescoes in the Scrovegni Chapel."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "What to See Between Verona and Venice",
+   "item": "Padua",
+   "kind": "between",
+   "path": "/between/venice-and-verona",
+   "role": "stop",
+   "why": "Giotto's frescoes."
+  }
+ ],
+ "name": "Padua",
+ "osm": [
+  "relation:44836"
+ ],
+ "path": "/places/padua",
+ "slug": "padua",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:21+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 39998,
+   "drive_s": 2330,
+   "lat": 45.43719,
+   "lon": 12.33459,
+   "name": "Venice",
+   "straight_km": 34.5
+  },
+  {
+   "drive_m": 93571,
+   "drive_s": 4332,
+   "lat": 45.4425,
+   "lon": 10.98574,
+   "name": "Verona",
+   "straight_km": 71.2
+  },
+  {
+   "drive_m": 217734,
+   "drive_s": 9052,
+   "lat": 43.7698,
+   "lon": 11.25564,
+   "name": "Florence",
+   "straight_km": 188.1
+  }
+ ]
+}

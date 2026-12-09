@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 16967,
+   "drive_s": 1356,
+   "iata": "PQC",
+   "lat": 10.16978,
+   "lon": 103.99353,
+   "name": "Phú Quốc International Airport",
+   "size": "large",
+   "straight_km": 6.9
+  },
+  {
+   "drive_m": 215558,
+   "drive_s": 41939,
+   "iata": "KOS",
+   "lat": 10.57056,
+   "lon": 103.63207,
+   "name": "Sihanouk International Airport",
+   "size": "large",
+   "straight_km": 56.5
+  },
+  {
+   "drive_m": 329239,
+   "drive_s": 49282,
+   "iata": "DSY",
+   "lat": 10.91424,
+   "lon": 103.22665,
+   "name": "Dara Sakor International Airport",
+   "size": "large",
+   "straight_km": 115.0
+  }
+ ],
+ "area": "An Giang Province",
+ "country": "Vietnam",
+ "kind": "places",
+ "lat": 10.22879,
+ "lon": 104.01436,
+ "mentions": [
+  {
+   "best_season": "February to August for the central coast; November to April for the south.",
+   "h1": "Best Places in Vietnam for Beaches",
+   "item": "Phu Quoc",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-for-beaches",
+   "role": "list",
+   "why": "Island beaches with calm water on the west coast."
+  },
+  {
+   "best_season": "February to April is mild and mostly dry across much of the country, which suits children.",
+   "h1": "Best Places to Visit in Vietnam with Kids",
+   "item": "Phu Quoc",
+   "kind": "best-places",
+   "path": "/best-places/vietnam-with-kids",
+   "role": "list",
+   "why": "Calm water, long beaches and resorts with pools for slower family days."
+  }
+ ],
+ "name": "Phu Quoc",
+ "osm": [
+  "relation:7135978"
+ ],
+ "path": "/places/phu-quoc",
+ "slug": "phu-quoc",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:15:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 235124,
+   "drive_s": 43017,
+   "lat": 11.57304,
+   "lon": 104.85781,
+   "name": "Phnom Penh",
+   "straight_km": 175.6
+  }
+ ]
+}

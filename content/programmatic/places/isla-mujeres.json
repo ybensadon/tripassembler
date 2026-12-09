@@ -1,0 +1,72 @@
+{
+ "airports": [
+  {
+   "iata": "CUN",
+   "lat": 21.04082,
+   "lon": -86.87347,
+   "name": "Cancún International Airport",
+   "size": "large",
+   "straight_km": 26.1
+  },
+  {
+   "iata": "CZM",
+   "lat": 20.51492,
+   "lon": -86.92854,
+   "name": "Cozumel International Airport",
+   "size": "large",
+   "straight_km": 82.8
+  },
+  {
+   "iata": "TQO",
+   "lat": 20.1721,
+   "lon": -87.66027,
+   "name": "Felipe Carrillo Puerto International Airport Tulum",
+   "size": "large",
+   "straight_km": 152.6
+  }
+ ],
+ "area": "Quintana Roo",
+ "country": "Mexico",
+ "kind": "places",
+ "lat": 21.23719,
+ "lon": -86.735,
+ "mentions": [
+  {
+   "best_season": "November to April is dry season on most coasts.",
+   "h1": "Best Places in Mexico for Beaches",
+   "item": "Isla Mujeres",
+   "kind": "best-places",
+   "path": "/best-places/mexico-for-beaches",
+   "role": "list",
+   "why": "Calm Caribbean water."
+  },
+  {
+   "best_season": "November to April is the dry season for most of the country.",
+   "h1": "Best Places to Visit in Mexico with Kids",
+   "item": "Isla Mujeres",
+   "kind": "best-places",
+   "path": "/best-places/mexico-with-kids",
+   "role": "list",
+   "why": "Small, calm and easy to get around by golf cart."
+  }
+ ],
+ "name": "Isla Mujeres",
+ "osm": [
+  "relation:10525366"
+ ],
+ "path": "/places/isla-mujeres",
+ "slug": "isla-mujeres",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

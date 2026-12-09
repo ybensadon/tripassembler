@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 113934,
+   "drive_s": 11908,
+   "iata": "CFU",
+   "lat": 39.60145,
+   "lon": 19.91218,
+   "name": "Corfu Ioannis Kapodistrias International Airport",
+   "size": "large",
+   "straight_km": 20.3
+  },
+  {
+   "drive_m": 135364,
+   "drive_s": 8816,
+   "iata": "IOA",
+   "lat": 39.6964,
+   "lon": 20.8225,
+   "name": "Ioannina King Pyrrhus National Airport",
+   "size": "medium",
+   "straight_km": 70.5
+  },
+  {
+   "drive_m": 143336,
+   "drive_s": 9893,
+   "iata": "PVK",
+   "lat": 38.9255,
+   "lon": 20.7653,
+   "name": "Aktion National Airport",
+   "size": "medium",
+   "straight_km": 114.5
+  }
+ ],
+ "area": "Vlorë County",
+ "country": "Albania",
+ "kind": "places",
+ "lat": 39.77014,
+ "lon": 20.00379,
+ "mentions": [
+  {
+   "best_season": "June and September for warm water and fewer crowds.",
+   "h1": "Best Places in Albania for Beaches",
+   "item": "Ksamil",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-beaches",
+   "role": "list",
+   "why": "Clear water and small islands."
+  },
+  {
+   "best_season": "June to September for beach clubs; Tirana is lively all year.",
+   "h1": "Best Places in Albania for Nightlife",
+   "item": "Ksamil",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-nightlife",
+   "role": "list",
+   "why": "Summer beach bars."
+  },
+  {
+   "best_season": "June to August is hot and sunny; the mountains stay cooler.",
+   "h1": "Best Places to Visit in Albania in Summer",
+   "item": "Ksamil",
+   "kind": "best-places",
+   "path": "/best-places/albania-in-summer",
+   "role": "list",
+   "why": "Clear water and islands."
+  },
+  {
+   "best_season": "June and September for warm sea with fewer crowds than August.",
+   "h1": "Best Places to Visit on the Albanian Riviera",
+   "item": "Ksamil",
+   "kind": "best-places",
+   "path": "/best-places/albanian-riviera",
+   "role": "list",
+   "why": "Small islands and clear water a short swim from the shore."
+  }
+ ],
+ "name": "Ksamil",
+ "osm": [
+  "relation:1255537"
+ ],
+ "path": "/places/ksamil",
+ "slug": "ksamil",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 191696,
+   "drive_s": 13100,
+   "lat": 40.70186,
+   "lon": 19.95808,
+   "name": "Berat",
+   "straight_km": 103.7
+  },
+  {
+   "drive_m": 246362,
+   "drive_s": 13599,
+   "lat": 39.70702,
+   "lon": 21.62794,
+   "name": "Meteora",
+   "straight_km": 139.0
+  },
+  {
+   "drive_m": 2718400,
+   "drive_s": 105683,
+   "lat": 40.15222,
+   "lon": 18.22606,
+   "name": "Lecce",
+   "straight_km": 157.4
+  }
+ ]
+}

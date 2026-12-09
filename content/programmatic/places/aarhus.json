@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 41197,
+   "drive_s": 2422,
+   "iata": "AAR",
+   "lat": 56.30333,
+   "lon": 10.61829,
+   "name": "Aarhus Airport",
+   "size": "large",
+   "straight_km": 30.3
+  },
+  {
+   "drive_m": 85057,
+   "drive_s": 4819,
+   "iata": "KRP",
+   "lat": 56.29714,
+   "lon": 9.10431,
+   "name": "Midtjyllands Airport / Air Base Karup",
+   "size": "medium",
+   "straight_km": 70.5
+  },
+  {
+   "drive_m": 144584,
+   "drive_s": 6036,
+   "iata": "ODE",
+   "lat": 55.47531,
+   "lon": 10.32721,
+   "name": "Odense Hans Christian Andersen Airport",
+   "size": "large",
+   "straight_km": 75.3
+  }
+ ],
+ "area": "Central Denmark Region",
+ "country": "Denmark",
+ "kind": "places",
+ "lat": 56.14963,
+ "lon": 10.2134,
+ "mentions": [
+  {
+   "best_season": "Year-round in the cities; summer for festivals.",
+   "h1": "Best Places in Denmark for Nightlife",
+   "item": "Aarhus",
+   "kind": "best-places",
+   "path": "/best-places/denmark-for-nightlife",
+   "role": "list",
+   "why": "A student city with bars and clubs."
+  },
+  {
+   "best_season": "December to February. Days are short, and December brings Christmas markets.",
+   "h1": "Best Places to Visit in Denmark in Winter",
+   "item": "Aarhus",
+   "kind": "best-places",
+   "path": "/best-places/denmark-in-winter",
+   "role": "list",
+   "why": "Den Gamle By's old-town Christmas and the ARoS art museum."
+  }
+ ],
+ "name": "Aarhus",
+ "osm": [
+  "node:26559213"
+ ],
+ "path": "/places/aarhus",
+ "slug": "aarhus",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 302927,
+   "drive_s": 12062,
+   "lat": 55.6761,
+   "lon": 12.56861,
+   "name": "Copenhagen",
+   "straight_km": 155.9
+  }
+ ]
+}

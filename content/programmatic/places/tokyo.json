@@ -1,0 +1,105 @@
+{
+ "airports": [
+  {
+   "drive_m": 17331,
+   "drive_s": 1233,
+   "iata": "HND",
+   "lat": 35.54968,
+   "lon": 139.78696,
+   "name": "Tokyo Haneda International Airport",
+   "size": "large",
+   "straight_km": 14.3
+  },
+  {
+   "drive_m": 71594,
+   "drive_s": 3799,
+   "iata": "NRT",
+   "lat": 35.76858,
+   "lon": 140.38871,
+   "name": "Narita International Airport",
+   "size": "large",
+   "straight_km": 57.3
+  },
+  {
+   "drive_m": 96185,
+   "drive_s": 5608,
+   "iata": "IBR",
+   "lat": 36.18146,
+   "lon": 140.41443,
+   "name": "Ibaraki Airport",
+   "size": "large",
+   "straight_km": 81.1
+  }
+ ],
+ "area": "",
+ "country": "Japan",
+ "kind": "places",
+ "lat": 35.67686,
+ "lon": 139.76389,
+ "mentions": [
+  {
+   "best_season": "April to June and October to November.",
+   "h1": "Stops Between Tokyo and Kanazawa",
+   "item": "Tokyo",
+   "kind": "between",
+   "path": "/between/tokyo-and-kanazawa",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and October to November for blossoms or autumn color.",
+   "h1": "Places to Stop Between Tokyo and Kyoto",
+   "item": "Tokyo",
+   "kind": "between",
+   "path": "/between/tokyo-and-kyoto",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "April to June and October to November.",
+   "h1": "Tokyo to Nikko Road Trip",
+   "item": "Tokyo",
+   "kind": "between",
+   "path": "/between/tokyo-and-nikko",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "March to May and October to November.",
+   "h1": "Places to Stop Between Tokyo and Osaka",
+   "item": "Tokyo",
+   "kind": "between",
+   "path": "/between/tokyo-and-osaka",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Tokyo",
+ "osm": [
+  "relation:1543125"
+ ],
+ "path": "/places/tokyo",
+ "slug": "tokyo",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 136564,
+   "drive_s": 7094,
+   "lat": 36.71976,
+   "lon": 139.69814,
+   "name": "Nikko",
+   "straight_km": 116.1
+  }
+ ]
+}

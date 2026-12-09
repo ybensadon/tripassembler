@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 226529,
+   "drive_s": 18298,
+   "iata": "BWK",
+   "lat": 43.28445,
+   "lon": 16.67836,
+   "name": "Brač Airport",
+   "size": "medium",
+   "straight_km": 42.4
+  },
+  {
+   "drive_m": 252201,
+   "drive_s": 15491,
+   "iata": "SPU",
+   "lat": 43.5389,
+   "lon": 16.298,
+   "name": "Split Saint Jerome Airport",
+   "size": "large",
+   "straight_km": 82.9
+  },
+  {
+   "drive_m": 148693,
+   "drive_s": 11616,
+   "iata": "OMO",
+   "lat": 43.28249,
+   "lon": 17.8461,
+   "name": "Mostar International Airport",
+   "size": "large",
+   "straight_km": 84.6
+  }
+ ],
+ "area": "Dubrovnik-Neretva County",
+ "country": "Croatia",
+ "kind": "places",
+ "lat": 42.94378,
+ "lon": 16.91348,
+ "mentions": [
+  {
+   "best_season": "June to September for swimming. Late May and early October are quieter and still warm.",
+   "h1": "Best Places to Visit in Croatia for Beaches",
+   "item": "Korčula",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-beaches",
+   "role": "list",
+   "why": "A walled town with swimming spots a short walk away."
+  },
+  {
+   "best_season": "May, June and September.",
+   "h1": "Best Places in Croatia for Couples",
+   "item": "Korčula",
+   "kind": "best-places",
+   "path": "/best-places/croatia-for-couples",
+   "role": "list",
+   "why": "A walled island town."
+  }
+ ],
+ "name": "Korčula",
+ "osm": [
+  "relation:6114785"
+ ],
+ "path": "/places/korcula",
+ "slug": "korcula",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 239202,
+   "drive_s": 14745,
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "straight_km": 73.9
+  },
+  {
+   "drive_m": 151623,
+   "drive_s": 11814,
+   "lat": 43.34359,
+   "lon": 17.80766,
+   "name": "Mostar",
+   "straight_km": 85.1
+  },
+  {
+   "drive_m": 147657,
+   "drive_s": 11363,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 101.7
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "airports": [
+  {
+   "drive_m": 72236,
+   "drive_s": 3812,
+   "iata": "OGZ",
+   "lat": 43.2051,
+   "lon": 44.6066,
+   "name": "Vladikavkaz Beslan International Airport",
+   "size": "medium",
+   "straight_km": 60.9
+  },
+  {
+   "drive_m": 99906,
+   "drive_s": 5309,
+   "iata": "IGT",
+   "lat": 43.32327,
+   "lon": 45.01257,
+   "name": "Magas Airport",
+   "size": "medium",
+   "straight_km": 79.9
+  },
+  {
+   "drive_m": 168806,
+   "drive_s": 10330,
+   "iata": "TBS",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "name": "Tbilisi International Airport",
+   "size": "large",
+   "straight_km": 113.0
+  }
+ ],
+ "area": "Mtskheta-Mtianeti",
+ "country": "Georgia",
+ "kind": "places",
+ "lat": 42.65799,
+ "lon": 44.64081,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October.",
+   "h1": "Best Places in Georgia for Couples",
+   "item": "Kazbegi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-couples",
+   "role": "list",
+   "why": "A mountain church."
+  },
+  {
+   "best_season": "July to September for high Caucasus trails. June and October suit lower routes.",
+   "h1": "Best Places in Georgia for Hiking",
+   "item": "Stepantsminda",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-hikers",
+   "role": "list",
+   "why": "The Gergeti Trinity Church walk under Mount Kazbek."
+  },
+  {
+   "best_season": "June to September for the high mountains; May and October for the lowlands.",
+   "h1": "Best Places in Georgia for Nature Lovers",
+   "item": "Kazbegi",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-nature-lovers",
+   "role": "list",
+   "why": "Mount Kazbek and valley walks."
+  },
+  {
+   "best_season": "June to September; snow can close the pass in winter.",
+   "h1": "Stops Between Tbilisi and Kazbegi",
+   "item": "Kazbegi",
+   "kind": "between",
+   "path": "/between/tbilisi-and-kazbegi",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Kazbegi",
+ "osm": [
+  "relation:15904860"
+ ],
+ "path": "/places/kazbegi",
+ "slug": "kazbegi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 152220,
+   "drive_s": 9044,
+   "lat": 41.69346,
+   "lon": 44.80145,
+   "name": "Tbilisi",
+   "straight_km": 108.1
+  },
+  {
+   "drive_m": 321446,
+   "drive_s": 16788,
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "straight_km": 168.2
+  }
+ ]
+}

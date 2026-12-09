@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 15015,
+   "drive_s": 2746,
+   "iata": "GHV",
+   "lat": 45.70558,
+   "lon": 25.52287,
+   "name": "Brașov-Ghimbav International Airport",
+   "size": "large",
+   "straight_km": 9.0
+  },
+  {
+   "drive_m": 146471,
+   "drive_s": 9750,
+   "iata": "SBZ",
+   "lat": 45.78584,
+   "lon": 24.08667,
+   "name": "Sibiu International Airport",
+   "size": "large",
+   "straight_km": 119.2
+  },
+  {
+   "drive_m": 153521,
+   "drive_s": 9590,
+   "iata": "OTP",
+   "lat": 44.57179,
+   "lon": 26.10328,
+   "name": "Bucharest Henri Coandă International Airport",
+   "size": "large",
+   "straight_km": 126.2
+  }
+ ],
+ "area": "",
+ "country": "Romania",
+ "kind": "places",
+ "lat": 45.65251,
+ "lon": 25.61057,
+ "mentions": [
+  {
+   "best_season": "December to February is cold, with snow in the mountains and festive markets in the cities.",
+   "h1": "Best Places to Visit in Eastern Europe in Winter",
+   "item": "Brasov",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-in-winter",
+   "role": "list",
+   "why": "Mountains and a medieval center."
+  },
+  {
+   "best_season": "December to February for snow in the Carpathians and Christmas markets.",
+   "h1": "Best Places to Visit in Romania in Winter",
+   "item": "Brașov",
+   "kind": "best-places",
+   "path": "/best-places/romania-in-winter",
+   "role": "list",
+   "why": "A medieval center under snowy hills."
+  },
+  {
+   "best_season": "May to October; December for snow.",
+   "h1": "Where to Stop Between Bucharest and Brasov",
+   "item": "Brașov",
+   "kind": "between",
+   "path": "/between/bucharest-and-brasov",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Brașov",
+ "osm": [
+  "relation:10367676"
+ ],
+ "path": "/places/brasov",
+ "slug": "brasov",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:48+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 181499,
+   "drive_s": 9813,
+   "lat": 44.43614,
+   "lon": 26.10268,
+   "name": "Bucharest",
+   "straight_km": 140.7
+  }
+ ]
+}

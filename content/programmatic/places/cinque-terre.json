@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 116184,
+   "drive_s": 7047,
+   "iata": "PSA",
+   "lat": 43.6839,
+   "lon": 10.3927,
+   "name": "Pisa International Airport",
+   "size": "large",
+   "straight_km": 73.1
+  },
+  {
+   "drive_m": 111708,
+   "drive_s": 6811,
+   "iata": "GOA",
+   "lat": 44.41204,
+   "lon": 8.84073,
+   "name": "Genoa Cristoforo Colombo Airport",
+   "size": "large",
+   "straight_km": 76.6
+  },
+  {
+   "drive_m": 144159,
+   "drive_s": 8116,
+   "iata": "PMF",
+   "lat": 44.82635,
+   "lon": 10.29705,
+   "name": "Parma Airport",
+   "size": "medium",
+   "straight_km": 91.0
+  }
+ ],
+ "area": "",
+ "country": "Italy",
+ "kind": "places",
+ "lat": 44.12221,
+ "lon": 9.71325,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm days without peak crowds.",
+   "h1": "Most Beautiful Towns in Liguria",
+   "item": "Cinque Terre",
+   "kind": "best-places",
+   "path": "/best-places/liguria",
+   "role": "list",
+   "why": "Five cliffside villages linked by trails and trains."
+  },
+  {
+   "best_season": "April to June and September to October.",
+   "h1": "Road Trip from Florence to Cinque Terre",
+   "item": "Cinque Terre",
+   "kind": "between",
+   "path": "/between/florence-and-cinque-terre",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Cinque Terre",
+ "osm": [
+  "node:2739724691",
+  "relation:42903"
+ ],
+ "path": "/places/cinque-terre",
+ "slug": "cinque-terre",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 183936,
+   "drive_s": 10678,
+   "lat": 43.4678,
+   "lon": 11.04321,
+   "name": "San Gimignano",
+   "straight_km": 129.2
+  },
+  {
+   "drive_m": 177380,
+   "drive_s": 9266,
+   "lat": 43.7698,
+   "lon": 11.25564,
+   "name": "Florence",
+   "straight_km": 129.5
+  },
+  {
+   "drive_m": 248385,
+   "drive_s": 11828,
+   "lat": 45.46419,
+   "lon": 9.18963,
+   "name": "Milan",
+   "straight_km": 154.8
+  }
+ ]
+}

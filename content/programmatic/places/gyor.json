@@ -1,0 +1,95 @@
+{
+ "airports": [
+  {
+   "drive_m": 88934,
+   "drive_s": 3954,
+   "iata": "BTS",
+   "lat": 48.1702,
+   "lon": 17.2127,
+   "name": "M. R. Štefánik Airport",
+   "size": "large",
+   "straight_km": 62.6
+  },
+  {
+   "drive_m": 106036,
+   "drive_s": 4468,
+   "iata": "VIE",
+   "lat": 48.1103,
+   "lon": 16.5697,
+   "name": "Vienna International Airport",
+   "size": "large",
+   "straight_km": 92.5
+  },
+  {
+   "drive_m": 136510,
+   "drive_s": 9004,
+   "iata": "SOB",
+   "lat": 46.68639,
+   "lon": 17.15908,
+   "name": "Hévíz–Balaton Airport",
+   "size": "medium",
+   "straight_km": 116.5
+  }
+ ],
+ "area": "Transdanubia",
+ "country": "Hungary",
+ "kind": "places",
+ "lat": 47.6835,
+ "lon": 17.63428,
+ "mentions": [
+  {
+   "best_season": "May to September for gardens and wine towns.",
+   "h1": "Stops Between Prague and Budapest",
+   "item": "Győr",
+   "kind": "between",
+   "path": "/between/prague-and-budapest",
+   "role": "stop",
+   "why": "A Baroque town in Hungary."
+  },
+  {
+   "best_season": "May to September.",
+   "h1": "Stops Between Vienna and Budapest",
+   "item": "Győr",
+   "kind": "between",
+   "path": "/between/vienna-and-budapest",
+   "role": "stop",
+   "why": "Baroque streets."
+  }
+ ],
+ "name": "Győr",
+ "osm": [
+  "relation:1440627"
+ ],
+ "path": "/places/gyor",
+ "slug": "gyor",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 122199,
+   "drive_s": 4962,
+   "lat": 47.49788,
+   "lon": 19.04024,
+   "name": "Budapest",
+   "straight_km": 107.4
+  },
+  {
+   "drive_m": 122621,
+   "drive_s": 5162,
+   "lat": 48.20835,
+   "lon": 16.3725,
+   "name": "Vienna",
+   "straight_km": 110.6
+  }
+ ]
+}

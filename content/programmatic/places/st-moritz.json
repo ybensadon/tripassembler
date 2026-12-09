@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 179987,
+   "drive_s": 9768,
+   "iata": "LUG",
+   "lat": 46.0043,
+   "lon": 8.91058,
+   "name": "Lugano Airport",
+   "size": "medium",
+   "straight_km": 90.1
+  },
+  {
+   "drive_m": 154940,
+   "drive_s": 10572,
+   "iata": "BGY",
+   "lat": 45.66936,
+   "lon": 9.70885,
+   "name": "Il Caravaggio International Airport",
+   "size": "large",
+   "straight_km": 92.7
+  },
+  {
+   "drive_m": 171239,
+   "drive_s": 8320,
+   "iata": "ACH",
+   "lat": 47.485,
+   "lon": 9.56077,
+   "name": "Sankt Gallen Altenrhein Airport",
+   "size": "medium",
+   "straight_km": 111.8
+  }
+ ],
+ "area": "Grisons",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 46.4979,
+ "lon": 9.83924,
+ "mentions": [
+  {
+   "best_season": "June to September for hiking; December to April for snow.",
+   "h1": "Best Places to Visit in the Swiss Alps",
+   "item": "St. Moritz",
+   "kind": "best-places",
+   "path": "/best-places/swiss-alps",
+   "role": "list",
+   "why": "A lake resort in the Engadine."
+  },
+  {
+   "best_season": "December to March for snow; Christmas markets run through December.",
+   "h1": "Best Places to Visit in Switzerland in Winter for Non Skiers",
+   "item": "St. Moritz",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-in-winter-for-non-skiers",
+   "role": "list",
+   "why": "Winter walks around the frozen lake, horse-drawn sleighs and grand hotels."
+  }
+ ],
+ "name": "St. Moritz",
+ "osm": [
+  "relation:1684175"
+ ],
+ "path": "/places/st-moritz",
+ "slug": "st-moritz",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:32+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 145824,
+   "drive_s": 9670,
+   "lat": 45.93959,
+   "lon": 9.14936,
+   "name": "Lake Como",
+   "straight_km": 81.7
+  },
+  {
+   "drive_m": 169240,
+   "drive_s": 10833,
+   "lat": 45.46419,
+   "lon": 9.18963,
+   "name": "Milan",
+   "straight_km": 125.4
+  },
+  {
+   "drive_m": 225426,
+   "drive_s": 10910,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 132.0
+  }
+ ]
+}

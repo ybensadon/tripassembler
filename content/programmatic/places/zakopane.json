@@ -1,0 +1,124 @@
+{
+ "airports": [
+  {
+   "drive_m": 72985,
+   "drive_s": 4825,
+   "iata": "TAT",
+   "lat": 49.07099,
+   "lon": 20.24139,
+   "name": "Poprad-Tatry Airport",
+   "size": "medium",
+   "straight_km": 32.8
+  },
+  {
+   "drive_m": 114390,
+   "drive_s": 6004,
+   "iata": "KRK",
+   "lat": 50.0777,
+   "lon": 19.7848,
+   "name": "Kraków John Paul II International Airport",
+   "size": "large",
+   "straight_km": 87.6
+  },
+  {
+   "drive_m": 153473,
+   "drive_s": 9918,
+   "iata": "SLD",
+   "lat": 48.6378,
+   "lon": 19.1341,
+   "name": "Sliač Airport",
+   "size": "medium",
+   "straight_km": 94.5
+  }
+ ],
+ "area": "Lesser Poland Voivodeship",
+ "country": "Poland",
+ "kind": "places",
+ "lat": 49.29691,
+ "lon": 19.95048,
+ "mentions": [
+  {
+   "best_season": "January is cold and quiet, with ski resorts in full season.",
+   "h1": "Best Places to Visit in Eastern Europe in January",
+   "item": "Zakopane",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-in-january",
+   "role": "list",
+   "why": "Skiing in the Tatras."
+  },
+  {
+   "best_season": "December to February is cold, with snow in the mountains and festive markets in the cities.",
+   "h1": "Best Places to Visit in Eastern Europe in Winter",
+   "item": "Zakopane",
+   "kind": "best-places",
+   "path": "/best-places/eastern-europe-in-winter",
+   "role": "list",
+   "why": "Ski slopes and wooden houses."
+  },
+  {
+   "best_season": "December to March, with the most reliable snow in January and February.",
+   "h1": "Best Places in Poland for Skiing",
+   "item": "Zakopane",
+   "kind": "best-places",
+   "path": "/best-places/poland-for-skiing",
+   "role": "list",
+   "why": "The Tatras and Kasprowy Wierch."
+  },
+  {
+   "best_season": "December is cold with snow possible and festive markets in the cities.",
+   "h1": "Best Places to Visit in Poland in December",
+   "item": "Zakopane",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-december",
+   "role": "list",
+   "why": "Snow in the Tatras."
+  },
+  {
+   "best_season": "June to August for long days, lakes and the Baltic coast.",
+   "h1": "Best Places to Visit in Poland in Summer",
+   "item": "Zakopane",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-summer",
+   "role": "list",
+   "why": "Tatra mountain trails."
+  },
+  {
+   "best_season": "December to February for snow and markets.",
+   "h1": "Best Places to Visit in Poland in Winter",
+   "item": "Zakopane",
+   "kind": "best-places",
+   "path": "/best-places/poland-in-winter",
+   "role": "list",
+   "why": "The Tatras in snow."
+  }
+ ],
+ "name": "Zakopane",
+ "osm": [
+  "relation:2431742",
+  "relation:2838555"
+ ],
+ "path": "/places/zakopane",
+ "slug": "zakopane",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:01:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 108242,
+   "drive_s": 6130,
+   "lat": 50.04694,
+   "lon": 19.99715,
+   "name": "Kraków",
+   "straight_km": 83.5
+  }
+ ]
+}

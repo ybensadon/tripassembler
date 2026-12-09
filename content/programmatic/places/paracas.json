@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 214436,
+   "drive_s": 13263,
+   "iata": "NZC",
+   "lat": -14.854,
+   "lon": -74.9615,
+   "name": "Maria Reiche Neuman Airport",
+   "size": "medium",
+   "straight_km": 179.1
+  },
+  {
+   "drive_m": 261062,
+   "drive_s": 13419,
+   "iata": "LIM",
+   "lat": -12.0219,
+   "lon": -77.11431,
+   "name": "Jorge Chávez International Airport",
+   "size": "large",
+   "straight_km": 222.3
+  },
+  {
+   "drive_m": 361203,
+   "drive_s": 17860,
+   "iata": "AYP",
+   "lat": -13.1548,
+   "lon": -74.2044,
+   "name": "Air Force Colonel Alfredo Mendivil Duarte Airport",
+   "size": "medium",
+   "straight_km": 233.6
+  }
+ ],
+ "area": "Ica",
+ "country": "Peru",
+ "kind": "places",
+ "lat": -13.8341,
+ "lon": -76.24886,
+ "mentions": [
+  {
+   "best_season": "May to October is the dry season for the Amazon and the Andes.",
+   "h1": "Best Places in Peru for Wildlife",
+   "item": "Paracas",
+   "kind": "best-places",
+   "path": "/best-places/peru-for-wildlife",
+   "role": "list",
+   "why": "Sea lions on the Ballestas Islands."
+  },
+  {
+   "best_season": "December is the start of the rainy season in the Andes, while the coast is warm and dry.",
+   "h1": "Best Places to Visit in Peru in December",
+   "item": "Paracas",
+   "kind": "best-places",
+   "path": "/best-places/peru-in-december",
+   "role": "list",
+   "why": "Island boat trips and desert coast."
+  },
+  {
+   "best_season": "May to October, the dry season in the Andes.",
+   "h1": "Where to Stop Between Lima and Cusco",
+   "item": "Paracas",
+   "kind": "between",
+   "path": "/between/lima-and-cusco",
+   "role": "stop",
+   "why": "Boat trips to the Ballestas Islands."
+  }
+ ],
+ "name": "Paracas",
+ "osm": [
+  "node:258308774"
+ ],
+ "path": "/places/paracas",
+ "slug": "paracas",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:26+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

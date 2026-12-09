@@ -1,0 +1,121 @@
+{
+ "airports": [
+  {
+   "drive_m": 711163,
+   "drive_s": 44870,
+   "iata": "NAL",
+   "lat": 43.5129,
+   "lon": 43.6366,
+   "name": "Nalchik Airport",
+   "size": "medium",
+   "straight_km": 90.4
+  },
+  {
+   "drive_m": 217684,
+   "drive_s": 19216,
+   "iata": "KUT",
+   "lat": 42.17745,
+   "lon": 42.48535,
+   "name": "David the Builder Kutaisi International Airport",
+   "size": "large",
+   "straight_km": 98.3
+  },
+  {
+   "drive_m": 1525176,
+   "drive_s": 88298,
+   "iata": "SUI",
+   "lat": 42.8582,
+   "lon": 41.1281,
+   "name": "Vladislav Ardzinba Sukhum International Airport",
+   "size": "large",
+   "straight_km": 131.5
+  }
+ ],
+ "area": "Samegrelo-Upper Svaneti",
+ "country": "Georgia",
+ "kind": "places",
+ "lat": 43.04376,
+ "lon": 42.72445,
+ "mentions": [
+  {
+   "best_season": "May to June and September to October.",
+   "h1": "Best Places in Georgia for Couples",
+   "item": "Mestia",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-couples",
+   "role": "list",
+   "why": "Medieval towers."
+  },
+  {
+   "best_season": "July to September for high Caucasus trails. June and October suit lower routes.",
+   "h1": "Best Places in Georgia for Hiking",
+   "item": "Mestia",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-hikers",
+   "role": "list",
+   "why": "Svaneti's main town, with trails to glaciers and lakes."
+  },
+  {
+   "best_season": "June to September for the high mountains; May and October for the lowlands.",
+   "h1": "Best Places in Georgia for Nature Lovers",
+   "item": "Svaneti",
+   "kind": "best-places",
+   "path": "/best-places/georgia-for-nature-lovers",
+   "role": "list",
+   "why": "Glaciers and tower villages."
+  },
+  {
+   "best_season": "December to March for skiing.",
+   "h1": "Best Places to Visit in Georgia in Winter",
+   "item": "Mestia",
+   "kind": "best-places",
+   "path": "/best-places/georgia-in-winter",
+   "role": "list",
+   "why": "Snow and towers."
+  }
+ ],
+ "name": "Mestia",
+ "osm": [
+  "way:628347610"
+ ],
+ "path": "/places/mestia",
+ "slug": "mestia",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:03:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 215127,
+   "drive_s": 20045,
+   "lat": 42.25968,
+   "lon": 42.66337,
+   "name": "Kutaisi",
+   "straight_km": 87.3
+  },
+  {
+   "drive_m": 549191,
+   "drive_s": 35762,
+   "lat": 42.65799,
+   "lon": 44.64081,
+   "name": "Kazbegi",
+   "straight_km": 162.0
+  },
+  {
+   "drive_m": 270715,
+   "drive_s": 22320,
+   "lat": 41.65095,
+   "lon": 41.63601,
+   "name": "Batumi",
+   "straight_km": 178.8
+  }
+ ]
+}

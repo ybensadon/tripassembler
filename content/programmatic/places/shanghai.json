@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 14437,
+   "drive_s": 778,
+   "iata": "SHA",
+   "lat": 31.1981,
+   "lon": 121.33426,
+   "name": "Shanghai Hongqiao International Airport",
+   "size": "large",
+   "straight_km": 13.4
+  },
+  {
+   "drive_m": 53268,
+   "drive_s": 2394,
+   "iata": "PVG",
+   "lat": 31.1434,
+   "lon": 121.805,
+   "name": "Shanghai Pudong International Airport",
+   "size": "large",
+   "straight_km": 33.3
+  },
+  {
+   "drive_m": 114356,
+   "drive_s": 5198,
+   "iata": "JNH",
+   "lat": 30.69806,
+   "lon": 120.66306,
+   "name": "Jiaxing Nanhu Airport",
+   "size": "medium",
+   "straight_km": 97.1
+  }
+ ],
+ "area": "",
+ "country": "China",
+ "kind": "places",
+ "lat": 31.23127,
+ "lon": 121.47002,
+ "mentions": [
+  {
+   "best_season": "April to May and September to October for mild weather in most regions.",
+   "h1": "Best Places to Visit in China for First Timers",
+   "item": "Shanghai",
+   "kind": "best-places",
+   "path": "/best-places/china-for-first-timers",
+   "role": "list",
+   "why": "The Bund at night and leafy streets in the former French Concession."
+  },
+  {
+   "best_season": "Spring and autumn for comfortable street-food walks.",
+   "h1": "Best Places to Visit in China for Food",
+   "item": "Shanghai",
+   "kind": "best-places",
+   "path": "/best-places/china-for-foodies",
+   "role": "list",
+   "why": "Soup dumplings and slow-braised Shanghainese dishes."
+  }
+ ],
+ "name": "Shanghai",
+ "osm": [
+  "relation:913067"
+ ],
+ "path": "/places/shanghai",
+ "slug": "shanghai",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

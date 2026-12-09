@@ -1,0 +1,103 @@
+{
+ "airports": [
+  {
+   "drive_m": 13422,
+   "drive_s": 1046,
+   "iata": "ZRH",
+   "lat": 47.45806,
+   "lon": 8.54806,
+   "name": "Zürich Airport",
+   "size": "large",
+   "straight_km": 9.3
+  },
+  {
+   "drive_m": 102984,
+   "drive_s": 4541,
+   "iata": "ACH",
+   "lat": 47.485,
+   "lon": 9.56077,
+   "name": "Sankt Gallen Altenrhein Airport",
+   "size": "medium",
+   "straight_km": 77.7
+  },
+  {
+   "drive_m": 136186,
+   "drive_s": 6851,
+   "iata": "FDH",
+   "lat": 47.6713,
+   "lon": 9.51149,
+   "name": "Bodensee Airport Friedrichshafen",
+   "size": "large",
+   "straight_km": 80.0
+  }
+ ],
+ "area": "",
+ "country": "Switzerland",
+ "kind": "places",
+ "lat": 47.37445,
+ "lon": 8.54104,
+ "mentions": [
+  {
+   "best_season": "June to September for mountains; December to March for snow.",
+   "h1": "Best Places to Visit in Switzerland for First Timers",
+   "item": "Zurich",
+   "kind": "best-places",
+   "path": "/best-places/switzerland-for-first-timers",
+   "role": "list",
+   "why": "A lake city and old town."
+  },
+  {
+   "best_season": "June to September.",
+   "h1": "Zurich to Zermatt Road Trip",
+   "item": "Zurich",
+   "kind": "between",
+   "path": "/between/zurich-and-zermatt",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Zurich",
+ "osm": [
+  "relation:1682248"
+ ],
+ "path": "/places/zurich",
+ "slug": "zurich",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:18:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 51042,
+   "drive_s": 2383,
+   "lat": 47.05214,
+   "lon": 8.30581,
+   "name": "Lucerne",
+   "straight_km": 40.0
+  },
+  {
+   "drive_m": 119345,
+   "drive_s": 6174,
+   "lat": 46.68552,
+   "lon": 7.85851,
+   "name": "Interlaken",
+   "straight_km": 92.4
+  },
+  {
+   "drive_m": 225023,
+   "drive_s": 12679,
+   "lat": 46.06768,
+   "lon": 7.77702,
+   "name": "Zermatt",
+   "straight_km": 156.5
+  }
+ ]
+}

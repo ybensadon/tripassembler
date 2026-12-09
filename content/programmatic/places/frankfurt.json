@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 17648,
+   "drive_s": 1508,
+   "iata": "FRA",
+   "lat": 50.02671,
+   "lon": 8.55835,
+   "name": "Frankfurt Main Airport",
+   "size": "large",
+   "straight_km": 12.8
+  },
+  {
+   "drive_m": 81110,
+   "drive_s": 3225,
+   "iata": "MHG",
+   "lat": 49.47306,
+   "lon": 8.51417,
+   "name": "Mannheim-City Airport",
+   "size": "medium",
+   "straight_km": 71.9
+  },
+  {
+   "drive_m": 126078,
+   "drive_s": 5248,
+   "iata": "HHN",
+   "lat": 49.94635,
+   "lon": 7.26173,
+   "name": "Frankfurt-Hahn Airport",
+   "size": "large",
+   "straight_km": 103.1
+  }
+ ],
+ "area": "",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 50.11064,
+ "lon": 8.68209,
+ "mentions": [
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Frankfurt and Cologne",
+   "item": "Frankfurt",
+   "kind": "between",
+   "path": "/between/cologne-and-frankfurt",
+   "role": "end",
+   "why": ""
+  },
+  {
+   "best_season": "May to October.",
+   "h1": "Where to Stop Between Frankfurt and Munich",
+   "item": "Frankfurt",
+   "kind": "between",
+   "path": "/between/frankfurt-and-munich",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Frankfurt",
+ "osm": [
+  "relation:62400"
+ ],
+ "path": "/places/frankfurt",
+ "slug": "frankfurt",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:11:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 190945,
+   "drive_s": 7390,
+   "lat": 50.93836,
+   "lon": 6.95997,
+   "name": "Cologne",
+   "straight_km": 152.6
+  }
+ ]
+}

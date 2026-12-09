@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 20294,
+   "drive_s": 1088,
+   "iata": "SSH",
+   "lat": 27.97727,
+   "lon": 34.39472,
+   "name": "Sharm El Sheikh International Airport",
+   "size": "large",
+   "straight_km": 15.9
+  },
+  {
+   "drive_m": 743130,
+   "drive_s": 32881,
+   "iata": "HRG",
+   "lat": 27.17678,
+   "lon": 33.79669,
+   "name": "Hurghada International Airport",
+   "size": "large",
+   "straight_km": 90.9
+  },
+  {
+   "drive_m": 485882,
+   "drive_s": 23022,
+   "iata": "NUM",
+   "lat": 27.92426,
+   "lon": 35.29358,
+   "name": "Neom Bay Airport",
+   "size": "large",
+   "straight_km": 98.3
+  }
+ ],
+ "area": "South Sinai",
+ "country": "Egypt",
+ "kind": "places",
+ "lat": 27.86444,
+ "lon": 34.29545,
+ "mentions": [
+  {
+   "best_season": "March to May and September to November for warm water without the summer heat.",
+   "h1": "Where to Go in Egypt for a Beach Holiday",
+   "item": "Sharm El Sheikh",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-beaches",
+   "role": "list",
+   "why": "Reefs at Ras Mohammed."
+  },
+  {
+   "best_season": "April to June and September to November for warm water and steady winds.",
+   "h1": "Best Places in Egypt for Water Sports",
+   "item": "Sharm El Sheikh",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-water-sports",
+   "role": "list",
+   "why": "Diving at Ras Mohammed."
+  }
+ ],
+ "name": "Sharm El Sheikh",
+ "osm": [
+  "node:428339450"
+ ],
+ "path": "/places/sharm-el-sheikh",
+ "slug": "sharm-el-sheikh",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:17:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 59378,
+   "drive_s": 3046,
+   "iata": "NUE",
+   "lat": 49.4987,
+   "lon": 11.07806,
+   "name": "Nuremberg Airport",
+   "size": "large",
+   "straight_km": 45.8
+  },
+  {
+   "drive_m": 168687,
+   "drive_s": 6862,
+   "iata": "ERF",
+   "lat": 50.97828,
+   "lon": 10.96071,
+   "name": "Erfurt-Weimar Airport",
+   "size": "large",
+   "straight_km": 120.9
+  },
+  {
+   "drive_m": 182527,
+   "drive_s": 8475,
+   "iata": "KLV",
+   "lat": 50.203,
+   "lon": 12.915,
+   "name": "Karlovy Vary Airport",
+   "size": "medium",
+   "straight_km": 148.9
+  }
+ ],
+ "area": "Bavaria",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 49.8916,
+ "lon": 10.88685,
+ "mentions": [
+  {
+   "best_season": "May to October for lakes and mountains; late November and December for Christmas markets.",
+   "h1": "Prettiest Cities and Towns in Bavaria",
+   "item": "Bamberg",
+   "kind": "best-places",
+   "path": "/best-places/bavaria",
+   "role": "list",
+   "why": "An old town of bridges, churches and smoked beer."
+  },
+  {
+   "best_season": "May to October, plus December for Christmas markets.",
+   "h1": "Best Stops Between Munich and Berlin",
+   "item": "Bamberg",
+   "kind": "between",
+   "path": "/between/munich-and-berlin",
+   "role": "stop",
+   "why": "A UNESCO-listed old town with smoked beer."
+  }
+ ],
+ "name": "Bamberg",
+ "osm": [
+  "relation:62525"
+ ],
+ "path": "/places/bamberg",
+ "slug": "bamberg",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 203899,
+   "drive_s": 8054,
+   "lat": 50.11064,
+   "lon": 8.68209,
+   "name": "Frankfurt",
+   "straight_km": 159.4
+  }
+ ]
+}

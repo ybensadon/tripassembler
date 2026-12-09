@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 122608,
+   "drive_s": 7051,
+   "iata": "TIA",
+   "lat": 41.4147,
+   "lon": 19.7206,
+   "name": "Tirana International Airport Mother Teresa",
+   "size": "large",
+   "straight_km": 81.7
+  },
+  {
+   "drive_m": 153542,
+   "drive_s": 12755,
+   "iata": "OHD",
+   "lat": 41.18,
+   "lon": 20.7423,
+   "name": "Ohrid St. Paul the Apostle Airport",
+   "size": "large",
+   "straight_km": 84.6
+  },
+  {
+   "drive_m": 294714,
+   "drive_s": 24007,
+   "iata": "CFU",
+   "lat": 39.60145,
+   "lon": 19.91218,
+   "name": "Corfu Ioannis Kapodistrias International Airport",
+   "size": "large",
+   "straight_km": 122.4
+  }
+ ],
+ "area": "Berat County",
+ "country": "Albania",
+ "kind": "places",
+ "lat": 40.70186,
+ "lon": 19.95808,
+ "mentions": [
+  {
+   "best_season": "June to August is hot and sunny; the mountains stay cooler.",
+   "h1": "Best Places to Visit in Albania in Summer",
+   "item": "Berat",
+   "kind": "best-places",
+   "path": "/best-places/albania-in-summer",
+   "role": "list",
+   "why": "An old town of white Ottoman houses climbing to a castle."
+  },
+  {
+   "best_season": "May, June and September for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in the Balkans",
+   "item": "Berat",
+   "kind": "best-places",
+   "path": "/best-places/balkans",
+   "role": "list",
+   "why": "A white-windowed Ottoman town."
+  },
+  {
+   "best_season": "April to October.",
+   "h1": "Where to Stop Between Tirana and Berat",
+   "item": "Berat",
+   "kind": "between",
+   "path": "/between/tirana-and-berat",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Berat",
+ "osm": [
+  "relation:1252299"
+ ],
+ "path": "/places/berat",
+ "slug": "berat",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:04:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 124596,
+   "drive_s": 7284,
+   "lat": 41.32838,
+   "lon": 19.81798,
+   "name": "Tirana",
+   "straight_km": 70.7
+  },
+  {
+   "drive_m": 175499,
+   "drive_s": 11989,
+   "lat": 39.87522,
+   "lon": 20.00653,
+   "name": "Sarandë",
+   "straight_km": 92.0
+  },
+  {
+   "drive_m": 2180100,
+   "drive_s": 97294,
+   "lat": 40.15222,
+   "lon": 18.22606,
+   "name": "Lecce",
+   "straight_km": 158.8
+  }
+ ]
+}

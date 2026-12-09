@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 8444,
+   "drive_s": 599,
+   "iata": "OMO",
+   "lat": 43.28249,
+   "lon": 17.8461,
+   "name": "Mostar International Airport",
+   "size": "large",
+   "straight_km": 7.5
+  },
+  {
+   "drive_m": 123910,
+   "drive_s": 7730,
+   "iata": "SJJ",
+   "lat": 43.8246,
+   "lon": 18.3315,
+   "name": "Sarajevo International Airport",
+   "size": "large",
+   "straight_km": 68.1
+  },
+  {
+   "drive_m": 160713,
+   "drive_s": 11433,
+   "iata": "BWK",
+   "lat": 43.28445,
+   "lon": 16.67836,
+   "name": "Brač Airport",
+   "size": "medium",
+   "straight_km": 91.6
+  }
+ ],
+ "area": "Federation of Bosnia and Herzegovina",
+ "country": "Bosnia and Herzegovina",
+ "kind": "places",
+ "lat": 43.34359,
+ "lon": 17.80766,
+ "mentions": [
+  {
+   "best_season": "May, June and September for warm weather without the summer crowds.",
+   "h1": "Best Places to Visit in the Balkans",
+   "item": "Mostar",
+   "kind": "best-places",
+   "path": "/best-places/balkans",
+   "role": "list",
+   "why": "The Old Bridge over the river."
+  },
+  {
+   "best_season": "May to June and September to October for mild weather.",
+   "h1": "Best Places to Visit in Bosnia and Herzegovina",
+   "item": "Mostar",
+   "kind": "best-places",
+   "path": "/best-places/bosnia-and-herzegovina",
+   "role": "list",
+   "why": "The rebuilt Old Bridge over the Neretva."
+  },
+  {
+   "best_season": "April to October, with spring and autumn the most comfortable.",
+   "h1": "Where to Stop Between Sarajevo and Mostar",
+   "item": "Mostar",
+   "kind": "between",
+   "path": "/between/sarajevo-and-mostar",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Mostar",
+ "osm": [
+  "relation:8480923"
+ ],
+ "path": "/places/mostar",
+ "slug": "mostar",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:13+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 125484,
+   "drive_s": 7792,
+   "lat": 43.85707,
+   "lon": 18.41261,
+   "name": "Sarajevo",
+   "straight_km": 75.1
+  },
+  {
+   "drive_m": 145756,
+   "drive_s": 9110,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 80.7
+  },
+  {
+   "drive_m": 173385,
+   "drive_s": 7880,
+   "lat": 43.51164,
+   "lon": 16.43997,
+   "name": "Split",
+   "straight_km": 112.0
+  }
+ ]
+}

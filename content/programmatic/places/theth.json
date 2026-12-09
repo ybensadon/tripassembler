@@ -1,0 +1,112 @@
+{
+ "airports": [
+  {
+   "drive_m": 99496,
+   "drive_s": 10692,
+   "iata": "TGD",
+   "lat": 42.3594,
+   "lon": 19.2519,
+   "name": "Podgorica Airport / Podgorica Golubovci Airbase",
+   "size": "large",
+   "straight_km": 43.2
+  },
+  {
+   "drive_m": 172411,
+   "drive_s": 15837,
+   "iata": "TIV",
+   "lat": 42.4047,
+   "lon": 18.7233,
+   "name": "Tivat Airport",
+   "size": "medium",
+   "straight_km": 86.4
+  },
+  {
+   "drive_m": 324297,
+   "drive_s": 22634,
+   "iata": "PRN",
+   "lat": 42.5728,
+   "lon": 21.0358,
+   "name": "Priština Adem Jashari International Airport",
+   "size": "large",
+   "straight_km": 105.3
+  }
+ ],
+ "area": "Shkodër County",
+ "country": "Albania",
+ "kind": "places",
+ "lat": 42.39466,
+ "lon": 19.77506,
+ "mentions": [
+  {
+   "best_season": "June to September for the mountains.",
+   "h1": "Best Places in Albania for Hikers",
+   "item": "Theth",
+   "kind": "best-places",
+   "path": "/best-places/albania-for-hikers",
+   "role": "list",
+   "why": "A valley in the Albanian Alps."
+  },
+  {
+   "best_season": "June to August is hot and sunny; the mountains stay cooler.",
+   "h1": "Best Places to Visit in Albania in Summer",
+   "item": "Theth",
+   "kind": "best-places",
+   "path": "/best-places/albania-in-summer",
+   "role": "list",
+   "why": "Cool mountain air."
+  },
+  {
+   "best_season": "June to September for open high trails; late spring and autumn for lower routes.",
+   "h1": "Best Places in the Balkans for Hikers",
+   "item": "Theth",
+   "kind": "best-places",
+   "path": "/best-places/balkans-for-hikers",
+   "role": "list",
+   "why": "A valley in the Albanian Alps, start of the walk to Valbona."
+  }
+ ],
+ "name": "Theth",
+ "osm": [
+  "node:728416858"
+ ],
+ "path": "/places/theth",
+ "slug": "theth",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 175307,
+   "drive_s": 16161,
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "straight_km": 82.5
+  },
+  {
+   "drive_m": 171959,
+   "drive_s": 15000,
+   "lat": 41.32838,
+   "lon": 19.81798,
+   "name": "Tirana",
+   "straight_km": 118.6
+  },
+  {
+   "drive_m": 248396,
+   "drive_s": 20681,
+   "lat": 42.6491,
+   "lon": 18.09395,
+   "name": "Dubrovnik",
+   "straight_km": 140.6
+  }
+ ]
+}

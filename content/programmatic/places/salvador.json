@@ -1,0 +1,77 @@
+{
+ "airports": [
+  {
+   "drive_m": 24517,
+   "drive_s": 1761,
+   "iata": "SSA",
+   "lat": -12.90861,
+   "lon": -38.3225,
+   "name": "Deputado Luiz Eduardo Magalhães International Airport",
+   "size": "large",
+   "straight_km": 19.1
+  },
+  {
+   "drive_m": 426351,
+   "drive_s": 24532,
+   "iata": "IOS",
+   "lat": -14.81593,
+   "lon": -39.03346,
+   "name": "Bahia - Jorge Amado Airport",
+   "size": "medium",
+   "straight_km": 212.4
+  }
+ ],
+ "area": "Bahia",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -12.98225,
+ "lon": -38.48128,
+ "mentions": [
+  {
+   "best_season": "Year-round; the south is cooler from June to August and the northeast is sunny most months.",
+   "h1": "Best Places in Brazil for Digital Nomads",
+   "item": "Salvador",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-digital-nomads",
+   "role": "list",
+   "why": "Colorful old town and a slower pace."
+  },
+  {
+   "best_season": "September to November and March to May avoid the busiest peaks and much of the heat.",
+   "h1": "Best Places to Visit in Brazil for First Timers",
+   "item": "Salvador",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-first-timers",
+   "role": "list",
+   "why": "Colorful Pelourinho and Afro-Brazilian culture."
+  },
+  {
+   "best_season": "Year-round; Carnival in February or March is the biggest party.",
+   "h1": "Best Places in Brazil for Nightlife",
+   "item": "Salvador",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nightlife",
+   "role": "list",
+   "why": "Live music in Pelourinho."
+  }
+ ],
+ "name": "Salvador",
+ "osm": [
+  "relation:362362"
+ ],
+ "path": "/places/salvador",
+ "slug": "salvador",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:07:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 21194,
+   "drive_s": 1500,
+   "iata": "DEL",
+   "lat": 28.55563,
+   "lon": 77.09519,
+   "name": "Indira Gandhi International Airport",
+   "size": "large",
+   "straight_km": 17.1
+  },
+  {
+   "drive_m": 78672,
+   "drive_s": 4237,
+   "iata": "DXN",
+   "lat": 28.17987,
+   "lon": 77.61184,
+   "name": "Noida International Airport",
+   "size": "large",
+   "straight_km": 66.5
+  },
+  {
+   "drive_m": 176823,
+   "drive_s": 8619,
+   "iata": "HSS",
+   "lat": 29.18606,
+   "lon": 75.74142,
+   "name": "Maharaja Agrasen International Airport",
+   "size": "large",
+   "straight_km": 154.8
+  }
+ ],
+ "area": "",
+ "country": "India",
+ "kind": "places",
+ "lat": 28.66645,
+ "lon": 77.21698,
+ "mentions": [
+  {
+   "best_season": "October to March.",
+   "h1": "Things to See Between Agra and Delhi",
+   "item": "Delhi",
+   "kind": "between",
+   "path": "/between/delhi-and-agra",
+   "role": "start",
+   "why": ""
+  },
+  {
+   "best_season": "October to March.",
+   "h1": "Stops Between Delhi and Jaipur",
+   "item": "Delhi",
+   "kind": "between",
+   "path": "/between/delhi-and-jaipur",
+   "role": "start",
+   "why": ""
+  }
+ ],
+ "name": "Delhi",
+ "osm": [
+  "relation:21180767"
+ ],
+ "path": "/places/delhi",
+ "slug": "delhi",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:10:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 207098,
+   "drive_s": 9263,
+   "lat": 27.17526,
+   "lon": 78.00982,
+   "name": "Agra",
+   "straight_km": 183.2
+  }
+ ]
+}

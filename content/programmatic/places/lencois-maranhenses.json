@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 273728,
+   "drive_s": 24859,
+   "iata": "SLZ",
+   "lat": -2.58639,
+   "lon": -44.23501,
+   "name": "Marechal Cunha Machado International Airport",
+   "size": "large",
+   "straight_km": 135.4
+  },
+  {
+   "drive_m": 219886,
+   "drive_s": 24203,
+   "iata": "PHB",
+   "lat": -2.89375,
+   "lon": -41.732,
+   "name": "Parnaíba - Prefeito Doutor João Silva Filho International Airport",
+   "size": "medium",
+   "straight_km": 148.1
+  }
+ ],
+ "area": "Maranhão",
+ "country": "Brazil",
+ "kind": "places",
+ "lat": -2.53879,
+ "lon": -43.01684,
+ "mentions": [
+  {
+   "best_season": "April to September is drier in most hiking regions.",
+   "h1": "Best Places in Brazil for Hikers",
+   "item": "Lençóis Maranhenses",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-hikers",
+   "role": "list",
+   "why": "Dunes and lagoons."
+  },
+  {
+   "best_season": "Depends on the region; the Pantanal is best from July to October.",
+   "h1": "Best Places in Brazil for Nature Lovers",
+   "item": "Lençóis Maranhenses",
+   "kind": "best-places",
+   "path": "/best-places/brazil-for-nature-lovers",
+   "role": "list",
+   "why": "Dunes and lagoons."
+  }
+ ],
+ "name": "Lençóis Maranhenses",
+ "osm": [
+  "relation:7458131"
+ ],
+ "path": "/places/lencois-maranhenses",
+ "slug": "lencois-maranhenses",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:48+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

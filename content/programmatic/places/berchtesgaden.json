@@ -1,0 +1,104 @@
+{
+ "airports": [
+  {
+   "drive_m": 26131,
+   "drive_s": 1609,
+   "iata": "SZG",
+   "lat": 47.7933,
+   "lon": 13.0043,
+   "name": "Salzburg Airport",
+   "size": "large",
+   "straight_km": 17.8
+  },
+  {
+   "drive_m": 153266,
+   "drive_s": 6351,
+   "iata": "LNZ",
+   "lat": 48.23536,
+   "lon": 14.18813,
+   "name": "Linz-Hörsching Airport",
+   "size": "large",
+   "straight_km": 110.9
+  },
+  {
+   "drive_m": 194632,
+   "drive_s": 7405,
+   "iata": "MUC",
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "name": "Munich Airport",
+   "size": "large",
+   "straight_km": 120.9
+  }
+ ],
+ "area": "Bavaria",
+ "country": "Germany",
+ "kind": "places",
+ "lat": 47.63302,
+ "lon": 13.00201,
+ "mentions": [
+  {
+   "best_season": "May to October for lakes and mountains; late November and December for Christmas markets.",
+   "h1": "Prettiest Cities and Towns in Bavaria",
+   "item": "Berchtesgaden",
+   "kind": "best-places",
+   "path": "/best-places/bavaria",
+   "role": "list",
+   "why": "Mountain views and the clear Königssee lake."
+  },
+  {
+   "best_season": "April to October for longer opening hours; memorial sites are open most of the year.",
+   "h1": "Where to Go in Germany for WW2 History",
+   "item": "Berchtesgaden",
+   "kind": "best-places",
+   "path": "/best-places/germany-for-history-lovers",
+   "role": "list",
+   "why": "The Obersalzberg documentation centre and the Eagle's Nest above the valley."
+  }
+ ],
+ "name": "Berchtesgaden",
+ "osm": [
+  "node:476445399",
+  "relation:941837"
+ ],
+ "path": "/places/berchtesgaden",
+ "slug": "berchtesgaden",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 23015,
+   "drive_s": 1672,
+   "lat": 47.79813,
+   "lon": 13.04648,
+   "name": "Salzburg",
+   "straight_km": 18.7
+  },
+  {
+   "drive_m": 77491,
+   "drive_s": 4728,
+   "lat": 47.53479,
+   "lon": 13.59889,
+   "name": "Hallstatt",
+   "straight_km": 46.1
+  },
+  {
+   "drive_m": 154958,
+   "drive_s": 6431,
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "straight_km": 120.2
+  }
+ ]
+}

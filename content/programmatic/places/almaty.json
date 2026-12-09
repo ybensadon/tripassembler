@@ -1,0 +1,78 @@
+{
+ "airports": [
+  {
+   "drive_m": 20826,
+   "drive_s": 2076,
+   "iata": "ALA",
+   "lat": 43.35427,
+   "lon": 77.04283,
+   "name": "Almaty International Airport",
+   "size": "large",
+   "straight_km": 15.3
+  },
+  {
+   "drive_m": 434345,
+   "drive_s": 22570,
+   "iata": "IKU",
+   "lat": 42.58558,
+   "lon": 76.70118,
+   "name": "Issyk-Kul International Airport",
+   "size": "large",
+   "straight_km": 75.1
+  },
+  {
+   "drive_m": 389062,
+   "drive_s": 21509,
+   "iata": "IKG",
+   "lat": 42.5081,
+   "lon": 78.4078,
+   "name": "Karakol International Airport",
+   "size": "medium",
+   "straight_km": 144.1
+  }
+ ],
+ "area": "",
+ "country": "Kazakhstan",
+ "kind": "places",
+ "lat": 43.23639,
+ "lon": 76.94573,
+ "mentions": [
+  {
+   "best_season": "April to June and September to October for mild weather in the cities and open mountain roads.",
+   "h1": "Best Places to Visit in Central Asia",
+   "item": "Almaty",
+   "kind": "best-places",
+   "path": "/best-places/central-asia",
+   "role": "list",
+   "why": "A green city with mountains close enough for a day hike."
+  },
+  {
+   "best_season": "July is hot on the plains and in the cities, so the mountains and high lakes are the best places to be.",
+   "h1": "Best Places to Visit in Central Asia in July",
+   "item": "Almaty",
+   "kind": "best-places",
+   "path": "/best-places/central-asia-in-july",
+   "role": "list",
+   "why": "Mountain trails close to the city."
+  }
+ ],
+ "name": "Almaty",
+ "osm": [
+  "relation:2465058"
+ ],
+ "path": "/places/almaty",
+ "slug": "almaty",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:08:37+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

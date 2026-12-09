@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 20950,
+   "drive_s": 1400,
+   "iata": "ASW",
+   "lat": 23.96108,
+   "lon": 32.82038,
+   "name": "Aswan International Airport",
+   "size": "large",
+   "straight_km": 16.4
+  },
+  {
+   "drive_m": 218593,
+   "drive_s": 9568,
+   "iata": "LXR",
+   "lat": 25.67102,
+   "lon": 32.70645,
+   "name": "Luxor International Airport",
+   "size": "large",
+   "straight_km": 176.7
+  },
+  {
+   "drive_m": 281613,
+   "drive_s": 12211,
+   "iata": "ABS",
+   "lat": 22.37592,
+   "lon": 31.61173,
+   "name": "Abu Simbel Airport",
+   "size": "medium",
+   "straight_km": 231.6
+  }
+ ],
+ "area": "",
+ "country": "Egypt",
+ "kind": "places",
+ "lat": 24.09107,
+ "lon": 32.89731,
+ "mentions": [
+  {
+   "best_season": "October to April, when days are warm rather than hot.",
+   "h1": "Best Places in Egypt for History Lovers",
+   "item": "Aswan",
+   "kind": "best-places",
+   "path": "/best-places/egypt-for-history-lovers",
+   "role": "list",
+   "why": "Temples and Nubian villages."
+  },
+  {
+   "best_season": "October to April.",
+   "h1": "Luxor to Aswan Road Trip",
+   "item": "Aswan",
+   "kind": "between",
+   "path": "/between/luxor-and-aswan",
+   "role": "end",
+   "why": ""
+  }
+ ],
+ "name": "Aswan",
+ "osm": [
+  "node:1667671341"
+ ],
+ "path": "/places/aswan",
+ "slug": "aswan",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:09:06+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 214403,
+   "drive_s": 9420,
+   "lat": 25.7021,
+   "lon": 32.64719,
+   "name": "Luxor",
+   "straight_km": 180.9
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "airports": [
+  {
+   "drive_m": 147433,
+   "drive_s": 8857,
+   "iata": "NZC",
+   "lat": -14.854,
+   "lon": -74.9615,
+   "name": "Maria Reiche Neuman Airport",
+   "size": "medium",
+   "straight_km": 121.3
+  },
+  {
+   "drive_m": 350947,
+   "drive_s": 20348,
+   "iata": "AYP",
+   "lat": -13.1548,
+   "lon": -74.2044,
+   "name": "Air Force Colonel Alfredo Mendivil Duarte Airport",
+   "size": "medium",
+   "straight_km": 197.8
+  }
+ ],
+ "area": "Ica",
+ "country": "Peru",
+ "kind": "places",
+ "lat": -14.08759,
+ "lon": -75.76306,
+ "mentions": [
+  {
+   "best_season": "December is the start of the rainy season in the Andes, while the coast is warm and dry.",
+   "h1": "Best Places to Visit in Peru in December",
+   "item": "Huacachina",
+   "kind": "best-places",
+   "path": "/best-places/peru-in-december",
+   "role": "list",
+   "why": "A desert oasis with dunes."
+  },
+  {
+   "best_season": "May to October, the dry season in the Andes.",
+   "h1": "Where to Stop Between Lima and Cusco",
+   "item": "Huacachina",
+   "kind": "between",
+   "path": "/between/lima-and-cusco",
+   "role": "stop",
+   "why": "A desert oasis with sandboarding."
+  }
+ ],
+ "name": "Huacachina",
+ "osm": [
+  "way:764519102"
+ ],
+ "path": "/places/huacachina",
+ "slug": "huacachina",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:12:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": []
+}

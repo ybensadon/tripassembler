@@ -1,0 +1,96 @@
+{
+ "airports": [
+  {
+   "drive_m": 9146,
+   "drive_s": 560,
+   "iata": "MKZ",
+   "lat": 2.26561,
+   "lon": 102.25278,
+   "name": "Malacca International Airport",
+   "size": "medium",
+   "straight_km": 8.1
+  },
+  {
+   "drive_m": 105738,
+   "drive_s": 5675,
+   "iata": "KUL",
+   "lat": 2.74558,
+   "lon": 101.71,
+   "name": "Kuala Lumpur International Airport",
+   "size": "large",
+   "straight_km": 79.2
+  },
+  {
+   "drive_m": 147470,
+   "drive_s": 7076,
+   "iata": "SZB",
+   "lat": 3.13058,
+   "lon": 101.549,
+   "name": "Sultan Abdul Aziz Shah International Airport",
+   "size": "large",
+   "straight_km": 121.1
+  }
+ ],
+ "area": "",
+ "country": "Malaysia",
+ "kind": "places",
+ "lat": 2.32937,
+ "lon": 102.2881,
+ "mentions": [
+  {
+   "best_season": "Depends on the coast; the west is driest from November to April.",
+   "h1": "Best Places in Malaysia for Couples",
+   "item": "Malacca",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-couples",
+   "role": "list",
+   "why": "A river heritage town."
+  },
+  {
+   "best_season": "December to February is drier on the west coast; March to October for the east coast islands.",
+   "h1": "Best Places to Visit in Malaysia for First Timers",
+   "item": "Malacca",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-for-first-timers",
+   "role": "list",
+   "why": "A riverside heritage town."
+  },
+  {
+   "best_season": "December is dry on the west coast and in Borneo's Sabah lowlands, while the east coast of the peninsula has its monsoon.",
+   "h1": "Best Places to Visit in Malaysia in December",
+   "item": "Malacca",
+   "kind": "best-places",
+   "path": "/best-places/malaysia-in-december",
+   "role": "list",
+   "why": "A riverside heritage town."
+  }
+ ],
+ "name": "Malacca",
+ "osm": [
+  "relation:2939673"
+ ],
+ "path": "/places/malacca",
+ "slug": "malacca",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:06:05+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 131420,
+   "drive_s": 6404,
+   "lat": 3.1517,
+   "lon": 101.69424,
+   "name": "Kuala Lumpur",
+   "straight_km": 112.7
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "airports": [
+  {
+   "drive_m": 13962,
+   "drive_s": 1868,
+   "iata": "DSY",
+   "lat": 10.91424,
+   "lon": 103.22665,
+   "name": "Dara Sakor International Airport",
+   "size": "large",
+   "straight_km": 22.2
+  },
+  {
+   "drive_m": 189051,
+   "drive_s": 11272,
+   "iata": "KOS",
+   "lat": 10.57056,
+   "lon": 103.63207,
+   "name": "Sihanouk International Airport",
+   "size": "large",
+   "straight_km": 45.0
+  },
+  {
+   "drive_m": 338149,
+   "drive_s": 50181,
+   "iata": "PQC",
+   "lat": 10.16978,
+   "lon": 103.99353,
+   "name": "Phú Quốc International Airport",
+   "size": "large",
+   "straight_km": 101.7
+  }
+ ],
+ "area": "",
+ "country": "Cambodia",
+ "kind": "places",
+ "lat": 10.71568,
+ "lon": 103.24734,
+ "mentions": [
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia for First Timers",
+   "item": "Koh Rong",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-for-first-timers",
+   "role": "list",
+   "why": "Island beaches and simple bungalows a ferry ride from Sihanoukville."
+  },
+  {
+   "best_season": "November to March is dry and a little cooler.",
+   "h1": "Best Places to Visit in Cambodia on a Budget",
+   "item": "Koh Rong",
+   "kind": "best-places",
+   "path": "/best-places/cambodia-on-a-budget",
+   "role": "list",
+   "why": "Island beaches with simple huts."
+  }
+ ],
+ "name": "Koh Rong",
+ "osm": [
+  "relation:11598432"
+ ],
+ "path": "/places/koh-rong",
+ "slug": "koh-rong",
+ "sources": {
+  "airports": "OurAirports (public domain): large and medium airports with scheduled service",
+  "coordinates": "reused from the verified list and route pages (OpenStreetMap Nominatim, ODbL 1.0)",
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/table/v1/driving/",
+   "fetched_at": "2026-12-08T21:13:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  }
+ },
+ "towns": [
+  {
+   "drive_m": 255566,
+   "drive_s": 14137,
+   "lat": 11.57304,
+   "lon": 104.85781,
+   "name": "Phnom Penh",
+   "straight_km": 199.9
+  }
+ ]
+}
