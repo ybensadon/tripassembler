@@ -2,7 +2,7 @@ from fastapi import FastAPI, Form, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response
 from starlette.middleware.gzip import GZipMiddleware
 from openai import AsyncOpenAI
-from urllib.parse import quote, unquote, urlencode, urlparse
+from urllib.parse import quote, unquote, unquote_plus, urlencode, urlparse
 import asyncio
 import hashlib
 import hmac
@@ -3740,56 +3740,155 @@ def assemble_kicker(fields, days=0):
     return " · ".join(bits)
 
 
-def _smooth_route_path(points):
-    if not points:
-        return ""
-    if len(points) == 1:
-        x, y = points[0]
-        return f"M{x:.1f} {y:.1f}"
-    if len(points) == 2:
-        (x0, y0), (x1, y1) = points
-        cx = (x0 + x1) / 2
-        cy = (y0 + y1) / 2 - 24
-        return f"M{x0:.1f} {y0:.1f} Q{cx:.1f} {cy:.1f} {x1:.1f} {y1:.1f}"
-    parts = [f"M{points[0][0]:.1f} {points[0][1]:.1f}"]
-    for i in range(len(points) - 1):
-        x0, y0 = points[i]
-        x1, y1 = points[i + 1]
-        mid = x0 + (x1 - x0) / 2
-        parts.append(f"C{mid:.1f} {y0:.1f} {mid:.1f} {y1:.1f} {x1:.1f} {y1:.1f}")
+_OLD_WIGGLE = (
+    # The decorative route drawn before the Nov 30 assembling redesign (#23),
+    # viewBox 0 0 420 200: two humps above the start-to-end chord, dipping back
+    # to the chord in the middle. Symmetric about the midpoint.
+    (36, 146),
+    (78, 146), (96, 70), (132, 74),
+    (176, 80), (168, 132), (214, 126),
+    (260, 120), (258, 58), (300, 62),
+    (338, 66), (348, 112), (384, 108),
+)
+
+
+def _wiggle_mapper(start, end):
+    """Map the old wiggle onto the segment from start to end.
+
+    A similarity transform (rotate + uniform scale) that sends the old
+    start/end points to the given ones, so the wiggle keeps its shape and is
+    symmetric about the midpoint between the two points.
+    """
+    ox0, oy0 = _OLD_WIGGLE[0]
+    ox1, oy1 = _OLD_WIGGLE[-1]
+    odx, ody = ox1 - ox0, oy1 - oy0
+    olen2 = odx * odx + ody * ody
+    ndx, ndy = end[0] - start[0], end[1] - start[1]
+    # Complex division (ndx + i ndy) / (odx + i ody) gives scale and rotation.
+    a = (ndx * odx + ndy * ody) / olen2
+    b = (ndy * odx - ndx * ody) / olen2
+
+    def place(point):
+        vx, vy = point[0] - ox0, point[1] - oy0
+        return (start[0] + a * vx - b * vy, start[1] + b * vx + a * vy)
+
+    return place
+
+
+def _wiggle_segments(start, end):
+    place = _wiggle_mapper(start, end)
+    pts = [place(p) for p in _OLD_WIGGLE]
+    return [tuple(pts[3 * k:3 * k + 4]) for k in range(4)]
+
+
+def _wiggle_route_path(start, end):
+    """SVG path for the symmetric wiggle from start to end."""
+    parts = [f"M{start[0]:.1f} {start[1]:.1f}"]
+    for _p0, c1, c2, p3 in _wiggle_segments(start, end):
+        parts.append(
+            f"C{c1[0]:.1f} {c1[1]:.1f} {c2[0]:.1f} {c2[1]:.1f} {p3[0]:.1f} {p3[1]:.1f}"
+        )
     return " ".join(parts)
 
 
+def _cubic_point(seg, t):
+    p0, p1, p2, p3 = seg
+    m = 1 - t
+    return tuple(
+        m ** 3 * p0[k] + 3 * m * m * t * p1[k] + 3 * m * t * t * p2[k] + t ** 3 * p3[k]
+        for k in (0, 1)
+    )
+
+
+def _wiggle_point_at(segments, u):
+    """Point on the wiggle whose position along the start-to-end direction is u (0..1)."""
+    start = segments[0][0]
+    end = segments[-1][3]
+    dx, dy = end[0] - start[0], end[1] - start[1]
+    length2 = dx * dx + dy * dy
+
+    def along(p):
+        return ((p[0] - start[0]) * dx + (p[1] - start[1]) * dy) / length2
+
+    samples = []
+    steps = 60
+    for seg in segments:
+        for j in range(steps + 1):
+            p = _cubic_point(seg, j / steps)
+            samples.append((along(p), p))
+    best = min(samples, key=lambda item: abs(item[0] - u))
+    return best[1]
+
+
 def assemble_route_svg(pins):
-    """SVG of the traveler's route. Pins and path are unique to this trip."""
+    """SVG of the traveler's route. Pins and path are unique to this trip.
+
+    The line is the earlier symmetric wiggle between the first and last pin,
+    whatever the pin count. The real pins and their labels sit on that line.
+    """
     pins = list(pins or [])
     width, height = 640, 280
     pad_x = 72
     mid_y = 140
-    amp = 46
     count = len(pins)
     if count == 0:
         pins = [{"label": "Your trip", "kind": "to"}]
         count = 1
-    points = []
-    for i in range(count):
-        t = 0.5 if count == 1 else i / (count - 1)
-        x = pad_x + t * (width - 2 * pad_x)
-        y = mid_y + amp * _route_wave(t, i, count)
-        points.append((x, y))
-    path = _smooth_route_path(points)
+    start = (float(pad_x), float(mid_y))
+    end = (float(width - pad_x), float(mid_y))
+    if count == 1:
+        points = [((start[0] + end[0]) / 2, mid_y)]
+        path = f"M{points[0][0]:.1f} {points[0][1]:.1f}"
+    else:
+        segments = _wiggle_segments(start, end)
+        path = _wiggle_route_path(start, end)
+        points = []
+        for i in range(count):
+            u = i / (count - 1)
+            if i == 0:
+                points.append(start)
+            elif i == count - 1:
+                points.append(end)
+            else:
+                points.append(_wiggle_point_at(segments, u))
     aria = _route_aria(pins)
     guide = (
         f'<path class="route-guide" d="{path}"></path>'
         f'<path class="route-line" pathLength="100" d="{path}"></path>'
     )
+    # Labels go on the outside of the curve: above the humps, below the line at
+    # the ends and in the middle dip. When a label would overlap an earlier
+    # label (common with many day pins on a phone, where labels are 28px in SVG
+    # units), it moves to the other side of the line, then one step farther out.
+    char_w = 15.5  # SVG units per character at the 28px mobile label size
+    placed = []
+
+    def label_box(cx, baseline, half):
+        return (cx - half, baseline - 24, cx + half, baseline + 6)
+
+    def overlaps_label(candidate):
+        left, top, right, bottom = candidate
+        return any(
+            left < o[2] + 3 and right > o[0] - 3 and top < o[3] + 2 and bottom > o[1] - 2
+            for o in placed
+        )
+
     groups = []
     for i, (pin, (x, y)) in enumerate(zip(pins, points)):
         kind = pin.get("kind") or "stop"
         label = pin.get("label") or ""
-        # Put the label on the outside of the curve so neighboring labels do not meet in the middle.
-        above = points[i][1] < mid_y
-        label_y = y - 28 if above else y + 32
+        half = max(1, len(label)) * char_w / 2
+        above = y < mid_y
+        near = y - 28 if above else y + 32
+        other = y + 32 if above else y - 28
+        far = near + (-32 if above else 32)
+        far_other = other + (32 if above else -32)
+        label_y = near
+        for baseline in (near, other, far, far_other):
+            if not overlaps_label(label_box(x, baseline, half)):
+                label_y = baseline
+                break
+        placed.append(label_box(x, label_y, half))
         groups.append(
             f'<g class="pin pin-{i + 1} pin-{esc(kind)}" data-index="{i}">'
             f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8"></circle>'
@@ -3799,7 +3898,7 @@ def assemble_route_svg(pins):
         )
     traveler = (
         f'<circle class="traveler" cx="0" cy="0" r="5" '
-        f'style="offset-path: path(\'{path}\')"></circle>'
+        f"style=\"offset-path: path('{path}')\"></circle>"
     )
     return (
         '<div class="route-wrap" aria-hidden="true">'
@@ -3811,14 +3910,6 @@ def assemble_route_svg(pins):
         + traveler
         + "</svg></div>"
     )
-
-
-def _route_wave(t, i, count):
-    """Gentle unique-looking vertical offset along the route."""
-    if count == 1:
-        return 0
-    # A soft S-curve, slightly lower at the start and end so labels have room.
-    return (0.15 + 0.85 * (1 - abs(2 * t - 1))) * (1 if i % 2 == 0 else -0.72) * (1 if t < 0.5 else 0.9)
 
 
 def _route_aria(pins):
@@ -5443,6 +5534,62 @@ def _geocode_names(assembly, records):
                     hotel["_coord_source"] = "geocode"
 
 
+def trip_map_points(assembly, records, points):
+    """Map pins for the trip page, in route order.
+
+    Fly and other non-drive trips start at the arrival airport (when it has
+    coordinates) or the first stop, and never include the traveler's From city.
+    Road trips keep the From city as the first pin, then the stops in order.
+    """
+    points = [dict(point) for point in points or []]
+    mode = trip_route_mode(assembly)
+    origin = traveler_origin(assembly)
+    if mode == "drive" and origin:
+        if points and _mentions_place(points[0].get("label"), origin):
+            return points
+        coords = None
+        for record in records or []:
+            if isinstance(record, dict) and _mentions_place(record.get("label"), origin):
+                coords = trip_geo.lat_lng(record)
+                if coords:
+                    break
+        if not coords:
+            coords = trip_view._lookup_geocode(assembly, origin)
+        if coords:
+            points.insert(0, {
+                "n": 1,
+                "label": origin,
+                "lat": coords[0],
+                "lng": coords[1],
+                "day": points[0].get("day") if points else 1,
+                "hotel": False,
+            })
+        return points
+    if origin:
+        points = [
+            point for point in points
+            if not _mentions_place(point.get("label"), origin)
+        ]
+    airport = arrival_airport(assembly)
+    if airport and records:
+        first = records[0] if isinstance(records[0], dict) else {}
+        coords = trip_geo.lat_lng(first)
+        already = points and (
+            _is_airport_point(points[0].get("label"), airport)
+            or places_match(points[0].get("label"), first.get("label"))
+        )
+        if coords and _is_airport_point(first.get("label"), airport) and not already:
+            points.insert(0, {
+                "n": 1,
+                "label": first.get("label") or airport["label"],
+                "lat": coords[0],
+                "lng": coords[1],
+                "day": points[0].get("day") if points else 1,
+                "hotel": False,
+            })
+    return points
+
+
 def build_trip_html(assembly, records, slug):
     """The shared trip page. Generated trips and curated legacy trips both use it."""
     title = str(assembly.get("title") or "").strip() or "Your trip assembly"
@@ -5460,6 +5607,7 @@ def build_trip_html(assembly, records, slug):
     faqs = assembly.get("faqs") if isinstance(assembly.get("faqs"), list) else []
     hotels_html = hotels_to_html(hotels)
     itinerary_html, points = trip_view.timeline_html(assembly, records, encode_place)
+    points = trip_map_points(assembly, records, points)
     faqs_html = faqs_to_html(faqs)
     if faqs_html:
         faqs_html = f'<div class="card">{faqs_html}</div>'
@@ -10057,7 +10205,86 @@ def ensure_breadcrumb(document, slug):
     return ensure_breadcrumb_jsonld(document, parts)
 
 
+def _stored_page_is_drive(document):
+    return "Planned as a drive" in document
+
+
+def _stored_page_origin(document):
+    match = re.search(r'data-origin="([^"]*)"', document)
+    return html.unescape(match.group(1)).strip() if match else ""
+
+
+def _stored_arrival_airport(document):
+    """First airport named in an old 'Getting there' airports list, as 'Name (CODE)'."""
+    block = re.search(r"<h3>Airports</h3>\s*<ul>(.*?)</ul>", document, re.S)
+    if not block:
+        return ""
+    item = re.search(r"<strong>(.*?)</strong>", block.group(1), re.S)
+    if not item:
+        return ""
+    text = " ".join(html.unescape(re.sub(r"<[^>]+>", "", item.group(1))).split())
+    match = re.match(r"^([A-Z]{3})\s+(.+)$", text)
+    if match:
+        return f"{match.group(2)} ({match.group(1)})"
+    return text
+
+
+def _stored_route_stops(document):
+    block = re.search(r'<ol class="stops">(.*?)</ol>', document, re.S)
+    if not block:
+        return []
+    stops = []
+    for query in re.findall(r'google\.com/maps/search/\?api=1(?:&amp;|&)query=([^"&]+)', block.group(1)):
+        stops.append(unquote_plus(html.unescape(query)))
+    return stops
+
+
+def fix_stored_route_map(document):
+    """Old stored trip pages (before the Nov 30 map redesign) embed a Google
+    directions map. Some of them start that route at the traveler's From city.
+    Unless the trip is a road trip, start it at the arrival airport, or at the
+    first listed stop, and drop the 'starts at <From>' hint.
+    """
+    if not document or "maps/embed/v1/directions" not in document:
+        return document
+    origin = _stored_page_origin(document)
+    if not origin or _stored_page_is_drive(document):
+        return document
+    origin_key = _norm_place(origin)
+
+    def is_origin(value):
+        return _norm_place(unquote_plus(html.unescape(value))) == origin_key
+
+    starts_at_origin = False
+    for value in re.findall(r"[?&](?:amp;)?origin=([^&\"\s]+)", document):
+        if is_origin(value):
+            starts_at_origin = True
+            break
+    if not starts_at_origin:
+        return document
+    replacement = _stored_arrival_airport(document)
+    stops = [stop for stop in _stored_route_stops(document) if not is_origin(stop)]
+    if not replacement and stops:
+        replacement = stops[0]
+    if not replacement:
+        return document
+
+    def swap(match):
+        if is_origin(match.group(2)):
+            return match.group(1) + encode_place(replacement)
+        return match.group(0)
+
+    document = re.sub(r"([?&](?:amp;)?origin=)([^&\"\s]+)", swap, document)
+    document = re.sub(
+        r'<p class="hint">The route map on this page starts at [^<]*</p>',
+        "",
+        document,
+    )
+    return document
+
+
 def finish_served_page(slug, document):
+    document = fix_stored_route_map(document)
     document = apply_tagline(document)
     document = ensure_breadcrumb(document, slug)
     document = normalize_trip_headings(document)
