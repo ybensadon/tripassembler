@@ -1,0 +1,413 @@
+{
+ "best_season": "April to May and September to October are mild. Summer is very hot in the desert, and snow is possible at the rim in winter.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Grand Canyon Village, Coconino County, Arizona, United States",
+  "label": "Grand Canyon",
+  "lat": 36.05781,
+  "lon": -112.12816,
+  "name": "Grand Canyon",
+  "osm": {
+   "id": 8745849,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Las Vegas, good stops are Boulder City, Hoover Dam, Kingman, Seligman, Williams and Tusayan. Boulder City comes first: a small Nevada town near Lake Mead and Hoover Dam.",
+   "question": "Where should I stop on the drive from Las Vegas to Grand Canyon?"
+  },
+  {
+   "answer": "The most direct road route is about 445 km (276 mi), roughly 5 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 461 km (287 mi) and 5 h 55 min of driving.",
+   "question": "How long is the drive from Las Vegas to Grand Canyon?"
+  },
+  {
+   "answer": "On this route, Kingman is the stop closest to halfway, about 178 km (111 mi) from Las Vegas by road.",
+   "question": "What is halfway between Las Vegas and Grand Canyon?"
+  },
+  {
+   "answer": "Boulder City: A small Nevada town near Lake Mead and Hoover Dam. Hoover Dam: A concrete dam on the Colorado River, on the Nevada and Arizona border. Kingman: An Arizona town on Route 66 with a small museum.",
+   "question": "What is there to see between Las Vegas and Grand Canyon?"
+  },
+  {
+   "answer": "April to May and September to October are mild. Summer is very hot in the desert, and snow is possible at the rim in winter.",
+   "question": "When is the best time to drive from Las Vegas to Grand Canyon?"
+  },
+  {
+   "answer": "Yes. Start from Las Vegas, set Grand Canyon as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Las Vegas to Grand Canyon road trip?"
+  }
+ ],
+ "h1": "Las Vegas to Grand Canyon Road Trip Stops",
+ "intro": "Las Vegas to the Grand Canyon South Rim is about a four-and-a-half-hour drive. Stops include a famous dam and a stretch of old Route 66 in Arizona.",
+ "kind": "between",
+ "meta_description": "Las Vegas to Grand Canyon Road Trip Stops: Boulder City, Hoover Dam, Kingman and more. About 461 km with every stop, each leg mapped with drive times.",
+ "path": "/between/las-vegas-and-grand-canyon",
+ "plan": {
+  "interests": "Road trip with stops: Boulder City, Hoover Dam, Kingman, Seligman",
+  "origin": "Las Vegas",
+  "travel_mode": "drive",
+  "where": "Grand Canyon"
+ },
+ "primary_query": "road trip from las vegas to grand canyon",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 444744,
+  "direct_duration_s": 19255,
+  "distance_m": 461365,
+  "duration_s": 21401,
+  "geometry": [
+   [
+    -115.1482,
+    36.1678
+   ],
+   [
+    -115.094,
+    36.1642
+   ],
+   [
+    -115.0804,
+    36.0974
+   ],
+   [
+    -115.0415,
+    36.0783
+   ],
+   [
+    -114.9823,
+    36.0031
+   ],
+   [
+    -114.9332,
+    35.995
+   ],
+   [
+    -114.9112,
+    35.9683
+   ],
+   [
+    -114.8336,
+    35.9788
+   ],
+   [
+    -114.815,
+    36.0061
+   ],
+   [
+    -114.737,
+    36.0159
+   ],
+   [
+    -114.7749,
+    36.0122
+   ],
+   [
+    -114.729,
+    36.0088
+   ],
+   [
+    -114.646,
+    35.9471
+   ],
+   [
+    -114.6234,
+    35.8912
+   ],
+   [
+    -114.5203,
+    35.7834
+   ],
+   [
+    -114.4654,
+    35.6787
+   ],
+   [
+    -114.1471,
+    35.2418
+   ],
+   [
+    -114.0533,
+    35.1897
+   ],
+   [
+    -114.0545,
+    35.2114
+   ],
+   [
+    -113.9985,
+    35.2172
+   ],
+   [
+    -113.6994,
+    35.1593
+   ],
+   [
+    -113.5577,
+    35.1587
+   ],
+   [
+    -113.4392,
+    35.1903
+   ],
+   [
+    -113.317,
+    35.1893
+   ],
+   [
+    -113.1172,
+    35.2867
+   ],
+   [
+    -112.8885,
+    35.3315
+   ],
+   [
+    -112.8517,
+    35.3231
+   ],
+   [
+    -112.8561,
+    35.3099
+   ],
+   [
+    -112.816,
+    35.2892
+   ],
+   [
+    -112.5423,
+    35.2209
+   ],
+   [
+    -112.2817,
+    35.219
+   ],
+   [
+    -112.1873,
+    35.2509
+   ],
+   [
+    -112.1524,
+    35.2587
+   ],
+   [
+    -112.1414,
+    35.294
+   ],
+   [
+    -112.1665,
+    35.3453
+   ],
+   [
+    -112.1775,
+    35.4772
+   ],
+   [
+    -112.1314,
+    35.7115
+   ],
+   [
+    -112.1266,
+    35.9735
+   ],
+   [
+    -112.1295,
+    36.0559
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 43428,
+    "duration_s": 2234,
+    "from": "Las Vegas",
+    "to": "Boulder City"
+   },
+   {
+    "distance_m": 12885,
+    "duration_s": 1179,
+    "from": "Boulder City",
+    "to": "Hoover Dam"
+   },
+   {
+    "distance_m": 122148,
+    "duration_s": 5882,
+    "from": "Hoover Dam",
+    "to": "Kingman"
+   },
+   {
+    "distance_m": 121673,
+    "duration_s": 4750,
+    "from": "Kingman",
+    "to": "Seligman"
+   },
+   {
+    "distance_m": 66536,
+    "duration_s": 2614,
+    "from": "Seligman",
+    "to": "Williams"
+   },
+   {
+    "distance_m": 84216,
+    "duration_s": 3906,
+    "from": "Williams",
+    "to": "Tusayan"
+   },
+   {
+    "distance_m": 10479,
+    "duration_s": 836,
+    "from": "Tusayan",
+    "to": "Grand Canyon"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "las-vegas-and-grand-canyon",
+ "source_hash": "6763198343fb7128",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Las Vegas, Clark County, Nevada, United States",
+  "label": "Las Vegas",
+  "lat": 36.16743,
+  "lon": -115.14841,
+  "name": "Las Vegas",
+  "osm": {
+   "id": 170117,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Nevada",
+   "detour_m": 1080,
+   "geocoded_as": "Boulder City, Clark County, Nevada, 89005, United States",
+   "lat": 35.97876,
+   "lon": -114.83376,
+   "name": "Boulder City",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 170002,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small Nevada town near Lake Mead and Hoover Dam."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 10112,
+   "geocoded_as": "Hoover Dam, Hoover Dam Access Road, Mohave County, Arizona, 89006, United States",
+   "lat": 36.01572,
+   "lon": -114.73749,
+   "name": "Hoover Dam",
+   "order": 2,
+   "osm": {
+    "class": "waterway",
+    "id": 49938932,
+    "kind": "dam",
+    "type": "way"
+   },
+   "why": "A concrete dam on the Colorado River, on the Nevada and Arizona border."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 2532,
+   "geocoded_as": "Kingman, Mohave County, Arizona, United States",
+   "lat": 35.18959,
+   "lon": -114.0533,
+   "name": "Kingman",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 15847618,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An Arizona town on Route 66 with a small museum."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 3213,
+   "geocoded_as": "Seligman, Yavapai County, Arizona, United States",
+   "lat": 35.32543,
+   "lon": -112.85082,
+   "name": "Seligman",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 18152665,
+    "kind": "census",
+    "type": "relation"
+   },
+   "why": "A small Route 66 town with old-style shops and diners."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 0,
+   "geocoded_as": "Williams, Coconino County, Arizona, United States",
+   "lat": 35.25085,
+   "lon": -112.18729,
+   "name": "Williams",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 6022701,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Route 66 town at the base of a railway that runs to the Grand Canyon."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 77,
+   "geocoded_as": "Tusayan, Coconino County, Arizona, United States",
+   "lat": 35.9736,
+   "lon": -112.12656,
+   "name": "Tusayan",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 8745848,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town near the south entrance to Grand Canyon National Park."
+  }
+ ],
+ "suggested_page": "las-vegas-to-grand-canyon-road-trip",
+ "supporting_queries": [
+  "stops between las vegas and grand canyon"
+ ],
+ "title": "Las Vegas to Grand Canyon Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:02:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T15:02:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

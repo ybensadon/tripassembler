@@ -1,0 +1,375 @@
+{
+ "best_season": "Spring and autumn are mild. Summer is hot and humid on the northern part of the coast, with heavy rain at times.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Sydney, New South Wales, Australia",
+  "label": "Sydney",
+  "lat": -33.86984,
+  "lon": 151.20828,
+  "name": "Sydney",
+  "osm": {
+   "id": 5750005,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Brisbane, good stops are Gold Coast, Byron Bay, Yamba, Coffs Harbour, Port Macquarie and Forster. Gold Coast comes first: a long run of surf beaches and high-rises just south of Brisbane.",
+   "question": "What are the best stops between Brisbane and Sydney?"
+  },
+  {
+   "answer": "The most direct road route is about 906 km (563 mi), roughly 10 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 997 km (620 mi) and 13 h of driving.",
+   "question": "How long is the drive from Brisbane to Sydney?"
+  },
+  {
+   "answer": "On this route, Coffs Harbour is the stop closest to halfway, about 430 km (267 mi) from Brisbane by road.",
+   "question": "What is halfway between Brisbane and Sydney?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Brisbane to Sydney into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Brisbane to Sydney road trip?"
+  },
+  {
+   "answer": "Spring and autumn are mild. Summer is hot and humid on the northern part of the coast, with heavy rain at times.",
+   "question": "When is the best time to drive from Brisbane to Sydney?"
+  }
+ ],
+ "h1": "Stops Between Brisbane and Sydney",
+ "intro": "The Pacific Highway runs down the east coast from Brisbane to Sydney, past surf towns, headlands and national parks. Plan on at least two days of driving if you want time at the stops.",
+ "kind": "between",
+ "meta_description": "Stops Between Brisbane and Sydney: Gold Coast, Byron Bay, Yamba and more. About 997 km with every stop, each leg mapped with drive times.",
+ "path": "/between/brisbane-and-sydney",
+ "plan": {
+  "interests": "Road trip with stops: Gold Coast, Byron Bay, Yamba, Coffs Harbour",
+  "origin": "Brisbane",
+  "travel_mode": "drive",
+  "where": "Sydney"
+ },
+ "primary_query": "stops between brisbane and sydney",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 906410,
+  "direct_duration_s": 39144,
+  "distance_m": 997306,
+  "duration_s": 46682,
+  "geometry": [
+   [
+    153.0239,
+    -27.4687
+   ],
+   [
+    153.4149,
+    -28.0022
+   ],
+   [
+    153.4182,
+    -28.1139
+   ],
+   [
+    153.5615,
+    -28.2327
+   ],
+   [
+    153.5011,
+    -28.455
+   ],
+   [
+    153.6178,
+    -28.6483
+   ],
+   [
+    153.213,
+    -29.2881
+   ],
+   [
+    153.2408,
+    -29.4396
+   ],
+   [
+    153.3599,
+    -29.4394
+   ],
+   [
+    153.2213,
+    -29.4503
+   ],
+   [
+    153.0266,
+    -29.7917
+   ],
+   [
+    153.1889,
+    -30.0365
+   ],
+   [
+    153.1099,
+    -30.2989
+   ],
+   [
+    152.8692,
+    -30.8007
+   ],
+   [
+    152.9336,
+    -30.8853
+   ],
+   [
+    152.8573,
+    -30.9537
+   ],
+   [
+    152.8021,
+    -31.3703
+   ],
+   [
+    152.9109,
+    -31.4299
+   ],
+   [
+    152.4694,
+    -31.9483
+   ],
+   [
+    152.5131,
+    -32.1823
+   ],
+   [
+    152.478,
+    -32.0903
+   ],
+   [
+    152.3779,
+    -32.0967
+   ],
+   [
+    152.2082,
+    -32.5173
+   ],
+   [
+    152.0376,
+    -32.637
+   ],
+   [
+    151.8505,
+    -32.6568
+   ],
+   [
+    151.5652,
+    -32.9023
+   ],
+   [
+    151.3974,
+    -33.3158
+   ],
+   [
+    151.1842,
+    -33.4805
+   ],
+   [
+    151.1105,
+    -33.7185
+   ],
+   [
+    151.2077,
+    -33.8698
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 76281,
+    "duration_s": 3764,
+    "from": "Brisbane",
+    "to": "Gold Coast"
+   },
+   {
+    "distance_m": 92579,
+    "duration_s": 4568,
+    "from": "Gold Coast",
+    "to": "Byron Bay"
+   },
+   {
+    "distance_m": 127673,
+    "duration_s": 6043,
+    "from": "Byron Bay",
+    "to": "Yamba"
+   },
+   {
+    "distance_m": 133038,
+    "duration_s": 6300,
+    "from": "Yamba",
+    "to": "Coffs Harbour"
+   },
+   {
+    "distance_m": 153439,
+    "duration_s": 6876,
+    "from": "Coffs Harbour",
+    "to": "Port Macquarie"
+   },
+   {
+    "distance_m": 110400,
+    "duration_s": 5257,
+    "from": "Port Macquarie",
+    "to": "Forster"
+   },
+   {
+    "distance_m": 303896,
+    "duration_s": 13875,
+    "from": "Forster",
+    "to": "Sydney"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "brisbane-and-sydney",
+ "source_hash": "1bc4a0863be23b4c",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Brisbane, Queensland, Australia",
+  "label": "Brisbane",
+  "lat": -27.46896,
+  "lon": 153.0235,
+  "name": "Brisbane",
+  "osm": {
+   "id": 14027280,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Queensland",
+   "detour_m": 3687,
+   "geocoded_as": "Gold Coast, Queensland, 4217, Australia",
+   "lat": -28.00237,
+   "lon": 153.4146,
+   "name": "Gold Coast",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 145620822,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A long run of surf beaches and high-rises just south of Brisbane."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 13500,
+   "geocoded_as": "Byron Bay, New South Wales, Australia",
+   "lat": -28.64833,
+   "lon": 153.61778,
+   "name": "Byron Bay",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6069744,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A surf town with a lighthouse walk and a relaxed beach scene."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 28480,
+   "geocoded_as": "Yamba, New South Wales, Australia",
+   "lat": -29.44,
+   "lon": 153.35944,
+   "name": "Yamba",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 3742392,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town at the mouth of the Clarence River with quiet beaches."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 502,
+   "geocoded_as": "Coffs Harbour, New South Wales, Australia",
+   "lat": -30.2986,
+   "lon": 153.10941,
+   "name": "Coffs Harbour",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 6063464,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A harbour town with beaches, a jetty and nearby rainforest."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 14414,
+   "geocoded_as": "Port Macquarie, New South Wales, Australia",
+   "lat": -31.42995,
+   "lon": 152.91035,
+   "name": "Port Macquarie",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 6063746,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town with beaches and a walking path along the foreshore."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 30314,
+   "geocoded_as": "Forster, New South Wales, Australia",
+   "lat": -32.18209,
+   "lon": 152.51312,
+   "name": "Forster",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 6059034,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lakeside and beach town on the Great Lakes coast."
+  }
+ ],
+ "suggested_page": "brisbane-to-sydney-road-trip",
+ "supporting_queries": [
+  "road trip from brisbane to sydney",
+  "road trip from sydney to brisbane",
+  "scenic drive from brisbane to sydney"
+ ],
+ "title": "Stops Between Brisbane and Sydney | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:31:18+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T14:31:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

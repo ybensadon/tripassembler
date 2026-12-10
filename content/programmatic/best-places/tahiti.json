@@ -1,0 +1,198 @@
+{
+ "best_season": "May to October is the cooler, drier season. November to April is hot, wetter and has cyclone risk.",
+ "country": "French Polynesia",
+ "country_codes": [
+  "pf",
+  "fr"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Tahiti",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Papeete, Point Venus, Moorea, Bora Bora, Huahine, Rangiroa and Raiatea. Papeete comes first: the capital and the main port, with a waterfront market.",
+   "question": "Where to go in Tahiti?"
+  },
+  {
+   "answer": "For a trip, start with Papeete, Point Venus, Moorea, Bora Bora and Huahine. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Tahiti?"
+  },
+  {
+   "answer": "For a trip, start with Papeete, Point Venus, Moorea, Bora Bora and Huahine. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to see in Tahiti?"
+  },
+  {
+   "answer": "For a trip, start with Papeete, Point Venus, Moorea, Bora Bora and Huahine. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best cities to visit in Tahiti?"
+  },
+  {
+   "answer": "May to October is the cooler, drier season. November to April is hot, wetter and has cyclone risk.",
+   "question": "When is the best time to visit Tahiti?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 474 km (294 mi) apart, between Bora Bora and Rangiroa. Papeete and Point Venus are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Tahiti?"
+  }
+ ],
+ "h1": "Where to Go in Tahiti",
+ "intro": "Tahiti is the largest island in French Polynesia and the gateway to the Society Islands. Most visitors fly into Papeete and then add Moorea, Bora Bora or a quieter island.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Tahiti: Papeete, Point Venus, Moorea and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/tahiti",
+ "places": [
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Papeete, Windward Islands, French Polynesia, 98714, France",
+   "lat": -17.53738,
+   "lon": -149.566,
+   "name": "Papeete",
+   "osm": {
+    "class": "boundary",
+    "id": 5829526,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital and the main port, with a waterfront market."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Pointe Venus, Lotissement Villierme, Mahina, Māhina, Windward Islands, French Polynesia, 98709, France",
+   "lat": -17.49443,
+   "lon": -149.49427,
+   "name": "Point Venus",
+   "osm": {
+    "class": "place",
+    "id": 3221657807,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A black-sand point with a lighthouse on Tahiti's north coast."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Mo’orea, Windward Islands, French Polynesia, 98728, France",
+   "lat": -17.53331,
+   "lon": -149.8386,
+   "name": "Moorea",
+   "osm": {
+    "class": "place",
+    "id": 10045248,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A mountainous island across the channel from Tahiti, reached by ferry."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Bora-Bora, Leeward Islands, French Polynesia, 98730, France",
+   "lat": -16.50435,
+   "lon": -151.73669,
+   "name": "Bora Bora",
+   "osm": {
+    "class": "place",
+    "id": 19251452,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "An island with a lagoon and a central volcanic peak."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Huahine, Leeward Islands, French Polynesia, France",
+   "lat": -16.72859,
+   "lon": -151.01347,
+   "name": "Huahine",
+   "osm": {
+    "class": "place",
+    "id": 6082561,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A quiet island with beaches and small villages."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Rangiroa, Tuamotu-Gambier, French Polynesia, 98775, France",
+   "lat": -15.12245,
+   "lon": -147.54621,
+   "name": "Rangiroa",
+   "osm": {
+    "class": "boundary",
+    "id": 6062926,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A large atoll in the Tuamotus known for diving and its lagoon."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Ra’iātea, Leeward Islands, French Polynesia, 98735, France",
+   "lat": -16.8194,
+   "lon": -151.44839,
+   "name": "Raiatea",
+   "osm": {
+    "class": "place",
+    "id": 2903810,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "An island with an important ancient temple site."
+  }
+ ],
+ "plan": {
+  "where": "Tahiti, French Polynesia"
+ },
+ "primary_query": "where to go in tahiti",
+ "query_source": "autocomplete",
+ "region": "Tahiti",
+ "rejected_candidates": [
+  {
+   "name": "Teahupo'o",
+   "reason": "not a place (highway=primary)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "tahiti",
+ "source_hash": "1845225082f71449",
+ "suggested_page": "best-places-to-visit-in-tahiti",
+ "supporting_queries": [
+  "best places to visit in tahiti",
+  "best places to see in tahiti",
+  "best cities to visit in tahiti"
+ ],
+ "title": "Where to Go in Tahiti | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:38:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -28.0990232,
+   -7.6592173,
+   -154.9360599,
+   -134.244799
+  ],
+  "region_query": "French Polynesia",
+  "status": "verified"
+ }
+}

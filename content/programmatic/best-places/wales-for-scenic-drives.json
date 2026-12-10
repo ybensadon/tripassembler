@@ -1,0 +1,186 @@
+{
+ "best_season": "May to September has the longest days and the best views. Mountain roads can be narrow, wet or icy in winter.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "scenic-drives",
+ "criterion_label": "for scenic drives",
+ "criterion_noun": "scenic drives",
+ "destination": "Wales",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Bannau Brycheiniog, Gower Peninsula, Pembrokeshire Coast National Park, Elan Valley, Horseshoe Pass and Great Orme. Bannau Brycheiniog comes first: a national park of high moorland and mountain roads in the south.",
+   "question": "What are the best scenic drives in Wales?"
+  },
+  {
+   "answer": "For scenic drives, start with Bannau Brycheiniog and Pembrokeshire Coast National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best drives in Wales?"
+  },
+  {
+   "answer": "For scenic drives, start with Bannau Brycheiniog and Pembrokeshire Coast National Park. Each one is on the map above with a note on why it fits.",
+   "question": "Scenic routes in Wales?"
+  },
+  {
+   "answer": "For scenic drives, start with Bannau Brycheiniog and Pembrokeshire Coast National Park. Each one is on the map above with a note on why it fits.",
+   "question": "Great drives in Wales?"
+  },
+  {
+   "answer": "May to September has the longest days and the best views. Mountain roads can be narrow, wet or icy in winter.",
+   "question": "When is the best time to visit Wales for scenic drives?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 194 km (121 mi) apart, between Gower Peninsula and Great Orme. Bannau Brycheiniog and Elan Valley are the closest pair, about 44 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Wales?"
+  }
+ ],
+ "h1": "Best Scenic Drives in Wales",
+ "intro": "Wales packs mountain passes, coast roads and lakes into a small area. Most of the best drives are short, so you can link two or three in a day.",
+ "kind": "best-places",
+ "meta_description": "Best Scenic Drives in Wales: Bannau Brycheiniog, Gower Peninsula and more, with why each fits, a map and when to go.",
+ "path": "/best-places/wales-for-scenic-drives",
+ "places": [
+  {
+   "area": "Wales",
+   "geocoded_as": "Bannau Brycheiniog National Park, Powys, Wales, United Kingdom",
+   "lat": 51.8902,
+   "lon": -3.46898,
+   "name": "Bannau Brycheiniog",
+   "osm": {
+    "class": "boundary",
+    "id": 357283,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A national park of high moorland and mountain roads in the south."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Gower Peninsula, Llanrhidian Lower, Llanrhidian, Swansea, Wales, SA3 1BG, United Kingdom",
+   "lat": 51.59643,
+   "lon": -4.1476,
+   "name": "Gower Peninsula",
+   "osm": {
+    "class": "natural",
+    "id": 1917484764,
+    "kind": "peninsula",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A peninsula of beaches, cliffs and coast roads west of Swansea."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Pembrokeshire Coast National Park, Pembrokeshire, Wales, United Kingdom",
+   "lat": 52.01685,
+   "lon": -4.82581,
+   "name": "Pembrokeshire Coast National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 165598,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A coastal park with cliff-top roads and small harbours."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Garreg-ddu Reservoir, Elan Village, Powys, Wales, United Kingdom",
+   "lat": 52.27783,
+   "lon": -3.59579,
+   "name": "Elan Valley",
+   "osm": {
+    "class": "water",
+    "id": 4616273,
+    "kind": "reservoir",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A valley of reservoirs and dams in the mid-Wales hills."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Horseshoe Pass, Denbighshire, Wales, LL20 8DR, United Kingdom",
+   "lat": 53.0199,
+   "lon": -3.20222,
+   "name": "Horseshoe Pass",
+   "osm": {
+    "class": "mountain_pass",
+    "id": 1484579221,
+    "kind": "yes",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A winding road over the hills near Llangollen."
+  },
+  {
+   "area": "Wales",
+   "geocoded_as": "Great Orme, Llandudno, Conwy, Wales, LL30 2XF, United Kingdom",
+   "lat": 53.33255,
+   "lon": -3.85235,
+   "name": "Great Orme",
+   "osm": {
+    "class": "natural",
+    "id": 331573435,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A headland at Llandudno with a marine drive around it."
+  }
+ ],
+ "plan": {
+  "where": "Wales, United Kingdom"
+ },
+ "primary_query": "scenic drives in wales",
+ "query_source": "autocomplete",
+ "region": "Wales",
+ "rejected_candidates": [
+  {
+   "name": "Llanberis Pass",
+   "reason": "not a place (highway=primary)"
+  },
+  {
+   "name": "Snowdonia National Park",
+   "reason": "name mismatch: Eryri National Park, Gwynedd, Wales, United Kingdom"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "wales-for-scenic-drives",
+ "source_hash": "671df84cfe0c1343",
+ "suggested_page": "best-places-to-visit-in-wales-for-scenic-drives",
+ "supporting_queries": [
+  "best drives in wales",
+  "scenic routes in wales",
+  "great drives in wales"
+ ],
+ "title": "Best Scenic Drives in Wales | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:23:14+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   51.2290265,
+   53.635,
+   -5.8077297,
+   -2.6498626
+  ],
+  "region_query": "Wales",
+  "status": "verified"
+ }
+}

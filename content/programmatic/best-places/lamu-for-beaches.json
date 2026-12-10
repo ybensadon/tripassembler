@@ -1,0 +1,156 @@
+{
+ "best_season": "January to March and June to October are the driest months. The long rains, from about April to June, bring heavy showers and rough seas.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Lamu",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Shela Beach, Kipungani, Manda Island, Manda Toto Island and Kiwayu. Shela Beach comes first: a long beach on the south of Lamu Island, close to Shela village.",
+   "question": "What are the best beaches in Lamu?"
+  },
+  {
+   "answer": "January to March and June to October are the driest months. The long rains, from about April to June, bring heavy showers and rough seas.",
+   "question": "When is the best time to visit Lamu for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 62 km (38 mi) apart, between Kipungani and Kiwayu. Shela Beach and Manda Island are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Lamu?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Lamu plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Lamu for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Lamu",
+ "intro": "Lamu's beaches are long and quiet, with dhow trips to sandbanks, mangrove channels and islands around the archipelago.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Lamu: Shela Beach, Kipungani, Manda Island and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/lamu-for-beaches",
+ "places": [
+  {
+   "area": "Lamu",
+   "geocoded_as": "Shela, Shella ward, Lamu West, Lamu, Kenya",
+   "lat": -2.2936,
+   "lon": 40.91545,
+   "name": "Shela Beach",
+   "osm": {
+    "class": "place",
+    "id": 44915391,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A long beach on the south of Lamu Island, close to Shela village."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Kipungani, Mkomami ward, Lamu West, Lamu, Kenya",
+   "lat": -2.30779,
+   "lon": 40.81633,
+   "name": "Kipungani",
+   "osm": {
+    "class": "place",
+    "id": 44931871,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A quiet beach on the western side of Lamu Island."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Manda, Shella ward, Lamu West, Lamu, Kenya",
+   "lat": -2.26643,
+   "lon": 40.94766,
+   "name": "Manda Island",
+   "osm": {
+    "class": "place",
+    "id": 1921007941,
+    "kind": "island",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "An island with beaches and mangroves, across the channel from Lamu."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Manda Toto Island, Lamu, Kenya",
+   "lat": -2.22557,
+   "lon": 40.98351,
+   "name": "Manda Toto Island",
+   "osm": {
+    "class": "place",
+    "id": 20029599,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A small island known for its sandbank and snorkelling."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Kiwayu Island, Mkokoni, Lamu, Kenya",
+   "lat": -2.00187,
+   "lon": 41.27822,
+   "name": "Kiwayu",
+   "osm": {
+    "class": "place",
+    "id": 20030144,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A remote island to the north with quiet white beaches."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Lamu, Kenya"
+ },
+ "primary_query": "best beaches in lamu",
+ "query_source": "autocomplete",
+ "region": "Lamu",
+ "rejected_candidates": [
+  {
+   "name": "Pate Island",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "lamu-for-beaches",
+ "source_hash": "fd83c6468e664160",
+ "suggested_page": "best-places-to-visit-in-lamu-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Lamu | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:57:18+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

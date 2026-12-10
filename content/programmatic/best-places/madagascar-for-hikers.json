@@ -1,0 +1,186 @@
+{
+ "best_season": "April to October is dry, which is best for hiking. Trails are muddy and some roads are hard to use from December to March.",
+ "country": "Madagascar",
+ "country_codes": [
+  "mg"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Madagascar",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Andringitra National Park, Isalo National Park, Montagne d'Ambre National Park, Ranomafana National Park, Tsingy de Bemaraha National Park, Marojejy National Park and Anja Community Reserve. Andringitra National Park comes first: a park of granite peaks and multi-day treks in the south.",
+   "question": "What are the best hikes in Madagascar?"
+  },
+  {
+   "answer": "April to October is dry, which is best for hiking. Trails are muddy and some roads are hard to use from December to March.",
+   "question": "When is the best time to visit Madagascar for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,164 km (723 mi) apart, between Isalo National Park and Montagne d'Ambre National Park. Andringitra National Park and Anja Community Reserve are the closest pair, about 42 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Madagascar?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Madagascar plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Madagascar for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Madagascar",
+ "intro": "Madagascar's hiking is in national parks, with rainforest, granite peaks and canyon walks. Most trails use a local guide arranged at the park.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Madagascar: Andringitra National Park, Isalo National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/madagascar-for-hikers",
+ "places": [
+  {
+   "area": "Ihorombe",
+   "geocoded_as": "Andringitra National Park, Ivohibe, Ihorombe, Province de Fianarantsoa, Madagascar",
+   "lat": -22.22432,
+   "lon": 46.93165,
+   "name": "Andringitra National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 21656798,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A park of granite peaks and multi-day treks in the south."
+  },
+  {
+   "area": "Ihorombe",
+   "geocoded_as": "Isalo National Park, Ihosy, Ihorombe, Province de Fianarantsoa, Madagascar",
+   "lat": -22.42646,
+   "lon": 45.28385,
+   "name": "Isalo National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 1155249,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A sandstone park of canyons, natural pools and walking trails."
+  },
+  {
+   "area": "Diana Region",
+   "geocoded_as": "Montagne d’Ambre National Park, Antsiranana II, Diana Region, Antsiranana Province, Madagascar",
+   "lat": -12.62972,
+   "lon": 49.1675,
+   "name": "Montagne d'Ambre National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 32702247,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A forested mountain in the north with waterfalls and crater lakes."
+  },
+  {
+   "area": "Vatovavy",
+   "geocoded_as": "Ranomafana National Park, Ifanadiana, Vatovavy, Province de Fianarantsoa, Madagascar",
+   "lat": -21.2202,
+   "lon": 47.42606,
+   "name": "Ranomafana National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 5185264,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A rainforest park known for lemurs and forest trails."
+  },
+  {
+   "area": "Melaky",
+   "geocoded_as": "Tsingy de Bemaraha National Park, Antsalova, Melaky, Province de Mahajanga, Madagascar",
+   "lat": -18.91348,
+   "lon": 44.79444,
+   "name": "Tsingy de Bemaraha National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 32767424,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A park of limestone pinnacles with rope bridges and walkways."
+  },
+  {
+   "area": "Sava",
+   "geocoded_as": "Marojejy National Park, Sambava, Sava, Antsiranana Province, Madagascar",
+   "lat": -14.46145,
+   "lon": 49.67175,
+   "name": "Marojejy National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 21656796,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A steep rainforest park in the northeast with a multi-day summit trail."
+  },
+  {
+   "area": "Haute Matsiatra",
+   "geocoded_as": "Anja Community Reserve, Anara I, Iarintsena, Ambalavao, Haute Matsiatra, Province de Fianarantsoa, Madagascar",
+   "lat": -21.85775,
+   "lon": 46.85112,
+   "name": "Anja Community Reserve",
+   "osm": {
+    "class": "boundary",
+    "id": 548889830,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A small reserve run by the community, known for ring-tailed lemurs."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Madagascar"
+ },
+ "primary_query": "best hikes in madagascar",
+ "query_source": "autocomplete",
+ "region": "Madagascar",
+ "rejected_candidates": [
+  {
+   "name": "Andasibe-Mantadia National Park",
+   "reason": "not a place (information=board)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "madagascar-for-hikers",
+ "source_hash": "a78ca81d5ca5f448",
+ "suggested_page": "best-places-to-visit-in-madagascar-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in Madagascar | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:57:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -25.784021,
+   -11.732889,
+   42.9680076,
+   50.6727307
+  ],
+  "region_query": "Madagascar",
+  "status": "verified"
+ }
+}

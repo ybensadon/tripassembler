@@ -1,0 +1,198 @@
+{
+ "best_season": "November to April is cooler for hiking. Summers are very hot, and typhoons can occur from about July to October.",
+ "country": "Japan",
+ "country_codes": [
+  "jp"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Okinawa",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Yanbaru National Park, Iriomote Island, Mount Yonaha, Mount Omoto, Cape Hedo, Cape Zanpa and Nakijin Castle. Yanbaru National Park comes first: a forest park in the north of the main island with trails.",
+   "question": "What are the best hikes in Okinawa?"
+  },
+  {
+   "answer": "For hiking, start with Yanbaru National Park and Iriomote Island. Each one is on the map above with a note on why it fits.",
+   "question": "Good hikes in Okinawa?"
+  },
+  {
+   "answer": "For hiking, start with Yanbaru National Park and Iriomote Island. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best trails in Okinawa?"
+  },
+  {
+   "answer": "For hiking, start with Yanbaru National Park and Iriomote Island. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking spots in Okinawa?"
+  },
+  {
+   "answer": "November to April is cooler for hiking. Summers are very hot, and typhoons can occur from about July to October.",
+   "question": "When is the best time to visit Okinawa for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 532 km (330 mi) apart, between Iriomote Island and Cape Hedo. Yanbaru National Park and Mount Yonaha are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Okinawa?"
+  }
+ ],
+ "h1": "Best Hikes in Okinawa",
+ "intro": "Okinawa's best walks are in the forest of the north, along sea cliffs and on the jungle trails of Iriomote.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Okinawa: Yanbaru National Park, Iriomote Island, Mount Yonaha and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/okinawa-for-hikers",
+ "places": [
+  {
+   "area": "Kunigami",
+   "geocoded_as": "Yanbaru National Park, Kunigami, Okinawa Prefecture, Japan",
+   "lat": 26.76366,
+   "lon": 128.27812,
+   "name": "Yanbaru National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 9398255,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A forest park in the north of the main island with trails."
+  },
+  {
+   "area": "Yaeyama District",
+   "geocoded_as": "Iriomote, Taketomi, Yaeyama District, Okinawa Prefecture, 907-8503, Japan",
+   "lat": 24.36683,
+   "lon": 123.74649,
+   "name": "Iriomote Island",
+   "osm": {
+    "class": "place",
+    "id": 2607669107,
+    "kind": "quarter",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A remote island with a jungle interior, rivers and waterfalls."
+  },
+  {
+   "area": "Kunigami",
+   "geocoded_as": "Mt. Yonaha, Kunigami, Okinawa Prefecture, Japan",
+   "lat": 26.71708,
+   "lon": 128.21866,
+   "name": "Mount Yonaha",
+   "osm": {
+    "class": "natural",
+    "id": 3283340583,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A mountain in the Yanbaru forest with a hiking trail."
+  },
+  {
+   "area": "Okinawa Prefecture",
+   "geocoded_as": "Mt. Omoto, Ishigaki, Okinawa Prefecture, 907-8501, Japan",
+   "lat": 24.42724,
+   "lon": 124.18342,
+   "name": "Mount Omoto",
+   "osm": {
+    "class": "natural",
+    "id": 2512895905,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The highest peak on Ishigaki Island, reached by a trail."
+  },
+  {
+   "area": "Kunigami",
+   "geocoded_as": "Cape Hedo, Kunigami, Okinawa Prefecture, 905-1422, Japan",
+   "lat": 26.87197,
+   "lon": 128.26564,
+   "name": "Cape Hedo",
+   "osm": {
+    "class": "natural",
+    "id": 1094958091,
+    "kind": "cape",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The northern tip of the main island, with cliff-top views."
+  },
+  {
+   "area": "Nakagami",
+   "geocoded_as": "Cape Zanpa, Yomitan, Nakagami, Okinawa Prefecture, 904-0394, Japan",
+   "lat": 26.4405,
+   "lon": 127.71192,
+   "name": "Cape Zanpa",
+   "osm": {
+    "class": "natural",
+    "id": 602936534,
+    "kind": "cape",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A cliff-top headland with a lighthouse on the west coast."
+  },
+  {
+   "area": "Kunigami",
+   "geocoded_as": "Nakijin Castle, Imadomari, Nakijin, Kunigami, Okinawa Prefecture, 905-0428, Japan",
+   "lat": 26.69089,
+   "lon": 127.92973,
+   "name": "Nakijin Castle",
+   "osm": {
+    "class": "historic",
+    "id": 218648052,
+    "kind": "castle",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A ruined castle with a stone wall path above the coast."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Okinawa, Japan"
+ },
+ "primary_query": "best hikes in okinawa",
+ "query_source": "autocomplete",
+ "region": "Okinawa",
+ "rejected_candidates": [
+  {
+   "name": "Hiji Falls",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "okinawa-for-hikers",
+ "source_hash": "6c8954daa7756c04",
+ "suggested_page": "best-places-to-visit-in-okinawa-for-hikers",
+ "supporting_queries": [
+  "good hikes in okinawa",
+  "best trails in okinawa",
+  "best hiking spots in okinawa"
+ ],
+ "title": "Best Hikes in Okinawa | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:33:32+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   23.8458526,
+   28.0857632,
+   122.7141754,
+   131.554244
+  ],
+  "region_query": "Okinawa",
+  "status": "verified"
+ }
+}

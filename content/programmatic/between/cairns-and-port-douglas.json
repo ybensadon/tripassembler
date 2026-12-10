@@ -1,0 +1,387 @@
+{
+ "best_season": "May to October is drier and cooler. November to April is hot and humid, with heavy rain and stingers in the water.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Port Douglas, Queensland, Australia",
+  "label": "Port Douglas",
+  "lat": -16.4846,
+  "lon": 145.46363,
+  "name": "Port Douglas",
+  "osm": {
+   "id": 11677313,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Cairns, good stops are Trinity Beach, Palm Cove, Ellis Beach, Wangetti Beach, Rex Lookout and Mossman. Trinity Beach comes first: a long suburban beach north of Cairns with cafes along the foreshore.",
+   "question": "What are the best stops between Cairns and Port Douglas?"
+  },
+  {
+   "answer": "The most direct road route is about 67 km (41 mi), roughly 1 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 102 km (64 mi) and 1 h 50 min of driving.",
+   "question": "How long is the drive from Cairns to Port Douglas?"
+  },
+  {
+   "answer": "On this route, Rex Lookout is the stop closest to halfway, about 50 km (31 mi) from Cairns by road.",
+   "question": "What is halfway between Cairns and Port Douglas?"
+  },
+  {
+   "answer": "The route on this page runs Cairns, Trinity Beach, Palm Cove, Ellis Beach, Wangetti Beach, Rex Lookout, Mossman, then Port Douglas, about 102 km (64 mi) in total.",
+   "question": "What is the route from Cairns to Port Douglas?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Cairns to Port Douglas into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Cairns to Port Douglas road trip?"
+  },
+  {
+   "answer": "May to October is drier and cooler. November to April is hot and humid, with heavy rain and stingers in the water.",
+   "question": "When is the best time to drive from Cairns to Port Douglas?"
+  }
+ ],
+ "h1": "Stops Between Cairns and Port Douglas",
+ "intro": "The Captain Cook Highway follows the coast north from Cairns, with beaches on one side and rainforest hills on the other. It is a short drive, so the stops are what make it.",
+ "kind": "between",
+ "meta_description": "Stops Between Cairns and Port Douglas: Trinity Beach, Palm Cove, Ellis Beach and more. About 102 km with every stop, each leg mapped with drive times.",
+ "path": "/between/cairns-and-port-douglas",
+ "plan": {
+  "interests": "Road trip with stops: Trinity Beach, Palm Cove, Ellis Beach, Wangetti Beach",
+  "origin": "Cairns",
+  "travel_mode": "drive",
+  "where": "Port Douglas"
+ },
+ "primary_query": "stops between cairns and port douglas",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 66640,
+  "direct_duration_s": 4058,
+  "distance_m": 102301,
+  "duration_s": 6693,
+  "geometry": [
+   [
+    145.7722,
+    -16.9206
+   ],
+   [
+    145.727,
+    -16.8572
+   ],
+   [
+    145.6987,
+    -16.8481
+   ],
+   [
+    145.6925,
+    -16.8405
+   ],
+   [
+    145.6933,
+    -16.8145
+   ],
+   [
+    145.6863,
+    -16.7993
+   ],
+   [
+    145.6958,
+    -16.7917
+   ],
+   [
+    145.6841,
+    -16.7886
+   ],
+   [
+    145.6786,
+    -16.7932
+   ],
+   [
+    145.674,
+    -16.7858
+   ],
+   [
+    145.6747,
+    -16.7737
+   ],
+   [
+    145.6627,
+    -16.7567
+   ],
+   [
+    145.6711,
+    -16.7445
+   ],
+   [
+    145.6635,
+    -16.7454
+   ],
+   [
+    145.6673,
+    -16.7362
+   ],
+   [
+    145.6487,
+    -16.7288
+   ],
+   [
+    145.6214,
+    -16.7007
+   ],
+   [
+    145.5794,
+    -16.6871
+   ],
+   [
+    145.564,
+    -16.6622
+   ],
+   [
+    145.5654,
+    -16.6463
+   ],
+   [
+    145.5182,
+    -16.5994
+   ],
+   [
+    145.5126,
+    -16.5741
+   ],
+   [
+    145.4757,
+    -16.5518
+   ],
+   [
+    145.4585,
+    -16.5247
+   ],
+   [
+    145.4048,
+    -16.4784
+   ],
+   [
+    145.3782,
+    -16.4842
+   ],
+   [
+    145.3726,
+    -16.462
+   ],
+   [
+    145.3787,
+    -16.4845
+   ],
+   [
+    145.4046,
+    -16.4783
+   ],
+   [
+    145.4616,
+    -16.528
+   ],
+   [
+    145.4678,
+    -16.5227
+   ],
+   [
+    145.4634,
+    -16.4849
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 19770,
+    "duration_s": 1444,
+    "from": "Cairns",
+    "to": "Trinity Beach"
+   },
+   {
+    "distance_m": 9015,
+    "duration_s": 742,
+    "from": "Trinity Beach",
+    "to": "Palm Cove"
+   },
+   {
+    "distance_m": 2959,
+    "duration_s": 300,
+    "from": "Palm Cove",
+    "to": "Ellis Beach"
+   },
+   {
+    "distance_m": 15647,
+    "duration_s": 908,
+    "from": "Ellis Beach",
+    "to": "Wangetti Beach"
+   },
+   {
+    "distance_m": 2139,
+    "duration_s": 171,
+    "from": "Wangetti Beach",
+    "to": "Rex Lookout"
+   },
+   {
+    "distance_m": 33077,
+    "duration_s": 1888,
+    "from": "Rex Lookout",
+    "to": "Mossman"
+   },
+   {
+    "distance_m": 19693,
+    "duration_s": 1239,
+    "from": "Mossman",
+    "to": "Port Douglas"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "cairns-and-port-douglas",
+ "source_hash": "f0bcf4ce027b614c",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Cairns, Queensland, 4870, Australia",
+  "label": "Cairns",
+  "lat": -16.92067,
+  "lon": 145.77219,
+  "name": "Cairns",
+  "osm": {
+   "id": 29405229,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Queensland",
+   "detour_m": 3023,
+   "geocoded_as": "Trinity Beach, Cairns, Queensland, Australia",
+   "lat": -16.79167,
+   "lon": 145.69585,
+   "name": "Trinity Beach",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11677125,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A long suburban beach north of Cairns with cafes along the foreshore."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 2000,
+   "geocoded_as": "Palm Cove, Queensland, Australia",
+   "lat": -16.74447,
+   "lon": 145.67103,
+   "name": "Palm Cove",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11677304,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A beach village lined with paperbark trees and a jetty."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 1462,
+   "geocoded_as": "Ellis Beach, Queensland, Australia",
+   "lat": -16.72583,
+   "lon": 145.67218,
+   "name": "Ellis Beach",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11677305,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A quiet stretch of sand backed by palms, right beside the highway."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 544,
+   "geocoded_as": "Wangetti, Queensland, Australia",
+   "lat": -16.66052,
+   "lon": 145.56011,
+   "name": "Wangetti Beach",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11677307,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A quiet beach on the highway with few buildings."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 0,
+   "geocoded_as": "Rex Lookout, Captain Cook Highway, Wangetti, Queensland, 4877, Australia",
+   "lat": -16.64636,
+   "lon": 145.56554,
+   "name": "Rex Lookout",
+   "order": 5,
+   "osm": {
+    "class": "tourism",
+    "id": 286276766,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "why": "A roadside lookout over the coast, popular with hang gliders."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 28632,
+   "geocoded_as": "Mossman, Queensland, Australia",
+   "lat": -16.46145,
+   "lon": 145.37266,
+   "name": "Mossman",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 11677315,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A sugar-cane town just north of Port Douglas, near Mossman Gorge."
+  }
+ ],
+ "suggested_page": "cairns-to-port-douglas-road-trip",
+ "supporting_queries": [
+  "scenic drive from cairns to port douglas",
+  "scenic route from cairns to port douglas",
+  "road trip from cairns to port douglas"
+ ],
+ "title": "Stops Between Cairns and Port Douglas | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:31:36+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T14:31:40+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

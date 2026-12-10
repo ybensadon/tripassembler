@@ -1,0 +1,186 @@
+{
+ "best_season": "May to October is the cooler, drier season. November to April is hot and wetter, with cyclone risk.",
+ "country": "Vanuatu",
+ "country_codes": [
+  "vu"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Vanuatu",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Port Vila, Mele Cascades, Luganville, Champagne Beach, Mount Yasur and Ambrym. Port Vila comes first: the capital on Efate, with a harbour, markets and cafes.",
+   "question": "Where to go in Vanuatu?"
+  },
+  {
+   "answer": "For a trip, start with Port Vila, Luganville and Ambrym. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Vanuatu?"
+  },
+  {
+   "answer": "For a trip, start with Port Vila, Luganville and Ambrym. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to go in Vanuatu?"
+  },
+  {
+   "answer": "For a trip, start with Port Vila, Luganville and Ambrym. Each one is on the map above with a note on why it fits.",
+   "question": "Where to visit in Vanuatu?"
+  },
+  {
+   "answer": "May to October is the cooler, drier season. November to April is hot and wetter, with cyclone risk.",
+   "question": "When is the best time to visit Vanuatu?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 547 km (340 mi) apart, between Champagne Beach and Mount Yasur. Port Vila and Mele Cascades are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Vanuatu?"
+  }
+ ],
+ "h1": "Where to Go in Vanuatu",
+ "intro": "Vanuatu is an island country in the South Pacific, known for reefs, wreck dives, village culture and an easy-to-reach volcano. It is easiest to combine Efate with one more island.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Vanuatu: Port Vila, Mele Cascades, Luganville and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/vanuatu",
+ "places": [
+  {
+   "area": "Shefa Province",
+   "geocoded_as": "Port Vila, Shefa Province, Vanuatu",
+   "lat": -17.7415,
+   "lon": 168.31502,
+   "name": "Port Vila",
+   "osm": {
+    "class": "place",
+    "id": 115622916,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The capital on Efate, with a harbour, markets and cafes."
+  },
+  {
+   "area": "Shefa Province",
+   "geocoded_as": "Mele Cascades, Mele Maat, Shefa Province, Vanuatu",
+   "lat": -17.67357,
+   "lon": 168.25313,
+   "name": "Mele Cascades",
+   "osm": {
+    "class": "waterway",
+    "id": 1208562635,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A series of waterfalls and pools near Port Vila."
+  },
+  {
+   "area": "Sanma",
+   "geocoded_as": "Luganville, Sanma, Vanuatu",
+   "lat": -15.51211,
+   "lon": 167.17844,
+   "name": "Luganville",
+   "osm": {
+    "class": "place",
+    "id": 2087030825,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The main town on Espiritu Santo, close to World War II sites and dive spots."
+  },
+  {
+   "area": "Sanma",
+   "geocoded_as": "Champagne Beach, Sanma, Vanuatu",
+   "lat": -15.14352,
+   "lon": 167.11946,
+   "name": "Champagne Beach",
+   "osm": {
+    "class": "natural",
+    "id": 319792305,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A white beach on Espiritu Santo."
+  },
+  {
+   "area": "Tafea",
+   "geocoded_as": "Mount Yasur, Ipikel, Tafea, Vanuatu",
+   "lat": -19.52833,
+   "lon": 169.44833,
+   "name": "Mount Yasur",
+   "osm": {
+    "class": "natural",
+    "id": 540528583,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "An active volcano on Tanna that you can visit with a guide."
+  },
+  {
+   "area": "Malampa",
+   "geocoded_as": "Ambrym, Malampa, Vanuatu",
+   "lat": -16.23479,
+   "lon": 168.06556,
+   "name": "Ambrym",
+   "osm": {
+    "class": "place",
+    "id": 5324349,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A volcanic island with lava lakes and traditional villages."
+  }
+ ],
+ "plan": {
+  "where": "Vanuatu"
+ },
+ "primary_query": "where to go in vanuatu",
+ "query_source": "autocomplete",
+ "region": "Vanuatu",
+ "rejected_candidates": [
+  {
+   "name": "Million Dollar Point",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Hideaway Island",
+   "reason": "name mismatch: Mele Island, Mele, Shefa Province, Vanuatu"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "vanuatu",
+ "source_hash": "4773ee5fb3fe7e38",
+ "suggested_page": "best-places-to-visit-in-vanuatu",
+ "supporting_queries": [
+  "best places to visit in vanuatu",
+  "best places to go in vanuatu",
+  "where to visit in vanuatu"
+ ],
+ "title": "Where to Go in Vanuatu | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:17:30+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -20.4627425,
+   -12.8713777,
+   166.3355255,
+   170.449982
+  ],
+  "region_query": "Vanuatu",
+  "status": "verified"
+ }
+}

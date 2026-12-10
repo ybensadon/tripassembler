@@ -1,0 +1,196 @@
+{
+ "best_season": "January to March and June to October are the driest months. The long rains, from about April to June, bring heavy showers.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Lamu",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Lamu Old Town, Shela, Manda Island, Takwa Ruins, Matondoni, Kipungani and Siyu. Lamu Old Town comes first: a UNESCO World Heritage town of coral-stone houses, narrow lanes and old mosques.",
+   "question": "Where to go in Lamu?"
+  },
+  {
+   "answer": "For a trip, start with Lamu Old Town, Shela, Manda Island, Matondoni and Kipungani. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Lamu?"
+  },
+  {
+   "answer": "For a trip, start with Lamu Old Town, Shela, Manda Island, Matondoni and Kipungani. Each one is on the map above with a note on why it fits.",
+   "question": "Good places to visit in Lamu?"
+  },
+  {
+   "answer": "January to March and June to October are the driest months. The long rains, from about April to June, bring heavy showers.",
+   "question": "When is the best time to visit Lamu?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 35 km (22 mi) apart, between Kipungani and Siyu. Lamu Old Town and Shela are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Lamu?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Lamu plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Lamu?"
+  }
+ ],
+ "h1": "Where to Go in Lamu",
+ "intro": "Lamu is an archipelago on Kenya's north coast with a Swahili old town, dhow sailing and very few cars. Most visitors base on Lamu or Shela and add day trips by boat.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Lamu: Lamu Old Town, Shela, Manda Island and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/lamu",
+ "places": [
+  {
+   "area": "Lamu",
+   "geocoded_as": "Lamu, Lamu West, Lamu, Kenya",
+   "lat": -2.2675,
+   "lon": 40.90104,
+   "name": "Lamu Old Town",
+   "osm": {
+    "class": "place",
+    "id": 301243213,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A UNESCO World Heritage town of coral-stone houses, narrow lanes and old mosques."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Shela, Shella ward, Lamu West, Lamu, Kenya",
+   "lat": -2.2936,
+   "lon": 40.91545,
+   "name": "Shela",
+   "osm": {
+    "class": "place",
+    "id": 44915391,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A village at the south end of Lamu Island with a long beach and Swahili houses."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Manda, Shella ward, Lamu West, Lamu, Kenya",
+   "lat": -2.26643,
+   "lon": 40.94766,
+   "name": "Manda Island",
+   "osm": {
+    "class": "place",
+    "id": 1921007941,
+    "kind": "island",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "An island across the channel from Lamu, with beaches and mangroves."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Takwa ruins, Corniche Path, Shela, Shella ward, Lamu West, Lamu, Kenya",
+   "lat": -2.29765,
+   "lon": 40.95831,
+   "name": "Takwa Ruins",
+   "osm": {
+    "class": "historic",
+    "id": 2079126282,
+    "kind": "ruins",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The remains of a Swahili town on Manda Island."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Matondoni, Mkomami ward, Lamu West, Lamu, Kenya",
+   "lat": -2.26857,
+   "lon": 40.8388,
+   "name": "Matondoni",
+   "osm": {
+    "class": "place",
+    "id": 44929770,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A village on Lamu Island known for building dhows."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Kipungani, Mkomami ward, Lamu West, Lamu, Kenya",
+   "lat": -2.30779,
+   "lon": 40.81633,
+   "name": "Kipungani",
+   "osm": {
+    "class": "place",
+    "id": 44931871,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A quiet village on the western side of Lamu Island."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Siyu, Faza ward, Lamu East, Lamu, Kenya",
+   "lat": -2.10419,
+   "lon": 41.05946,
+   "name": "Siyu",
+   "osm": {
+    "class": "place",
+    "id": 44915181,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "An old Swahili town on Pate Island with a historic fort."
+  }
+ ],
+ "plan": {
+  "where": "Lamu, Kenya"
+ },
+ "primary_query": "where to go in lamu",
+ "query_source": "autocomplete",
+ "region": "Lamu",
+ "rejected_candidates": [
+  {
+   "name": "Pate Island",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "lamu",
+ "source_hash": "254b443a5752219a",
+ "suggested_page": "best-places-to-visit-in-lamu",
+ "supporting_queries": [
+  "best places to visit in lamu",
+  "good places to visit in lamu"
+ ],
+ "title": "Where to Go in Lamu | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:45:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

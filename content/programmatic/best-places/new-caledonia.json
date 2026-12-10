@@ -1,0 +1,198 @@
+{
+ "best_season": "May to October is the cooler, drier season. November to April is hot and wetter, with cyclone risk.",
+ "country": "New Caledonia",
+ "country_codes": [
+  "nc",
+  "fr"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "New Caledonia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Nouméa, Lifou, Ouvéa, Parc provincial de la Rivière Bleue, Hienghène, Poé Beach and Anse Vata. Nouméa comes first: the capital, with beaches, markets and French-style cafes.",
+   "question": "Where to go in New Caledonia?"
+  },
+  {
+   "answer": "For a trip, start with Nouméa, Lifou, Ouvéa, Hienghène and Poé Beach. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in New Caledonia?"
+  },
+  {
+   "answer": "For a trip, start with Nouméa, Lifou, Ouvéa, Hienghène and Poé Beach. Each one is on the map above with a note on why it fits.",
+   "question": "Places to go in New Caledonia?"
+  },
+  {
+   "answer": "For a trip, start with Nouméa, Lifou, Ouvéa, Hienghène and Poé Beach. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to go in New Caledonia?"
+  },
+  {
+   "answer": "May to October is the cooler, drier season. November to April is hot and wetter, with cyclone risk.",
+   "question": "When is the best time to visit New Caledonia?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 237 km (147 mi) apart, between Hienghène and Anse Vata. Nouméa and Anse Vata are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in New Caledonia?"
+  }
+ ],
+ "h1": "Where to Go in New Caledonia",
+ "intro": "New Caledonia is a French territory in the South Pacific, with a large lagoon, a main island with mountains and small islands. Most visits combine Nouméa with the Loyalty Islands or the Isle of Pines.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in New Caledonia: Nouméa, Lifou, Ouvéa and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/new-caledonia",
+ "places": [
+  {
+   "area": "South Province",
+   "geocoded_as": "Noumea, South Province, New Caledonia, 98800, France",
+   "lat": -22.27453,
+   "lon": 166.44242,
+   "name": "Nouméa",
+   "osm": {
+    "class": "boundary",
+    "id": 377752,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with beaches, markets and French-style cafes."
+  },
+  {
+   "area": "Loyalty Islands Province",
+   "geocoded_as": "Lifou, Loyalty Islands Province, New Caledonia, 98820, France",
+   "lat": -20.93286,
+   "lon": 167.16578,
+   "name": "Lifou",
+   "osm": {
+    "class": "boundary",
+    "id": 379253,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The largest of the Loyalty Islands, with cliffs and beaches."
+  },
+  {
+   "area": "Loyalty Islands Province",
+   "geocoded_as": "Ouvéa, Loyalty Islands Province, New Caledonia, 98814, France",
+   "lat": -20.40844,
+   "lon": 166.53638,
+   "name": "Ouvéa",
+   "osm": {
+    "class": "boundary",
+    "id": 379251,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A long, narrow island with a lagoon and long white beaches."
+  },
+  {
+   "area": "South Province",
+   "geocoded_as": "Rivière Bleue, Yaté, South Province, New Caledonia, 98834, France",
+   "lat": -22.09958,
+   "lon": 166.64283,
+   "name": "Parc provincial de la Rivière Bleue",
+   "osm": {
+    "class": "waterway",
+    "id": 31123379,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A park with forest trails and a lake in the south."
+  },
+  {
+   "area": "North Province",
+   "geocoded_as": "Hienghène, North Province, New Caledonia, 98815, France",
+   "lat": -20.68937,
+   "lon": 164.94404,
+   "name": "Hienghène",
+   "osm": {
+    "class": "boundary",
+    "id": 378432,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A village on the northeast coast with limestone rock formations in the sea."
+  },
+  {
+   "area": "South Province",
+   "geocoded_as": "Poé, Bourail, South Province, New Caledonia, 98870, France",
+   "lat": -21.61084,
+   "lon": 165.39185,
+   "name": "Poé Beach",
+   "osm": {
+    "class": "place",
+    "id": 11424985391,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A long beach on the west coast near Bourail."
+  },
+  {
+   "area": "South Province",
+   "geocoded_as": "Anse Vata, Secteur Sud, Noumea, South Province, New Caledonia, 98800, France",
+   "lat": -22.30021,
+   "lon": 166.44445,
+   "name": "Anse Vata",
+   "osm": {
+    "class": "boundary",
+    "id": 1942005,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A city beach in Nouméa with restaurants and water sports."
+  }
+ ],
+ "plan": {
+  "where": "New Caledonia"
+ },
+ "primary_query": "where to go in new caledonia",
+ "query_source": "autocomplete",
+ "region": "New Caledonia",
+ "rejected_candidates": [
+  {
+   "name": "Île des Pins",
+   "reason": "name mismatch: Isle of Pines, South Province, New Caledonia, 98832, France"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "new-caledonia",
+ "source_hash": "cb5b7c009cfe75fc",
+ "suggested_page": "best-places-to-visit-in-new-caledonia",
+ "supporting_queries": [
+  "best places to visit in new caledonia",
+  "places to go in new caledonia",
+  "best places to go in new caledonia"
+ ],
+ "title": "Where to Go in New Caledonia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:39:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -23.2217509,
+   -17.6868616,
+   157.9847541,
+   172.3057152
+  ],
+  "region_query": "New Caledonia",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "best_season": "October to April is the most comfortable. The Mojave Desert is extremely hot in summer.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Las Vegas, Clark County, Nevada, United States",
+  "label": "Las Vegas",
+  "lat": 36.16743,
+  "lon": -115.14841,
+  "name": "Las Vegas",
+  "osm": {
+   "id": 170117,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from San Diego, good stops are Temecula, Victorville, Barstow, Calico Ghost Town, Baker and Mojave National Preserve. Temecula comes first: a Southern California wine region with an old town and vineyards.",
+   "question": "What are the best stops between San Diego and Las Vegas?"
+  },
+  {
+   "answer": "The most direct road route is about 532 km (330 mi), roughly 6 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 607 km (377 mi) and 8 h of driving.",
+   "question": "How long is the drive from San Diego to Las Vegas?"
+  },
+  {
+   "answer": "On this route, Calico Ghost Town is the stop closest to halfway, about 307 km (191 mi) from San Diego by road.",
+   "question": "What is halfway between San Diego and Las Vegas?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from San Diego to Las Vegas into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a San Diego to Las Vegas road trip?"
+  },
+  {
+   "answer": "October to April is the most comfortable. The Mojave Desert is extremely hot in summer.",
+   "question": "When is the best time to drive from San Diego to Las Vegas?"
+  }
+ ],
+ "h1": "Stops Between San Diego and Las Vegas",
+ "intro": "San Diego to Las Vegas follows Interstate 15 through Southern California's inland valleys and the Mojave Desert, with a few roadside stops where the desert opens up.",
+ "kind": "between",
+ "meta_description": "Stops Between San Diego and Las Vegas: Temecula, Victorville, Barstow and more. About 607 km with every stop, each leg mapped with drive times.",
+ "path": "/between/san-diego-and-las-vegas",
+ "plan": {
+  "interests": "Road trip with stops: Temecula, Victorville, Barstow, Calico Ghost Town",
+  "origin": "San Diego",
+  "travel_mode": "drive",
+  "where": "Las Vegas"
+ },
+ "primary_query": "stops between san diego and las vegas",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 531594,
+  "direct_duration_s": 22000,
+  "distance_m": 607323,
+  "duration_s": 28898,
+  "geometry": [
+   [
+    -117.1638,
+    32.7157
+   ],
+   [
+    -117.0687,
+    33.0636
+   ],
+   [
+    -117.1583,
+    33.2606
+   ],
+   [
+    -117.1477,
+    33.4943
+   ],
+   [
+    -117.1896,
+    33.7655
+   ],
+   [
+    -117.356,
+    33.9943
+   ],
+   [
+    -117.2987,
+    34.0554
+   ],
+   [
+    -117.3029,
+    34.1281
+   ],
+   [
+    -117.4819,
+    34.3233
+   ],
+   [
+    -117.2912,
+    34.5366
+   ],
+   [
+    -117.1931,
+    34.7235
+   ],
+   [
+    -117.0244,
+    34.8987
+   ],
+   [
+    -116.8867,
+    34.9019
+   ],
+   [
+    -116.865,
+    34.9484
+   ],
+   [
+    -116.8368,
+    34.9079
+   ],
+   [
+    -116.7251,
+    34.9274
+   ],
+   [
+    -116.4001,
+    35.0784
+   ],
+   [
+    -116.2636,
+    35.1019
+   ],
+   [
+    -116.0694,
+    35.2748
+   ],
+   [
+    -115.8905,
+    35.2462
+   ],
+   [
+    -115.858,
+    35.1832
+   ],
+   [
+    -115.7159,
+    35.1465
+   ],
+   [
+    -115.6542,
+    35.012
+   ],
+   [
+    -115.5501,
+    35.102
+   ],
+   [
+    -115.4945,
+    35.2925
+   ],
+   [
+    -115.378,
+    35.4135
+   ],
+   [
+    -115.3897,
+    35.4583
+   ],
+   [
+    -115.4469,
+    35.477
+   ],
+   [
+    -115.3542,
+    35.7449
+   ],
+   [
+    -115.1839,
+    35.9442
+   ],
+   [
+    -115.1482,
+    36.1678
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 94239,
+    "duration_s": 4126,
+    "from": "San Diego",
+    "to": "Temecula"
+   },
+   {
+    "distance_m": 141139,
+    "duration_s": 6163,
+    "from": "Temecula",
+    "to": "Victorville"
+   },
+   {
+    "distance_m": 50475,
+    "duration_s": 2293,
+    "from": "Victorville",
+    "to": "Barstow"
+   },
+   {
+    "distance_m": 21209,
+    "duration_s": 1467,
+    "from": "Barstow",
+    "to": "Calico Ghost Town"
+   },
+   {
+    "distance_m": 92163,
+    "duration_s": 4207,
+    "from": "Calico Ghost Town",
+    "to": "Baker"
+   },
+   {
+    "distance_m": 72002,
+    "duration_s": 4395,
+    "from": "Baker",
+    "to": "Mojave National Preserve"
+   },
+   {
+    "distance_m": 136095,
+    "duration_s": 6247,
+    "from": "Mojave National Preserve",
+    "to": "Las Vegas"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "san-diego-and-las-vegas",
+ "source_hash": "399b7ddcf999ec8b",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "San Diego, San Diego County, California, United States",
+  "label": "San Diego",
+  "lat": 32.71571,
+  "lon": -117.16383,
+  "name": "San Diego",
+  "osm": {
+   "id": 253832,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "California",
+   "detour_m": 881,
+   "geocoded_as": "Temecula, Riverside County, California, United States",
+   "lat": 33.49464,
+   "lon": -117.14737,
+   "name": "Temecula",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 3866463,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Southern California wine region with an old town and vineyards."
+  },
+  {
+   "area": "California",
+   "detour_m": 2539,
+   "geocoded_as": "Victorville, San Bernardino County, California, United States",
+   "lat": 34.53611,
+   "lon": -117.29116,
+   "name": "Victorville",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 111840,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A high-desert city at the edge of the Mojave."
+  },
+  {
+   "area": "California",
+   "detour_m": 1391,
+   "geocoded_as": "Barstow, San Bernardino County, California, United States",
+   "lat": 34.89862,
+   "lon": -117.02443,
+   "name": "Barstow",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 4291960,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A desert crossroads town on old Route 66."
+  },
+  {
+   "area": "California",
+   "detour_m": 8506,
+   "geocoded_as": "Calico Ghost Town, San Bernardino County, California, 92398, United States",
+   "lat": 34.94837,
+   "lon": -116.86461,
+   "name": "Calico Ghost Town",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 670761,
+    "kind": "locality",
+    "type": "node"
+   },
+   "why": "A restored silver-mining ghost town in the Mojave."
+  },
+  {
+   "area": "California",
+   "detour_m": 2362,
+   "geocoded_as": "Baker, San Bernardino County, California, United States",
+   "lat": 35.27546,
+   "lon": -116.06941,
+   "name": "Baker",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 18392799,
+    "kind": "census",
+    "type": "relation"
+   },
+   "why": "A small desert town known for a very tall thermometer."
+  },
+  {
+   "area": "California",
+   "detour_m": 63210,
+   "geocoded_as": "Mojave National Preserve, California, United States",
+   "lat": 35.09587,
+   "lon": -115.53965,
+   "name": "Mojave National Preserve",
+   "order": 6,
+   "osm": {
+    "class": "leisure",
+    "id": 175098,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "why": "A desert preserve of dunes, volcanic cinder cones and Joshua trees, reached by a detour."
+  }
+ ],
+ "suggested_page": "san-diego-to-las-vegas-road-trip",
+ "supporting_queries": [
+  "road trip from san diego to las vegas",
+  "road trip from las vegas to san diego",
+  "scenic drive from san diego to las vegas"
+ ],
+ "title": "Stops Between San Diego and Las Vegas | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:07:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T15:07:24+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

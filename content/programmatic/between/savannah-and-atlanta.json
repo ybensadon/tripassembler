@@ -1,0 +1,386 @@
+{
+ "best_season": "March to May and October to November are mild. Summers are hot and humid.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Atlanta, Fulton County, Georgia, United States",
+  "label": "Atlanta",
+  "lat": 33.75447,
+  "lon": -84.38982,
+  "name": "Atlanta",
+  "osm": {
+   "id": 119557,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Savannah, good stops are Statesboro, Dublin, Ocmulgee Mounds National Historical Park, Macon and Stone Mountain. Statesboro comes first: a college town in southeast Georgia.",
+   "question": "What are the best stops between Savannah and Atlanta?"
+  },
+  {
+   "answer": "The most direct road route is about 400 km (248 mi), roughly 4 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 485 km (301 mi) and 6 h 25 min of driving.",
+   "question": "How long is the drive from Savannah to Atlanta?"
+  },
+  {
+   "answer": "On this route, Dublin is the stop closest to halfway, about 214 km (133 mi) from Savannah by road.",
+   "question": "What is halfway between Savannah and Atlanta?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Savannah to Atlanta into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Savannah to Atlanta road trip?"
+  },
+  {
+   "answer": "Statesboro: A college town in southeast Georgia. Dublin: A small city on the Oconee River in central Georgia. Ocmulgee Mounds National Historical Park: Earthen mounds built by Native American peoples over thousands of years, next to Macon.",
+   "question": "What is there to see between Savannah and Atlanta?"
+  },
+  {
+   "answer": "March to May and October to November are mild. Summers are hot and humid.",
+   "question": "When is the best time to drive from Savannah to Atlanta?"
+  }
+ ],
+ "h1": "Stops Between Savannah and Atlanta",
+ "intro": "Savannah to Atlanta crosses central Georgia on Interstate 16 and Interstate 75, with college towns, historic sites and Georgia countryside along the way.",
+ "kind": "between",
+ "meta_description": "Stops Between Savannah and Atlanta: Statesboro, Dublin, Ocmulgee Mounds National Historical Park and more. About 485 km with every stop,",
+ "path": "/between/savannah-and-atlanta",
+ "plan": {
+  "interests": "Road trip with stops: Statesboro, Dublin, Ocmulgee Mounds National Historical Park, Macon",
+  "origin": "Savannah",
+  "travel_mode": "drive",
+  "where": "Atlanta"
+ },
+ "primary_query": "stops between savannah and atlanta",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Forsyth",
+   "reason": "detour 130 km off the A-to-B route (limit 99 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 399880,
+  "direct_duration_s": 16471,
+  "distance_m": 484760,
+  "duration_s": 23146,
+  "geometry": [
+   [
+    -81.0921,
+    32.079
+   ],
+   [
+    -81.2558,
+    32.0756
+   ],
+   [
+    -81.3814,
+    32.1213
+   ],
+   [
+    -81.5002,
+    32.2102
+   ],
+   [
+    -81.685,
+    32.2423
+   ],
+   [
+    -81.718,
+    32.2629
+   ],
+   [
+    -81.7439,
+    32.3795
+   ],
+   [
+    -81.7833,
+    32.4489
+   ],
+   [
+    -81.8598,
+    32.3617
+   ],
+   [
+    -81.8787,
+    32.3089
+   ],
+   [
+    -82.0259,
+    32.3726
+   ],
+   [
+    -82.1664,
+    32.3746
+   ],
+   [
+    -82.5012,
+    32.4354
+   ],
+   [
+    -82.701,
+    32.4342
+   ],
+   [
+    -82.8958,
+    32.4863
+   ],
+   [
+    -82.9037,
+    32.5404
+   ],
+   [
+    -82.9834,
+    32.4983
+   ],
+   [
+    -83.2898,
+    32.5864
+   ],
+   [
+    -83.483,
+    32.6784
+   ],
+   [
+    -83.5338,
+    32.7238
+   ],
+   [
+    -83.5753,
+    32.8386
+   ],
+   [
+    -83.6027,
+    32.8385
+   ],
+   [
+    -83.6324,
+    32.8407
+   ],
+   [
+    -83.7059,
+    32.9178
+   ],
+   [
+    -83.7982,
+    32.948
+   ],
+   [
+    -83.9893,
+    33.0815
+   ],
+   [
+    -84.1056,
+    33.2771
+   ],
+   [
+    -84.1468,
+    33.3938
+   ],
+   [
+    -84.2677,
+    33.5433
+   ],
+   [
+    -84.3256,
+    33.6722
+   ],
+   [
+    -84.2403,
+    33.7153
+   ],
+   [
+    -84.224,
+    33.797
+   ],
+   [
+    -84.1408,
+    33.8096
+   ],
+   [
+    -84.2144,
+    33.8345
+   ],
+   [
+    -84.3184,
+    33.7714
+   ],
+   [
+    -84.3898,
+    33.7545
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 88410,
+    "duration_s": 4131,
+    "from": "Savannah",
+    "to": "Statesboro"
+   },
+   {
+    "distance_m": 125157,
+    "duration_s": 5523,
+    "from": "Statesboro",
+    "to": "Dublin"
+   },
+   {
+    "distance_m": 86702,
+    "duration_s": 4169,
+    "from": "Dublin",
+    "to": "Ocmulgee Mounds National Historical Park"
+   },
+   {
+    "distance_m": 5141,
+    "duration_s": 544,
+    "from": "Ocmulgee Mounds National Historical Park",
+    "to": "Macon"
+   },
+   {
+    "distance_m": 149210,
+    "duration_s": 6862,
+    "from": "Macon",
+    "to": "Stone Mountain"
+   },
+   {
+    "distance_m": 30140,
+    "duration_s": 1917,
+    "from": "Stone Mountain",
+    "to": "Atlanta"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "savannah-and-atlanta",
+ "source_hash": "1698d95a567f6d4f",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Savannah, Chatham County, Georgia, United States",
+  "label": "Savannah",
+  "lat": 32.07901,
+  "lon": -81.09213,
+  "name": "Savannah",
+  "osm": {
+   "id": 119867,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Georgia",
+   "detour_m": 25258,
+   "geocoded_as": "Statesboro, Bulloch County, Georgia, United States",
+   "lat": 32.44901,
+   "lon": -81.78329,
+   "name": "Statesboro",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 119538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A college town in southeast Georgia."
+  },
+  {
+   "area": "Georgia",
+   "detour_m": 7080,
+   "geocoded_as": "Dublin, Laurens County, Georgia, United States",
+   "lat": 32.54044,
+   "lon": -82.90375,
+   "name": "Dublin",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 119678,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small city on the Oconee River in central Georgia."
+  },
+  {
+   "area": "Georgia",
+   "detour_m": 6395,
+   "geocoded_as": "Ocmulgee Mounds National Historical Park, 1207, Emery Highway, Sunnydale Acres, Macon, Bibb County, Georgia, 31217, United States",
+   "lat": 32.83723,
+   "lon": -83.60184,
+   "name": "Ocmulgee Mounds National Historical Park",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 7197809,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "why": "Earthen mounds built by Native American peoples over thousands of years, next to Macon."
+  },
+  {
+   "area": "Georgia",
+   "detour_m": 2442,
+   "geocoded_as": "Macon, Bibb County, Georgia, United States",
+   "lat": 32.84069,
+   "lon": -83.6324,
+   "name": "Macon",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 119694,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A central Georgia city with a historic downtown and a long music history."
+  },
+  {
+   "area": "Georgia",
+   "detour_m": 44008,
+   "geocoded_as": "Stone Mountain Park, Stone Mountain, DeKalb County, Georgia, 30087, United States",
+   "lat": 33.80697,
+   "lon": -84.14232,
+   "name": "Stone Mountain",
+   "order": 5,
+   "osm": {
+    "class": "leisure",
+    "id": 1447405,
+    "kind": "park",
+    "type": "relation"
+   },
+   "why": "A giant granite dome east of Atlanta, with walking trails and a carved relief."
+  }
+ ],
+ "suggested_page": "savannah-to-atlanta-road-trip",
+ "supporting_queries": [
+  "road trip from savannah to atlanta",
+  "places to stop between savannah and atlanta",
+  "scenic drive from atlanta to savannah"
+ ],
+ "title": "Stops Between Savannah and Atlanta | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:08:30+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T15:08:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

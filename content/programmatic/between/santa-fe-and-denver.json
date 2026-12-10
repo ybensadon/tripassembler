@@ -1,0 +1,371 @@
+{
+ "best_season": "May to October is best. Winter snow can affect Raton Pass and the mountain highways.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Denver, Colorado, United States",
+  "label": "Denver",
+  "lat": 39.73924,
+  "lon": -104.98486,
+  "name": "Denver",
+  "osm": {
+   "id": 1411339,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Santa Fe, good stops are Las Vegas, Raton, Trinidad, Pueblo, Colorado Springs and Garden of the Gods. Las Vegas comes first: a New Mexico town with a historic plaza and many old buildings.",
+   "question": "Where should I stop on the drive from Santa Fe to Denver?"
+  },
+  {
+   "answer": "The most direct road route is about 629 km (391 mi), roughly 6 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 648 km (402 mi) and 7 h 40 min of driving.",
+   "question": "How long is the drive from Santa Fe to Denver?"
+  },
+  {
+   "answer": "On this route, Trinidad is the stop closest to halfway, about 317 km (197 mi) from Santa Fe by road.",
+   "question": "What is halfway between Santa Fe and Denver?"
+  },
+  {
+   "answer": "Las Vegas: A New Mexico town with a historic plaza and many old buildings. Raton: A town at the base of Raton Pass on the Colorado border. Trinidad: A southern Colorado town with a brick-paved historic downtown.",
+   "question": "What is there to see between Santa Fe and Denver?"
+  },
+  {
+   "answer": "The route on this page runs Santa Fe, Las Vegas, Raton, Trinidad, Pueblo, Colorado Springs, Garden of the Gods, then Denver, about 648 km (402 mi) in total.",
+   "question": "What is the route from Santa Fe to Denver?"
+  },
+  {
+   "answer": "May to October is best. Winter snow can affect Raton Pass and the mountain highways.",
+   "question": "When is the best time to drive from Santa Fe to Denver?"
+  }
+ ],
+ "h1": "Santa Fe to Denver Road Trip Stops",
+ "intro": "Santa Fe to Denver follows Interstate 25 north through the high desert and the Front Range of Colorado, about seven hours without stops.",
+ "kind": "between",
+ "meta_description": "Santa Fe to Denver Road Trip Stops: Las Vegas, Raton, Trinidad and more. About 648 km with every stop, each leg mapped with drive times.",
+ "path": "/between/santa-fe-and-denver",
+ "plan": {
+  "interests": "Road trip with stops: Las Vegas, Raton, Trinidad, Pueblo",
+  "origin": "Santa Fe",
+  "travel_mode": "drive",
+  "where": "Denver"
+ },
+ "primary_query": "road trip from santa fe to denver",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 628583,
+  "direct_duration_s": 24762,
+  "distance_m": 647671,
+  "duration_s": 27618,
+  "geometry": [
+   [
+    -105.9388,
+    35.6878
+   ],
+   [
+    -105.8694,
+    35.5431
+   ],
+   [
+    -105.775,
+    35.5905
+   ],
+   [
+    -105.6004,
+    35.4312
+   ],
+   [
+    -105.4613,
+    35.3969
+   ],
+   [
+    -105.3195,
+    35.3973
+   ],
+   [
+    -105.2238,
+    35.5938
+   ],
+   [
+    -105.1773,
+    35.6734
+   ],
+   [
+    -105.0292,
+    35.7443
+   ],
+   [
+    -104.6967,
+    36.0232
+   ],
+   [
+    -104.5949,
+    36.4648
+   ],
+   [
+    -104.439,
+    36.784
+   ],
+   [
+    -104.4374,
+    36.8981
+   ],
+   [
+    -104.5226,
+    37.0512
+   ],
+   [
+    -104.5007,
+    37.1693
+   ],
+   [
+    -104.5085,
+    37.274
+   ],
+   [
+    -104.8356,
+    37.7531
+   ],
+   [
+    -104.8276,
+    37.9132
+   ],
+   [
+    -104.636,
+    38.1709
+   ],
+   [
+    -104.6141,
+    38.264
+   ],
+   [
+    -104.6067,
+    38.4555
+   ],
+   [
+    -104.7292,
+    38.7206
+   ],
+   [
+    -104.8254,
+    38.8339
+   ],
+   [
+    -104.8825,
+    38.8744
+   ],
+   [
+    -104.8009,
+    38.9601
+   ],
+   [
+    -104.8975,
+    39.2757
+   ],
+   [
+    -104.8693,
+    39.5491
+   ],
+   [
+    -104.9855,
+    39.7392
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 108466,
+    "duration_s": 4442,
+    "from": "Santa Fe",
+    "to": "Las Vegas"
+   },
+   {
+    "distance_m": 173354,
+    "duration_s": 6853,
+    "from": "Las Vegas",
+    "to": "Raton"
+   },
+   {
+    "distance_m": 35097,
+    "duration_s": 1760,
+    "from": "Raton",
+    "to": "Trinidad"
+   },
+   {
+    "distance_m": 137757,
+    "duration_s": 5419,
+    "from": "Trinidad",
+    "to": "Pueblo"
+   },
+   {
+    "distance_m": 71436,
+    "duration_s": 2938,
+    "from": "Pueblo",
+    "to": "Colorado Springs"
+   },
+   {
+    "distance_m": 10246,
+    "duration_s": 978,
+    "from": "Colorado Springs",
+    "to": "Garden of the Gods"
+   },
+   {
+    "distance_m": 111315,
+    "duration_s": 5228,
+    "from": "Garden of the Gods",
+    "to": "Denver"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "santa-fe-and-denver",
+ "source_hash": "39939168e402b8ce",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Santa Fe, Santa Fe County, New Mexico, United States",
+  "label": "Santa Fe",
+  "lat": 35.68761,
+  "lon": -105.93846,
+  "name": "Santa Fe",
+  "osm": {
+   "id": 171264,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "New Mexico",
+   "detour_m": 3589,
+   "geocoded_as": "Las Vegas, San Miguel County, New Mexico, United States",
+   "lat": 35.59385,
+   "lon": -105.22376,
+   "name": "Las Vegas",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 171237,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A New Mexico town with a historic plaza and many old buildings."
+  },
+  {
+   "area": "New Mexico",
+   "detour_m": 0,
+   "geocoded_as": "Raton, Colfax County, New Mexico, United States",
+   "lat": 36.89792,
+   "lon": -104.43548,
+   "name": "Raton",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 171277,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town at the base of Raton Pass on the Colorado border."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 1520,
+   "geocoded_as": "Trinidad, Las Animas County, Colorado, 81082, United States",
+   "lat": 37.1694,
+   "lon": -104.50054,
+   "name": "Trinidad",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 112391,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A southern Colorado town with a brick-paved historic downtown."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 1468,
+   "geocoded_as": "Pueblo, Pueblo County, Colorado, United States",
+   "lat": 38.264,
+   "lon": -104.61419,
+   "name": "Pueblo",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 112277,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Colorado city with a riverwalk on the Arkansas River."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 1346,
+   "geocoded_as": "Colorado Springs, El Paso County, Colorado, United States",
+   "lat": 38.83396,
+   "lon": -104.82535,
+   "name": "Colorado Springs",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 113141,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city beneath Pikes Peak, with red rock parks."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 9777,
+   "geocoded_as": "Garden of the Gods Park, Colorado Springs, El Paso County, Colorado, United States",
+   "lat": 38.87438,
+   "lon": -104.88241,
+   "name": "Garden of the Gods",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 2907014,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "why": "A park of tall red sandstone formations on the edge of Colorado Springs."
+  }
+ ],
+ "suggested_page": "santa-fe-to-denver-road-trip",
+ "supporting_queries": [
+  "scenic drive from santa fe to denver",
+  "where to stop between santa fe and denver",
+  "scenic route from santa fe to denver"
+ ],
+ "title": "Santa Fe to Denver Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:09:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T15:09:55+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

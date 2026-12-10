@@ -1,0 +1,201 @@
+{
+ "best_season": "May to September has the longest days and the best views. Narrow roads and wet weather are common, so allow extra time.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie"
+ ],
+ "criterion": "scenic-drives",
+ "criterion_label": "for scenic drives",
+ "criterion_noun": "scenic drives",
+ "destination": "Ireland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Ring of Kerry, Slea Head, Cliffs of Moher, Achill Island, Healy Pass, Sally Gap and Mizen Head. Ring of Kerry comes first: a coastal route around the Iveragh Peninsula with sea and mountain views.",
+   "question": "What are the best scenic drives in Ireland?"
+  },
+  {
+   "answer": "For scenic drives, start with Achill Island. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best drives in Ireland?"
+  },
+  {
+   "answer": "For scenic drives, start with Achill Island. Each one is on the map above with a note on why it fits.",
+   "question": "Scenic routes in Ireland?"
+  },
+  {
+   "answer": "For scenic drives, start with Achill Island. Each one is on the map above with a note on why it fits.",
+   "question": "Beautiful drives in Ireland?"
+  },
+  {
+   "answer": "May to September has the longest days and the best views. Narrow roads and wet weather are common, so allow extra time.",
+   "question": "When is the best time to visit Ireland for scenic drives?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 303 km (188 mi) apart, between Slea Head and Sally Gap. Healy Pass and Mizen Head are the closest pair, about 23 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ireland?"
+  }
+ ],
+ "h1": "Best Scenic Drives in Ireland",
+ "intro": "Ireland's best drives follow the Atlantic coast, crossing peninsulas and mountain passes. Distances are short, but the roads are narrow and slow.",
+ "kind": "best-places",
+ "meta_description": "Best Scenic Drives in Ireland: Ring of Kerry, Slea Head, Cliffs of Moher and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/ireland-for-scenic-drives",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Iveragh Peninsula, Ireland",
+   "lat": 51.93825,
+   "lon": -9.90689,
+   "name": "Ring of Kerry",
+   "osm": {
+    "class": "natural",
+    "id": 11247323,
+    "kind": "peninsula",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A coastal route around the Iveragh Peninsula with sea and mountain views."
+  },
+  {
+   "area": "Kenmare Municipal District",
+   "geocoded_as": "Slea Head, R559, Toghroinn ceantair Ceann Trá, Kenmare Municipal District, County Kerry, Munster, Ireland",
+   "lat": 52.09809,
+   "lon": -10.4553,
+   "name": "Slea Head",
+   "osm": {
+    "class": "tourism",
+    "id": 662461649,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A loop around the western end of the Dingle Peninsula."
+  },
+  {
+   "area": "West Clare Municipal District",
+   "geocoded_as": "Cliffs of Moher, Ballysteen ED, West Clare Municipal District, County Clare, Munster, Ireland",
+   "lat": 52.95955,
+   "lon": -9.44401,
+   "name": "Cliffs of Moher",
+   "osm": {
+    "class": "natural",
+    "id": 228848010,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Tall sea cliffs on the Clare coast."
+  },
+  {
+   "area": "Connacht",
+   "geocoded_as": "Achill Island, County Mayo, Connacht, Ireland",
+   "lat": 53.95216,
+   "lon": -10.00896,
+   "name": "Achill Island",
+   "osm": {
+    "class": "place",
+    "id": 6045364,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "An island in County Mayo reached by a bridge, with cliffs and beaches."
+  },
+  {
+   "area": "West Cork",
+   "geocoded_as": "Healy Pass, Adrigole ED, West Cork, County Cork, Munster, Ireland",
+   "lat": 51.72133,
+   "lon": -9.75644,
+   "name": "Healy Pass",
+   "osm": {
+    "class": "mountain_pass",
+    "id": 2297997438,
+    "kind": "yes",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A winding road through the hills on the Beara Peninsula."
+  },
+  {
+   "area": "The Municipal District of Wicklow",
+   "geocoded_as": "Sally Gap, Glendalough ED, The Municipal District of Wicklow, County Wicklow, Leinster, Ireland",
+   "lat": 53.13774,
+   "lon": -6.31228,
+   "name": "Sally Gap",
+   "osm": {
+    "class": "natural",
+    "id": 1095492232,
+    "kind": "heath",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A road over the Wicklow Mountains with moorland and lake views."
+  },
+  {
+   "area": "Munster",
+   "geocoded_as": "Mizen Head, County Cork, Munster, Ireland",
+   "lat": 51.56327,
+   "lon": -9.55087,
+   "name": "Mizen Head",
+   "osm": {
+    "class": "natural",
+    "id": 11279903,
+    "kind": "peninsula",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "The southwestern tip of Ireland, with cliffs and a signal station."
+  }
+ ],
+ "plan": {
+  "where": "Ireland"
+ },
+ "primary_query": "scenic drives in ireland",
+ "query_source": "autocomplete",
+ "region": "Ireland",
+ "rejected_candidates": [
+  {
+   "name": "Connemara",
+   "reason": "not a place (craft=distillery)"
+  },
+  {
+   "name": "Sky Road",
+   "reason": "not a place (highway=residential)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "ireland-for-scenic-drives",
+ "source_hash": "b3f631e0fd5bfdbc",
+ "suggested_page": "best-places-to-visit-in-ireland-for-scenic-drives",
+ "supporting_queries": [
+  "best drives in ireland",
+  "scenic routes in ireland",
+  "beautiful drives in ireland"
+ ],
+ "title": "Best Scenic Drives in Ireland | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:43:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   51.222,
+   55.636,
+   -11.0133788,
+   -5.6582363
+  ],
+  "region_query": "Ireland",
+  "status": "verified"
+ }
+}

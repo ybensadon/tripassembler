@@ -1,0 +1,197 @@
+{
+ "best_season": "May to October is the drier season. November to April is warmer, wetter and has cyclone risk.",
+ "country": "Samoa",
+ "country_codes": [
+  "ws"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Samoa",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Apia, To Sua Ocean Trench, Lalomanu, Piula Cave Pool, Lefaga, Savai'i and Manono Island. Apia comes first: the capital, with a market and a harbour. Robert Louis Stevenson's former home, now a museum, is on the hill above town.",
+   "question": "Where to go in Samoa?"
+  },
+  {
+   "answer": "For a trip, start with Apia, Lalomanu, Lefaga, Savai'i and Manono Island. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places To visit in Samoa?"
+  },
+  {
+   "answer": "For a trip, start with Apia, Lalomanu, Lefaga, Savai'i and Manono Island. Each one is on the map above with a note on why it fits.",
+   "question": "Where To travel in Samoa?"
+  },
+  {
+   "answer": "For a trip, start with Apia, Lalomanu, Lefaga, Savai'i and Manono Island. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places To see in Samoa?"
+  },
+  {
+   "answer": "May to October is the drier season. November to April is warmer, wetter and has cyclone risk.",
+   "question": "When is the best time to visit Samoa?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 117 km (73 mi) apart, between Lalomanu and Savai'i. To Sua Ocean Trench and Lalomanu are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Samoa?"
+  }
+ ],
+ "h1": "Where to Go in Samoa",
+ "intro": "Samoa is a pair of volcanic islands in the South Pacific, with beaches, swimming holes and village life. Upolu has the capital and the main sights, and Savai'i is wilder and quieter.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Samoa: Apia, To Sua Ocean Trench, Lalomanu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/samoa",
+ "places": [
+  {
+   "area": "Tuamasaga",
+   "geocoded_as": "Apia, Tuamasaga, Samoa",
+   "lat": -13.83452,
+   "lon": -171.7631,
+   "name": "Apia",
+   "osm": {
+    "class": "place",
+    "id": 1322127938,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "The capital, with a market and a harbour. Robert Louis Stevenson's former home, now a museum, is on the hill above town."
+  },
+  {
+   "area": "Ātua",
+   "geocoded_as": "To Sua Ocean Trench, Vavau, Ātua, Samoa",
+   "lat": -14.04387,
+   "lon": -171.56232,
+   "name": "To Sua Ocean Trench",
+   "osm": {
+    "class": "natural",
+    "id": 317700281,
+    "kind": "water",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A large sinkhole swimming hole reached by a ladder."
+  },
+  {
+   "area": "Ātua",
+   "geocoded_as": "Lalomanu, Ātua, Samoa",
+   "lat": -14.04141,
+   "lon": -171.44846,
+   "name": "Lalomanu",
+   "osm": {
+    "class": "place",
+    "id": 1317633628,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A long white-sand beach on the southeast of Upolu."
+  },
+  {
+   "area": "Ātua",
+   "geocoded_as": "Piula Cave Pool, Main East Coast Road, Fusi, Ātua, Samoa",
+   "lat": -13.87325,
+   "lon": -171.59713,
+   "name": "Piula Cave Pool",
+   "osm": {
+    "class": "tourism",
+    "id": 689563687,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A freshwater pool in a cave near the sea on Upolu."
+  },
+  {
+   "area": "Aʻana",
+   "geocoded_as": "Lefaga, Aʻana, Samoa",
+   "lat": -13.9345,
+   "lon": -171.93035,
+   "name": "Lefaga",
+   "osm": {
+    "class": "place",
+    "id": 12245964465,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A beach area on the south coast of Upolu."
+  },
+  {
+   "area": "Palauli",
+   "geocoded_as": "Savāiʻi, Palauli, Samoa",
+   "lat": -13.62127,
+   "lon": -172.43945,
+   "name": "Savai'i",
+   "osm": {
+    "class": "place",
+    "id": 1874071,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The larger island, known for lava fields, waterfalls and quiet villages."
+  },
+  {
+   "area": "Aiga-i-le-Tai",
+   "geocoded_as": "Manono, Lepuia'i, Aiga-i-le-Tai, Samoa",
+   "lat": -13.85082,
+   "lon": -172.10947,
+   "name": "Manono Island",
+   "osm": {
+    "class": "place",
+    "id": 22387944,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A small island in the strait between Upolu and Savai'i."
+  }
+ ],
+ "plan": {
+  "where": "Samoa"
+ },
+ "primary_query": "where to go in samoa",
+ "query_source": "autocomplete",
+ "region": "Samoa",
+ "rejected_candidates": [
+  {
+   "name": "Alofaaga Blowholes",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "samoa",
+ "source_hash": "7448d939b2ecd1f6",
+ "suggested_page": "best-places-to-visit-in-samoa",
+ "supporting_queries": [
+  "best places to visit in samoa",
+  "where to travel in samoa",
+  "best places to see in samoa"
+ ],
+ "title": "Where to Go in Samoa | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:17:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -14.2770916,
+   -13.2381892,
+   -173.0091864,
+   -171.1929229
+  ],
+  "region_query": "Samoa",
+  "status": "verified"
+ }
+}

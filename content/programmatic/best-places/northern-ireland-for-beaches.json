@@ -1,0 +1,176 @@
+{
+ "best_season": "June to September is the warmest. The sea stays cold all year, and the Atlantic coast can be windy.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Northern Ireland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Benone Strand, Ballycastle, Murlough Beach, Tyrella Beach and Cushendun. Benone Strand comes first: a wide beach on the Atlantic coast beneath Binevenagh.",
+   "question": "What are the best beaches in Northern Ireland?"
+  },
+  {
+   "answer": "For beaches, start with Ballycastle, Tyrella Beach and Cushendun. Each one is on the map above with a note on why it fits.",
+   "question": "Beautiful beaches in Northern Ireland?"
+  },
+  {
+   "answer": "For beaches, start with Ballycastle, Tyrella Beach and Cushendun. Each one is on the map above with a note on why it fits.",
+   "question": "Good beaches in Northern Ireland?"
+  },
+  {
+   "answer": "For beaches, start with Ballycastle, Tyrella Beach and Cushendun. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best Beach towns in Northern Ireland?"
+  },
+  {
+   "answer": "June to September is the warmest. The sea stays cold all year, and the Atlantic coast can be windy.",
+   "question": "When is the best time to visit Northern Ireland for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 128 km (79 mi) apart, between Benone Strand and Tyrella Beach. Murlough Beach and Tyrella Beach are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Northern Ireland?"
+  }
+ ],
+ "h1": "Best Beaches in Northern Ireland",
+ "intro": "Northern Ireland's best beaches are on the north coast, with long sand, dunes and cliffs, and a few on the Down coast to the east.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Northern Ireland: Benone Strand, Ballycastle, Murlough Beach and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/northern-ireland-for-beaches",
+ "places": [
+  {
+   "area": "Northern Ireland",
+   "geocoded_as": "Magilligan - Benone Strand, Downhill, Castlerock, Causeway Coast and Glens District, County Londonderry, Northern Ireland, United Kingdom",
+   "lat": 55.18079,
+   "lon": -6.92928,
+   "name": "Benone Strand",
+   "osm": {
+    "class": "natural",
+    "id": 3103548,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A wide beach on the Atlantic coast beneath Binevenagh."
+  },
+  {
+   "area": "Northern Ireland",
+   "geocoded_as": "Ballycastle, Causeway Coast and Glens District, County Antrim, Northern Ireland, BT54 6AW, United Kingdom",
+   "lat": 55.20069,
+   "lon": -6.25028,
+   "name": "Ballycastle",
+   "osm": {
+    "class": "place",
+    "id": 267763167,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A seaside town with a beach and views of Rathlin Island."
+  },
+  {
+   "area": "Northern Ireland",
+   "geocoded_as": "Murlough National Nature Reserve, Dundrum, Newry, Mourne and Down District, Northern Ireland, BT33 0NQ, United Kingdom",
+   "lat": 54.23922,
+   "lon": -5.84131,
+   "name": "Murlough Beach",
+   "osm": {
+    "class": "leisure",
+    "id": 488883910,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A beach in a dune nature reserve near Newcastle, with views of the Mournes."
+  },
+  {
+   "area": "Northern Ireland",
+   "geocoded_as": "Tyrella South, Ballykinler, Newry, Mourne and Down District, Northern Ireland, United Kingdom",
+   "lat": 54.25,
+   "lon": -5.76667,
+   "name": "Tyrella Beach",
+   "osm": {
+    "class": "boundary",
+    "id": 4622477,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A long, quiet beach on the Down coast."
+  },
+  {
+   "area": "Northern Ireland",
+   "geocoded_as": "Cushendun, Causeway Coast and Glens District, County Antrim, Northern Ireland, BT44 0PH, United Kingdom",
+   "lat": 55.12525,
+   "lon": -6.04235,
+   "name": "Cushendun",
+   "osm": {
+    "class": "place",
+    "id": 267762655,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A coastal village with a small beach and sea caves."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Northern Ireland, United Kingdom"
+ },
+ "primary_query": "best beaches in northern ireland",
+ "query_source": "autocomplete",
+ "region": "Northern Ireland",
+ "rejected_candidates": [
+  {
+   "name": "Portstewart Strand",
+   "reason": "not a place (highway=footway)"
+  },
+  {
+   "name": "Whiterocks Beach",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Whitepark Bay",
+   "reason": "not a place (highway=bus_stop)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "northern-ireland-for-beaches",
+ "source_hash": "9b809cfefd6d59b9",
+ "suggested_page": "best-places-to-visit-in-northern-ireland-for-beaches",
+ "supporting_queries": [
+  "beautiful beaches in northern ireland",
+  "good beaches in northern ireland",
+  "best beach towns in northern ireland"
+ ],
+ "title": "Best Beaches in Northern Ireland | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:43:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   53.8701701,
+   55.4435849,
+   -8.1775099,
+   -5.0777816
+  ],
+  "region_query": "Northern Ireland",
+  "status": "verified"
+ }
+}

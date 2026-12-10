@@ -1,0 +1,187 @@
+{
+ "best_season": "June to September is the best time for trekking. High passes can have snow outside this window.",
+ "country": "Kyrgyzstan",
+ "country_codes": [
+  "kg"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Kyrgyzstan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Karakol, Altyn Arashan, Ala-Kul Lake, Song-Kul, Jeti-Oguz and Kel-Suu. Karakol comes first: a town on the east side of Issyk-Kul, the base for treks into the Tian Shan.",
+   "question": "What are the best hikes in Kyrgyzstan?"
+  },
+  {
+   "answer": "For hiking, start with Karakol, Altyn Arashan and Jeti-Oguz. Each one is on the map above with a note on why it fits.",
+   "question": "Day hikes in Kyrgyzstan?"
+  },
+  {
+   "answer": "For hiking, start with Karakol, Altyn Arashan and Jeti-Oguz. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go hiking in Kyrgyzstan?"
+  },
+  {
+   "answer": "For hiking, start with Karakol, Altyn Arashan and Jeti-Oguz. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best trails in Kyrgyzstan?"
+  },
+  {
+   "answer": "June to September is the best time for trekking. High passes can have snow outside this window.",
+   "question": "When is the best time to visit Kyrgyzstan for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 291 km (181 mi) apart, between Altyn Arashan and Song-Kul. Karakol and Jeti-Oguz are the closest pair, about 16 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kyrgyzstan?"
+  }
+ ],
+ "h1": "Best Hikes in Kyrgyzstan",
+ "intro": "Kyrgyzstan is a mountain country of alpine lakes, high pastures and peaks, and most hiking uses well-known trails with guides, horses and yurt stays.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Kyrgyzstan: Karakol, Altyn Arashan, Ala-Kul Lake and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kyrgyzstan-for-hikers",
+ "places": [
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Karakol City, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.49174,
+   "lon": 78.39686,
+   "name": "Karakol",
+   "osm": {
+    "class": "boundary",
+    "id": 15585749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A town on the east side of Issyk-Kul, the base for treks into the Tian Shan."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Altyn Arashan, Ak-Suu District, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.3728,
+   "lon": 78.61173,
+   "name": "Altyn Arashan",
+   "osm": {
+    "class": "place",
+    "id": 3458454806,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A valley with hot springs, reached on foot or by a rough road from Karakol."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Kungey Ala-Too, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.77522,
+   "lon": 76.76631,
+   "name": "Ala-Kul Lake",
+   "osm": {
+    "class": "natural",
+    "id": 1152779518,
+    "kind": "ridge",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A high alpine lake above Karakol, reached by a steep trek over a pass."
+  },
+  {
+   "area": "Naryn Region",
+   "geocoded_as": "Song-Kul, Koçkor district, Naryn Region, Kyrgyzstan",
+   "lat": 41.84137,
+   "lon": 75.15518,
+   "name": "Song-Kul",
+   "osm": {
+    "class": "water",
+    "id": 15576907,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A high mountain lake with summer pastures and yurt camps."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Jeti-Ögüz, Jeti-Ögüz District, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.43073,
+   "lon": 78.21397,
+   "name": "Jeti-Oguz",
+   "osm": {
+    "class": "place",
+    "id": 121900676,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A valley with red cliffs and trails near Karakol."
+  },
+  {
+   "area": "Naryn Region",
+   "geocoded_as": "Kel-Tetiri, At-Bashy District, Naryn Region, Kyrgyzstan",
+   "lat": 40.65682,
+   "lon": 76.39094,
+   "name": "Kel-Suu",
+   "osm": {
+    "class": "water",
+    "id": 21167731,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A remote lake on the border with China, reached by a multi-day trek."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Kyrgyzstan"
+ },
+ "primary_query": "best hikes in kyrgyzstan",
+ "query_source": "autocomplete",
+ "region": "Kyrgyzstan",
+ "rejected_candidates": [
+  {
+   "name": "Ala Archa National Park",
+   "reason": "not a place (highway=bus_stop)"
+  },
+  {
+   "name": "Arslanbob",
+   "reason": "name mismatch: Arstanbap, Bazar-Korgon District, Jalal-Abad Region, Kyrgyzs"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "kyrgyzstan-for-hikers",
+ "source_hash": "1fc19cda3faa6c67",
+ "suggested_page": "best-places-to-visit-in-kyrgyzstan-for-hikers",
+ "supporting_queries": [
+  "day hikes in kyrgyzstan",
+  "where to go hiking in kyrgyzstan",
+  "best trails in kyrgyzstan"
+ ],
+ "title": "Best Hikes in Kyrgyzstan | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:27:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   39.1822561,
+   43.2669041,
+   69.2649523,
+   80.1878333
+  ],
+  "region_query": "Kyrgyzstan",
+  "status": "verified"
+ }
+}
