@@ -1,0 +1,363 @@
+{
+ "best_season": "Late spring to early autumn is best, with autumn colour in October. Winter can bring snow and icy roads.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "end": {
+  "country_code": "ca",
+  "geocoded_as": "Kingston, Eastern Ontario, Ontario, Canada",
+  "label": "Kingston",
+  "lat": 44.30542,
+  "lon": -76.42838,
+  "name": "Kingston",
+  "osm": {
+   "id": 4145881,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Montreal, good stops are Cornwall, Upper Canada Village, Fort Wellington, Prescott, Brockville and Gananoque. Cornwall comes first: a city on the St. Lawrence with waterfront trails.",
+   "question": "Where should I stop on the drive from Montreal to Kingston?"
+  },
+  {
+   "answer": "The most direct road route is about 281 km (174 mi), roughly 3 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 300 km (186 mi) and 4 h 10 min of driving.",
+   "question": "How long is the drive from Montreal to Kingston?"
+  },
+  {
+   "answer": "On this route, Upper Canada Village is the stop closest to halfway, about 146 km (90 mi) from Montreal by road.",
+   "question": "What is halfway between Montreal and Kingston?"
+  },
+  {
+   "answer": "Late spring to early autumn is best, with autumn colour in October. Winter can bring snow and icy roads.",
+   "question": "When is the best time to drive from Montreal to Kingston?"
+  },
+  {
+   "answer": "Yes. Start from Montreal, set Kingston as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Montreal to Kingston road trip?"
+  }
+ ],
+ "h1": "Scenic Route from Montreal to Kingston",
+ "intro": "Montreal to Kingston follows the St. Lawrence River west past locks, old forts and the start of the Thousand Islands.",
+ "kind": "between",
+ "meta_description": "Scenic Route from Montreal to Kingston: Cornwall, Upper Canada Village, Fort Wellington and more. About 300 km with every stop,",
+ "path": "/between/montreal-and-kingston",
+ "plan": {
+  "interests": "Road trip with stops: Cornwall, Upper Canada Village, Fort Wellington, Prescott",
+  "origin": "Montreal",
+  "travel_mode": "drive",
+  "where": "Kingston"
+ },
+ "primary_query": "scenic route from montreal to kingston",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 280680,
+  "direct_duration_s": 12491,
+  "distance_m": 299564,
+  "duration_s": 15135,
+  "geometry": [
+   [
+    -73.5698,
+    45.5032
+   ],
+   [
+    -73.649,
+    45.4423
+   ],
+   [
+    -73.7949,
+    45.4487
+   ],
+   [
+    -74.007,
+    45.3856
+   ],
+   [
+    -74.3883,
+    45.1843
+   ],
+   [
+    -74.6457,
+    45.0689
+   ],
+   [
+    -74.7339,
+    45.0472
+   ],
+   [
+    -74.8638,
+    45.0619
+   ],
+   [
+    -74.998,
+    45.0132
+   ],
+   [
+    -74.9866,
+    44.9955
+   ],
+   [
+    -75.0664,
+    44.9489
+   ],
+   [
+    -75.098,
+    44.9401
+   ],
+   [
+    -75.1112,
+    44.954
+   ],
+   [
+    -75.3291,
+    44.8583
+   ],
+   [
+    -75.5266,
+    44.7253
+   ],
+   [
+    -75.5102,
+    44.7127
+   ],
+   [
+    -75.5188,
+    44.7186
+   ],
+   [
+    -75.5561,
+    44.7118
+   ],
+   [
+    -75.7018,
+    44.6039
+   ],
+   [
+    -75.7692,
+    44.5278
+   ],
+   [
+    -75.8281,
+    44.515
+   ],
+   [
+    -75.8963,
+    44.4314
+   ],
+   [
+    -75.966,
+    44.3867
+   ],
+   [
+    -76.1649,
+    44.3352
+   ],
+   [
+    -76.1714,
+    44.3466
+   ],
+   [
+    -76.3793,
+    44.3164
+   ],
+   [
+    -76.4294,
+    44.2899
+   ],
+   [
+    -76.4253,
+    44.3062
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 110906,
+    "duration_s": 5465,
+    "from": "Montreal",
+    "to": "Cornwall"
+   },
+   {
+    "distance_m": 34686,
+    "duration_s": 1819,
+    "from": "Cornwall",
+    "to": "Upper Canada Village"
+   },
+   {
+    "distance_m": 51021,
+    "duration_s": 2872,
+    "from": "Upper Canada Village",
+    "to": "Fort Wellington"
+   },
+   {
+    "distance_m": 1710,
+    "duration_s": 218,
+    "from": "Fort Wellington",
+    "to": "Prescott"
+   },
+   {
+    "distance_m": 22589,
+    "duration_s": 1094,
+    "from": "Prescott",
+    "to": "Brockville"
+   },
+   {
+    "distance_m": 52162,
+    "duration_s": 2372,
+    "from": "Brockville",
+    "to": "Gananoque"
+   },
+   {
+    "distance_m": 26491,
+    "duration_s": 1295,
+    "from": "Gananoque",
+    "to": "Kingston"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "montreal-and-kingston",
+ "source_hash": "c453496ebeff1eae",
+ "start": {
+  "country_code": "ca",
+  "geocoded_as": "Montreal, Urban agglomeration of Montreal, Montreal (administrative region), Quebec, Canada",
+  "label": "Montreal",
+  "lat": 45.50318,
+  "lon": -73.56981,
+  "name": "Montreal",
+  "osm": {
+   "id": 1634158,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Ontario",
+   "detour_m": 2342,
+   "geocoded_as": "Cornwall, Eastern Ontario, Ontario, Canada",
+   "lat": 45.047,
+   "lon": -74.73338,
+   "name": "Cornwall",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 4136858,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city on the St. Lawrence with waterfront trails."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 6683,
+   "geocoded_as": "Upper Canada Village, 13740, County Road 2, South Dundas, Stormont, Dundas and Glengarry Counties, Eastern Ontario, Ontario, Canada",
+   "lat": 44.94725,
+   "lon": -75.0651,
+   "name": "Upper Canada Village",
+   "order": 2,
+   "osm": {
+    "class": "tourism",
+    "id": 233145686,
+    "kind": "theme_park",
+    "type": "way"
+   },
+   "why": "A living-history museum of an 1860s village by the river."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 5184,
+   "geocoded_as": "Fort Wellington National Historic Site, 370, Prescott, Eastern Ontario, Ontario, Canada",
+   "lat": 44.71312,
+   "lon": -75.50913,
+   "name": "Fort Wellington",
+   "order": 3,
+   "osm": {
+    "class": "leisure",
+    "id": 160307407,
+    "kind": "park",
+    "type": "way"
+   },
+   "why": "A restored fort in Prescott that dates from the War of 1812 era."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 3570,
+   "geocoded_as": "Prescott, Eastern Ontario, Ontario, K0E 1T0, Canada",
+   "lat": 44.71841,
+   "lon": -75.51917,
+   "name": "Prescott",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 6068773,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A riverside town with a fort and a long waterfront."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 1534,
+   "geocoded_as": "Brockville, Eastern Ontario, Ontario, Canada",
+   "lat": 44.60392,
+   "lon": -75.70168,
+   "name": "Brockville",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 7434058,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A river town with old buildings and boat tours in the Thousand Islands."
+  },
+  {
+   "area": "Ontario",
+   "detour_m": 2279,
+   "geocoded_as": "Gananoque, Eastern Ontario, Ontario, Canada",
+   "lat": 44.33527,
+   "lon": -76.16466,
+   "name": "Gananoque",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 9090328,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town and the usual departure point for Thousand Islands boat trips."
+  }
+ ],
+ "suggested_page": "montreal-to-kingston-road-trip",
+ "supporting_queries": [],
+ "title": "Scenic Route from Montreal to Kingston | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:35:10+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T14:35:14+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

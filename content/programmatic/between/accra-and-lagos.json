@@ -1,0 +1,398 @@
+{
+ "best_season": "November to March is the driest period on the coast. The main rains fall from about April to July.",
+ "country": "Ghana",
+ "country_codes": [
+  "gh",
+  "tg",
+  "bj",
+  "ng"
+ ],
+ "end": {
+  "country_code": "ng",
+  "geocoded_as": "Lagos, Lagos Island, Lagos State, 100242, Nigeria",
+  "label": "Lagos",
+  "lat": 6.45506,
+  "lon": 3.39418,
+  "name": "Lagos",
+  "osm": {
+   "id": 27565124,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Accra, good stops are Lomé, Aného, Ouidah, Cotonou, Porto-Novo and Badagry. Lomé comes first: the capital of Togo, on the Gulf of Guinea.",
+   "question": "Where should I stop on the drive from Accra to Lagos?"
+  },
+  {
+   "answer": "The most direct road route is about 466 km (290 mi), roughly 6 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 504 km (313 mi) and 7 h 20 min of driving.",
+   "question": "How long is the drive from Accra to Lagos?"
+  },
+  {
+   "answer": "On this route, Aného is the stop closest to halfway, about 243 km (151 mi) from Accra by road.",
+   "question": "What is halfway between Accra and Lagos?"
+  },
+  {
+   "answer": "November to March is the driest period on the coast. The main rains fall from about April to July.",
+   "question": "When is the best time to drive from Accra to Lagos?"
+  },
+  {
+   "answer": "Yes. Start from Accra, set Lagos as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Accra to Lagos road trip?"
+  }
+ ],
+ "h1": "Accra to Lagos Road Trip Stops",
+ "intro": "The coastal road from Accra to Lagos passes through Ghana, Togo, Benin and Nigeria. Borders and entry rules vary and can be slow, so check them before you travel.",
+ "kind": "between",
+ "meta_description": "Accra to Lagos Road Trip Stops: Lomé, Aného, Ouidah and more. About 504 km with every stop, each leg mapped with drive times.",
+ "path": "/between/accra-and-lagos",
+ "plan": {
+  "interests": "Road trip with stops: Lomé, Aného, Ouidah, Cotonou",
+  "origin": "Accra",
+  "travel_mode": "drive",
+  "where": "Lagos"
+ },
+ "primary_query": "road trip from accra to lagos",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 466318,
+  "direct_duration_s": 23447,
+  "distance_m": 504206,
+  "duration_s": 26375,
+  "geometry": [
+   [
+    -0.2012,
+    5.5571
+   ],
+   [
+    -0.1732,
+    5.6238
+   ],
+   [
+    -0.0124,
+    5.6864
+   ],
+   [
+    0.0551,
+    5.7639
+   ],
+   [
+    0.2892,
+    5.8657
+   ],
+   [
+    0.5211,
+    5.897
+   ],
+   [
+    0.5312,
+    6.0049
+   ],
+   [
+    0.5767,
+    5.9908
+   ],
+   [
+    0.7067,
+    6.031
+   ],
+   [
+    0.7427,
+    6.0875
+   ],
+   [
+    0.7907,
+    6.1132
+   ],
+   [
+    0.866,
+    6.0623
+   ],
+   [
+    0.9716,
+    6.0512
+   ],
+   [
+    1.2157,
+    6.1306
+   ],
+   [
+    1.3897,
+    6.1807
+   ],
+   [
+    1.4345,
+    6.2123
+   ],
+   [
+    1.5936,
+    6.2291
+   ],
+   [
+    1.8009,
+    6.2741
+   ],
+   [
+    1.88,
+    6.3984
+   ],
+   [
+    1.9447,
+    6.3886
+   ],
+   [
+    1.9663,
+    6.4044
+   ],
+   [
+    2.0852,
+    6.3666
+   ],
+   [
+    2.0946,
+    6.3263
+   ],
+   [
+    2.2171,
+    6.3506
+   ],
+   [
+    2.4178,
+    6.3502
+   ],
+   [
+    2.4251,
+    6.3678
+   ],
+   [
+    2.6209,
+    6.3808
+   ],
+   [
+    2.6256,
+    6.4993
+   ],
+   [
+    2.6205,
+    6.3807
+   ],
+   [
+    2.8368,
+    6.3947
+   ],
+   [
+    2.906,
+    6.4394
+   ],
+   [
+    3.0968,
+    6.5004
+   ],
+   [
+    3.2072,
+    6.4596
+   ],
+   [
+    3.3163,
+    6.4598
+   ],
+   [
+    3.368,
+    6.4804
+   ],
+   [
+    3.3943,
+    6.455
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 195597,
+    "duration_s": 10141,
+    "from": "Accra",
+    "to": "Lomé"
+   },
+   {
+    "distance_m": 47507,
+    "duration_s": 2350,
+    "from": "Lomé",
+    "to": "Aného"
+   },
+   {
+    "distance_m": 67804,
+    "duration_s": 3209,
+    "from": "Aného",
+    "to": "Ouidah"
+   },
+   {
+    "distance_m": 45636,
+    "duration_s": 3228,
+    "from": "Ouidah",
+    "to": "Cotonou"
+   },
+   {
+    "distance_m": 36839,
+    "duration_s": 1886,
+    "from": "Cotonou",
+    "to": "Porto-Novo"
+   },
+   {
+    "distance_m": 49499,
+    "duration_s": 2463,
+    "from": "Porto-Novo",
+    "to": "Badagry"
+   },
+   {
+    "distance_m": 61322,
+    "duration_s": 3099,
+    "from": "Badagry",
+    "to": "Lagos"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "accra-and-lagos",
+ "source_hash": "63aa9c0956700dbc",
+ "start": {
+  "country_code": "gh",
+  "geocoded_as": "Accra, Korle-Klottey Municipal District, Greater Accra Region, Ghana",
+  "label": "Accra",
+  "lat": 5.55711,
+  "lon": -0.20124,
+  "name": "Accra",
+  "osm": {
+   "id": 12803764,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Maritime Region",
+   "detour_m": 2764,
+   "geocoded_as": "Lomé, Maritime Region, Togo",
+   "lat": 6.13042,
+   "lon": 1.21583,
+   "name": "Lomé",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6607308,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The capital of Togo, on the Gulf of Guinea."
+  },
+  {
+   "area": "Maritime Region",
+   "detour_m": 831,
+   "geocoded_as": "Aného, Maritime Region, Togo",
+   "lat": 6.22888,
+   "lon": 1.59381,
+   "name": "Aného",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 4450437999,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A coastal town in southeast Togo, close to the border with Benin."
+  },
+  {
+   "area": "Atlantique Department",
+   "detour_m": 2287,
+   "geocoded_as": "Ouidah, Atlantique Department, Benin",
+   "lat": 6.36661,
+   "lon": 2.08536,
+   "name": "Ouidah",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 313015821,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A historic town in Benin with a museum of its slave-trade past and a memorial gate on the beach."
+  },
+  {
+   "area": "Littoral Department",
+   "detour_m": 1668,
+   "geocoded_as": "Cotonou, Littoral Department, Benin",
+   "lat": 6.3677,
+   "lon": 2.42525,
+   "name": "Cotonou",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2851879,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Benin's largest city and its main port."
+  },
+  {
+   "area": "Ouémé Department",
+   "detour_m": 29071,
+   "geocoded_as": "Porto-Novo, Porto Novo, Ouémé Department, Benin",
+   "lat": 6.49907,
+   "lon": 2.62534,
+   "name": "Porto-Novo",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 1669842684,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "The official capital of Benin, with museums and old colonial buildings."
+  },
+  {
+   "area": "Lagos State",
+   "detour_m": 1267,
+   "geocoded_as": "Badagry, Lagos State, Nigeria",
+   "lat": 6.43932,
+   "lon": 2.90603,
+   "name": "Badagry",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 3718188,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town in Nigeria, close to the border, with museums of the slave trade."
+  }
+ ],
+ "suggested_page": "accra-to-lagos-road-trip",
+ "supporting_queries": [],
+ "title": "Accra to Lagos Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:15:00+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T15:15:04+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

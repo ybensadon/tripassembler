@@ -1,0 +1,378 @@
+{
+ "best_season": "April to October is the easiest time to drive. Winter storms can close roads across the plains.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Denver, Colorado, United States",
+  "label": "Denver",
+  "lat": 39.73924,
+  "lon": -104.98486,
+  "name": "Denver",
+  "osm": {
+   "id": 1411339,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Kansas City, good stops are Lawrence, Topeka, Salina, Hays, Colby and Limon. Lawrence comes first: a college town with a lively main street.",
+   "question": "What are the best stops between Kansas City and Denver?"
+  },
+  {
+   "answer": "The most direct road route is about 971 km (603 mi), roughly 10 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 1,000 km (621 mi) and 11 h 10 min of driving.",
+   "question": "How long is the drive from Kansas City to Denver?"
+  },
+  {
+   "answer": "On this route, Hays is the stop closest to halfway, about 447 km (278 mi) from Kansas City by road.",
+   "question": "What is halfway between Kansas City and Denver?"
+  },
+  {
+   "answer": "Lawrence: A college town with a lively main street. Topeka: The Kansas capital, with a large state capitol. Salina: A central Kansas city on the interstate.",
+   "question": "What is there to see between Kansas City and Denver?"
+  },
+  {
+   "answer": "April to October is the easiest time to drive. Winter storms can close roads across the plains.",
+   "question": "When is the best time to drive from Kansas City to Denver?"
+  },
+  {
+   "answer": "Yes. Start from Kansas City, set Denver as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Kansas City to Denver road trip?"
+  }
+ ],
+ "h1": "Stops Between Kansas City and Denver",
+ "intro": "Kansas City to Denver is a long run west along Interstate 70 across the Kansas plains, with small cities and open farmland before the Rockies rise ahead.",
+ "kind": "between",
+ "meta_description": "Stops Between Kansas City and Denver: Lawrence, Topeka, Salina and more. About 1,000 km with every stop, each leg mapped with drive times.",
+ "path": "/between/kansas-city-and-denver",
+ "plan": {
+  "interests": "Road trip with stops: Lawrence, Topeka, Salina, Hays",
+  "origin": "Kansas City",
+  "travel_mode": "drive",
+  "where": "Denver"
+ },
+ "primary_query": "stops between kansas city and denver",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 971209,
+  "direct_duration_s": 37182,
+  "distance_m": 1000203,
+  "duration_s": 40180,
+  "geometry": [
+   [
+    -94.5785,
+    39.1001
+   ],
+   [
+    -94.8497,
+    39.1049
+   ],
+   [
+    -95.0402,
+    39.0647
+   ],
+   [
+    -95.2359,
+    38.9719
+   ],
+   [
+    -95.2295,
+    38.9949
+   ],
+   [
+    -95.6776,
+    39.049
+   ],
+   [
+    -96.7389,
+    39.0603
+   ],
+   [
+    -96.8522,
+    38.9997
+   ],
+   [
+    -97.551,
+    38.9019
+   ],
+   [
+    -97.6115,
+    38.8403
+   ],
+   [
+    -97.6122,
+    38.8771
+   ],
+   [
+    -98.4882,
+    38.8488
+   ],
+   [
+    -99.0811,
+    38.8626
+   ],
+   [
+    -99.3179,
+    38.9002
+   ],
+   [
+    -99.3312,
+    38.871
+   ],
+   [
+    -99.3787,
+    38.9208
+   ],
+   [
+    -99.9301,
+    39.0229
+   ],
+   [
+    -100.1678,
+    39.0243
+   ],
+   [
+    -100.3273,
+    39.0972
+   ],
+   [
+    -100.7993,
+    39.1131
+   ],
+   [
+    -101.0527,
+    39.3961
+   ],
+   [
+    -101.3953,
+    39.3306
+   ],
+   [
+    -103.6879,
+    39.2632
+   ],
+   [
+    -103.8206,
+    39.3072
+   ],
+   [
+    -104.125,
+    39.6871
+   ],
+   [
+    -104.2782,
+    39.7298
+   ],
+   [
+    -104.7273,
+    39.7404
+   ],
+   [
+    -104.8949,
+    39.7784
+   ],
+   [
+    -104.9898,
+    39.7806
+   ],
+   [
+    -104.9855,
+    39.7392
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 63760,
+    "duration_s": 2854,
+    "from": "Kansas City",
+    "to": "Lawrence"
+   },
+   {
+    "distance_m": 43646,
+    "duration_s": 1890,
+    "from": "Lawrence",
+    "to": "Topeka"
+   },
+   {
+    "distance_m": 181254,
+    "duration_s": 7189,
+    "from": "Topeka",
+    "to": "Salina"
+   },
+   {
+    "distance_m": 158320,
+    "duration_s": 6343,
+    "from": "Salina",
+    "to": "Hays"
+   },
+   {
+    "distance_m": 175614,
+    "duration_s": 6808,
+    "from": "Hays",
+    "to": "Colby"
+   },
+   {
+    "distance_m": 231967,
+    "duration_s": 8959,
+    "from": "Colby",
+    "to": "Limon"
+   },
+   {
+    "distance_m": 145642,
+    "duration_s": 6136,
+    "from": "Limon",
+    "to": "Denver"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "kansas-city-and-denver",
+ "source_hash": "bc064aaf617d16f9",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Kansas City, Jackson County, Missouri, United States",
+  "label": "Kansas City",
+  "lat": 39.1001,
+  "lon": -94.57814,
+  "name": "Kansas City",
+  "osm": {
+   "id": 141008,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Kansas",
+   "detour_m": 6169,
+   "geocoded_as": "Lawrence, Douglas County, Kansas, United States",
+   "lat": 38.97191,
+   "lon": -95.23594,
+   "name": "Lawrence",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 129955,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A college town with a lively main street."
+  },
+  {
+   "area": "Kansas",
+   "detour_m": 569,
+   "geocoded_as": "Topeka, Shawnee County, Kansas, United States",
+   "lat": 39.04901,
+   "lon": -95.67756,
+   "name": "Topeka",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 130140,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Kansas capital, with a large state capitol."
+  },
+  {
+   "area": "Kansas",
+   "detour_m": 9152,
+   "geocoded_as": "Salina, Saline County, Kansas, 67401, United States",
+   "lat": 38.84028,
+   "lon": -97.61142,
+   "name": "Salina",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 129645,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A central Kansas city on the interstate."
+  },
+  {
+   "area": "Kansas",
+   "detour_m": 6547,
+   "geocoded_as": "Hays, Ellis County, Kansas, 67601, United States",
+   "lat": 38.871,
+   "lon": -99.33115,
+   "name": "Hays",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 130290,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A western Kansas city with a historic fort site nearby."
+  },
+  {
+   "area": "Kansas",
+   "detour_m": 5481,
+   "geocoded_as": "Colby, Thomas County, Kansas, 67701, United States",
+   "lat": 39.39597,
+   "lon": -101.05269,
+   "name": "Colby",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 130111,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small city on the high plains near the Colorado border."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 1077,
+   "geocoded_as": "Limon, Lincoln County, Colorado, 80828, United States",
+   "lat": 39.26317,
+   "lon": -103.68777,
+   "name": "Limon",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 9347902,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A prairie town in eastern Colorado at a major highway junction."
+  }
+ ],
+ "suggested_page": "kansas-city-to-denver-road-trip",
+ "supporting_queries": [
+  "best stops between kansas city and denver",
+  "places to stop between kansas city and denver"
+ ],
+ "title": "Stops Between Kansas City and Denver | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:00:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T15:00:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

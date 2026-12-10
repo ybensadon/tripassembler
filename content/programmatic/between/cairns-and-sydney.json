@@ -1,0 +1,385 @@
+{
+ "best_season": "May to October is the most comfortable time for the full coast, with dry weather in the north. Summer is hot and humid, with heavy rain and cyclones possible in northern Queensland.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Sydney, New South Wales, Australia",
+  "label": "Sydney",
+  "lat": -33.86984,
+  "lon": 151.20828,
+  "name": "Sydney",
+  "osm": {
+   "id": 5750005,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Cairns, good stops are Townsville, Airlie Beach, Rockhampton, Brisbane, Byron Bay and Coffs Harbour. Townsville comes first: a tropical city with a beach promenade and a hill lookout, with ferries to Magnetic Island.",
+   "question": "Where should I stop on the drive from Cairns to Sydney?"
+  },
+  {
+   "answer": "The most direct road route is about 2,410 km (1,497 mi), roughly 30 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 2,653 km (1,649 mi) and 34 h of driving.",
+   "question": "How long is the drive from Cairns to Sydney?"
+  },
+  {
+   "answer": "On this route, Rockhampton is the stop closest to halfway, about 1,104 km (686 mi) from Cairns by road.",
+   "question": "What is halfway between Cairns and Sydney?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Cairns to Sydney into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Cairns to Sydney road trip?"
+  },
+  {
+   "answer": "May to October is the most comfortable time for the full coast, with dry weather in the north. Summer is hot and humid, with heavy rain and cyclones possible in northern Queensland.",
+   "question": "When is the best time to drive from Cairns to Sydney?"
+  }
+ ],
+ "h1": "Cairns to Sydney Road Trip Stops",
+ "intro": "Cairns to Sydney is a long coastal drive of well over two thousand kilometres, linking the tropical north with the beaches of New South Wales. Allow at least a week so the stops are not rushed.",
+ "kind": "between",
+ "meta_description": "Cairns to Sydney Road Trip Stops: Townsville, Airlie Beach, Rockhampton and more. About 2,653 km with every stop, each leg mapped with drive times.",
+ "path": "/between/cairns-and-sydney",
+ "plan": {
+  "interests": "Road trip with stops: Townsville, Airlie Beach, Rockhampton, Brisbane",
+  "origin": "Cairns",
+  "travel_mode": "drive",
+  "where": "Sydney"
+ },
+ "primary_query": "road trip from cairns to sydney",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 2409678,
+  "direct_duration_s": 110969,
+  "distance_m": 2653392,
+  "duration_s": 122353,
+  "geometry": [
+   [
+    145.7722,
+    -16.9206
+   ],
+   [
+    146.0419,
+    -17.5774
+   ],
+   [
+    145.907,
+    -18.1036
+   ],
+   [
+    146.1876,
+    -18.5071
+   ],
+   [
+    146.137,
+    -18.8105
+   ],
+   [
+    146.8237,
+    -19.2568
+   ],
+   [
+    147.5489,
+    -19.8135
+   ],
+   [
+    148.7183,
+    -20.2726
+   ],
+   [
+    148.6136,
+    -20.7849
+   ],
+   [
+    149.1297,
+    -21.1154
+   ],
+   [
+    149.5344,
+    -22.119
+   ],
+   [
+    149.5462,
+    -22.6295
+   ],
+   [
+    150.2172,
+    -22.9619
+   ],
+   [
+    150.5133,
+    -23.3782
+   ],
+   [
+    150.6563,
+    -23.6675
+   ],
+   [
+    151.4604,
+    -24.1328
+   ],
+   [
+    151.7181,
+    -24.8637
+   ],
+   [
+    151.9213,
+    -24.919
+   ],
+   [
+    152.0331,
+    -25.2115
+   ],
+   [
+    152.5961,
+    -25.3527
+   ],
+   [
+    152.5625,
+    -26.0229
+   ],
+   [
+    153.0464,
+    -26.7275
+   ],
+   [
+    153.0239,
+    -27.4687
+   ],
+   [
+    153.5607,
+    -28.2308
+   ],
+   [
+    153.6178,
+    -28.6483
+   ],
+   [
+    153.0267,
+    -29.7913
+   ],
+   [
+    153.1889,
+    -30.0365
+   ],
+   [
+    153.1099,
+    -30.2989
+   ],
+   [
+    152.7334,
+    -31.6957
+   ],
+   [
+    152.2085,
+    -32.517
+   ],
+   [
+    151.5533,
+    -32.9185
+   ],
+   [
+    151.1842,
+    -33.4805
+   ],
+   [
+    151.2077,
+    -33.8698
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 346898,
+    "duration_s": 17091,
+    "from": "Cairns",
+    "to": "Townsville"
+   },
+   {
+    "distance_m": 276435,
+    "duration_s": 13423,
+    "from": "Townsville",
+    "to": "Airlie Beach"
+   },
+   {
+    "distance_m": 480775,
+    "duration_s": 22299,
+    "from": "Airlie Beach",
+    "to": "Rockhampton"
+   },
+   {
+    "distance_m": 628872,
+    "duration_s": 29141,
+    "from": "Rockhampton",
+    "to": "Brisbane"
+   },
+   {
+    "distance_m": 165173,
+    "duration_s": 7478,
+    "from": "Brisbane",
+    "to": "Byron Bay"
+   },
+   {
+    "distance_m": 232231,
+    "duration_s": 10160,
+    "from": "Byron Bay",
+    "to": "Coffs Harbour"
+   },
+   {
+    "distance_m": 523007,
+    "duration_s": 22760,
+    "from": "Coffs Harbour",
+    "to": "Sydney"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "cairns-and-sydney",
+ "source_hash": "3e451731d17c55ce",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Cairns, Queensland, 4870, Australia",
+  "label": "Cairns",
+  "lat": -16.92067,
+  "lon": 145.77219,
+  "name": "Cairns",
+  "osm": {
+   "id": 29405229,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Queensland",
+   "detour_m": 4163,
+   "geocoded_as": "Townsville, Queensland, 4810, Australia",
+   "lat": -19.25694,
+   "lon": 146.82395,
+   "name": "Townsville",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 31446304,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A tropical city with a beach promenade and a hill lookout, with ferries to Magnetic Island."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 94794,
+   "geocoded_as": "Airlie Beach, Queensland, Australia",
+   "lat": -20.27249,
+   "lon": 148.71815,
+   "name": "Airlie Beach",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11677047,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The usual base for boat trips to the Whitsunday Islands."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 56915,
+   "geocoded_as": "Rockhampton, Queensland, 4700, Australia",
+   "lat": -23.37821,
+   "lon": 150.51342,
+   "name": "Rockhampton",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 2014326094,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A cattle-country city on the Fitzroy River, near the Capricorn Coast."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 189574,
+   "geocoded_as": "Brisbane, Queensland, Australia",
+   "lat": -27.46896,
+   "lon": 153.0235,
+   "name": "Brisbane",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 14027280,
+    "kind": "city",
+    "type": "relation"
+   },
+   "why": "A river city with a riverfront cultural precinct and many parks."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 204948,
+   "geocoded_as": "Byron Bay, New South Wales, Australia",
+   "lat": -28.64833,
+   "lon": 153.61778,
+   "name": "Byron Bay",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 6069744,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A surf town with a lighthouse walk and a relaxed beach scene."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 191950,
+   "geocoded_as": "Coffs Harbour, New South Wales, Australia",
+   "lat": -30.2986,
+   "lon": 153.10941,
+   "name": "Coffs Harbour",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 6063464,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A harbour town with beaches, a jetty and nearby rainforest."
+  }
+ ],
+ "suggested_page": "cairns-to-sydney-road-trip",
+ "supporting_queries": [
+  "road trip from sydney to cairns"
+ ],
+ "title": "Cairns to Sydney Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:33:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T14:33:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

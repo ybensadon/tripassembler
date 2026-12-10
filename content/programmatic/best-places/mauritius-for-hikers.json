@@ -1,0 +1,182 @@
+{
+ "best_season": "May to November is cooler and drier, which is better for hiking. December to April is hot and wetter, with cyclone risk.",
+ "country": "Mauritius",
+ "country_codes": [
+  "mu"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Mauritius",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Le Morne Brabant, Black River Gorges National Park, Le Pouce, Pieter Both, Corps de Garde and Lion Mountain. Le Morne Brabant comes first: a steep mountain on a peninsula, with a guided summit hike and views of the lagoon.",
+   "question": "What are the best hikes in Mauritius?"
+  },
+  {
+   "answer": "For hiking, start with Black River Gorges National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Mauritius?"
+  },
+  {
+   "answer": "For hiking, start with Black River Gorges National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking places in Mauritius?"
+  },
+  {
+   "answer": "May to November is cooler and drier, which is better for hiking. December to April is hot and wetter, with cyclone risk.",
+   "question": "When is the best time to visit Mauritius for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 43 km (27 mi) apart, between Le Morne Brabant and Lion Mountain. Le Pouce and Pieter Both are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mauritius?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mauritius plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mauritius for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Mauritius",
+ "intro": "Mauritius has steep mountain trails, forested gorges and waterfalls. Several of the best walks are short, but the summits are steep, so go early.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Mauritius: Le Morne Brabant, Black River Gorges National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/mauritius-for-hikers",
+ "places": [
+  {
+   "area": "Black River",
+   "geocoded_as": "Le Morne Brabant, Le Morne VCA, Black River, 91202, Mauritius",
+   "lat": -20.45408,
+   "lon": 57.3213,
+   "name": "Le Morne Brabant",
+   "osm": {
+    "class": "natural",
+    "id": 828423453,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A steep mountain on a peninsula, with a guided summit hike and views of the lagoon."
+  },
+  {
+   "area": "Black River",
+   "geocoded_as": "Parc national des gorges de Rivière Noire, Black River, Mauritius",
+   "lat": -20.40835,
+   "lon": 57.4262,
+   "name": "Black River Gorges National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 7419511,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A park of forest trails, waterfalls and viewpoints."
+  },
+  {
+   "area": "Moka",
+   "geocoded_as": "Le Pouce, La Laura – Malenga VCA, Moka, 81417, Mauritius",
+   "lat": -20.19811,
+   "lon": 57.52882,
+   "name": "Le Pouce",
+   "osm": {
+    "class": "natural",
+    "id": 991418571,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A thumb-shaped mountain near Port Louis with a hike and views of the capital."
+  },
+  {
+   "area": "Pamplemousses",
+   "geocoded_as": "Pieter Both, Crève Coeur VCA, Pamplemousses, 81402, Mauritius",
+   "lat": -20.19132,
+   "lon": 57.55611,
+   "name": "Pieter Both",
+   "osm": {
+    "class": "natural",
+    "id": 1012761263,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A tall, rocky peak in the north with a challenging scramble."
+  },
+  {
+   "area": "Black River",
+   "geocoded_as": "Corps de Garde, Bambous VCA, Black River, 72444, Mauritius",
+   "lat": -20.25976,
+   "lon": 57.45226,
+   "name": "Corps de Garde",
+   "osm": {
+    "class": "natural",
+    "id": 990209168,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A mountain near the west coast with trails and views of the lowlands."
+  },
+  {
+   "area": "Grand Port",
+   "geocoded_as": "Lion Mountain, Bois des Amourettes VCA, Grand Port, 51406, Mauritius",
+   "lat": -20.36115,
+   "lon": 57.72528,
+   "name": "Lion Mountain",
+   "osm": {
+    "class": "natural",
+    "id": 1006773314,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A peak near the south coast with views of the sea."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Mauritius"
+ },
+ "primary_query": "best hikes in mauritius",
+ "query_source": "autocomplete",
+ "region": "Mauritius",
+ "rejected_candidates": [
+  {
+   "name": "Tamarind Falls",
+   "reason": "not a place (amenity=parking)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "mauritius-for-hikers",
+ "source_hash": "24a65c23c6e967f3",
+ "suggested_page": "best-places-to-visit-in-mauritius-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in mauritius",
+  "best hiking places in mauritius"
+ ],
+ "title": "Best Hikes in Mauritius | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:46:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -20.7286045,
+   -10.1352442,
+   56.381609,
+   63.7158136
+  ],
+  "region_query": "Mauritius",
+  "status": "verified"
+ }
+}

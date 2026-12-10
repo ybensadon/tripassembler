@@ -1,0 +1,369 @@
+{
+ "best_season": "May to October is best for the drive. Autumn brings gold aspens in the mountains, and winter snow can close mountain roads.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Taos, Taos County, New Mexico, 87571, United States",
+  "label": "Taos",
+  "lat": 36.40724,
+  "lon": -105.57328,
+  "name": "Taos",
+  "osm": {
+   "id": 171267,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Santa Fe, good stops are Pojoaque, Chimayó, Truchas, Las Trampas, Peñasco and Ranchos de Taos. Pojoaque comes first: a small community north of Santa Fe with a pueblo.",
+   "question": "What are the best stops between Santa Fe and Taos?"
+  },
+  {
+   "answer": "The most direct road route is about 112 km (70 mi), roughly 1 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 126 km (78 mi) and 2 h 25 min of driving.",
+   "question": "How long is the drive from Santa Fe to Taos?"
+  },
+  {
+   "answer": "On this route, Truchas is the stop closest to halfway, about 60 km (37 mi) from Santa Fe by road.",
+   "question": "What is halfway between Santa Fe and Taos?"
+  },
+  {
+   "answer": "The route on this page runs Santa Fe, Pojoaque, Chimayó, Truchas, Las Trampas, Peñasco, Ranchos de Taos, then Taos, about 126 km (78 mi) in total.",
+   "question": "What is the route from Santa Fe to Taos?"
+  },
+  {
+   "answer": "May to October is best for the drive. Autumn brings gold aspens in the mountains, and winter snow can close mountain roads.",
+   "question": "When is the best time to drive from Santa Fe to Taos?"
+  },
+  {
+   "answer": "Yes. Start from Santa Fe, set Taos as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Santa Fe to Taos road trip?"
+  }
+ ],
+ "h1": "Stops Between Santa Fe and Taos",
+ "intro": "Santa Fe to Taos can be done in about an hour and a half, or slowed down on the High Road through small villages and mountain scenery.",
+ "kind": "between",
+ "meta_description": "Stops Between Santa Fe and Taos: Pojoaque, Chimayó, Truchas and more. About 126 km with every stop, each leg mapped with drive times.",
+ "path": "/between/santa-fe-and-taos",
+ "plan": {
+  "interests": "Road trip with stops: Pojoaque, Chimayó, Truchas, Las Trampas",
+  "origin": "Santa Fe",
+  "travel_mode": "drive",
+  "where": "Taos"
+ },
+ "primary_query": "stops between santa fe and taos",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 112346,
+  "direct_duration_s": 6094,
+  "distance_m": 125557,
+  "duration_s": 8628,
+  "geometry": [
+   [
+    -105.9388,
+    35.6878
+   ],
+   [
+    -105.9516,
+    35.6981
+   ],
+   [
+    -105.9316,
+    35.7386
+   ],
+   [
+    -105.9482,
+    35.7844
+   ],
+   [
+    -106.0227,
+    35.8926
+   ],
+   [
+    -106.0164,
+    35.9168
+   ],
+   [
+    -106.0287,
+    35.9621
+   ],
+   [
+    -106.0078,
+    35.9779
+   ],
+   [
+    -106.0049,
+    35.9933
+   ],
+   [
+    -105.9469,
+    36.004
+   ],
+   [
+    -105.8715,
+    36.0093
+   ],
+   [
+    -105.8391,
+    36.0396
+   ],
+   [
+    -105.8118,
+    36.0439
+   ],
+   [
+    -105.7976,
+    36.0803
+   ],
+   [
+    -105.7804,
+    36.0915
+   ],
+   [
+    -105.7589,
+    36.1312
+   ],
+   [
+    -105.7422,
+    36.1363
+   ],
+   [
+    -105.7283,
+    36.1794
+   ],
+   [
+    -105.7059,
+    36.1839
+   ],
+   [
+    -105.6903,
+    36.1718
+   ],
+   [
+    -105.6689,
+    36.191
+   ],
+   [
+    -105.6181,
+    36.1758
+   ],
+   [
+    -105.6185,
+    36.19
+   ],
+   [
+    -105.5931,
+    36.2118
+   ],
+   [
+    -105.6037,
+    36.2393
+   ],
+   [
+    -105.5739,
+    36.2685
+   ],
+   [
+    -105.5993,
+    36.3622
+   ],
+   [
+    -105.5732,
+    36.4073
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 26338,
+    "duration_s": 1332,
+    "from": "Santa Fe",
+    "to": "Pojoaque"
+   },
+   {
+    "distance_m": 18751,
+    "duration_s": 1371,
+    "from": "Pojoaque",
+    "to": "Chimayó"
+   },
+   {
+    "distance_m": 14594,
+    "duration_s": 1110,
+    "from": "Chimayó",
+    "to": "Truchas"
+   },
+   {
+    "distance_m": 12815,
+    "duration_s": 929,
+    "from": "Truchas",
+    "to": "Las Trampas"
+   },
+   {
+    "distance_m": 11332,
+    "duration_s": 867,
+    "from": "Las Trampas",
+    "to": "Peñasco"
+   },
+   {
+    "distance_m": 35741,
+    "duration_s": 2522,
+    "from": "Peñasco",
+    "to": "Ranchos de Taos"
+   },
+   {
+    "distance_m": 5986,
+    "duration_s": 498,
+    "from": "Ranchos de Taos",
+    "to": "Taos"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "santa-fe-and-taos",
+ "source_hash": "70b694fc44e60e13",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Santa Fe, Santa Fe County, New Mexico, United States",
+  "label": "Santa Fe",
+  "lat": 35.68761,
+  "lon": -105.93846,
+  "name": "Santa Fe",
+  "osm": {
+   "id": 171264,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "New Mexico",
+   "detour_m": 624,
+   "geocoded_as": "Pojoaque, Santa Fe County, New Mexico, United States",
+   "lat": 35.89285,
+   "lon": -106.02256,
+   "name": "Pojoaque",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 171166,
+    "kind": "locality",
+    "type": "relation"
+   },
+   "why": "A small community north of Santa Fe with a pueblo."
+  },
+  {
+   "area": "New Mexico",
+   "detour_m": 16341,
+   "geocoded_as": "Chimayo, Rio Arriba County, New Mexico, 87522, United States",
+   "lat": 36.00391,
+   "lon": -105.94687,
+   "name": "Chimayó",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 171126,
+    "kind": "locality",
+    "type": "relation"
+   },
+   "why": "A village known for its adobe church and weaving tradition."
+  },
+  {
+   "area": "New Mexico",
+   "detour_m": 9768,
+   "geocoded_as": "Truchas, Rio Arriba County, New Mexico, 87578, United States",
+   "lat": 36.04373,
+   "lon": -105.81185,
+   "name": "Truchas",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 151416379,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A mountain village with wide views of the Sangre de Cristo range."
+  },
+  {
+   "area": "New Mexico",
+   "detour_m": 9298,
+   "geocoded_as": "Trampas, Taos County, New Mexico, 87576, United States",
+   "lat": 36.13112,
+   "lon": -105.75888,
+   "name": "Las Trampas",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 151682692,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A historic village with an 18th-century church."
+  },
+  {
+   "area": "New Mexico",
+   "detour_m": 9778,
+   "geocoded_as": "Peñasco, Taos County, New Mexico, United States",
+   "lat": 36.17166,
+   "lon": -105.69007,
+   "name": "Peñasco",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 171669,
+    "kind": "census",
+    "type": "relation"
+   },
+   "why": "A mountain village on the High Road to Taos."
+  },
+  {
+   "area": "New Mexico",
+   "detour_m": 1031,
+   "geocoded_as": "Ranchos de Taos, Taos County, New Mexico, 87550, United States",
+   "lat": 36.36255,
+   "lon": -105.60036,
+   "name": "Ranchos de Taos",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 13715685,
+    "kind": "census",
+    "type": "relation"
+   },
+   "why": "A village known for the adobe San Francisco de Asis Church."
+  }
+ ],
+ "suggested_page": "santa-fe-to-taos-road-trip",
+ "supporting_queries": [
+  "scenic route from santa fe to taos"
+ ],
+ "title": "Stops Between Santa Fe and Taos | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:09:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T15:09:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

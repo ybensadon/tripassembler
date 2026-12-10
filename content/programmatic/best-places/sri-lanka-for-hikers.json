@@ -1,0 +1,187 @@
+{
+ "best_season": "Hill-country trails are best from January to March, with drier weather. Rain is common at other times, and trails near Ella can be misty.",
+ "country": "Sri Lanka",
+ "country_codes": [
+  "lk"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Sri Lanka",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Horton Plains National Park, Ella Rock, Little Adam's Peak, Pidurangala Rock, Sinharaja Forest Reserve and Nuwara Eliya. Horton Plains National Park comes first: a high plateau with a loop trail to World's End.",
+   "question": "What are the best hikes in Sri Lanka?"
+  },
+  {
+   "answer": "For hiking, start with Horton Plains National Park and Nuwara Eliya. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best trails in Sri Lanka?"
+  },
+  {
+   "answer": "For hiking, start with Horton Plains National Park and Nuwara Eliya. Each one is on the map above with a note on why it fits.",
+   "question": "Day hikes in Sri Lanka?"
+  },
+  {
+   "answer": "For hiking, start with Horton Plains National Park and Nuwara Eliya. Each one is on the map above with a note on why it fits.",
+   "question": "Good hikes in Sri Lanka?"
+  },
+  {
+   "answer": "Hill-country trails are best from January to March, with drier weather. Rain is common at other times, and trails near Ella can be misty.",
+   "question": "When is the best time to visit Sri Lanka for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 176 km (110 mi) apart, between Pidurangala Rock and Sinharaja Forest Reserve. Ella Rock and Little Adam's Peak are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sri Lanka?"
+  }
+ ],
+ "h1": "Best Hikes in Sri Lanka",
+ "intro": "Sri Lanka's central highlands have tea country, rainforest and rock summits, many with short hikes that start before sunrise.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Sri Lanka: Horton Plains National Park, Ella Rock, Little Adam's Peak and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sri-lanka-for-hikers",
+ "places": [
+  {
+   "area": "Central Province",
+   "geocoded_as": "Horton Plains National Park, Nuwara Eliya, Nuwara Eliya District, Central Province, Sri Lanka",
+   "lat": 6.80671,
+   "lon": 80.80213,
+   "name": "Horton Plains National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 18523072,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A high plateau with a loop trail to World's End."
+  },
+  {
+   "area": "Uva Province",
+   "geocoded_as": "Ella Rock, Ella, Badulla District, Uva Province, 90900, Sri Lanka",
+   "lat": 6.85504,
+   "lon": 81.05238,
+   "name": "Ella Rock",
+   "osm": {
+    "class": "natural",
+    "id": 4683720698,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A summit above the town of Ella with views over the hills."
+  },
+  {
+   "area": "Uva Province",
+   "geocoded_as": "Little Adam's Peak, Ella, Badulla District, Uva Province, 90900, Sri Lanka",
+   "lat": 6.86505,
+   "lon": 81.06302,
+   "name": "Little Adam's Peak",
+   "osm": {
+    "class": "natural",
+    "id": 1105822211,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A short climb above Ella with views over the valley."
+  },
+  {
+   "area": "Central Province",
+   "geocoded_as": "Pidurangala Rock, Ehalagala, Matale District, Central Province, Sri Lanka",
+   "lat": 7.96606,
+   "lon": 80.76166,
+   "name": "Pidurangala Rock",
+   "osm": {
+    "class": "natural",
+    "id": 6067380,
+    "kind": "bare_rock",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A rock with a climb and a view over Sigiriya."
+  },
+  {
+   "area": "Sabaragamuwa Province",
+   "geocoded_as": "Sinharaja Forest Reserve, Palinda-Nuwara (Baduraliya) DS Division, Ratnapura District, Sabaragamuwa Province, Sri Lanka",
+   "lat": 6.40105,
+   "lon": 80.50264,
+   "name": "Sinharaja Forest Reserve",
+   "osm": {
+    "class": "natural",
+    "id": 6012712,
+    "kind": "wood",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A rainforest reserve with guided walks."
+  },
+  {
+   "area": "Central Province",
+   "geocoded_as": "Nuwara Eliya District, Central Province, Sri Lanka",
+   "lat": 7.0124,
+   "lon": 80.75716,
+   "name": "Nuwara Eliya",
+   "osm": {
+    "class": "boundary",
+    "id": 5351796,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A hill town in tea country with trails nearby."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Sri Lanka"
+ },
+ "primary_query": "best hikes in sri lanka",
+ "query_source": "autocomplete",
+ "region": "Sri Lanka",
+ "rejected_candidates": [
+  {
+   "name": "Adam's Peak",
+   "reason": "name mismatch: Sri Pada Foot Print, Ratnapura, Ratnapura District, Sabaraga"
+  },
+  {
+   "name": "Knuckles Mountain Range",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "sri-lanka-for-hikers",
+ "source_hash": "bd91b83778865732",
+ "suggested_page": "best-places-to-visit-in-sri-lanka-for-hikers",
+ "supporting_queries": [
+  "best trails in sri lanka",
+  "day hikes in sri lanka",
+  "good hikes in sri lanka"
+ ],
+ "title": "Best Hikes in Sri Lanka | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:31:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   5.719,
+   10.035,
+   79.421989,
+   82.0810141
+  ],
+  "region_query": "Sri Lanka",
+  "status": "verified"
+ }
+}

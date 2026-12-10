@@ -1048,6 +1048,65 @@
     "France",
     "Germany"
    ]
+  },
+  "Reunion": {
+   "cc": "re",
+   "region": "Indian Ocean",
+   "neighbours": [
+    "Mauritius",
+    "Madagascar",
+    "Seychelles"
+   ],
+   "label": "Réunion"
+  },
+  "Samoa": {
+   "cc": "ws",
+   "region": "Oceania",
+   "neighbours": [
+    "Tonga",
+    "Fiji",
+    "Cook Islands"
+   ]
+  },
+  "Vanuatu": {
+   "cc": "vu",
+   "region": "Oceania",
+   "neighbours": [
+    "Fiji",
+    "New Caledonia"
+   ]
+  },
+  "Cook Islands": {
+   "cc": "ck",
+   "region": "Oceania",
+   "neighbours": [
+    "French Polynesia",
+    "Samoa"
+   ]
+  },
+  "Tonga": {
+   "cc": "to",
+   "region": "Oceania",
+   "neighbours": [
+    "Fiji",
+    "Samoa"
+   ]
+  },
+  "French Polynesia": {
+   "cc": "pf",
+   "region": "Oceania",
+   "neighbours": [
+    "Cook Islands"
+   ]
+  },
+  "New Caledonia": {
+   "cc": "nc",
+   "region": "Oceania",
+   "neighbours": [
+    "Vanuatu",
+    "Fiji",
+    "Australia"
+   ]
   }
  }
 }

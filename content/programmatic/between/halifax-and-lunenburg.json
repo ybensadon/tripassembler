@@ -1,0 +1,472 @@
+{
+ "best_season": "June to October is best for the coast. Fog is common in spring, and winters are cold with some snow.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "end": {
+  "country_code": "ca",
+  "geocoded_as": "Lunenburg, Town of Lunenburg, Lunenburg County, Nova Scotia, B0J 2C0, Canada",
+  "label": "Lunenburg",
+  "lat": 44.3775,
+  "lon": -64.31548,
+  "name": "Lunenburg",
+  "osm": {
+   "id": 9195113,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Halifax, good stops are Hubbards, Chester, Blue Rocks and Mahone Bay. Hubbards comes first: a small coastal village on St. Margarets Bay with a beach.",
+   "question": "Where should I stop on the drive from Halifax to Lunenburg?"
+  },
+  {
+   "answer": "The most direct road route is about 96 km (60 mi), roughly 1 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 144 km (89 mi) and 2 h 25 min of driving.",
+   "question": "How long is the drive from Halifax to Lunenburg?"
+  },
+  {
+   "answer": "On this route, Chester is the stop closest to halfway, about 70 km (44 mi) from Halifax by road.",
+   "question": "What is halfway between Halifax and Lunenburg?"
+  },
+  {
+   "answer": "June to October is best for the coast. Fog is common in spring, and winters are cold with some snow.",
+   "question": "When is the best time to drive from Halifax to Lunenburg?"
+  },
+  {
+   "answer": "Yes. Start from Halifax, set Lunenburg as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Halifax to Lunenburg road trip?"
+  }
+ ],
+ "h1": "Scenic Drive from Halifax to Lunenburg",
+ "intro": "The Lighthouse Route from Halifax to Lunenburg follows the South Shore past fishing villages, bays and small towns of painted wooden houses.",
+ "kind": "between",
+ "meta_description": "Scenic Drive from Halifax to Lunenburg: Hubbards, Chester, Blue Rocks and more. About 144 km with every stop, each leg mapped with drive times.",
+ "path": "/between/halifax-and-lunenburg",
+ "plan": {
+  "interests": "Road trip with stops: Hubbards, Chester, Blue Rocks, Mahone Bay",
+  "origin": "Halifax",
+  "travel_mode": "drive",
+  "where": "Lunenburg"
+ },
+ "primary_query": "scenic drive from halifax to lunenburg",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Peggys Cove",
+   "reason": "detour 45 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 96382,
+  "direct_duration_s": 4769,
+  "distance_m": 143899,
+  "duration_s": 8596,
+  "geometry": [
+   [
+    -63.5854,
+    44.6485
+   ],
+   [
+    -63.6122,
+    44.6404
+   ],
+   [
+    -63.6227,
+    44.6416
+   ],
+   [
+    -63.6321,
+    44.6364
+   ],
+   [
+    -63.6595,
+    44.6321
+   ],
+   [
+    -63.6673,
+    44.6364
+   ],
+   [
+    -63.6978,
+    44.628
+   ],
+   [
+    -63.7265,
+    44.6388
+   ],
+   [
+    -63.7542,
+    44.6588
+   ],
+   [
+    -63.7959,
+    44.68
+   ],
+   [
+    -63.8248,
+    44.6838
+   ],
+   [
+    -63.8492,
+    44.7007
+   ],
+   [
+    -63.8738,
+    44.7026
+   ],
+   [
+    -63.9004,
+    44.7109
+   ],
+   [
+    -63.9259,
+    44.6992
+   ],
+   [
+    -63.978,
+    44.6842
+   ],
+   [
+    -64.0082,
+    44.6502
+   ],
+   [
+    -64.0393,
+    44.6491
+   ],
+   [
+    -64.0693,
+    44.6422
+   ],
+   [
+    -64.0806,
+    44.6361
+   ],
+   [
+    -64.08,
+    44.632
+   ],
+   [
+    -64.0626,
+    44.6383
+   ],
+   [
+    -64.0875,
+    44.6285
+   ],
+   [
+    -64.0978,
+    44.6195
+   ],
+   [
+    -64.1458,
+    44.6042
+   ],
+   [
+    -64.1656,
+    44.5868
+   ],
+   [
+    -64.1837,
+    44.5909
+   ],
+   [
+    -64.2081,
+    44.5793
+   ],
+   [
+    -64.2219,
+    44.5621
+   ],
+   [
+    -64.2201,
+    44.5505
+   ],
+   [
+    -64.2367,
+    44.5465
+   ],
+   [
+    -64.2413,
+    44.5413
+   ],
+   [
+    -64.2571,
+    44.5601
+   ],
+   [
+    -64.2709,
+    44.5561
+   ],
+   [
+    -64.2867,
+    44.5659
+   ],
+   [
+    -64.3071,
+    44.5675
+   ],
+   [
+    -64.325,
+    44.5532
+   ],
+   [
+    -64.3086,
+    44.5276
+   ],
+   [
+    -64.3157,
+    44.5017
+   ],
+   [
+    -64.3442,
+    44.4762
+   ],
+   [
+    -64.3649,
+    44.4722
+   ],
+   [
+    -64.3717,
+    44.4573
+   ],
+   [
+    -64.3807,
+    44.4549
+   ],
+   [
+    -64.3819,
+    44.449
+   ],
+   [
+    -64.3525,
+    44.4379
+   ],
+   [
+    -64.3561,
+    44.4302
+   ],
+   [
+    -64.352,
+    44.416
+   ],
+   [
+    -64.3285,
+    44.3871
+   ],
+   [
+    -64.3042,
+    44.3813
+   ],
+   [
+    -64.2899,
+    44.3694
+   ],
+   [
+    -64.2556,
+    44.3583
+   ],
+   [
+    -64.2394,
+    44.3553
+   ],
+   [
+    -64.2895,
+    44.3692
+   ],
+   [
+    -64.3042,
+    44.3813
+   ],
+   [
+    -64.3281,
+    44.387
+   ],
+   [
+    -64.352,
+    44.416
+   ],
+   [
+    -64.3561,
+    44.4302
+   ],
+   [
+    -64.3526,
+    44.4379
+   ],
+   [
+    -64.3779,
+    44.4486
+   ],
+   [
+    -64.3876,
+    44.4484
+   ],
+   [
+    -64.3933,
+    44.4511
+   ],
+   [
+    -64.3526,
+    44.4379
+   ],
+   [
+    -64.3561,
+    44.4301
+   ],
+   [
+    -64.3472,
+    44.4076
+   ],
+   [
+    -64.3156,
+    44.3774
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 49130,
+    "duration_s": 2387,
+    "from": "Halifax",
+    "to": "Hubbards"
+   },
+   {
+    "distance_m": 20905,
+    "duration_s": 1288,
+    "from": "Hubbards",
+    "to": "Chester"
+   },
+   {
+    "distance_m": 41164,
+    "duration_s": 2577,
+    "from": "Chester",
+    "to": "Blue Rocks"
+   },
+   {
+    "distance_m": 20047,
+    "duration_s": 1510,
+    "from": "Blue Rocks",
+    "to": "Mahone Bay"
+   },
+   {
+    "distance_m": 12653,
+    "duration_s": 835,
+    "from": "Mahone Bay",
+    "to": "Lunenburg"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "halifax-and-lunenburg",
+ "source_hash": "0bb593cbd758eb1b",
+ "start": {
+  "country_code": "ca",
+  "geocoded_as": "Halifax, Halifax Regional Municipality, Halifax County, Nova Scotia, Canada",
+  "label": "Halifax",
+  "lat": 44.64862,
+  "lon": -63.58595,
+  "name": "Halifax",
+  "osm": {
+   "id": 9092218,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Nova Scotia",
+   "detour_m": 4655,
+   "geocoded_as": "Hubbards, Halifax Regional Municipality, Halifax County, Nova Scotia, B0J 1T0, Canada",
+   "lat": 44.63836,
+   "lon": -64.0626,
+   "name": "Hubbards",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 9133156,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small coastal village on St. Margarets Bay with a beach."
+  },
+  {
+   "area": "Nova Scotia",
+   "detour_m": 5677,
+   "geocoded_as": "Chester, Chester District Municipality, Lunenburg County, Nova Scotia, B0J 1J0, Canada",
+   "lat": 44.54133,
+   "lon": -64.24119,
+   "name": "Chester",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 9232696,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A seaside town with summer homes, sailing and a theatre."
+  },
+  {
+   "area": "Nova Scotia",
+   "detour_m": 14113,
+   "geocoded_as": "Blue Rocks, Municipality of the District of Lunenburg, Lunenburg County, Nova Scotia, B0J 2C0, Canada",
+   "lat": 44.35822,
+   "lon": -64.2556,
+   "name": "Blue Rocks",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 9233594,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A fishing hamlet near Lunenburg with fish shacks on a rocky shore."
+  },
+  {
+   "area": "Nova Scotia",
+   "detour_m": 2012,
+   "geocoded_as": "Town of Mahone Bay, Lunenburg County, Nova Scotia, Canada",
+   "lat": 44.44889,
+   "lon": -64.38717,
+   "name": "Mahone Bay",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11366360,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town known for three churches that line the water."
+  }
+ ],
+ "suggested_page": "halifax-to-lunenburg-road-trip",
+ "supporting_queries": [],
+ "title": "Scenic Drive from Halifax to Lunenburg | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:11:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T15:11:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

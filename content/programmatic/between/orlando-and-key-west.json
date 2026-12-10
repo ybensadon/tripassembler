@@ -1,0 +1,357 @@
+{
+ "best_season": "December to April is dry and mild. Summer is hot and humid, with hurricane season from June to November.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Key West, Monroe County, Florida, United States",
+  "label": "Key West",
+  "lat": 24.55483,
+  "lon": -81.80207,
+  "name": "Key West",
+  "osm": {
+   "id": 3661510,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Orlando, good stops are Miami, Key Largo, Islamorada, Marathon, Bahia Honda State Park and Big Pine Key. Miami comes first: a large coastal city and the usual halfway point for the drive.",
+   "question": "Where should I stop on the drive from Orlando to Key West?"
+  },
+  {
+   "answer": "The most direct road route is about 633 km (394 mi), roughly 8 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 636 km (395 mi) and 8 h 35 min of driving.",
+   "question": "How long is the drive from Orlando to Key West?"
+  },
+  {
+   "answer": "On this route, Miami is the stop closest to halfway, about 376 km (234 mi) from Orlando by road.",
+   "question": "What is halfway between Orlando and Key West?"
+  },
+  {
+   "answer": "December to April is dry and mild. Summer is hot and humid, with hurricane season from June to November.",
+   "question": "When is the best time to drive from Orlando to Key West?"
+  },
+  {
+   "answer": "Yes. Start from Orlando, set Key West as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Orlando to Key West road trip?"
+  }
+ ],
+ "h1": "Orlando to Key West Road Trip Stops",
+ "intro": "Orlando to Key West is about eight hours of driving, ending with the Overseas Highway across the Florida Keys. Break the drive up, because traffic on the last stretch is slow.",
+ "kind": "between",
+ "meta_description": "Orlando to Key West Road Trip Stops: Miami, Key Largo, Islamorada and more. About 636 km with every stop, each leg mapped with drive times.",
+ "path": "/between/orlando-and-key-west",
+ "plan": {
+  "interests": "Road trip with stops: Miami, Key Largo, Islamorada, Marathon",
+  "origin": "Orlando",
+  "travel_mode": "drive",
+  "where": "Key West"
+ },
+ "primary_query": "road trip from orlando to key west",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 633382,
+  "direct_duration_s": 29808,
+  "distance_m": 636303,
+  "duration_s": 30873,
+  "geometry": [
+   [
+    -81.379,
+    28.5421
+   ],
+   [
+    -81.4479,
+    28.4772
+   ],
+   [
+    -81.2749,
+    28.094
+   ],
+   [
+    -81.0677,
+    27.9324
+   ],
+   [
+    -80.7985,
+    27.5702
+   ],
+   [
+    -80.6464,
+    27.5584
+   ],
+   [
+    -80.5663,
+    27.4866
+   ],
+   [
+    -80.4333,
+    27.4605
+   ],
+   [
+    -80.3257,
+    27.1928
+   ],
+   [
+    -80.1309,
+    26.8823
+   ],
+   [
+    -80.176,
+    26.6352
+   ],
+   [
+    -80.1666,
+    26.2499
+   ],
+   [
+    -80.22,
+    26.1753
+   ],
+   [
+    -80.1936,
+    25.7742
+   ],
+   [
+    -80.3853,
+    25.6497
+   ],
+   [
+    -80.3644,
+    25.5399
+   ],
+   [
+    -80.4762,
+    25.4527
+   ],
+   [
+    -80.4308,
+    25.2243
+   ],
+   [
+    -80.3741,
+    25.1731
+   ],
+   [
+    -80.4477,
+    25.087
+   ],
+   [
+    -80.6292,
+    24.9236
+   ],
+   [
+    -81.0903,
+    24.7138
+   ],
+   [
+    -81.2618,
+    24.6653
+   ],
+   [
+    -81.354,
+    24.6696
+   ],
+   [
+    -81.5004,
+    24.6664
+   ],
+   [
+    -81.8021,
+    24.5548
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 375983,
+    "duration_s": 15804,
+    "from": "Orlando",
+    "to": "Miami"
+   },
+   {
+    "distance_m": 100663,
+    "duration_s": 5415,
+    "from": "Miami",
+    "to": "Key Largo"
+   },
+   {
+    "distance_m": 27195,
+    "duration_s": 1743,
+    "from": "Key Largo",
+    "to": "Islamorada"
+   },
+   {
+    "distance_m": 53769,
+    "duration_s": 3038,
+    "from": "Islamorada",
+    "to": "Marathon"
+   },
+   {
+    "distance_m": 18522,
+    "duration_s": 1095,
+    "from": "Marathon",
+    "to": "Bahia Honda State Park"
+   },
+   {
+    "distance_m": 11118,
+    "duration_s": 625,
+    "from": "Bahia Honda State Park",
+    "to": "Big Pine Key"
+   },
+   {
+    "distance_m": 49053,
+    "duration_s": 3152,
+    "from": "Big Pine Key",
+    "to": "Key West"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "orlando-and-key-west",
+ "source_hash": "f6ce6bdcc4c89a51",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Orlando, Orange County, Florida, United States",
+  "label": "Orlando",
+  "lat": 28.54212,
+  "lon": -81.37905,
+  "name": "Orlando",
+  "osm": {
+   "id": 1128379,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Florida",
+   "detour_m": 1840,
+   "geocoded_as": "Miami, Miami-Dade County, Florida, United States",
+   "lat": 25.77416,
+   "lon": -80.1936,
+   "name": "Miami",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 1216769,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A large coastal city and the usual halfway point for the drive."
+  },
+  {
+   "area": "Florida",
+   "detour_m": 522,
+   "geocoded_as": "Key Largo, Monroe County, Florida, United States",
+   "lat": 25.08704,
+   "lon": -80.44724,
+   "name": "Key Largo",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 119070,
+    "kind": "locality",
+    "type": "relation"
+   },
+   "why": "The first of the Keys, known for snorkelling and diving."
+  },
+  {
+   "area": "Florida",
+   "detour_m": 138,
+   "geocoded_as": "Islamorada, Monroe County, Florida, United States",
+   "lat": 24.92366,
+   "lon": -80.62915,
+   "name": "Islamorada",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 117963,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A village of islands known for sport fishing."
+  },
+  {
+   "area": "Florida",
+   "detour_m": 422,
+   "geocoded_as": "Marathon, Monroe County, Florida, United States",
+   "lat": 24.71375,
+   "lon": -81.09035,
+   "name": "Marathon",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 117966,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A middle Keys town with a famous seven-mile bridge nearby."
+  },
+  {
+   "area": "Florida",
+   "detour_m": 0,
+   "geocoded_as": "Bahia Honda State Park, Monroe County, Florida, United States",
+   "lat": 24.66473,
+   "lon": -81.26152,
+   "name": "Bahia Honda State Park",
+   "order": 5,
+   "osm": {
+    "class": "leisure",
+    "id": 5360500,
+    "kind": "park",
+    "type": "relation"
+   },
+   "why": "A state park with sandy beaches and an old railroad bridge."
+  },
+  {
+   "area": "Florida",
+   "detour_m": 0,
+   "geocoded_as": "Big Pine Key, Monroe County, Florida, United States",
+   "lat": 24.66987,
+   "lon": -81.35397,
+   "name": "Big Pine Key",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 119068,
+    "kind": "census",
+    "type": "relation"
+   },
+   "why": "A Keys island that is home to the tiny Key deer."
+  }
+ ],
+ "suggested_page": "orlando-to-key-west-road-trip",
+ "supporting_queries": [
+  "scenic drive from orlando to key west"
+ ],
+ "title": "Orlando to Key West Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:07:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T15:07:52+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

@@ -1,0 +1,483 @@
+{
+ "best_season": "Spring and autumn are best. Canberra gets frosty winter mornings, and summers can be hot.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Canberra, District of Canberra Central, Australian Capital Territory, 2600, Australia",
+  "label": "Canberra",
+  "lat": -35.29759,
+  "lon": 149.10127,
+  "name": "Canberra",
+  "osm": {
+   "id": 21674637,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Sydney, good stops are Mittagong, Bowral, Berrima, Bundanoon, Goulburn and Lake George. Mittagong comes first: a town at the start of the Southern Highlands with antique shops.",
+   "question": "What are the best stops between Sydney and Canberra?"
+  },
+  {
+   "answer": "The most direct road route is about 294 km (182 mi), roughly 3 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 313 km (194 mi) and 4 h 35 min of driving.",
+   "question": "How long is the drive from Sydney to Canberra?"
+  },
+  {
+   "answer": "On this route, Bundanoon is the stop closest to halfway, about 149 km (93 mi) from Sydney by road.",
+   "question": "What is halfway between Sydney and Canberra?"
+  },
+  {
+   "answer": "Spring and autumn are best. Canberra gets frosty winter mornings, and summers can be hot.",
+   "question": "When is the best time to drive from Sydney to Canberra?"
+  },
+  {
+   "answer": "Yes. Start from Sydney, set Canberra as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Sydney to Canberra road trip?"
+  }
+ ],
+ "h1": "Stops Between Sydney and Canberra",
+ "intro": "The drive from Sydney to Canberra runs south on the Hume Highway through the Southern Highlands, with village stops and country towns on the way.",
+ "kind": "between",
+ "meta_description": "Stops Between Sydney and Canberra: Mittagong, Bowral, Berrima and more. About 313 km with every stop, each leg mapped with drive times.",
+ "path": "/between/sydney-and-canberra",
+ "plan": {
+  "interests": "Road trip with stops: Mittagong, Bowral, Berrima, Bundanoon",
+  "origin": "Sydney",
+  "travel_mode": "drive",
+  "where": "Canberra"
+ },
+ "primary_query": "stops between sydney and canberra",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 293562,
+  "direct_duration_s": 12878,
+  "distance_m": 312565,
+  "duration_s": 16510,
+  "geometry": [
+   [
+    151.2077,
+    -33.8698
+   ],
+   [
+    151.1658,
+    -33.8728
+   ],
+   [
+    151.1788,
+    -33.9069
+   ],
+   [
+    151.1509,
+    -33.9387
+   ],
+   [
+    151.0084,
+    -33.9397
+   ],
+   [
+    150.9654,
+    -33.9475
+   ],
+   [
+    150.9088,
+    -33.9376
+   ],
+   [
+    150.8794,
+    -33.9521
+   ],
+   [
+    150.8706,
+    -33.9771
+   ],
+   [
+    150.8275,
+    -34.0133
+   ],
+   [
+    150.8196,
+    -34.0459
+   ],
+   [
+    150.7808,
+    -34.0667
+   ],
+   [
+    150.739,
+    -34.1421
+   ],
+   [
+    150.7336,
+    -34.1712
+   ],
+   [
+    150.6692,
+    -34.228
+   ],
+   [
+    150.6373,
+    -34.2838
+   ],
+   [
+    150.5627,
+    -34.3317
+   ],
+   [
+    150.4908,
+    -34.4246
+   ],
+   [
+    150.4473,
+    -34.4502
+   ],
+   [
+    150.4239,
+    -34.461
+   ],
+   [
+    150.4178,
+    -34.4817
+   ],
+   [
+    150.3523,
+    -34.4778
+   ],
+   [
+    150.336,
+    -34.489
+   ],
+   [
+    150.2909,
+    -34.5271
+   ],
+   [
+    150.3242,
+    -34.5826
+   ],
+   [
+    150.3147,
+    -34.6085
+   ],
+   [
+    150.322,
+    -34.6473
+   ],
+   [
+    150.2997,
+    -34.6562
+   ],
+   [
+    150.2637,
+    -34.6752
+   ],
+   [
+    150.2219,
+    -34.6687
+   ],
+   [
+    150.1423,
+    -34.704
+   ],
+   [
+    150.1065,
+    -34.7021
+   ],
+   [
+    150.0917,
+    -34.7187
+   ],
+   [
+    150.0596,
+    -34.7178
+   ],
+   [
+    150.023,
+    -34.6969
+   ],
+   [
+    149.9822,
+    -34.7301
+   ],
+   [
+    149.9315,
+    -34.7438
+   ],
+   [
+    149.8611,
+    -34.7462
+   ],
+   [
+    149.8179,
+    -34.7315
+   ],
+   [
+    149.7196,
+    -34.7523
+   ],
+   [
+    149.6876,
+    -34.7769
+   ],
+   [
+    149.622,
+    -34.79
+   ],
+   [
+    149.5957,
+    -34.8285
+   ],
+   [
+    149.5604,
+    -34.8431
+   ],
+   [
+    149.5264,
+    -34.8916
+   ],
+   [
+    149.4551,
+    -34.9042
+   ],
+   [
+    149.4265,
+    -34.9239
+   ],
+   [
+    149.3805,
+    -35.0056
+   ],
+   [
+    149.3775,
+    -35.0998
+   ],
+   [
+    149.3456,
+    -35.122
+   ],
+   [
+    149.3276,
+    -35.1552
+   ],
+   [
+    149.2986,
+    -35.1738
+   ],
+   [
+    149.2365,
+    -35.1811
+   ],
+   [
+    149.1924,
+    -35.2087
+   ],
+   [
+    149.1806,
+    -35.3029
+   ],
+   [
+    149.1474,
+    -35.2994
+   ],
+   [
+    149.1291,
+    -35.3064
+   ],
+   [
+    149.1,
+    -35.2988
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 110998,
+    "duration_s": 5185,
+    "from": "Sydney",
+    "to": "Mittagong"
+   },
+   {
+    "distance_m": 5138,
+    "duration_s": 438,
+    "from": "Mittagong",
+    "to": "Bowral"
+   },
+   {
+    "distance_m": 9332,
+    "duration_s": 898,
+    "from": "Bowral",
+    "to": "Berrima"
+   },
+   {
+    "distance_m": 23783,
+    "duration_s": 1559,
+    "from": "Berrima",
+    "to": "Bundanoon"
+   },
+   {
+    "distance_m": 62179,
+    "duration_s": 3373,
+    "from": "Bundanoon",
+    "to": "Goulburn"
+   },
+   {
+    "distance_m": 57588,
+    "duration_s": 2681,
+    "from": "Goulburn",
+    "to": "Lake George"
+   },
+   {
+    "distance_m": 43547,
+    "duration_s": 2376,
+    "from": "Lake George",
+    "to": "Canberra"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "sydney-and-canberra",
+ "source_hash": "862644bf04f74d8a",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Sydney, New South Wales, Australia",
+  "label": "Sydney",
+  "lat": -33.86984,
+  "lon": 151.20828,
+  "name": "Sydney",
+  "osm": {
+   "id": 5750005,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "New South Wales",
+   "detour_m": 1475,
+   "geocoded_as": "Mittagong, New South Wales, Australia",
+   "lat": -34.45007,
+   "lon": 150.44735,
+   "name": "Mittagong",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6074586,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town at the start of the Southern Highlands with antique shops."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 1207,
+   "geocoded_as": "Bowral, New South Wales, Australia",
+   "lat": -34.48166,
+   "lon": 150.41779,
+   "name": "Bowral",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6074485,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A highlands town known for gardens, cafes and its cricket connection."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 5176,
+   "geocoded_as": "Berrima, New South Wales, Australia",
+   "lat": -34.48901,
+   "lon": 150.33615,
+   "name": "Berrima",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 6074472,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A preserved colonial village with old sandstone buildings."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 15342,
+   "geocoded_as": "Bundanoon, New South Wales, 2578, Australia",
+   "lat": -34.65622,
+   "lon": 150.29971,
+   "name": "Bundanoon",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 6074495,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A village near gorges and lookouts in Morton National Park."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 0,
+   "geocoded_as": "Goulburn, New South Wales, Australia",
+   "lat": -34.75239,
+   "lon": 149.7198,
+   "name": "Goulburn",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 6074534,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A regional city with old buildings and a landmark sheep sculpture."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 1389,
+   "geocoded_as": "Lake George, Tarago, New South Wales, Australia",
+   "lat": -35.09167,
+   "lon": 149.42084,
+   "name": "Lake George",
+   "order": 6,
+   "osm": {
+    "class": "water",
+    "id": 8060816,
+    "kind": "lake",
+    "type": "way"
+   },
+   "why": "A large, often shallow lake beside the highway near Canberra."
+  }
+ ],
+ "suggested_page": "sydney-to-canberra-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Sydney and Canberra | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:34:00+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T14:34:04+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

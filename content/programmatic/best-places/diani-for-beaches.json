@@ -1,0 +1,192 @@
+{
+ "best_season": "January to March and June to October are the driest months. The long rains from April to May bring heavy showers, and the sea can be rougher.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Diani",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Diani Beach, Galu Beach, Tiwi Beach, Kinondo Beach, Chale Island, Msambweni and Wasini Island. Diani Beach comes first: a long white-sand beach with warm water and a line of resorts and restaurants.",
+   "question": "What are the best beaches in Diani?"
+  },
+  {
+   "answer": "For beaches, start with Kinondo Beach, Chale Island, Msambweni and Wasini Island. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Diani Beach?"
+  },
+  {
+   "answer": "January to March and June to October are the driest months. The long rains from April to May bring heavy showers, and the sea can be rougher.",
+   "question": "When is the best time to visit Diani for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 50 km (31 mi) apart, between Tiwi Beach and Wasini Island. Galu Beach and Kinondo Beach are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Diani?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Diani plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Diani for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Diani",
+ "intro": "Diani's coast is lined with white sand and a protected reef, with long beaches, quiet coves and island trips within reach.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Diani: Diani Beach, Galu Beach, Tiwi Beach and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/diani-for-beaches",
+ "places": [
+  {
+   "area": "Kwale",
+   "geocoded_as": "Diani Beach, Ukunda, Ukunda ward, Msambweni, Kwale, 80401, Kenya",
+   "lat": -4.31249,
+   "lon": 39.57936,
+   "name": "Diani Beach",
+   "osm": {
+    "class": "natural",
+    "id": 16249276,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A long white-sand beach with warm water and a line of resorts and restaurants."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Galu kinondo beach, Galu, Kinondo ward, Msambweni, Kwale, 80403, Kenya",
+   "lat": -4.36597,
+   "lon": 39.55997,
+   "name": "Galu Beach",
+   "osm": {
+    "class": "natural",
+    "id": 5582358717,
+    "kind": "beach",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A quieter beach at the southern end of the coast."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Tiwi beach, Gombato, Gombato Bongwe ward, Msambweni, Kwale, Kenya",
+   "lat": -4.27228,
+   "lon": 39.59772,
+   "name": "Tiwi Beach",
+   "osm": {
+    "class": "natural",
+    "id": 16249285,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A smaller beach with rock pools at low tide, north of Diani."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Kinondo, Kinondo ward, Msambweni, Kwale, Kenya",
+   "lat": -4.3833,
+   "lon": 39.55,
+   "name": "Kinondo Beach",
+   "osm": {
+    "class": "place",
+    "id": 44933053,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A quiet beach near a sacred forest on the southern coast."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Chale Island, Kwale, Kenya",
+   "lat": -4.44495,
+   "lon": 39.53431,
+   "name": "Chale Island",
+   "osm": {
+    "class": "place",
+    "id": 20821097,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A small island in a lagoon south of Diani."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Msambweni, Kwale, Kenya",
+   "lat": -4.40275,
+   "lon": 39.41386,
+   "name": "Msambweni",
+   "osm": {
+    "class": "boundary",
+    "id": 16116690,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A coastal town with a quiet beach south of Diani."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Wasini Island, Wasini, Pongwe Kikoneni ward, Lunga Lunga, Kwale, Kenya",
+   "lat": -4.66388,
+   "lon": 39.37802,
+   "name": "Wasini Island",
+   "osm": {
+    "class": "place",
+    "id": 20819768,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A small island off Shimoni with a coral garden and a village to walk around."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Diani, Kenya"
+ },
+ "primary_query": "best beaches in diani",
+ "query_source": "autocomplete",
+ "region": "Diani",
+ "rejected_candidates": [
+  {
+   "name": "Kisite-Mpunguti Marine National Park",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "diani-for-beaches",
+ "source_hash": "f55595eef3f00f53",
+ "suggested_page": "best-places-to-visit-in-diani-for-beaches",
+ "supporting_queries": [
+  "where to go in diani beach"
+ ],
+ "title": "Best Beaches in Diani | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:48:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

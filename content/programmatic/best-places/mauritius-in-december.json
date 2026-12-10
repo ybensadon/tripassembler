@@ -1,0 +1,181 @@
+{
+ "best_season": "December is hot and humid, with showers. Cyclone season runs from about November to April, so check forecasts.",
+ "country": "Mauritius",
+ "country_codes": [
+  "mu"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Mauritius",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Grand Baie, Flic en Flac, Belle Mare, Le Morne Brabant, Trou aux Biches, Port Louis and Chamarel. Grand Baie comes first: a north coast resort town with a lively seafront, beaches and boat trips.",
+   "question": "What are the best places to visit in Mauritius in December?"
+  },
+  {
+   "answer": "December is hot and humid, with showers. Cyclone season runs from about November to April, so check forecasts.",
+   "question": "What is Mauritius like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 56 km (35 mi) apart, between Grand Baie and Le Morne Brabant. Grand Baie and Trou aux Biches are the closest pair, about 6 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mauritius?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mauritius plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mauritius in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Mauritius in December",
+ "intro": "December is a summer month in Mauritius, with warm sea, beach days and short rain showers. Pack for heat and bring rain gear.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Mauritius in December: Grand Baie, Flic en Flac, Belle Mare and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/mauritius-in-december",
+ "places": [
+  {
+   "area": "Rivière du Rempart District",
+   "geocoded_as": "Grand Baie, Grand Baie VCA, East, Rivière du Rempart District, 30529, Mauritius",
+   "lat": -20.01302,
+   "lon": 57.58463,
+   "name": "Grand Baie",
+   "osm": {
+    "class": "place",
+    "id": 1663012341,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A north coast resort town with a lively seafront, beaches and boat trips."
+  },
+  {
+   "area": "Black River",
+   "geocoded_as": "Flic en Flac, Flic en Flac VCA, Black River, 90512, Mauritius",
+   "lat": -20.27897,
+   "lon": 57.36914,
+   "name": "Flic en Flac",
+   "osm": {
+    "class": "place",
+    "id": 821712185,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A long beach on the west coast with calm water."
+  },
+  {
+   "area": "Flacq",
+   "geocoded_as": "Belle Mare, Quatre Cocos VCA, Flacq, 41601, Mauritius",
+   "lat": -20.19834,
+   "lon": 57.77473,
+   "name": "Belle Mare",
+   "osm": {
+    "class": "place",
+    "id": 1846015236,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A long beach on the east coast."
+  },
+  {
+   "area": "Black River",
+   "geocoded_as": "Le Morne Brabant, Le Morne VCA, Black River, 91202, Mauritius",
+   "lat": -20.45408,
+   "lon": 57.3213,
+   "name": "Le Morne Brabant",
+   "osm": {
+    "class": "natural",
+    "id": 828423453,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A mountain and peninsula in the southwest, with a lagoon known for kitesurfing."
+  },
+  {
+   "area": "Pamplemousses",
+   "geocoded_as": "Trou aux Biches, Trou aux Biches VCA, Pamplemousses, 22321, Mauritius",
+   "lat": -20.04413,
+   "lon": 57.53675,
+   "name": "Trou aux Biches",
+   "osm": {
+    "class": "place",
+    "id": 2133918941,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A beach on the north coast with calm water for swimming."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Port Louis, 11317, Mauritius",
+   "lat": -20.16245,
+   "lon": 57.5028,
+   "name": "Port Louis",
+   "osm": {
+    "class": "place",
+    "id": 243819778,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "The capital, with a central market and a waterfront."
+  },
+  {
+   "area": "Black River",
+   "geocoded_as": "Chamarel, Chamarel VCA, West, Black River, 91102, Mauritius",
+   "lat": -20.42531,
+   "lon": 57.39127,
+   "name": "Chamarel",
+   "osm": {
+    "class": "place",
+    "id": 828423332,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A village in the hills with a waterfall and coloured earth, for a break from the beach."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Mauritius"
+ },
+ "primary_query": "best places to visit in mauritius in december",
+ "query_source": "autocomplete",
+ "region": "Mauritius",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "mauritius-in-december",
+ "source_hash": "637211c99bf4517f",
+ "suggested_page": "best-places-to-visit-in-mauritius-in-december",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Mauritius in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:58:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -20.7286045,
+   -10.1352442,
+   56.381609,
+   63.7158136
+  ],
+  "region_query": "Mauritius",
+  "status": "verified"
+ }
+}

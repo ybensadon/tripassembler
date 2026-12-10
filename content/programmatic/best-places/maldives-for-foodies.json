@@ -1,0 +1,172 @@
+{
+ "best_season": "December to April is the drier season with calmer seas. May to November is wetter and windier.",
+ "country": "Maldives",
+ "country_codes": [
+  "mv"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Maldives",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Malé, Hulhumalé, Maafushi, Thulusdhoo, Addu City and Fuvahmulah. Malé comes first: the capital, with a fish market, tea shops and short eats.",
+   "question": "Where to eat in Maldives?"
+  },
+  {
+   "answer": "For food, start with Malé, Hulhumalé, Maafushi, Thulusdhoo and Addu City. Each one is on the map above with a note on why it fits.",
+   "question": "Places to eat in Maldives?"
+  },
+  {
+   "answer": "December to April is the drier season with calmer seas. May to November is wetter and windier.",
+   "question": "When is the best time to visit Maldives for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 558 km (347 mi) apart, between Thulusdhoo and Addu City. Malé and Hulhumalé are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Maldives?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Maldives plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Maldives for food?"
+  }
+ ],
+ "h1": "Where to Eat in Maldives",
+ "intro": "Maldivian cooking is built on tuna, coconut and chili, and most visitors eat at their resort. On local islands and in Malé you can also try short eats and fish curries.",
+ "kind": "best-places",
+ "meta_description": "Where to Eat in Maldives: Malé, Hulhumalé, Maafushi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/maldives-for-foodies",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Malé, Maldives",
+   "lat": 4.17799,
+   "lon": 73.51074,
+   "name": "Malé",
+   "osm": {
+    "class": "boundary",
+    "id": 6599336,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with a fish market, tea shops and short eats."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hulhumalé, Malé, Maldives",
+   "lat": 4.21394,
+   "lon": 73.53851,
+   "name": "Hulhumalé",
+   "osm": {
+    "class": "boundary",
+    "id": 13897575,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A reclaimed island next to the airport with cafes and restaurants."
+  },
+  {
+   "area": "Malé Atoll",
+   "geocoded_as": "Maafushi, Malé Atoll, 08090, Maldives",
+   "lat": 3.94116,
+   "lon": 73.49001,
+   "name": "Maafushi",
+   "osm": {
+    "class": "place",
+    "id": 9328389,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A local island with small cafes and guesthouses serving fish curries."
+  },
+  {
+   "area": "Malé Atoll",
+   "geocoded_as": "Thulusdhoo, Malé Atoll, 08040, Maldives",
+   "lat": 4.3734,
+   "lon": 73.64853,
+   "name": "Thulusdhoo",
+   "osm": {
+    "class": "place",
+    "id": 19882192,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A local island known for a soft-drink bottling plant and a surf break."
+  },
+  {
+   "area": "Addu Atoll",
+   "geocoded_as": "Addu Atoll, Maldives",
+   "lat": -0.62635,
+   "lon": 73.17911,
+   "name": "Addu City",
+   "osm": {
+    "class": "boundary",
+    "id": 6599413,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The southernmost city, with local cafes and island food."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Fuvahmulah, Maldives",
+   "lat": -0.29484,
+   "lon": 73.42406,
+   "name": "Fuvahmulah",
+   "osm": {
+    "class": "place",
+    "id": 223971265,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A single-island atoll in the south, away from the usual resort circuit."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Maldives"
+ },
+ "primary_query": "where to eat in maldives",
+ "query_source": "autocomplete",
+ "region": "Maldives",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "maldives-for-foodies",
+ "source_hash": "bab8a99b7c4c581d",
+ "suggested_page": "best-places-to-visit-in-maldives-for-foodies",
+ "supporting_queries": [
+  "places to eat in maldives"
+ ],
+ "title": "Where to Eat in Maldives | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:50:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -0.9074935,
+   7.3106246,
+   72.3554187,
+   73.9700962
+  ],
+  "region_query": "Maldives",
+  "status": "verified"
+ }
+}

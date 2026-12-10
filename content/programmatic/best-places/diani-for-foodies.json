@@ -1,0 +1,181 @@
+{
+ "best_season": "January to March and June to October are the driest months. The long rains from April to May bring heavy showers.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Diani",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Diani Beach, Galu Beach, Ukunda, Tiwi Beach, Shimoni, Msambweni and Mombasa. Diani Beach comes first: a long beach with many seafood restaurants and bars.",
+   "question": "Where to eat in Diani?"
+  },
+  {
+   "answer": "January to March and June to October are the driest months. The long rains from April to May bring heavy showers.",
+   "question": "When is the best time to visit Diani for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 73 km (46 mi) apart, between Shimoni and Mombasa. Ukunda and Tiwi Beach are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Diani?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Diani plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Diani for food?"
+  }
+ ],
+ "h1": "Where to Eat in Diani",
+ "intro": "Diani's coast has seafood and Swahili cooking, with beachfront restaurants, local markets and fishing villages for fresh catch.",
+ "kind": "best-places",
+ "meta_description": "Where to Eat in Diani: Diani Beach, Galu Beach, Ukunda and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/diani-for-foodies",
+ "places": [
+  {
+   "area": "Kwale",
+   "geocoded_as": "Diani Beach, Ukunda, Ukunda ward, Msambweni, Kwale, 80401, Kenya",
+   "lat": -4.31249,
+   "lon": 39.57936,
+   "name": "Diani Beach",
+   "osm": {
+    "class": "natural",
+    "id": 16249276,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A long beach with many seafood restaurants and bars."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Galu kinondo beach, Galu, Kinondo ward, Msambweni, Kwale, 80403, Kenya",
+   "lat": -4.36597,
+   "lon": 39.55997,
+   "name": "Galu Beach",
+   "osm": {
+    "class": "natural",
+    "id": 5582358717,
+    "kind": "beach",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A quieter stretch with smaller restaurants and beach bars."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Ukunda, Ukunda ward, Msambweni, Kwale, 80400, Kenya",
+   "lat": -4.28141,
+   "lon": 39.56616,
+   "name": "Ukunda",
+   "osm": {
+    "class": "place",
+    "id": 44914382,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The town behind the beach, with markets and local cafes."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Tiwi beach, Gombato, Gombato Bongwe ward, Msambweni, Kwale, Kenya",
+   "lat": -4.27228,
+   "lon": 39.59772,
+   "name": "Tiwi Beach",
+   "osm": {
+    "class": "natural",
+    "id": 16249285,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A smaller beach with a few relaxed beach restaurants."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Shimoni, Pongwe Kikoneni ward, Lunga Lunga, Kwale, Kenya",
+   "lat": -4.64499,
+   "lon": 39.38088,
+   "name": "Shimoni",
+   "osm": {
+    "class": "place",
+    "id": 678388246,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A fishing village where boats land fresh fish."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Msambweni, Kwale, Kenya",
+   "lat": -4.40275,
+   "lon": 39.41386,
+   "name": "Msambweni",
+   "osm": {
+    "class": "boundary",
+    "id": 16116690,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A coastal town with a local market."
+  },
+  {
+   "area": "Mombasa County",
+   "geocoded_as": "Mombasa, Tononoka ward, Mvita, Mombasa County, 80100, Kenya",
+   "lat": -4.05052,
+   "lon": 39.66717,
+   "name": "Mombasa",
+   "osm": {
+    "class": "place",
+    "id": 44927060,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "Kenya's main coastal city, for Swahili food, street snacks and its old town."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Diani, Kenya"
+ },
+ "primary_query": "where to eat in diani",
+ "query_source": "autocomplete",
+ "region": "Diani",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "diani-for-foodies",
+ "source_hash": "9b5d6d2246bada9f",
+ "suggested_page": "best-places-to-visit-in-diani-for-foodies",
+ "supporting_queries": [],
+ "title": "Where to Eat in Diani | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:43:51+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

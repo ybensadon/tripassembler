@@ -1,0 +1,183 @@
+{
+ "best_season": "July to September is the main hiking season. Snow lingers on high routes into early summer, and brown bears live in Hokkaido, so check local trail advice.",
+ "country": "Japan",
+ "country_codes": [
+  "jp"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Hokkaido",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Daisetsuzan National Park, Asahidake, Shiretoko National Park, Mount Yotei, Rishiri Island and Noboribetsu. Daisetsuzan National Park comes first: Japan's largest national park, with high plateaus and volcanic peaks.",
+   "question": "What are the best hikes in Hokkaido?"
+  },
+  {
+   "answer": "For hiking, start with Daisetsuzan National Park, Shiretoko National Park, Rishiri Island and Noboribetsu. Each one is on the map above with a note on why it fits.",
+   "question": "Day hikes in Hokkaido?"
+  },
+  {
+   "answer": "For hiking, start with Daisetsuzan National Park, Shiretoko National Park, Rishiri Island and Noboribetsu. Each one is on the map above with a note on why it fits.",
+   "question": "Top hikes in Hokkaido?"
+  },
+  {
+   "answer": "For hiking, start with Daisetsuzan National Park, Shiretoko National Park, Rishiri Island and Noboribetsu. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best trails in Hokkaido?"
+  },
+  {
+   "answer": "July to September is the main hiking season. Snow lingers on high routes into early summer, and brown bears live in Hokkaido, so check local trail advice.",
+   "question": "When is the best time to visit Hokkaido for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 386 km (240 mi) apart, between Shiretoko National Park and Noboribetsu. Daisetsuzan National Park and Asahidake are the closest pair, about 20 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Hokkaido?"
+  }
+ ],
+ "h1": "Best Hikes in Hokkaido",
+ "intro": "Hokkaido has volcanoes, high-altitude plateaus and coast trails in national parks, and it is much cooler than the rest of Japan in summer.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Hokkaido: Daisetsuzan National Park, Asahidake and more, with why each fits, a map and when to go.",
+ "path": "/best-places/hokkaido-for-hikers",
+ "places": [
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Daisetsuzan National Park, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 43.52834,
+   "lon": 142.99404,
+   "name": "Daisetsuzan National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 18373139,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Japan's largest national park, with high plateaus and volcanic peaks."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Asahidake, Higashikawa, Kamikawa County, Kamikawa Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 43.65675,
+   "lon": 142.81758,
+   "name": "Asahidake",
+   "osm": {
+    "class": "landuse",
+    "id": 1056651738,
+    "kind": "winter_sports",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "The highest peak in Hokkaido, with steam vents and ropeway access."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Shiretoko National Park, Shari County, Okhotsk Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 44.17577,
+   "lon": 145.2215,
+   "name": "Shiretoko National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 5664674,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A park on a remote peninsula with coastal and forest trails."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Mount Yotei, Kutchan, Abuta County, Shiribeshi Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 42.82696,
+   "lon": 140.80674,
+   "name": "Mount Yotei",
+   "osm": {
+    "class": "natural",
+    "id": 204683948,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A cone-shaped volcano with a summit hike near Niseko."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Rishiri, Rishiri County, Soya Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 44.96464,
+   "lon": 141.0761,
+   "name": "Rishiri Island",
+   "osm": {
+    "class": "boundary",
+    "id": 4088082,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An island with a single volcanic peak and coastal trails."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Noboribetsu, Iburi Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 42.41275,
+   "lon": 141.1065,
+   "name": "Noboribetsu",
+   "osm": {
+    "class": "boundary",
+    "id": 4085858,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A hot-spring town beside the steaming Hell Valley, with walking paths."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Hokkaido, Japan"
+ },
+ "primary_query": "best hikes in hokkaido",
+ "query_source": "autocomplete",
+ "region": "Hokkaido",
+ "rejected_candidates": [
+  {
+   "name": "Akan-Mashu National Park",
+   "reason": "not a place (amenity=ranger_station)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "hokkaido-for-hikers",
+ "source_hash": "46856b6de9be9be4",
+ "suggested_page": "best-places-to-visit-in-hokkaido-for-hikers",
+ "supporting_queries": [
+  "day hikes in hokkaido",
+  "top hikes in hokkaido",
+  "best trails in hokkaido"
+ ],
+ "title": "Best Hikes in Hokkaido | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:32:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   41.1520603,
+   45.7112046,
+   139.0672823,
+   145.9160328
+  ],
+  "region_query": "Hokkaido",
+  "status": "verified"
+ }
+}

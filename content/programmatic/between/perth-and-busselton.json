@@ -1,0 +1,369 @@
+{
+ "best_season": "November to April is warm and dry, good for the coast. Winters are cooler and wetter.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Busselton, Western Australia, 6280, Australia",
+  "label": "Busselton",
+  "lat": -33.6445,
+  "lon": 115.34888,
+  "name": "Busselton",
+  "osm": {
+   "id": 82448311,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Perth, good stops are Mandurah, Yalgorup National Park, Australind, Bunbury, Capel and Ludlow Tuart Forest. Mandurah comes first: a waterside city with canals, an estuary and a boardwalk.",
+   "question": "Where should I stop on the drive from Perth to Busselton?"
+  },
+  {
+   "answer": "The most direct road route is about 223 km (139 mi), roughly 2 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 277 km (172 mi) and 5 h 30 min of driving.",
+   "question": "How long is the drive from Perth to Busselton?"
+  },
+  {
+   "answer": "On this route, Yalgorup National Park is the stop closest to halfway, about 139 km (86 mi) from Perth by road.",
+   "question": "What is halfway between Perth and Busselton?"
+  },
+  {
+   "answer": "Mandurah: A waterside city with canals, an estuary and a boardwalk. Yalgorup National Park: A park of lakes and wetlands with walking trails and birdlife. Australind: A small riverside town just north of Bunbury.",
+   "question": "What is there to see between Perth and Busselton?"
+  },
+  {
+   "answer": "November to April is warm and dry, good for the coast. Winters are cooler and wetter.",
+   "question": "When is the best time to drive from Perth to Busselton?"
+  },
+  {
+   "answer": "Yes. Start from Perth, set Busselton as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Perth to Busselton road trip?"
+  }
+ ],
+ "h1": "Scenic Drive from Perth to Busselton",
+ "intro": "The drive south from Perth to Busselton follows the coast through estuary towns, wetlands and tuart forest before reaching Geographe Bay.",
+ "kind": "between",
+ "meta_description": "Scenic Drive from Perth to Busselton: Mandurah, Yalgorup National Park, Australind and more. About 277 km with every stop, each leg mapped with drive times.",
+ "path": "/between/perth-and-busselton",
+ "plan": {
+  "interests": "Road trip with stops: Mandurah, Yalgorup National Park, Australind, Bunbury",
+  "origin": "Perth",
+  "travel_mode": "drive",
+  "where": "Busselton"
+ },
+ "primary_query": "scenic drive from perth to busselton",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 223186,
+  "direct_duration_s": 9731,
+  "distance_m": 277404,
+  "duration_s": 19753,
+  "geometry": [
+   [
+    115.8606,
+    -31.9559
+   ],
+   [
+    115.8339,
+    -32.3678
+   ],
+   [
+    115.803,
+    -32.4498
+   ],
+   [
+    115.747,
+    -32.5284
+   ],
+   [
+    115.721,
+    -32.53
+   ],
+   [
+    115.8168,
+    -32.5707
+   ],
+   [
+    115.8125,
+    -32.6353
+   ],
+   [
+    115.7507,
+    -32.7265
+   ],
+   [
+    115.7186,
+    -32.9186
+   ],
+   [
+    115.6783,
+    -32.8857
+   ],
+   [
+    115.6519,
+    -32.8189
+   ],
+   [
+    115.6783,
+    -32.8857
+   ],
+   [
+    115.7191,
+    -32.9187
+   ],
+   [
+    115.7353,
+    -33.0086
+   ],
+   [
+    115.7195,
+    -33.2806
+   ],
+   [
+    115.6669,
+    -33.3331
+   ],
+   [
+    115.637,
+    -33.3268
+   ],
+   [
+    115.6466,
+    -33.3785
+   ],
+   [
+    115.5937,
+    -33.4714
+   ],
+   [
+    115.6341,
+    -33.4767
+   ],
+   [
+    115.632,
+    -33.5127
+   ],
+   [
+    115.607,
+    -33.5205
+   ],
+   [
+    115.554,
+    -33.551
+   ],
+   [
+    115.5374,
+    -33.523
+   ],
+   [
+    115.5167,
+    -33.5362
+   ],
+   [
+    115.441,
+    -33.6451
+   ],
+   [
+    115.3588,
+    -33.6642
+   ],
+   [
+    115.3487,
+    -33.6439
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 71608,
+    "duration_s": 3482,
+    "from": "Perth",
+    "to": "Mandurah"
+   },
+   {
+    "distance_m": 67351,
+    "duration_s": 5593,
+    "from": "Mandurah",
+    "to": "Yalgorup National Park"
+   },
+   {
+    "distance_m": 57005,
+    "duration_s": 5031,
+    "from": "Yalgorup National Park",
+    "to": "Australind"
+   },
+   {
+    "distance_m": 12505,
+    "duration_s": 968,
+    "from": "Australind",
+    "to": "Bunbury"
+   },
+   {
+    "distance_m": 28496,
+    "duration_s": 2177,
+    "from": "Bunbury",
+    "to": "Capel"
+   },
+   {
+    "distance_m": 13090,
+    "duration_s": 922,
+    "from": "Capel",
+    "to": "Ludlow Tuart Forest"
+   },
+   {
+    "distance_m": 27348,
+    "duration_s": 1580,
+    "from": "Ludlow Tuart Forest",
+    "to": "Busselton"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "perth-and-busselton",
+ "source_hash": "585249e989caebe6",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Perth, Western Australia, 6000, Australia",
+  "label": "Perth",
+  "lat": -31.9559,
+  "lon": 115.86058,
+  "name": "Perth",
+  "osm": {
+   "id": 29277817,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Western Australia",
+   "detour_m": 9666,
+   "geocoded_as": "Mandurah, Western Australia, 6210, Australia",
+   "lat": -32.53025,
+   "lon": 115.72088,
+   "name": "Mandurah",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 32566858,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A waterside city with canals, an estuary and a boardwalk."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 28883,
+   "geocoded_as": "Yalgorup National Park, Myalup, Western Australia, 6211, Australia",
+   "lat": -32.80283,
+   "lon": 115.64701,
+   "name": "Yalgorup National Park",
+   "order": 2,
+   "osm": {
+    "class": "leisure",
+    "id": 12936861,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "why": "A park of lakes and wetlands with walking trails and birdlife."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 0,
+   "geocoded_as": "Australind, Bunbury, Western Australia, Australia",
+   "lat": -33.28074,
+   "lon": 115.72045,
+   "name": "Australind",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11688811,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small riverside town just north of Bunbury."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 0,
+   "geocoded_as": "Bunbury, Western Australia, 6230, Australia",
+   "lat": -33.32678,
+   "lon": 115.6367,
+   "name": "Bunbury",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 32566859,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A port city with beaches and a dolphin discovery centre."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 7101,
+   "geocoded_as": "Shire of Capel, Western Australia, Australia",
+   "lat": -33.51927,
+   "lon": 115.60646,
+   "name": "Capel",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 11688794,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town in farmland and tuart forest on the way to Busselton."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 3368,
+   "geocoded_as": "Tuart Forest National Park, Stirling Estate, Busselton, Western Australia, Australia",
+   "lat": -33.54305,
+   "lon": 115.5168,
+   "name": "Ludlow Tuart Forest",
+   "order": 6,
+   "osm": {
+    "class": "leisure",
+    "id": 7735090,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "why": "One of the largest remaining tuart forests, with short walks."
+  }
+ ],
+ "suggested_page": "perth-to-busselton-road-trip",
+ "supporting_queries": [
+  "stops between perth and busselton"
+ ],
+ "title": "Scenic Drive from Perth to Busselton | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:32:51+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-10T14:32:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

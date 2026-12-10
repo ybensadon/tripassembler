@@ -1,0 +1,198 @@
+{
+ "best_season": "November to April is dry, with the best beach weather. May to October is the rainy season, with rougher seas.",
+ "country": "Cambodia",
+ "country_codes": [
+  "kh"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Cambodia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Koh Rong, Otres Beach, Kep, Koh Ta Kiev, Koh Kong, Ream National Park and Koh Sdach. Koh Rong comes first: an island with long beaches and clear water.",
+   "question": "What are the best beaches in Cambodia?"
+  },
+  {
+   "answer": "For beaches, start with Koh Rong, Kep, Koh Ta Kiev, Koh Kong and Ream National Park. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Cambodia beaches?"
+  },
+  {
+   "answer": "For beaches, start with Koh Rong, Kep, Koh Ta Kiev, Koh Kong and Ream National Park. Each one is on the map above with a note on why it fits.",
+   "question": "Beautiful beaches in Cambodia?"
+  },
+  {
+   "answer": "For beaches, start with Koh Rong, Kep, Koh Ta Kiev, Koh Kong and Ream National Park. Each one is on the map above with a note on why it fits.",
+   "question": "Good beaches in Cambodia?"
+  },
+  {
+   "answer": "November to April is dry, with the best beach weather. May to October is the rainy season, with rougher seas.",
+   "question": "When is the best time to visit Cambodia for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 196 km (122 mi) apart, between Kep and Koh Kong. Otres Beach and Koh Ta Kiev are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cambodia?"
+  }
+ ],
+ "h1": "Best Beaches in Cambodia",
+ "intro": "Cambodia's beaches are on the southwest coast and the islands off it, from lively beach towns to quiet islands with simple huts.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Cambodia: Koh Rong, Otres Beach, Kep and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cambodia-for-beaches",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Koh Rong, Sok San Village, Koh Rong, Khaet Preah Sihanouk, 180405, Cambodia",
+   "lat": 10.71568,
+   "lon": 103.24734,
+   "name": "Koh Rong",
+   "osm": {
+    "class": "place",
+    "id": 11598432,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "An island with long beaches and clear water."
+  },
+  {
+   "area": "Preah Sihanouk",
+   "geocoded_as": "Otres Beach, Quarter 3, Sihanoukville, Preah Sihanouk, Khaet Preah Sihanouk, Cambodia",
+   "lat": 10.57001,
+   "lon": 103.55266,
+   "name": "Otres Beach",
+   "osm": {
+    "class": "natural",
+    "id": 396895129,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A long beach near Sihanoukville with a relaxed beach scene."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kep, Cambodia",
+   "lat": 10.40215,
+   "lon": 104.26506,
+   "name": "Kep",
+   "osm": {
+    "class": "boundary",
+    "id": 2200024,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A quiet seaside town with a crab market and a rocky coast."
+  },
+  {
+   "area": "Kampong Saom",
+   "geocoded_as": "Koh Ta Kiev, Ong, Ream Quarter, Kampong Saom, Khaet Preah Sihanouk, Cambodia",
+   "lat": 10.49198,
+   "lon": 103.59658,
+   "name": "Koh Ta Kiev",
+   "osm": {
+    "class": "place",
+    "id": 165030864,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A small island with a beach and basic accommodation."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Koh Kong, Cambodia",
+   "lat": 11.68134,
+   "lon": 103.0258,
+   "name": "Koh Kong",
+   "osm": {
+    "class": "boundary",
+    "id": 2199066,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A coastal province with mangroves, rivers and beaches."
+  },
+  {
+   "area": "Kampong Saom",
+   "geocoded_as": "Ream National Park, Kampong Saom, Khaet Preah Sihanouk, Cambodia",
+   "lat": 10.53791,
+   "lon": 103.67459,
+   "name": "Ream National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 165271941,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A coastal park with mangroves, forest and a beach."
+  },
+  {
+   "area": "Koh Kong",
+   "geocoded_as": "Koh Sdach, Kiri Sakor, Koh Kong, 090201, Cambodia",
+   "lat": 10.93574,
+   "lon": 103.07427,
+   "name": "Koh Sdach",
+   "osm": {
+    "class": "place",
+    "id": 165048310,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A small island group with quiet beaches, off the southwest coast."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Cambodia"
+ },
+ "primary_query": "best beaches in cambodia",
+ "query_source": "autocomplete",
+ "region": "Cambodia",
+ "rejected_candidates": [
+  {
+   "name": "Koh Rong Sanloem",
+   "reason": "not a place (amenity=ferry_terminal)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "cambodia-for-beaches",
+ "source_hash": "75faa68ee99c5a7c",
+ "suggested_page": "best-places-to-visit-in-cambodia-for-beaches",
+ "supporting_queries": [
+  "where to go in cambodia beaches",
+  "beautiful beaches in cambodia",
+  "good beaches in cambodia"
+ ],
+ "title": "Best Beaches in Cambodia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T15:28:18+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   9.4110961,
+   14.6903133,
+   102.3338282,
+   107.6312364
+  ],
+  "region_query": "Cambodia",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "best_season": "January to March and June to October are the driest months. The long rains, from about April to June, bring heavy showers.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Lamu",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Lamu Old Town, Shela, Matondoni, Manda Island and Kipungani. Lamu Old Town comes first: a town of narrow lanes with small restaurants, juice stalls and rooftop terraces.",
+   "question": "Where to eat in Lamu?"
+  },
+  {
+   "answer": "For food, start with Lamu Old Town, Shela, Matondoni, Manda Island and Kipungani. Each one is on the map above with a note on why it fits.",
+   "question": "Where to eat in Lamu Town?"
+  },
+  {
+   "answer": "January to March and June to October are the driest months. The long rains, from about April to June, bring heavy showers.",
+   "question": "When is the best time to visit Lamu for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 15 km (10 mi) apart, between Manda Island and Kipungani. Lamu Old Town and Shela are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Lamu?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Lamu plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Lamu for food?"
+  }
+ ],
+ "h1": "Where to Eat in Lamu",
+ "intro": "Lamu's food is Swahili: seafood, coconut and spices, often served in small restaurants and on rooftops in the old town.",
+ "kind": "best-places",
+ "meta_description": "Where to Eat in Lamu: Lamu Old Town, Shela, Matondoni and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/lamu-for-foodies",
+ "places": [
+  {
+   "area": "Lamu",
+   "geocoded_as": "Lamu, Lamu West, Lamu, Kenya",
+   "lat": -2.2675,
+   "lon": 40.90104,
+   "name": "Lamu Old Town",
+   "osm": {
+    "class": "place",
+    "id": 301243213,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A town of narrow lanes with small restaurants, juice stalls and rooftop terraces."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Shela, Shella ward, Lamu West, Lamu, Kenya",
+   "lat": -2.2936,
+   "lon": 40.91545,
+   "name": "Shela",
+   "osm": {
+    "class": "place",
+    "id": 44915391,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A village with beachfront restaurants and seafood."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Matondoni, Mkomami ward, Lamu West, Lamu, Kenya",
+   "lat": -2.26857,
+   "lon": 40.8388,
+   "name": "Matondoni",
+   "osm": {
+    "class": "place",
+    "id": 44929770,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A fishing village where you can see the day's catch."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Manda, Shella ward, Lamu West, Lamu, Kenya",
+   "lat": -2.26643,
+   "lon": 40.94766,
+   "name": "Manda Island",
+   "osm": {
+    "class": "place",
+    "id": 1921007941,
+    "kind": "island",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "An island with beach restaurants reached by short boat rides."
+  },
+  {
+   "area": "Lamu",
+   "geocoded_as": "Kipungani, Mkomami ward, Lamu West, Lamu, Kenya",
+   "lat": -2.30779,
+   "lon": 40.81633,
+   "name": "Kipungani",
+   "osm": {
+    "class": "place",
+    "id": 44931871,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A quiet village on Lamu Island with simple seafood meals."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Lamu, Kenya"
+ },
+ "primary_query": "where to eat in lamu",
+ "query_source": "autocomplete",
+ "region": "Lamu",
+ "rejected_candidates": [
+  {
+   "name": "Pate Island",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "lamu-for-foodies",
+ "source_hash": "3b01438dafaff4de",
+ "suggested_page": "best-places-to-visit-in-lamu-for-foodies",
+ "supporting_queries": [
+  "where to eat in lamu town"
+ ],
+ "title": "Where to Eat in Lamu | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-10T14:45:35+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}
