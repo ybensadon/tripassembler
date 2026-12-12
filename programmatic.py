@@ -838,7 +838,13 @@ def _derived():
             continue
         for m in live_mentions(place):
             by_item[(m["path"], slugify(m.get("item") or place["name"]))] = place
-    derived = {"problems": problems_by, "nearby": nearby, "by_item": by_item}
+    # One pass over where-to-stay pages. Rendering a place page used to rescan every
+    # stay page, and each scan restated every data file, so a full place-page sweep hung.
+    stay_by_place = {}
+    for page in pages("where-to-stay"):
+        for path, _name in _stay_place_matches(page, places, good):
+            stay_by_place.setdefault(path, []).append((page["path"], page["h1"]))
+    derived = {"problems": problems_by, "nearby": nearby, "by_item": by_item, "stay_by_place": stay_by_place}
     _place_cache["derived"] = derived
     return derived
 
@@ -1098,15 +1104,15 @@ def _stay_centroid(page):
     return {"lat": sum(a["lat"] for a in pts) / len(pts), "lon": sum(a["lon"] for a in pts) / len(pts)}
 
 
-def stay_place_links(page):
-    """Indexable place pages for a where-to-stay page's destination or its areas, as [(path, name)].
+def _stay_place_matches(page, by_slug, indexable):
+    """Indexable places a where-to-stay page names, as [(path, name)].
 
-    A match is by name, and it must be within STAY_MATCH_KM of the stay page's areas, so a namesake
-    on another continent (Granada in Nicaragua vs Spain) never links.
+    ``indexable`` is the set of place slugs that may be linked. Matching is by name, and the
+    place must sit within STAY_MATCH_KM of the stay page so a namesake on another continent
+    (Granada in Nicaragua vs Spain) never links.
     """
     if page.get("kind") != "where-to-stay":
         return []
-    by_slug = load_places()
     centre = _stay_centroid(page)
     found = []
     cands = [(page.get("destination") or "", centre)]
@@ -1114,7 +1120,7 @@ def stay_place_links(page):
               for a in page.get("areas") or []]
     for name, at in cands:
         place = by_slug.get(slugify(name))
-        if not place or not place_indexable(place) or at is None:
+        if not place or place.get("slug") not in indexable or at is None:
             continue
         if _km(at, place) > STAY_MATCH_KM:
             continue
@@ -1123,15 +1129,18 @@ def stay_place_links(page):
     return found
 
 
+def stay_place_links(page):
+    """Indexable place pages for a where-to-stay page's destination or its areas, as [(path, name)]."""
+    derived = _derived()
+    indexable = {slug for slug, problems in derived["problems"].items() if not problems}
+    return _stay_place_matches(page, load_places(), indexable)
+
+
 def place_stay_links(place):
     """Live where-to-stay pages whose destination or areas are this place, as [(path, h1)]."""
     if not place_indexable(place):
         return []
-    out = []
-    for page in pages("where-to-stay"):
-        if any(path == place["path"] for path, _ in stay_place_links(page)):
-            out.append((page["path"], page["h1"]))
-    return out
+    return list(_derived()["stay_by_place"].get(place.get("path")) or [])
 
 
 _hub_sources = {}

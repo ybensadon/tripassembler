@@ -1082,7 +1082,7 @@ body.site-page {
 .hp-error { margin: 0 0 16px; border-radius: 12px; padding: 10px 14px; background: var(--ta-accent-soft); color: var(--ta-accent-dark); font-size: 14px; }
 .hp-error p { margin: 0; }
 .hp-front { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: start; }
-.hp-field { min-width: 0; }
+.hp-field { position: relative; min-width: 0; }
 .home-page .hp-field label {
   display: flex;
   align-items: center;

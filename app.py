@@ -5396,6 +5396,17 @@ def _coord_titles(assembly, records):
     return titles[:20]
 
 
+def _cached_coordinate(title, codes):
+    """Coordinates stored for a Wikipedia title, or None when that pin is outside
+    the trip's countries. The cache entry itself stays: Palermo, Sicily is the
+    right pin for an Italy trip and the wrong one for Buenos Aires."""
+    stored = _coord_cache.get(_norm_title(title))
+    pair = trip_geo.lat_lng(stored) if isinstance(stored, dict) else None
+    if pair and not trip_geo.in_countries(pair, codes):
+        return None
+    return pair
+
+
 async def attach_coordinates(assembly, records):
     """Fill coordinates from the trip, Wikipedia articles, then the geocoder.
 
@@ -5404,7 +5415,9 @@ async def attach_coordinates(assembly, records):
     """
     titles = _coord_titles(assembly, records)
     if not titles:
+        _drop_foreign_coordinates(assembly, records)
         await asyncio.to_thread(_geocode_names, assembly, records)
+        _drop_foreign_coordinates(assembly, records)
         return
     _load_coord_cache()
     pending = [title for title in titles if _norm_title(title) not in _coord_cache]
@@ -5425,11 +5438,12 @@ async def attach_coordinates(assembly, records):
         except Exception:
             log.warning("coordinate lookup failed", exc_info=True)
 
+    codes = trip_geo.trip_countries(assembly, records)
+
     def apply(obj, title):
         if not isinstance(obj, dict) or trip_geo.lat_lng(obj):
             return
-        stored = _coord_cache.get(_norm_title(title))
-        pair = trip_geo.lat_lng(stored) if isinstance(stored, dict) else None
+        pair = _cached_coordinate(title, codes)
         if pair:
             obj["lat"], obj["lng"] = pair
 
@@ -5537,8 +5551,9 @@ def _geocode_names(assembly, records):
         return
     if not isinstance(found, dict):
         return
+    codes = trip_geo.trip_countries(assembly, records)
     for query, pair in found.items():
-        if not pair:
+        if not pair or not trip_geo.in_countries(pair, codes):
             continue
         _remember_geocode(assembly, query, pair)
         for record in records or []:

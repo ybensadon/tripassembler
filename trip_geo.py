@@ -329,6 +329,11 @@ def trip_countries(assembly, records=None):
     return {code for code in countries_in(*texts) if code in country_boxes()}
 
 
+def _bias_codes(bias):
+    code = str((bias or {}).get("country") or "").strip().lower()
+    return {code} if code else set()
+
+
 def in_countries(pair, codes):
     """True when (lat, lng) is inside a box of one of the countries, or when
     there is nothing to check against."""
@@ -522,12 +527,17 @@ class NominatimGeocoder(Geocoder):
 
     def locate_many(self, queries, bias=None):
         found = {}
+        codes = _bias_codes(bias)
         for query in queries or []:
             text = " ".join(str(query or "").split())
             if not text:
                 continue
             key = text.casefold()
             cached, hit = self._cached(key)
+            # A stored hit outside the requested country is ignored. "Palermo"
+            # cached as Sicily must not pin a Buenos Aires lookup.
+            if hit and cached and not in_countries(cached, codes):
+                hit = False
             if hit:
                 found[text] = cached
                 continue
@@ -541,6 +551,8 @@ class NominatimGeocoder(Geocoder):
             if pair is _FAILED:
                 found[text] = None
                 continue
+            if pair and not in_countries(pair, codes):
+                pair = None
             self._store(key, pair)
             found[text] = pair
         return found
