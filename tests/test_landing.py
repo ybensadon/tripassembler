@@ -115,7 +115,8 @@ class LandingPageTests(unittest.TestCase):
                 for href in hubs | trips:
                     self.assertEqual(self.client.get(href).status_code, 200, href)
                 self.assertIn('href="/#plan"', text)
-                self.assertIn(app.AI_DISCLOSURE, text)
+                self.assertNotIn("put together with AI", text)
+                self.assertNotIn('class="ai-disclosure"', text)
 
     def test_pages_are_distinct(self):
         ai = visible_text(self.pages["/ai-trip-planner"].text.split("<main", 1)[-1])

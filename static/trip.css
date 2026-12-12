@@ -216,7 +216,6 @@
 .is-fresh-trip .make-mine { display: none; }
 
 /* Ready to book */
-.book-disclosure { font-size: 13px; color: var(--ink-soft); background: var(--sand, #F3EDE3); border-radius: 10px; padding: 10px 12px; }
 .book-card h3 { margin: 16px 0 6px; font-size: 15px; }
 .book-list { list-style: none; margin: 0; padding: 0; }
 .book-item { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 8px 0; border-bottom: 1px solid var(--line); }

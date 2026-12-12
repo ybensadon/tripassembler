@@ -8,10 +8,21 @@ import json
 import re
 from urllib.parse import urlencode
 
-DISCLOSURE = (
-    "This plan was put together with AI tools. "
-    "Every hotel links to its official site so you can check rates and availability directly."
+# The AI note ("This plan was put together with AI tools. ...") was removed at the
+# owner's request. Only pages saved before the change still carry it, so it is
+# stripped when the page is served.
+_STORED_DISCLOSURE_RE = re.compile(
+    r'\s*<p class="book-disclosure">(?:(?!</p>).)*</p>', re.S,
 )
+
+
+def strip_stored_disclosure(document):
+    """Remove the Ready to book AI note baked into pages saved before it was removed."""
+    if not document or 'class="book-disclosure"' not in document:
+        return document
+    return _STORED_DISCLOSURE_RE.sub("", document)
+
+
 FORM_FIELDS = (
     "origin", "where", "budget", "who", "must", "when", "interests", "travel_mode", "flight_priority",
 )
@@ -143,7 +154,6 @@ def book_card_html(items):
     parts = [
         '<div class="card book-card" id="book">',
         "<h2>Ready to book</h2>",
-        f'<p class="book-disclosure">{esc(DISCLOSURE)}</p>',
     ]
     index = 0
     for key, heading in GROUPS:
@@ -635,7 +645,6 @@ def build_email(data, page_url, unsubscribe_url):
     book_html = []
     if book:
         text.append("Ready to book")
-        text.append(DISCLOSURE)
         for key, heading in GROUPS:
             group = [b for b in book if b.get("group") == key]
             if not group:
@@ -665,7 +674,6 @@ def build_email(data, page_url, unsubscribe_url):
         + (f'<h2 style="font-size:18px;margin:24px 0 8px">Day by day</h2><ul style="padding-left:18px">{"".join(rows)}</ul>' if rows else "")
         + (
             '<h2 style="font-size:18px;margin:24px 0 8px">Ready to book</h2>'
-            f'<p style="font-size:13px;color:#57524A;background:#F3EDE3;padding:10px 12px;border-radius:8px">{html.escape(DISCLOSURE)}</p>'
             + "".join(book_html)
             if book_html else ""
         )

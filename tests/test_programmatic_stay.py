@@ -236,8 +236,9 @@ class StayRouteTests(unittest.TestCase):
                 for phrase in FORBIDDEN:
                     self.assertNotIn(phrase, body)
                     self.assertNotIn(phrase, aside)
-                self.assertIn(html.escape(app.AI_DISCLOSURE), text)
-                self.assertIn("picked with ai", aside)
+                self.assertNotIn("put together with AI", text)
+                self.assertNotIn("How this page was made", text)
+                self.assertNotIn("picked with ai", aside)
                 self.assertNotRegex(json.dumps(page["hotels"]).lower(), r"\$|price|rating|stars|review")
 
     def test_related_has_up_to_12_contextual_indexable_links(self):
