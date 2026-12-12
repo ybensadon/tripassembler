@@ -49,7 +49,11 @@
     <div class="hp-front">
       <div class="hp-field">
         <label for="origin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg> From</label>
-        <input id="origin" type="text" name="origin" value="%%ORIGIN%%" placeholder="City or airport, e.g. SFO" required aria-invalid="%%ORIGIN_INVALID%%" autocomplete="off">
+        <input id="origin" type="text" name="origin" value="%%ORIGIN%%" placeholder="City or airport, e.g. SFO" required aria-invalid="%%ORIGIN_INVALID%%" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="originSuggest">
+        <ul class="place-suggest" id="originSuggest" role="listbox" aria-label="Matching places" hidden></ul>
+        <input type="hidden" name="origin_place" id="origin_place" value="">
+        <input type="hidden" name="origin_lat" id="origin_lat" value="">
+        <input type="hidden" name="origin_lng" id="origin_lng" value="">
         <p class="field-error" id="originError"%%ORIGIN_ERROR_HIDDEN%%>Add a city or airport so we can plan how you get there.</p>
         <div class="chips" role="group" aria-label="Origin suggestions">
           <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="New York">New York</button>
@@ -60,7 +64,11 @@
       </div>
       <div class="hp-field">
         <label for="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> To</label>
-        <input id="where" type="text" name="where" value="%%WHERE%%" placeholder="City and country, e.g. Kyoto, Japan" required>
+        <input id="where" type="text" name="where" value="%%WHERE%%" placeholder="City and country, e.g. Kyoto, Japan" required autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="whereSuggest">
+        <ul class="place-suggest" id="whereSuggest" role="listbox" aria-label="Matching places" hidden></ul>
+        <input type="hidden" name="dest_place" id="dest_place" value="">
+        <input type="hidden" name="dest_lat" id="dest_lat" value="">
+        <input type="hidden" name="dest_lng" id="dest_lng" value="">
         <div class="hint">City and country work best. You can also type “from SFO to Lisbon”.</div>
       </div>
       <div class="hp-field">
@@ -579,6 +587,99 @@
       pause.textContent = paused ? "Play photos" : "Pause photos";
     });
   }
+})();
+</script>
+<script id="place-suggest-script">
+(function () {
+  function setup(inputId, listId, prefix) {
+    var input = document.getElementById(inputId);
+    var list = document.getElementById(listId);
+    if (!input || !list) return;
+    var field = input.parentNode;
+    if (field && getComputedStyle(field).position === "static") field.style.position = "relative";
+    var place = document.getElementById(prefix + "_place");
+    var lat = document.getElementById(prefix + "_lat");
+    var lng = document.getElementById(prefix + "_lng");
+    var items = [];
+    var active = -1;
+    var timer = null;
+    var seq = 0;
+    var picked = "";
+
+    function close() {
+      list.hidden = true;
+      input.setAttribute("aria-expanded", "false");
+      active = -1;
+    }
+    function clearPick() {
+      if (place) place.value = "";
+      if (lat) lat.value = "";
+      if (lng) lng.value = "";
+    }
+    function choose(index) {
+      var item = items[index];
+      if (!item) return;
+      input.value = item.label;
+      picked = item.label;
+      if (place) place.value = item.label;
+      if (lat) lat.value = item.lat;
+      if (lng) lng.value = item.lng;
+      close();
+      input.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    function render() {
+      list.innerHTML = "";
+      items.forEach(function (item, index) {
+        var li = document.createElement("li");
+        li.setAttribute("role", "option");
+        li.id = listId + "-" + index;
+        li.textContent = item.label;
+        if (index === active) li.className = "is-active";
+        li.addEventListener("mousedown", function (event) {
+          event.preventDefault();
+          choose(index);
+        });
+        list.appendChild(li);
+      });
+      list.hidden = !items.length;
+      input.setAttribute("aria-expanded", items.length ? "true" : "false");
+    }
+    function search() {
+      var q = input.value.trim();
+      if (q.length < 2 || /^from\s/i.test(q)) { items = []; close(); return; }
+      var mine = ++seq;
+      fetch("/api/place-suggest?q=" + encodeURIComponent(q), { headers: { "Accept": "application/json" } })
+        .then(function (r) { return r.ok ? r.json() : { suggestions: [] }; })
+        .then(function (data) {
+          if (mine !== seq || document.activeElement !== input) return;
+          items = (data && data.suggestions) || [];
+          active = -1;
+          render();
+        })
+        .catch(function () {});
+    }
+    input.addEventListener("input", function () {
+      if (input.value !== picked) clearPick();
+      clearTimeout(timer);
+      timer = setTimeout(search, 250);
+    });
+    input.addEventListener("keydown", function (event) {
+      if (list.hidden || !items.length) return;
+      if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        event.preventDefault();
+        active = (active + (event.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
+        render();
+      } else if (event.key === "Enter" && active >= 0) {
+        event.preventDefault();
+        choose(active);
+      } else if (event.key === "Escape") {
+        close();
+      }
+    });
+    input.addEventListener("blur", function () { setTimeout(close, 120); });
+  }
+  setup("origin", "originSuggest", "origin");
+  setup("where", "whereSuggest", "dest");
 })();
 </script>
 </body>
