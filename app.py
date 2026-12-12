@@ -4098,10 +4098,6 @@ def who_behind_html(heading="h2"):
         "The planner assembles a trip around those facts. You can also browse published itineraries "
         "built the same way.</p>"
     )
-    paragraphs.append(
-        "<p>These plans were put together with AI tools. "
-        "Every hotel links to its official site so you can check rates and availability directly.</p>"
-    )
     if email:
         href = html.escape("mailto:" + email, quote=True)
         paragraphs.append(
@@ -5122,6 +5118,8 @@ def present_trip_page(document, slug):
     """Add save, share, and send controls, and the cached traveler count."""
     if not document or not _SLUG_RE.fullmatch(slug or ""):
         return document
+    # Pages saved before the Ready to book AI note was removed still carry it.
+    document = trip_ready.strip_stored_disclosure(document)
     document = _LEGACY_FAKE_SAVE_RE.sub("", document, count=1)
     document = _LEGACY_FAKE_SHARE_RE.sub("", document, count=1)
     document = _OLD_COPY_RE.sub("", document, count=1)
@@ -8591,10 +8589,6 @@ _OLD_RELATED_RE = re.compile(
 )
 # ---- SEO landing pages: /ai-trip-planner and /itinerary-planner ----------
 
-AI_DISCLOSURE = (
-    "These plans were put together with AI tools. "
-    "Every hotel links to its official site so you can check rates and availability directly."
-)
 
 
 def _planner_trip_links(slugs):
@@ -8714,7 +8708,6 @@ def _planner_page(path, title_tag, description, crumb, eyebrow, heading, lede, c
         + "</section>"
         + '<section id="start" class="planner-start">'
         + "<h2>Start your trip</h2>"
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
         + f"<p>{plan_button}</p>"
         + "</section>"
         + "</article>"
@@ -9276,16 +9269,12 @@ def render_programmatic_page(page):
         + '<section id="more"><h2>Related</h2>' + "".join(more) + "</section>"
         + '<section id="faq"><h2>Frequently asked questions</h2>' + faqs + "</section>"
         + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
         + f"<p>{button}</p></section>"
         + "</article>"
         + '<aside><div class="aside-stack">'
         + '<div class="aside-card is-dark"><small>AI trip planner</small>'
         + "Turn this list into a fresh, custom day-by-day plan."
         + f'<a href="{html.escape(plan_href, quote=True)}" style="color:#fff">Plan it →</a></div>'
-        + '<div class="aside-card"><strong>How this page was made</strong>'
-        + (f"<p>{esc(_pg_made_note(page))}</p>")
-        + '<a href="/ai-trip-planner">AI trip planner →</a></div>'
         + "</div></aside>"
         + "</div>"
     )
@@ -9298,16 +9287,6 @@ def render_programmatic_page(page):
     robots = "" if programmatic.is_verified(page) else _PG_ROBOTS
     return site_shell(page["title"], body, head, TOC_SCRIPT + PG_MAP_SCRIPT, robots=robots)
 
-
-def _pg_made_note(page):
-    if page.get("kind") == "where-to-stay":
-        note = ("Areas were picked with AI for this trip style, then every one was matched to OpenStreetMap "
-                "before it went on the map.")
-        if page.get("hotels"):
-            note += " Example hotels come from TripAssembler trips, each linked to its official site."
-        return note
-    return ("Places were picked with AI for this trip style, then every one was matched to OpenStreetMap "
-            "before it went on the map.")
 
 
 def _pg_hub_links(hub):
@@ -9379,8 +9358,6 @@ def render_programmatic_index(kind):
         + '<article class="text-article"><section id="all">'
         + "".join(sections)
         + "</section>"
-        + '<section id="start" class="planner-start">'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p></section>'
         + "</article></div>"
     )
     head = (
@@ -9456,8 +9433,6 @@ def render_pg_hub(hub, number=1):
         + _pg_pager(hub, number)
         + "</section>"
         + (('<section id="more"><h2>Related</h2>' + _pg_link_list(extra, "planner-links pg-related") + "</section>") if extra else "")
-        + '<section id="start" class="planner-start">'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p></section>'
         + "</article></div>"
     )
     head_links = ""
@@ -9711,17 +9686,12 @@ def render_place_page(place):
                                        if programmatic.place_stay_links(place) else "On these lists and road trips")
         + "</h2>" + on_pages + "</section>"
         + '<section id="start" class="planner-start"><h2>Plan a trip here</h2>'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
         + f"<p>{button}</p></section>"
         + "</article>"
         + '<aside><div class="aside-stack">'
         + '<div class="aside-card is-dark"><small>AI trip planner</small>'
         + f"Turn {esc(place['name'])} into a fresh, custom day-by-day plan."
         + f'<a href="{html.escape(plan_href, quote=True)}" style="color:#fff">Plan it →</a></div>'
-        + '<div class="aside-card"><strong>How this page was made</strong>'
-        + "<p>Places were picked with AI for our lists and road trips, then matched to OpenStreetMap. "
-        + "Airports and road times were added from open data.</p>"
-        + '<a href="/ai-trip-planner">AI trip planner →</a></div>'
         + "</div></aside>"
         + "</div>"
     )
@@ -9759,8 +9729,6 @@ def render_places_hub():
         + "</div></section>"
         + '<div class="text-layout pg-layout"><article class="text-article">'
         + sections
-        + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p></section>'
         + "</article></div>"
     )
     head = _share_head(title, desc, url) + breadcrumb_script(crumbs) + "\n"

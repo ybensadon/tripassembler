@@ -107,8 +107,9 @@ class PlacePageTests(unittest.TestCase):
         for section in ("about", "map", "when", "getting-there", "nearby", "lists"):
             self.assertIn(f'id="{section}"', body)
         self.assertIn("Plan a trip here", text)
-        self.assertIn('class="ai-disclosure"', body)
-        self.assertIn(self.app.AI_DISCLOSURE, body)
+        self.assertNotIn('class="ai-disclosure"', text)
+        self.assertNotIn("put together with AI", text)
+        self.assertNotIn("How this page was made", text)
         self.assertIn("Nearest airports", body)
         self.assertIn('id="pg-map-data"', body)
         lowered = re.sub(r"<[^>]+>", " ", body).lower()

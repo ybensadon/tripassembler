@@ -153,7 +153,8 @@ class ProgrammaticRouteTests(unittest.TestCase):
                 self.assertEqual(title, page["h1"] + " | TripAssembler")
                 self.assertIn(f'<link rel="canonical" href="{BASE}{page["path"]}">', text)
                 self.assertIn('<meta name="description" content="', text)
-                self.assertIn(html.escape(app.AI_DISCLOSURE), text)
+                self.assertNotIn("put together with AI", text)
+                self.assertNotIn("How this page was made", text)
                 self.assertIn("OpenStreetMap contributors", text)
                 self.assertIn('id="pg-map-data"', text)
 
