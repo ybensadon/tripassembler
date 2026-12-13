@@ -1,0 +1,188 @@
+{
+ "best_season": "June to August is the warmest and has the longest days. Winter is good for snow play in the south and northern lights in the north.",
+ "country": "Norway",
+ "country_codes": [
+  "no"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Norway",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Oslo, Bergen, Flåm, Geiranger, Tromsø, Lofoten and Kristiansand. Oslo comes first: the capital, with museums, a viking ship hall and an island ferry ride.",
+   "question": "What are the best places to visit in Norway with kids?"
+  },
+  {
+   "answer": "For with kids, start with Oslo, Bergen, Flåm, Geiranger and Tromsø. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Norway with family?"
+  },
+  {
+   "answer": "June to August is the warmest and has the longest days. Winter is good for snow play in the south and northern lights in the north.",
+   "question": "When is the best time to visit Norway with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,390 km (864 mi) apart, between Tromsø and Kristiansand. Oslo and Lofoten are the closest pair, about 105 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Norway?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Norway plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Norway with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Norway with Kids",
+ "intro": "Norway has fjord cruises, mountain train rides, beaches and easy trails. Families often pick one region, because distances and travel costs add up.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Norway with Kids: Oslo, Bergen, Flåm and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/norway-with-kids",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Oslo, Norway",
+   "lat": 59.91333,
+   "lon": 10.73897,
+   "name": "Oslo",
+   "osm": {
+    "class": "boundary",
+    "id": 406091,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with museums, a viking ship hall and an island ferry ride."
+  },
+  {
+   "area": "Vestland",
+   "geocoded_as": "Bergen, Vestland, Norway",
+   "lat": 60.39431,
+   "lon": 5.32592,
+   "name": "Bergen",
+   "osm": {
+    "class": "boundary",
+    "id": 404159,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A harbour city with a funicular, a fish market and wooden houses."
+  },
+  {
+   "area": "Vestland",
+   "geocoded_as": "Flåm, Aurland, Vestland, 5743, Norway",
+   "lat": 60.86245,
+   "lon": 7.11374,
+   "name": "Flåm",
+   "osm": {
+    "class": "place",
+    "id": 298018688,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A village at the end of a fjord, with a scenic railway."
+  },
+  {
+   "area": "Møre og Romsdal",
+   "geocoded_as": "Geiranger, Stranda, Møre og Romsdal, 6216, Norway",
+   "lat": 62.10063,
+   "lon": 7.2059,
+   "name": "Geiranger",
+   "osm": {
+    "class": "place",
+    "id": 85999901,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A fjord village with waterfalls and ferry trips."
+  },
+  {
+   "area": "Troms",
+   "geocoded_as": "Tromsø, Troms, Norway",
+   "lat": 69.65163,
+   "lon": 18.95586,
+   "name": "Tromsø",
+   "osm": {
+    "class": "boundary",
+    "id": 407754,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A northern city for winter lights and midnight sun."
+  },
+  {
+   "area": "Telemark",
+   "geocoded_as": "Lofoten, Notodden, Telemark, Norway",
+   "lat": 59.83031,
+   "lon": 8.86105,
+   "name": "Lofoten",
+   "osm": {
+    "class": "landuse",
+    "id": 1415520006,
+    "kind": "recreation_ground",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Islands with fishing villages, beaches and mountains."
+  },
+  {
+   "area": "Agder",
+   "geocoded_as": "Kristiansand, Agder, Norway",
+   "lat": 58.08563,
+   "lon": 7.93186,
+   "name": "Kristiansand",
+   "osm": {
+    "class": "boundary",
+    "id": 10152440,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A southern coastal city with a large animal park."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Norway",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in norway with kids",
+ "query_source": "autocomplete",
+ "region": "Norway",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "norway-with-kids",
+ "source_hash": "5fa976fc83ce3916",
+ "suggested_page": "best-places-to-visit-in-norway-with-kids",
+ "supporting_queries": [
+  "best places to visit in norway with family"
+ ],
+ "title": "Best Places to Visit in Norway with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:01:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -54.654,
+   81.0280176,
+   -9.6846279,
+   34.6889114
+  ],
+  "region_query": "Norway",
+  "status": "verified"
+ }
+}

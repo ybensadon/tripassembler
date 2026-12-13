@@ -1,0 +1,181 @@
+{
+ "best_season": "November to April is the best for the beach. Summer is extremely hot, so most people swim early or in the evening.",
+ "country": "United Arab Emirates",
+ "country_codes": [
+  "ae"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "United Arab Emirates",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Jumeirah Beach, Saadiyat Island, Fujairah, Kalba, Ras Al Khaimah, Corniche Beach and Khor Fakkan. Jumeirah Beach comes first: a long public beach in Dubai with views of the Burj Al Arab.",
+   "question": "What are the best beaches in United Arab Emirates?"
+  },
+  {
+   "answer": "November to April is the best for the beach. Summer is extremely hot, so most people swim early or in the evening.",
+   "question": "When is the best time to visit United Arab Emirates for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 223 km (139 mi) apart, between Corniche Beach and Khor Fakkan. Saadiyat Island and Corniche Beach are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in United Arab Emirates?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom United Arab Emirates plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to United Arab Emirates for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in United Arab Emirates",
+ "intro": "The UAE's beaches run from Dubai's city beaches to quieter stretches on the east coast and island resorts in Abu Dhabi. Public beaches have rules, so check before visiting.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in United Arab Emirates: Jumeirah Beach, Saadiyat Island, Fujairah and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/united-arab-emirates-for-beaches",
+ "places": [
+  {
+   "area": "Dubai Emirate",
+   "geocoded_as": "Jumeirah Beach, Jumeirah, Dubai, Dubai Emirate, United Arab Emirates",
+   "lat": 25.18501,
+   "lon": 55.22349,
+   "name": "Jumeirah Beach",
+   "osm": {
+    "class": "natural",
+    "id": 89654734,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A long public beach in Dubai with views of the Burj Al Arab."
+  },
+  {
+   "area": "Abu Dhabi Emirate",
+   "geocoded_as": "Saadiyat Island, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "lat": 24.54597,
+   "lon": 54.44369,
+   "name": "Saadiyat Island",
+   "osm": {
+    "class": "place",
+    "id": 9518900,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An Abu Dhabi island with a long beach and a cultural district."
+  },
+  {
+   "area": "Fujairah Emirate",
+   "geocoded_as": "Fujairah Emirate, United Arab Emirates",
+   "lat": 25.41474,
+   "lon": 56.23137,
+   "name": "Fujairah",
+   "osm": {
+    "class": "boundary",
+    "id": 3766484,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A coastal emirate on the Gulf of Oman with snorkelling."
+  },
+  {
+   "area": "Sharjah Emirate",
+   "geocoded_as": "Kalba, Sharjah Emirate, United Arab Emirates",
+   "lat": 25.0513,
+   "lon": 56.35422,
+   "name": "Kalba",
+   "osm": {
+    "class": "boundary",
+    "id": 12482829,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A quiet east-coast town with mangroves."
+  },
+  {
+   "area": "Ras al-Khaimah Emirate",
+   "geocoded_as": "Ras Al Khaimah, Ras al-Khaimah Emirate, United Arab Emirates",
+   "lat": 25.77377,
+   "lon": 55.93823,
+   "name": "Ras Al Khaimah",
+   "osm": {
+    "class": "place",
+    "id": 262479317,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A northern emirate with beaches and mountains."
+  },
+  {
+   "area": "Abu Dhabi Emirate",
+   "geocoded_as": "Corniche Beach - Phase 2, Al Markaziyah West, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "lat": 24.48576,
+   "lon": 54.348,
+   "name": "Corniche Beach",
+   "osm": {
+    "class": "natural",
+    "id": 389533522,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A waterfront promenade and beach in Abu Dhabi."
+  },
+  {
+   "area": "Sharjah Emirate",
+   "geocoded_as": "Khor Fakkan, Sharjah Emirate, United Arab Emirates",
+   "lat": 25.34917,
+   "lon": 56.34781,
+   "name": "Khor Fakkan",
+   "osm": {
+    "class": "boundary",
+    "id": 12497695,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "An east coast town with a promenade and a beach."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "United Arab Emirates"
+ },
+ "primary_query": "best beaches in united arab emirates",
+ "query_source": "autocomplete",
+ "region": "United Arab Emirates",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "united-arab-emirates-for-beaches",
+ "source_hash": "96fa83df2f91da98",
+ "suggested_page": "best-places-to-visit-in-united-arab-emirates-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in United Arab Emirates | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:14:53+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   22.6316214,
+   26.1517219,
+   51.4160714,
+   56.6024458
+  ],
+  "region_query": "United Arab Emirates",
+  "status": "verified"
+ }
+}

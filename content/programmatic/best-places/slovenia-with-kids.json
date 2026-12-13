@@ -1,0 +1,178 @@
+{
+ "best_season": "June to September is best for lakes and caves. Winter has snow in the Julian Alps, and December has Christmas markets.",
+ "country": "Slovenia",
+ "country_codes": [
+  "si"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Slovenia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Ljubljana, Lake Bled, Postojna Cave, Piran, Lake Bohinj and Škocjan Caves. Ljubljana comes first: the capital, with a castle, a riverside and a traffic-free centre.",
+   "question": "What are the best places to visit in Slovenia with kids?"
+  },
+  {
+   "answer": "For with kids, start with Ljubljana and Piran. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Slovenia with kids?"
+  },
+  {
+   "answer": "June to September is best for lakes and caves. Winter has snow in the Julian Alps, and December has Christmas markets.",
+   "question": "When is the best time to visit Slovenia with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 101 km (63 mi) apart, between Lake Bled and Piran. Lake Bled and Lake Bohinj are the closest pair, about 20 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Slovenia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Slovenia plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Slovenia with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Slovenia with Kids",
+ "intro": "Slovenia is small and easy to drive, with lakes, caves, castles and easy mountain walks. Families can base in two places and still reach most sights.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Slovenia with Kids: Ljubljana, Lake Bled, Postojna Cave and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/slovenia-with-kids",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Ljubljana, Upravna Enota Ljubljana, 1000, Slovenia",
+   "lat": 46.05003,
+   "lon": 14.50693,
+   "name": "Ljubljana",
+   "osm": {
+    "class": "place",
+    "id": 6968827,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The capital, with a castle, a riverside and a traffic-free centre."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lake Bled, Bled, Slovenia",
+   "lat": 46.36391,
+   "lon": 14.09381,
+   "name": "Lake Bled",
+   "osm": {
+    "class": "water",
+    "id": 646,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A lake with an island church, a castle and a walking path round the shore."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Postojna Cave, Pot pastirčka Jakoba, Sovič, Veliki Otok, Postojna, 6230, Slovenia",
+   "lat": 45.78271,
+   "lon": 14.20386,
+   "name": "Postojna Cave",
+   "osm": {
+    "class": "natural",
+    "id": 290383802,
+    "kind": "cave_entrance",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A large cave system with an underground train."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Piran / Pirano, Upravna enota Piran / Unità amministrativa Pirano, 6630, Slovenia",
+   "lat": 45.52849,
+   "lon": 13.56845,
+   "name": "Piran",
+   "osm": {
+    "class": "place",
+    "id": 29098903,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A coastal town on a peninsula with a small beach."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lake Bohinj, Ribčev Laz, Bohinj, 4265, Slovenia",
+   "lat": 46.28227,
+   "lon": 13.86453,
+   "name": "Lake Bohinj",
+   "osm": {
+    "class": "water",
+    "id": 11315147,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A quieter alpine lake with a cable car and swimming spots."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Škocjan Caves (exit), Exit 2-3, Škocjan, Matavun, Divača, Upravna enota Sežana, 6215, Slovenia",
+   "lat": 45.66586,
+   "lon": 13.98937,
+   "name": "Škocjan Caves",
+   "osm": {
+    "class": "natural",
+    "id": 2321350340,
+    "kind": "cave_entrance",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A large canyon cave and a World Heritage site."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Slovenia",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in slovenia with kids",
+ "query_source": "autocomplete",
+ "region": "Slovenia",
+ "rejected_candidates": [
+  {
+   "name": "Predjama Castle",
+   "reason": "not a place (amenity=castle)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "slovenia-with-kids",
+ "source_hash": "a23cad977f860448",
+ "suggested_page": "best-places-to-visit-in-slovenia-with-kids",
+ "supporting_queries": [
+  "where to go in slovenia with kids"
+ ],
+ "title": "Best Places to Visit in Slovenia with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:12:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   45.4214681,
+   46.8766816,
+   13.3754696,
+   16.596705
+  ],
+  "region_query": "Slovenia",
+  "status": "verified"
+ }
+}

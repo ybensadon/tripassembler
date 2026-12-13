@@ -1,0 +1,420 @@
+{
+ "best_season": "Spring (September to November) brings wildflowers. Summer is hot inland, and winter is cool and wet in the south.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Perth, Western Australia, 6000, Australia",
+  "label": "Perth",
+  "lat": -31.9559,
+  "lon": 115.86058,
+  "name": "Perth",
+  "osm": {
+   "id": 29277817,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Albany, good stops are Mount Barker, Stirling Range National Park, Cranbrook, Kojonup, Narrogin and Williams. Mount Barker comes first: a small town in the Great Southern wine region.",
+   "question": "What are the best stops between Albany and Perth?"
+  },
+  {
+   "answer": "The most direct road route is about 417 km (259 mi), roughly 5 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 648 km (402 mi) and 10 h 30 min of driving.",
+   "question": "How long is the drive from Albany to Perth?"
+  },
+  {
+   "answer": "On this route, Kojonup is the stop closest to halfway, about 263 km (164 mi) from Albany by road.",
+   "question": "What is halfway between Albany and Perth?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Albany to Perth into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan an Albany to Perth road trip?"
+  },
+  {
+   "answer": "Mount Barker: A small town in the Great Southern wine region. Stirling Range National Park: A mountain range rising from the plains, known for wildflowers and walks. Cranbrook: A wheat-belt town near the Stirling Range.",
+   "question": "What is there to see between Albany and Perth?"
+  },
+  {
+   "answer": "Spring (September to November) brings wildflowers. Summer is hot inland, and winter is cool and wet in the south.",
+   "question": "When is the best time to drive from Albany to Perth?"
+  }
+ ],
+ "h1": "Stops Between Albany and Perth",
+ "intro": "The inland road from Albany to Perth crosses the wheat belt and farmland of the Great Southern, with a few small towns and the Stirling Range off to the side.",
+ "kind": "between",
+ "meta_description": "Stops Between Albany and Perth: Mount Barker, Stirling Range National Park, Cranbrook and more. About 648 km with every stop,",
+ "path": "/between/albany-and-perth",
+ "plan": {
+  "interests": "Road trip with stops: Mount Barker, Stirling Range National Park, Cranbrook, Kojonup",
+  "origin": "Albany",
+  "travel_mode": "drive",
+  "where": "Perth"
+ },
+ "primary_query": "stops between albany and perth",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 416901,
+  "direct_duration_s": 18552,
+  "distance_m": 647509,
+  "duration_s": 37950,
+  "geometry": [
+   [
+    117.8837,
+    -35.0248
+   ],
+   [
+    117.7472,
+    -34.8509
+   ],
+   [
+    117.664,
+    -34.6221
+   ],
+   [
+    117.7091,
+    -34.5809
+   ],
+   [
+    117.6744,
+    -34.5095
+   ],
+   [
+    117.7123,
+    -34.4363
+   ],
+   [
+    117.7699,
+    -34.3871
+   ],
+   [
+    117.8966,
+    -34.3965
+   ],
+   [
+    117.933,
+    -34.4222
+   ],
+   [
+    117.7699,
+    -34.3871
+   ],
+   [
+    117.8073,
+    -34.3629
+   ],
+   [
+    117.7901,
+    -34.3118
+   ],
+   [
+    117.5218,
+    -34.3172
+   ],
+   [
+    117.4525,
+    -34.2743
+   ],
+   [
+    117.3453,
+    -34.3028
+   ],
+   [
+    117.3524,
+    -34.3325
+   ],
+   [
+    117.3533,
+    -34.2985
+   ],
+   [
+    117.5075,
+    -34.2861
+   ],
+   [
+    117.4897,
+    -34.2417
+   ],
+   [
+    117.1995,
+    -33.9559
+   ],
+   [
+    117.0555,
+    -33.9226
+   ],
+   [
+    117.0897,
+    -33.8427
+   ],
+   [
+    117.1608,
+    -33.8391
+   ],
+   [
+    117.0371,
+    -33.3461
+   ],
+   [
+    117.1904,
+    -33.3271
+   ],
+   [
+    117.1898,
+    -33.2431
+   ],
+   [
+    117.2866,
+    -33.1944
+   ],
+   [
+    117.2394,
+    -33.107
+   ],
+   [
+    117.2416,
+    -33.0529
+   ],
+   [
+    117.2984,
+    -33.0265
+   ],
+   [
+    117.2719,
+    -33.0044
+   ],
+   [
+    117.1652,
+    -32.9368
+   ],
+   [
+    116.7963,
+    -33.0809
+   ],
+   [
+    116.778,
+    -33.0607
+   ],
+   [
+    116.8355,
+    -33.064
+   ],
+   [
+    116.8614,
+    -33.0065
+   ],
+   [
+    116.6174,
+    -32.8291
+   ],
+   [
+    116.1104,
+    -32.1936
+   ],
+   [
+    115.8567,
+    -32.1239
+   ],
+   [
+    115.8606,
+    -31.9559
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 51072,
+    "duration_s": 2580,
+    "from": "Albany",
+    "to": "Mount Barker"
+   },
+   {
+    "distance_m": 48666,
+    "duration_s": 4103,
+    "from": "Mount Barker",
+    "to": "Stirling Range National Park"
+   },
+   {
+    "distance_m": 82350,
+    "duration_s": 6126,
+    "from": "Stirling Range National Park",
+    "to": "Cranbrook"
+   },
+   {
+    "distance_m": 81225,
+    "duration_s": 5521,
+    "from": "Cranbrook",
+    "to": "Kojonup"
+   },
+   {
+    "distance_m": 142256,
+    "duration_s": 7840,
+    "from": "Kojonup",
+    "to": "Narrogin"
+   },
+   {
+    "distance_m": 59271,
+    "duration_s": 3462,
+    "from": "Narrogin",
+    "to": "Williams"
+   },
+   {
+    "distance_m": 182668,
+    "duration_s": 8318,
+    "from": "Williams",
+    "to": "Perth"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "albany-and-perth",
+ "source_hash": "d8496d550e16fd87",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Albany, Western Australia, 6330, Australia",
+  "label": "Albany",
+  "lat": -35.02478,
+  "lon": 117.88361,
+  "name": "Albany",
+  "osm": {
+   "id": 1939438483,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Western Australia",
+   "detour_m": 606,
+   "geocoded_as": "Mount Barker, Western Australia, 6324, Australia",
+   "lat": -34.62208,
+   "lon": 117.66417,
+   "name": "Mount Barker",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11690398,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town in the Great Southern wine region."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 68961,
+   "geocoded_as": "Stirling Range National Park, Western Australia, Australia",
+   "lat": -34.39147,
+   "lon": 117.89862,
+   "name": "Stirling Range National Park",
+   "order": 2,
+   "osm": {
+    "class": "leisure",
+    "id": 7796223,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "why": "A mountain range rising from the plains, known for wildflowers and walks."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 38916,
+   "geocoded_as": "Shire of Cranbrook, Western Australia, Australia",
+   "lat": -34.33621,
+   "lon": 117.34325,
+   "name": "Cranbrook",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11690470,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A wheat-belt town near the Stirling Range."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 19266,
+   "geocoded_as": "Shire of Kojonup, Western Australia, Australia",
+   "lat": -33.9254,
+   "lon": 117.05549,
+   "name": "Kojonup",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11690464,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A farming town with an old military barracks and a native botanic garden."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 64319,
+   "geocoded_as": "Shire of Narrogin, Western Australia, Australia",
+   "lat": -32.99845,
+   "lon": 117.27304,
+   "name": "Narrogin",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 11688948,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A regional town with parks and a historic railway precinct."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 27479,
+   "geocoded_as": "Shire of Williams, Western Australia, 6391, Australia",
+   "lat": -33.05104,
+   "lon": 116.7865,
+   "name": "Williams",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 11690476,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on the Albany Highway with a tourist walk by the Hotham River."
+  }
+ ],
+ "suggested_page": "albany-to-perth-road-trip",
+ "supporting_queries": [
+  "road trip from albany to perth",
+  "scenic drive from albany to perth",
+  "places to stop between albany and perth",
+  "where to stop between albany and perth"
+ ],
+ "title": "Stops Between Albany and Perth | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:48:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-13T14:48:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

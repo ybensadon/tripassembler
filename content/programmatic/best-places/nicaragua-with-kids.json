@@ -1,0 +1,188 @@
+{
+ "best_season": "December to April is the dry season, and May to November is rainy, with afternoon downpours.",
+ "country": "Nicaragua",
+ "country_codes": [
+  "ni"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Nicaragua",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Granada, San Juan del Sur, Laguna de Apoyo, León, Ometepe, Masaya and Corn Islands. Granada comes first: a colonial town on Lake Nicaragua with horse carriages and boat trips.",
+   "question": "What are the best places to visit in Nicaragua with kids?"
+  },
+  {
+   "answer": "For with kids, start with Granada, San Juan del Sur, Laguna de Apoyo, León and Ometepe. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Nicaragua with kids?"
+  },
+  {
+   "answer": "December to April is the dry season, and May to November is rainy, with afternoon downpours.",
+   "question": "When is the best time to visit Nicaragua with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 415 km (258 mi) apart, between León and Corn Islands. Laguna de Apoyo and Masaya are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Nicaragua?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Nicaragua plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Nicaragua with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Nicaragua with Kids",
+ "intro": "Nicaragua suits families with lakes, volcanoes and beaches, and the prices are low. Pick two bases and keep the drives short between them.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Nicaragua with Kids: Granada, San Juan del Sur and more, with why each fits, a map and when to go.",
+ "path": "/best-places/nicaragua-with-kids",
+ "places": [
+  {
+   "area": "Granada Department",
+   "geocoded_as": "Granada, Granada Department, 43000, Nicaragua",
+   "lat": 11.98,
+   "lon": -85.95,
+   "name": "Granada",
+   "osm": {
+    "class": "boundary",
+    "id": 5745675,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A colonial town on Lake Nicaragua with horse carriages and boat trips."
+  },
+  {
+   "area": "Rivas",
+   "geocoded_as": "San Juan del Sur, Rivas, 48600, Nicaragua",
+   "lat": 11.22,
+   "lon": -85.78,
+   "name": "San Juan del Sur",
+   "osm": {
+    "class": "boundary",
+    "id": 5743247,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A Pacific bay with surf schools and calmer beaches nearby."
+  },
+  {
+   "area": "Granada Department",
+   "geocoded_as": "Reserva Natural Laguna de Apoyo, El Guapinol, Diriá, Granada Department, 44200, Nicaragua",
+   "lat": 11.91317,
+   "lon": -86.03586,
+   "name": "Laguna de Apoyo",
+   "osm": {
+    "class": "boundary",
+    "id": 19370003,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A crater lake with warm, calm water and lakeside lodges."
+  },
+  {
+   "area": "",
+   "geocoded_as": "León, 21000, Nicaragua",
+   "lat": 12.4,
+   "lon": -86.87,
+   "name": "León",
+   "osm": {
+    "class": "boundary",
+    "id": 5721089,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A university city with churches to climb and volcano day trips."
+  },
+  {
+   "area": "Rivas",
+   "geocoded_as": "Ometepe Island, Rivas, Nicaragua",
+   "lat": 11.49839,
+   "lon": -85.62554,
+   "name": "Ometepe",
+   "osm": {
+    "class": "place",
+    "id": 6409432,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An island of two volcanoes in Lake Nicaragua, with farm stays and swimming spots."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Masaya, 41000, Nicaragua",
+   "lat": 12.01,
+   "lon": -86.07,
+   "name": "Masaya",
+   "osm": {
+    "class": "boundary",
+    "id": 5745793,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A town with a volcano park and a craft market."
+  },
+  {
+   "area": "South Caribbean Coast",
+   "geocoded_as": "Corn Islands, Brig Bay, Corn Island, South Caribbean Coast, 82100, Nicaragua",
+   "lat": 12.16645,
+   "lon": -83.05842,
+   "name": "Corn Islands",
+   "osm": {
+    "class": "place",
+    "id": 19951376,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "Caribbean islands with clear water."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Nicaragua",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in nicaragua with kids",
+ "query_source": "autocomplete",
+ "region": "Nicaragua",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "nicaragua-with-kids",
+ "source_hash": "c8ae7eed1280bca3",
+ "suggested_page": "best-places-to-visit-in-nicaragua-with-kids",
+ "supporting_queries": [
+  "where to go in nicaragua with kids"
+ ],
+ "title": "Best Places to Visit in Nicaragua with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:12:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   10.7073945,
+   15.0902778,
+   -87.8958171,
+   -82.4767247
+  ],
+  "region_query": "Nicaragua",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Willemstad, Curacao, Netherlands",
+   "lat": 12.10667,
+   "lon": -68.93513,
+   "name": "Willemstad",
+   "osm": {
+    "class": "place",
+    "id": 11905868,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A harbour city with colourful Dutch colonial buildings, a floating bridge and restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Punda, Willemstad, Curacao, Netherlands",
+   "lat": 12.10538,
+   "lon": -68.93366,
+   "name": "Punda",
+   "osm": {
+    "class": "place",
+    "id": 7237830,
+    "kind": "suburb",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The historic centre of Willemstad, with shops and a waterfront."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Otrobanda, Willemstad, Curacao, Netherlands",
+   "lat": 12.11026,
+   "lon": -68.93798,
+   "name": "Otrobanda",
+   "osm": {
+    "class": "place",
+    "id": 9507102,
+    "kind": "suburb",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The quarter across the water from Punda, with lanes of colourful old houses."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jan Thiel, Curacao, Netherlands",
+   "lat": 12.08521,
+   "lon": -68.87656,
+   "name": "Jan Thiel",
+   "osm": {
+    "class": "place",
+    "id": 9507152,
+    "kind": "neighbourhood",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A beach area with restaurants and resorts on the south coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Westpunt, Curacao, Netherlands",
+   "lat": 12.38082,
+   "lon": -69.16259,
+   "name": "Westpunt",
+   "osm": {
+    "class": "natural",
+    "id": 11228804109,
+    "kind": "cape",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A quiet village at the western tip, with cliff-side swimming spots."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lagun (zone), Curacao, Netherlands",
+   "lat": 12.3355,
+   "lon": -69.14106,
+   "name": "Lagun",
+   "osm": {
+    "class": "boundary",
+    "id": 9507060,
+    "kind": "area",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A small beach cove in the north-west."
+  }
+ ],
+ "best_season": "Curacao is dry for most of the year, and the driest months run roughly February to September. Rain is more likely from October to January.",
+ "country": "Curacao",
+ "country_codes": [
+  "cw",
+  "nl"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Curacao",
+ "faqs": [
+  {
+   "answer": "For couples, start with Willemstad: a harbour city with colourful Dutch colonial buildings, a floating bridge and restaurants. Other good areas are Punda, Otrobanda, Jan Thiel, Westpunt and Lagun.",
+   "question": "What is the best area to stay in Curacao for couples?"
+  },
+  {
+   "answer": "The areas on this page are Willemstad, Punda, Otrobanda, Jan Thiel, Westpunt and Lagun. Each one is on the map above with a note on why it fits couples.",
+   "question": "Best area to stay in Curacao for couples?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 45 km (28 mi) apart, between Jan Thiel and Westpunt. Willemstad and Punda are the closest pair, about 1 km apart.",
+   "question": "How far apart are these areas in Curacao?"
+  },
+  {
+   "answer": "Curacao is dry for most of the year, and the driest months run roughly February to September. Rain is more likely from October to January.",
+   "question": "When is the best time to visit Curacao?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Curacao plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Curacao?"
+  }
+ ],
+ "h1": "Where to Stay in Curacao for Couples",
+ "hotels": [],
+ "intro": "Curacao's stays are split between the capital's historic quarters, the resort beaches on the coast and the quiet west end. These are the usual areas for couples.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Curacao for Couples: Willemstad, Punda, Otrobanda and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/curacao-for-couples",
+ "plan": {
+  "interests": "romantic",
+  "where": "Curacao",
+  "who": "Couple"
+ },
+ "primary_query": "where to stay in curacao for couples",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Playa Kenepa",
+   "reason": "not a place (highway=bus_stop)"
+  }
+ ],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "curacao-for-couples",
+ "source_hash": "be298ea6245fdcdb",
+ "suggested_page": "where-to-stay-in-curacao-for-couples",
+ "supporting_queries": [
+  "best area to stay in curacao for couples",
+  "best places to stay in curacao for couples"
+ ],
+ "title": "Where to Stay in Curacao for Couples | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:30:31+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   11.777,
+   12.592,
+   -69.3673493,
+   -68.4413348
+  ],
+  "region_query": "Curacao",
+  "status": "verified"
+ }
+}

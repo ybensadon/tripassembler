@@ -1,0 +1,181 @@
+{
+ "best_season": "December to February is the beach season, and the busiest. Spring and autumn are quieter, and winter is cool.",
+ "country": "Uruguay",
+ "country_codes": [
+  "uy"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Uruguay",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Punta del Este, José Ignacio, Cabo Polonio, La Paloma, Piriápolis, Punta del Diablo and Colonia del Sacramento. Punta del Este comes first: a peninsula resort with beaches, a marina and restaurants.",
+   "question": "What are the best beaches in Uruguay?"
+  },
+  {
+   "answer": "December to February is the beach season, and the busiest. Spring and autumn are quieter, and winter is cool.",
+   "question": "When is the best time to visit Uruguay for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 398 km (247 mi) apart, between Punta del Diablo and Colonia del Sacramento. Punta del Este and José Ignacio are the closest pair, about 31 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Uruguay?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Uruguay plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Uruguay for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Uruguay",
+ "intro": "Uruguay's coast runs from the busy Punta del Este resorts to the quieter surf beaches near Rocha. Beach season is concentrated in summer.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Uruguay: Punta del Este, José Ignacio, Cabo Polonio and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/uruguay-for-beaches",
+ "places": [
+  {
+   "area": "Maldonado",
+   "geocoded_as": "Punta Del Este, Maldonado, 20100, Uruguay",
+   "lat": -34.96323,
+   "lon": -54.944,
+   "name": "Punta del Este",
+   "osm": {
+    "class": "boundary",
+    "id": 2470435,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A peninsula resort with beaches, a marina and restaurants."
+  },
+  {
+   "area": "Maldonado",
+   "geocoded_as": "José Ignacio, Maldonado, 20402, Uruguay",
+   "lat": -34.84482,
+   "lon": -54.63769,
+   "name": "José Ignacio",
+   "osm": {
+    "class": "boundary",
+    "id": 2453191,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A small beach village east of Punta del Este."
+  },
+  {
+   "area": "Rocha",
+   "geocoded_as": "Cabo Polonio, Rocha, 27200, Uruguay",
+   "lat": -34.40285,
+   "lon": -53.7825,
+   "name": "Cabo Polonio",
+   "osm": {
+    "class": "boundary",
+    "id": 2608305,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A remote village reached by dunes and a truck ride."
+  },
+  {
+   "area": "Rocha",
+   "geocoded_as": "La Paloma, Rocha, 27001, Uruguay",
+   "lat": -34.66318,
+   "lon": -54.15509,
+   "name": "La Paloma",
+   "osm": {
+    "class": "boundary",
+    "id": 2603661,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A coastal town with beaches and a lighthouse."
+  },
+  {
+   "area": "Maldonado",
+   "geocoded_as": "Piriápolis, Maldonado, 20200, Uruguay",
+   "lat": -34.8689,
+   "lon": -55.27245,
+   "name": "Piriápolis",
+   "osm": {
+    "class": "boundary",
+    "id": 2451543,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A seaside town with hills and a promenade."
+  },
+  {
+   "area": "Rocha",
+   "geocoded_as": "Punta del Diablo, Rocha, 27204, Uruguay",
+   "lat": -34.04491,
+   "lon": -53.53981,
+   "name": "Punta del Diablo",
+   "osm": {
+    "class": "boundary",
+    "id": 2609931,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A fishing village known for surf and a laid-back mood."
+  },
+  {
+   "area": "Colonia",
+   "geocoded_as": "Colonia del Sacramento, Colonia, 70000, Uruguay",
+   "lat": -34.46986,
+   "lon": -57.84337,
+   "name": "Colonia del Sacramento",
+   "osm": {
+    "class": "boundary",
+    "id": 2862754,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A historic river town, a short boat ride from Buenos Aires."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Uruguay"
+ },
+ "primary_query": "best beaches in uruguay",
+ "query_source": "autocomplete",
+ "region": "Uruguay",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "uruguay-for-beaches",
+ "source_hash": "e532224f3aabbd73",
+ "suggested_page": "best-places-to-visit-in-uruguay-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Uruguay | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:15:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -35.7824829,
+   -30.0853962,
+   -58.4947729,
+   -53.0755833
+  ],
+  "region_query": "Uruguay",
+  "status": "verified"
+ }
+}

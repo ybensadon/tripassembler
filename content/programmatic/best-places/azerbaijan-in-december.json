@@ -1,0 +1,177 @@
+{
+ "best_season": "December is cold and often damp in Baku, with snow in the Caucasus. The mountains are good for winter scenery.",
+ "country": "Azerbaijan",
+ "country_codes": [
+  "az"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Azerbaijan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Baku, Gobustan, Gabala, Lahij, Quba and Shahdag. Baku comes first: the capital on the Caspian Sea, with an old walled city and modern towers.",
+   "question": "What are the best places to visit in Azerbaijan in December?"
+  },
+  {
+   "answer": "For in December, start with Baku, Gobustan, Gabala and Quba. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Azerbaijan in December?"
+  },
+  {
+   "answer": "December is cold and often damp in Baku, with snow in the Caucasus. The mountains are good for winter scenery.",
+   "question": "What is Azerbaijan like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 180 km (112 mi) apart, between Baku and Gabala. Quba and Shahdag are the closest pair, about 24 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Azerbaijan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Azerbaijan plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Azerbaijan in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Azerbaijan in December",
+ "intro": "Azerbaijan in December is for Baku's old town, mud volcanoes and the Greater Caucasus villages, with fewer visitors and winter light.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Azerbaijan in December: Baku, Gobustan, Gabala and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/azerbaijan-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Baku, Azerbaijan",
+   "lat": 40.37559,
+   "lon": 49.8328,
+   "name": "Baku",
+   "osm": {
+    "class": "boundary",
+    "id": 2415335,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital on the Caspian Sea, with an old walled city and modern towers."
+  },
+  {
+   "area": "Gobustan District",
+   "geocoded_as": "Gobustan District, Azerbaijan",
+   "lat": 40.5326,
+   "lon": 48.99417,
+   "name": "Gobustan",
+   "osm": {
+    "class": "boundary",
+    "id": 3764568,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A site with rock carvings and mud volcanoes."
+  },
+  {
+   "area": "Qabala District",
+   "geocoded_as": "Gabala, Qabala District, 3600, Azerbaijan",
+   "lat": 40.97859,
+   "lon": 47.84891,
+   "name": "Gabala",
+   "osm": {
+    "class": "place",
+    "id": 276815824,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A mountain resort town with a ski area."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ancient Lahij Guest House \\ Ərəkit, Nərimanov küç., Ərəkit, Ismailli District, 3123, Azerbaijan",
+   "lat": 40.85014,
+   "lon": 48.39388,
+   "name": "Lahij",
+   "osm": {
+    "class": "tourism",
+    "id": 4784204704,
+    "kind": "guest_house",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A mountain village known for copper work."
+  },
+  {
+   "area": "Quba District",
+   "geocoded_as": "Quba District, Azerbaijan",
+   "lat": 41.18809,
+   "lon": 48.37215,
+   "name": "Quba",
+   "osm": {
+    "class": "boundary",
+    "id": 3764570,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A town in the north with a Jewish quarter and mountains nearby."
+  },
+  {
+   "area": "Qusar District",
+   "geocoded_as": "Shahdag Mountain Resort, Qusar District, 3827, Azerbaijan",
+   "lat": 41.31267,
+   "lon": 48.14159,
+   "name": "Shahdag",
+   "osm": {
+    "class": "landuse",
+    "id": 314688853,
+    "kind": "winter_sports",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A ski resort in the Greater Caucasus."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Azerbaijan"
+ },
+ "primary_query": "best places to visit in azerbaijan in december",
+ "query_source": "autocomplete",
+ "region": "Azerbaijan",
+ "rejected_candidates": [
+  {
+   "name": "Sheki",
+   "reason": "name mismatch: Shaki, Azerbaijan"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "azerbaijan-in-december",
+ "source_hash": "618f3cc5216439ea",
+ "suggested_page": "best-places-to-visit-in-azerbaijan-in-december",
+ "supporting_queries": [
+  "where to go in azerbaijan in december"
+ ],
+ "title": "Best Places to Visit in Azerbaijan in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:11:59+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   38.3929551,
+   41.9646768,
+   44.7633701,
+   51.1765554
+  ],
+  "region_query": "Azerbaijan",
+  "status": "verified"
+ }
+}

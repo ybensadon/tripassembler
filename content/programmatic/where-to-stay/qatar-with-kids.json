@@ -1,0 +1,173 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Doha, Qatar",
+   "lat": 25.31088,
+   "lon": 51.50818,
+   "name": "Doha",
+   "osm": {
+    "class": "boundary",
+    "id": 27332,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with museums, parks and the Corniche waterfront."
+  },
+  {
+   "area": "Doha",
+   "geocoded_as": "West Bay, Al Dafna, Doha, Qatar",
+   "lat": 25.3229,
+   "lon": 51.53299,
+   "name": "West Bay",
+   "osm": {
+    "class": "place",
+    "id": 4773733636,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A district of high-rise hotels along the bay."
+  },
+  {
+   "area": "Doha",
+   "geocoded_as": "Katara Cultural Village, Katara, Doha, Qatar",
+   "lat": 25.36091,
+   "lon": 51.52474,
+   "name": "Katara Cultural Village",
+   "osm": {
+    "class": "tourism",
+    "id": 4773763526,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A cultural district with a beach, theatre and cafes."
+  },
+  {
+   "area": "Doha",
+   "geocoded_as": "Souq Waqif, Al Jasra, Doha, Qatar",
+   "lat": 25.28839,
+   "lon": 51.53284,
+   "name": "Souq Waqif",
+   "osm": {
+    "class": "place",
+    "id": 11742184797,
+    "kind": "neighbourhood",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A traditional market with restaurants, birds and shops."
+  },
+  {
+   "area": "Al-Daayen",
+   "geocoded_as": "Lusail, Al-Daayen, Qatar",
+   "lat": 25.42289,
+   "lon": 51.51972,
+   "name": "Lusail",
+   "osm": {
+    "class": "place",
+    "id": 1736113516,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A planned city north of Doha, with a marina and a promenade."
+  }
+ ],
+ "best_season": "November to April is the most comfortable. Summer is very hot, and most days are spent indoors.",
+ "country": "Qatar",
+ "country_codes": [
+  "qa"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Qatar",
+ "faqs": [
+  {
+   "answer": "For families with kids, start with Doha: the capital, with museums, parks and the Corniche waterfront. Other good areas are West Bay, Katara Cultural Village, Souq Waqif and Lusail.",
+   "question": "What is the best area to stay in Qatar with kids?"
+  },
+  {
+   "answer": "The areas on this page are Doha, West Bay, Katara Cultural Village, Souq Waqif and Lusail. Each one is on the map above with a note on why it fits families with kids.",
+   "question": "Where to stay in Qatar with family?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 15 km (9 mi) apart, between Souq Waqif and Lusail. Doha and West Bay are the closest pair, about 3 km apart.",
+   "question": "How far apart are these areas in Qatar?"
+  },
+  {
+   "answer": "November to April is the most comfortable. Summer is very hot, and most days are spent indoors.",
+   "question": "When is the best time to visit Qatar?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Qatar plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Qatar?"
+  }
+ ],
+ "h1": "Where to Stay in Qatar with Kids",
+ "hotels": [],
+ "intro": "Most families stay in Doha, since Qatar is small and the districts are close together. These areas are the usual picks.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Qatar with Kids: Doha, West Bay, Katara Cultural Village and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/qatar-with-kids",
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Qatar",
+  "who": "Family with kids"
+ },
+ "primary_query": "where to stay in qatar with kids",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "The Pearl",
+   "reason": "not a place (shop=yes)"
+  },
+  {
+   "name": "Msheireb",
+   "reason": "not a place (railway=stop)"
+  }
+ ],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "qatar-with-kids",
+ "source_hash": "f87a2a5e057b3d51",
+ "suggested_page": "where-to-stay-in-qatar-with-kids",
+ "supporting_queries": [
+  "where to stay in qatar with family",
+  "best area to stay in qatar with family",
+  "best place to stay in qatar with kids",
+  "best places to stay in qatar with family"
+ ],
+ "title": "Where to Stay in Qatar with Kids | TripAssembler",
+ "verification": {
+  "area_count": 5,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:58:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   24.4707534,
+   26.434565,
+   50.5675,
+   52.638011
+  ],
+  "region_query": "Qatar",
+  "status": "verified"
+ }
+}

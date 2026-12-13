@@ -1,0 +1,183 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "English Harbour, Antigua, Antigua and Barbuda",
+   "lat": 17.00887,
+   "lon": -61.76364,
+   "name": "English Harbour",
+   "osm": {
+    "class": "natural",
+    "id": 426017237,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A historic dockyard and sailing harbour on the south coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jolly Harbour, Bolans, Saint Mary, Antigua, Antigua and Barbuda",
+   "lat": 17.06485,
+   "lon": -61.88591,
+   "name": "Jolly Harbour",
+   "osm": {
+    "class": "place",
+    "id": 9649462312,
+    "kind": "neighbourhood",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A marina community on the west coast with a long, calm beach nearby."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Dickenson Bay, Trade Winds, Saint John, Antigua, Antigua and Barbuda",
+   "lat": 17.15837,
+   "lon": -61.84595,
+   "name": "Dickenson Bay",
+   "osm": {
+    "class": "place",
+    "id": 14086359597,
+    "kind": "neighbourhood",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A sandy bay in the north with resorts and water sports."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Falmouth, Saint Paul, Antigua, Antigua and Barbuda",
+   "lat": 17.0233,
+   "lon": -61.77335,
+   "name": "Falmouth",
+   "osm": {
+    "class": "place",
+    "id": 232410904,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A sailing village next to English Harbour."
+  },
+  {
+   "area": "",
+   "geocoded_as": "St. John's, Saint John, Antigua, Antigua and Barbuda",
+   "lat": 17.11846,
+   "lon": -61.84485,
+   "name": "St John's",
+   "osm": {
+    "class": "place",
+    "id": 425746989,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The capital, with a market, cathedral and cruise port."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Half Moon Bay, Mill Reef–Half Moon Bay, Antigua, Antigua and Barbuda",
+   "lat": 17.03758,
+   "lon": -61.68711,
+   "name": "Half Moon Bay",
+   "osm": {
+    "class": "natural",
+    "id": 426020007,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A crescent beach on the Atlantic side with waves and a national park."
+  }
+ ],
+ "best_season": "December to April is the dry season and the busiest. Summer is hotter and more humid, and hurricane season runs June to November.",
+ "country": "Antigua and Barbuda",
+ "country_codes": [
+  "ag"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Antigua",
+ "faqs": [
+  {
+   "answer": "For families with kids, start with English Harbour: a historic dockyard and sailing harbour on the south coast. Other good areas are Jolly Harbour, Dickenson Bay, Falmouth, St John's and Half Moon Bay.",
+   "question": "What is the best area to stay in Antigua with kids?"
+  },
+  {
+   "answer": "The areas on this page are English Harbour, Jolly Harbour, Dickenson Bay, Falmouth, St John's and Half Moon Bay. Each one is on the map above with a note on why it fits families with kids.",
+   "question": "Where to stay in Antigua with family?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 22 km (13 mi) apart, between Dickenson Bay and Half Moon Bay. English Harbour and Falmouth are the closest pair, about 2 km apart.",
+   "question": "How far apart are these areas in Antigua?"
+  },
+  {
+   "answer": "December to April is the dry season and the busiest. Summer is hotter and more humid, and hurricane season runs June to November.",
+   "question": "When is the best time to visit Antigua?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Antigua plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Antigua?"
+  }
+ ],
+ "h1": "Where to Stay in Antigua with Kids",
+ "hotels": [],
+ "intro": "Antigua is a small island with many beaches, and most family stays sit on the calmer west and north coasts. These are the usual bases.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Antigua with Kids: English Harbour, Jolly Harbour, Dickenson Bay and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/antigua-with-kids",
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Antigua, Antigua and Barbuda",
+  "who": "Family with kids"
+ },
+ "primary_query": "where to stay in antigua with kids",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Barbuda",
+   "reason": "outside region bbox"
+  }
+ ],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "antigua-with-kids",
+ "source_hash": "6907127212414a58",
+ "suggested_page": "where-to-stay-in-antigua-with-kids",
+ "supporting_queries": [
+  "where to stay in antigua with family",
+  "best places to stay in antigua for families",
+  "best place to stay in antigua with kids"
+ ],
+ "title": "Where to Stay in Antigua with Kids | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:49:11+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   16.7739942,
+   17.433002,
+   -62.1471855,
+   -61.4476424
+  ],
+  "region_query": "Antigua",
+  "status": "verified"
+ }
+}

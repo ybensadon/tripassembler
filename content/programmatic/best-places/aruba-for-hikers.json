@@ -1,0 +1,172 @@
+{
+ "best_season": "Aruba is dry and windy for most of the year. Go early in the morning, since there is little shade and the sun is strong.",
+ "country": "Aruba",
+ "country_codes": [
+  "aw",
+  "nl"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Aruba",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Arikok National Park, Hooiberg, Casibari Rock Formations, Natural Pool and Alto Vista Chapel. Arikok National Park comes first: a park covering much of the north-east, with trails, caves and rocky coast.",
+   "question": "What are the best hikes in Aruba?"
+  },
+  {
+   "answer": "For hiking, start with Arikok National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Aruba?"
+  },
+  {
+   "answer": "For hiking, start with Arikok National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to hike in Aruba?"
+  },
+  {
+   "answer": "Aruba is dry and windy for most of the year. Go early in the morning, since there is little shade and the sun is strong.",
+   "question": "When is the best time to visit Aruba for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 13 km (8 mi) apart, between Arikok National Park and Alto Vista Chapel. Hooiberg and Casibari Rock Formations are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Aruba?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Aruba plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Aruba for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Aruba",
+ "intro": "Aruba's hiking is short and dry, over desert hills, rocky coasts and cacti in Arikok National Park. Routes are easy to short, with sea views.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Aruba: Arikok National Park, Hooiberg, Casibari Rock Formations and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/aruba-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Arikok National Park, Pos Chikito, Aruba, Netherlands",
+   "lat": 12.49314,
+   "lon": -69.92548,
+   "name": "Arikok National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 9910182,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A park covering much of the north-east, with trails, caves and rocky coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hooiberg, Santa Cruz, Aruba, Netherlands",
+   "lat": 12.51704,
+   "lon": -69.99493,
+   "name": "Hooiberg",
+   "osm": {
+    "class": "natural",
+    "id": 4253910397,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A rounded hill in the middle of the island with a stairway to the top."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Casibari Rock Formation, Dakota, Piedra Plat, Aruba, Netherlands",
+   "lat": 12.53107,
+   "lon": -69.99638,
+   "name": "Casibari Rock Formations",
+   "osm": {
+    "class": "leisure",
+    "id": 43109642,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "Large boulders with short paths and lookouts."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Conchi, Aruba, Netherlands",
+   "lat": 12.52446,
+   "lon": -69.92859,
+   "name": "Natural Pool",
+   "osm": {
+    "class": "natural",
+    "id": 796907733,
+    "kind": "water",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A rock-ringed pool on the north-east coast, reached by a rough track."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Alto Vista Chapel, Altovista Trail, Noord overig, Aruba, Netherlands",
+   "lat": 12.57598,
+   "lon": -70.01093,
+   "name": "Alto Vista Chapel",
+   "osm": {
+    "class": "amenity",
+    "id": 540115823,
+    "kind": "place_of_worship",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A small chapel on a quiet northern road."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Aruba"
+ },
+ "primary_query": "best hikes in aruba",
+ "query_source": "autocomplete",
+ "region": "Aruba",
+ "rejected_candidates": [
+  {
+   "name": "Ayo Rock Formations",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "California Lighthouse",
+   "reason": "not a place (man_made=lighthouse)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "aruba-for-hikers",
+ "source_hash": "e5ba107eea76b370",
+ "suggested_page": "best-places-to-visit-in-aruba-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in aruba",
+  "best places to hike in aruba"
+ ],
+ "title": "Best Hikes in Aruba | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:31:12+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   12.2578295,
+   12.823,
+   -70.2695876,
+   -69.661226
+  ],
+  "region_query": "Aruba",
+  "status": "verified"
+ }
+}

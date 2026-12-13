@@ -1,0 +1,177 @@
+{
+ "best_season": "November to March is cool and best for hiking. Summer is too hot for most routes except at high altitude.",
+ "country": "Oman",
+ "country_codes": [
+  "om"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Oman",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Jebel Shams, Jebel Akhdar, Wadi Shab, Wadi Bani Khalid, Snake Canyon and Wadi Ghul. Jebel Shams comes first: the highest peak in the Hajar range, with a canyon rim trail.",
+   "question": "What are the best hikes in Oman?"
+  },
+  {
+   "answer": "For hiking, start with Snake Canyon and Wadi Ghul. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Oman?"
+  },
+  {
+   "answer": "November to March is cool and best for hiking. Summer is too hot for most routes except at high altitude.",
+   "question": "When is the best time to visit Oman for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 208 km (129 mi) apart, between Jebel Shams and Wadi Shab. Jebel Akhdar and Snake Canyon are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Oman?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Oman plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Oman for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Oman",
+ "intro": "Oman's hiking is in mountain canyons, wadis and plateaus, with the best trails in the Hajar range. Take water and check local advice for flash floods in wadis.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Oman: Jebel Shams, Jebel Akhdar, Wadi Shab and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/oman-for-hikers",
+ "places": [
+  {
+   "area": "Ad Dakhiliyah Governorate",
+   "geocoded_as": "Jabal Shams, Al Hamra Province, Ad Dakhiliyah Governorate, Oman",
+   "lat": 23.23739,
+   "lon": 57.26379,
+   "name": "Jebel Shams",
+   "osm": {
+    "class": "natural",
+    "id": 1721857713,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The highest peak in the Hajar range, with a canyon rim trail."
+  },
+  {
+   "area": "Al Batinah South Governorate",
+   "geocoded_as": "Al Jabal al Akhdar Mountains, Al Awabi Province, Al Batinah South Governorate, Oman",
+   "lat": 23.26972,
+   "lon": 57.3696,
+   "name": "Jebel Akhdar",
+   "osm": {
+    "class": "natural",
+    "id": 17352886,
+    "kind": "mountain_range",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A mountain plateau with terraced villages and walking paths."
+  },
+  {
+   "area": "Ash Sharqiyah South Governorate",
+   "geocoded_as": "Wadi shab boating, Wadi Al Shab Road, Ash Shab, Jalaan Bani Bu ALi Province, Ash Sharqiyah South Governorate, Oman",
+   "lat": 22.83971,
+   "lon": 59.24675,
+   "name": "Wadi Shab",
+   "osm": {
+    "class": "tourism",
+    "id": 4412909602,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A canyon with pools, reached by a short walk and a boat crossing."
+  },
+  {
+   "area": "Ash Sharqiyah North Governorate",
+   "geocoded_as": "Wadi Bani Khalid, Wadi Bani Khalid Province, Ash Sharqiyah North Governorate, Oman",
+   "lat": 22.63963,
+   "lon": 59.08848,
+   "name": "Wadi Bani Khalid",
+   "osm": {
+    "class": "waterway",
+    "id": 12906114,
+    "kind": "river",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A wadi with pools and a short walk upstream."
+  },
+  {
+   "area": "Al Batinah South Governorate",
+   "geocoded_as": "Snake Canyon, Bimah, Al Rustaq Province, Al Batinah South Governorate, Oman",
+   "lat": 23.2074,
+   "lon": 57.3927,
+   "name": "Snake Canyon",
+   "osm": {
+    "class": "place",
+    "id": 13510162745,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A narrow canyon for scrambling and swimming, in the Hajar mountains."
+  },
+  {
+   "area": "Ad Dakhiliyah Governorate",
+   "geocoded_as": "Wadi Ghul, Al Hamra, Al Hamra Province, Ad Dakhiliyah Governorate, Oman",
+   "lat": 23.12,
+   "lon": 57.26,
+   "name": "Wadi Ghul",
+   "osm": {
+    "class": "place",
+    "id": 1721772230,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A village beneath the Jebel Shams canyon, with a ruined old settlement."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Oman"
+ },
+ "primary_query": "best hikes in oman",
+ "query_source": "autocomplete",
+ "region": "Oman",
+ "rejected_candidates": [
+  {
+   "name": "Misfat Al Abriyyin",
+   "reason": "not a place (highway=residential)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "oman-for-hikers",
+ "source_hash": "bacceb8d0e95e924",
+ "suggested_page": "best-places-to-visit-in-oman-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in oman"
+ ],
+ "title": "Best Hikes in Oman | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:58:18+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   16.4649608,
+   26.702678,
+   52.0000004,
+   60.054577
+  ],
+  "region_query": "Oman",
+  "status": "verified"
+ }
+}

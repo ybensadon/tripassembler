@@ -1,0 +1,182 @@
+{
+ "best_season": "December to April is drier and best for hiking. Summer is hot and rainy, and the mountains are cooler.",
+ "country": "Dominican Republic",
+ "country_codes": [
+  "do"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Dominican Republic",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Pico Duarte, Jarabacoa, Constanza, Samaná, Cabarete and Bahía de las Águilas. Pico Duarte comes first: the highest peak in the Caribbean, climbed over several days from Jarabacoa.",
+   "question": "What are the best hikes in Dominican Republic?"
+  },
+  {
+   "answer": "For hiking, start with Jarabacoa, Constanza, Samaná and Cabarete. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Dominican Republic?"
+  },
+  {
+   "answer": "For hiking, start with Jarabacoa, Constanza, Samaná and Cabarete. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to hike in Dominican Republic?"
+  },
+  {
+   "answer": "December to April is drier and best for hiking. Summer is hot and rainy, and the mountains are cooler.",
+   "question": "When is the best time to visit Dominican Republic for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 264 km (164 mi) apart, between Samaná and Bahía de las Águilas. Jarabacoa and Constanza are the closest pair, about 29 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Dominican Republic?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Dominican Republic plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Dominican Republic for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Dominican Republic",
+ "intro": "The Dominican Republic has the Caribbean's highest peak, Pico Duarte, along with waterfall hikes, cloud forest and coast trails. Many routes need a guide.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Dominican Republic: Pico Duarte, Jarabacoa, Constanza and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/dominican-republic-for-hikers",
+ "places": [
+  {
+   "area": "Santiago",
+   "geocoded_as": "Pico Duarte, San José de las Matas, Santiago, 32806, Dominican Republic",
+   "lat": 19.02299,
+   "lon": -70.99805,
+   "name": "Pico Duarte",
+   "osm": {
+    "class": "natural",
+    "id": 2564237582,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The highest peak in the Caribbean, climbed over several days from Jarabacoa."
+  },
+  {
+   "area": "La Vega",
+   "geocoded_as": "Jarabacoa, La Vega, 71402, Dominican Republic",
+   "lat": 19.12094,
+   "lon": -70.64193,
+   "name": "Jarabacoa",
+   "osm": {
+    "class": "boundary",
+    "id": 7380800,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A mountain town with waterfalls and river activities."
+  },
+  {
+   "area": "La Vega",
+   "geocoded_as": "Constanza, La Vega, 71401, Dominican Republic",
+   "lat": 18.86508,
+   "lon": -70.69128,
+   "name": "Constanza",
+   "osm": {
+    "class": "boundary",
+    "id": 7380786,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A high valley town with cool air and farmland."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Samaná, Dominican Republic",
+   "lat": 19.17808,
+   "lon": -69.65108,
+   "name": "Samaná",
+   "osm": {
+    "class": "boundary",
+    "id": 3422242,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A peninsula with waterfalls and coastal trails."
+  },
+  {
+   "area": "Puerto Plata",
+   "geocoded_as": "Cabarete, Sosúa, Puerto Plata, 32107, Dominican Republic",
+   "lat": 19.74962,
+   "lon": -70.41393,
+   "name": "Cabarete",
+   "osm": {
+    "class": "place",
+    "id": 1924426800,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A north-coast town with caves and coastal walks."
+  },
+  {
+   "area": "Pedernales",
+   "geocoded_as": "Bahía de las Águilas, Oviedo, Pedernales, 21901, Dominican Republic",
+   "lat": 17.82071,
+   "lon": -71.70125,
+   "name": "Bahía de las Águilas",
+   "osm": {
+    "class": "natural",
+    "id": 1532364838,
+    "kind": "water",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A remote beach in Jaragua National Park."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Dominican Republic"
+ },
+ "primary_query": "best hikes in dominican republic",
+ "query_source": "autocomplete",
+ "region": "Dominican Republic",
+ "rejected_candidates": [
+  {
+   "name": "Damajagua Waterfalls",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "dominican-republic-for-hikers",
+ "source_hash": "f5608df90da36a1d",
+ "suggested_page": "best-places-to-visit-in-dominican-republic-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in dominican republic",
+  "best places to hike in dominican republic"
+ ],
+ "title": "Best Hikes in Dominican Republic | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:01:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   17.2701708,
+   21.2928771,
+   -72.0696319,
+   -68.1101463
+  ],
+  "region_query": "Dominican Republic",
+  "status": "verified"
+ }
+}

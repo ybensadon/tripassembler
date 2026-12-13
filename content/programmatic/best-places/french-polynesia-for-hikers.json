@@ -1,0 +1,172 @@
+{
+ "best_season": "May to October is drier, with cooler nights. November to April is wetter and hotter.",
+ "country": "French Polynesia",
+ "country_codes": [
+  "pf",
+  "fr"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "French Polynesia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Fautaua Valley, Moorea, Belvedere Lookout, Mount Otemanu, Taha'a and Raiatea. Fautaua Valley comes first: a valley and waterfall near Papeete.",
+   "question": "What are the best hikes in French Polynesia?"
+  },
+  {
+   "answer": "May to October is drier, with cooler nights. November to April is wetter and hotter.",
+   "question": "When is the best time to visit French Polynesia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 259 km (161 mi) apart, between Fautaua Valley and Mount Otemanu. Moorea and Belvedere Lookout are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in French Polynesia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom French Polynesia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to French Polynesia for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in French Polynesia",
+ "intro": "French Polynesia's hiking is on volcanic islands such as Tahiti, Moorea and Bora Bora, with valleys, ridges and waterfalls. Go with a local guide, since trails can be steep.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in French Polynesia: Fautaua Valley, Moorea, Belvedere Lookout and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/french-polynesia-for-hikers",
+ "places": [
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Fautaua, Papeete, Windward Islands, French Polynesia, 98714, France",
+   "lat": -17.54578,
+   "lon": -149.55189,
+   "name": "Fautaua Valley",
+   "osm": {
+    "class": "waterway",
+    "id": 723289937,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A valley and waterfall near Papeete."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Mo’orea, Windward Islands, French Polynesia, 98728, France",
+   "lat": -17.53331,
+   "lon": -149.8386,
+   "name": "Moorea",
+   "osm": {
+    "class": "place",
+    "id": 10045248,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An island with ridge trails and a lookout over two bays."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Belvedere Lookout, Route du Belvédère, Papetō’ai, Moorea-Maiao, Windward Islands, French Polynesia, 98729, France",
+   "lat": -17.54038,
+   "lon": -149.82682,
+   "name": "Belvedere Lookout",
+   "osm": {
+    "class": "tourism",
+    "id": 270563677,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A viewpoint over Cook's Bay and Opunohu Bay."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Mont Otemanu, Bora-Bora, Leeward Islands, French Polynesia, 98730, France",
+   "lat": -16.50161,
+   "lon": -151.73327,
+   "name": "Mount Otemanu",
+   "osm": {
+    "class": "natural",
+    "id": 1119263762,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The central peak of Bora Bora."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Taha’a, Leeward Islands, French Polynesia, France",
+   "lat": -16.63083,
+   "lon": -151.50392,
+   "name": "Taha'a",
+   "osm": {
+    "class": "boundary",
+    "id": 6082563,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An island known for vanilla farms and a quiet coast."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Ra’iātea, Leeward Islands, French Polynesia, 98735, France",
+   "lat": -16.8194,
+   "lon": -151.44839,
+   "name": "Raiatea",
+   "osm": {
+    "class": "place",
+    "id": 2903810,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "An island with a sacred marae and a hiking track."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "French Polynesia"
+ },
+ "primary_query": "best hikes in french polynesia",
+ "query_source": "autocomplete",
+ "region": "French Polynesia",
+ "rejected_candidates": [
+  {
+   "name": "Mount Aorai",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "french-polynesia-for-hikers",
+ "source_hash": "c732546afc1dcc27",
+ "suggested_page": "best-places-to-visit-in-french-polynesia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in French Polynesia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:31:29+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -28.0990232,
+   -7.6592173,
+   -154.9360599,
+   -134.244799
+  ],
+  "region_query": "French Polynesia",
+  "status": "verified"
+ }
+}

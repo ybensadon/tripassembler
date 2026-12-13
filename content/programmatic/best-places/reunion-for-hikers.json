@@ -1,0 +1,188 @@
+{
+ "best_season": "May to October is the drier season, and the best for hiking. November to April is hot and wet, with a cyclone season.",
+ "country": "Reunion",
+ "country_codes": [
+  "re",
+  "fr"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Reunion",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Piton de la Fournaise, Cirque de Mafate, Cirque de Cilaos, Cirque de Salazie, Piton des Neiges, Saint-Gilles-les-Bains and Hell-Bourg. Piton de la Fournaise comes first: an active volcano with a crater walk.",
+   "question": "What are the best hikes in Reunion?"
+  },
+  {
+   "answer": "For hiking, start with Cirque de Mafate, Cirque de Cilaos, Cirque de Salazie, Saint-Gilles-les-Bains and Hell-Bourg. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Reunion?"
+  },
+  {
+   "answer": "May to October is the drier season, and the best for hiking. November to April is hot and wet, with a cyclone season.",
+   "question": "When is the best time to visit Reunion for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 54 km (34 mi) apart, between Piton de la Fournaise and Saint-Gilles-les-Bains. Cirque de Cilaos and Piton des Neiges are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Reunion?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Reunion plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Reunion for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Reunion",
+ "intro": "La Réunion's hiking is in volcanic cirques, with long ridge walks, waterfalls and the active Piton de la Fournaise. Weather can change quickly, so start early.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Reunion: Piton de la Fournaise, Cirque de Mafate, Cirque de Cilaos and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/reunion-for-hikers",
+ "places": [
+  {
+   "area": "Réunion",
+   "geocoded_as": "Piton de la Fournaise, Saint-Philippe, Saint-Pierre, Réunion, 97442, France",
+   "lat": -21.24312,
+   "lon": 55.70731,
+   "name": "Piton de la Fournaise",
+   "osm": {
+    "class": "natural",
+    "id": 3066620356,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "An active volcano with a crater walk."
+  },
+  {
+   "area": "Réunion",
+   "geocoded_as": "Cirque de Mafate, La Possession, Saint-Paul, Réunion, 97419, France",
+   "lat": -21.05389,
+   "lon": 55.42056,
+   "name": "Cirque de Mafate",
+   "osm": {
+    "class": "place",
+    "id": 6698625,
+    "kind": "locality",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A remote cirque reached only on foot or by helicopter."
+  },
+  {
+   "area": "Réunion",
+   "geocoded_as": "Cilaos, Saint-Pierre, Réunion, 97413, France",
+   "lat": -21.13606,
+   "lon": 55.47252,
+   "name": "Cirque de Cilaos",
+   "osm": {
+    "class": "boundary",
+    "id": 278309,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A mountain cirque with a spa town and hill trails."
+  },
+  {
+   "area": "Réunion",
+   "geocoded_as": "Salazie, Saint-Benoît, Réunion, 97433, France",
+   "lat": -21.02438,
+   "lon": 55.54355,
+   "name": "Cirque de Salazie",
+   "osm": {
+    "class": "boundary",
+    "id": 278305,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A green cirque with waterfalls."
+  },
+  {
+   "area": "Réunion",
+   "geocoded_as": "Piton des Neiges, Salazie, Saint-Benoît, Réunion, 97433, France",
+   "lat": -21.09945,
+   "lon": 55.48003,
+   "name": "Piton des Neiges",
+   "osm": {
+    "class": "natural",
+    "id": 347888870,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The highest peak on the island."
+  },
+  {
+   "area": "Réunion",
+   "geocoded_as": "Saint-Gilles-les-Bains, Saint-Paul, Réunion, 97434, France",
+   "lat": -21.05484,
+   "lon": 55.22484,
+   "name": "Saint-Gilles-les-Bains",
+   "osm": {
+    "class": "place",
+    "id": 431845635,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A west-coast beach town."
+  },
+  {
+   "area": "Réunion",
+   "geocoded_as": "Hell-Bourg, Salazie, Saint-Benoît, Réunion, 97433, France",
+   "lat": -21.0642,
+   "lon": 55.52226,
+   "name": "Hell-Bourg",
+   "osm": {
+    "class": "place",
+    "id": 299988120,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A village in Salazie with colonial houses."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Reunion"
+ },
+ "primary_query": "best hikes in reunion",
+ "query_source": "autocomplete",
+ "region": "Reunion",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "reunion-for-hikers",
+ "source_hash": "ae9904afd3d2d756",
+ "suggested_page": "best-places-to-visit-in-reunion-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in reunion"
+ ],
+ "title": "Best Hikes in Reunion | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:31:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -21.5904458,
+   -20.672764,
+   55.0032808,
+   56.0507905
+  ],
+  "region_query": "Reunion",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,525 @@
+{
+ "best_season": "December to March is hot and rainy, with the best beach weather. Autumn and winter are drier and milder, which suits hikes in the mountains.",
+ "country": "Brazil",
+ "country_codes": [
+  "br"
+ ],
+ "end": {
+  "country_code": "br",
+  "geocoded_as": "Rio de Janeiro, Southeast Region, Brazil",
+  "label": "Rio",
+  "lat": -22.93815,
+  "lon": -43.46384,
+  "name": "Rio",
+  "osm": {
+   "id": 2697338,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Sao Paulo, good stops are São José dos Campos, Taubaté, Aparecida, Paraty, Itatiaia National Park and Resende. São José dos Campos comes first: a large city on the Paraiba river, east of São Paulo.",
+   "question": "What are the best stops between Sao Paulo and Rio?"
+  },
+  {
+   "answer": "The most direct road route is about 406 km (252 mi), roughly 5 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 733 km (455 mi) and 15 h 05 min of driving.",
+   "question": "How long is the drive from Sao Paulo to Rio?"
+  },
+  {
+   "answer": "On this route, Paraty is the stop closest to halfway, about 317 km (197 mi) from Sao Paulo by road.",
+   "question": "What is halfway between Sao Paulo and Rio?"
+  },
+  {
+   "answer": "December to March is hot and rainy, with the best beach weather. Autumn and winter are drier and milder, which suits hikes in the mountains.",
+   "question": "When is the best time to drive from Sao Paulo to Rio?"
+  },
+  {
+   "answer": "Yes. Start from Sao Paulo, set Rio as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Sao Paulo to Rio road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between São Paulo and Rio de Janeiro",
+ "intro": "The Dutra Highway links São Paulo and Rio through the Paraiba valley, with historic towns and the Itatiaia mountains. The coast road via Paraty is slower but more scenic.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between São Paulo and Rio de Janeiro: São José dos Campos, Taubaté, Aparecida and more. About 733 km with every stop,",
+ "path": "/between/sao-paulo-and-rio",
+ "plan": {
+  "interests": "Road trip with stops: São José dos Campos, Taubaté, Aparecida, Paraty",
+  "origin": "Sao Paulo",
+  "travel_mode": "drive",
+  "where": "Rio"
+ },
+ "primary_query": "where to stop between sao paulo and rio",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 406170,
+  "direct_duration_s": 21446,
+  "distance_m": 733005,
+  "duration_s": 54346,
+  "geometry": [
+   [
+    -46.6339,
+    -23.5508
+   ],
+   [
+    -46.6289,
+    -23.5198
+   ],
+   [
+    -46.5915,
+    -23.53
+   ],
+   [
+    -46.5168,
+    -23.4709
+   ],
+   [
+    -46.013,
+    -23.2995
+   ],
+   [
+    -45.9272,
+    -23.2449
+   ],
+   [
+    -45.8786,
+    -23.1877
+   ],
+   [
+    -45.9222,
+    -23.0867
+   ],
+   [
+    -45.9591,
+    -23.0542
+   ],
+   [
+    -45.9201,
+    -23.0903
+   ],
+   [
+    -45.8949,
+    -23.1749
+   ],
+   [
+    -45.8626,
+    -23.1849
+   ],
+   [
+    -45.5612,
+    -23.0316
+   ],
+   [
+    -45.2343,
+    -22.8521
+   ],
+   [
+    -45.1948,
+    -22.8226
+   ],
+   [
+    -45.1554,
+    -22.8918
+   ],
+   [
+    -45.1163,
+    -22.892
+   ],
+   [
+    -45.1113,
+    -22.9178
+   ],
+   [
+    -45.0804,
+    -22.9237
+   ],
+   [
+    -45.0484,
+    -22.9568
+   ],
+   [
+    -45.0405,
+    -23.0061
+   ],
+   [
+    -44.9954,
+    -23.0603
+   ],
+   [
+    -44.9677,
+    -23.0628
+   ],
+   [
+    -44.9262,
+    -23.1403
+   ],
+   [
+    -44.8495,
+    -23.1557
+   ],
+   [
+    -44.8393,
+    -23.1989
+   ],
+   [
+    -44.7831,
+    -23.2246
+   ],
+   [
+    -44.7154,
+    -23.2197
+   ],
+   [
+    -44.7831,
+    -23.2246
+   ],
+   [
+    -44.8393,
+    -23.1989
+   ],
+   [
+    -44.8495,
+    -23.1557
+   ],
+   [
+    -44.9262,
+    -23.1403
+   ],
+   [
+    -44.9677,
+    -23.0628
+   ],
+   [
+    -44.9954,
+    -23.0603
+   ],
+   [
+    -45.0405,
+    -23.0061
+   ],
+   [
+    -45.0486,
+    -22.9565
+   ],
+   [
+    -45.1113,
+    -22.9178
+   ],
+   [
+    -45.1163,
+    -22.892
+   ],
+   [
+    -45.1554,
+    -22.8918
+   ],
+   [
+    -45.1927,
+    -22.8238
+   ],
+   [
+    -44.9103,
+    -22.6239
+   ],
+   [
+    -44.864,
+    -22.5626
+   ],
+   [
+    -44.7437,
+    -22.5297
+   ],
+   [
+    -44.7293,
+    -22.4503
+   ],
+   [
+    -44.7609,
+    -22.3761
+   ],
+   [
+    -44.735,
+    -22.3561
+   ],
+   [
+    -44.6942,
+    -22.3773
+   ],
+   [
+    -44.6797,
+    -22.3856
+   ],
+   [
+    -44.735,
+    -22.3561
+   ],
+   [
+    -44.7609,
+    -22.3761
+   ],
+   [
+    -44.684,
+    -22.5011
+   ],
+   [
+    -44.5938,
+    -22.5045
+   ],
+   [
+    -44.4465,
+    -22.4613
+   ],
+   [
+    -44.4219,
+    -22.4332
+   ],
+   [
+    -44.4036,
+    -22.4353
+   ],
+   [
+    -44.4348,
+    -22.4334
+   ],
+   [
+    -44.4408,
+    -22.4609
+   ],
+   [
+    -44.2953,
+    -22.454
+   ],
+   [
+    -44.1708,
+    -22.5626
+   ],
+   [
+    -44.1286,
+    -22.5563
+   ],
+   [
+    -44.1043,
+    -22.5898
+   ],
+   [
+    -43.9611,
+    -22.5836
+   ],
+   [
+    -43.8852,
+    -22.6639
+   ],
+   [
+    -43.7396,
+    -22.7057
+   ],
+   [
+    -43.6267,
+    -22.812
+   ],
+   [
+    -43.6,
+    -22.8676
+   ],
+   [
+    -43.5402,
+    -22.916
+   ],
+   [
+    -43.4788,
+    -22.9325
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 114801,
+    "duration_s": 6752,
+    "from": "Sao Paulo",
+    "to": "São José dos Campos"
+   },
+   {
+    "distance_m": 60138,
+    "duration_s": 4148,
+    "from": "São José dos Campos",
+    "to": "Taubaté"
+   },
+   {
+    "distance_m": 41569,
+    "duration_s": 2080,
+    "from": "Taubaté",
+    "to": "Aparecida"
+   },
+   {
+    "distance_m": 100085,
+    "duration_s": 9734,
+    "from": "Aparecida",
+    "to": "Paraty"
+   },
+   {
+    "distance_m": 194889,
+    "duration_s": 15405,
+    "from": "Paraty",
+    "to": "Itatiaia National Park"
+   },
+   {
+    "distance_m": 74102,
+    "duration_s": 5432,
+    "from": "Itatiaia National Park",
+    "to": "Resende"
+   },
+   {
+    "distance_m": 147422,
+    "duration_s": 10797,
+    "from": "Resende",
+    "to": "Rio"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "sao-paulo-and-rio",
+ "source_hash": "06e85fd644e0b172",
+ "start": {
+  "country_code": "br",
+  "geocoded_as": "São Paulo, Southeast Region, Brazil",
+  "label": "Sao Paulo",
+  "lat": -23.55065,
+  "lon": -46.63338,
+  "name": "Sao Paulo",
+  "osm": {
+   "id": 298285,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "São Paulo",
+   "detour_m": 44978,
+   "geocoded_as": "São José dos Campos, São Paulo, Southeast Region, Brazil",
+   "lat": -23.0555,
+   "lon": -45.95834,
+   "name": "São José dos Campos",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 298019,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A large city on the Paraiba river, east of São Paulo."
+  },
+  {
+   "area": "São Paulo",
+   "detour_m": 1642,
+   "geocoded_as": "Taubaté, São Paulo, Southeast Region, Brazil",
+   "lat": -23.03145,
+   "lon": -45.56128,
+   "name": "Taubaté",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 298039,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city in the Paraiba valley with colonial-era buildings."
+  },
+  {
+   "area": "São Paulo",
+   "detour_m": 1815,
+   "geocoded_as": "Aparecida, São Paulo, Southeast Region, Brazil",
+   "lat": -22.85155,
+   "lon": -45.23409,
+   "name": "Aparecida",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 5349566,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A pilgrimage town with a large basilica."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "detour_m": 76935,
+   "geocoded_as": "Paraty, Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -23.21965,
+   "lon": -44.71542,
+   "name": "Paraty",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1277591,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A colonial coastal town with cobbled streets, on the scenic coast road."
+  },
+  {
+   "area": "Minas Gerais",
+   "detour_m": 77349,
+   "geocoded_as": "Parque Nacional do Itatiaia, Itamonte, Itatiaia, Minas Gerais, Southeast Region, 37466-000, Brazil",
+   "lat": -22.35726,
+   "lon": -44.68426,
+   "name": "Itatiaia National Park",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 14406059,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "why": "Brazil's oldest national park, with waterfalls and mountain trails."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "detour_m": 14710,
+   "geocoded_as": "Resende, Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -22.44187,
+   "lon": -44.42048,
+   "name": "Resende",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 2217378,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town in the valley, the start of the road to Itatiaia."
+  }
+ ],
+ "suggested_page": "sao-paulo-to-rio-road-trip",
+ "supporting_queries": [
+  "drive from sao paulo to rio"
+ ],
+ "title": "Where to Stop Between São Paulo and Rio de Janeiro | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:14:04+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-13T15:14:11+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

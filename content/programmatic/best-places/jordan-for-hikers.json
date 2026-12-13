@@ -1,0 +1,192 @@
+{
+ "best_season": "March to May and September to November are best for hiking. Summer is hot and winter can bring flash floods in canyons.",
+ "country": "Jordan",
+ "country_codes": [
+  "jo"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Jordan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Petra, Wadi Rum, Dana Biosphere Reserve, Wadi Mujib, Ajloun Forest Reserve, Little Petra and Feynan. Petra comes first: a rock-cut ancient city, with trails to viewpoints and the Monastery.",
+   "question": "What are the best hikes in Jordan?"
+  },
+  {
+   "answer": "For hiking, start with Wadi Rum and Feynan. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Jordan?"
+  },
+  {
+   "answer": "For hiking, start with Wadi Rum and Feynan. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to hike in Jordan?"
+  },
+  {
+   "answer": "March to May and September to November are best for hiking. Summer is hot and winter can bring flash floods in canyons.",
+   "question": "When is the best time to visit Jordan for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 320 km (199 mi) apart, between Wadi Rum and Ajloun Forest Reserve. Petra and Little Petra are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Jordan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Jordan plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Jordan for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Jordan",
+ "intro": "Jordan's hiking runs from desert canyons and sandstone mountains to the Dead Sea and the long Jordan Trail. Go with a guide for the longer routes and canyon walks.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Jordan: Petra, Wadi Rum, Dana Biosphere Reserve and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/jordan-for-hikers",
+ "places": [
+  {
+   "area": "Aqaba",
+   "geocoded_as": "Petra, Wadi Araba Sub-District, Aqaba Qasabah District, Aqaba, Jordan",
+   "lat": 30.34977,
+   "lon": 35.37648,
+   "name": "Petra",
+   "osm": {
+    "class": "historic",
+    "id": 424506592,
+    "kind": "archaeological_site",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A rock-cut ancient city, with trails to viewpoints and the Monastery."
+  },
+  {
+   "area": "Aqaba",
+   "geocoded_as": "Wadi Rum Protected Area, Aqaba Sub-District, Aqaba Qasabah District, Aqaba, Jordan",
+   "lat": 29.51752,
+   "lon": 35.38364,
+   "name": "Wadi Rum",
+   "osm": {
+    "class": "boundary",
+    "id": 243200322,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A desert valley of sandstone mountains with trails and camps."
+  },
+  {
+   "area": "Tafilah",
+   "geocoded_as": "Dana Biosphere Reserve, At Tafila Sub-District, Tafilah Qasabah District, Tafilah, 11171, Jordan",
+   "lat": 30.76237,
+   "lon": 35.44253,
+   "name": "Dana Biosphere Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 565964984,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A nature reserve with trails from the village of Dana."
+  },
+  {
+   "area": "Madaba",
+   "geocoded_as": "Wadi Mujib, Dieban Sub-District, Dieban District, Madaba, Jordan",
+   "lat": 31.44513,
+   "lon": 35.70185,
+   "name": "Wadi Mujib",
+   "osm": {
+    "class": "waterway",
+    "id": 10336528,
+    "kind": "river",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A canyon with a water trail, usually open in the warmer months."
+  },
+  {
+   "area": "Ajlun",
+   "geocoded_as": "Ajloun Forest Reserve, راسون, Orjan Sub-District, Ajloun Qasabah District, Ajlun, Jordan",
+   "lat": 32.38038,
+   "lon": 35.74699,
+   "name": "Ajloun Forest Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 295183528,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A wooded nature reserve with short trails."
+  },
+  {
+   "area": "Maan",
+   "geocoded_as": "Little Petra, Al Bayḑā, Petra Sub-District, Petra District, Maan, 71882, Jordan",
+   "lat": 30.37511,
+   "lon": 35.45091,
+   "name": "Little Petra",
+   "osm": {
+    "class": "historic",
+    "id": 546597034,
+    "kind": "archaeological_site",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A smaller canyon site near Petra, with a short scramble."
+  },
+  {
+   "area": "Aqaba",
+   "geocoded_as": "Feynan, Wadi Araba Sub-District, Aqaba Qasabah District, Aqaba, Jordan",
+   "lat": 30.61327,
+   "lon": 35.44746,
+   "name": "Feynan",
+   "osm": {
+    "class": "place",
+    "id": 9264136214,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A desert area and eco-lodge base for walks."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Jordan"
+ },
+ "primary_query": "best hikes in jordan",
+ "query_source": "autocomplete",
+ "region": "Jordan",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "jordan-for-hikers",
+ "source_hash": "f96f116179deaa2a",
+ "suggested_page": "best-places-to-visit-in-jordan-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in jordan",
+  "best places to hike in jordan"
+ ],
+ "title": "Best Hikes in Jordan | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:00:21+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   29.183401,
+   33.373435,
+   34.8844372,
+   39.2998604
+  ],
+  "region_query": "Jordan",
+  "status": "verified"
+ }
+}

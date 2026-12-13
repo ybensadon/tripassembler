@@ -1,0 +1,188 @@
+{
+ "best_season": "November to April is the drier season. May to October is wetter, with rain most afternoons.",
+ "country": "Guatemala",
+ "country_codes": [
+  "gt"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Guatemala",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Antigua Guatemala, Lake Atitlán, Tikal, Semuc Champey, Flores, Pacaya Volcano and Chichicastenango. Antigua Guatemala comes first: a colonial town below three volcanoes, with cobbled streets.",
+   "question": "What are the best places to visit in Guatemala with kids?"
+  },
+  {
+   "answer": "For with kids, start with Antigua Guatemala, Flores and Chichicastenango. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Guatemala with kids?"
+  },
+  {
+   "answer": "November to April is the drier season. May to October is wetter, with rain most afternoons.",
+   "question": "When is the best time to visit Guatemala with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 333 km (207 mi) apart, between Tikal and Pacaya Volcano. Antigua Guatemala and Pacaya Volcano are the closest pair, about 24 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Guatemala?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Guatemala plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Guatemala with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Guatemala with Kids",
+ "intro": "Guatemala has volcano views, colonial towns, lakes and Maya sites. Families usually combine a couple of bases and check the altitude and road conditions before travelling.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Guatemala with Kids: Antigua Guatemala, Lake Atitlán, Tikal and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/guatemala-with-kids",
+ "places": [
+  {
+   "area": "Sacatepéquez",
+   "geocoded_as": "Antigua Guatemala, Sacatepéquez, Guatemala",
+   "lat": 14.55678,
+   "lon": -90.73373,
+   "name": "Antigua Guatemala",
+   "osm": {
+    "class": "boundary",
+    "id": 374549,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A colonial town below three volcanoes, with cobbled streets."
+  },
+  {
+   "area": "Sololá",
+   "geocoded_as": "Lake Atitlán, San Pedro La Laguna, Sololá, 07013, Guatemala",
+   "lat": 14.68015,
+   "lon": -91.18616,
+   "name": "Lake Atitlán",
+   "osm": {
+    "class": "water",
+    "id": 5781818,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A volcanic lake with villages reached by boat."
+  },
+  {
+   "area": "Petén",
+   "geocoded_as": "Tikal, Flores, Petén, Guatemala",
+   "lat": 17.22081,
+   "lon": -89.61702,
+   "name": "Tikal",
+   "osm": {
+    "class": "natural",
+    "id": 11912936,
+    "kind": "wood",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A large Maya site in the northern jungle, with temples to climb."
+  },
+  {
+   "area": "Alta Verapaz",
+   "geocoded_as": "Semuc Champey, RD AV-6, Lanquín, Santa María Cahabón, Alta Verapaz, 11307, Guatemala",
+   "lat": 15.53376,
+   "lon": -89.95811,
+   "name": "Semuc Champey",
+   "osm": {
+    "class": "tourism",
+    "id": 1873471059,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A set of turquoise pools in the jungle, reached by a rough road."
+  },
+  {
+   "area": "Petén",
+   "geocoded_as": "Flores, Petén, Guatemala",
+   "lat": 16.92985,
+   "lon": -89.89148,
+   "name": "Flores",
+   "osm": {
+    "class": "boundary",
+    "id": 2614837,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An island town on Lake Petén Itzá, a base for Tikal."
+  },
+  {
+   "area": "Escuintla",
+   "geocoded_as": "Pacaya, San Vicente Pacaya, Escuintla, 05012, Guatemala",
+   "lat": 14.38211,
+   "lon": -90.60166,
+   "name": "Pacaya Volcano",
+   "osm": {
+    "class": "natural",
+    "id": 299644153,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "An active volcano with a guided walk near Antigua."
+  },
+  {
+   "area": "Quiché",
+   "geocoded_as": "Chichicastenango, Quiché, 14006, Guatemala",
+   "lat": 14.89801,
+   "lon": -91.10195,
+   "name": "Chichicastenango",
+   "osm": {
+    "class": "boundary",
+    "id": 377413,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A highland town known for a large market."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Guatemala",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in guatemala with kids",
+ "query_source": "autocomplete",
+ "region": "Guatemala",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "guatemala-with-kids",
+ "source_hash": "2ce0fd8e948614d2",
+ "suggested_page": "best-places-to-visit-in-guatemala-with-kids",
+ "supporting_queries": [
+  "where to go in guatemala with kids"
+ ],
+ "title": "Best Places to Visit in Guatemala with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:01:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   13.563429,
+   17.8165947,
+   -92.3648725,
+   -88.2134425
+  ],
+  "region_query": "Guatemala",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "best_season": "November is cool and damp, with short days. It is a quiet month, with cosy cafes, museums and chocolate shops.",
+ "country": "Belgium",
+ "country_codes": [
+  "be"
+ ],
+ "criterion": "month-november",
+ "criterion_label": "in November",
+ "criterion_noun": "a November trip",
+ "destination": "Belgium",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Brussels, Bruges, Ghent, Antwerp, Leuven, Dinant and Ypres. Brussels comes first: the capital, with a Grand Place, museums and comic-strip murals.",
+   "question": "What are the best places to visit in Belgium in November?"
+  },
+  {
+   "answer": "For in November, start with Brussels, Bruges, Ghent, Antwerp and Leuven. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Belgium in November?"
+  },
+  {
+   "answer": "November is cool and damp, with short days. It is a quiet month, with cosy cafes, museums and chocolate shops.",
+   "question": "What is Belgium like in November?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 159 km (99 mi) apart, between Bruges and Dinant. Brussels and Leuven are the closest pair, about 25 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Belgium?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Belgium plan made for a November trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Belgium in November?"
+  }
+ ],
+ "h1": "Best Places to Visit in Belgium in November",
+ "intro": "November in Belgium is for cities and indoor stops, with museums, beer cafes and fewer visitors. Christmas markets start toward the end of the month.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Belgium in November: Brussels, Bruges, Ghent and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/belgium-in-november",
+ "places": [
+  {
+   "area": "Brussels-Capital",
+   "geocoded_as": "Brussels, Brussels-Capital, Belgium",
+   "lat": 50.84674,
+   "lon": 4.35249,
+   "name": "Brussels",
+   "osm": {
+    "class": "boundary",
+    "id": 58274,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with a Grand Place, museums and comic-strip murals."
+  },
+  {
+   "area": "West Flanders",
+   "geocoded_as": "Bruges, Brugge, West Flanders, Flanders, Belgium",
+   "lat": 51.20855,
+   "lon": 3.22677,
+   "name": "Bruges",
+   "osm": {
+    "class": "boundary",
+    "id": 562654,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A canal city with medieval streets and chocolate shops."
+  },
+  {
+   "area": "East Flanders",
+   "geocoded_as": "Ghent, Gent, East Flanders, Flanders, Belgium",
+   "lat": 51.05383,
+   "lon": 3.72501,
+   "name": "Ghent",
+   "osm": {
+    "class": "boundary",
+    "id": 897671,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A city of canals, a castle and cafes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Antwerp, Flanders, Belgium",
+   "lat": 51.22111,
+   "lon": 4.39971,
+   "name": "Antwerp",
+   "osm": {
+    "class": "boundary",
+    "id": 59518,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A port city with a cathedral, diamonds and fashion."
+  },
+  {
+   "area": "Flemish Brabant",
+   "geocoded_as": "Leuven, Flemish Brabant, Flanders, Belgium",
+   "lat": 50.8792,
+   "lon": 4.70117,
+   "name": "Leuven",
+   "osm": {
+    "class": "boundary",
+    "id": 196311,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A university town with a town hall and beer cafes."
+  },
+  {
+   "area": "Namur",
+   "geocoded_as": "Dinant, Namur, Wallonia, Belgium",
+   "lat": 50.25918,
+   "lon": 4.91306,
+   "name": "Dinant",
+   "osm": {
+    "class": "boundary",
+    "id": 2268360,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A town on the Meuse river below a cliff-top citadel."
+  },
+  {
+   "area": "West Flanders",
+   "geocoded_as": "Ypres, Ieper, West Flanders, Flanders, Belgium",
+   "lat": 50.85219,
+   "lon": 2.8846,
+   "name": "Ypres",
+   "osm": {
+    "class": "boundary",
+    "id": 1169202,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A town with First World War memorials."
+  }
+ ],
+ "plan": {
+  "when": "November",
+  "where": "Belgium"
+ },
+ "primary_query": "best places to visit in belgium in november",
+ "query_source": "autocomplete",
+ "region": "Belgium",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "belgium-in-november",
+ "source_hash": "c93479dd9e4b89c8",
+ "suggested_page": "best-places-to-visit-in-belgium-in-november",
+ "supporting_queries": [
+  "where to go in belgium in november"
+ ],
+ "title": "Best Places to Visit in Belgium in November | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:12:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   49.4969821,
+   51.550781,
+   2.3889137,
+   6.408097
+  ],
+  "region_query": "Belgium",
+  "status": "verified"
+ }
+}

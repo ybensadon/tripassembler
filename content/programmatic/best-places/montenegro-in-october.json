@@ -1,0 +1,187 @@
+{
+ "best_season": "October is cooler and quieter. The sea is still warm early in the month, and rain becomes more common later.",
+ "country": "Montenegro",
+ "country_codes": [
+  "me"
+ ],
+ "criterion": "month-october",
+ "criterion_label": "in October",
+ "criterion_noun": "a October trip",
+ "destination": "Montenegro",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Kotor, Perast, Budva, Durmitor National Park, Lake Skadar, Cetinje and Ulcinj. Kotor comes first: a walled old town at the end of a bay with a fortress trail.",
+   "question": "What are the best places to visit in Montenegro in October?"
+  },
+  {
+   "answer": "For in October, start with Kotor, Perast, Budva, Cetinje and Ulcinj. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Montenegro in October?"
+  },
+  {
+   "answer": "October is cooler and quieter. The sea is still warm early in the month, and rain becomes more common later.",
+   "question": "What is Montenegro like in October?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 134 km (83 mi) apart, between Durmitor National Park and Ulcinj. Kotor and Perast are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Montenegro?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Montenegro plan made for a October trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Montenegro in October?"
+  }
+ ],
+ "h1": "Best Places to Visit in Montenegro in October",
+ "intro": "October in Montenegro is calm, with warm early autumn days, fewer visitors and autumn colours in the mountains. It suits the Bay of Kotor, old towns and national parks.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Montenegro in October: Kotor, Perast, Budva and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/montenegro-in-october",
+ "places": [
+  {
+   "area": "Kotor Municipality",
+   "geocoded_as": "Kotor, Kotor Municipality, 85339, Montenegro",
+   "lat": 42.42492,
+   "lon": 18.77133,
+   "name": "Kotor",
+   "osm": {
+    "class": "boundary",
+    "id": 18452118,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A walled old town at the end of a bay with a fortress trail."
+  },
+  {
+   "area": "Kotor Municipality",
+   "geocoded_as": "Perast, Kotor Municipality, 85336, Montenegro",
+   "lat": 42.48627,
+   "lon": 18.69886,
+   "name": "Perast",
+   "osm": {
+    "class": "place",
+    "id": 48069998,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A small baroque town on the Bay of Kotor."
+  },
+  {
+   "area": "Budva Municipality",
+   "geocoded_as": "Budva, Budva Municipality, Montenegro",
+   "lat": 42.28857,
+   "lon": 18.84195,
+   "name": "Budva",
+   "osm": {
+    "class": "boundary",
+    "id": 18019999,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A coastal town with an old town and beaches."
+  },
+  {
+   "area": "Žabljak Municipality",
+   "geocoded_as": "Durmitor, Motički gaj, Žabljak Municipality, Montenegro",
+   "lat": 43.12476,
+   "lon": 19.0457,
+   "name": "Durmitor National Park",
+   "osm": {
+    "class": "natural",
+    "id": 341901437,
+    "kind": "ridge",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A mountain park with lakes and canyons."
+  },
+  {
+   "area": "Zeta Municipality",
+   "geocoded_as": "Lake Skadar, Zeta Municipality, Montenegro",
+   "lat": 42.19531,
+   "lon": 19.29269,
+   "name": "Lake Skadar",
+   "osm": {
+    "class": "water",
+    "id": 392575,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A large lake with birdlife and villages."
+  },
+  {
+   "area": "Old Royal Capital Cetinje",
+   "geocoded_as": "Cetinje, Old Royal Capital Cetinje, 81250, Montenegro",
+   "lat": 42.38963,
+   "lon": 18.92461,
+   "name": "Cetinje",
+   "osm": {
+    "class": "place",
+    "id": 255351379,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A historic former capital with museums."
+  },
+  {
+   "area": "Ulcinj Municipality",
+   "geocoded_as": "Ulcinj - Ulqin, Ulcinj Municipality, 85360, Montenegro",
+   "lat": 41.92601,
+   "lon": 19.20556,
+   "name": "Ulcinj",
+   "osm": {
+    "class": "boundary",
+    "id": 18019974,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A southern town with a long beach."
+  }
+ ],
+ "plan": {
+  "when": "October",
+  "where": "Montenegro"
+ },
+ "primary_query": "best places to visit in montenegro in october",
+ "query_source": "autocomplete",
+ "region": "Montenegro",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "montenegro-in-october",
+ "source_hash": "0775283c1cc89827",
+ "suggested_page": "best-places-to-visit-in-montenegro-in-october",
+ "supporting_queries": [
+  "where to go in montenegro in october"
+ ],
+ "title": "Best Places to Visit in Montenegro in October | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:11:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   41.6849866,
+   43.5585061,
+   18.4195781,
+   20.3529276
+  ],
+  "region_query": "Montenegro",
+  "status": "verified"
+ }
+}

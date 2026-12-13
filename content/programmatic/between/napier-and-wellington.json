@@ -1,0 +1,392 @@
+{
+ "best_season": "Summer and early autumn are warm and dry. Winter can bring frost in the Wairarapa and rain over the Rimutaka Range.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Wellington, Wellington City, Wellington, 6011, New Zealand",
+  "label": "Wellington",
+  "lat": -41.2888,
+  "lon": 174.77721,
+  "name": "Wellington",
+  "osm": {
+   "id": 204648,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Napier, good stops are Hastings, Waipukurau, Dannevirke, Masterton, Greytown and Featherston. Hastings comes first: a fruit-growing city and a base for the Hawke's Bay wineries.",
+   "question": "What are the best stops between Napier and Wellington?"
+  },
+  {
+   "answer": "The most direct road route is about 317 km (197 mi), roughly 4 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 329 km (204 mi) and 4 h 45 min of driving.",
+   "question": "How long is the drive from Napier to Wellington?"
+  },
+  {
+   "answer": "On this route, Dannevirke is the stop closest to halfway, about 124 km (77 mi) from Napier by road.",
+   "question": "What is halfway between Napier and Wellington?"
+  },
+  {
+   "answer": "Hastings: A fruit-growing city and a base for the Hawke's Bay wineries. Waipukurau: A rural town in Central Hawke's Bay near the Tukituki river. Dannevirke: A town with Scandinavian settler history in the Tararua district.",
+   "question": "What is there to see between Napier and Wellington?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Napier to Wellington into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Napier to Wellington road trip?"
+  },
+  {
+   "answer": "Summer and early autumn are warm and dry. Winter can bring frost in the Wairarapa and rain over the Rimutaka Range.",
+   "question": "When is the best time to drive from Napier to Wellington?"
+  }
+ ],
+ "h1": "Stops Between Napier and Wellington",
+ "intro": "South from Napier, State Highway 2 runs through Hawke's Bay's vineyards, then the farmland of the Tararua and the Wairarapa before the Remutaka Hill into Wellington.",
+ "kind": "between",
+ "meta_description": "Stops Between Napier and Wellington: Hastings, Waipukurau, Dannevirke and more. About 329 km with every stop, each leg mapped with drive times.",
+ "path": "/between/napier-and-wellington",
+ "plan": {
+  "interests": "Road trip with stops: Hastings, Waipukurau, Dannevirke, Masterton",
+  "origin": "Napier",
+  "travel_mode": "drive",
+  "where": "Wellington"
+ },
+ "primary_query": "stops between napier and wellington",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 317252,
+  "direct_duration_s": 15206,
+  "distance_m": 328764,
+  "duration_s": 17110,
+  "geometry": [
+   [
+    176.9179,
+    -39.4903
+   ],
+   [
+    176.8626,
+    -39.5333
+   ],
+   [
+    176.8435,
+    -39.6419
+   ],
+   [
+    176.7826,
+    -39.7134
+   ],
+   [
+    176.645,
+    -39.8146
+   ],
+   [
+    176.6253,
+    -39.8874
+   ],
+   [
+    176.5566,
+    -39.9956
+   ],
+   [
+    176.4924,
+    -39.9741
+   ],
+   [
+    176.3362,
+    -40.0209
+   ],
+   [
+    176.2689,
+    -40.021
+   ],
+   [
+    176.1847,
+    -40.0908
+   ],
+   [
+    176.0984,
+    -40.2076
+   ],
+   [
+    176.0209,
+    -40.2695
+   ],
+   [
+    175.8799,
+    -40.3405
+   ],
+   [
+    175.8856,
+    -40.3934
+   ],
+   [
+    175.7248,
+    -40.5826
+   ],
+   [
+    175.7002,
+    -40.6718
+   ],
+   [
+    175.6051,
+    -40.7493
+   ],
+   [
+    175.6418,
+    -40.8606
+   ],
+   [
+    175.6392,
+    -40.9282
+   ],
+   [
+    175.6596,
+    -40.9497
+   ],
+   [
+    175.6084,
+    -40.9652
+   ],
+   [
+    175.4603,
+    -41.0805
+   ],
+   [
+    175.3785,
+    -41.1182
+   ],
+   [
+    175.3228,
+    -41.1167
+   ],
+   [
+    175.2948,
+    -41.1046
+   ],
+   [
+    175.2185,
+    -41.1141
+   ],
+   [
+    175.1971,
+    -41.0784
+   ],
+   [
+    175.1155,
+    -41.096
+   ],
+   [
+    175.0281,
+    -41.1263
+   ],
+   [
+    174.843,
+    -41.2291
+   ],
+   [
+    174.7749,
+    -41.2746
+   ],
+   [
+    174.7766,
+    -41.2893
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 21039,
+    "duration_s": 1432,
+    "from": "Napier",
+    "to": "Hastings"
+   },
+   {
+    "distance_m": 48930,
+    "duration_s": 2451,
+    "from": "Hastings",
+    "to": "Waipukurau"
+   },
+   {
+    "distance_m": 54207,
+    "duration_s": 2668,
+    "from": "Waipukurau",
+    "to": "Dannevirke"
+   },
+   {
+    "distance_m": 105434,
+    "duration_s": 5082,
+    "from": "Dannevirke",
+    "to": "Masterton"
+   },
+   {
+    "distance_m": 23174,
+    "duration_s": 1521,
+    "from": "Masterton",
+    "to": "Greytown"
+   },
+   {
+    "distance_m": 12881,
+    "duration_s": 728,
+    "from": "Greytown",
+    "to": "Featherston"
+   },
+   {
+    "distance_m": 63098,
+    "duration_s": 3228,
+    "from": "Featherston",
+    "to": "Wellington"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "napier-and-wellington",
+ "source_hash": "38c6ad340b287709",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Napier City, Hawke's Bay, New Zealand",
+  "label": "Napier",
+  "lat": -39.49021,
+  "lon": 176.91784,
+  "name": "Napier",
+  "osm": {
+   "id": 2731991,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Hawke's Bay",
+   "detour_m": 0,
+   "geocoded_as": "Hastings, Hastings District, Hawke's Bay, 4122, New Zealand",
+   "lat": -39.64177,
+   "lon": 176.84308,
+   "name": "Hastings",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 56097888,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A fruit-growing city and a base for the Hawke's Bay wineries."
+  },
+  {
+   "area": "Hawke's Bay",
+   "detour_m": 0,
+   "geocoded_as": "Waipukurau, Central Hawke's Bay District, Hawke's Bay, 4200, New Zealand",
+   "lat": -39.9956,
+   "lon": 176.55671,
+   "name": "Waipukurau",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 56098780,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A rural town in Central Hawke's Bay near the Tukituki river."
+  },
+  {
+   "area": "Manawatū-Whanganui",
+   "detour_m": 262,
+   "geocoded_as": "Dannevirke, Tararua District, Manawatū-Whanganui, 4930, New Zealand",
+   "lat": -40.20739,
+   "lon": 176.09824,
+   "name": "Dannevirke",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 178452808,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town with Scandinavian settler history in the Tararua district."
+  },
+  {
+   "area": "Wellington",
+   "detour_m": 11477,
+   "geocoded_as": "Masterton District, Wellington, New Zealand",
+   "lat": -40.94955,
+   "lon": 175.65944,
+   "name": "Masterton",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 4276575,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The main town of the Wairarapa, with a large park and farmers' market days."
+  },
+  {
+   "area": "Wellington",
+   "detour_m": 9354,
+   "geocoded_as": "Greytown, Greytown Community, South Wairarapa District, Wellington, 5712, New Zealand",
+   "lat": -41.08063,
+   "lon": 175.46055,
+   "name": "Greytown",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 1581952506,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town with a main street of historic wooden buildings, cafes and shops."
+  },
+  {
+   "area": "Wellington",
+   "detour_m": 9354,
+   "geocoded_as": "Featherston, Featherston Community, South Wairarapa District, Wellington, 5710, New Zealand",
+   "lat": -41.11681,
+   "lon": 175.32272,
+   "name": "Featherston",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 334883618,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town at the foot of the Remutaka Range with a rail heritage museum."
+  }
+ ],
+ "suggested_page": "napier-to-wellington-road-trip",
+ "supporting_queries": [
+  "best stops between napier and wellington",
+  "places to stop between napier and wellington",
+  "road trip from napier to wellington",
+  "where to stop between napier and wellington"
+ ],
+ "title": "Stops Between Napier and Wellington | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:46:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-13T14:46:54+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

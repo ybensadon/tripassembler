@@ -1,0 +1,209 @@
+{
+ "best_season": "May to September is the warmest. Winter has Christmas markets and snow in the Alps.",
+ "country": "Germany",
+ "country_codes": [
+  "de"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with family",
+ "criterion_noun": "families with kids",
+ "destination": "Germany",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Berlin, Europa-Park, Neuschwanstein Castle, Black Forest, Hamburg, Cologne, Munich and Rothenburg ob der Tauber. Berlin comes first: the capital, with parks, a zoo, museums and science centres.",
+   "question": "What are the best places to visit in Germany with family?"
+  },
+  {
+   "answer": "For with family, start with Berlin, Europa-Park, Black Forest, Hamburg and Cologne. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Germany with kids?"
+  },
+  {
+   "answer": "For with family, start with Berlin, Europa-Park, Black Forest, Hamburg and Cologne. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Germany with toddlers?"
+  },
+  {
+   "answer": "For with family, start with Berlin, Europa-Park, Black Forest, Hamburg and Cologne. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Germany with kids?"
+  },
+  {
+   "answer": "May to September is the warmest. Winter has Christmas markets and snow in the Alps.",
+   "question": "When is the best time to visit Germany with family?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 668 km (415 mi) apart, between Neuschwanstein Castle and Hamburg. Europa-Park and Black Forest are the closest pair, about 32 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Germany?"
+  }
+ ],
+ "h1": "Best Places to Visit in Germany with Family",
+ "intro": "Germany has castles, zoos, theme parks and easy train links. Families often combine a big city with the Black Forest or Bavaria.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Germany with Family: Berlin, Europa-Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/germany-with-kids",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Berlin, Germany",
+   "lat": 52.51739,
+   "lon": 13.39513,
+   "name": "Berlin",
+   "osm": {
+    "class": "boundary",
+    "id": 62422,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with parks, a zoo, museums and science centres."
+  },
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Rust, VVG der Stadt Ettenheim, Ortenaukreis, Baden-Württemberg, 77977, Germany",
+   "lat": 48.26593,
+   "lon": 7.72632,
+   "name": "Europa-Park",
+   "osm": {
+    "class": "boundary",
+    "id": 453000,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A large theme park near the French border, in Rust."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Neuschwanstein Castle, Neuschwansteinstraße, Hohenschwangau, Schwangau, Landkreis Ostallgäu, Bavaria, 87645, Germany",
+   "lat": 47.55755,
+   "lon": 10.7497,
+   "name": "Neuschwanstein Castle",
+   "osm": {
+    "class": "historic",
+    "id": 221601969,
+    "kind": "castle",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A hilltop castle in the Bavarian Alps."
+  },
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Black Forest, Baden-Württemberg, Germany",
+   "lat": 48.26344,
+   "lon": 8.16475,
+   "name": "Black Forest",
+   "osm": {
+    "class": "boundary",
+    "id": 3255371,
+    "kind": "natural",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A forested region of lakes, cuckoo clocks and walks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hamburg, Germany",
+   "lat": 53.55017,
+   "lon": 10.00132,
+   "name": "Hamburg",
+   "osm": {
+    "class": "boundary",
+    "id": 62782,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A port city with a miniature wonderland, harbour boats and parks."
+  },
+  {
+   "area": "North Rhine-Westphalia",
+   "geocoded_as": "Cologne, North Rhine-Westphalia, Germany",
+   "lat": 50.93836,
+   "lon": 6.95997,
+   "name": "Cologne",
+   "osm": {
+    "class": "boundary",
+    "id": 62578,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A city on the Rhine with a cathedral and a chocolate museum."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Munich, Bavaria, Germany",
+   "lat": 48.13711,
+   "lon": 11.57538,
+   "name": "Munich",
+   "osm": {
+    "class": "boundary",
+    "id": 62428,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A Bavarian city with parks, a science museum and the Deutsches Museum."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Rothenburg ob der Tauber, Ansbach (district), Bavaria, 91541, Germany",
+   "lat": 49.3658,
+   "lon": 10.16292,
+   "name": "Rothenburg ob der Tauber",
+   "osm": {
+    "class": "boundary",
+    "id": 287759,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "A walled medieval town on the Romantic Road."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Germany",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in germany with family",
+ "query_source": "autocomplete",
+ "region": "Germany",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "germany-with-kids",
+ "source_hash": "3433d5bddd5eb96f",
+ "suggested_page": "best-places-to-visit-in-germany-with-kids",
+ "supporting_queries": [
+  "best places to visit in germany with kids",
+  "best places to visit in germany with toddlers",
+  "where to go in germany with kids"
+ ],
+ "title": "Best Places to Visit in Germany with Family | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:59:34+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   47.2701114,
+   55.099161,
+   5.8663153,
+   15.0419309
+  ],
+  "region_query": "Germany",
+  "status": "verified"
+ }
+}

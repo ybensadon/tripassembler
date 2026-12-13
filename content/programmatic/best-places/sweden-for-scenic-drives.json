@@ -1,0 +1,197 @@
+{
+ "best_season": "May to September has the best weather and long days. Winter driving needs winter tyres and care, and roads in the far north can be icy.",
+ "country": "Sweden",
+ "country_codes": [
+  "se"
+ ],
+ "criterion": "scenic-drives",
+ "criterion_label": "for scenic drives",
+ "criterion_noun": "scenic drives",
+ "destination": "Sweden",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Höga Kusten, Öland, Gotland, Dalarna, Bohuslän, Abisko, Åre and Gothenburg. Höga Kusten comes first: the High Coast, a hilly shoreline on the Gulf of Bothnia with a bridge and viewpoints.",
+   "question": "What are the best scenic drives in Sweden?"
+  },
+  {
+   "answer": "May to September has the best weather and long days. Winter driving needs winter tyres and care, and roads in the far north can be icy.",
+   "question": "When is the best time to visit Sweden for scenic drives?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,291 km (802 mi) apart, between Öland and Abisko. Bohuslän and Gothenburg are the closest pair, about 81 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Sweden?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sweden plan made for scenic drives, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sweden for scenic drives?"
+  }
+ ],
+ "h1": "Best Scenic Drives in Sweden",
+ "intro": "Sweden's best drives pass lakes, forests, coast and mountains, from the west coast archipelago to the Lapland roads. Distances are long, so pick one region at a time.",
+ "kind": "best-places",
+ "meta_description": "Best Scenic Drives in Sweden: Höga Kusten, Öland, Gotland and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/sweden-for-scenic-drives",
+ "places": [
+  {
+   "area": "Västernorrland County",
+   "geocoded_as": "Höga Kusten Bridge, Högakustenbron, Mörtsal, Utansjö, Nora District, Kramfors kommun, Västernorrland County, 872 94, Sweden",
+   "lat": 62.79797,
+   "lon": 17.9384,
+   "name": "Höga Kusten",
+   "osm": {
+    "class": "tourism",
+    "id": 5402129723,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The High Coast, a hilly shoreline on the Gulf of Bothnia with a bridge and viewpoints."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Oland, Sweden",
+   "lat": 56.7816,
+   "lon": 16.66216,
+   "name": "Öland",
+   "osm": {
+    "class": "place",
+    "id": 5176227,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A long island with a bridge, windmills and open limestone plains."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gotland, Sweden",
+   "lat": 57.41748,
+   "lon": 18.53696,
+   "name": "Gotland",
+   "osm": {
+    "class": "place",
+    "id": 5176205,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A Baltic island with sea stacks, churches and the walled town of Visby."
+  },
+  {
+   "area": "Dalarna County",
+   "geocoded_as": "Dalarna County, Sweden",
+   "lat": 61.06038,
+   "lon": 14.21512,
+   "name": "Dalarna",
+   "osm": {
+    "class": "boundary",
+    "id": 52834,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A lake and forest region with red wooden houses around Lake Siljan."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Province of Bohuslän, Sweden",
+   "lat": 58.38109,
+   "lon": 11.44118,
+   "name": "Bohuslän",
+   "osm": {
+    "class": "boundary",
+    "id": 8812092,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A west-coast region of granite islands and fishing villages."
+  },
+  {
+   "area": "Norrbotten County",
+   "geocoded_as": "Abisko, Kiruna kommun, Norrbotten County, 981 07, Sweden",
+   "lat": 68.35017,
+   "lon": 18.83001,
+   "name": "Abisko",
+   "osm": {
+    "class": "place",
+    "id": 388483157,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A village in Arctic Sweden with mountain views and a national park."
+  },
+  {
+   "area": "Jämtland County",
+   "geocoded_as": "Åre, Åre kommun, Jämtland County, 837 52, Sweden",
+   "lat": 63.40109,
+   "lon": 13.08222,
+   "name": "Åre",
+   "osm": {
+    "class": "place",
+    "id": 246008181,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A mountain village on the road to the Norwegian border."
+  },
+  {
+   "area": "Västra Götaland County",
+   "geocoded_as": "Gothenburg, Göteborgs Stad, Västra Götaland County, 411 10, Sweden",
+   "lat": 57.70723,
+   "lon": 11.96702,
+   "name": "Gothenburg",
+   "osm": {
+    "class": "place",
+    "id": 25930131,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 8,
+   "why": "A west-coast city with a harbour, a large park and ferries to the islands."
+  }
+ ],
+ "plan": {
+  "where": "Sweden"
+ },
+ "primary_query": "scenic drives in sweden",
+ "query_source": "autocomplete",
+ "region": "Sweden",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "sweden-for-scenic-drives",
+ "source_hash": "52679c668c74b5f6",
+ "suggested_page": "best-places-to-visit-in-sweden-for-scenic-drives",
+ "supporting_queries": [
+  "best scenic drives in sweden"
+ ],
+ "title": "Best Scenic Drives in Sweden | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:01:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   55.1370957,
+   69.0599735,
+   10.5935025,
+   24.177685
+  ],
+  "region_query": "Sweden",
+  "status": "verified"
+ }
+}

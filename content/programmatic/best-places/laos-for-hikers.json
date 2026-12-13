@@ -1,0 +1,177 @@
+{
+ "best_season": "November to February is cool and dry, and the best for hiking. March and April are hot and smoky, and the rainy season runs May to October.",
+ "country": "Laos",
+ "country_codes": [
+  "la"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Laos",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Luang Namtha, Nong Khiaw, Muang Ngoi, Luang Prabang, Vang Vieng and Kuang Si Falls. Luang Namtha comes first: a northern town and the base for community treks.",
+   "question": "What are the best hikes in Laos?"
+  },
+  {
+   "answer": "For hiking, start with Luang Namtha, Nong Khiaw, Luang Prabang and Vang Vieng. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to hike in Laos?"
+  },
+  {
+   "answer": "November to February is cool and dry, and the best for hiking. March and April are hot and smoky, and the rainy season runs May to October.",
+   "question": "When is the best time to visit Laos for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 252 km (157 mi) apart, between Luang Namtha and Vang Vieng. Nong Khiaw and Muang Ngoi are the closest pair, about 17 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Laos?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Laos plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Laos for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Laos",
+ "intro": "Laos has forested hills, waterfalls and village trails. Many treks are run by local community groups, and the north is the main hiking area.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Laos: Luang Namtha, Nong Khiaw, Muang Ngoi and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/laos-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Luang Namtha, Laos",
+   "lat": 20.95152,
+   "lon": 101.38309,
+   "name": "Luang Namtha",
+   "osm": {
+    "class": "boundary",
+    "id": 5831659,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A northern town and the base for community treks."
+  },
+  {
+   "area": "Luang Prabang",
+   "geocoded_as": "Nong Khiaw, Ngoy District, Luang Prabang, 06050, Laos",
+   "lat": 20.57169,
+   "lon": 102.60927,
+   "name": "Nong Khiaw",
+   "osm": {
+    "class": "place",
+    "id": 4690175342,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A riverside village with viewpoints and walks."
+  },
+  {
+   "area": "Luang Prabang",
+   "geocoded_as": "Sai Nam Ngoi Organic Farm and Camping, Papaya Street, Muang Ngoy, Ngoy District, Luang Prabang, Laos",
+   "lat": 20.70458,
+   "lon": 102.68061,
+   "name": "Muang Ngoi",
+   "osm": {
+    "class": "tourism",
+    "id": 13628898101,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A small riverside village reached by boat."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Luang Prabang, Luang Prabang District, Luang Prabang, 10554, Laos",
+   "lat": 19.88874,
+   "lon": 102.1359,
+   "name": "Luang Prabang",
+   "osm": {
+    "class": "place",
+    "id": 116056557,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A town with temples, a hilltop stupa and waterfalls nearby."
+  },
+  {
+   "area": "Vientiane Province",
+   "geocoded_as": "Vang Vieng, Vangvieng District, Vientiane Province, 00008, Laos",
+   "lat": 18.91942,
+   "lon": 102.44773,
+   "name": "Vang Vieng",
+   "osm": {
+    "class": "place",
+    "id": 1452955147,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A town in a limestone landscape with caves and viewpoints."
+  },
+  {
+   "area": "Luang Prabang",
+   "geocoded_as": "Kuang Si Large Waterfall, 2501, Thapene, Luang Prabang District, Luang Prabang, Laos",
+   "lat": 19.7488,
+   "lon": 101.99133,
+   "name": "Kuang Si Falls",
+   "osm": {
+    "class": "waterway",
+    "id": 325960544,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A multi-tiered waterfall and pools south of Luang Prabang."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Laos"
+ },
+ "primary_query": "best hikes in laos",
+ "query_source": "autocomplete",
+ "region": "Laos",
+ "rejected_candidates": [
+  {
+   "name": "Bolaven Plateau",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "laos-for-hikers",
+ "source_hash": "b7a7115ca2ca82b3",
+ "suggested_page": "best-places-to-visit-in-laos-for-hikers",
+ "supporting_queries": [
+  "best places to hike in laos"
+ ],
+ "title": "Best Hikes in Laos | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:13:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   13.9096752,
+   22.5086717,
+   100.0843247,
+   107.6349989
+  ],
+  "region_query": "Laos",
+  "status": "verified"
+ }
+}
