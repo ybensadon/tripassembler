@@ -1,0 +1,187 @@
+{
+ "best_season": "June to October is best, as high trails can have snow at other times. Winter walking is on lower valley trails.",
+ "country": "Liechtenstein",
+ "country_codes": [
+  "li"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Liechtenstein",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Malbun, Triesenberg, Vaduz, Schaan, Steg, Balzers and Gaflei. Malbun comes first: an Alpine resort village used as a base for mountain walks.",
+   "question": "What are the best hikes in Liechtenstein?"
+  },
+  {
+   "answer": "For hiking, start with Malbun, Triesenberg, Vaduz, Schaan and Steg. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Liechtenstein?"
+  },
+  {
+   "answer": "June to October is best, as high trails can have snow at other times. Winter walking is on lower valley trails.",
+   "question": "When is the best time to visit Liechtenstein for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 11 km (7 mi) apart, between Schaan and Balzers. Vaduz and Gaflei are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Liechtenstein?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Liechtenstein plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Liechtenstein for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Liechtenstein",
+ "intro": "Liechtenstein is small, with Alpine trails reached from villages by bus. Short loops and ridge walks start almost anywhere in the country.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Liechtenstein: Malbun, Triesenberg, Vaduz and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/liechtenstein-for-hikers",
+ "places": [
+  {
+   "area": "Oberland",
+   "geocoded_as": "Malbun, Triesenberg, Oberland, 9497, Liechtenstein",
+   "lat": 47.10262,
+   "lon": 9.60831,
+   "name": "Malbun",
+   "osm": {
+    "class": "place",
+    "id": 347290636,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "An Alpine resort village used as a base for mountain walks."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Triesenberg, Oberland, 9497, Liechtenstein",
+   "lat": 47.11862,
+   "lon": 9.54337,
+   "name": "Triesenberg",
+   "osm": {
+    "class": "boundary",
+    "id": 1155948,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A mountain village with views of the Rhine valley."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Vaduz, Oberland, 9490, Liechtenstein",
+   "lat": 47.13929,
+   "lon": 9.5228,
+   "name": "Vaduz",
+   "osm": {
+    "class": "boundary",
+    "id": 1155956,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The capital, beneath a castle with trails nearby."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Schaan, Oberland, 9494, Liechtenstein",
+   "lat": 47.16634,
+   "lon": 9.51031,
+   "name": "Schaan",
+   "osm": {
+    "class": "boundary",
+    "id": 1155952,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A village on the Rhine, close to the Fürstensteig route."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Steg, Triesenberg, Oberland, 9497, Liechtenstein",
+   "lat": 47.11258,
+   "lon": 9.57666,
+   "name": "Steg",
+   "osm": {
+    "class": "place",
+    "id": 1796218506,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A village near the Valüna valley and mountain trails."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Balzers, Oberland, 9496, Liechtenstein",
+   "lat": 47.06888,
+   "lon": 9.50616,
+   "name": "Balzers",
+   "osm": {
+    "class": "boundary",
+    "id": 1155953,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A village with a hilltop castle in the south."
+  },
+  {
+   "area": "Oberland",
+   "geocoded_as": "Gaflei, Masescha, Triesenberg, Oberland, 9490, Liechtenstein",
+   "lat": 47.14228,
+   "lon": 9.54476,
+   "name": "Gaflei",
+   "osm": {
+    "class": "place",
+    "id": 4744756149,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A hilltop hamlet with views over the Rhine valley."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Liechtenstein"
+ },
+ "primary_query": "best hikes in liechtenstein",
+ "query_source": "autocomplete",
+ "region": "Liechtenstein",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "liechtenstein-for-hikers",
+ "source_hash": "ed284427467bb778",
+ "suggested_page": "best-places-to-visit-in-liechtenstein-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in liechtenstein"
+ ],
+ "title": "Best Hikes in Liechtenstein | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:12:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   47.0484269,
+   47.2705751,
+   9.4716829,
+   9.6356933
+  ],
+  "region_query": "Liechtenstein",
+  "status": "verified"
+ }
+}

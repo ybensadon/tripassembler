@@ -1,0 +1,193 @@
+{
+ "best_season": "May to October is drier and cooler. November to April is hot and humid, with heavy rain and stingers in the sea.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "criterion": "kids",
+ "criterion_label": "for families",
+ "criterion_noun": "families with kids",
+ "destination": "Queensland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Gold Coast, Brisbane, Sunshine Coast, Fraser Island, Cairns, Whitsunday Islands and Port Douglas. Gold Coast comes first: a long run of surf beaches, with theme parks nearby.",
+   "question": "What are the best places to visit in Queensland for families?"
+  },
+  {
+   "answer": "For families, start with Gold Coast, Brisbane, Sunshine Coast, Fraser Island and Cairns. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Queensland with kids?"
+  },
+  {
+   "answer": "For families, start with Gold Coast, Brisbane, Sunshine Coast, Fraser Island and Cairns. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Queensland with kids?"
+  },
+  {
+   "answer": "May to October is drier and cooler. November to April is hot and humid, with heavy rain and stingers in the sea.",
+   "question": "When is the best time to visit Queensland for families?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,519 km (944 mi) apart, between Gold Coast and Port Douglas. Cairns and Port Douglas are the closest pair, about 59 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Queensland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Queensland plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Queensland for families?"
+  }
+ ],
+ "h1": "Best Places to Visit in Queensland for Families",
+ "intro": "Queensland offers beaches, theme parks, reef trips and rainforest. Families usually pick a coastal base and take day trips.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Queensland for Families: Gold Coast, Brisbane and more, with why each fits, a map and when to go.",
+ "path": "/best-places/queensland-with-kids",
+ "places": [
+  {
+   "area": "Queensland",
+   "geocoded_as": "Gold Coast, Queensland, 4217, Australia",
+   "lat": -28.00237,
+   "lon": 153.4146,
+   "name": "Gold Coast",
+   "osm": {
+    "class": "place",
+    "id": 145620822,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A long run of surf beaches, with theme parks nearby."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Brisbane, Queensland, Australia",
+   "lat": -27.46896,
+   "lon": 153.0235,
+   "name": "Brisbane",
+   "osm": {
+    "class": "place",
+    "id": 14027280,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The state capital, with a riverside parklands, South Bank beach and museums."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Sunshine Coast, Queensland, 4558, Australia",
+   "lat": -26.65443,
+   "lon": 153.09337,
+   "name": "Sunshine Coast",
+   "osm": {
+    "class": "place",
+    "id": 9489623578,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A coast of beaches, hinterland towns and a zoo."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "K'gari, Queensland, 4581, Australia",
+   "lat": -25.24672,
+   "lon": 153.1468,
+   "name": "Fraser Island",
+   "osm": {
+    "class": "place",
+    "id": 6661024,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A large sand island with lakes, dunes and beaches."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Cairns, Queensland, 4870, Australia",
+   "lat": -16.92067,
+   "lon": 145.77219,
+   "name": "Cairns",
+   "osm": {
+    "class": "place",
+    "id": 29405229,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A city that is a gateway to the reef and the rainforest."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Whitsunday Island, Hamilton Island, Queensland, Australia",
+   "lat": -20.24192,
+   "lon": 148.98084,
+   "name": "Whitsunday Islands",
+   "osm": {
+    "class": "place",
+    "id": 69230316,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A group of islands with beaches and snorkelling trips."
+  },
+  {
+   "area": "Queensland",
+   "geocoded_as": "Port Douglas, Queensland, Australia",
+   "lat": -16.4846,
+   "lon": 145.46363,
+   "name": "Port Douglas",
+   "osm": {
+    "class": "boundary",
+    "id": 11677313,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A beach town near the Daintree rainforest."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Queensland, Australia",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in queensland for families",
+ "query_source": "autocomplete",
+ "region": "Queensland",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "queensland-with-kids",
+ "source_hash": "a0379f748876580c",
+ "suggested_page": "best-places-to-visit-in-queensland-with-kids",
+ "supporting_queries": [
+  "best places to visit in queensland with kids",
+  "where to go in queensland with kids"
+ ],
+ "title": "Best Places to Visit in Queensland for Families | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:57:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -29.179266,
+   -9.0880125,
+   137.9946464,
+   153.6116035
+  ],
+  "region_query": "Queensland",
+  "status": "verified"
+ }
+}

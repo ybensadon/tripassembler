@@ -1,0 +1,177 @@
+{
+ "best_season": "December is mild in the south and cooler and wetter in the north. Mountains can have snow, and the hot spring season runs through winter.",
+ "country": "Taiwan",
+ "country_codes": [
+  "tw"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Taiwan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Taipei, Tainan, Beitou, Alishan, Sun Moon Lake and Kenting. Taipei comes first: the capital, with night markets, temples and the Taipei 101 tower.",
+   "question": "What are the best places to visit in Taiwan in December?"
+  },
+  {
+   "answer": "For in December, start with Taipei, Tainan, Beitou, Alishan and Kenting. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Taiwan in December?"
+  },
+  {
+   "answer": "December is mild in the south and cooler and wetter in the north. Mountains can have snow, and the hot spring season runs through winter.",
+   "question": "What is Taiwan like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 362 km (225 mi) apart, between Beitou and Kenting. Taipei and Beitou are the closest pair, about 12 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Taiwan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Taiwan plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Taiwan in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Taiwan in December",
+ "intro": "Taiwan in December is good for hot springs, night markets and cities. Weather is cooler in Taipei, and the south, such as Kenting, is milder.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Taiwan in December: Taipei, Tainan, Beitou and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/taiwan-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Taipei, Taiwan",
+   "lat": 25.03752,
+   "lon": 121.56368,
+   "name": "Taipei",
+   "osm": {
+    "class": "boundary",
+    "id": 1293250,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with night markets, temples and the Taipei 101 tower."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Tainan, Taiwan",
+   "lat": 22.99123,
+   "lon": 120.18498,
+   "name": "Tainan",
+   "osm": {
+    "class": "boundary",
+    "id": 2418506,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A city of temples and street food, milder in winter."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Beitou, Qiyan, Taipei, 舊北投次分區, Taiwan",
+   "lat": 25.13242,
+   "lon": 121.50138,
+   "name": "Beitou",
+   "osm": {
+    "class": "boundary",
+    "id": 2905064,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A hot-spring district in northern Taipei."
+  },
+  {
+   "area": "Chiayi County",
+   "geocoded_as": "Alishan Township, Chiayi County, 605, Taiwan",
+   "lat": 23.47122,
+   "lon": 120.71465,
+   "name": "Alishan",
+   "osm": {
+    "class": "boundary",
+    "id": 2790541,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A mountain area known for sunrise views and a forest railway."
+  },
+  {
+   "area": "Nantou County",
+   "geocoded_as": "Sun Moon Lake, Riyue Village, Yuchi Township, Nantou County, Taiwan",
+   "lat": 23.85233,
+   "lon": 120.92861,
+   "name": "Sun Moon Lake",
+   "osm": {
+    "class": "water",
+    "id": 3858334,
+    "kind": "reservoir",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A large lake in the central hills with cycle paths."
+  },
+  {
+   "area": "Pingtung County",
+   "geocoded_as": "Kenting, Hengchun, Pingtung County, 946, Taiwan",
+   "lat": 21.94531,
+   "lon": 120.79879,
+   "name": "Kenting",
+   "osm": {
+    "class": "place",
+    "id": 4252467696,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A southern area with beaches and sunny winter weather."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Taiwan"
+ },
+ "primary_query": "best places to visit in taiwan in december",
+ "query_source": "autocomplete",
+ "region": "Taiwan",
+ "rejected_candidates": [
+  {
+   "name": "Taroko Gorge",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "taiwan-in-december",
+ "source_hash": "4313c531039bb2e3",
+ "suggested_page": "best-places-to-visit-in-taiwan-in-december",
+ "supporting_queries": [
+  "where to go in taiwan in december"
+ ],
+ "title": "Best Places to Visit in Taiwan in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:11:30+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   10.3267657,
+   26.4372222,
+   114.2857874,
+   122.3283
+  ],
+  "region_query": "Taiwan",
+  "status": "verified"
+ }
+}

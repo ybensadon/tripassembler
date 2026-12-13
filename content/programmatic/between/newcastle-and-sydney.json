@@ -1,0 +1,523 @@
+{
+ "best_season": "Spring and autumn are mild. Summer is warm and busy on the coast, and winter is cooler but usually dry.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Sydney, New South Wales, Australia",
+  "label": "Sydney",
+  "lat": -33.86984,
+  "lon": 151.20828,
+  "name": "Sydney",
+  "osm": {
+   "id": 5750005,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Newcastle, good stops are Lake Macquarie, Wyong, Terrigal, Gosford, Brooklyn and Ku-ring-gai Chase National Park. Lake Macquarie comes first: a very large coastal lake with towns and walking paths along the shore.",
+   "question": "What are the best stops between Newcastle and Sydney?"
+  },
+  {
+   "answer": "The most direct road route is about 169 km (105 mi), roughly 2 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 250 km (155 mi) and 4 h 55 min of driving.",
+   "question": "How long is the drive from Newcastle to Sydney?"
+  },
+  {
+   "answer": "On this route, Gosford is the stop closest to halfway, about 128 km (80 mi) from Newcastle by road.",
+   "question": "What is halfway between Newcastle and Sydney?"
+  },
+  {
+   "answer": "The route on this page runs Newcastle, Lake Macquarie, Wyong, Terrigal, Gosford, Brooklyn, Ku-ring-gai Chase National Park, then Sydney, about 250 km (155 mi) in total.",
+   "question": "What is the route from Newcastle to Sydney?"
+  },
+  {
+   "answer": "Lake Macquarie: A very large coastal lake with towns and walking paths along the shore. Wyong: A town on the Wyong River at the northern end of the Central Coast. Terrigal: A beach town on the Central Coast with a boardwalk and cafes.",
+   "question": "What is there to see between Newcastle and Sydney?"
+  },
+  {
+   "answer": "Spring and autumn are mild. Summer is warm and busy on the coast, and winter is cooler but usually dry.",
+   "question": "When is the best time to drive from Newcastle to Sydney?"
+  }
+ ],
+ "h1": "Stops Between Newcastle and Sydney",
+ "intro": "Between Newcastle and Sydney the Central Coast has beaches, lakes and bushland, and the Hawkesbury River marks the edge of the Sydney basin.",
+ "kind": "between",
+ "meta_description": "Stops Between Newcastle and Sydney: Lake Macquarie, Wyong, Terrigal and more. About 250 km with every stop, each leg mapped with drive times.",
+ "path": "/between/newcastle-and-sydney",
+ "plan": {
+  "interests": "Road trip with stops: Lake Macquarie, Wyong, Terrigal, Gosford",
+  "origin": "Newcastle",
+  "travel_mode": "drive",
+  "where": "Sydney"
+ },
+ "primary_query": "stops between newcastle and sydney",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 168860,
+  "direct_duration_s": 8364,
+  "distance_m": 250094,
+  "duration_s": 17575,
+  "geometry": [
+   [
+    151.7792,
+    -32.9171
+   ],
+   [
+    151.7944,
+    -32.882
+   ],
+   [
+    151.7671,
+    -32.8861
+   ],
+   [
+    151.7452,
+    -32.8758
+   ],
+   [
+    151.7344,
+    -32.8764
+   ],
+   [
+    151.7199,
+    -32.8965
+   ],
+   [
+    151.6659,
+    -32.9074
+   ],
+   [
+    151.6258,
+    -32.9384
+   ],
+   [
+    151.5928,
+    -33.0155
+   ],
+   [
+    151.5612,
+    -33.032
+   ],
+   [
+    151.5403,
+    -33.023
+   ],
+   [
+    151.53,
+    -33.0363
+   ],
+   [
+    151.5548,
+    -33.0058
+   ],
+   [
+    151.5415,
+    -33.0067
+   ],
+   [
+    151.5198,
+    -32.9881
+   ],
+   [
+    151.4739,
+    -33.039
+   ],
+   [
+    151.4779,
+    -33.0729
+   ],
+   [
+    151.4615,
+    -33.1059
+   ],
+   [
+    151.4762,
+    -33.1406
+   ],
+   [
+    151.4661,
+    -33.1943
+   ],
+   [
+    151.4486,
+    -33.2153
+   ],
+   [
+    151.41,
+    -33.2286
+   ],
+   [
+    151.3996,
+    -33.2436
+   ],
+   [
+    151.4047,
+    -33.2761
+   ],
+   [
+    151.4257,
+    -33.2825
+   ],
+   [
+    151.4189,
+    -33.3092
+   ],
+   [
+    151.451,
+    -33.3775
+   ],
+   [
+    151.4507,
+    -33.4148
+   ],
+   [
+    151.4389,
+    -33.4226
+   ],
+   [
+    151.443,
+    -33.4481
+   ],
+   [
+    151.3907,
+    -33.434
+   ],
+   [
+    151.3556,
+    -33.4399
+   ],
+   [
+    151.3423,
+    -33.4354
+   ],
+   [
+    151.3411,
+    -33.4241
+   ],
+   [
+    151.3092,
+    -33.4268
+   ],
+   [
+    151.3005,
+    -33.4382
+   ],
+   [
+    151.2858,
+    -33.4242
+   ],
+   [
+    151.2644,
+    -33.4354
+   ],
+   [
+    151.2255,
+    -33.4285
+   ],
+   [
+    151.2177,
+    -33.4493
+   ],
+   [
+    151.184,
+    -33.4815
+   ],
+   [
+    151.2013,
+    -33.5325
+   ],
+   [
+    151.1976,
+    -33.5493
+   ],
+   [
+    151.2261,
+    -33.5479
+   ],
+   [
+    151.1987,
+    -33.5506
+   ],
+   [
+    151.2008,
+    -33.5325
+   ],
+   [
+    151.1923,
+    -33.5783
+   ],
+   [
+    151.1741,
+    -33.5895
+   ],
+   [
+    151.1223,
+    -33.6673
+   ],
+   [
+    151.1106,
+    -33.7186
+   ],
+   [
+    151.1658,
+    -33.7271
+   ],
+   [
+    151.1755,
+    -33.709
+   ],
+   [
+    151.2164,
+    -33.6988
+   ],
+   [
+    151.2346,
+    -33.676
+   ],
+   [
+    151.229,
+    -33.6466
+   ],
+   [
+    151.2153,
+    -33.637
+   ],
+   [
+    151.2246,
+    -33.6349
+   ],
+   [
+    151.2591,
+    -33.6538
+   ],
+   [
+    151.2535,
+    -33.6636
+   ],
+   [
+    151.2346,
+    -33.6605
+   ],
+   [
+    151.2345,
+    -33.6763
+   ],
+   [
+    151.2127,
+    -33.701
+   ],
+   [
+    151.2267,
+    -33.7518
+   ],
+   [
+    151.1916,
+    -33.7837
+   ],
+   [
+    151.2147,
+    -33.8282
+   ],
+   [
+    151.2077,
+    -33.8698
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 42944,
+    "duration_s": 3598,
+    "from": "Newcastle",
+    "to": "Lake Macquarie"
+   },
+   {
+    "distance_m": 50725,
+    "duration_s": 3388,
+    "from": "Lake Macquarie",
+    "to": "Wyong"
+   },
+   {
+    "distance_m": 21754,
+    "duration_s": 1705,
+    "from": "Wyong",
+    "to": "Terrigal"
+   },
+   {
+    "distance_m": 13024,
+    "duration_s": 1060,
+    "from": "Terrigal",
+    "to": "Gosford"
+   },
+   {
+    "distance_m": 32721,
+    "duration_s": 1946,
+    "from": "Gosford",
+    "to": "Brooklyn"
+   },
+   {
+    "distance_m": 51718,
+    "duration_s": 3148,
+    "from": "Brooklyn",
+    "to": "Ku-ring-gai Chase National Park"
+   },
+   {
+    "distance_m": 37207,
+    "duration_s": 2731,
+    "from": "Ku-ring-gai Chase National Park",
+    "to": "Sydney"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "newcastle-and-sydney",
+ "source_hash": "534142b0ecff8262",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Newcastle, Newcastle-Maitland, New South Wales, 2300, Australia",
+  "label": "Newcastle",
+  "lat": -32.9193,
+  "lon": 151.77953,
+  "name": "Newcastle",
+  "osm": {
+   "id": 5989933,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "New South Wales",
+   "detour_m": 11839,
+   "geocoded_as": "City of Lake Macquarie, New South Wales, Australia",
+   "lat": -33.03743,
+   "lon": 151.52947,
+   "name": "Lake Macquarie",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6191221,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A very large coastal lake with towns and walking paths along the shore."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 5039,
+   "geocoded_as": "Wyong, New South Wales, Australia",
+   "lat": -33.28251,
+   "lon": 151.42567,
+   "name": "Wyong",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6037085,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the Wyong River at the northern end of the Central Coast."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 20329,
+   "geocoded_as": "Terrigal, New South Wales, Australia",
+   "lat": -33.44833,
+   "lon": 151.44277,
+   "name": "Terrigal",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 6037073,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A beach town on the Central Coast with a boardwalk and cafes."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 5458,
+   "geocoded_as": "Gosford, New South Wales, Australia",
+   "lat": -33.4241,
+   "lon": 151.34115,
+   "name": "Gosford",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 6039385,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A waterfront city on Brisbane Water, the gateway to the Central Coast."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 9941,
+   "geocoded_as": "Brooklyn, New South Wales, 2083, Australia",
+   "lat": -33.54793,
+   "lon": 151.22602,
+   "name": "Brooklyn",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 5579869,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on the Hawkesbury River, reached by train or boat from Sydney."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 35618,
+   "geocoded_as": "Ku-ring-gai Chase National Park, Sydney, New South Wales, Australia",
+   "lat": -33.62823,
+   "lon": 151.22935,
+   "name": "Ku-ring-gai Chase National Park",
+   "order": 6,
+   "osm": {
+    "class": "leisure",
+    "id": 5989782,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "why": "A national park with bush walks, lookouts and Aboriginal rock art."
+  }
+ ],
+ "suggested_page": "newcastle-to-sydney-road-trip",
+ "supporting_queries": [
+  "scenic drive from newcastle to sydney",
+  "scenic route from newcastle to sydney",
+  "places to stop between newcastle and sydney"
+ ],
+ "title": "Stops Between Newcastle and Sydney | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:50:06+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-13T14:50:09+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

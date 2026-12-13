@@ -1,0 +1,187 @@
+{
+ "best_season": "April to June and September to November are best. Winter brings snow to the mountains, and summer is hot in the lowlands.",
+ "country": "Lebanon",
+ "country_codes": [
+  "lb"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Lebanon",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Qadisha Valley, Cedars of God, Bcharré, Jeita Grotto, Chouf Cedar Reserve, Tannourine and Baalbek. Qadisha Valley comes first: a deep valley with monasteries cut into cliffs.",
+   "question": "What are the best hikes in Lebanon?"
+  },
+  {
+   "answer": "For hiking, start with Bcharré, Tannourine and Baalbek. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Lebanon?"
+  },
+  {
+   "answer": "April to June and September to November are best. Winter brings snow to the mountains, and summer is hot in the lowlands.",
+   "question": "When is the best time to visit Lebanon for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 73 km (45 mi) apart, between Qadisha Valley and Chouf Cedar Reserve. Cedars of God and Bcharré are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Lebanon?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Lebanon plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Lebanon for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Lebanon",
+ "intro": "Lebanon's hiking is in the Mount Lebanon range, cedar forests and valleys such as the Qadisha. Check local conditions and travel advice before planning.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Lebanon: Qadisha Valley, Cedars of God, Bcharré and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/lebanon-for-hikers",
+ "places": [
+  {
+   "area": "North Governorate",
+   "geocoded_as": "Wadi Qadisha, Ehden, Zgharta District, North Governorate, Lebanon",
+   "lat": 34.28182,
+   "lon": 35.95475,
+   "name": "Qadisha Valley",
+   "osm": {
+    "class": "natural",
+    "id": 783053303,
+    "kind": "valley",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A deep valley with monasteries cut into cliffs."
+  },
+  {
+   "area": "North Governorate",
+   "geocoded_as": "Bcharreh Cedars of God Forest, Lebanon Mountain Trail Section 8, El Arz, Bcharre, Bsharri District, North Governorate, 1377, Lebanon",
+   "lat": 34.24322,
+   "lon": 36.04857,
+   "name": "Cedars of God",
+   "osm": {
+    "class": "natural",
+    "id": 243124726,
+    "kind": "wood",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A grove of ancient cedar trees in the high mountains."
+  },
+  {
+   "area": "North Governorate",
+   "geocoded_as": "Bsharri, Bcharre, Bsharri District, North Governorate, 1377, Lebanon",
+   "lat": 34.25072,
+   "lon": 36.00999,
+   "name": "Bcharré",
+   "osm": {
+    "class": "place",
+    "id": 2337736413,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A town at the head of the Qadisha valley, with a museum for Khalil Gibran."
+  },
+  {
+   "area": "Keserwan-Jbeil Governorate",
+   "geocoded_as": "Lower Grotto, A8, Jeita, Keserwan District, Keserwan-Jbeil Governorate, 4886, Lebanon",
+   "lat": 33.94391,
+   "lon": 35.64411,
+   "name": "Jeita Grotto",
+   "osm": {
+    "class": "natural",
+    "id": 4504613689,
+    "kind": "cave_entrance",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A large cave system with an upper and lower gallery."
+  },
+  {
+   "area": "Beqaa Governorate",
+   "geocoded_as": "Shouf Cedar Biosphere Reserve Limit, Western Beqaa District, Beqaa Governorate, Lebanon",
+   "lat": 33.66207,
+   "lon": 35.70052,
+   "name": "Chouf Cedar Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 13300767,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A forest reserve with trails and views."
+  },
+  {
+   "area": "North Governorate",
+   "geocoded_as": "Tannourine, Batroun District, North Governorate, Lebanon",
+   "lat": 34.18434,
+   "lon": 35.90272,
+   "name": "Tannourine",
+   "osm": {
+    "class": "place",
+    "id": 5062354815,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A village with cedar forests and a nature reserve."
+  },
+  {
+   "area": "Baalbek-Hermel Governorate",
+   "geocoded_as": "Baalbek, Baalbek District, Baalbek-Hermel Governorate, 1800, Lebanon",
+   "lat": 34.00965,
+   "lon": 36.21171,
+   "name": "Baalbek",
+   "osm": {
+    "class": "boundary",
+    "id": 3095790,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A Roman temple site in the Bekaa Valley."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Lebanon"
+ },
+ "primary_query": "best hikes in lebanon",
+ "query_source": "autocomplete",
+ "region": "Lebanon",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "lebanon-for-hikers",
+ "source_hash": "e36a1825ddbc946f",
+ "suggested_page": "best-places-to-visit-in-lebanon-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in lebanon"
+ ],
+ "title": "Best Hikes in Lebanon | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:12:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   33.0550325,
+   34.6921448,
+   34.8825667,
+   36.625
+  ],
+  "region_query": "Lebanon",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Nassau, New Providence, Bahamas",
+   "lat": 25.07823,
+   "lon": -77.33834,
+   "name": "Nassau",
+   "osm": {
+    "class": "place",
+    "id": 115664268,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The capital, with old forts, restaurants and the large resorts nearby."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Paradise Island, Nassau, New Providence, Bahamas",
+   "lat": 25.08336,
+   "lon": -77.30633,
+   "name": "Paradise Island",
+   "osm": {
+    "class": "place",
+    "id": 32897843,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A resort island linked to Nassau by bridge."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Harbour Island, Bahamas",
+   "lat": 25.49974,
+   "lon": -76.63383,
+   "name": "Harbour Island",
+   "osm": {
+    "class": "boundary",
+    "id": 3776655,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A small island off Eleuthera, known for a pink-sand beach."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Exuma, Bahamas",
+   "lat": 23.441,
+   "lon": -75.82173,
+   "name": "Exuma",
+   "osm": {
+    "class": "boundary",
+    "id": 3776652,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A chain of cays with clear water, swimming pigs and boat trips."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Eleuthera, Bahamas",
+   "lat": 25.08845,
+   "lon": -76.13458,
+   "name": "Eleuthera",
+   "osm": {
+    "class": "place",
+    "id": 17135479,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A long, narrow island with quiet beaches and small settlements."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Andros Island, Bahamas",
+   "lat": 24.73687,
+   "lon": -78.02356,
+   "name": "Andros",
+   "osm": {
+    "class": "place",
+    "id": 11931225,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A large, less-visited island known for fishing and a barrier reef."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Grand Bahama, Bahamas",
+   "lat": 26.66139,
+   "lon": -78.26835,
+   "name": "Grand Bahama",
+   "osm": {
+    "class": "place",
+    "id": 10588167,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "An island with beaches and nature parks, near Florida."
+  }
+ ],
+ "best_season": "December to April is the driest and most popular season. Summer is hotter, and hurricane season runs from June to November.",
+ "country": "Bahamas",
+ "country_codes": [
+  "bs"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Bahamas",
+ "faqs": [
+  {
+   "answer": "For couples, start with Nassau: the capital, with old forts, restaurants and the large resorts nearby. Other good areas are Paradise Island, Harbour Island, Exuma, Eleuthera, Andros and Grand Bahama.",
+   "question": "What is the best area to stay in Bahamas for couples?"
+  },
+  {
+   "answer": "The areas on this page are Nassau, Paradise Island, Harbour Island, Exuma, Eleuthera and Andros. Each one is on the map above with a note on why it fits couples.",
+   "question": "Where to stay in Bahamas for honeymoon?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 435 km (270 mi) apart, between Exuma and Grand Bahama. Nassau and Paradise Island are the closest pair, about 3 km apart.",
+   "question": "How far apart are these areas in Bahamas?"
+  },
+  {
+   "answer": "December to April is the driest and most popular season. Summer is hotter, and hurricane season runs from June to November.",
+   "question": "When is the best time to visit Bahamas?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bahamas plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bahamas?"
+  }
+ ],
+ "h1": "Where to Stay in Bahamas for Couples",
+ "hotels": [],
+ "intro": "The Bahamas are spread over many islands, so where you stay decides the feel of the trip. These are common choices for couples.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Bahamas for Couples: Nassau, Paradise Island, Harbour Island and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/bahamas-for-couples",
+ "plan": {
+  "interests": "romantic",
+  "where": "Bahamas",
+  "who": "Couple"
+ },
+ "primary_query": "where to stay in bahamas for couples",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "bahamas-for-couples",
+ "source_hash": "c89d6324e1607dae",
+ "suggested_page": "where-to-stay-in-bahamas-for-couples",
+ "supporting_queries": [
+  "where to stay in bahamas for honeymoon",
+  "best area to stay in bahamas for couples",
+  "best place to stay in bahamas for couples",
+  "best place to stay in bahamas for honeymoon"
+ ],
+ "title": "Where to Stay in Bahamas for Couples | TripAssembler",
+ "verification": {
+  "area_count": 7,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:47:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   20.7059846,
+   27.4734551,
+   -80.7001941,
+   -72.4477521
+  ],
+  "region_query": "Bahamas",
+  "status": "verified"
+ }
+}

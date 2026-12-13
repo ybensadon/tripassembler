@@ -1,0 +1,384 @@
+{
+ "best_season": "May to September is cooler and the best time to drive. Summer is extremely hot, and fuel and water stops are far apart all year.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Uluru, Northern Territory, Australia",
+  "label": "Uluru",
+  "lat": -25.34486,
+  "lon": 131.03252,
+  "name": "Uluru",
+  "osm": {
+   "id": 2251425855,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Coober Pedy, good stops are Cadney Homestead, Marla, Kulgera, Erldunda, Mount Conner and Curtin Springs. Cadney Homestead comes first: a roadhouse on the Stuart Highway with fuel and a campground.",
+   "question": "What are the best stops between Coober Pedy and Uluru?"
+  },
+  {
+   "answer": "The most direct road route is about 752 km (467 mi), roughly 8 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 872 km (542 mi) and 15 h 40 min of driving.",
+   "question": "How long is the drive from Coober Pedy to Uluru?"
+  },
+  {
+   "answer": "On this route, Kulgera is the stop closest to halfway, about 414 km (257 mi) from Coober Pedy by road.",
+   "question": "What is halfway between Coober Pedy and Uluru?"
+  },
+  {
+   "answer": "Cadney Homestead: A roadhouse on the Stuart Highway with fuel and a campground. Marla: A roadhouse settlement near the South Australia and Northern Territory border. Kulgera: The last roadhouse before the Northern Territory border on this route.",
+   "question": "What is there to see between Coober Pedy and Uluru?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Coober Pedy to Uluru into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Coober Pedy to Uluru road trip?"
+  },
+  {
+   "answer": "May to September is cooler and the best time to drive. Summer is extremely hot, and fuel and water stops are far apart all year.",
+   "question": "When is the best time to drive from Coober Pedy to Uluru?"
+  }
+ ],
+ "h1": "Stops Between Coober Pedy and Uluru",
+ "intro": "The Stuart Highway north from Coober Pedy and the Lasseter Highway west to Uluru cross a very remote desert. Fuel and food stops are mostly roadhouses, so check distances before you go.",
+ "kind": "between",
+ "meta_description": "Stops Between Coober Pedy and Uluru: Cadney Homestead, Marla, Kulgera and more. About 872 km with every stop, each leg mapped with drive times.",
+ "path": "/between/coober-pedy-and-uluru",
+ "plan": {
+  "interests": "Road trip with stops: Cadney Homestead, Marla, Kulgera, Erldunda",
+  "origin": "Coober Pedy",
+  "travel_mode": "drive",
+  "where": "Uluru"
+ },
+ "primary_query": "stops between coober pedy and uluru",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 751567,
+  "direct_duration_s": 31012,
+  "distance_m": 872478,
+  "duration_s": 56532,
+  "geometry": [
+   [
+    134.7535,
+    -29.0137
+   ],
+   [
+    134.6925,
+    -29.0
+   ],
+   [
+    134.4422,
+    -28.6846
+   ],
+   [
+    134.3115,
+    -28.6212
+   ],
+   [
+    134.2078,
+    -28.4928
+   ],
+   [
+    134.1107,
+    -27.986
+   ],
+   [
+    134.0567,
+    -27.9051
+   ],
+   [
+    133.9776,
+    -27.7225
+   ],
+   [
+    133.622,
+    -27.3033
+   ],
+   [
+    133.3825,
+    -26.9619
+   ],
+   [
+    133.1934,
+    -26.3243
+   ],
+   [
+    133.1947,
+    -26.0063
+   ],
+   [
+    133.3,
+    -25.8405
+   ],
+   [
+    133.2135,
+    -25.6291
+   ],
+   [
+    133.1946,
+    -25.2229
+   ],
+   [
+    133.2019,
+    -25.1989
+   ],
+   [
+    132.8648,
+    -25.2518
+   ],
+   [
+    132.6884,
+    -25.1781
+   ],
+   [
+    132.5187,
+    -25.1868
+   ],
+   [
+    132.4384,
+    -25.148
+   ],
+   [
+    132.1231,
+    -25.1685
+   ],
+   [
+    131.8609,
+    -25.3547
+   ],
+   [
+    131.7919,
+    -25.6337
+   ],
+   [
+    131.9072,
+    -25.5087
+   ],
+   [
+    131.7919,
+    -25.6337
+   ],
+   [
+    131.8609,
+    -25.3547
+   ],
+   [
+    131.7569,
+    -25.3142
+   ],
+   [
+    131.5713,
+    -25.2426
+   ],
+   [
+    131.1734,
+    -25.2076
+   ],
+   [
+    130.983,
+    -25.2279
+   ],
+   [
+    131.0259,
+    -25.3387
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 153671,
+    "duration_s": 6394,
+    "from": "Coober Pedy",
+    "to": "Cadney Homestead"
+   },
+   {
+    "distance_m": 80849,
+    "duration_s": 3368,
+    "from": "Cadney Homestead",
+    "to": "Marla"
+   },
+   {
+    "distance_m": 179465,
+    "duration_s": 7428,
+    "from": "Marla",
+    "to": "Kulgera"
+   },
+   {
+    "distance_m": 73004,
+    "duration_s": 2844,
+    "from": "Kulgera",
+    "to": "Erldunda"
+   },
+   {
+    "distance_m": 211250,
+    "duration_s": 18888,
+    "from": "Erldunda",
+    "to": "Mount Conner"
+   },
+   {
+    "distance_m": 70119,
+    "duration_s": 12690,
+    "from": "Mount Conner",
+    "to": "Curtin Springs"
+   },
+   {
+    "distance_m": 104120,
+    "duration_s": 4919,
+    "from": "Curtin Springs",
+    "to": "Uluru"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "coober-pedy-and-uluru",
+ "source_hash": "941b341a1e166d68",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Coober Pedy, South Australia, Australia",
+  "label": "Coober Pedy",
+  "lat": -29.01337,
+  "lon": 134.75362,
+  "name": "Coober Pedy",
+  "osm": {
+   "id": 6208935,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "South Australia",
+   "detour_m": 67,
+   "geocoded_as": "Cadney Homestead, Wintinna, South Australia, 5723, Australia",
+   "lat": -27.90524,
+   "lon": 134.05638,
+   "name": "Cadney Homestead",
+   "order": 1,
+   "osm": {
+    "class": "landuse",
+    "id": 502506683,
+    "kind": "residential",
+    "type": "way"
+   },
+   "why": "A roadhouse on the Stuart Highway with fuel and a campground."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 458,
+   "geocoded_as": "Marla, South Australia, Australia",
+   "lat": -27.30312,
+   "lon": 133.62179,
+   "name": "Marla",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6195204,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A roadhouse settlement near the South Australia and Northern Territory border."
+  },
+  {
+   "area": "",
+   "detour_m": 908,
+   "geocoded_as": "Kulgera, Northern Territory, Australia",
+   "lat": -25.8408,
+   "lon": 133.29992,
+   "name": "Kulgera",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 1295002654,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "The last roadhouse before the Northern Territory border on this route."
+  },
+  {
+   "area": "",
+   "detour_m": 1847,
+   "geocoded_as": "Erldunda, Ghan, Northern Territory, 0872, Australia",
+   "lat": -25.22304,
+   "lon": 133.19471,
+   "name": "Erldunda",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 2353455949,
+    "kind": "isolated_dwelling",
+    "type": "node"
+   },
+   "why": "The Stuart and Lasseter Highway junction, with a roadhouse and emu farm."
+  },
+  {
+   "area": "",
+   "detour_m": 42394,
+   "geocoded_as": "Mount Conner, Northern Territory, Australia",
+   "lat": -25.49407,
+   "lon": 131.89752,
+   "name": "Mount Conner",
+   "order": 5,
+   "osm": {
+    "class": "natural",
+    "id": 3020053344,
+    "kind": "peak",
+    "type": "node"
+   },
+   "why": "A flat-topped mesa sometimes mistaken for Uluru, seen from a roadside lookout."
+  },
+  {
+   "area": "",
+   "detour_m": 498,
+   "geocoded_as": "Curtin Springs, Petermann, Northern Territory, 0872, Australia",
+   "lat": -25.31431,
+   "lon": 131.75691,
+   "name": "Curtin Springs",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 306575135,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A cattle station roadhouse on the Lasseter Highway."
+  }
+ ],
+ "suggested_page": "coober-pedy-to-uluru-road-trip",
+ "supporting_queries": [
+  "places to stop between coober pedy and uluru",
+  "road trip from coober pedy to uluru",
+  "drive from coober pedy to uluru",
+  "where to stop between coober pedy and uluru"
+ ],
+ "title": "Stops Between Coober Pedy and Uluru | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:48:24+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-13T14:48:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

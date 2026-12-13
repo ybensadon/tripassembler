@@ -1,0 +1,192 @@
+{
+ "areas": [
+  {
+   "area": "Westmoreland",
+   "geocoded_as": "Negril, Westmoreland, Cornwall County, Jamaica",
+   "lat": 18.27795,
+   "lon": -78.34948,
+   "name": "Negril",
+   "osm": {
+    "class": "place",
+    "id": 290111762,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A west-coast town with a long beach and cliffs known for sunset views."
+  },
+  {
+   "area": "Saint James",
+   "geocoded_as": "Montego Bay, Saint James, Cornwall County, Jamaica",
+   "lat": 18.47246,
+   "lon": -77.92174,
+   "name": "Montego Bay",
+   "osm": {
+    "class": "place",
+    "id": 1286677876,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A city with the main airport and a resort strip along the north coast."
+  },
+  {
+   "area": "Saint Ann",
+   "geocoded_as": "Ocho Rios, Saint Ann, Middlesex County, Jamaica",
+   "lat": 18.4081,
+   "lon": -77.10111,
+   "name": "Ocho Rios",
+   "osm": {
+    "class": "place",
+    "id": 290801759,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A north-coast town near Dunn's River Falls and gardens."
+  },
+  {
+   "area": "Portland",
+   "geocoded_as": "Port Antonio, Portland, Surrey County, Jamaica",
+   "lat": 18.17517,
+   "lon": -76.44742,
+   "name": "Port Antonio",
+   "osm": {
+    "class": "place",
+    "id": 1289718715,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A quiet town in the north-east, near the Blue Lagoon."
+  },
+  {
+   "area": "Saint Elizabeth",
+   "geocoded_as": "Treasure Beach, Saint Elizabeth, Cornwall County, Jamaica",
+   "lat": 17.88037,
+   "lon": -77.75651,
+   "name": "Treasure Beach",
+   "osm": {
+    "class": "place",
+    "id": 7057107933,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A laid-back south-coast area with small guesthouses and fishing boats."
+  },
+  {
+   "area": "Trelawny",
+   "geocoded_as": "Falmouth, Trelawny, Cornwall County, Jamaica",
+   "lat": 18.49291,
+   "lon": -77.65744,
+   "name": "Falmouth",
+   "osm": {
+    "class": "place",
+    "id": 3767940199,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A historic north-coast town with Georgian buildings."
+  },
+  {
+   "area": "Saint Ann",
+   "geocoded_as": "Runaway Bay, Saint Ann, Middlesex County, Jamaica",
+   "lat": 18.45935,
+   "lon": -77.34094,
+   "name": "Runaway Bay",
+   "osm": {
+    "class": "place",
+    "id": 11378533694,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A north-coast resort area between Ocho Rios and Montego Bay."
+  }
+ ],
+ "best_season": "December to April is the driest and most popular. May to November is wetter, with a risk of hurricanes from June.",
+ "country": "Jamaica",
+ "country_codes": [
+  "jm"
+ ],
+ "criterion": "couples-romantic",
+ "criterion_label": "for couples",
+ "criterion_noun": "couples",
+ "destination": "Jamaica",
+ "faqs": [
+  {
+   "answer": "For couples, start with Negril: a west-coast town with a long beach and cliffs known for sunset views. Other good areas are Montego Bay, Ocho Rios, Port Antonio, Treasure Beach, Falmouth and Runaway Bay.",
+   "question": "What is the best area to stay in Jamaica for couples?"
+  },
+  {
+   "answer": "The areas on this page are Negril, Montego Bay, Ocho Rios, Port Antonio, Treasure Beach and Falmouth. Each one is on the map above with a note on why it fits couples.",
+   "question": "Best area to stay in Jamaica for couples?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 201 km (125 mi) apart, between Negril and Port Antonio. Ocho Rios and Runaway Bay are the closest pair, about 26 km apart.",
+   "question": "How far apart are these areas in Jamaica?"
+  },
+  {
+   "answer": "December to April is the driest and most popular. May to November is wetter, with a risk of hurricanes from June.",
+   "question": "When is the best time to visit Jamaica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Jamaica plan made for couples, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Jamaica?"
+  }
+ ],
+ "h1": "Where to Stay in Jamaica for Couples",
+ "hotels": [],
+ "intro": "Jamaica's resort areas are strung along the north and west coast, with quieter stays in the east and south. These are the usual choices for couples.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Jamaica for Couples: Negril, Montego Bay, Ocho Rios and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/jamaica-for-couples",
+ "plan": {
+  "interests": "romantic",
+  "where": "Jamaica",
+  "who": "Couple"
+ },
+ "primary_query": "where to stay in jamaica for couples",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "jamaica-for-couples",
+ "source_hash": "3b06ac66104941c6",
+ "suggested_page": "where-to-stay-in-jamaica-for-couples",
+ "supporting_queries": [
+  "best area to stay in jamaica for couples",
+  "best place to stay in jamaica for couples"
+ ],
+ "title": "Where to Stay in Jamaica for Couples | TripAssembler",
+ "verification": {
+  "area_count": 7,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:51:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   16.5899443,
+   18.7256394,
+   -78.5782366,
+   -75.7541143
+  ],
+  "region_query": "Jamaica",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "best_season": "Summer and early autumn suit lakeside stops. In winter the Crown Range road can be icy and may need chains.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Queenstown, Queenstown-Lakes District, Otago, 9348, New Zealand",
+  "label": "Queenstown",
+  "lat": -45.03219,
+  "lon": 168.661,
+  "name": "Queenstown",
+  "osm": {
+   "id": 175734291,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Wanaka, good stops are Cardrona, Arrowtown, Arrow Junction, Lake Hayes and Frankton. Cardrona comes first: a small village with a historic hotel and a ski area nearby.",
+   "question": "What are the best stops between Wanaka and Queenstown?"
+  },
+  {
+   "answer": "The most direct road route is about 69 km (43 mi), roughly 1 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 84 km (52 mi) and 1 h 40 min of driving.",
+   "question": "How long is the drive from Wanaka to Queenstown?"
+  },
+  {
+   "answer": "On this route, Arrowtown is the stop closest to halfway, about 56 km (35 mi) from Wanaka by road.",
+   "question": "What is halfway between Wanaka and Queenstown?"
+  },
+  {
+   "answer": "Cardrona: A small village with a historic hotel and a ski area nearby. Arrowtown: A gold-rush town with a preserved main street and autumn colours. Arrow Junction: A small settlement where the Crown Range road meets the Queenstown road.",
+   "question": "What is there to see between Wanaka and Queenstown?"
+  },
+  {
+   "answer": "The route on this page runs Wanaka, Cardrona, Arrowtown, Arrow Junction, Lake Hayes, Frankton, then Queenstown, about 84 km (52 mi) in total.",
+   "question": "What is the route from Wanaka to Queenstown?"
+  },
+  {
+   "answer": "Summer and early autumn suit lakeside stops. In winter the Crown Range road can be icy and may need chains.",
+   "question": "When is the best time to drive from Wanaka to Queenstown?"
+  }
+ ],
+ "h1": "Stops Between Wanaka and Queenstown",
+ "intro": "Wanaka and Queenstown are linked by the Crown Range Road, one of New Zealand's highest main roads, with a short extra drive through the Kawarau Gorge as an alternative.",
+ "kind": "between",
+ "meta_description": "Stops Between Wanaka and Queenstown: Cardrona, Arrowtown, Arrow Junction and more. About 84 km with every stop, each leg mapped with drive times.",
+ "path": "/between/wanaka-and-queenstown",
+ "plan": {
+  "interests": "Road trip with stops: Cardrona, Arrowtown, Arrow Junction, Lake Hayes",
+  "origin": "Wanaka",
+  "travel_mode": "drive",
+  "where": "Queenstown"
+ },
+ "primary_query": "stops between wanaka and queenstown",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Crown Range Road",
+   "reason": "not a place (highway=secondary)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 69012,
+  "direct_duration_s": 4599,
+  "distance_m": 83816,
+  "duration_s": 6100,
+  "geometry": [
+   [
+    169.1364,
+    -44.6942
+   ],
+   [
+    169.1444,
+    -44.6987
+   ],
+   [
+    169.136,
+    -44.7074
+   ],
+   [
+    169.1365,
+    -44.7319
+   ],
+   [
+    169.1299,
+    -44.744
+   ],
+   [
+    169.0999,
+    -44.7596
+   ],
+   [
+    169.0728,
+    -44.7972
+   ],
+   [
+    169.0598,
+    -44.8307
+   ],
+   [
+    169.0418,
+    -44.8495
+   ],
+   [
+    169.0181,
+    -44.8638
+   ],
+   [
+    169.0038,
+    -44.8813
+   ],
+   [
+    168.973,
+    -44.9156
+   ],
+   [
+    168.9687,
+    -44.9376
+   ],
+   [
+    168.9567,
+    -44.9545
+   ],
+   [
+    168.9588,
+    -44.9661
+   ],
+   [
+    168.9424,
+    -44.9805
+   ],
+   [
+    168.939,
+    -44.992
+   ],
+   [
+    168.9257,
+    -44.9959
+   ],
+   [
+    168.9095,
+    -44.9929
+   ],
+   [
+    168.8982,
+    -44.979
+   ],
+   [
+    168.885,
+    -44.9736
+   ],
+   [
+    168.8728,
+    -44.978
+   ],
+   [
+    168.8646,
+    -44.9732
+   ],
+   [
+    168.855,
+    -44.9819
+   ],
+   [
+    168.849,
+    -44.9774
+   ],
+   [
+    168.8512,
+    -44.9628
+   ],
+   [
+    168.8346,
+    -44.9409
+   ],
+   [
+    168.8512,
+    -44.9628
+   ],
+   [
+    168.8491,
+    -44.9773
+   ],
+   [
+    168.8578,
+    -44.9752
+   ],
+   [
+    168.8537,
+    -44.9778
+   ],
+   [
+    168.8377,
+    -44.982
+   ],
+   [
+    168.8266,
+    -44.9794
+   ],
+   [
+    168.815,
+    -44.9877
+   ],
+   [
+    168.8164,
+    -44.9809
+   ],
+   [
+    168.815,
+    -44.9877
+   ],
+   [
+    168.8042,
+    -44.9952
+   ],
+   [
+    168.7562,
+    -45.0018
+   ],
+   [
+    168.7317,
+    -45.0158
+   ],
+   [
+    168.7309,
+    -45.0208
+   ],
+   [
+    168.7272,
+    -45.0159
+   ],
+   [
+    168.7193,
+    -45.0165
+   ],
+   [
+    168.6806,
+    -45.0338
+   ],
+   [
+    168.661,
+    -45.0322
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 25356,
+    "duration_s": 1351,
+    "from": "Wanaka",
+    "to": "Cardrona"
+   },
+   {
+    "distance_m": 30625,
+    "duration_s": 2517,
+    "from": "Cardrona",
+    "to": "Arrowtown"
+   },
+   {
+    "distance_m": 6377,
+    "duration_s": 709,
+    "from": "Arrowtown",
+    "to": "Arrow Junction"
+   },
+   {
+    "distance_m": 4770,
+    "duration_s": 283,
+    "from": "Arrow Junction",
+    "to": "Lake Hayes"
+   },
+   {
+    "distance_m": 9860,
+    "duration_s": 668,
+    "from": "Lake Hayes",
+    "to": "Frankton"
+   },
+   {
+    "distance_m": 6829,
+    "duration_s": 573,
+    "from": "Frankton",
+    "to": "Queenstown"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "wanaka-and-queenstown",
+ "source_hash": "dbe27f81d75848dd",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Wānaka, Queenstown-Lakes District, Otago, 9305, New Zealand",
+  "label": "Wanaka",
+  "lat": -44.69417,
+  "lon": 169.13646,
+  "name": "Wanaka",
+  "osm": {
+   "id": 175803613,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Otago",
+   "detour_m": 0,
+   "geocoded_as": "Cardrona, Queenstown-Lakes District, Otago, New Zealand",
+   "lat": -44.88133,
+   "lon": 169.00377,
+   "name": "Cardrona",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 1682185770,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A small village with a historic hotel and a ski area nearby."
+  },
+  {
+   "area": "Otago",
+   "detour_m": 7275,
+   "geocoded_as": "Arrowtown, Queenstown-Lakes District, Otago, 9302, New Zealand",
+   "lat": -44.94056,
+   "lon": 168.83508,
+   "name": "Arrowtown",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 666995206,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A gold-rush town with a preserved main street and autumn colours."
+  },
+  {
+   "area": "Otago",
+   "detour_m": 1177,
+   "geocoded_as": "Arrow Junction, Queenstown-Lakes District, Otago, 9302, New Zealand",
+   "lat": -44.97773,
+   "lon": 168.85354,
+   "name": "Arrow Junction",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 13108535423,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A small settlement where the Crown Range road meets the Queenstown road."
+  },
+  {
+   "area": "Otago",
+   "detour_m": 1987,
+   "geocoded_as": "Lake Hayes, Arrowtown, Queenstown-Lakes District, Otago, New Zealand",
+   "lat": -44.98109,
+   "lon": 168.80843,
+   "name": "Lake Hayes",
+   "order": 4,
+   "osm": {
+    "class": "water",
+    "id": 8109260,
+    "kind": "lake",
+    "type": "way"
+   },
+   "why": "A calm lake near Queenstown, with a walking track around the shore."
+  },
+  {
+   "area": "Otago",
+   "detour_m": 1481,
+   "geocoded_as": "Frankton, Queenstown-Lakes District, Otago, 9349, New Zealand",
+   "lat": -45.02079,
+   "lon": 168.7311,
+   "name": "Frankton",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 175734085,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "why": "A lakeside suburb of Queenstown with the airport and a lake shore track."
+  }
+ ],
+ "suggested_page": "wanaka-to-queenstown-road-trip",
+ "supporting_queries": [
+  "places to stop between wanaka and queenstown",
+  "scenic drive from wanaka to queenstown",
+  "scenic route from wanaka to queenstown"
+ ],
+ "title": "Stops Between Wanaka and Queenstown | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:25:20+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-13T15:25:22+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

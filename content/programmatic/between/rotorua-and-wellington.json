@@ -1,0 +1,372 @@
+{
+ "best_season": "Summer is the easiest time to drive. In winter, the Desert Road can close for snow or ice.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Wellington, Wellington City, Wellington, 6011, New Zealand",
+  "label": "Wellington",
+  "lat": -41.2888,
+  "lon": 174.77721,
+  "name": "Wellington",
+  "osm": {
+   "id": 204648,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Rotorua, good stops are Taupo, Turangi, Waiouru, Taihape, Bulls and Otaki. Taupo comes first: a town on the north shore of a large lake, close to Huka Falls.",
+   "question": "What are the best stops between Rotorua and Wellington?"
+  },
+  {
+   "answer": "The most direct road route is about 451 km (280 mi), roughly 6 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 456 km (283 mi) and 6 h 25 min of driving.",
+   "question": "How long is the drive from Rotorua to Wellington?"
+  },
+  {
+   "answer": "On this route, Taihape is the stop closest to halfway, about 223 km (139 mi) from Rotorua by road.",
+   "question": "What is halfway between Rotorua and Wellington?"
+  },
+  {
+   "answer": "Taupo: A town on the north shore of a large lake, close to Huka Falls. Turangi: A small town at the south end of Lake Taupo, known for trout fishing. Waiouru: A town beside an army base and a national army museum.",
+   "question": "What is there to see between Rotorua and Wellington?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Rotorua to Wellington into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Rotorua to Wellington road trip?"
+  },
+  {
+   "answer": "Summer is the easiest time to drive. In winter, the Desert Road can close for snow or ice.",
+   "question": "When is the best time to drive from Rotorua to Wellington?"
+  }
+ ],
+ "h1": "Stops Between Rotorua and Wellington",
+ "intro": "The road from Rotorua to Wellington follows Lake Taupo and the Desert Road, then crosses the Rangitikei and Manawatu before the Kapiti Coast.",
+ "kind": "between",
+ "meta_description": "Stops Between Rotorua and Wellington: Taupo, Turangi, Waiouru and more. About 456 km with every stop, each leg mapped with drive times.",
+ "path": "/between/rotorua-and-wellington",
+ "plan": {
+  "interests": "Road trip with stops: Taupo, Turangi, Waiouru, Taihape",
+  "origin": "Rotorua",
+  "travel_mode": "drive",
+  "where": "Wellington"
+ },
+ "primary_query": "stops between rotorua and wellington",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 450791,
+  "direct_duration_s": 21941,
+  "distance_m": 456240,
+  "duration_s": 23066,
+  "geometry": [
+   [
+    176.2525,
+    -38.1359
+   ],
+   [
+    176.1437,
+    -38.2962
+   ],
+   [
+    176.0056,
+    -38.3488
+   ],
+   [
+    176.06,
+    -38.4337
+   ],
+   [
+    176.0244,
+    -38.583
+   ],
+   [
+    176.0696,
+    -38.6867
+   ],
+   [
+    176.0539,
+    -38.8523
+   ],
+   [
+    175.8984,
+    -38.9119
+   ],
+   [
+    175.809,
+    -38.9883
+   ],
+   [
+    175.8075,
+    -39.1075
+   ],
+   [
+    175.7265,
+    -39.239
+   ],
+   [
+    175.7411,
+    -39.3039
+   ],
+   [
+    175.6685,
+    -39.4784
+   ],
+   [
+    175.7984,
+    -39.6768
+   ],
+   [
+    175.8441,
+    -39.7324
+   ],
+   [
+    175.7813,
+    -39.8312
+   ],
+   [
+    175.5234,
+    -39.9665
+   ],
+   [
+    175.4179,
+    -40.0704
+   ],
+   [
+    175.3849,
+    -40.1745
+   ],
+   [
+    175.4243,
+    -40.2201
+   ],
+   [
+    175.2819,
+    -40.4811
+   ],
+   [
+    175.2651,
+    -40.566
+   ],
+   [
+    175.299,
+    -40.6105
+   ],
+   [
+    175.1474,
+    -40.7587
+   ],
+   [
+    174.9938,
+    -40.9138
+   ],
+   [
+    174.9289,
+    -41.105
+   ],
+   [
+    174.8388,
+    -41.1567
+   ],
+   [
+    174.7766,
+    -41.2893
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 81313,
+    "duration_s": 4074,
+    "from": "Rotorua",
+    "to": "Taupo"
+   },
+   {
+    "distance_m": 50195,
+    "duration_s": 3172,
+    "from": "Taupo",
+    "to": "Turangi"
+   },
+   {
+    "distance_m": 62829,
+    "duration_s": 3032,
+    "from": "Turangi",
+    "to": "Waiouru"
+   },
+   {
+    "distance_m": 28608,
+    "duration_s": 1346,
+    "from": "Waiouru",
+    "to": "Taihape"
+   },
+   {
+    "distance_m": 81429,
+    "duration_s": 3820,
+    "from": "Taihape",
+    "to": "Bulls"
+   },
+   {
+    "distance_m": 77208,
+    "duration_s": 4134,
+    "from": "Bulls",
+    "to": "Otaki"
+   },
+   {
+    "distance_m": 74656,
+    "duration_s": 3488,
+    "from": "Otaki",
+    "to": "Wellington"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "rotorua-and-wellington",
+ "source_hash": "6c1ccf4ef788550d",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Rotorua, Rotorua Lakes District, Bay of Plenty, New Zealand",
+  "label": "Rotorua",
+  "lat": -38.13607,
+  "lon": 176.25254,
+  "name": "Rotorua",
+  "osm": {
+   "id": 1447662046,
+   "type": "way"
+  }
+ },
+ "stops": [
+  {
+   "area": "Waikato",
+   "detour_m": 2434,
+   "geocoded_as": "Taupō, Taupō District, Waikato, 3377, New Zealand",
+   "lat": -38.68662,
+   "lon": 176.06948,
+   "name": "Taupo",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 53433945,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town on the north shore of a large lake, close to Huka Falls."
+  },
+  {
+   "area": "Waikato",
+   "detour_m": 772,
+   "geocoded_as": "Tūrangi, Taupō District, Waikato, 3334, New Zealand",
+   "lat": -38.98873,
+   "lon": 175.80895,
+   "name": "Turangi",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 281808775,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town at the south end of Lake Taupo, known for trout fishing."
+  },
+  {
+   "area": "Manawatū-Whanganui",
+   "detour_m": 0,
+   "geocoded_as": "Waiouru, Ruapehu District, Manawatū-Whanganui, 4825, New Zealand",
+   "lat": -39.47842,
+   "lon": 175.66854,
+   "name": "Waiouru",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 331660552,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A town beside an army base and a national army museum."
+  },
+  {
+   "area": "Manawatū-Whanganui",
+   "detour_m": 431,
+   "geocoded_as": "Taihape, Rangitīkei District, Manawatū-Whanganui, 4720, New Zealand",
+   "lat": -39.67669,
+   "lon": 175.79831,
+   "name": "Taihape",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 281138895,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town in the central North Island, known as the gumboot capital."
+  },
+  {
+   "area": "Manawatū-Whanganui",
+   "detour_m": 0,
+   "geocoded_as": "Bulls, Rangitīkei District, Manawatū-Whanganui, 4818, New Zealand",
+   "lat": -40.17454,
+   "lon": 175.3849,
+   "name": "Bulls",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 281129770,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town that likes puns, on the Rangitikei River."
+  },
+  {
+   "area": "Wellington",
+   "detour_m": 1812,
+   "geocoded_as": "Ōtaki, Kāpiti Coast District, Wellington, 5512, New Zealand",
+   "lat": -40.75854,
+   "lon": 175.14702,
+   "name": "Otaki",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 178431340,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town on the Kapiti Coast with a beach and a Maori heritage past."
+  }
+ ],
+ "suggested_page": "rotorua-to-wellington-road-trip",
+ "supporting_queries": [
+  "best stops between rotorua and wellington",
+  "road trip from rotorua to wellington",
+  "places to stop between rotorua and wellington",
+  "where to stop between rotorua and wellington"
+ ],
+ "title": "Stops Between Rotorua and Wellington | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:48:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-13T14:49:02+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

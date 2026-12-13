@@ -1,0 +1,192 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Seven Mile Beach, Hell, West Bay, Cayman Islands",
+   "lat": 19.34092,
+   "lon": -81.38163,
+   "name": "Seven Mile Beach",
+   "osm": {
+    "class": "natural",
+    "id": 80290184,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A long beach with calm water, hotels and condos."
+  },
+  {
+   "area": "",
+   "geocoded_as": "George Town, Cayman Islands",
+   "lat": 19.29535,
+   "lon": -81.38078,
+   "name": "George Town",
+   "osm": {
+    "class": "boundary",
+    "id": 13777970,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The capital, with a cruise port, a museum and a waterfront."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Rum Point, North Side, Cayman Islands",
+   "lat": 19.37297,
+   "lon": -81.27142,
+   "name": "Rum Point",
+   "osm": {
+    "class": "natural",
+    "id": 237655016,
+    "kind": "cape",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A beach on the north side with shallow water for children."
+  },
+  {
+   "area": "",
+   "geocoded_as": "East End, Cayman Islands",
+   "lat": 19.29868,
+   "lon": -81.1073,
+   "name": "East End",
+   "osm": {
+    "class": "boundary",
+    "id": 13777968,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A quiet district on the east side of Grand Cayman, with a lighthouse."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bodden Town, KY1-1105, Cayman Islands",
+   "lat": 19.27483,
+   "lon": -81.25398,
+   "name": "Bodden Town",
+   "osm": {
+    "class": "boundary",
+    "id": 13777969,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A historic settlement on the south coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cayman Brac, Sister Islands, KY2-2400, Cayman Islands",
+   "lat": 19.71989,
+   "lon": -79.79314,
+   "name": "Cayman Brac",
+   "osm": {
+    "class": "place",
+    "id": 65740169,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A Sister Island with a limestone bluff and caves."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Little Cayman, Sister Islands, Cayman Islands",
+   "lat": 19.68533,
+   "lon": -80.04778,
+   "name": "Little Cayman",
+   "osm": {
+    "class": "place",
+    "id": 25779127,
+    "kind": "island",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A small island with a quiet settlement and a famous reef."
+  }
+ ],
+ "best_season": "December to April is the driest and most popular. Summer is hotter, with more rain, and hurricane season runs June to November.",
+ "country": "Cayman Islands",
+ "country_codes": [
+  "ky"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Cayman Islands",
+ "faqs": [
+  {
+   "answer": "For families with kids, start with Seven Mile Beach: a long beach with calm water, hotels and condos. Other good areas are George Town, Rum Point, East End, Bodden Town, Cayman Brac and Little Cayman.",
+   "question": "What is the best area to stay in Cayman Islands with kids?"
+  },
+  {
+   "answer": "The areas on this page are Seven Mile Beach, George Town, Rum Point, East End, Bodden Town and Cayman Brac. Each one is on the map above with a note on why it fits families with kids.",
+   "question": "Best place to stay in Cayman Islands with kids?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 173 km (107 mi) apart, between George Town and Cayman Brac. Seven Mile Beach and George Town are the closest pair, about 5 km apart.",
+   "question": "How far apart are these areas in Cayman Islands?"
+  },
+  {
+   "answer": "December to April is the driest and most popular. Summer is hotter, with more rain, and hurricane season runs June to November.",
+   "question": "When is the best time to visit Cayman Islands?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cayman Islands plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cayman Islands?"
+  }
+ ],
+ "h1": "Where to Stay in Cayman Islands with Kids",
+ "hotels": [],
+ "intro": "Most families stay on Grand Cayman, around Seven Mile Beach, while the Sister Islands are quieter and more remote. These are the common bases.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Cayman Islands with Kids: Seven Mile Beach, George Town, Rum Point and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/cayman-islands-with-kids",
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Cayman Islands",
+  "who": "Family with kids"
+ },
+ "primary_query": "where to stay in cayman islands with kids",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "cayman-islands-with-kids",
+ "source_hash": "90789b0da55b06a2",
+ "suggested_page": "where-to-stay-in-cayman-islands-with-kids",
+ "supporting_queries": [
+  "best place to stay in cayman islands with kids",
+  "best area to stay in cayman islands with kids"
+ ],
+ "title": "Where to Stay in Cayman Islands with Kids | TripAssembler",
+ "verification": {
+  "area_count": 7,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:51:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   19.0620619,
+   19.9573759,
+   -81.6313748,
+   -79.5110954
+  ],
+  "region_query": "Cayman Islands",
+  "status": "verified"
+ }
+}

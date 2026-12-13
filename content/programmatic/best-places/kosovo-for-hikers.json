@@ -1,0 +1,187 @@
+{
+ "best_season": "June to September is best for the mountains. Snow can stay on high trails into early summer.",
+ "country": "Kosovo",
+ "country_codes": [
+  "xk"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Kosovo",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Rugova Canyon, Peja, Brezovica, Gjeravica, Prizren, Mirusha Waterfalls and Gadime Cave. Rugova Canyon comes first: a deep gorge near Peja, with climbing routes and trails.",
+   "question": "What are the best hikes in Kosovo?"
+  },
+  {
+   "answer": "For hiking, start with Peja, Brezovica and Prizren. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to hike in Kosovo?"
+  },
+  {
+   "answer": "June to September is best for the mountains. Snow can stay on high trails into early summer.",
+   "question": "When is the best time to visit Kosovo for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 109 km (68 mi) apart, between Gjeravica and Mirusha Waterfalls. Rugova Canyon and Peja are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kosovo?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kosovo plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kosovo for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Kosovo",
+ "intro": "Kosovo's hiking is mostly in the Accursed Mountains (Bjeshkët e Nemuna) and the Sharr range, with gorges and lakes. Go with a local guide in remote areas.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Kosovo: Rugova Canyon, Peja, Brezovica and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kosovo-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Rugova, Shtupeq i Vogël, Municipality of Peja, District of Peja, 30000, Kosovo",
+   "lat": 42.66352,
+   "lon": 20.20866,
+   "name": "Rugova Canyon",
+   "osm": {
+    "class": "natural",
+    "id": 4275618419,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A deep gorge near Peja, with climbing routes and trails."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Pejë, Municipality of Peja, District of Peja, 39000, Kosovo",
+   "lat": 42.6594,
+   "lon": 20.28858,
+   "name": "Peja",
+   "osm": {
+    "class": "place",
+    "id": 3075195901,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A town at the foot of the Accursed Mountains."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Brezovica, Municipality of Štrpce, District of Ferizaj, 73000, Kosovo",
+   "lat": 42.22033,
+   "lon": 21.0051,
+   "name": "Brezovica",
+   "osm": {
+    "class": "place",
+    "id": 4333166547,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A ski area in the Sharr Mountains, with summer walks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gjeravica, Municipality of Junik, District of Gjakova, 51050, Kosovo",
+   "lat": 42.53294,
+   "lon": 20.14056,
+   "name": "Gjeravica",
+   "osm": {
+    "class": "natural",
+    "id": 26862768,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The highest peak in Kosovo, in the Accursed Mountains."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Prizren, Municipality of Prizren, District of Prizren, 20080, Kosovo",
+   "lat": 42.21302,
+   "lon": 20.73633,
+   "name": "Prizren",
+   "osm": {
+    "class": "place",
+    "id": 150906142,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A historic town with a hillside fortress."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mirusha, Gjilan, Municipality of Gjilan / Gnjilane, District of Gjilan, Kosovo",
+   "lat": 42.46579,
+   "lon": 21.46593,
+   "name": "Mirusha Waterfalls",
+   "osm": {
+    "class": "waterway",
+    "id": 1210979526,
+    "kind": "stream",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A set of waterfalls in a canyon near Malishevë."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gadime, Llugaxhi, Municipality of Lipljan, District of Prishtina, Kosovo",
+   "lat": 42.47635,
+   "lon": 21.19548,
+   "name": "Gadime Cave",
+   "osm": {
+    "class": "waterway",
+    "id": 8388196,
+    "kind": "stream",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A limestone cave in central Kosovo."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Kosovo"
+ },
+ "primary_query": "best hikes in kosovo",
+ "query_source": "autocomplete",
+ "region": "Kosovo",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "kosovo-for-hikers",
+ "source_hash": "f904c0f8dc0c50bb",
+ "suggested_page": "best-places-to-visit-in-kosovo-for-hikers",
+ "supporting_queries": [
+  "best places to hike in kosovo"
+ ],
+ "title": "Best Hikes in Kosovo | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:11:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   41.8576408,
+   43.2733306,
+   20.0142844,
+   21.7899366
+  ],
+  "region_query": "Kosovo",
+  "status": "verified"
+ }
+}

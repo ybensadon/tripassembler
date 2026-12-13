@@ -1,0 +1,398 @@
+{
+ "best_season": "Summer is the easiest time to drive. In winter the Napier-Taupo road can have frost and snow on its high sections.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Napier City, Hawke's Bay, New Zealand",
+  "label": "Napier",
+  "lat": -39.49021,
+  "lon": 176.91784,
+  "name": "Napier",
+  "osm": {
+   "id": 2731991,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Taupo, good stops are Huka Falls, Rangitaiki, Waipunga Falls, Eskdale and Bay View. Huka Falls comes first: a wide river squeezing into a narrow rocky channel on the Waikato River.",
+   "question": "What are the best stops between Taupo and Napier?"
+  },
+  {
+   "answer": "The most direct road route is about 142 km (88 mi), roughly 2 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 157 km (98 mi) and 2 h 30 min of driving.",
+   "question": "How long is the drive from Taupo to Napier?"
+  },
+  {
+   "answer": "On this route, Waipunga Falls is the stop closest to halfway, about 68 km (42 mi) from Taupo by road.",
+   "question": "What is halfway between Taupo and Napier?"
+  },
+  {
+   "answer": "Huka Falls: A wide river squeezing into a narrow rocky channel on the Waikato River. Rangitaiki: A small settlement on the plateau, with a roadside cafe. Waipunga Falls: A series of waterfalls with a lookout beside the highway.",
+   "question": "What is there to see between Taupo and Napier?"
+  },
+  {
+   "answer": "Summer is the easiest time to drive. In winter the Napier-Taupo road can have frost and snow on its high sections.",
+   "question": "When is the best time to drive from Taupo to Napier?"
+  },
+  {
+   "answer": "Yes. Start from Taupo, set Napier as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Taupo to Napier road trip?"
+  }
+ ],
+ "h1": "Stops Between Taupo and Napier",
+ "intro": "The Napier-Taupo road climbs through forest and open volcanic plateau before descending into Hawke's Bay, with a few waterfalls and roadside stops.",
+ "kind": "between",
+ "meta_description": "Stops Between Taupo and Napier: Huka Falls, Rangitaiki, Waipunga Falls and more. About 157 km with every stop, each leg mapped with drive times.",
+ "path": "/between/taupo-and-napier",
+ "plan": {
+  "interests": "Road trip with stops: Huka Falls, Rangitaiki, Waipunga Falls, Eskdale",
+  "origin": "Taupo",
+  "travel_mode": "drive",
+  "where": "Napier"
+ },
+ "primary_query": "stops between taupo and napier",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Te Pohue",
+   "reason": "detour 432 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 141983,
+  "direct_duration_s": 7784,
+  "distance_m": 157250,
+  "duration_s": 8988,
+  "geometry": [
+   [
+    176.0696,
+    -38.6867
+   ],
+   [
+    176.0888,
+    -38.6492
+   ],
+   [
+    176.0893,
+    -38.6264
+   ],
+   [
+    176.0998,
+    -38.6232
+   ],
+   [
+    176.1012,
+    -38.6648
+   ],
+   [
+    176.1169,
+    -38.6768
+   ],
+   [
+    176.1121,
+    -38.7042
+   ],
+   [
+    176.1644,
+    -38.7177
+   ],
+   [
+    176.2345,
+    -38.7812
+   ],
+   [
+    176.2814,
+    -38.8404
+   ],
+   [
+    176.3072,
+    -38.8569
+   ],
+   [
+    176.3677,
+    -38.8751
+   ],
+   [
+    176.4046,
+    -38.8871
+   ],
+   [
+    176.4254,
+    -38.904
+   ],
+   [
+    176.4608,
+    -38.9112
+   ],
+   [
+    176.522,
+    -38.9559
+   ],
+   [
+    176.541,
+    -38.9983
+   ],
+   [
+    176.5712,
+    -39.0233
+   ],
+   [
+    176.5786,
+    -39.0548
+   ],
+   [
+    176.5911,
+    -39.0614
+   ],
+   [
+    176.568,
+    -39.1121
+   ],
+   [
+    176.5811,
+    -39.1098
+   ],
+   [
+    176.6028,
+    -39.1207
+   ],
+   [
+    176.6021,
+    -39.148
+   ],
+   [
+    176.6153,
+    -39.1673
+   ],
+   [
+    176.6942,
+    -39.2165
+   ],
+   [
+    176.6821,
+    -39.2495
+   ],
+   [
+    176.7097,
+    -39.2823
+   ],
+   [
+    176.7087,
+    -39.3033
+   ],
+   [
+    176.7323,
+    -39.3161
+   ],
+   [
+    176.7461,
+    -39.3425
+   ],
+   [
+    176.7876,
+    -39.3501
+   ],
+   [
+    176.7863,
+    -39.363
+   ],
+   [
+    176.8366,
+    -39.3928
+   ],
+   [
+    176.8528,
+    -39.3972
+   ],
+   [
+    176.8561,
+    -39.4156
+   ],
+   [
+    176.8659,
+    -39.4195
+   ],
+   [
+    176.8743,
+    -39.4961
+   ],
+   [
+    176.9179,
+    -39.4903
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 5335,
+    "duration_s": 533,
+    "from": "Taupo",
+    "to": "Huka Falls"
+   },
+   {
+    "distance_m": 44897,
+    "duration_s": 2203,
+    "from": "Huka Falls",
+    "to": "Rangitaiki"
+   },
+   {
+    "distance_m": 17557,
+    "duration_s": 995,
+    "from": "Rangitaiki",
+    "to": "Waipunga Falls"
+   },
+   {
+    "distance_m": 71264,
+    "duration_s": 4115,
+    "from": "Waipunga Falls",
+    "to": "Eskdale"
+   },
+   {
+    "distance_m": 5177,
+    "duration_s": 295,
+    "from": "Eskdale",
+    "to": "Bay View"
+   },
+   {
+    "distance_m": 13021,
+    "duration_s": 848,
+    "from": "Bay View",
+    "to": "Napier"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "taupo-and-napier",
+ "source_hash": "830f6a344b6644d7",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Taupō, Taupō District, Waikato, 3377, New Zealand",
+  "label": "Taupo",
+  "lat": -38.68662,
+  "lon": 176.06948,
+  "name": "Taupo",
+  "osm": {
+   "id": 53433945,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Waikato",
+   "detour_m": 14161,
+   "geocoded_as": "Huka Falls, Taupō District, Waikato, 3332, New Zealand",
+   "lat": -38.64875,
+   "lon": 176.08992,
+   "name": "Huka Falls",
+   "order": 1,
+   "osm": {
+    "class": "waterway",
+    "id": 1116388808,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "why": "A wide river squeezing into a narrow rocky channel on the Waikato River."
+  },
+  {
+   "area": "Bay of Plenty",
+   "detour_m": 529,
+   "geocoded_as": "Rangitaiki, Taupō District, Bay of Plenty, New Zealand",
+   "lat": -38.87396,
+   "lon": 176.3665,
+   "name": "Rangitaiki",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 1939340254,
+    "kind": "locality",
+    "type": "node"
+   },
+   "why": "A small settlement on the plateau, with a roadside cafe."
+  },
+  {
+   "area": "Hawke's Bay",
+   "detour_m": 619,
+   "geocoded_as": "Waipunga Falls, Taupō District, Hawke's Bay, New Zealand",
+   "lat": -38.95575,
+   "lon": 176.52348,
+   "name": "Waipunga Falls",
+   "order": 3,
+   "osm": {
+    "class": "waterway",
+    "id": 1063574488,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "why": "A series of waterfalls with a lookout beside the highway."
+  },
+  {
+   "area": "Hawke's Bay",
+   "detour_m": 0,
+   "geocoded_as": "Eskdale, Hastings District, Hawke's Bay, New Zealand",
+   "lat": -39.39565,
+   "lon": 176.8359,
+   "name": "Eskdale",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 1449416740,
+    "kind": "hamlet",
+    "type": "way"
+   },
+   "why": "A small settlement on the Esk River valley, close to Napier."
+  },
+  {
+   "area": "Hawke's Bay",
+   "detour_m": 0,
+   "geocoded_as": "Bay View, Hawke's Bay, 4104, New Zealand",
+   "lat": -39.41972,
+   "lon": 176.86642,
+   "name": "Bay View",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 1449416738,
+    "kind": "town",
+    "type": "way"
+   },
+   "why": "A coastal settlement north of Napier."
+  }
+ ],
+ "suggested_page": "taupo-to-napier-road-trip",
+ "supporting_queries": [
+  "best stops between taupo and napier",
+  "places to stop between taupo and napier",
+  "where to stop between taupo and napier"
+ ],
+ "title": "Stops Between Taupo and Napier | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T14:50:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-13T14:50:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

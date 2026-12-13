@@ -1,0 +1,187 @@
+{
+ "best_season": "October to April is the best for hiking. Summer is very hot, especially in the Negev and by the Dead Sea.",
+ "country": "Israel",
+ "country_codes": [
+  "il"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Israel",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Ein Gedi, Masada, Ramon Crater, Mount Meron, Banias Nature Reserve, Jerusalem and Mount Carmel. Ein Gedi comes first: a nature reserve with waterfalls and pools near the Dead Sea.",
+   "question": "What are the best hikes in Israel?"
+  },
+  {
+   "answer": "For hiking, start with Ein Gedi and Jerusalem. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Israel?"
+  },
+  {
+   "answer": "October to April is the best for hiking. Summer is very hot, especially in the Negev and by the Dead Sea.",
+   "question": "When is the best time to visit Israel for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 306 km (190 mi) apart, between Ramon Crater and Banias Nature Reserve. Ein Gedi and Masada are the closest pair, about 14 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Israel?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Israel plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Israel for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Israel",
+ "intro": "Israel's hiking runs from desert canyons to Galilee streams and the Israel National Trail. Some areas are near sensitive borders, so check local conditions and advice first.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Israel: Ein Gedi, Masada, Ramon Crater and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/israel-for-hikers",
+ "places": [
+  {
+   "area": "South District",
+   "geocoded_as": "Ein Gedi Nature Reserve, Tamar Regional Council, Beersheba Subdistrict, South District, Israel",
+   "lat": 31.44466,
+   "lon": 35.37324,
+   "name": "Ein Gedi",
+   "osm": {
+    "class": "boundary",
+    "id": 6076332,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A nature reserve with waterfalls and pools near the Dead Sea."
+  },
+  {
+   "area": "South District",
+   "geocoded_as": "Masada, Snake Path, Tamar Regional Council, Beersheba Subdistrict, South District, Israel",
+   "lat": 31.31564,
+   "lon": 35.35389,
+   "name": "Masada",
+   "osm": {
+    "class": "historic",
+    "id": 32231475,
+    "kind": "archaeological_site",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "An ancient fortress on a cliff, climbed on the snake path at sunrise."
+  },
+  {
+   "area": "South District",
+   "geocoded_as": "Ramon Crater, Beersheba Subdistrict, South District, Israel",
+   "lat": 30.59002,
+   "lon": 34.80281,
+   "name": "Ramon Crater",
+   "osm": {
+    "class": "natural",
+    "id": 484922456,
+    "kind": "valley",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A huge erosion crater in the Negev, with trails and lookouts."
+  },
+  {
+   "area": "North District",
+   "geocoded_as": "Mount Meron, Merom HaGalil Regional Council, Safed Subdistrict, North District, Israel",
+   "lat": 32.99778,
+   "lon": 35.41373,
+   "name": "Mount Meron",
+   "osm": {
+    "class": "natural",
+    "id": 275295939,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A high mountain in the Galilee with forest trails."
+  },
+  {
+   "area": "North District",
+   "geocoded_as": "Banias waterfall, Galil Elyon Regional Council, Safed Subdistrict, North District, Israel",
+   "lat": 33.24096,
+   "lon": 35.68188,
+   "name": "Banias Nature Reserve",
+   "osm": {
+    "class": "waterway",
+    "id": 3446420753,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A reserve with a waterfall and a stream in the north."
+  },
+  {
+   "area": "Jerusalem District",
+   "geocoded_as": "Jerusalem, Jerusalem Subdistrict, Jerusalem District, Israel",
+   "lat": 31.77885,
+   "lon": 35.22579,
+   "name": "Jerusalem",
+   "osm": {
+    "class": "boundary",
+    "id": 1381350,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A walled old city with hill paths nearby."
+  },
+  {
+   "area": "Haifa District",
+   "geocoded_as": "Mount Carmel, Haifa Subdistrict, Haifa District, 3682216, Israel",
+   "lat": 32.72327,
+   "lon": 35.04014,
+   "name": "Mount Carmel",
+   "osm": {
+    "class": "natural",
+    "id": 14074570133,
+    "kind": "mountain_range",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A coastal mountain range near Haifa with forest trails."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Israel"
+ },
+ "primary_query": "best hikes in israel",
+ "query_source": "autocomplete",
+ "region": "Israel",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "israel-for-hikers",
+ "source_hash": "295d92e7d020ff2d",
+ "suggested_page": "best-places-to-visit-in-israel-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in israel"
+ ],
+ "title": "Best Hikes in Israel | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:12:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   29.4533796,
+   33.3356317,
+   34.2674994,
+   35.8950234
+  ],
+  "region_query": "Israel",
+  "status": "verified"
+ }
+}

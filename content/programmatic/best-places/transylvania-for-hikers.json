@@ -1,0 +1,155 @@
+{
+ "best_season": "June to September is best. Snow can stay on high trails into early summer, and brown bears live in the mountains.",
+ "country": "Romania",
+ "country_codes": [
+  "ro"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Transylvania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 4 places: Brașov, Bran, Sibiu and Făgăraș Mountains. Brașov comes first: a medieval city at the foot of Mount Tâmpa, with trails.",
+   "question": "What are the best hikes in Transylvania?"
+  },
+  {
+   "answer": "For hiking, start with Brașov and Sibiu. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Transylvania?"
+  },
+  {
+   "answer": "June to September is best. Snow can stay on high trails into early summer, and brown bears live in the mountains.",
+   "question": "When is the best time to visit Transylvania for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 216 km (134 mi) apart, between Bran and Făgăraș Mountains. Brașov and Făgăraș Mountains are the closest pair, about 38 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Transylvania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Transylvania plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Transylvania for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Transylvania",
+ "intro": "Transylvania's mountains, the Carpathians, have ridges, lakes and old villages. Bears live in the forests, so check local advice and use marked routes.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Transylvania: Brașov, Bran, Sibiu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/transylvania-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Brașov, Romania",
+   "lat": 45.78602,
+   "lon": 25.15407,
+   "name": "Brașov",
+   "osm": {
+    "class": "boundary",
+    "id": 2248612,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A medieval city at the foot of Mount Tâmpa, with trails."
+  },
+  {
+   "area": "Bistrița-Năsăud",
+   "geocoded_as": "Bran, Zagra, Bistrița-Năsăud, Romania",
+   "lat": 47.51591,
+   "lon": 24.26988,
+   "name": "Bran",
+   "osm": {
+    "class": "natural",
+    "id": 6649388324,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A village with a hilltop castle in the mountains."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sibiu, Romania",
+   "lat": 45.79739,
+   "lon": 24.15192,
+   "name": "Sibiu",
+   "osm": {
+    "class": "boundary",
+    "id": 9846497,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A city with a historic centre, near the Făgăraș mountains."
+  },
+  {
+   "area": "Argeș",
+   "geocoded_as": "Făgăraș Mountains, Arefu, Argeș, Romania",
+   "lat": 45.60222,
+   "lon": 24.73406,
+   "name": "Făgăraș Mountains",
+   "osm": {
+    "class": "natural",
+    "id": 9855861860,
+    "kind": "mountain_range",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The highest range in Romania, with high routes."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Transylvania, Romania"
+ },
+ "primary_query": "best hikes in transylvania",
+ "query_source": "autocomplete",
+ "region": "Transylvania",
+ "rejected_candidates": [
+  {
+   "name": "Piatra Craiului National Park",
+   "reason": "outside region bbox"
+  },
+  {
+   "name": "Bucegi Mountains",
+   "reason": "not a place (highway=residential)"
+  },
+  {
+   "name": "Sinaia",
+   "reason": "outside region bbox"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "transylvania-for-hikers",
+ "source_hash": "d6bc0d1dc88d6d0b",
+ "suggested_page": "best-places-to-visit-in-transylvania-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in transylvania"
+ ],
+ "title": "Best Hikes in Transylvania | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:13:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 4,
+  "reasons": [],
+  "region_bbox": [
+   45.5971623,
+   47.5971623,
+   23.3740295,
+   25.3740295
+  ],
+  "region_query": "Transylvania",
+  "status": "verified"
+ }
+}

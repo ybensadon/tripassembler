@@ -1,0 +1,177 @@
+{
+ "best_season": "November to April is the dry season and best for hiking. May to October brings afternoon rain.",
+ "country": "El Salvador",
+ "country_codes": [
+  "sv"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "El Salvador",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Santa Ana Volcano, Izalco Volcano, Cerro Verde National Park, El Boquerón National Park, Juayúa and El Imposible National Park. Santa Ana Volcano comes first: the highest volcano in the country, with a crater lake at the top.",
+   "question": "What are the best hikes in El Salvador?"
+  },
+  {
+   "answer": "For hiking, start with Juayúa. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in El Salvador?"
+  },
+  {
+   "answer": "November to April is the dry season and best for hiking. May to October brings afternoon rain.",
+   "question": "When is the best time to visit El Salvador for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 72 km (45 mi) apart, between El Boquerón National Park and El Imposible National Park. Izalco Volcano and Cerro Verde National Park are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in El Salvador?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom El Salvador plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to El Salvador for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in El Salvador",
+ "intro": "El Salvador's hiking runs from volcano craters to cloud forest and coffee villages, with a coast of surf beaches at the end of the day. Take water and check local advice for volcano access.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in El Salvador: Santa Ana Volcano, Izalco Volcano and more, with why each fits, a map and when to go.",
+ "path": "/best-places/el-salvador-for-hikers",
+ "places": [
+  {
+   "area": "Santa Ana",
+   "geocoded_as": "Volcán de Santa Ana, Santa Ana, Santa Ana Centro, Santa Ana, 0503, El Salvador",
+   "lat": 13.85142,
+   "lon": -89.62902,
+   "name": "Santa Ana Volcano",
+   "osm": {
+    "class": "natural",
+    "id": 2601778558,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The highest volcano in the country, with a crater lake at the top."
+  },
+  {
+   "area": "Sonsonate",
+   "geocoded_as": "Volcán de Izalco, Izalco, Sonsonate Este, Sonsonate, 0503, El Salvador",
+   "lat": 13.81393,
+   "lon": -89.6325,
+   "name": "Izalco Volcano",
+   "osm": {
+    "class": "natural",
+    "id": 267127808,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A cone-shaped volcano with a steep trail."
+  },
+  {
+   "area": "Santa Ana",
+   "geocoded_as": "Cerro Verde, Santa Ana, Santa Ana Centro, Santa Ana, 0503, El Salvador",
+   "lat": 13.82642,
+   "lon": -89.62258,
+   "name": "Cerro Verde National Park",
+   "osm": {
+    "class": "natural",
+    "id": 9934663154,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A park with trails and views of three volcanoes."
+  },
+  {
+   "area": "La Libertad",
+   "geocoded_as": "El Boqueron National Park, Ojo de Agua El Pino, Cantón El Progreso, Santa Tecla, La Libertad Sur, La Libertad, El Salvador",
+   "lat": 13.73497,
+   "lon": -89.2795,
+   "name": "El Boquerón National Park",
+   "osm": {
+    "class": "natural",
+    "id": 199426776,
+    "kind": "wood",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A crater park near San Salvador, with a rim trail."
+  },
+  {
+   "area": "Sonsonate",
+   "geocoded_as": "Juayúa, Sonsonate Norte, Sonsonate, 2307, El Salvador",
+   "lat": 13.84323,
+   "lon": -89.74647,
+   "name": "Juayúa",
+   "osm": {
+    "class": "boundary",
+    "id": 6955011,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A hill town on the Ruta de las Flores, with waterfalls nearby."
+  },
+  {
+   "area": "Ahuachapán",
+   "geocoded_as": "Parque Nacional El Imposible, San Francisco Menéndez, Ahuachapán Sur, Ahuachapán, El Salvador",
+   "lat": 13.83074,
+   "lon": -89.93929,
+   "name": "El Imposible National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 1084146558,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A cloud forest reserve in the south-west."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "El Salvador"
+ },
+ "primary_query": "best hikes in el salvador",
+ "query_source": "autocomplete",
+ "region": "El Salvador",
+ "rejected_candidates": [
+  {
+   "name": "Ruta de las Flores",
+   "reason": "not a place (highway=secondary)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "el-salvador-for-hikers",
+ "source_hash": "a7ddf022f6986774",
+ "suggested_page": "best-places-to-visit-in-el-salvador-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in el salvador"
+ ],
+ "title": "Best Hikes in El Salvador | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:02:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   12.9518017,
+   14.4510488,
+   -90.2209042,
+   -87.5971467
+  ],
+  "region_query": "El Salvador",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "best_season": "December is cool and comfortable. Cairo and Luxor have mild days, Aswan and the Red Sea are warm, and nights can be cold in the desert.",
+ "country": "Egypt",
+ "country_codes": [
+  "eg"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Egypt",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Cairo, Luxor, Aswan, Abu Simbel, Hurghada, Siwa Oasis and Alexandria. Cairo comes first: the capital, with the pyramids of Giza and the Egyptian Museum.",
+   "question": "What are the best places to visit in Egypt in December?"
+  },
+  {
+   "answer": "For in December, start with Cairo, Luxor, Aswan, Hurghada and Siwa Oasis. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Egypt in December?"
+  },
+  {
+   "answer": "December is cool and comfortable. Cairo and Luxor have mild days, Aswan and the Red Sea are warm, and nights can be cold in the desert.",
+   "question": "What is Egypt like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,000 km (622 mi) apart, between Abu Simbel and Alexandria. Luxor and Aswan are the closest pair, about 181 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Egypt?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Egypt plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Egypt in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Egypt in December",
+ "intro": "December is a popular month for Egypt, with pleasant temperatures for Cairo, Luxor and the Nile. It is busy around Christmas and New Year.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Egypt in December: Cairo, Luxor, Aswan and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/egypt-in-december",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Cairo, Egypt",
+   "lat": 30.04439,
+   "lon": 31.23573,
+   "name": "Cairo",
+   "osm": {
+    "class": "place",
+    "id": 5466227,
+    "kind": "city",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with the pyramids of Giza and the Egyptian Museum."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Luxor, 85951, Egypt",
+   "lat": 25.7021,
+   "lon": 32.64719,
+   "name": "Luxor",
+   "osm": {
+    "class": "place",
+    "id": 1667671370,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A city on the Nile, with the Valley of the Kings and Karnak."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Aswan, 81511, Egypt",
+   "lat": 24.09107,
+   "lon": 32.89731,
+   "name": "Aswan",
+   "osm": {
+    "class": "place",
+    "id": 1667671341,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A southern city with a Nile boat trip and temples."
+  },
+  {
+   "area": "Aswan",
+   "geocoded_as": "Abu Simbel Temples, Al Maabd Street, Abu Simbel City, Aswan, 81525, Egypt",
+   "lat": 22.33712,
+   "lon": 31.6258,
+   "name": "Abu Simbel",
+   "osm": {
+    "class": "historic",
+    "id": 594065767,
+    "kind": "archaeological_site",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Rock temples carved into a cliff beside Lake Nasser."
+  },
+  {
+   "area": "Red Sea",
+   "geocoded_as": "Hurghada, Red Sea, 84512, Egypt",
+   "lat": 27.22256,
+   "lon": 33.83071,
+   "name": "Hurghada",
+   "osm": {
+    "class": "place",
+    "id": 27084072,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A Red Sea resort town with diving and snorkelling."
+  },
+  {
+   "area": "Matruh",
+   "geocoded_as": "Siwa Oasis, Matruh, Egypt",
+   "lat": 29.20347,
+   "lon": 25.51923,
+   "name": "Siwa Oasis",
+   "osm": {
+    "class": "place",
+    "id": 324629407,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A remote oasis with palm groves and salt lakes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Alexandria, 21519, Egypt",
+   "lat": 31.19918,
+   "lon": 29.89517,
+   "name": "Alexandria",
+   "osm": {
+    "class": "place",
+    "id": 27565020,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A Mediterranean port city with a library and a seafront."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Egypt"
+ },
+ "primary_query": "best places to visit in egypt in december",
+ "query_source": "autocomplete",
+ "region": "Egypt",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "egypt-in-december",
+ "source_hash": "486b933fd4eb19f8",
+ "suggested_page": "best-places-to-visit-in-egypt-in-december",
+ "supporting_queries": [
+  "where to go in egypt in december"
+ ],
+ "title": "Best Places to Visit in Egypt in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:12:11+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   21.9936018,
+   31.8330854,
+   24.6499112,
+   37.1153517
+  ],
+  "region_query": "Egypt",
+  "status": "verified"
+ }
+}

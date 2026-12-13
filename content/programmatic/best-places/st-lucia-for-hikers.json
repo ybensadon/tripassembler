@@ -1,0 +1,177 @@
+{
+ "best_season": "December to April is drier and better for hiking. Trails can be muddy and steep in the wet season.",
+ "country": "Saint Lucia",
+ "country_codes": [
+  "lc"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "St Lucia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Gros Piton, Petit Piton, Piton Flore, Tet Paul Nature Trail, Fond Doux and Anse La Raye Waterfall. Gros Piton comes first: a steep climb to the top of one of the twin peaks.",
+   "question": "What are the best hikes in St Lucia?"
+  },
+  {
+   "answer": "For hiking, start with Anse La Raye Waterfall. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in St Lucia?"
+  },
+  {
+   "answer": "December to April is drier and better for hiking. Trails can be muddy and steep in the wet season.",
+   "question": "When is the best time to visit St Lucia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 22 km (13 mi) apart, between Gros Piton and Piton Flore. Tet Paul Nature Trail and Fond Doux are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in St Lucia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom St Lucia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to St Lucia for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in St Lucia",
+ "intro": "St Lucia's hiking is in the rainforest and on volcanic peaks, including the two Pitons. Many routes require a local guide.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in St Lucia: Gros Piton, Petit Piton, Piton Flore and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/st-lucia-for-hikers",
+ "places": [
+  {
+   "area": "Soufrière",
+   "geocoded_as": "Gros Piton, Soufrière, LC10 101, Saint Lucia",
+   "lat": 13.81014,
+   "lon": -61.06568,
+   "name": "Gros Piton",
+   "osm": {
+    "class": "natural",
+    "id": 1675449859,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A steep climb to the top of one of the twin peaks."
+  },
+  {
+   "area": "Soufrière",
+   "geocoded_as": "Petit Piton, Soufrière, LC00 124, Saint Lucia",
+   "lat": 13.83391,
+   "lon": -61.06404,
+   "name": "Petit Piton",
+   "osm": {
+    "class": "natural",
+    "id": 2123741494,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A short, very steep climb that suits experienced hikers."
+  },
+  {
+   "area": "Gros Islet",
+   "geocoded_as": "Piton Flore, Gros Islet, LC06 201, Saint Lucia",
+   "lat": 13.96458,
+   "lon": -60.9447,
+   "name": "Piton Flore",
+   "osm": {
+    "class": "natural",
+    "id": 6322821580,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A trail through the forest with views."
+  },
+  {
+   "area": "Soufrière",
+   "geocoded_as": "Tet Paul Nature trail, Chateau Bel Air, Soufrière, LC10 101, Saint Lucia",
+   "lat": 13.81996,
+   "lon": -61.05499,
+   "name": "Tet Paul Nature Trail",
+   "osm": {
+    "class": "leisure",
+    "id": 5241056829,
+    "kind": "nature_reserve",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A short trail with views of the Pitons."
+  },
+  {
+   "area": "Soufrière",
+   "geocoded_as": "Fond Doux, Soufrière, LC10 101, Saint Lucia",
+   "lat": 13.8195,
+   "lon": -61.05942,
+   "name": "Fond Doux",
+   "osm": {
+    "class": "natural",
+    "id": 2632162989,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A cocoa estate with a walking route through gardens."
+  },
+  {
+   "area": "Anse La Raye",
+   "geocoded_as": "Anse La Raye, Saint Lucia",
+   "lat": 13.91466,
+   "lon": -61.00775,
+   "name": "Anse La Raye Waterfall",
+   "osm": {
+    "class": "boundary",
+    "id": 9304002,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A waterfall near the coast on the west side."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "St Lucia, Saint Lucia"
+ },
+ "primary_query": "best hikes in st lucia",
+ "query_source": "autocomplete",
+ "region": "St Lucia",
+ "rejected_candidates": [
+  {
+   "name": "Edmund Forest Reserve",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "st-lucia-for-hikers",
+ "source_hash": "561191df05ecfd8c",
+ "suggested_page": "best-places-to-visit-in-st-lucia-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in st lucia"
+ ],
+ "title": "Best Hikes in St Lucia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:10:35+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   13.5060753,
+   14.2725,
+   -61.2855618,
+   -60.6640451
+  ],
+  "region_query": "St Lucia",
+  "status": "verified"
+ }
+}

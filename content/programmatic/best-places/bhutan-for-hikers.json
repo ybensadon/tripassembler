@@ -1,0 +1,187 @@
+{
+ "best_season": "March to May and September to November are best. Winter is cold with snow at altitude, and the monsoon brings rain from June to August.",
+ "country": "Bhutan",
+ "country_codes": [
+  "bt"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Bhutan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Tiger's Nest Monastery, Paro, Punakha, Phobjikha Valley, Thimphu, Bumthang and Jomolhari. Tiger's Nest Monastery comes first: a monastery on a cliff above Paro Valley, reached by a steep hike.",
+   "question": "What are the best hikes in Bhutan?"
+  },
+  {
+   "answer": "For hiking, start with Paro, Punakha, Phobjikha Valley, Thimphu and Bumthang. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Bhutan?"
+  },
+  {
+   "answer": "March to May and September to November are best. Winter is cold with snow at altitude, and the monsoon brings rain from June to August.",
+   "question": "When is the best time to visit Bhutan for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 146 km (90 mi) apart, between Paro and Bumthang. Tiger's Nest Monastery and Paro are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Bhutan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Bhutan plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Bhutan for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Bhutan",
+ "intro": "Bhutan's hiking runs from short day walks to monasteries to long treks in the high Himalaya. Visitors need a visa and most trips are arranged through licensed operators, so routes are usually guided.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Bhutan: Tiger's Nest Monastery, Paro, Punakha and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/bhutan-for-hikers",
+ "places": [
+  {
+   "area": "Paro District",
+   "geocoded_as": "Taktsang Palphug Monastery, Path to Tigers Nest, Tagtshang, Nyechhu_Shar-ri, Tsento Gewog, Paro District, Bhutan",
+   "lat": 27.49193,
+   "lon": 89.36344,
+   "name": "Tiger's Nest Monastery",
+   "osm": {
+    "class": "amenity",
+    "id": 913509218,
+    "kind": "monastery",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A monastery on a cliff above Paro Valley, reached by a steep hike."
+  },
+  {
+   "area": "Paro District",
+   "geocoded_as": "Paro District, Bhutan",
+   "lat": 27.46464,
+   "lon": 89.31834,
+   "name": "Paro",
+   "osm": {
+    "class": "boundary",
+    "id": 3899610,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A valley town with a fortress and the start of the Tiger's Nest walk."
+  },
+  {
+   "area": "Punakha District",
+   "geocoded_as": "Punakha District, Bhutan",
+   "lat": 27.63635,
+   "lon": 89.83637,
+   "name": "Punakha",
+   "osm": {
+    "class": "boundary",
+    "id": 3899612,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A valley with a fortress at a river confluence and a suspension bridge."
+  },
+  {
+   "area": "Wangdue Phodrang District",
+   "geocoded_as": "Phobjikha, Gangteng, Gangteng Gewog, Wangdue Phodrang District, Bhutan",
+   "lat": 27.48529,
+   "lon": 90.16486,
+   "name": "Phobjikha Valley",
+   "osm": {
+    "class": "place",
+    "id": 663278763,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A glacial valley known for black-necked cranes in winter."
+  },
+  {
+   "area": "Thimphu District",
+   "geocoded_as": "Thimphu, Thimphu Dzongkhag, Thimphu District, Bhutan",
+   "lat": 27.47135,
+   "lon": 89.63367,
+   "name": "Thimphu",
+   "osm": {
+    "class": "boundary",
+    "id": 9330372,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The capital, with a large Buddha statue and nearby trails."
+  },
+  {
+   "area": "Bumthang District",
+   "geocoded_as": "Bumthang District, Bhutan",
+   "lat": 27.70791,
+   "lon": 90.76974,
+   "name": "Bumthang",
+   "osm": {
+    "class": "boundary",
+    "id": 3899602,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A region of temples and valleys in central Bhutan."
+  },
+  {
+   "area": "Thimphu District",
+   "geocoded_as": "Jomolhari Base Camp, Jangothang, Soe Gewog, Thimphu District, Bhutan",
+   "lat": 27.78127,
+   "lon": 89.34166,
+   "name": "Jomolhari",
+   "osm": {
+    "class": "tourism",
+    "id": 2119686770,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A holy peak on a well-known trek."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Bhutan"
+ },
+ "primary_query": "best hikes in bhutan",
+ "query_source": "autocomplete",
+ "region": "Bhutan",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "bhutan-for-hikers",
+ "source_hash": "2e63d39dc2d4d564",
+ "suggested_page": "best-places-to-visit-in-bhutan-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in bhutan"
+ ],
+ "title": "Best Hikes in Bhutan | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:12:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   26.7014664,
+   28.2474194,
+   88.7455692,
+   92.1252321
+  ],
+  "region_query": "Bhutan",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "best_season": "November is a transition month. It is dry and cooler in the north, rainy season ends in the centre, and the south is starting its dry season.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "criterion": "month-november",
+ "criterion_label": "in November",
+ "criterion_noun": "a November trip",
+ "destination": "Vietnam",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Hanoi, Ha Long Bay, Hoi An, Da Lat, Ho Chi Minh City, Phu Quoc and Sapa. Hanoi comes first: the capital, with an old quarter, lakes and street food.",
+   "question": "What are the best places to visit in Vietnam in November?"
+  },
+  {
+   "answer": "For in November, start with Hanoi, Hoi An, Da Lat, Ho Chi Minh City and Phu Quoc. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Vietnam in November?"
+  },
+  {
+   "answer": "November is a transition month. It is dry and cooler in the north, rainy season ends in the centre, and the south is starting its dry season.",
+   "question": "What is Vietnam like in November?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,347 km (837 mi) apart, between Phu Quoc and Sapa. Hanoi and Ha Long Bay are the closest pair, about 127 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Vietnam?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Vietnam plan made for a November trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Vietnam in November?"
+  }
+ ],
+ "h1": "Best Places to Visit in Vietnam in November",
+ "intro": "November has mixed weather in Vietnam. The south is drying out, the north is cooler, and central coast typhoon rains may linger early in the month.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Vietnam in November: Hanoi, Ha Long Bay, Hoi An and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/vietnam-in-november",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Hà Nội, Vietnam",
+   "lat": 21.02833,
+   "lon": 105.85404,
+   "name": "Hanoi",
+   "osm": {
+    "class": "boundary",
+    "id": 1903516,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with an old quarter, lakes and street food."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hạ Long Bay, Quang Ninh City, Vietnam",
+   "lat": 20.90844,
+   "lon": 107.06828,
+   "name": "Ha Long Bay",
+   "osm": {
+    "class": "natural",
+    "id": 2707025319,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A bay of limestone islands, visited by boat."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hoi An, Đà Nẵng, 51319, Vietnam",
+   "lat": 15.87959,
+   "lon": 108.33194,
+   "name": "Hoi An",
+   "osm": {
+    "class": "place",
+    "id": 110506070,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "An old trading town with lantern-lit streets and tailors."
+  },
+  {
+   "area": "Lâm Đồng Province",
+   "geocoded_as": "Da Lat, Lâm Đồng Province, 02633, Vietnam",
+   "lat": 11.94024,
+   "lon": 108.43758,
+   "name": "Da Lat",
+   "osm": {
+    "class": "place",
+    "id": 369486906,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A hill town with cooler air and waterfalls."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ho Chi Minh City, Vietnam",
+   "lat": 10.77373,
+   "lon": 106.7166,
+   "name": "Ho Chi Minh City",
+   "osm": {
+    "class": "boundary",
+    "id": 1973756,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A large southern city with markets, museums and cafes."
+  },
+  {
+   "area": "An Giang Province",
+   "geocoded_as": "Phú Quốc, Đặc khu Thổ Châu, An Giang Province, 92515, Vietnam",
+   "lat": 10.22879,
+   "lon": 104.01436,
+   "name": "Phu Quoc",
+   "osm": {
+    "class": "boundary",
+    "id": 7135978,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "An island in the south, with beaches and calm water in the dry season."
+  },
+  {
+   "area": "Lào Cai Province",
+   "geocoded_as": "Sapa, Sa Pa Ward, Lào Cai Province, 31706, Vietnam",
+   "lat": 22.34051,
+   "lon": 103.8457,
+   "name": "Sapa",
+   "osm": {
+    "class": "landuse",
+    "id": 1378205170,
+    "kind": "residential",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A mountain town known for rice terraces and trekking."
+  }
+ ],
+ "plan": {
+  "when": "November",
+  "where": "Vietnam"
+ },
+ "primary_query": "best places to visit in vietnam in november",
+ "query_source": "autocomplete",
+ "region": "Vietnam",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "vietnam-in-november",
+ "source_hash": "caceee717a89972b",
+ "suggested_page": "best-places-to-visit-in-vietnam-in-november",
+ "supporting_queries": [
+  "where to go in vietnam in november"
+ ],
+ "title": "Best Places to Visit in Vietnam in November | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:11:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   7.6920852,
+   23.3926918,
+   102.1438643,
+   114.8572578
+  ],
+  "region_query": "Vietnam",
+  "status": "verified"
+ }
+}

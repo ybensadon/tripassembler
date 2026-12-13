@@ -1,0 +1,177 @@
+{
+ "best_season": "May to September is best for hiking. Autumn colours are good in September, and bogs can be walked on boardwalks in winter if there is snow.",
+ "country": "Estonia",
+ "country_codes": [
+  "ee"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Estonia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Lahemaa National Park, Soomaa National Park, Karula National Park, Hiiumaa, Saaremaa and Haanja Nature Park. Lahemaa National Park comes first: a coastal park with forest, bogs, manor houses and boulders.",
+   "question": "What are the best hikes in Estonia?"
+  },
+  {
+   "answer": "For hiking, start with Lahemaa National Park, Soomaa National Park, Karula National Park, Hiiumaa and Saaremaa. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Estonia?"
+  },
+  {
+   "answer": "May to September is best for hiking. Autumn colours are good in September, and bogs can be walked on boardwalks in winter if there is snow.",
+   "question": "When is the best time to visit Estonia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 288 km (179 mi) apart, between Saaremaa and Haanja Nature Park. Karula National Park and Haanja Nature Park are the closest pair, about 33 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Estonia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Estonia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Estonia for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Estonia",
+ "intro": "Estonia has forest and bog boardwalks, coastal trails and long-distance routes. Most trails are flat, and a lot of them are easy to reach by bus or car.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Estonia: Lahemaa National Park, Soomaa National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/estonia-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Lahemaa National Park, Estonia",
+   "lat": 59.583,
+   "lon": 26.00118,
+   "name": "Lahemaa National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 7035107,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A coastal park with forest, bogs, manor houses and boulders."
+  },
+  {
+   "area": "Viljandi County",
+   "geocoded_as": "Soomaa National Park, Viljandi County, Estonia",
+   "lat": 58.44861,
+   "lon": 25.11953,
+   "name": "Soomaa National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 9474096,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A wetland park known for bog walks and a flood season."
+  },
+  {
+   "area": "Valga County",
+   "geocoded_as": "Karula National Park, Valga County, Estonia",
+   "lat": 57.70813,
+   "lon": 26.49471,
+   "name": "Karula National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 11903336,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A small park with lakes and hills in the south-east."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hiiumaa, Estonia",
+   "lat": 58.89017,
+   "lon": 22.7096,
+   "name": "Hiiumaa",
+   "osm": {
+    "class": "place",
+    "id": 147194,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "An island with lighthouses and beach walks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Saaremaa, Estonia",
+   "lat": 58.27382,
+   "lon": 22.27711,
+   "name": "Saaremaa",
+   "osm": {
+    "class": "place",
+    "id": 189934,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A larger island with windmills, a fortress and coast paths."
+  },
+  {
+   "area": "Võru County",
+   "geocoded_as": "Haanja küla, Rõuge vald, Võru County, 65101, Estonia",
+   "lat": 57.72013,
+   "lon": 27.05491,
+   "name": "Haanja Nature Park",
+   "osm": {
+    "class": "boundary",
+    "id": 355182,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A hilly area in the south with the highest peak in the Baltics."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Estonia"
+ },
+ "primary_query": "best hikes in estonia",
+ "query_source": "autocomplete",
+ "region": "Estonia",
+ "rejected_candidates": [
+  {
+   "name": "Matsalu National Park",
+   "reason": "not a place (information=office)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "estonia-for-hikers",
+ "source_hash": "9e4ca57aec611fce",
+ "suggested_page": "best-places-to-visit-in-estonia-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in estonia"
+ ],
+ "title": "Best Hikes in Estonia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:11:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   57.5093328,
+   59.9383333,
+   21.3826069,
+   28.2100175
+  ],
+  "region_query": "Estonia",
+  "status": "verified"
+ }
+}

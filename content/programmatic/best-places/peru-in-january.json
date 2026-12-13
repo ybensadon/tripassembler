@@ -1,0 +1,187 @@
+{
+ "best_season": "January is the rainy season in the Andes and the jungle, but the coast is warm and dry. The Inca Trail is closed in February, and rain can disrupt some routes.",
+ "country": "Peru",
+ "country_codes": [
+  "pe"
+ ],
+ "criterion": "month-january",
+ "criterion_label": "in January",
+ "criterion_noun": "a January trip",
+ "destination": "Peru",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Lima, Cusco, Machu Picchu, Sacred Valley, Arequipa, Paracas and Huacachina. Lima comes first: the capital, with a historic centre, a coastline and many restaurants.",
+   "question": "What are the best places to visit in Peru in January?"
+  },
+  {
+   "answer": "For in January, start with Lima, Cusco, Sacred Valley, Arequipa and Paracas. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Peru in January?"
+  },
+  {
+   "answer": "January is the rainy season in the Andes and the jungle, but the coast is warm and dry. The Inca Trail is closed in February, and rain can disrupt some routes.",
+   "question": "What is Peru like in January?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 765 km (475 mi) apart, between Lima and Arequipa. Cusco and Sacred Valley are the closest pair, about 18 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Peru?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Peru plan made for a January trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Peru in January?"
+  }
+ ],
+ "h1": "Best Places to Visit in Peru in January",
+ "intro": "January is wet in the Andes, so many people focus on Lima, the coast and cultural sites. Machu Picchu is open, though cloud and rain are common.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Peru in January: Lima, Cusco, Machu Picchu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/peru-in-january",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Lima, Province of Lima, Lima Metropolitan Area, Lima, 15001, Peru",
+   "lat": -12.04598,
+   "lon": -77.03059,
+   "name": "Lima",
+   "osm": {
+    "class": "place",
+    "id": 4289361265,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The capital, with a historic centre, a coastline and many restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cuzco, Distrito de Cusco, Province of Cusco, Cusco, 08001, Peru",
+   "lat": -13.51709,
+   "lon": -71.97854,
+   "name": "Cusco",
+   "osm": {
+    "class": "place",
+    "id": 59115290,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A high Andean city with Inca walls and colonial churches."
+  },
+  {
+   "area": "Cusco",
+   "geocoded_as": "Machu Picchu, Carretera Hiram Bingham, Machupicchu Town, Machupicchu, Province of Urubamba, Cusco, 08680, Peru",
+   "lat": -13.16434,
+   "lon": -72.54501,
+   "name": "Machu Picchu",
+   "osm": {
+    "class": "tourism",
+    "id": 157376572,
+    "kind": "attraction",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "An Inca site above the Urubamba river, often cloudy in the wet season."
+  },
+  {
+   "area": "Cusco",
+   "geocoded_as": "Sacred Valley of the Incas, Cusco, Peru",
+   "lat": -13.35939,
+   "lon": -72.0152,
+   "name": "Sacred Valley",
+   "osm": {
+    "class": "boundary",
+    "id": 12529940,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A valley with Inca ruins, markets and farming villages."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Arequipa, Province of Arequipa, Arequipa, 04020, Peru",
+   "lat": -16.39887,
+   "lon": -71.53696,
+   "name": "Arequipa",
+   "osm": {
+    "class": "place",
+    "id": 253855157,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A city of white volcanic stone, with a large monastery."
+  },
+  {
+   "area": "Ica",
+   "geocoded_as": "Paracas, Province of Pisco, Ica, 11550, Peru",
+   "lat": -13.8341,
+   "lon": -76.24886,
+   "name": "Paracas",
+   "osm": {
+    "class": "place",
+    "id": 258308774,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A coastal desert town with a reserve and boat trips to the Ballestas Islands."
+  },
+  {
+   "area": "Ica",
+   "geocoded_as": "Huacachina, Comatrana, Huacachina, Ica, Province of Ica, Ica, Peru",
+   "lat": -14.08759,
+   "lon": -75.76306,
+   "name": "Huacachina",
+   "osm": {
+    "class": "natural",
+    "id": 764519102,
+    "kind": "oasis",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A desert oasis village with sand dunes."
+  }
+ ],
+ "plan": {
+  "when": "January",
+  "where": "Peru"
+ },
+ "primary_query": "best places to visit in peru in january",
+ "query_source": "autocomplete",
+ "region": "Peru",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "peru-in-january",
+ "source_hash": "ea881742b4fbd9bb",
+ "suggested_page": "best-places-to-visit-in-peru-in-january",
+ "supporting_queries": [
+  "where to go in peru in january"
+ ],
+ "title": "Best Places to Visit in Peru in January | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:02:08+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -20.1984472,
+   -0.0392818,
+   -84.6356535,
+   -68.6519906
+  ],
+  "region_query": "Peru",
+  "status": "verified"
+ }
+}

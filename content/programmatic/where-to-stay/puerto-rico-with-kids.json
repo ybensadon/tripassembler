@@ -1,0 +1,185 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Condado, Santurce, San Juan, Puerto Rico, 00607, United States",
+   "lat": 18.45592,
+   "lon": -66.07167,
+   "name": "Condado",
+   "osm": {
+    "class": "place",
+    "id": 4293959506,
+    "kind": "neighbourhood",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A beachfront district in San Juan with hotels and restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Isla Verde, Cangrejo Arriba, Carolina, Puerto Rico, 00979, United States",
+   "lat": 18.44374,
+   "lon": -66.0256,
+   "name": "Isla Verde",
+   "osm": {
+    "class": "place",
+    "id": 3844952658,
+    "kind": "neighbourhood",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A beach area near the airport with a calm, long beach."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Rincón, Puerto Rico, 00677, United States",
+   "lat": 18.33621,
+   "lon": -67.23212,
+   "name": "Rincón",
+   "osm": {
+    "class": "boundary",
+    "id": 4468060,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A west-coast surf town, with calmer beaches in summer."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Fajardo, Puerto Rico, United States",
+   "lat": 18.3278,
+   "lon": -65.65618,
+   "name": "Fajardo",
+   "osm": {
+    "class": "boundary",
+    "id": 4467788,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A harbour town and a base for boat trips and the bioluminescent bay."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Culebra, Puerto Rico, United States",
+   "lat": 18.31368,
+   "lon": -65.28262,
+   "name": "Culebra",
+   "osm": {
+    "class": "boundary",
+    "id": 4468164,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A small island with a shallow, calm beach and clear water."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Río Grande, Puerto Rico, United States",
+   "lat": 18.34744,
+   "lon": -65.81638,
+   "name": "Rio Grande",
+   "osm": {
+    "class": "boundary",
+    "id": 4468351,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A town beside El Yunque rainforest, with resorts nearby."
+  }
+ ],
+ "best_season": "December to April is drier and the most popular. Summer and autumn are hotter, with more rain and a risk of tropical storms.",
+ "country": "Puerto Rico",
+ "country_codes": [
+  "pr",
+  "us"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Puerto Rico",
+ "faqs": [
+  {
+   "answer": "For families with kids, start with Condado: a beachfront district in San Juan with hotels and restaurants. Other good areas are Isla Verde, Rincón, Fajardo, Culebra and Rio Grande.",
+   "question": "What is the best area to stay in Puerto Rico with kids?"
+  },
+  {
+   "answer": "The areas on this page are Condado, Isla Verde, Rincón, Fajardo, Culebra and Rio Grande. Each one is on the map above with a note on why it fits families with kids.",
+   "question": "Where to stay in Puerto Rico with kids?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 206 km (128 mi) apart, between Rincón and Culebra. Condado and Isla Verde are the closest pair, about 5 km apart.",
+   "question": "How far apart are these areas in Puerto Rico?"
+  },
+  {
+   "answer": "December to April is drier and the most popular. Summer and autumn are hotter, with more rain and a risk of tropical storms.",
+   "question": "When is the best time to visit Puerto Rico?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Puerto Rico plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Puerto Rico?"
+  }
+ ],
+ "h1": "Where to Stay in Puerto Rico with Family",
+ "hotels": [],
+ "intro": "Puerto Rico has beach resorts, a walkable old city and rainforest, all within a short drive of each other. These areas suit families.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Puerto Rico with Family: Condado, Isla Verde, Rincón and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/puerto-rico-with-kids",
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Puerto Rico",
+  "who": "Family with kids"
+ },
+ "primary_query": "where to stay in puerto rico with family",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Old San Juan",
+   "reason": "not a place (shop=clothes)"
+  }
+ ],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "puerto-rico-with-kids",
+ "source_hash": "d40b428131a44fe8",
+ "suggested_page": "where-to-stay-in-puerto-rico-with-kids",
+ "supporting_queries": [
+  "where to stay in puerto rico with kids",
+  "where to stay in puerto rico with toddlers",
+  "best area to stay in puerto rico for families",
+  "best places to stay in puerto rico for families"
+ ],
+ "title": "Where to Stay in Puerto Rico with Family | TripAssembler",
+ "verification": {
+  "area_count": 6,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:30:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   17.7306659,
+   18.6663822,
+   -68.1109184,
+   -65.1100908
+  ],
+  "region_query": "Puerto Rico",
+  "status": "verified"
+ }
+}

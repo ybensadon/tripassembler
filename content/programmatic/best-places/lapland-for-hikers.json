@@ -1,0 +1,187 @@
+{
+ "best_season": "Late June to September is best for hiking. Mid-July can have mosquitoes, and autumn colours in September (ruska) are popular.",
+ "country": "Finland",
+ "country_codes": [
+  "fi"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Lapland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Pallas-Yllästunturi National Park, Urho Kekkonen National Park, Saariselkä, Rovaniemi, Levi, Ylläs and Kilpisjärvi. Pallas-Yllästunturi National Park comes first: a national park with fell trails and wilderness huts.",
+   "question": "What are the best hikes in Lapland?"
+  },
+  {
+   "answer": "For hiking, start with Pallas-Yllästunturi National Park, Urho Kekkonen National Park, Rovaniemi and Kilpisjärvi. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Lapland?"
+  },
+  {
+   "answer": "Late June to September is best for hiking. Mid-July can have mosquitoes, and autumn colours in September (ruska) are popular.",
+   "question": "When is the best time to visit Lapland for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 346 km (215 mi) apart, between Rovaniemi and Kilpisjärvi. Pallas-Yllästunturi National Park and Ylläs are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Lapland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Lapland plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Lapland for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Lapland",
+ "intro": "Finnish Lapland has fells, forests and long trails in national parks, and the midnight sun is up in the summer. Huts on the main trails are free, and the routes are well marked.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Lapland: Pallas-Yllästunturi National Park, Urho Kekkonen National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/lapland-for-hikers",
+ "places": [
+  {
+   "area": "Lapland",
+   "geocoded_as": "Pallas-Yllästunturi National Park, 54, Lapland, Mainland Finland, 95970, Finland",
+   "lat": 67.64019,
+   "lon": 24.33694,
+   "name": "Pallas-Yllästunturi National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 1443128,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A national park with fell trails and wilderness huts."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Urho Kekkonen National Park, Lapland, Mainland Finland, Finland",
+   "lat": 68.16352,
+   "lon": 28.21644,
+   "name": "Urho Kekkonen National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 3100590,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A large park in northern Lapland with long routes."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Saariselkä, Enontekiö, Fell Lapland sub-region, Lapland, Mainland Finland, Finland",
+   "lat": 68.18782,
+   "lon": 23.86734,
+   "name": "Saariselkä",
+   "osm": {
+    "class": "natural",
+    "id": 9414963296,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A resort village used as a base for hikes."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Rovaniemi, Rovaniemi sub-region, Lapland, Mainland Finland, Finland",
+   "lat": 66.50255,
+   "lon": 25.73039,
+   "name": "Rovaniemi",
+   "osm": {
+    "class": "boundary",
+    "id": 2528474,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The capital of Lapland, near the Arctic Circle."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Levi Ski Resort, Kittilä, Fell Lapland sub-region, Lapland, Mainland Finland, 99130, Finland",
+   "lat": 67.78441,
+   "lon": 24.85573,
+   "name": "Levi",
+   "osm": {
+    "class": "natural",
+    "id": 164977635,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A fell resort with trails in summer and autumn."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Yllästunturi, Kolari, Fell Lapland sub-region, Lapland, Mainland Finland, 95979, Finland",
+   "lat": 67.56471,
+   "lon": 24.22463,
+   "name": "Ylläs",
+   "osm": {
+    "class": "natural",
+    "id": 4031641109,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A fell area with trails near Äkäslompolo."
+  },
+  {
+   "area": "Lapland",
+   "geocoded_as": "Kilpisjärvi, Enontekiö, Fell Lapland sub-region, Lapland, Mainland Finland, 99490, Finland",
+   "lat": 69.01655,
+   "lon": 20.87321,
+   "name": "Kilpisjärvi",
+   "osm": {
+    "class": "place",
+    "id": 1237273402,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A village on the Swedish and Norwegian border with a trail to a tripoint."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Lapland, Finland"
+ },
+ "primary_query": "best hikes in lapland",
+ "query_source": "autocomplete",
+ "region": "Lapland",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "lapland-for-hikers",
+ "source_hash": "45bfdf56d64f112a",
+ "suggested_page": "best-places-to-visit-in-lapland-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in lapland"
+ ],
+ "title": "Best Hikes in Lapland | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:13:14+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   65.2924777,
+   70.092293,
+   20.5486365,
+   30.0170617
+  ],
+  "region_query": "Lapland",
+  "status": "verified"
+ }
+}
