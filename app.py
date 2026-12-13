@@ -1377,6 +1377,19 @@ def map_starts_from_origin(assembly):
     return trip_route_mode(assembly) == "drive" and bool(traveler_origin(assembly))
 
 
+def _is_drive_origin(assembly, *texts):
+    """True when a road trip's From city is named in one of the texts.
+
+    The country filter still runs on every pin. This only marks the start
+    city so it can be put back afterwards, including when that city is in
+    another country.
+    """
+    if not map_starts_from_origin(assembly):
+        return False
+    origin = traveler_origin(assembly)
+    return any(_mentions_place(text, origin) for text in texts)
+
+
 def route_records(assembly, records):
     """Map markers in draw order.
 
@@ -3121,6 +3134,57 @@ def getting_there_to_html(assembly):
     return "".join(parts)
 
 
+def selected_place_fields(fields, dest_place, dest_lat, dest_lng, origin_place, origin_lat, origin_lng):
+    """Hidden autosuggest fields, kept only when they still match the typed text."""
+    out = {}
+    for prefix, place, lat, lng, typed_key in (
+        ("dest", dest_place, dest_lat, dest_lng, "where"),
+        ("origin", origin_place, origin_lat, origin_lng, "origin"),
+    ):
+        label = clean_field(place, 160)
+        typed = clean_field((fields or {}).get(typed_key), 180)
+        if not label or label.casefold() != typed.casefold():
+            continue
+        out[prefix + "_place"] = label
+        pair = trip_geo.lat_lng({"lat": lat, "lng": lng})
+        if pair:
+            out[prefix + "_lat"], out[prefix + "_lng"] = pair
+    return out
+
+
+def _selected_place(fields, prefix):
+    """The place the traveler picked from the autosuggest list, if the text
+    still matches what was picked."""
+    fields = fields or {}
+    label = clean_field(fields.get(prefix + "_place"), 160)
+    if not label:
+        return None
+    typed = clean_field(fields.get("where" if prefix == "dest" else "origin"), 180)
+    if typed and typed.casefold() != label.casefold():
+        return None
+    place = {"label": label}
+    pair = trip_geo.lat_lng({"lat": fields.get(prefix + "_lat"), "lng": fields.get(prefix + "_lng")})
+    if pair:
+        place["lat"], place["lng"] = pair
+    return place
+
+
+def apply_selected_places(assembly, fields):
+    """Use the autosuggest picks. The destination pick fixes the trip location
+    (city and country) and gives the map a destination anchor with coordinates."""
+    if not isinstance(assembly, dict):
+        return assembly
+    dest = _selected_place(fields, "dest")
+    if dest:
+        assembly["location"] = dest["label"]
+        if "lat" in dest:
+            assembly["_destination"] = {"label": dest["label"], "lat": dest["lat"], "lng": dest["lng"]}
+    origin = _selected_place(fields, "origin")
+    if origin and "lat" in origin:
+        assembly["_origin_place"] = {"label": origin["label"], "lat": origin["lat"], "lng": origin["lng"]}
+    return assembly
+
+
 def apply_traveler(assembly, fields):
     """Keep the submitted origin, mode, and flight priority on the generated trip."""
     if not isinstance(assembly, dict):
@@ -3164,6 +3228,7 @@ def apply_traveler(assembly, fields):
     assembly["origin"] = origin
     assembly["travel_mode"] = mode
     assembly["flight_priority"] = priority
+    apply_selected_places(assembly, fields)
     # Everything the visitor submitted, so "Change details" can reopen the form filled.
     traveler = {key: clean_field(fields.get(key), 160) for key in trip_ready.FORM_FIELDS}
     traveler.update(origin=origin, travel_mode=mode, flight_priority=priority)
@@ -4189,10 +4254,6 @@ def who_behind_html(heading="h2"):
         "The planner assembles a trip around those facts. You can also browse published itineraries "
         "built the same way.</p>"
     )
-    paragraphs.append(
-        "<p>These plans were put together with AI tools. "
-        "Every hotel links to its official site so you can check rates and availability directly.</p>"
-    )
     if email:
         href = html.escape("mailto:" + email, quote=True)
         paragraphs.append(
@@ -5213,6 +5274,8 @@ def present_trip_page(document, slug):
     """Add save, share, and send controls, and the cached traveler count."""
     if not document or not _SLUG_RE.fullmatch(slug or ""):
         return document
+    # Pages saved before the Ready to book AI note was removed still carry it.
+    document = trip_ready.strip_stored_disclosure(document)
     document = _LEGACY_FAKE_SAVE_RE.sub("", document, count=1)
     document = _LEGACY_FAKE_SHARE_RE.sub("", document, count=1)
     document = _OLD_COPY_RE.sub("", document, count=1)
@@ -5386,17 +5449,26 @@ def _remember_coordinates(data, titles):
         for page in pages.values():
             if isinstance(page, dict) and page.get("title"):
                 by_title[_norm_title(page.get("title"))] = _pair_from_page(page)
+    # Follow the API's own normalized/redirect trail ("Bosques de Palermo" ->
+    # "Parque Tres de Febrero"). Never match a title to a different article
+    # just because one name contains the other: "Palermo" is Sicily, and that
+    # put Buenos Aires' Bosques de Palermo in Italy.
+    hops = {}
+    query = (data or {}).get("query") if isinstance(data, dict) else None
+    if isinstance(query, dict):
+        for kind in ("normalized", "converted", "redirects"):
+            for hop in query.get(kind) or []:
+                if isinstance(hop, dict) and hop.get("from") and hop.get("to"):
+                    hops[_norm_title(hop["from"])] = _norm_title(hop["to"])
     for title in titles:
         key = _norm_title(title)
-        if key in by_title:
-            _coord_cache[key] = by_title[key]
-            continue
-        match = None
-        for page_key, value in by_title.items():
-            if key and page_key and (key in page_key or page_key in key):
-                match = value
+        target = key
+        for _ in range(4):
+            if target in hops and hops[target] != target:
+                target = hops[target]
+            else:
                 break
-        _coord_cache[key] = match
+        _coord_cache[key] = by_title.get(target)
 
 
 def _coord_titles(assembly, records):
@@ -5426,6 +5498,17 @@ def _coord_titles(assembly, records):
     return titles[:20]
 
 
+def _cached_coordinate(title, codes):
+    """Coordinates stored for a Wikipedia title, or None when that pin is outside
+    the trip's countries. The cache entry itself stays: Palermo, Sicily is the
+    right pin for an Italy trip and the wrong one for Buenos Aires."""
+    stored = _coord_cache.get(_norm_title(title))
+    pair = trip_geo.lat_lng(stored) if isinstance(stored, dict) else None
+    if pair and not trip_geo.in_countries(pair, codes):
+        return None
+    return pair
+
+
 async def attach_coordinates(assembly, records):
     """Fill coordinates from the trip, Wikipedia articles, then the geocoder.
 
@@ -5434,7 +5517,9 @@ async def attach_coordinates(assembly, records):
     """
     titles = _coord_titles(assembly, records)
     if not titles:
+        _drop_foreign_coordinates(assembly, records)
         await asyncio.to_thread(_geocode_names, assembly, records)
+        _drop_foreign_coordinates(assembly, records)
         return
     _load_coord_cache()
     pending = [title for title in titles if _norm_title(title) not in _coord_cache]
@@ -5455,11 +5540,19 @@ async def attach_coordinates(assembly, records):
         except Exception:
             log.warning("coordinate lookup failed", exc_info=True)
 
+    codes = trip_geo.trip_countries(assembly, records)
+
     def apply(obj, title):
         if not isinstance(obj, dict) or trip_geo.lat_lng(obj):
             return
-        stored = _coord_cache.get(_norm_title(title))
-        pair = trip_geo.lat_lng(stored) if isinstance(stored, dict) else None
+        pair = _cached_coordinate(title, codes)
+        # A drive can start outside the destination. Keep that cached pin
+        # so it can be added after the country filter. Other titles stay
+        # country-checked, which is what keeps Palermo, Sicily off a
+        # Buenos Aires trip.
+        if not pair and _is_drive_origin(assembly, title, obj.get("label"), obj.get("name")):
+            stored = _coord_cache.get(_norm_title(title))
+            pair = trip_geo.lat_lng(stored) if isinstance(stored, dict) else None
         if pair:
             obj["lat"], obj["lng"] = pair
 
@@ -5474,8 +5567,68 @@ async def attach_coordinates(assembly, records):
             if isinstance(item, dict):
                 apply(item, item.get("wiki_title"))
         apply(assembly, assembly.get("location"))
+    _drop_foreign_coordinates(assembly, records)
     # Nominatim and its one-second pace are blocking; keep them off the event loop.
     await asyncio.to_thread(_geocode_names, assembly, records)
+    _drop_foreign_coordinates(assembly, records)
+
+
+def drop_foreign_map_points(points, codes):
+    """Map pins outside every country the trip names are left off the map."""
+    if not codes:
+        return points
+    kept = []
+    for point in points or []:
+        pair = trip_geo.lat_lng(point) if isinstance(point, dict) else None
+        if pair and not trip_geo.in_countries(pair, codes):
+            continue
+        kept.append(point)
+    return kept
+
+
+def _drop_foreign_coordinates(assembly, records):
+    """Forget coordinates that fall outside every country the trip names.
+
+    A Wikipedia title such as "Palermo" is the Sicilian city, so a Buenos
+    Aires trip could get an Italian pin. Dropping it lets the
+    destination-qualified geocoder lookup ("Palermo, Buenos Aires,
+    Argentina") place it instead, or leaves the stop off the map.
+    """
+    codes = trip_geo.trip_countries(assembly, records)
+    if not codes:
+        return
+
+    def check(obj):
+        if not isinstance(obj, dict):
+            return
+        # Leave the drive origin's coordinates in place. The map filter
+        # still drops that pin, and the road-trip map adds it back after.
+        if _is_drive_origin(assembly, obj.get("label"), obj.get("name"), obj.get("wiki_title")):
+            return
+        pair = trip_geo.lat_lng(obj)
+        if pair and not trip_geo.in_countries(pair, codes):
+            for key in ("lat", "lng", "lon", "latitude", "longitude"):
+                obj.pop(key, None)
+            log.info("dropped out-of-country coordinates for %s", obj.get("label") or obj.get("name") or obj.get("wiki_title"))
+
+    for record in records or []:
+        check(record)
+    if isinstance(assembly, dict):
+        for day in assembly.get("itinerary") or []:
+            check(day)
+        for item in assembly.get("attractions") or []:
+            check(item)
+        for item in assembly.get("hotels") or []:
+            check(item)
+        store = assembly.get("_geocodes")
+        if isinstance(store, dict):
+            for key in list(store):
+                if _is_drive_origin(assembly, key):
+                    continue
+                hit = store.get(key)
+                pair = trip_geo.lat_lng(hit) if isinstance(hit, dict) else None
+                if pair and not trip_geo.in_countries(pair, codes):
+                    del store[key]
 
 
 def _remember_geocode(assembly, query, pair):
@@ -5513,8 +5666,13 @@ def _geocode_names(assembly, records):
         return
     if not isinstance(found, dict):
         return
+    codes = trip_geo.trip_countries(assembly, records)
     for query, pair in found.items():
         if not pair:
+            continue
+        # Keep a geocode of the drive's start even when it is outside the
+        # destination. Every other hit still has to fall inside the trip.
+        if not trip_geo.in_countries(pair, codes) and not _is_drive_origin(assembly, query):
             continue
         _remember_geocode(assembly, query, pair)
         for record in records or []:
@@ -5555,6 +5713,10 @@ def trip_map_points(assembly, records, points):
                     break
         if not coords:
             coords = trip_view._lookup_geocode(assembly, origin)
+        if not coords and isinstance(assembly, dict):
+            picked = assembly.get("_origin_place")
+            if isinstance(picked, dict) and _mentions_place(picked.get("label") or origin, origin):
+                coords = trip_geo.lat_lng(picked)
         if coords:
             points.insert(0, {
                 "n": 1,
@@ -5607,6 +5769,10 @@ def build_trip_html(assembly, records, slug):
     faqs = assembly.get("faqs") if isinstance(assembly.get("faqs"), list) else []
     hotels_html = hotels_to_html(hotels)
     itinerary_html, points = trip_view.timeline_html(assembly, records, encode_place)
+    # Country filter first, then the drive-origin pin. The other order would
+    # delete a cross-border start along with stray pins such as Palermo,
+    # Sicily on a Buenos Aires trip.
+    points = drop_foreign_map_points(points, trip_geo.trip_countries(assembly, records))
     points = trip_map_points(assembly, records, points)
     faqs_html = faqs_to_html(faqs)
     if faqs_html:
@@ -6700,6 +6866,124 @@ async def admin_review_decide(slug: str, request: Request):
     return _admin_json(payload, status)
 
 
+# --- Location autosuggest for the trip form ---------------------------------------------
+# Photon (komoot, OpenStreetMap data, no key) for search-as-you-type; Nominatim
+# (already used for map pins) for three-letter airport codes such as SFO.
+PHOTON_URL = "https://photon.komoot.io/api/"
+_SUGGEST_TYPES = {"city", "town", "village", "municipality", "borough", "suburb", "island", "county", "state", "country", "province", "region", "district"}
+_suggest_cache = {}
+_suggest_lock = threading.Lock()
+
+
+def _suggest_label(name, parts):
+    bits = [name]
+    for part in parts:
+        part = " ".join(str(part or "").split())
+        if part and part.casefold() not in {b.casefold() for b in bits}:
+            bits.append(part)
+    return ", ".join(bits)
+
+
+def _photon_suggestions(query):
+    params = {"q": query, "limit": "15", "lang": "en"}
+    url = PHOTON_URL + "?" + urlencode(params)
+    with httpx.Client(timeout=httpx.Timeout(4.0, connect=2.0)) as client:
+        response = client.get(url, headers={"User-Agent": trip_geo.NOMINATIM_UA})
+    if response.status_code != 200:
+        return []
+    data = response.json()
+    out = []
+    for feature in (data or {}).get("features") or []:
+        props = feature.get("properties") or {}
+        coords = (feature.get("geometry") or {}).get("coordinates") or []
+        name = props.get("name")
+        key, value = props.get("osm_key"), props.get("osm_value")
+        is_airport = key == "aeroway" and value == "aerodrome"
+        if not name or not (is_airport or (key == "place" and value in _SUGGEST_TYPES) or key == "boundary"):
+            continue
+        if len(coords) < 2:
+            continue
+        region = props.get("state") or ""
+        if region and (region.casefold() == name.casefold() or name.casefold() in region.casefold()):
+            region = ""
+        kind = "airport" if is_airport else (value if key == "place" else props.get("type") or value or "place")
+        out.append({
+            "label": _suggest_label(name, [region, props.get("country")]),
+            "kind": kind,
+            "_prefix": name.casefold().startswith(query.casefold()),
+            "country": props.get("country") or "",
+            "lat": round(float(coords[1]), 6),
+            "lng": round(float(coords[0]), 6),
+        })
+    return out
+
+
+def _nominatim_code_suggestions(query):
+    data = trip_geo._nominatim_fetch({"q": query, "format": "jsonv2", "limit": "5", "addressdetails": "1"})
+    out = []
+    for item in data or []:
+        if not isinstance(item, dict):
+            continue
+        address = item.get("address") or {}
+        name = item.get("name") or str(item.get("display_name") or "").split(",")[0]
+        pair = trip_geo.lat_lng({"lat": item.get("lat"), "lng": item.get("lon")})
+        if not name or not pair:
+            continue
+        out.append({
+            "label": _suggest_label(name, [address.get("city") or address.get("town"), address.get("country")]),
+            "kind": "airport" if item.get("category", item.get("class")) == "aeroway" else (item.get("type") or "place"),
+            "country": address.get("country") or "",
+            "lat": pair[0],
+            "lng": pair[1],
+        })
+    return out
+
+
+def place_suggestions(query):
+    query = " ".join(str(query or "").split())[:80]
+    if len(query) < 2:
+        return []
+    key = query.casefold()
+    with _suggest_lock:
+        if key in _suggest_cache:
+            return _suggest_cache[key]
+    found = []
+    if re.fullmatch(r"[A-Za-z]{3}", query):
+        try:
+            found.extend(_nominatim_code_suggestions(query.upper() + " airport"))
+        except Exception:
+            pass
+    try:
+        found.extend(_photon_suggestions(query))
+    except Exception:
+        log.info("place suggest failed for %r", query)
+    seen = set()
+    unique = []
+    for item in found:
+        k = item["label"].casefold()
+        if k in seen:
+            continue
+        seen.add(k)
+        unique.append(item)
+    rank = {"city": 0, "airport": 0, "town": 1, "state": 2, "province": 2, "region": 2, "island": 2,
+            "country": 2, "municipality": 3, "borough": 3, "suburb": 3, "county": 4, "district": 5, "village": 5}
+    unique.sort(key=lambda item: (not item.get("_prefix", True), rank.get(item.get("kind"), 4)))
+    for item in unique:
+        item.pop("_prefix", None)
+    unique = unique[:6]
+    with _suggest_lock:
+        if len(_suggest_cache) > 2000:
+            _suggest_cache.clear()
+        _suggest_cache[key] = unique
+    return unique
+
+
+@app.get("/api/place-suggest")
+async def api_place_suggest(q: str = ""):
+    items = await asyncio.to_thread(place_suggestions, q)
+    return JSONResponse({"suggestions": items}, headers={"Cache-Control": "public, max-age=3600"})
+
+
 @app.get("/healthz")
 async def healthz():
     """Cheap liveness check. Ping it to keep a free Render instance from sleeping."""
@@ -6794,10 +7078,19 @@ async def assemble(
     website: str = Form(""),
     request: str = Form(""),
     engaged: str = Form("", alias="formEngagedMs"),
+    dest_place: str = Form(""),
+    dest_lat: str = Form(""),
+    dest_lng: str = Form(""),
+    origin_place: str = Form(""),
+    origin_lat: str = Form(""),
+    origin_lng: str = Form(""),
 ):
     fields = present_fields(fields_from(
         where, budget, who, must, when, interests,
         origin=origin, travel_mode=travel_mode, flight_priority=flight_priority,
+    ))
+    fields.update(selected_place_fields(
+        fields, dest_place, dest_lat, dest_lng, origin_place, origin_lat, origin_lng,
     ))
     if str(website or "").strip():
         log.info("assemble: honeypot field filled; not starting a job")
@@ -8739,10 +9032,6 @@ _OLD_RELATED_RE = re.compile(
 )
 # ---- SEO landing pages: /ai-trip-planner and /itinerary-planner ----------
 
-AI_DISCLOSURE = (
-    "These plans were put together with AI tools. "
-    "Every hotel links to its official site so you can check rates and availability directly."
-)
 
 
 def _planner_trip_links(slugs):
@@ -8862,7 +9151,6 @@ def _planner_page(path, title_tag, description, crumb, eyebrow, heading, lede, c
         + "</section>"
         + '<section id="start" class="planner-start">'
         + "<h2>Start your trip</h2>"
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
         + f"<p>{plan_button}</p>"
         + "</section>"
         + "</article>"
@@ -9424,16 +9712,12 @@ def render_programmatic_page(page):
         + '<section id="more"><h2>Related</h2>' + "".join(more) + "</section>"
         + '<section id="faq"><h2>Frequently asked questions</h2>' + faqs + "</section>"
         + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
         + f"<p>{button}</p></section>"
         + "</article>"
         + '<aside><div class="aside-stack">'
         + '<div class="aside-card is-dark"><small>AI trip planner</small>'
         + "Turn this list into a fresh, custom day-by-day plan."
         + f'<a href="{html.escape(plan_href, quote=True)}" style="color:#fff">Plan it →</a></div>'
-        + '<div class="aside-card"><strong>How this page was made</strong>'
-        + (f"<p>{esc(_pg_made_note(page))}</p>")
-        + '<a href="/ai-trip-planner">AI trip planner →</a></div>'
         + "</div></aside>"
         + "</div>"
     )
@@ -9446,16 +9730,6 @@ def render_programmatic_page(page):
     robots = "" if programmatic.is_verified(page) else _PG_ROBOTS
     return site_shell(page["title"], body, head, TOC_SCRIPT + PG_MAP_SCRIPT, robots=robots)
 
-
-def _pg_made_note(page):
-    if page.get("kind") == "where-to-stay":
-        note = ("Areas were picked with AI for this trip style, then every one was matched to OpenStreetMap "
-                "before it went on the map.")
-        if page.get("hotels"):
-            note += " Example hotels come from TripAssembler trips, each linked to its official site."
-        return note
-    return ("Places were picked with AI for this trip style, then every one was matched to OpenStreetMap "
-            "before it went on the map.")
 
 
 def _pg_hub_links(hub):
@@ -9527,8 +9801,6 @@ def render_programmatic_index(kind):
         + '<article class="text-article"><section id="all">'
         + "".join(sections)
         + "</section>"
-        + '<section id="start" class="planner-start">'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p></section>'
         + "</article></div>"
     )
     head = (
@@ -9604,8 +9876,6 @@ def render_pg_hub(hub, number=1):
         + _pg_pager(hub, number)
         + "</section>"
         + (('<section id="more"><h2>Related</h2>' + _pg_link_list(extra, "planner-links pg-related") + "</section>") if extra else "")
-        + '<section id="start" class="planner-start">'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p></section>'
         + "</article></div>"
     )
     head_links = ""
@@ -9859,17 +10129,12 @@ def render_place_page(place):
                                        if programmatic.place_stay_links(place) else "On these lists and road trips")
         + "</h2>" + on_pages + "</section>"
         + '<section id="start" class="planner-start"><h2>Plan a trip here</h2>'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p>'
         + f"<p>{button}</p></section>"
         + "</article>"
         + '<aside><div class="aside-stack">'
         + '<div class="aside-card is-dark"><small>AI trip planner</small>'
         + f"Turn {esc(place['name'])} into a fresh, custom day-by-day plan."
         + f'<a href="{html.escape(plan_href, quote=True)}" style="color:#fff">Plan it →</a></div>'
-        + '<div class="aside-card"><strong>How this page was made</strong>'
-        + "<p>Places were picked with AI for our lists and road trips, then matched to OpenStreetMap. "
-        + "Airports and road times were added from open data.</p>"
-        + '<a href="/ai-trip-planner">AI trip planner →</a></div>'
         + "</div></aside>"
         + "</div>"
     )
@@ -9907,8 +10172,6 @@ def render_places_hub():
         + "</div></section>"
         + '<div class="text-layout pg-layout"><article class="text-article">'
         + sections
-        + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
-        + f'<p class="ai-disclosure">{esc(AI_DISCLOSURE)}</p></section>'
         + "</article></div>"
     )
     head = _share_head(title, desc, url) + breadcrumb_script(crumbs) + "\n"
@@ -10290,7 +10553,65 @@ def finish_served_page(slug, document):
     document = normalize_trip_headings(document)
     document = ensure_lazy_map(document)
     document = ensure_trip_dates(document, slug)
+    document = fix_stored_foreign_map_pins(document)
     return ensure_footer(document)
+
+
+_TRIP_MAP_DATA = re.compile(
+    r'(<script type="application/json" id="trip-map-data">)(.*?)(</script>)', re.S
+)
+
+
+def _with_drive_origin_pin(points, kept, origin):
+    """Put the drive's start pin back after the country filter.
+
+    Only the first dropped pin that names the From city returns, in its
+    original place. Every other out-of-country pin stays off the map.
+    """
+    if not origin:
+        return kept
+    kept_ids = {id(point) for point in kept}
+    for point in points or []:
+        if not isinstance(point, dict) or id(point) in kept_ids:
+            continue
+        if not _mentions_place(point.get("label"), origin):
+            continue
+        chosen = kept_ids | {id(point)}
+        return [item for item in points if id(item) in chosen]
+    return kept
+
+
+def fix_stored_foreign_map_pins(document):
+    """Stored trip pages keep the map pins they were saved with. Drop pins
+    that fall outside every country the page's destination names, such as
+    Palermo, Sicily on a Buenos Aires trip, then put a road trip's From
+    city back. Idempotent."""
+    if not document or 'id="trip-map-data"' not in document:
+        return document
+    location = location_from_html(document)
+    codes = trip_geo.countries_in(location)
+    codes = {code for code in codes if code in trip_geo.country_boxes()}
+    if not codes:
+        return document
+    drive_origin = _stored_page_origin(document) if _stored_page_is_drive(document) else ""
+
+    def swap(match):
+        try:
+            data = json.loads(match.group(2).replace("\u003c", "<"))
+        except ValueError:
+            return match.group(0)
+        points = data.get("points") if isinstance(data, dict) else None
+        if not isinstance(points, list):
+            return match.group(0)
+        kept = drop_foreign_map_points(points, codes)
+        kept = _with_drive_origin_pin(points, kept, drive_origin)
+        if len(kept) == len(points):
+            return match.group(0)
+        data["points"] = kept
+        payload = json.dumps(data, ensure_ascii=True).replace("<", "\u003c")
+        return match.group(1) + payload + match.group(3)
+
+    return _TRIP_MAP_DATA.sub(swap, document)
 
 
 def location_from_html(document):

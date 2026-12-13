@@ -95,6 +95,90 @@ OLD_STORED = (
 )
 
 
+SICILY = (38.1157, 13.3615)
+BOSTON = (42.36, -71.06)
+RECOLETA = (-34.588, -58.393)
+
+
+class CrossBorderDriveTests(unittest.TestCase):
+    def _assembly(self, mode):
+        getting_there = {"origin": "Boston", "travel_mode": mode}
+        if mode != "drive":
+            getting_there["best_airports"] = [{
+                "code": "EZE",
+                "name": "Ministro Pistarini International Airport",
+            }]
+        return {
+            "title": "Buenos Aires neighborhoods",
+            "location": "Buenos Aires, Argentina",
+            "getting_there": getting_there,
+            "itinerary": [{
+                "day": 1,
+                "title": "Arrive",
+                "morning": "Settle in.",
+                "afternoon": "A walk.",
+            }],
+            "map_places": [
+                {"name": "Boston", "lat": BOSTON[0], "lng": BOSTON[1]},
+                {
+                    "name": "Palermo",
+                    "city": "Buenos Aires",
+                    "country": "Argentina",
+                    "lat": SICILY[0],
+                    "lng": SICILY[1],
+                },
+                {
+                    "name": "Recoleta",
+                    "city": "Buenos Aires",
+                    "country": "Argentina",
+                    "lat": RECOLETA[0],
+                    "lng": RECOLETA[1],
+                },
+            ],
+        }
+
+    def _assert_filtered(self, points, keep_origin):
+        self.assertTrue(points)
+        labels = [point["label"] for point in points]
+        if keep_origin:
+            self.assertIn("Boston", labels[0])
+            self.assertAlmostEqual(points[0]["lat"], BOSTON[0], places=2)
+            self.assertAlmostEqual(points[0]["lng"], BOSTON[1], places=2)
+        else:
+            self.assertFalse(any("Boston" in label for label in labels), labels)
+        self.assertTrue(any("Recoleta" in point["label"] for point in points), labels)
+        for point in points:
+            if keep_origin and "Boston" in point["label"]:
+                continue
+            pair = (point["lat"], point["lng"])
+            self.assertTrue(app.trip_geo.in_countries(pair, {"ar"}), point)
+            self.assertLess(point["lat"], 0, point)
+            self.assertNotAlmostEqual(point["lat"], SICILY[0], places=1)
+
+    def test_cross_border_drive_keeps_origin_and_filters_buenos_aires_in_sicily(self):
+        assembly = self._assembly("drive")
+        records = app._clean_records(assembly["map_places"], assembly["location"])
+        # The coordinate filter keeps the drive start and still forgets a
+        # Sicily hit on a Buenos Aires stop.
+        stripped = [dict(record) for record in records]
+        app._drop_foreign_coordinates(assembly, stripped)
+        boston = next(record for record in stripped if "Boston" in record["label"])
+        palermo = next(record for record in stripped if record["label"].startswith("Palermo"))
+        self.assertAlmostEqual(boston["lat"], BOSTON[0], places=2)
+        self.assertIsNone(app.trip_geo.lat_lng(palermo))
+
+        page = app.build_trip_html(assembly, records, "ba-drive-from-boston")
+        self._assert_filtered(_map_points(page), keep_origin=True)
+        self.assertIn("Boston", _directions_origin(page))
+        served = app.finish_served_page("ba-drive-from-boston", page)
+        self._assert_filtered(_map_points(served), keep_origin=True)
+        again = app.fix_stored_foreign_map_pins(served)
+        self.assertEqual(_map_points(again), _map_points(served))
+
+        fly = app.build_trip_html(self._assembly("fly"), records, "ba-fly-from-boston")
+        self._assert_filtered(_map_points(fly), keep_origin=False)
+
+
 class StoredRouteMapTests(unittest.TestCase):
     def test_old_stored_flight_page_no_longer_starts_at_home(self):
         fixed = app.fix_stored_route_map(OLD_STORED)

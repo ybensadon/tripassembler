@@ -9,6 +9,7 @@ coordinates. ``NominatimGeocoder`` is the current implementation.
 A paid geocoder can replace it; callers only read ``(lat, lng)`` or None.
 """
 
+import json
 import logging
 import math
 import os
@@ -284,6 +285,72 @@ def country_code(location):
     return _COUNTRY_CODES.get(parts[-1].casefold(), "")
 
 
+# --- Country check for map pins -------------------------------------------------
+# Wikipedia coordinates are looked up by article title alone, so a bare name
+# such as "Palermo" or "Little Venice" can land in another country (Sicily,
+# London). Each country's outline is reduced to the bounding boxes of its
+# polygons (country_boxes.json, from Natural Earth / geo-countries). A pin
+# outside every box of every country the trip names is dropped from the map.
+_BOX_PAD = 0.15  # degrees, about 15 km, for coastal pins and simplified outlines
+_country_boxes = None
+
+
+def country_boxes():
+    global _country_boxes
+    if _country_boxes is None:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "country_boxes.json")
+        try:
+            with open(path, encoding="utf-8") as handle:
+                data = json.load(handle)
+        except (OSError, ValueError):
+            data = {}
+        _country_boxes = data if isinstance(data, dict) else {}
+    return _country_boxes
+
+
+def countries_in(*texts):
+    """ISO codes of known countries named anywhere in the given labels."""
+    found = set()
+    for text in texts:
+        for part in re.split(r"[,;/()|]", str(text or "")):
+            code = _COUNTRY_CODES.get(part.strip().casefold())
+            if code:
+                found.add(code)
+    return found
+
+
+def trip_countries(assembly, records=None):
+    texts = []
+    if isinstance(assembly, dict):
+        texts.append(assembly.get("location"))
+    for record in records or []:
+        if isinstance(record, dict):
+            texts.append(record.get("label"))
+    return {code for code in countries_in(*texts) if code in country_boxes()}
+
+
+def _bias_codes(bias):
+    code = str((bias or {}).get("country") or "").strip().lower()
+    return {code} if code else set()
+
+
+def in_countries(pair, codes):
+    """True when (lat, lng) is inside a box of one of the countries, or when
+    there is nothing to check against."""
+    if not pair or not codes:
+        return True
+    lat, lng = pair
+    boxes = country_boxes()
+    checked = False
+    for code in codes:
+        for box in boxes.get(code) or []:
+            checked = True
+            south, north, west, east = box
+            if south - _BOX_PAD <= lat <= north + _BOX_PAD and west - _BOX_PAD <= lng <= east + _BOX_PAD:
+                return True
+    return not checked
+
+
 def bias_for(assembly):
     """Country and a loose viewbox so a geocoder prefers this destination."""
     location = ""
@@ -460,12 +527,17 @@ class NominatimGeocoder(Geocoder):
 
     def locate_many(self, queries, bias=None):
         found = {}
+        codes = _bias_codes(bias)
         for query in queries or []:
             text = " ".join(str(query or "").split())
             if not text:
                 continue
             key = text.casefold()
             cached, hit = self._cached(key)
+            # A stored hit outside the requested country is ignored. "Palermo"
+            # cached as Sicily must not pin a Buenos Aires lookup.
+            if hit and cached and not in_countries(cached, codes):
+                hit = False
             if hit:
                 found[text] = cached
                 continue
@@ -479,6 +551,8 @@ class NominatimGeocoder(Geocoder):
             if pair is _FAILED:
                 found[text] = None
                 continue
+            if pair and not in_countries(pair, codes):
+                pair = None
             self._store(key, pair)
             found[text] = pair
         return found
