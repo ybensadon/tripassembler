@@ -1,0 +1,171 @@
+{
+ "best_season": "June to August is mildest. Weather changes fast, and the sea is cold all year.",
+ "country": "Faroe Islands",
+ "country_codes": [
+  "fo"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Faroe Islands",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Saksun, Tjornuvik, Sandur, Gasadalur, Sandoy and Torshavn. Saksun comes first: a village by a tidal lagoon with a sandy beach.",
+   "question": "What are the best beaches in Faroe Islands?"
+  },
+  {
+   "answer": "June to August is mildest. Weather changes fast, and the sea is cold all year.",
+   "question": "When is the best time to visit Faroe Islands for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 55 km (34 mi) apart, between Tjornuvik and Sandoy. Sandur and Sandoy are the closest pair, about 5 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Faroe Islands?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Faroe Islands plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Faroe Islands for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Faroe Islands",
+ "intro": "The Faroe Islands have black and white sand beaches, coves and coastal villages, often backed by cliffs.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Faroe Islands: Saksun, Tjornuvik, Sandur and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/faroe-islands-for-beaches",
+ "places": [
+  {
+   "area": "Streymoy region",
+   "geocoded_as": "Saksun, Sunda kommuna, Streymoy region, 436, Faroe Islands",
+   "lat": 62.24423,
+   "lon": -7.17125,
+   "name": "Saksun",
+   "osm": {
+    "class": "boundary",
+    "id": 18405113,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A village by a tidal lagoon with a sandy beach."
+  },
+  {
+   "area": "Streymoy region",
+   "geocoded_as": "Tjørnuvík, Sunda kommuna, Streymoy region, 445, Faroe Islands",
+   "lat": 62.28951,
+   "lon": -7.14917,
+   "name": "Tjornuvik",
+   "osm": {
+    "class": "boundary",
+    "id": 18405114,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A village with a black-sand beach and sea stacks."
+  },
+  {
+   "area": "Sandoy region",
+   "geocoded_as": "Sandur, Sands kommuna, Sandoy region, Faroe Islands",
+   "lat": 61.83485,
+   "lon": -6.81672,
+   "name": "Sandur",
+   "osm": {
+    "class": "boundary",
+    "id": 18417716,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A village on Sandoy with a sandy beach."
+  },
+  {
+   "area": "Vágar region",
+   "geocoded_as": "Gásadalur, Sørvágs kommuna, Vágar region, 387, Faroe Islands",
+   "lat": 62.10974,
+   "lon": -7.43601,
+   "name": "Gasadalur",
+   "osm": {
+    "class": "boundary",
+    "id": 18413392,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A village with a waterfall that drops into the sea."
+  },
+  {
+   "area": "Sandoy region",
+   "geocoded_as": "Sandoy, Sandoy region, Faroe Islands",
+   "lat": 61.83339,
+   "lon": -6.72399,
+   "name": "Sandoy",
+   "osm": {
+    "class": "place",
+    "id": 3729230,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An island with sandy beaches."
+  },
+  {
+   "area": "Streymoy region",
+   "geocoded_as": "Tórshavn, Tórshavnar kommuna, Streymoy region, 100, Faroe Islands",
+   "lat": 62.01014,
+   "lon": -6.77157,
+   "name": "Torshavn",
+   "osm": {
+    "class": "boundary",
+    "id": 18413216,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The capital, with a harbour."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Faroe Islands"
+ },
+ "primary_query": "best beaches in faroe islands",
+ "query_source": "autocomplete",
+ "region": "Faroe Islands",
+ "rejected_candidates": [
+  {
+   "name": "Bour",
+   "reason": "name mismatch: Bøur, Sørvágs kommuna, Vágar region, 386, Faroe Islands"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "faroe-islands-for-beaches",
+ "source_hash": "392aa294e7ec4a77",
+ "suggested_page": "best-places-to-visit-in-faroe-islands-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Faroe Islands | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:05:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   61.1367723,
+   62.5958399,
+   -8.1188416,
+   -5.8254974
+  ],
+  "region_query": "Faroe Islands",
+  "status": "verified"
+ }
+}

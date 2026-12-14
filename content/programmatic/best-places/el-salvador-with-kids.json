@@ -1,0 +1,178 @@
+{
+ "best_season": "November to April is the dry season. May to October brings afternoon rain.",
+ "country": "El Salvador",
+ "country_codes": [
+  "sv"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "El Salvador",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: San Salvador, Santa Ana, Lake Coatepeque, Suchitoto, El Tunco and Joya de Ceren. San Salvador comes first: the capital, with museums and a volcano park nearby.",
+   "question": "What are the best places to visit in El Salvador with kids?"
+  },
+  {
+   "answer": "For with kids, start with San Salvador, Santa Ana, Suchitoto, El Tunco and Joya de Ceren. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in El Salvador with kids?"
+  },
+  {
+   "answer": "November to April is the dry season. May to October brings afternoon rain.",
+   "question": "When is the best time to visit El Salvador with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 62 km (39 mi) apart, between Suchitoto and El Tunco. Santa Ana and Lake Coatepeque are the closest pair, about 10 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in El Salvador?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom El Salvador plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to El Salvador with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in El Salvador with Kids",
+ "intro": "El Salvador has volcanoes, lakes, beaches and colourful towns. Families can combine a couple of bases.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in El Salvador with Kids: San Salvador, Santa Ana and more, with why each fits, a map and when to go.",
+ "path": "/best-places/el-salvador-with-kids",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "San Salvador, San Salvador Centro, San Salvador, El Salvador",
+   "lat": 13.69763,
+   "lon": -89.19116,
+   "name": "San Salvador",
+   "osm": {
+    "class": "boundary",
+    "id": 6462027,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with museums and a volcano park nearby."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Santa Ana, Santa Ana Centro, Santa Ana, El Salvador",
+   "lat": 13.97211,
+   "lon": -89.56053,
+   "name": "Santa Ana",
+   "osm": {
+    "class": "boundary",
+    "id": 5901411,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A city with a cathedral, near volcanoes and lakes."
+  },
+  {
+   "area": "Santa Ana",
+   "geocoded_as": "Silver Lake, Circunvalación Lago Coatepeque, Santa Ana, Santa Ana Centro, Santa Ana, El Salvador",
+   "lat": 13.87922,
+   "lon": -89.564,
+   "name": "Lake Coatepeque",
+   "osm": {
+    "class": "tourism",
+    "id": 12647758001,
+    "kind": "hotel",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A volcanic lake with viewpoints."
+  },
+  {
+   "area": "Cuscatlán",
+   "geocoded_as": "Suchitoto, Cuscatlán Norte, Cuscatlán, 1415, El Salvador",
+   "lat": 13.93672,
+   "lon": -89.02593,
+   "name": "Suchitoto",
+   "osm": {
+    "class": "boundary",
+    "id": 9222262,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A colonial town above a lake."
+  },
+  {
+   "area": "La Libertad",
+   "geocoded_as": "El Tunco, Tamanique, La Libertad Costa, La Libertad, El Salvador",
+   "lat": 13.49483,
+   "lon": -89.38286,
+   "name": "El Tunco",
+   "osm": {
+    "class": "place",
+    "id": 1546675612,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A beach village known for surfing."
+  },
+  {
+   "area": "La Libertad",
+   "geocoded_as": "Caserío Joya de Cerén, La Libertad Centro, La Libertad, El Salvador",
+   "lat": 13.82347,
+   "lon": -89.36032,
+   "name": "Joya de Ceren",
+   "osm": {
+    "class": "place",
+    "id": 6088768,
+    "kind": "village",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A preserved ancient farming village."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "El Salvador",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in el salvador with kids",
+ "query_source": "autocomplete",
+ "region": "El Salvador",
+ "rejected_candidates": [
+  {
+   "name": "Ruta de las Flores",
+   "reason": "not a place (highway=secondary)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "el-salvador-with-kids",
+ "source_hash": "3a4e2ee8905a3629",
+ "suggested_page": "best-places-to-visit-in-el-salvador-with-kids",
+ "supporting_queries": [
+  "where to go in el salvador with kids"
+ ],
+ "title": "Best Places to Visit in El Salvador with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:53:39+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   12.9518017,
+   14.4510488,
+   -90.2209042,
+   -87.5971467
+  ],
+  "region_query": "El Salvador",
+  "status": "verified"
+ }
+}

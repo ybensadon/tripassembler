@@ -1,0 +1,187 @@
+{
+ "best_season": "October to April is cooler and best for hiking. Summer is very hot, especially in the desert.",
+ "country": "Egypt",
+ "country_codes": [
+  "eg"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Egypt",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Mount Sinai, Saint Catherine, Colored Canyon, White Desert, Siwa Oasis, Dahab and Wadi El Gemal. Mount Sinai comes first: a mountain climbed for sunrise views, near Saint Catherine.",
+   "question": "What are the best hikes in Egypt?"
+  },
+  {
+   "answer": "For hiking, start with Saint Catherine, White Desert and Dahab. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Egypt?"
+  },
+  {
+   "answer": "October to April is cooler and best for hiking. Summer is very hot, especially in the desert.",
+   "question": "When is the best time to visit Egypt for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,118 km (695 mi) apart, between Siwa Oasis and Wadi El Gemal. Mount Sinai and Saint Catherine are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Egypt?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Egypt plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Egypt for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Egypt",
+ "intro": "Egypt's hiking is mostly in the Sinai mountains and desert, with some coastal walks by the Red Sea. Many routes need a local guide.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Egypt: Mount Sinai, Saint Catherine, Colored Canyon and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/egypt-for-hikers",
+ "places": [
+  {
+   "area": "South Sinai",
+   "geocoded_as": "Mount Sinai, Saint Catherine, South Sinai, 46616, Egypt",
+   "lat": 28.53881,
+   "lon": 33.97518,
+   "name": "Mount Sinai",
+   "osm": {
+    "class": "natural",
+    "id": 329996453,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A mountain climbed for sunrise views, near Saint Catherine."
+  },
+  {
+   "area": "South Sinai",
+   "geocoded_as": "Saint Catherine, South Sinai, 46616, Egypt",
+   "lat": 28.56751,
+   "lon": 33.95356,
+   "name": "Saint Catherine",
+   "osm": {
+    "class": "place",
+    "id": 2571558867,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A town and monastery at the foot of Mount Sinai."
+  },
+  {
+   "area": "South Sinai",
+   "geocoded_as": "Colored Canyon trail end, Nueiba, South Sinai, Egypt",
+   "lat": 29.13798,
+   "lon": 34.59496,
+   "name": "Colored Canyon",
+   "osm": {
+    "class": "tourism",
+    "id": 2301805394,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A narrow canyon with coloured rock in the Sinai."
+  },
+  {
+   "area": "New Valley",
+   "geocoded_as": "White Desert, New Valley, Egypt",
+   "lat": 27.40466,
+   "lon": 28.19528,
+   "name": "White Desert",
+   "osm": {
+    "class": "boundary",
+    "id": 115771878,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A desert of white chalk formations."
+  },
+  {
+   "area": "Matruh",
+   "geocoded_as": "Siwa Oasis, Matruh, Egypt",
+   "lat": 29.2155,
+   "lon": 25.46897,
+   "name": "Siwa Oasis",
+   "osm": {
+    "class": "water",
+    "id": 3179841,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A remote oasis with dunes and salt lakes."
+  },
+  {
+   "area": "South Sinai",
+   "geocoded_as": "Dahab, South Sinai, 55555, Egypt",
+   "lat": 28.49636,
+   "lon": 34.51457,
+   "name": "Dahab",
+   "osm": {
+    "class": "place",
+    "id": 27043265,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A Red Sea town with desert and coastal walks."
+  },
+  {
+   "area": "Red Sea",
+   "geocoded_as": "Wadi El Gemal National Park, Hala'ib W Shalateen Road, Red Sea, Egypt",
+   "lat": 24.30963,
+   "lon": 35.30752,
+   "name": "Wadi El Gemal",
+   "osm": {
+    "class": "tourism",
+    "id": 5456354523,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A desert and coast park south of Marsa Alam."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Egypt"
+ },
+ "primary_query": "best hikes in egypt",
+ "query_source": "autocomplete",
+ "region": "Egypt",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "egypt-for-hikers",
+ "source_hash": "52d32876d8181bc2",
+ "suggested_page": "best-places-to-visit-in-egypt-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in egypt"
+ ],
+ "title": "Best Hikes in Egypt | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:55:34+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   21.9936018,
+   31.8330854,
+   24.6499112,
+   37.1153517
+  ],
+  "region_query": "Egypt",
+  "status": "verified"
+ }
+}

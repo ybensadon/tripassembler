@@ -1,0 +1,198 @@
+{
+ "best_season": "December to March is the main hiking season, with long days. Weather is windy and changeable, and trails can close outside the season.",
+ "country": "Multi-country",
+ "country_codes": [
+  "ar",
+  "cl"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Patagonia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Torres del Paine National Park, El Chalten, Fitz Roy, Los Glaciares National Park, Perito Moreno Glacier, Bariloche, Cerro Castillo and Ushuaia. Torres del Paine National Park comes first: a Chilean park with granite towers, lakes and multi-day circuits.",
+   "question": "What are the best hikes in Patagonia?"
+  },
+  {
+   "answer": "For hiking, start with Torres del Paine National Park, El Chalten, Los Glaciares National Park, Bariloche and Ushuaia. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking in Patagonia?"
+  },
+  {
+   "answer": "December to March is the main hiking season, with long days. Weather is windy and changeable, and trails can close outside the season.",
+   "question": "When is the best time to visit Patagonia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,536 km (955 mi) apart, between Bariloche and Ushuaia. El Chalten and Fitz Roy are the closest pair, about 13 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Patagonia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Patagonia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Patagonia for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Patagonia",
+ "intro": "Patagonia spans southern Argentina and Chile, with granite peaks, glaciers and national parks. Many trails are day hikes from small towns.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Patagonia: Torres del Paine National Park, El Chalten, Fitz Roy and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/patagonia-for-hikers",
+ "places": [
+  {
+   "area": "Magallanes and Chilean Antarctica Region",
+   "geocoded_as": "Torres del Paine National Park, Magallanes and Chilean Antarctica Region, Chile",
+   "lat": -51.04058,
+   "lon": -72.98453,
+   "name": "Torres del Paine National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 2622290,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A Chilean park with granite towers, lakes and multi-day circuits."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "El Chalten, Municipio de El Chaltén, Lago Argentino, Santa Cruz, Argentina",
+   "lat": -49.33196,
+   "lon": -72.88604,
+   "name": "El Chalten",
+   "osm": {
+    "class": "boundary",
+    "id": 10312049,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An Argentine village and base for hikes to Fitz Roy."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "Monte Fitz Roy, Lago Argentino, Santa Cruz, Argentina",
+   "lat": -49.27125,
+   "lon": -73.04321,
+   "name": "Fitz Roy",
+   "osm": {
+    "class": "natural",
+    "id": 4121988557,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A granite peak reached by trails from El Chalten."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "Los Glaciares National Park, Santa Cruz, Argentina",
+   "lat": -49.979,
+   "lon": -73.36703,
+   "name": "Los Glaciares National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 3642560,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A park with glaciers and peaks in Argentina."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "Perito Moreno Glacier, Lago Argentino, Santa Cruz, Argentina",
+   "lat": -50.57591,
+   "lon": -73.22921,
+   "name": "Perito Moreno Glacier",
+   "osm": {
+    "class": "natural",
+    "id": 5944197,
+    "kind": "glacier",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A large glacier near El Calafate, with walkways and boat trips."
+  },
+  {
+   "area": "Río Negro",
+   "geocoded_as": "San Carlos de Bariloche, Municipio de San Carlos de Bariloche, Departamento Bariloche, Río Negro, 8400, Argentina",
+   "lat": -41.13348,
+   "lon": -71.31015,
+   "name": "Bariloche",
+   "osm": {
+    "class": "boundary",
+    "id": 3405247,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A lake town with mountain trails and refuges."
+  },
+  {
+   "area": "Aysen del General Carlos Ibanez del Campo Region",
+   "geocoded_as": "Cerro Castillo, Río Ibáñez, Provincia de General Carrera, Aysen del General Carlos Ibanez del Campo Region, Chile",
+   "lat": -46.06292,
+   "lon": -72.20616,
+   "name": "Cerro Castillo",
+   "osm": {
+    "class": "natural",
+    "id": 1278371476,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A mountain area in Chile with a multi-day trek."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ushuaia, Departamento Ushuaia, Argentina",
+   "lat": -54.80731,
+   "lon": -68.30841,
+   "name": "Ushuaia",
+   "osm": {
+    "class": "boundary",
+    "id": 11347693,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "The southern city, a base for Tierra del Fuego trails."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Patagonia"
+ },
+ "primary_query": "best hikes in patagonia",
+ "query_source": "autocomplete",
+ "region": "Patagonia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "patagonia-for-hikers",
+ "source_hash": "6c4e1b40835e5e55",
+ "suggested_page": "best-places-to-visit-in-patagonia-for-hikers",
+ "supporting_queries": [
+  "best hiking in patagonia"
+ ],
+ "title": "Best Hikes in Patagonia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:12:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": null,
+  "region_query": "",
+  "status": "verified"
+ }
+}

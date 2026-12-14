@@ -1,0 +1,196 @@
+{
+ "best_season": "December to March and July to August are drier. Food markets run all year.",
+ "country": "Colombia",
+ "country_codes": [
+  "co"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Colombia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Bogota, Medellin, Cartagena, Cali, Salento, Villa de Leyva, Santa Marta and Paloquemao Market. Bogota comes first: the capital, with markets, restaurants and a coffee culture.",
+   "question": "What are the best places to eat in Colombia?"
+  },
+  {
+   "answer": "December to March and July to August are drier. Food markets run all year.",
+   "question": "When is the best time to visit Colombia for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 909 km (565 mi) apart, between Cali and Santa Marta. Bogota and Paloquemao Market are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Colombia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Colombia plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Colombia for food?"
+  }
+ ],
+ "h1": "Best Places to Eat in Colombia",
+ "intro": "Colombian food varies by region, from Caribbean seafood to Andean soups and coffee. These places are good for food-focused trips.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Eat in Colombia: Bogota, Medellin, Cartagena and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/colombia-for-foodies",
+ "places": [
+  {
+   "area": "Bogota, Capital District",
+   "geocoded_as": "Bogota, Bogota, Capital District, RAP (Especial) Central, Colombia",
+   "lat": 4.65338,
+   "lon": -74.08363,
+   "name": "Bogota",
+   "osm": {
+    "class": "boundary",
+    "id": 7426387,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with markets, restaurants and a coffee culture."
+  },
+  {
+   "area": "Antioquia",
+   "geocoded_as": "Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 0500, Colombia",
+   "lat": 6.26973,
+   "lon": -75.60256,
+   "name": "Medellin",
+   "osm": {
+    "class": "boundary",
+    "id": 1343264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A city with restaurants and a cafe scene."
+  },
+  {
+   "area": "Bolívar",
+   "geocoded_as": "Cartagena, Dique, Bolívar, RAP Caribe, Colombia",
+   "lat": 10.42656,
+   "lon": -75.54417,
+   "name": "Cartagena",
+   "osm": {
+    "class": "boundary",
+    "id": 1343457,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A walled coastal city with seafood and street food."
+  },
+  {
+   "area": "Valle del Cauca",
+   "geocoded_as": "Cali, Sur, Valle del Cauca, RAP Pacífico, Colombia",
+   "lat": 3.41084,
+   "lon": -76.58121,
+   "name": "Cali",
+   "osm": {
+    "class": "boundary",
+    "id": 1320707,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A city known for salsa and regional dishes."
+  },
+  {
+   "area": "Quindío",
+   "geocoded_as": "Salento, Fría, Quindío, RAP Eje Cafetero, Colombia",
+   "lat": 4.6373,
+   "lon": -75.5698,
+   "name": "Salento",
+   "osm": {
+    "class": "boundary",
+    "id": 1356246,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A coffee-region town with local dishes."
+  },
+  {
+   "area": "Boyacá",
+   "geocoded_as": "Villa de Leyva, Ricaurte, Boyacá, RAP (Especial) Central, Colombia",
+   "lat": 5.66199,
+   "lon": -73.52838,
+   "name": "Villa de Leyva",
+   "osm": {
+    "class": "boundary",
+    "id": 1315417,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A colonial town with restaurants around a large plaza."
+  },
+  {
+   "area": "Magdalena",
+   "geocoded_as": "Santa Marta, Magdalena, RAP Caribe, Colombia",
+   "lat": 11.23209,
+   "lon": -74.19509,
+   "name": "Santa Marta",
+   "osm": {
+    "class": "boundary",
+    "id": 13994662,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A coastal city with seafood."
+  },
+  {
+   "area": "Bogota, Capital District",
+   "geocoded_as": "Complejo de Paloquemao, UPZs de Bogotá, Localidad Los Mártires, Bogota, Bogota, Capital District, RAP (Especial) Central, Colombia",
+   "lat": 4.61408,
+   "lon": -74.08688,
+   "name": "Paloquemao Market",
+   "osm": {
+    "class": "landuse",
+    "id": 24422576,
+    "kind": "industrial",
+    "type": "way"
+   },
+   "rank": 8,
+   "why": "A large market in Bogota with fruit and flowers."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Colombia"
+ },
+ "primary_query": "best places to eat in colombia",
+ "query_source": "autocomplete",
+ "region": "Colombia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "colombia-for-foodies",
+ "source_hash": "bd419fabfb094443",
+ "suggested_page": "best-places-to-visit-in-colombia-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Eat in Colombia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:58:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   -4.2280906,
+   16.0495518,
+   -82.1243611,
+   -66.8511118
+  ],
+  "region_query": "Colombia",
+  "status": "verified"
+ }
+}

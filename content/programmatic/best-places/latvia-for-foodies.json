@@ -1,0 +1,171 @@
+{
+ "best_season": "May to September is mildest. Winter is cold, and markets run all year.",
+ "country": "Latvia",
+ "country_codes": [
+  "lv"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Latvia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Riga, Jurmala, Sigulda, Kuldiga, Cesis and Liepaja. Riga comes first: the capital, with a central market and restaurants.",
+   "question": "What are the best places to eat in Latvia?"
+  },
+  {
+   "answer": "May to September is mildest. Winter is cold, and markets run all year.",
+   "question": "When is the best time to visit Latvia for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 274 km (170 mi) apart, between Cesis and Liepaja. Riga and Jurmala are the closest pair, about 19 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Latvia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Latvia plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Latvia for food?"
+  }
+ ],
+ "h1": "Best Places to Eat in Latvia",
+ "intro": "Latvian food features rye bread, smoked fish, dairy and seasonal produce, found in markets and restaurants.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Eat in Latvia: Riga, Jurmala, Sigulda and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/latvia-for-foodies",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Riga, Latvia",
+   "lat": 56.9494,
+   "lon": 24.10518,
+   "name": "Riga",
+   "osm": {
+    "class": "boundary",
+    "id": 13048688,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with a central market and restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jūrmala, Latvia",
+   "lat": 56.97272,
+   "lon": 23.7887,
+   "name": "Jurmala",
+   "osm": {
+    "class": "boundary",
+    "id": 13048687,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A seaside resort town with restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sigulda, Sigulda Municipality, LV-2150, Latvia",
+   "lat": 57.15406,
+   "lon": 24.85671,
+   "name": "Sigulda",
+   "osm": {
+    "class": "boundary",
+    "id": 1792254,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A town in the Gauja valley."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kuldīga, Kuldīga Municipality, LV-3301, Latvia",
+   "lat": 56.96858,
+   "lon": 21.96078,
+   "name": "Kuldiga",
+   "osm": {
+    "class": "boundary",
+    "id": 1837722,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A small town with a waterfall."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cēsis, Cēsis Municipality, LV-4101, Latvia",
+   "lat": 57.31317,
+   "lon": 25.27486,
+   "name": "Cesis",
+   "osm": {
+    "class": "boundary",
+    "id": 1801823,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A medieval town with cafes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Liepaja, Latvia",
+   "lat": 56.50484,
+   "lon": 21.00709,
+   "name": "Liepaja",
+   "osm": {
+    "class": "boundary",
+    "id": 13048685,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A port city on the Baltic coast."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Latvia"
+ },
+ "primary_query": "best places to eat in latvia",
+ "query_source": "autocomplete",
+ "region": "Latvia",
+ "rejected_candidates": [
+  {
+   "name": "Riga Central Market",
+   "reason": "not a place (highway=platform)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "latvia-for-foodies",
+ "source_hash": "ed0d9cc47fd9a14e",
+ "suggested_page": "best-places-to-visit-in-latvia-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Eat in Latvia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-13T15:02:14+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   55.6746505,
+   58.0855688,
+   20.6009852,
+   28.2414937
+  ],
+  "region_query": "Latvia",
+  "status": "verified"
+ }
+}

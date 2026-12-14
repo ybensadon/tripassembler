@@ -1,0 +1,187 @@
+{
+ "best_season": "December is cold and often wet, with short days. Canals can freeze in cold spells.",
+ "country": "Netherlands",
+ "country_codes": [
+  "nl"
+ ],
+ "criterion": "month-december",
+ "criterion_label": "in December",
+ "criterion_noun": "a December trip",
+ "destination": "Netherlands",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Amsterdam, Rotterdam, Utrecht, The Hague, Haarlem, Maastricht and Giethoorn. Amsterdam comes first: the capital, with canals, museums and festive lights.",
+   "question": "What are the best places to visit in Netherlands in December?"
+  },
+  {
+   "answer": "For in December, start with Amsterdam, Rotterdam, Utrecht, The Hague and Haarlem. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Netherlands in December?"
+  },
+  {
+   "answer": "December is cold and often wet, with short days. Canals can freeze in cold spells.",
+   "question": "What is Netherlands like in December?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 212 km (132 mi) apart, between Maastricht and Giethoorn. Amsterdam and Haarlem are the closest pair, about 17 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Netherlands?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Netherlands plan made for a December trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Netherlands in December?"
+  }
+ ],
+ "h1": "Best Places to Visit in Netherlands in December",
+ "intro": "December in the Netherlands means festive lights, museums and cosy cafes, with cities looking good in winter.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Netherlands in December: Amsterdam, Rotterdam, Utrecht and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/netherlands-in-december",
+ "places": [
+  {
+   "area": "North Holland",
+   "geocoded_as": "Amsterdam, North Holland, Netherlands",
+   "lat": 52.37308,
+   "lon": 4.89245,
+   "name": "Amsterdam",
+   "osm": {
+    "class": "boundary",
+    "id": 271110,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with canals, museums and festive lights."
+  },
+  {
+   "area": "South Holland",
+   "geocoded_as": "Rotterdam, South Holland, Netherlands",
+   "lat": 51.92444,
+   "lon": 4.47775,
+   "name": "Rotterdam",
+   "osm": {
+    "class": "boundary",
+    "id": 1411101,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A modern port city with markets."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Utrecht, Netherlands",
+   "lat": 52.08419,
+   "lon": 5.0988,
+   "name": "Utrecht",
+   "osm": {
+    "class": "boundary",
+    "id": 419203,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A canal city with a tower."
+  },
+  {
+   "area": "South Holland",
+   "geocoded_as": "The Hague, South Holland, Netherlands",
+   "lat": 52.07998,
+   "lon": 4.31135,
+   "name": "The Hague",
+   "osm": {
+    "class": "boundary",
+    "id": 192737,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A city with museums and a beach."
+  },
+  {
+   "area": "North Holland",
+   "geocoded_as": "Haarlem, North Holland, Netherlands",
+   "lat": 52.38373,
+   "lon": 4.64357,
+   "name": "Haarlem",
+   "osm": {
+    "class": "boundary",
+    "id": 47534,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A historic city near Amsterdam."
+  },
+  {
+   "area": "Limburg",
+   "geocoded_as": "Maastricht, Limburg, Netherlands",
+   "lat": 50.85124,
+   "lon": 5.69098,
+   "name": "Maastricht",
+   "osm": {
+    "class": "boundary",
+    "id": 2078292,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A southern city with a Christmas market."
+  },
+  {
+   "area": "Overijssel",
+   "geocoded_as": "Giethoorn, Steenwijkerland, Overijssel, Netherlands",
+   "lat": 52.7411,
+   "lon": 6.07743,
+   "name": "Giethoorn",
+   "osm": {
+    "class": "boundary",
+    "id": 2695736,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A village of canals and bridges."
+  }
+ ],
+ "plan": {
+  "when": "December",
+  "where": "Netherlands"
+ },
+ "primary_query": "best places to visit in netherlands in december",
+ "query_source": "autocomplete",
+ "region": "Netherlands",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "netherlands-in-december",
+ "source_hash": "7320f0a1102b33e2",
+ "suggested_page": "best-places-to-visit-in-netherlands-in-december",
+ "supporting_queries": [
+  "where to go in netherlands in december"
+ ],
+ "title": "Best Places to Visit in Netherlands in December | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:54:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   11.777,
+   53.748815,
+   -70.2695876,
+   7.2274985
+  ],
+  "region_query": "Netherlands",
+  "status": "verified"
+ }
+}

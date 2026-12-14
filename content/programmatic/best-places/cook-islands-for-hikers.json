@@ -1,0 +1,171 @@
+{
+ "best_season": "May to October is drier and cooler. November to April is wetter and warmer.",
+ "country": "Cook Islands",
+ "country_codes": [
+  "ck"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Cook Islands",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Te Rua Manga, Rarotonga, Aitutaki, Maungapu, Muri Beach and Atiu. Te Rua Manga comes first: a needle-shaped peak on Rarotonga, reached by a steep trail.",
+   "question": "What are the best hikes in Cook Islands?"
+  },
+  {
+   "answer": "May to October is drier and cooler. November to April is wetter and warmer.",
+   "question": "When is the best time to visit Cook Islands for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 269 km (167 mi) apart, between Maungapu and Muri Beach. Te Rua Manga and Rarotonga are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Cook Islands?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cook Islands plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cook Islands for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Cook Islands",
+ "intro": "The Cook Islands have ridge walks, coastal paths and jungle trails, mainly on Rarotonga.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Cook Islands: Te Rua Manga, Rarotonga, Aitutaki and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/cook-islands-for-hikers",
+ "places": [
+  {
+   "area": "Rarotonga",
+   "geocoded_as": "Te Rua Manga / The Needle, Avarua, Rarotonga, Cook Islands",
+   "lat": -21.23885,
+   "lon": -159.78931,
+   "name": "Te Rua Manga",
+   "osm": {
+    "class": "natural",
+    "id": 340026548,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A needle-shaped peak on Rarotonga, reached by a steep trail."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Rarotonga, Cook Islands",
+   "lat": -21.23683,
+   "lon": -159.77747,
+   "name": "Rarotonga",
+   "osm": {
+    "class": "boundary",
+    "id": 7887110,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The main island, with mountains and a lagoon."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Aitutaki, Cook Islands",
+   "lat": -18.88803,
+   "lon": -159.78428,
+   "name": "Aitutaki",
+   "osm": {
+    "class": "boundary",
+    "id": 3830329,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An island with a lagoon and small motu."
+  },
+  {
+   "area": "Aitutaki",
+   "geocoded_as": "Maungapu, Vaipeka, Aitutaki, Cook Islands",
+   "lat": -18.83855,
+   "lon": -159.78026,
+   "name": "Maungapu",
+   "osm": {
+    "class": "natural",
+    "id": 2936482848,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A hill on Rarotonga."
+  },
+  {
+   "area": "Rarotonga",
+   "geocoded_as": "Muri Beach, Ara Tapu, Avana Valley, Muri, Ngatangiia, Rarotonga, Cook Islands",
+   "lat": -21.26091,
+   "lon": -159.73252,
+   "name": "Muri Beach",
+   "osm": {
+    "class": "tourism",
+    "id": 4879595822,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A lagoon beach on Rarotonga."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Atiu, Cook Islands",
+   "lat": -19.91636,
+   "lon": -158.1972,
+   "name": "Atiu",
+   "osm": {
+    "class": "boundary",
+    "id": 3830330,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "An island with caves and forest walks."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Cook Islands"
+ },
+ "primary_query": "best hikes in cook islands",
+ "query_source": "autocomplete",
+ "region": "Cook Islands",
+ "rejected_candidates": [
+  {
+   "name": "Cross-Island Track",
+   "reason": "not a place (highway=path)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "cook-islands-for-hikers",
+ "source_hash": "e26b828b6bc18081",
+ "suggested_page": "best-places-to-visit-in-cook-islands-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in Cook Islands | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:59:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -22.1599634,
+   -8.7150148,
+   -166.1318843,
+   -157.1089326
+  ],
+  "region_query": "Cook Islands",
+  "status": "verified"
+ }
+}

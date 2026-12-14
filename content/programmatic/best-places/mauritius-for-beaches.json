@@ -1,0 +1,196 @@
+{
+ "best_season": "May to December is cooler and drier. January to March is warmer and wetter, with a cyclone risk.",
+ "country": "Mauritius",
+ "country_codes": [
+  "mu"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Mauritius",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Flic en Flac, Belle Mare, Trou aux Biches, Le Morne, Grand Baie, Blue Bay, Ile aux Cerfs and Pereybere. Flic en Flac comes first: a long beach on the west coast.",
+   "question": "What are the best beaches in Mauritius?"
+  },
+  {
+   "answer": "May to December is cooler and drier. January to March is warmer and wetter, with a cyclone risk.",
+   "question": "When is the best time to visit Mauritius for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 58 km (36 mi) apart, between Le Morne and Pereybere. Grand Baie and Pereybere are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Mauritius?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mauritius plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mauritius for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Mauritius",
+ "intro": "Mauritius has lagoon beaches, reefs and a coast that changes from calm west to wilder south.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Mauritius: Flic en Flac, Belle Mare, Trou aux Biches and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/mauritius-for-beaches",
+ "places": [
+  {
+   "area": "Black River",
+   "geocoded_as": "Flic en Flac, Flic en Flac VCA, Black River, 90512, Mauritius",
+   "lat": -20.27897,
+   "lon": 57.36914,
+   "name": "Flic en Flac",
+   "osm": {
+    "class": "place",
+    "id": 821712185,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A long beach on the west coast."
+  },
+  {
+   "area": "Flacq",
+   "geocoded_as": "Belle Mare, Quatre Cocos VCA, Flacq, 41601, Mauritius",
+   "lat": -20.19834,
+   "lon": 57.77473,
+   "name": "Belle Mare",
+   "osm": {
+    "class": "place",
+    "id": 1846015236,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A long beach on the east coast."
+  },
+  {
+   "area": "Pamplemousses",
+   "geocoded_as": "Trou aux Biches, Trou aux Biches VCA, Pamplemousses, 22321, Mauritius",
+   "lat": -20.04413,
+   "lon": 57.53675,
+   "name": "Trou aux Biches",
+   "osm": {
+    "class": "place",
+    "id": 2133918941,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A beach on the north-west coast."
+  },
+  {
+   "area": "Black River",
+   "geocoded_as": "Le Morne Brabant, Le Morne VCA, Black River, 91202, Mauritius",
+   "lat": -20.45408,
+   "lon": 57.3213,
+   "name": "Le Morne",
+   "osm": {
+    "class": "natural",
+    "id": 828423453,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A peninsula with beaches and a mountain."
+  },
+  {
+   "area": "Rivière du Rempart District",
+   "geocoded_as": "Grand Baie, Grand Baie VCA, East, Rivière du Rempart District, 30529, Mauritius",
+   "lat": -20.01302,
+   "lon": 57.58463,
+   "name": "Grand Baie",
+   "osm": {
+    "class": "place",
+    "id": 1663012341,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A bay in the north with beaches and restaurants."
+  },
+  {
+   "area": "Grand Port",
+   "geocoded_as": "Blue Bay, Beau Vallon VCA, Grand Port, 50812, Mauritius",
+   "lat": -20.44324,
+   "lon": 57.71815,
+   "name": "Blue Bay",
+   "osm": {
+    "class": "place",
+    "id": 2288192719,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A bay in the south-east with a marine park."
+  },
+  {
+   "area": "Flacq",
+   "geocoded_as": "Île aux Cerfs, Grand River South-East, Grand River South East VCA, Flacq, Mauritius",
+   "lat": -20.27203,
+   "lon": 57.80367,
+   "name": "Ile aux Cerfs",
+   "osm": {
+    "class": "place",
+    "id": 5337913,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A small island with beaches, reached by boat."
+  },
+  {
+   "area": "Rivière du Rempart District",
+   "geocoded_as": "Pereybere, Grand Baie, Grand Baie VCA, East, Rivière du Rempart District, 30546, Mauritius",
+   "lat": -19.9942,
+   "lon": 57.5914,
+   "name": "Pereybere",
+   "osm": {
+    "class": "place",
+    "id": 2214836478,
+    "kind": "quarter",
+    "type": "node"
+   },
+   "rank": 8,
+   "why": "A small beach in the north."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Mauritius"
+ },
+ "primary_query": "best beaches in mauritius",
+ "query_source": "autocomplete",
+ "region": "Mauritius",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "mauritius-for-beaches",
+ "source_hash": "f4dbcae83a59b462",
+ "suggested_page": "best-places-to-visit-in-mauritius-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Mauritius | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:00:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   -20.7286045,
+   -10.1352442,
+   56.381609,
+   63.7158136
+  ],
+  "region_query": "Mauritius",
+  "status": "verified"
+ }
+}

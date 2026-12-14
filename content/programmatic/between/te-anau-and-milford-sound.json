@@ -1,0 +1,405 @@
+{
+ "best_season": "Summer has the longest days. Rain is common all year, and winter can bring snow and ice, with avalanche controls on the road.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Milford Sound, Fiordland Community, Southland, New Zealand",
+  "label": "Milford Sound",
+  "lat": -44.61902,
+  "lon": 167.86876,
+  "name": "Milford Sound",
+  "osm": {
+   "id": 10706231,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Te Anau, good stops are Te Anau Downs, Eglinton Valley, Mirror Lakes, Knobs Flat, Lake Gunn and Hollyford Valley. Te Anau Downs comes first: a lakeside spot north of Te Anau, with views over Lake Te Anau.",
+   "question": "Where should I stop on the drive from Te Anau to Milford Sound?"
+  },
+  {
+   "answer": "The most direct road route is about 118 km (73 mi), roughly 1 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 128 km (80 mi) and 2 h 35 min of driving.",
+   "question": "How long is the drive from Te Anau to Milford Sound?"
+  },
+  {
+   "answer": "On this route, Mirror Lakes is the stop closest to halfway, about 65 km (40 mi) from Te Anau by road.",
+   "question": "What is halfway between Te Anau and Milford Sound?"
+  },
+  {
+   "answer": "Te Anau Downs: A lakeside spot north of Te Anau, with views over Lake Te Anau. Eglinton Valley: A wide valley with grassy flats and beech forest. Mirror Lakes: Small lakes that reflect the mountains on calm days.",
+   "question": "What is there to see between Te Anau and Milford Sound?"
+  },
+  {
+   "answer": "Summer has the longest days. Rain is common all year, and winter can bring snow and ice, with avalanche controls on the road.",
+   "question": "When is the best time to drive from Te Anau to Milford Sound?"
+  },
+  {
+   "answer": "Yes. Start from Te Anau, set Milford Sound as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Te Anau to Milford Sound road trip?"
+  }
+ ],
+ "h1": "Te Anau to Milford Sound Road Trip Stops",
+ "intro": "The road from Te Anau to Milford Sound runs through Fiordland National Park, past lakes, valleys and the Homer Tunnel. Allow time for viewpoints, and check road conditions.",
+ "kind": "between",
+ "meta_description": "Te Anau to Milford Sound Road Trip Stops: Te Anau Downs, Eglinton Valley, Mirror Lakes and more. About 128 km with every stop,",
+ "path": "/between/te-anau-and-milford-sound",
+ "plan": {
+  "interests": "Road trip with stops: Te Anau Downs, Eglinton Valley, Mirror Lakes, Knobs Flat",
+  "origin": "Te Anau",
+  "travel_mode": "drive",
+  "where": "Milford Sound"
+ },
+ "primary_query": "road trip from te anau to milford sound",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Homer Tunnel",
+   "reason": "not a place (man_made=tunnel)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 118251,
+  "direct_duration_s": 5971,
+  "distance_m": 128132,
+  "duration_s": 9418,
+  "geometry": [
+   [
+    167.7175,
+    -45.4144
+   ],
+   [
+    167.7588,
+    -45.398
+   ],
+   [
+    167.7586,
+    -45.3607
+   ],
+   [
+    167.7695,
+    -45.353
+   ],
+   [
+    167.7971,
+    -45.2609
+   ],
+   [
+    167.8228,
+    -45.2168
+   ],
+   [
+    167.8244,
+    -45.1633
+   ],
+   [
+    167.828,
+    -45.1924
+   ],
+   [
+    167.8584,
+    -45.1991
+   ],
+   [
+    167.8825,
+    -45.184
+   ],
+   [
+    167.9019,
+    -45.1437
+   ],
+   [
+    167.9457,
+    -45.1349
+   ],
+   [
+    167.9942,
+    -45.0624
+   ],
+   [
+    168.0112,
+    -45.051
+   ],
+   [
+    168.0115,
+    -45.0283
+   ],
+   [
+    168.015,
+    -44.9671
+   ],
+   [
+    168.0269,
+    -44.9309
+   ],
+   [
+    168.0486,
+    -44.9086
+   ],
+   [
+    168.0798,
+    -44.9
+   ],
+   [
+    168.084,
+    -44.8945
+   ],
+   [
+    168.0756,
+    -44.8939
+   ],
+   [
+    168.0962,
+    -44.882
+   ],
+   [
+    168.1151,
+    -44.8335
+   ],
+   [
+    168.1156,
+    -44.8158
+   ],
+   [
+    168.1052,
+    -44.8092
+   ],
+   [
+    168.0736,
+    -44.8181
+   ],
+   [
+    168.0404,
+    -44.8121
+   ],
+   [
+    168.0219,
+    -44.8016
+   ],
+   [
+    167.9989,
+    -44.7656
+   ],
+   [
+    167.9621,
+    -44.7598
+   ],
+   [
+    167.9416,
+    -44.7353
+   ],
+   [
+    167.9706,
+    -44.7045
+   ],
+   [
+    167.964,
+    -44.6788
+   ],
+   [
+    167.9287,
+    -44.6749
+   ],
+   [
+    167.9273,
+    -44.6682
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 36405,
+    "duration_s": 4068,
+    "from": "Te Anau",
+    "to": "Te Anau Downs"
+   },
+   {
+    "distance_m": 23882,
+    "duration_s": 1106,
+    "from": "Te Anau Downs",
+    "to": "Eglinton Valley"
+   },
+   {
+    "distance_m": 4542,
+    "duration_s": 204,
+    "from": "Eglinton Valley",
+    "to": "Mirror Lakes"
+   },
+   {
+    "distance_m": 7099,
+    "duration_s": 319,
+    "from": "Mirror Lakes",
+    "to": "Knobs Flat"
+   },
+   {
+    "distance_m": 12320,
+    "duration_s": 999,
+    "from": "Knobs Flat",
+    "to": "Lake Gunn"
+   },
+   {
+    "distance_m": 11796,
+    "duration_s": 698,
+    "from": "Lake Gunn",
+    "to": "Hollyford Valley"
+   },
+   {
+    "distance_m": 32089,
+    "duration_s": 2024,
+    "from": "Hollyford Valley",
+    "to": "Milford Sound"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "te-anau-and-milford-sound",
+ "source_hash": "ef375c2fec13e140",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Te Anau, Fiordland Community, Southland District, Southland, 9600, New Zealand",
+  "label": "Te Anau",
+  "lat": -45.41449,
+  "lon": 167.71749,
+  "name": "Te Anau",
+  "osm": {
+   "id": 354120405,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Southland",
+   "detour_m": 7783,
+   "geocoded_as": "Te Anau Downs, Fiordland Community, Southland District, Southland, New Zealand",
+   "lat": -45.19246,
+   "lon": 167.82823,
+   "name": "Te Anau Downs",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 269287690,
+    "kind": "locality",
+    "type": "node"
+   },
+   "why": "A lakeside spot north of Te Anau, with views over Lake Te Anau."
+  },
+  {
+   "area": "Southland",
+   "detour_m": 0,
+   "geocoded_as": "Eglinton Valley, Mackay Creek Walk (DoC), Fiordland Community, Southland District, Southland, New Zealand",
+   "lat": -45.06209,
+   "lon": 167.99369,
+   "name": "Eglinton Valley",
+   "order": 2,
+   "osm": {
+    "class": "tourism",
+    "id": 974128909,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "why": "A wide valley with grassy flats and beech forest."
+  },
+  {
+   "area": "Southland",
+   "detour_m": 0,
+   "geocoded_as": "Mirror Lakes, Fiordland Community, Southland District, Southland, New Zealand",
+   "lat": -45.02841,
+   "lon": 168.01096,
+   "name": "Mirror Lakes",
+   "order": 3,
+   "osm": {
+    "class": "natural",
+    "id": 144204653,
+    "kind": "water",
+    "type": "way"
+   },
+   "why": "Small lakes that reflect the mountains on calm days."
+  },
+  {
+   "area": "Southland",
+   "detour_m": 0,
+   "geocoded_as": "Knobs Flat, Fiordland Community, Southland District, Southland, New Zealand",
+   "lat": -44.96685,
+   "lon": 168.01078,
+   "name": "Knobs Flat",
+   "order": 4,
+   "osm": {
+    "class": "natural",
+    "id": 153949212,
+    "kind": "valley",
+    "type": "way"
+   },
+   "why": "A rest area in the Eglinton Valley."
+  },
+  {
+   "area": "Southland",
+   "detour_m": 2098,
+   "geocoded_as": "Lake Gunn, Fiordland Community, Southland District, Southland, New Zealand",
+   "lat": -44.88842,
+   "lon": 168.07847,
+   "name": "Lake Gunn",
+   "order": 5,
+   "osm": {
+    "class": "water",
+    "id": 762416413,
+    "kind": "lake",
+    "type": "way"
+   },
+   "why": "A small lake beside the road, with a short nature walk."
+  },
+  {
+   "area": "Southland",
+   "detour_m": 0,
+   "geocoded_as": "Hollyford Valley Lookout, Te Anau Milford Highway, Fiordland Community, Southland District, Southland, New Zealand",
+   "lat": -44.80916,
+   "lon": 168.10515,
+   "name": "Hollyford Valley",
+   "order": 6,
+   "osm": {
+    "class": "tourism",
+    "id": 3470198819,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "why": "A valley with forest and mountain views before the Homer Tunnel."
+  }
+ ],
+ "suggested_page": "te-anau-to-milford-sound-road-trip",
+ "supporting_queries": [
+  "drive from te anau to milford sound",
+  "best stops between te anau and milford sound",
+  "places to stop between te anau and milford sound",
+  "where to stop between te anau and milford sound"
+ ],
+ "title": "Te Anau to Milford Sound Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:38:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-14T14:38:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
