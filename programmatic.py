@@ -26,7 +26,188 @@ MIN_STOPS = 4
 MIN_AREAS = 4
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
+# Search title and meta limits already used for these pages.
+META_LIMIT = 155
+TITLE_LIMIT = 60
+TITLE_SUFFIX = " | TripAssembler"
+# A cut that stops on one of these is still mid-sentence ("…and when to", "…with drive").
+DANGLING_META_WORDS = frozenset({"to", "with", "and", "drive"})
+
+# Mild title shortenings, least destructive first. Applied one at a time, then stacked.
+_TITLE_SUBS = (
+    (" to Visit in ", " in "),
+    (" to Visit:", ":"),
+    (" to Visit ", " "),
+    ("Where to Stop Between ", "Stops Between "),
+    ("Best Places to Stop Between ", "Stops Between "),
+    ("Places to Stop Between ", "Stops Between "),
+    ("Things to See Between ", "Stops Between "),
+    ("Best Places to Visit Between ", "Between "),
+    (": Stops Along the Way", ""),
+    ("What to Do on a Road Trip from ", "Road Trip from "),
+    ("Best Road Trip from ", "Road Trip from "),
+    (" on a First Visit", ""),
+    (" for First Time Visitors", " for First Timers"),
+    (" for the First Time", " for First Timers"),
+    (": Best Places to Visit", ""),
+    ("Most Beautiful Towns and Places to Visit in ", "Best Places in "),
+    (" with Sightseeing Stops", ""),
+    ("Best Area to Stay in ", "Where to Stay in "),
+    ("Best Place to Stay in ", "Where to Stay in "),
+    ("Best Places to Stay in ", "Where to Stay in "),
+    (" for Surfing and Water Sports", " for Water Sports"),
+    (" National Park", ""),
+    (": Every List", ""),
+    (": Every Route", ""),
+    (": Every Guide", ""),
+    (" | By Country", ""),
+    (" | By Destination", ""),
+)
+
 _cache = {"stamp": None, "pages": None}
+
+
+def _norm(text):
+    return " ".join(str(text or "").split())
+
+
+def _last_word(text):
+    words = re.findall(r"[A-Za-z0-9']+", text or "")
+    return words[-1].lower() if words else ""
+
+
+def meta_is_complete(text, limit=META_LIMIT):
+    """A meta that ends on a finished sentence and stays within the limit."""
+    text = _norm(text)
+    return bool(text) and len(text) <= limit and text[-1] in ".!?" and _last_word(text) not in DANGLING_META_WORDS
+
+
+def fit_meta(variants, limit=META_LIMIT):
+    """First complete sentence variant that fits. Never cuts mid-sentence or mid-word."""
+    for raw in variants or []:
+        text = _norm(raw)
+        if meta_is_complete(text, limit):
+            return text
+    return ""
+
+
+def _title_variants(heading):
+    """Shorter complete phrasings of a heading, mildest first."""
+    heading = _norm(heading)
+    variants = []
+
+    def add(text):
+        text = _norm(text).strip(" -–—|,")
+        if text and text not in variants:
+            variants.append(text)
+
+    add(heading)
+    for src, dst in _TITLE_SUBS:
+        if src in heading:
+            add(heading.replace(src, dst, 1))
+    stacked = heading
+    for src, dst in _TITLE_SUBS:
+        if src in stacked:
+            stacked = _norm(stacked.replace(src, dst, 1)).strip(" -–—|,")
+            add(stacked)
+    for text in list(variants):
+        add(re.sub(r"^Best Places to Visit in ", "Places in ", text, count=1))
+        add(re.sub(r"^Best Places in ", "Places in ", text, count=1))
+        add(re.sub(r"^Best Places to Visit in ", "", text, count=1))
+        add(re.sub(r"^Best Places in ", "", text, count=1))
+        add(re.sub(r"^Best Places to Visit ", "", text, count=1))
+    match = re.match(
+        r"^(?:Where to Stop|Best Places to Stop|Places to Stop|Things to See|Stops) Between (.+)$",
+        heading,
+    )
+    if match:
+        add("Stops: " + match.group(1))
+        add(match.group(1))
+    match = re.match(r"^Drive from (.+?) to (.+?)(?:: Stops Along the Way)?$", heading)
+    if match:
+        add(f"{match.group(1)} to {match.group(2)}")
+    return variants
+
+
+def _clip_title_words(text, room):
+    dangling = DANGLING_META_WORDS | {"for", "in", "on", "of", "a", "the", "from", "between"}
+    words = _norm(text).split()
+    while words and len(" ".join(words)) > room:
+        words.pop()
+    while len(words) > 2 and words[-1].lower().strip(":,") in dangling:
+        words.pop()
+    return " ".join(words)
+
+
+def fit_document_title(heading, extra="", limit=TITLE_LIMIT):
+    """Heading plus the brand suffix. Shorten the heading so the suffix still fits.
+
+    `extra` is a page suffix such as ", Page 2". It stays in front of the brand.
+    A "| By Country" clause is dropped when a page number needs the room, so the
+    number does not land after that clause.
+    """
+    heading = _norm(heading)
+    page = extra or ""
+    if page:
+        heading = heading.replace(" | By Country", "").replace(" | By Destination", "")
+    suffix = page + TITLE_SUFFIX
+    room = limit - len(suffix)
+    if room < 8:
+        suffix = TITLE_SUFFIX
+        room = limit - len(suffix)
+    for cand in _title_variants(heading):
+        if len(cand) <= room:
+            return cand + suffix
+    clipped = _clip_title_words(heading, room)
+    return (clipped or "Trip") + suffix
+
+
+def _name_lead(h1, names, count, comma):
+    shown = ", ".join(names[:count])
+    return f"{h1}: {shown} and more" + ("," if comma else ".")
+
+
+def compose_list_meta(kind, h1, names, distance_m=None, hotels=False, limit=META_LIMIT):
+    """Meta for a best-places, between or where-to-stay page.
+
+    The full template is used when it fits. Otherwise a shorter complete sentence:
+    fewer example places, or the last clause dropped, still ending with a period.
+    """
+    names = [name for name in (names or []) if name]
+    variants = []
+
+    def counts(builder):
+        for count in (3, 2, 1):
+            if len(names) >= count:
+                variants.append(builder(count))
+
+    if kind == "between":
+        if distance_m is not None:
+            km = f"{round(distance_m / 1000):,}"
+            counts(lambda n: f"{_name_lead(h1, names, n, False)} About {km} km with every stop, each leg mapped with drive times.")
+            counts(lambda n: f"{_name_lead(h1, names, n, False)} About {km} km with every stop.")
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} mapped in order.")
+    elif kind == "where-to-stay":
+        tail = "with why each area fits, a map and example hotels." if hotels else "with why each area fits, a map and when to go."
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} {tail}")
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} with why each fits and a map.")
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} with a map.")
+    else:
+        counts(lambda n: (
+            f"{_name_lead(h1, names, n, True)} with why each one fits, a map with every place, and when to go."
+            if n >= 3 else
+            f"{_name_lead(h1, names, n, True)} with why each fits, a map and when to go."
+        ))
+        counts(lambda n: (
+            f"{_name_lead(h1, names, n, True)} with why each one fits, a map with every place."
+            if n >= 3 else
+            f"{_name_lead(h1, names, n, True)} with why each fits and a map."
+        ))
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} with a map.")
+    if names:
+        variants.append(f"{h1}: {names[0]} and more.")
+    variants.append(f"{h1}.")
+    return fit_meta(variants, limit)
 
 
 def _stamp():

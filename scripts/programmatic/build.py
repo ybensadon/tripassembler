@@ -456,31 +456,49 @@ def sentence_case(h1, proper):
     return s[0].upper() + s[1:]
 
 
+def _programmatic():
+    sys.path.insert(0, REPO)
+    import programmatic
+    return programmatic
+
+
 def trim_desc(parts, limit=155):
+    """Join complete-sentence parts that fit. A part that would overflow is dropped whole."""
     text = ''
-    for p in parts:
-        cand = (text + ' ' + p).strip()
-        if len(cand) > limit: break
+    for part in parts:
+        cand = (text + ' ' + part).strip()
+        if len(cand) > limit or not cand.endswith(('.', '!', '?')):
+            break
         text = cand
-    return trim_meta(text, limit)
+    if text:
+        return text
+    return _programmatic().fit_meta(parts, limit)
 
 
 def trim_meta(text, limit=155):
+    """Keep text only when it is already a finished sentence within the limit.
+
+    A description that is too long is cut back to the last sentence that fits.
+    It is never chopped on a word boundary mid-sentence.
+    """
+    prog = _programmatic()
     text = ' '.join((text or '').split())
-    if len(text) <= limit:
+    if prog.meta_is_complete(text, limit):
         return text
-    cut = text[:limit + 1]
-    if ' ' in cut:
-        cut = cut.rsplit(' ', 1)[0]
-    return cut.rstrip(' ,;:-')
+    sentences = re.findall(r'.*?[.!?](?:\s|$)', text)
+    kept = ''
+    for sentence in sentences:
+        cand = (kept + ' ' + sentence).strip()
+        if prog.meta_is_complete(cand, limit):
+            kept = cand
+        else:
+            break
+    return kept
 
 
 def fit_title(h1):
-    """Keep the brand suffix only when the whole title still fits in 60 characters."""
-    suffix = ' | TripAssembler'
-    if len(h1) + len(suffix) <= 60:
-        return h1 + suffix
-    return h1
+    """Brand suffix within 60 characters. Shorten the heading instead of dropping the brand."""
+    return _programmatic().fit_document_title(h1)
 
 
 def _article(h1):
@@ -568,9 +586,7 @@ def page_best_places(t, v):
     faqs.append({'question': f"Can TripAssembler plan a trip to {phrase}?",
                  'answer': f"Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom {dest} plan made for {noun}, with places to stay and each day laid out."})
     title = fit_title(h1)
-    desc = trim_desc([f"{h1}: {', '.join(names[:3])} and more,", "with why each one fits, a map with every place, and when to go."])
-    if not desc.endswith('go.'):
-        desc = trim_desc([f"{h1}: {', '.join(names[:2])} and more,", "with why each fits, a map and when to go."])
+    desc = _programmatic().compose_list_meta('best-places', h1, names)
     stamps = [p.get('fetched_at') for p in places]
     return slug, {
         'kind': 'best-places', 'slug': slug, 'path': f"/best-places/{slug}", 'suggested_page': t['key'],
@@ -656,10 +672,8 @@ def page_between(t, v):
         faqs.append({'question': f"Can TripAssembler plan my {A} to {B} road trip?",
                      'answer': f"Yes. Start from {A}, set {B} as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out."})
     title = fit_title(h1)
-    if route:
-        desc = trim_desc([f"{h1}: {', '.join(names[:3])} and more.", f"About {km(route['distance_m']):,} km with every stop,", "each leg mapped with drive times."])
-    else:
-        desc = trim_desc([f"{h1}: {', '.join(names[:3])} and more,", "mapped in order."])
+    desc = _programmatic().compose_list_meta(
+        'between', h1, names, distance_m=route['distance_m'] if route else None)
     plan = {'origin': A, 'where': B, 'travel_mode': 'drive',
             'interests': ('Road trip with stops: ' + ', '.join(names[:4])) if names else 'Road trip'}
     stamps = [p.get('fetched_at') for p in stops] + [e.get('fetched_at') for e in ends]
@@ -728,10 +742,7 @@ def page_stay(t, v, hotels, hotel_rejected):
     faqs.append({'question': f"Can TripAssembler plan a trip to {dest}?",
                  'answer': f"Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom {dest} plan made for {noun}, with places to stay and each day laid out."})
     title = fit_title(h1)
-    end = "with why each area fits, a map and example hotels." if hotels else "with why each area fits, a map and when to go."
-    desc = trim_desc([f"{h1}: {', '.join(names[:3])} and more,", end])
-    if not desc.endswith('.'):
-        desc = trim_desc([f"{h1}: {', '.join(names[:2])} and more,", "with why each fits and a map."])
+    desc = _programmatic().compose_list_meta('where-to-stay', h1, names, hotels=bool(hotels))
     stamps = [p.get('fetched_at') for p in places]
     return slug, {
         'kind': 'where-to-stay', 'slug': slug, 'path': f"/where-to-stay/{slug}", 'suggested_page': t['key'],

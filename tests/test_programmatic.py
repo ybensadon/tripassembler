@@ -161,6 +161,24 @@ class ProgrammaticDataTests(unittest.TestCase):
         for word in ("httpx", "urllib.request", "requests", "nominatim.openstreetmap.org/search?", "router.project-osrm"):
             self.assertNotIn(word, source)
 
+    def test_title_fit_keeps_the_brand_by_shortening_the_heading(self):
+        title = programmatic.fit_document_title("Best Places to Visit in the Netherlands in December")
+        self.assertEqual(title, "Best Places in the Netherlands in December | TripAssembler")
+        self.assertLessEqual(len(title), 60)
+        full = (
+            "Best Places to Visit in the Netherlands in December: Amsterdam, Rotterdam, Utrecht and more, "
+            "with why each one fits, a map with every place, and when to go."
+        )
+        self.assertGreater(len(full), 155)
+        meta = programmatic.compose_list_meta(
+            "best-places",
+            "Best Places to Visit in the Netherlands in December",
+            ["Amsterdam", "Rotterdam", "Utrecht", "The Hague"],
+        )
+        self.assertTrue(programmatic.meta_is_complete(meta), meta)
+        self.assertTrue(meta.endswith("."), meta)
+        self.assertNotEqual(programmatic._last_word(meta), "to")
+
 
 class ProgrammaticRouteTests(unittest.TestCase):
     @classmethod
@@ -189,6 +207,7 @@ class ProgrammaticRouteTests(unittest.TestCase):
                 self.assertLessEqual(len(title), 60, title)
                 meta = html.unescape(re.search(r'<meta name="description" content="(.*?)"', text, re.S).group(1))
                 self.assertLessEqual(len(meta), 155, meta)
+                self.assertTrue(programmatic.meta_is_complete(meta), meta)
                 self.assertRegex(text, r'class="btn-pill btn-accent" href="[^"]+" rel="nofollow"')
                 self.assertIn(f'<link rel="canonical" href="{BASE}{page["path"]}">', text)
                 self.assertIn('<meta name="description" content="', text)
@@ -196,6 +215,26 @@ class ProgrammaticRouteTests(unittest.TestCase):
                 self.assertNotIn("How this page was made", text)
                 self.assertIn("OpenStreetMap contributors", text)
                 self.assertIn('id="pg-map-data"', text)
+
+    def test_programmatic_metas_are_complete_sentences_and_titles_fit(self):
+        """Every best-places, between, where-to-stay, hub and place page."""
+        def check(path, title, meta):
+            self.assertLessEqual(len(title), programmatic.TITLE_LIMIT, (path, title))
+            self.assertTrue(programmatic.meta_is_complete(meta), (path, len(meta or ""), meta))
+
+        for page in programmatic.load_pages().values():
+            check(page["path"], page["title"], page["meta_description"])
+        for hub in programmatic.hubs(indexable_only=False):
+            if not hub.get("children"):
+                continue
+            meta = app.pg_hub_meta(hub)
+            for number in range(1, hub["page_count"] + 1):
+                check(programmatic.hub_page_path(hub, number), app.pg_hub_title(hub, number), meta)
+        for kind in programmatic.KINDS:
+            check(programmatic.INDEX_PATH[kind], app.pg_index_title(kind), app.pg_index_meta(kind))
+        for place in programmatic.places(indexable_only=False):
+            check(place["path"], app._place_title(place), app._place_meta(place))
+        check(programmatic.PLACES_PATH, app.places_hub_title(), app.places_hub_meta())
 
     def test_h1_matches_the_primary_query(self):
         def words(text):
