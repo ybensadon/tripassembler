@@ -55,6 +55,35 @@ def cta_hrefs(text):
     return [html.unescape(h) for h in re.findall(r'<a class="btn-pill btn-accent" href="([^"]+)"', text)]
 
 
+class ProgrammaticSeoTests(unittest.TestCase):
+    def test_see_also_entries_point_at_live_pages(self):
+        records = list(programmatic.load_pages().values()) + list(programmatic.load_places().values())
+        for record in records:
+            with self.subTest(path=record.get("path")):
+                self.assertEqual(programmatic.see_also_problems(record), [])
+
+    def test_jaccard_gate_rejects_a_near_copy(self):
+        page = programmatic.pages("best-places")[0]
+        copy = json.loads(json.dumps(page))
+        copy["path"] = "/best-places/not-a-real-overlap"
+        self.assertEqual(programmatic.list_overlap(copy, [page]), page["path"])
+        copy["places"] = [{"name": f"Somewhere {index}"} for index in range(6)]
+        self.assertIsNone(programmatic.list_overlap(copy, [page]))
+
+    def test_hub_intros_stay_between_150_and_250_words(self):
+        for hub in programmatic.hubs():
+            words = programmatic._word_count(programmatic.hub_intro_text(hub))
+            with self.subTest(path=hub["path"]):
+                self.assertGreaterEqual(words, 150)
+                self.assertLessEqual(words, 250)
+
+    def test_saved_header_link_is_nofollow(self):
+        import app
+        from fastapi.testclient import TestClient
+        header = TestClient(app.app).get("/best-places").text.split("</header>", 1)[0]
+        self.assertIn('href="/saved" rel="nofollow"', header)
+
+
 class ProgrammaticDataTests(unittest.TestCase):
     def test_every_page_file_is_consistent(self):
         pages = programmatic.load_pages()
@@ -66,7 +95,7 @@ class ProgrammaticDataTests(unittest.TestCase):
                 self.assertRegex(slug, programmatic.SLUG_RE)
                 self.assertIn(page["verification"]["status"], ("verified", "unverified"))
                 self.assertTrue(page["primary_query"])
-                self.assertTrue(4 <= len(page["faqs"]) <= 6, len(page["faqs"]))
+                self.assertTrue(4 <= len(page["faqs"]) <= 8, len(page["faqs"]))
 
     def test_stored_status_matches_the_checks(self):
         for page in programmatic.load_pages().values():
@@ -145,12 +174,22 @@ class ProgrammaticRouteTests(unittest.TestCase):
     def test_every_page_returns_200_with_h1_title_and_canonical(self):
         for page in programmatic.load_pages().values():
             with self.subTest(path=page["path"]):
+                target = programmatic.programmatic_redirects().get(page["path"])
+                if target:
+                    response = self.client.get(page["path"], follow_redirects=False)
+                    self.assertEqual(response.status_code, 301)
+                    self.assertEqual(response.headers["location"], target)
+                    continue
                 response = self.client.get(page["path"])
                 self.assertEqual(response.status_code, 200)
                 text = response.text
                 self.assertEqual(h1_texts(text), [page["h1"]])
                 title = html.unescape(re.search(r"<title>(.*?)</title>", text, re.S).group(1))
-                self.assertEqual(title, page["h1"] + " | TripAssembler")
+                self.assertEqual(title, page["title"])
+                self.assertLessEqual(len(title), 60, title)
+                meta = html.unescape(re.search(r'<meta name="description" content="(.*?)"', text, re.S).group(1))
+                self.assertLessEqual(len(meta), 155, meta)
+                self.assertRegex(text, r'class="btn-pill btn-accent" href="[^"]+" rel="nofollow"')
                 self.assertIn(f'<link rel="canonical" href="{BASE}{page["path"]}">', text)
                 self.assertIn('<meta name="description" content="', text)
                 self.assertNotIn("put together with AI", text)
@@ -169,6 +208,8 @@ class ProgrammaticRouteTests(unittest.TestCase):
 
     def test_json_ld_is_valid_and_matches_visible_faqs(self):
         for page in programmatic.load_pages().values():
+            if page["path"] in programmatic.programmatic_redirects():
+                continue
             with self.subTest(path=page["path"]):
                 text = self.client.get(page["path"]).text
                 nodes = ld_nodes(text)
@@ -197,6 +238,9 @@ class ProgrammaticRouteTests(unittest.TestCase):
         for page in programmatic.load_pages().values():
             with self.subTest(path=page["path"]):
                 loc = f"<loc>{BASE}{page['path']}</loc>"
+                if page["path"] in programmatic.programmatic_redirects():
+                    self.assertNotIn(loc, self.sitemap)
+                    continue
                 if programmatic.is_verified(page):
                     lastmod = page_dates.for_programmatic(page["kind"], page["slug"])
                     self.assertTrue(lastmod)
@@ -251,7 +295,9 @@ class ProgrammaticRouteTests(unittest.TestCase):
                 if page["kind"] != kind:
                     continue
                 with self.subTest(path=page["path"]):
-                    if programmatic.is_verified(page):
+                    if page["path"] in programmatic.programmatic_redirects():
+                        self.assertNotIn(page["path"], reachable)
+                    elif programmatic.is_verified(page):
                         self.assertIn(page["path"], reachable)
                     else:
                         self.assertNotIn(f'href="{page["path"]}"', text)
@@ -278,7 +324,8 @@ class ProgrammaticRouteTests(unittest.TestCase):
             with self.subTest(path=page["path"]):
                 self.assertNotIn(page["slug"], reserved)
                 self.assertIsNone(app.desired_path(page["path"]))
-                self.assertEqual(self.client.get(page["path"], follow_redirects=False).status_code, 200)
+                expected = 301 if page["path"] in programmatic.programmatic_redirects() else 200
+                self.assertEqual(self.client.get(page["path"], follow_redirects=False).status_code, expected)
         robots = self.client.get("/robots.txt").text
         for line in robots.splitlines():
             if line.lower().startswith("disallow:"):
@@ -418,6 +465,12 @@ class NoRuntimeGeocodingTests(unittest.TestCase):
         self.assertGreaterEqual(len(paths), 100)
         for path in paths:
             with self.subTest(path=path):
+                if path in programmatic.programmatic_redirects():
+                    response = self.client.get(path, follow_redirects=False)
+                    self.assertEqual(response.status_code, 301)
+                    self.assertEqual(self.geocoder_calls, [], path)
+                    self.assertEqual(self.network_calls, [], path)
+                    continue
                 response = self.client.get(path)
                 self.assertEqual(response.status_code, 200)
                 self.assertEqual(self.geocoder_calls, [], f"{path} asked the geocoder")

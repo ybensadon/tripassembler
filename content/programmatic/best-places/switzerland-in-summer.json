@@ -131,12 +131,19 @@
  "query_source": "autocomplete",
  "region": "",
  "rejected_candidates": [],
+ "see_also": [
+  {
+   "anchor": "Oeschinensee",
+   "sentence": "Hikers can add {link}, an alpine lake above Kandersteg, about 50 min by road from Interlaken.",
+   "to": "/places/oeschinensee"
+  }
+ ],
  "selection_tier": "fill",
  "slug": "switzerland-in-summer",
  "source_hash": "c302f3cdc2a36b42",
  "suggested_page": "best-places-to-visit-in-switzerland-in-summer",
  "supporting_queries": [],
- "title": "Best Places to Visit in Switzerland in Summer | TripAssembler",
+ "title": "Best Places to Visit in Switzerland in Summer",
  "verification": {
   "checks": [
    "geocoder result in an allowed country code",

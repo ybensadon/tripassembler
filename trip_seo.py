@@ -717,7 +717,7 @@ _HUB_METAS = {
     "bangkok": "Kimpton Maa-Lai, Capella, and the Siam Kempinski publish a pet rule. One Bangkok guide for the cooler months, with the temples left to people.",
     "barcelona": "Gothic Quarter lanes from Hotel Neri, or an Eixample kitchen near the Sagrada Família. Two ways to do Barcelona on foot, and neither of them is August.",
     "budapest": "Aria takes the dog. Gresham Palace has a shared pool, and the baths are a day of their own. Two Budapest trips along the basilica and the Danube.",
-    "cancun": "Krystal on a budget, NIZUC for oceanfront luxury, or the Marriott under $300. Three Cancún trips that say when winter and spring break blow the rate.",
+    "cancun": "Cancun vacation and holiday ideas: three 4-night trips (under $200, beachfront under $300, oceanfront luxury), where to stay, and when winter rates jump.",
     "cape-town": "The Atlantic is cold. Twelve Apostles faces it. Ellerman House is the quiet Bantry Bay stay. Two Cape Town trips for the long light of November to March.",
     "dubai": "A Business Bay two-bedroom in summer, a Marina kitchen, or Burj Al Arab on the Gulf. Three Dubai trips that name the water and the season of the rate.",
     "dubrovnik": "A Celenga penthouse in the walls, or Hotel Lero in Lapad when $200 is the cap. Two Dubrovnik trips that skip July and point you to May and October.",
@@ -778,7 +778,16 @@ def hub_meta_description(display, country, trips):
     })
 
 
+_HUB_TITLES = {
+    "cancun": "Cancun Vacation Ideas: 3 Trips and Where to Stay",
+}
+
+
 def hub_page_title(display):
+    token = destination_token("", display)
+    custom = _HUB_TITLES.get(token)
+    if custom:
+        return custom
     heading = f"{display} Itineraries & Where to Stay"
     suffix = " | TripAssembler"
     if len(heading) + len(suffix) <= 60:

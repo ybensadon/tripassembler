@@ -147,10 +147,45 @@ def is_verified(page):
     return bool(page) and bool(page.get("_verified"))
 
 
+REDIRECTS_PATH = os.path.join(DATA_DIR, "redirects.json")
+_redirects_state = {"stamp": None, "data": None}
+
+
+def programmatic_redirects():
+    """{"/old/path": "/new/path"} for merged programmatic pages. 301, out of the sitemap."""
+    try:
+        stamp = os.stat(REDIRECTS_PATH).st_mtime_ns
+    except OSError:
+        stamp = None
+    if _redirects_state["stamp"] == stamp and _redirects_state["data"] is not None:
+        return _redirects_state["data"]
+    data = {}
+    if stamp is not None:
+        try:
+            with open(REDIRECTS_PATH, encoding="utf-8") as handle:
+                raw = json.load(handle) or {}
+        except (OSError, ValueError):
+            raw = {}
+        if isinstance(raw, dict):
+            for key, value in raw.items():
+                old, new = str(key or ""), str(value or "")
+                if old.startswith("/") and new.startswith("/") and old != new:
+                    data[old] = new
+    _redirects_state.update(stamp=stamp, data=data)
+    return data
+
+
+def is_redirected(path):
+    return path in programmatic_redirects()
+
+
 def pages(kind=None, verified_only=True):
+    redirected = programmatic_redirects()
     out = []
     for (page_kind, _slug), page in sorted(load_pages().items()):
         if kind and page_kind != kind:
+            continue
+        if page.get("path") in redirected:
             continue
         if verified_only and not is_verified(page):
             continue
@@ -353,10 +388,11 @@ def _derive():
             merged = None
         children = [p for p in members if merged is None or p["slug"] != merged["slug"]]
         label = country_label(country)
+        titled = with_article(label)
         if country == "Multi-country":
             title, heading = "Best Places to Visit in Multi-Country Regions", "Best places to visit across several countries"
         else:
-            title, heading = f"Best Places to Visit in {label}: Every List", f"Best places to visit in {label}"
+            title, heading = f"Best Places to Visit in {titled}: Every List", f"Best places to visit in {titled}"
         hubs[("best-places", slug)] = _hub("best-places", "country", slug, title, heading, children,
                                            merged=merged if merged is not None and is_verified(merged) else None, crumb=label)
         hubs[("best-places", slug)]["country"] = country
@@ -381,7 +417,8 @@ def _derive():
     for country, members in rgroups.items():
         slug = slugify(country)
         label = country_label(country)
-        hub = _hub("between", "country", slug, f"Road Trip Stops in {label}: Every Route", f"Road trip stops in {label}",
+        titled = with_article(label)
+        hub = _hub("between", "country", slug, f"Road Trip Stops in {titled}: Every Route", f"Road trip stops in {titled}",
                    members, crumb=label)
         hub["country"] = country
         hubs[("between", slug)] = hub
@@ -393,7 +430,8 @@ def _derive():
     for country, members in sgroups.items():
         slug = slugify(country)
         label = country_label(country)
-        hub = _hub("where-to-stay", "country", slug, f"Where to Stay in {label}: Every Guide", f"Where to stay in {label}",
+        titled = with_article(label)
+        hub = _hub("where-to-stay", "country", slug, f"Where to Stay in {titled}: Every Guide", f"Where to stay in {titled}",
                    members, crumb=label)
         hub["country"] = country
         hubs[("where-to-stay", slug)] = hub
@@ -607,14 +645,133 @@ def _related_stay(page, add):
             add(350, other["path"], other["h1"], "criterion-lists")
 
 
+LARGE_COUNTRIES = {"India", "United States", "Brazil", "Australia", "China", "Russia", "Canada"}
+_SEASON_OF = {"winter": "winter", "summer": "summer", "autumn": "autumn"}
+for _month, _season in (
+    ("december", "winter"), ("january", "winter"), ("february", "winter"),
+    ("march", "spring"), ("april", "spring"), ("may", "spring"),
+    ("june", "summer"), ("july", "summer"), ("august", "summer"),
+    ("september", "autumn"), ("october", "autumn"), ("november", "autumn"),
+):
+    _SEASON_OF["month-" + _month] = _season
+
+
+def _page_seasons(page):
+    return {_SEASON_OF[part] for part in criterion_parts(page or {}) if part in _SEASON_OF}
+
+
+def _season_clash(page, other):
+    """A month or season list should not be 'related' to a different season in the same country."""
+    left, right = _page_seasons(page), _page_seasons(other)
+    if not left or not right or left & right:
+        return False
+    return bool(set(page_countries(page)) & set(page_countries(other)))
+
+
+def _too_far_in_large_country(page, other):
+    """In a large country, sharing the country is not enough: stay within RELATED_NEAR_KM or the same region."""
+    shared = set(page_countries(page)) & set(page_countries(other)) & LARGE_COUNTRIES
+    if not shared:
+        return False
+    distance = _min_km(page_points(page), page_points(other))
+    if distance is not None and distance <= RELATED_NEAR_KM:
+        return False
+    region_a = (page.get("region") or "").strip()
+    region_b = (other.get("region") or "").strip()
+    if region_a and region_a == region_b:
+        return False
+    return True
+
+
+def _target_page(path):
+    parts = [bit for bit in str(path or "").split("/") if bit]
+    if len(parts) < 2 or parts[0] not in KINDS:
+        return None
+    return get(parts[0], parts[1])
+
+
+def _pair_ok(page, path):
+    other = _target_page(path)
+    if other is None:
+        return True
+    if _season_clash(page, other) or _too_far_in_large_country(page, other):
+        return False
+    return True
+
+
+def _static_inbound():
+    """Inbound links that do not depend on related(): hubs, mentions, see-also, criterion lines."""
+    key = (_cache.get("stamp"), _place_cache.get("stamp"), id(programmatic_redirects()))
+    cached = _cache.get("static_inbound")
+    if cached and cached[0] == key:
+        return cached[1]
+    counts = {}
+
+    def bump(path):
+        if path and not is_redirected(path):
+            counts[path] = counts.get(path, 0) + 1
+
+    for page in pages():
+        hub = hub_for_page(page)
+        if hub:
+            bump(hub_link(hub)[0])
+        for item in page.get("see_also") or []:
+            if isinstance(item, dict):
+                bump(item.get("to"))
+        if page.get("kind") in ("best-places", "where-to-stay"):
+            for path, _label in criterion_links(page):
+                bump(path)
+    for hub in hubs():
+        bump(_hub_target(hub))
+        for child in hub["children"]:
+            bump(child["path"])
+    for place in places():
+        for mention in live_mentions(place):
+            bump(place["path"])
+            bump(mention.get("path"))
+        parent = place_country_hub_link(place)
+        if parent:
+            bump(parent[0])
+        for _km, other in nearby_places(place):
+            bump(other["path"])
+    _cache["static_inbound"] = (key, counts)
+    return counts
+
+
+_RELATED_PASS = {"base": False}
+_scored_sink = {}
+_topup_cache = {"key": None, "data": None, "selected": None}
+
+
 def related(page):
     """Ranked, capped Related links for a page: [(path, label)]. Only indexable targets."""
+    if _RELATED_PASS["base"]:
+        return _related_select(page)
+    _ensure_topup()
+    out = list(_topup_cache["selected"].get(page.get("path"), []))
+    have = {path for path, _label in out}
+    for path, label in _topup_cache["data"].get(page.get("path"), []):
+        if len(out) >= RELATED_CAP or path in have:
+            continue
+        out.append((path, label))
+        have.add(path)
+    return out
+
+
+def _related_rank(item, inbound):
+    score, _group, path, label = item
+    return (-score, inbound.get(path, 0), path, label.lower())
+
+
+def _related_select(page):
     kind = page["kind"]
     scored = []
     seen = {page.get("path")}
 
     def add(score, path, label, group):
-        if path in seen:
+        if path in seen or is_redirected(path):
+            return
+        if group not in ("hub", "country-hub") and not _pair_ok(page, path):
             return
         seen.add(path)
         scored.append((score, group, path, label))
@@ -702,7 +859,8 @@ def related(page):
         caps.update({"best-places": 4, "route": 3, "country-hub": 1, "same-criterion": 4, "trips": 3, "nearby": 4})
     used = {}
     out = []
-    for score, group, path, label in sorted(scored, key=lambda s: (-s[0], s[3].lower())):
+    inbound = _static_inbound()
+    for score, group, path, label in sorted(scored, key=lambda s: _related_rank(s, inbound)):
         if used.get(group, 0) >= caps.get(group, 3):
             continue
         used[group] = used.get(group, 0) + 1
@@ -711,7 +869,8 @@ def related(page):
             break
     if kind == "where-to-stay" and len(out) < RELATED_MIN:
         have = {path for path, _label in out}
-        for score, group, path, label in sorted(scored, key=lambda s: (-s[0], s[3].lower())):
+        inbound = _static_inbound()
+        for score, group, path, label in sorted(scored, key=lambda s: _related_rank(s, inbound)):
             if len(out) >= RELATED_MIN:
                 break
             if path not in have:
@@ -725,9 +884,126 @@ def related(page):
                                         _criterion_slugs(page), have):
             if len(out) >= RELATED_MIN:
                 break
+            if is_redirected(path) or not _pair_ok(page, path):
+                continue
             out.append((path, label))
             have.add(path)
+    if _RELATED_PASS["base"]:
+        _scored_sink[page.get("path")] = list(scored)
     return out
+
+
+def _ensure_topup():
+    """Add still-relevant links so indexable pages are not left under 3 contextual inbound."""
+    load_pages()
+    load_places()
+    key = (_cache.get("stamp"), _place_cache.get("stamp"), id(_fill_ranked), id(programmatic_redirects()))
+    if _topup_cache["key"] == key and _topup_cache["data"] is not None:
+        return
+    _RELATED_PASS["base"] = True
+    _scored_sink.clear()
+    selected = {}
+    try:
+        for page in pages():
+            selected[page["path"]] = related(page)
+    finally:
+        _RELATED_PASS["base"] = False
+    inbound = dict(_static_inbound())
+    for links in selected.values():
+        for path, _label in links:
+            inbound[path] = inbound.get(path, 0) + 1
+    extras = {path: [] for path in selected}
+    labels = {}
+    for path, scored in _scored_sink.items():
+        for _score, _group, target, label in scored:
+            labels.setdefault(target, label)
+    under = [path for path, count in inbound.items() if count < 3 and path and not is_redirected(path)]
+    under.sort(key=lambda path: (inbound.get(path, 0), path))
+    for target in under:
+        if inbound.get(target, 0) >= 3:
+            continue
+        sources = []
+        for source, scored in _scored_sink.items():
+            chosen = {path for path, _label in selected[source]}
+            chosen |= {path for path, _label in extras[source]}
+            if target in chosen or target == source:
+                continue
+            if not any(path == target for _score, _group, path, _label in scored):
+                continue
+            room = RELATED_CAP - len(selected[source]) - len(extras[source])
+            if room <= 0:
+                continue
+            sources.append((len(selected[source]) + len(extras[source]), source))
+        sources.sort()
+        for _load, source in sources:
+            if inbound.get(target, 0) >= 3:
+                break
+            if len(selected[source]) + len(extras[source]) >= RELATED_CAP:
+                continue
+            extras[source].append((target, labels.get(target, target)))
+            inbound[target] = inbound.get(target, 0) + 1
+    # Pages still under 3 distinct sources get one more relevant link, from a
+    # same-country or neighbouring page that has room. Far pages are not candidates.
+    by_path = {page["path"]: page for page in pages()}
+    targets = related_targets()
+    inbound_sources = {path: set() for path in by_path}
+    for source, links in selected.items():
+        for item, _label in links:
+            if item in inbound_sources:
+                inbound_sources[item].add(source)
+    for source, links in extras.items():
+        for item, _label in links:
+            if item in inbound_sources:
+                inbound_sources[item].add(source)
+    for hub in hubs():
+        owner = "hub:" + hub["path"]
+        inbound_sources.setdefault(_hub_target(hub), set()).add("index:" + hub["kind"])
+        for child in hub["children"]:
+            inbound_sources.setdefault(child["path"], set()).add(owner)
+    still = [path for path, found in inbound_sources.items() if len(found) < 3]
+    still.sort(key=lambda path: (len(inbound_sources[path]), path))
+    neighbour_of = {}
+    for name in countries():
+        neighbour_of[name] = _all_neighbours(name) | {name}
+    for target in still:
+        if len(inbound_sources.get(target, ())) >= 3:
+            continue
+        page = by_path.get(target)
+        target_obj = targets.get(target)
+        if page is None or target_obj is None:
+            continue
+        wanted = set()
+        for name in page_country_set(page):
+            wanted |= neighbour_of.get(name, {name})
+        sources = []
+        for source, other in by_path.items():
+            if source == target or not (page_country_set(other) & wanted):
+                continue
+            if target in inbound_sources.get(source, ()) or any(item == target for item, _label in extras.get(source, ())):
+                continue
+            if any(item == target for item, _label in selected.get(source, ())):
+                continue
+            if len(selected.get(source, ())) + len(extras.get(source, ())) >= RELATED_CAP:
+                continue
+            if not _pair_ok(other, target):
+                continue
+            relevant, _tier, _km = related_relevance(
+                page_country_set(other), page_points(other, endpoints_only=True),
+                _criterion_slugs(other), target_obj,
+            )
+            if not relevant:
+                continue
+            sources.append((len(selected.get(source, ())) + len(extras.get(source, [])), source))
+        sources.sort()
+        label = labels.get(target) or target_obj.get("label") or target
+        for _load, source in sources:
+            if len(inbound_sources.get(target, ())) >= 3:
+                break
+            if len(selected.get(source, ())) + len(extras.get(source, ())) >= RELATED_CAP:
+                continue
+            extras.setdefault(source, []).append((target, label))
+            inbound_sources.setdefault(target, set()).add(source)
+    _topup_cache.update(key=key, data=extras, selected=selected)
 
 
 # ---- Place pages: /places/<slug> -------------------------------------------------------
@@ -787,18 +1063,44 @@ def _km(a, b):
     return 6371.0 * 2 * math.asin(min(1.0, math.sqrt(h)))
 
 
+def _mention_pool(include_redirects=False):
+    if include_redirects:
+        return {page["path"]: page for page in load_pages().values() if is_verified(page)}
+    return {page["path"]: page for page in pages()}
+
+
 def live_mentions(place):
     """The place's mentions on list and route pages that are live (verified) right now."""
-    live = {page["path"]: page for page in pages()}
+    live = _mention_pool(False)
     return [m for m in place.get("mentions") or [] if m.get("path") in live]
+
+
+def grandfather_mentions(place):
+    """Mentions on verified pages, including ones a merge has since redirected.
+
+    A place that was on enough live pages before the merge stays indexable while it
+    still has at least one mention. New places still need PLACE_MIN_MENTIONS.
+    """
+    live = _mention_pool(True)
+    return [m for m in place.get("mentions") or [] if m.get("path") in live]
+
+
+def _grandfathered(place):
+    historical = grandfather_mentions(place)
+    current = live_mentions(place)
+    return len(historical) >= PLACE_MIN_MENTIONS and len(current) >= 1
 
 
 def _base_problems(place):
     found = []
     mentions = live_mentions(place)
-    if len(mentions) < PLACE_MIN_MENTIONS:
+    kept = _grandfathered(place)
+    if len(mentions) < PLACE_MIN_MENTIONS and not kept:
         found.append(f"mentioned on fewer than {PLACE_MIN_MENTIONS} live pages")
-    if len([m for m in mentions if m.get("why")]) < PLACE_MIN_BLURBS:
+    blurbs = [m for m in mentions if m.get("why")]
+    hist_blurbs = [m for m in grandfather_mentions(place) if m.get("why")]
+    blurb_kept = kept and len(hist_blurbs) >= PLACE_MIN_BLURBS and len(blurbs) >= 1
+    if len(blurbs) < PLACE_MIN_BLURBS and not blurb_kept:
         found.append(f"fewer than {PLACE_MIN_BLURBS} descriptions")
     if not any(a.get("drive_s") for a in place.get("airports") or []) and not place.get("towns"):
         found.append("no road time from an airport or nearby town")
@@ -1033,6 +1335,33 @@ def place_season_conflict(place):
 
 _THE_COUNTRIES = {"Bahamas", "Czech Republic", "Gambia", "Maldives", "Netherlands", "Philippines",
                   "United Arab Emirates", "United Kingdom", "United States"}
+# Regions and island groups that take "the" in titles, the same way the country list does.
+_ARTICLE_NAMES = _THE_COUNTRIES | {
+    "Algarve", "Azores", "Cayman Islands", "Cook Islands", "Dominican Republic",
+    "Faroe Islands", "Seychelles",
+}
+
+
+def article_names():
+    return set(_ARTICLE_NAMES)
+
+
+def with_article(name):
+    """'Philippines' -> 'the Philippines'. Leaves a name that already starts with 'the'."""
+    text = str(name or "").strip()
+    if not text or text.lower().startswith("the "):
+        return text
+    if text in _ARTICLE_NAMES:
+        return "the " + text
+    return text
+
+
+def with_article_text(text):
+    """Insert 'the' before article-names that are not already preceded by it."""
+    out = str(text or "")
+    for name in sorted(_ARTICLE_NAMES, key=len, reverse=True):
+        out = re.sub(rf"(?i)(?<![A-Za-z])(?<!the ){re.escape(name)}(?![A-Za-z])", "the " + name, out)
+    return out
 _ADMIN = r"(gun|region|county|province|district|municipality|prefecture|emirate|voivodeship|oblast|canton|department|state)"
 _PREFIXES = (r"(region of|city of|province of|county of|district of|municipality of|autonomous city of|"
              r"autonomous region of|special region of|metropolitan city of|prefecture of|emirate of)")
@@ -1079,8 +1408,7 @@ def place_location_parts(place):
     """[place name, cleaned admin area?, country with 'the' where English needs it]."""
     country = place.get("country") or ""
     area = clean_area(place.get("area"), place.get("name"), country)
-    if country in _THE_COUNTRIES:
-        country = "the " + country
+    country = with_article(country)
     return [bit for bit in (place.get("name"), area, country) if bit]
 
 
@@ -1199,6 +1527,250 @@ def hub_related(hub):
         out.append((path, label))
     return out[:RELATED_CAP]
 
+
+def criterion_links(page):
+    """[(path, label)] for the trip-style hubs a best-places or where-to-stay page belongs to."""
+    if page.get("kind") not in ("best-places", "where-to-stay"):
+        return []
+    out, seen = [], set()
+    for part in criterion_parts(page):
+        info = criterion_hub(part)
+        if not info:
+            continue
+        hub = get_hub(page["kind"], info[0])
+        if not hub or not hub["indexable"]:
+            continue
+        path, _label = hub_link(hub)
+        if path in seen or is_redirected(path):
+            continue
+        seen.add(path)
+        tail = (hub.get("tail") or hub.get("crumb") or "trip").strip()
+        out.append((path, f"More {tail[0].lower() + tail[1:]} guides"))
+    return out
+
+
+def place_country_hub_link(place):
+    """(path, 'More in {country}') when the country best-places hub is indexable."""
+    hub = get_hub("best-places", slugify(place.get("country") or ""))
+    if not hub or not hub["indexable"]:
+        return None
+    path, _label = hub_link(hub)
+    if is_redirected(path):
+        return None
+    country = place.get("country") or ""
+    return path, f"More in {country}"
+
+
+def related_hub_links(hub):
+    """Three sibling trip-style hubs and the three largest country hubs, for the hub page."""
+    kind = hub["kind"]
+    crits = [item for item in hubs(kind) if item["type"] == "criterion" and item["path"] != hub["path"]]
+    countries = [item for item in hubs(kind) if item["type"] == "country" and item["path"] != hub["path"]]
+    crits.sort(key=lambda item: (-len(item["children"]), item["slug"]))
+    countries.sort(key=lambda item: (-len(item["children"]), item["slug"]))
+    out, seen = [], set()
+    for item in crits[:3] + countries[:3]:
+        path, label = hub_link(item)
+        if path in seen or path == hub.get("path") or is_redirected(path):
+            continue
+        seen.add(path)
+        out.append((path, label))
+    return out
+
+
+def _first_sentence(text):
+    text = " ".join(str(text or "").split())
+    if not text:
+        return ""
+    return re.split(r"(?<=[.!?])\s+", text, maxsplit=1)[0].strip()
+
+
+def _word_count(text):
+    return len(re.findall(r"[^\W_]+", text or "", flags=re.UNICODE))
+
+
+def _hub_pages(hub):
+    """The merged list (when the hub is that page) plus every child list."""
+    sources, seen = [], set()
+    merged = hub.get("merged")
+    if merged:
+        sources.append(merged)
+        seen.add(merged.get("path"))
+    for child in hub.get("children") or []:
+        if child.get("path") in seen:
+            continue
+        sources.append(child)
+        seen.add(child.get("path"))
+    return sources
+
+
+def hub_intro_text(hub):
+    """150 to 250 words from this hub's own lists. No facts beyond that data."""
+    sources = _hub_pages(hub)
+    kind = hub.get("kind")
+    noun = {"best-places": "list", "between": "route", "where-to-stay": "guide"}.get(kind, "page")
+    count = len(sources)
+    nouns = noun if count == 1 else noun + "s"
+    countries = []
+    for child in sources:
+        for name in page_countries(child):
+            if name and name != "Multi-country" and name not in countries:
+                countries.append(name)
+    titled = with_article(hub.get("crumb") or "")
+    if hub.get("type") == "criterion":
+        opener = (
+            f"{hub.get('crumb') or 'These'} guides are grouped one destination at a time, "
+            "because the best months are not the same everywhere. "
+            f"This page collects {count} {nouns}"
+        )
+    else:
+        opener = f"This page collects {count} {nouns} for {titled or 'this country'}"
+    if countries:
+        shown = ", ".join(countries[:8])
+        extra = len(countries) - min(8, len(countries))
+        opener += f" across {shown}" + (f" and {extra} more" if extra else "")
+    opener += ". Each one ranks the places, says why each place fits, puts them on a map and gives the best months."
+
+    lines = []
+    for child in sources:
+        heading = child.get("h1") or child.get("destination") or ""
+        season = " ".join((child.get("best_season") or "").split())
+        intro = " ".join((child.get("intro") or "").split())
+        if heading and season:
+            lines.append(f"{heading}: {season if season.endswith('.') else season + '.'}")
+        if heading and intro and intro != season:
+            lines.append(f"{heading}. {intro if intro.endswith('.') else intro + '.'}")
+        items = child.get("places") or child.get("stops") or child.get("areas") or []
+        for item in items:
+            name = item.get("name") or ""
+            why = " ".join((item.get("why") or "").split())
+            if name and why:
+                lines.append(f"{name}: {why if why.endswith('.') else why + '.'}")
+        for faq in child.get("faqs") or []:
+            question = " ".join((faq.get("question") or "").split())
+            answer = " ".join((faq.get("answer") or "").split())
+            if question and answer:
+                lines.append(f"{question} {answer if answer.endswith('.') else answer + '.'}")
+    names = [child.get("h1") for child in sources if child.get("h1")]
+    if names:
+        lines.append("The pages collected here are " + ", ".join(names) + ".")
+    lines.append(
+        f"There {'is' if count == 1 else 'are'} {count} {nouns} linked below, "
+        "each with its own map and its own best months."
+    )
+    chosen = []
+    total = _word_count(opener)
+    for line in lines:
+        extra = _word_count(line)
+        if total + extra > 250 and total >= 150:
+            break
+        if total + extra > 250:
+            need = 160 - total
+            if need > 0:
+                chosen.append(" ".join(line.split()[:need]))
+                total += need
+            break
+        chosen.append(line)
+        total += extra
+        if total >= 220:
+            break
+    while total < 150 and lines:
+        # The lists are short. Add the structural line again only if it is not already last.
+        filler = (
+            f"The {count} {nouns} below are the whole set, with the best months taken from each page."
+        )
+        extra = _word_count(filler)
+        if total + extra > 250:
+            break
+        chosen.append(filler)
+        total += extra
+        if total >= 150:
+            break
+        # Still short: repeat place lines, which are already on the lists.
+        for line in lines:
+            if total >= 150 or total + _word_count(line) > 250:
+                break
+            chosen.append(line)
+            total += _word_count(line)
+        break
+    detail = " ".join(chosen)
+    if detail:
+        return opener + "\n\n" + detail
+    return opener
+
+
+def see_also_problems(record):
+    """Reasons a page's see_also block is invalid. Empty means it can be rendered."""
+    items = record.get("see_also") or []
+    if not isinstance(items, list):
+        return ["see_also is not a list"]
+    found = []
+    if len(items) > 2:
+        found.append("more than 2 see_also sentences")
+    anchors = []
+    for item in items:
+        if not isinstance(item, dict):
+            found.append("see_also entry is not an object")
+            continue
+        target = str(item.get("to") or "")
+        sentence = str(item.get("sentence") or "")
+        anchor = str(item.get("anchor") or "")
+        if sentence.count("{link}") != 1:
+            found.append(f"{target} sentence must contain {{link}} once")
+        if not anchor:
+            found.append(f"{target} is missing an anchor")
+        anchors.append(anchor)
+        if not _see_also_target_ok(target):
+            found.append(f"{target} is missing, redirected or noindex")
+    return found
+
+
+def _see_also_target_ok(path):
+    if not path or not path.startswith("/") or is_redirected(path):
+        return False
+    parts = [bit for bit in path.split("/") if bit]
+    if not parts:
+        return False
+    if parts[0] in KINDS and len(parts) >= 2:
+        slug = parts[1]
+        page = get(parts[0], slug)
+        if page and is_verified(page) and not is_redirected(page.get("path")):
+            return True
+        hub = get_hub(parts[0], slug)
+        return bool(hub and hub["indexable"] and not is_redirected(_hub_target(hub)))
+    if parts[0] == "places" and len(parts) >= 2:
+        place = get_place(parts[1])
+        return place_indexable(place)
+    if parts[0] == "destinations" and len(parts) == 2 and SLUG_RE.match(parts[1]):
+        return True
+    if parts[0] == "pages" and len(parts) == 2 and parts[1].endswith(".html"):
+        return SLUG_RE.match(parts[1][:-5]) is not None
+    return False
+
+
+def jaccard(left, right):
+    a, b = set(left), set(right)
+    if not a or not b:
+        return 0.0
+    return len(a & b) / len(a | b)
+
+
+def list_overlap(page, others, threshold=0.80):
+    """Path of an existing same-country list whose place names overlap this one by >= threshold."""
+    if page.get("kind") != "best-places":
+        return None
+    names = [item.get("name") for item in page.get("places") or [] if item.get("name")]
+    country = page.get("country")
+    redirected = programmatic_redirects()
+    for other in others:
+        if other.get("kind") != "best-places" or other.get("path") == page.get("path"):
+            continue
+        if other.get("path") in redirected or other.get("country") != country:
+            continue
+        other_names = [item.get("name") for item in other.get("places") or [] if item.get("name")]
+        if jaccard(names, other_names) >= threshold:
+            return other.get("path")
+    return None
 
 
 # ---- Related links: distance-ranked fill for pages and hubs that have too few ----
@@ -1443,7 +2015,7 @@ def related_relevance(source_countries, source_points, source_criteria, target, 
 def _fill_ranked(source_countries, source_points, source_criteria, exclude, source_is_criterion_hub=False):
     ranked = []
     for path, target in related_targets().items():
-        if path in exclude or path in INDEX_PATH.values():
+        if path in exclude or path in INDEX_PATH.values() or is_redirected(path):
             continue
         relevant, tier, km = related_relevance(source_countries, source_points, source_criteria, target,
                                                source_is_criterion_hub)
@@ -1456,7 +2028,8 @@ def _fill_ranked(source_countries, source_points, source_criteria, exclude, sour
         hub_rank = 2
         if hub is not None and hub.get("merged") is None:
             hub_rank = 0 if hub["type"] == "country" else 1
+        inbound = _static_inbound()
         ranked.append(((tier, style, km if km is not None else 1e9, hub_rank,
-                        target["label"].lower()), path, target["label"]))
+                        inbound.get(path, 0), path), path, target["label"]))
     ranked.sort(key=lambda r: r[0])
     return [(path, label) for _key, path, label in ranked]

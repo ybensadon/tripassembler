@@ -3586,8 +3586,9 @@ def site_header_html(home=False, active="", overlay=False):
     menu = []
     for key, label, href in NAV_ITEMS:
         current = ' aria-current="page"' if key == active else ""
-        links.append(f'<a href="{href}"{current}>{label}</a>')
-        menu.append(f'<a href="{href}"{current}>{label}</a>')
+        rel = ' rel="nofollow"' if href == "/saved" else ""
+        links.append(f'<a href="{href}"{current}{rel}>{label}</a>')
+        menu.append(f'<a href="{href}"{current}{rel}>{label}</a>')
     css = "site-header is-overlay" if overlay else "site-header"
     return (
         f'<header class="{css}">\n'
@@ -7852,6 +7853,7 @@ def render_destinations_index():
         '<p class="dest-empty" id="destEmpty">No city matches that. Try another word, or '
         '<a href="/#plan">assemble your own trip</a>.</p>'
         + more_html
+        + _orphan_index_html()
         + every
         + "</div></main>"
     )
@@ -7938,6 +7940,44 @@ def _districts_html(token, trips, district_photos):
     if not cards:
         return ""
     return f'<div class="districts">{"".join(cards)}</div>'
+
+
+# Saved trip pages with no contextual inbound. Link them from the city hub when one exists.
+SAVED_ORPHANS = (
+    ("best-quiet-hotels-in-lisbon-for-couples-202612010423-f57f", "Quiet hotels in Lisbon for couples", "lisbon"),
+    ("best-walkable-hotels-in-tokyo-for-food-lovers-202612010117-99cc", "Walkable hotels in Tokyo for food lovers", "tokyo"),
+    ("best-wheelchair-accessible-hotels-in-chicago-202612022154-3463", "Wheelchair-accessible hotels in Chicago", ""),
+    ("best-coastal-towns-and-villages-in-croatia-202611292317-28c0", "Coastal towns and villages in Croatia", ""),
+)
+
+
+def _orphan_saved_links(city_token):
+    """Orphans whose city hub is this token. Empty token is not used here."""
+    if not city_token:
+        return []
+    out = []
+    for slug, title, city in SAVED_ORPHANS:
+        if city == city_token and live_page(slug):
+            out.append((f"/pages/{slug}.html", title))
+    return out
+
+
+def _orphan_index_html():
+    """Orphans with no city hub, linked from /destinations when the page is actually live."""
+    out = []
+    for slug, title, city in SAVED_ORPHANS:
+        if city:
+            continue
+        if live_page(slug):
+            out.append((f"/pages/{slug}.html", title))
+    if not out:
+        return ""
+    return (
+        '<section class="more-section" id="saved-trips">'
+        '<h2 class="section-title">More saved trips</h2>'
+        + _pg_link_list(out, "planner-links")
+        + "</section>"
+    )
 
 
 def _guide_trip_cards(token, trips):
@@ -8073,18 +8113,37 @@ def render_destination_hub(token):
     tabs_html = (
         '<nav class="guide-tabs" aria-label="On this page"><div class="wrap">'
         + "".join(f'<a href="#{key}">{esc(label)}</a>' for key, label in tabs)
-        + f'<a class="tab-plan" href="{html.escape(plan_href, quote=True)}">Plan a {esc(display)} trip</a>'
+        + _plan_anchor(plan_href, f"Plan a {esc(display)} trip", css="tab-plan", style="")
         + "</div></nav>"
     )
     word = _NUMBER_WORDS.get(count)
     trips_heading = (
         f"{word} {'way' if count == 1 else 'ways'} to do {display}" if word else f"{count} ways to do {display}"
     )
+    budget_html = ""
+    if token == "cancun":
+        budget_html = (
+            '<h2 class="section-title">Cancun vacation ideas by budget</h2>'
+            '<p class="prose">Under $200: a Hotel Zone room in summer, or downtown when the beach rate is higher. '
+            'Beachfront under $300 in the Hotel Zone. '
+            'Oceanfront luxury at Punta Nizuc is a different category from a budget room. '
+            'Winter, especially the weeks around Christmas and the spring school holidays, is when rates jump.</p>'
+        )
+    orphan_html = ""
+    orphans = _orphan_saved_links(token)
+    if orphans:
+        orphan_html = (
+            '<section class="guide-section" id="saved-trips">'
+            '<h2 class="section-title">More saved trips</h2>'
+            + _pg_link_list(orphans, "planner-links")
+            + "</section>"
+        )
     sections = [
         '<section class="guide-section" id="trips" aria-labelledby="trips-title">'
         '<p class="eyebrow">Itineraries</p>'
         f'<h2 class="section-title" id="trips-title">{esc(trips_heading)}</h2>'
-        f'<div style="margin-top:24px">{_guide_trip_cards(token, trips)}</div></section>'
+        + budget_html
+        + f'<div style="margin-top:24px">{_guide_trip_cards(token, trips)}</div></section>'
     ]
     if paragraphs.get("when"):
         when_title = guide["when_title"] or f"When to go to {display}"
@@ -8140,6 +8199,8 @@ def render_destination_hub(token):
     ideas = pg_hub_section(token, display, country)
     if ideas:
         sections.append(ideas)
+    if orphan_html:
+        sections.append(orphan_html)
     sections.append(
         '<section class="guide-section" id="nearby" aria-labelledby="nearby-title">'
         '<p class="eyebrow">Related destinations</p>'
@@ -9614,15 +9675,57 @@ def _pg_route_summary(page):
     )
 
 
+def _plan_anchor(href, label, css="btn-pill btn-accent", style="text-decoration:none;color:#fff"):
+    """Plan buttons point at /?when=&where= variants. nofollow keeps them out of the crawl."""
+    rel = ' rel="nofollow"' if str(href or "").startswith("/?") else ""
+    style_attr = f' style="{style}"' if style else ""
+    return f'<a class="{css}" href="{html.escape(href, quote=True)}"{rel}{style_attr}>{label}</a>'
+
+
+def _see_also_html(record):
+    items = record.get("see_also") or []
+    if programmatic.see_also_problems(record):
+        return ""
+    sentences = []
+    for item in items[:2]:
+        before, after = str(item.get("sentence") or "").split("{link}", 1)
+        link = f'<a href="{esc(item.get("to") or "")}">{esc(item.get("anchor") or "")}</a>'
+        sentences.append(esc(before) + link + esc(after))
+    if not sentences:
+        return ""
+    return f'<p class="pg-seealso">{" ".join(sentences)}</p>'
+
+
+def _criterion_line(page):
+    links = programmatic.criterion_links(page)
+    if not links:
+        return ""
+    bits = " · ".join(f'<a href="{esc(path)}">{esc(label)}</a>' for path, label in links)
+    return f'<p class="pg-note">{bits}</p>'
+
+
+def _hub_intro_html(hub):
+    text = programmatic.hub_intro_text(hub)
+    parts = [f"<p>{esc(part)}</p>" for part in text.split("\n\n") if part.strip()]
+    if not parts:
+        return ""
+    return '<div class="pg-intro">' + "".join(parts) + "</div>"
+
+
+def _related_hubs_html(hub):
+    links = programmatic.related_hub_links(hub)
+    if not links:
+        return ""
+    return '<section id="related-hubs"><h2>Related hubs</h2>' + _pg_link_list(links, "planner-links pg-related") + "</section>"
+
+
 def render_programmatic_page(page):
     kind = page["kind"]
     url = BASE_URL + page["path"]
     crumbs = programmatic.breadcrumbs(page)
     plan_href = pg_plan_href(page)
-    button = (
-        f'<a class="btn-pill btn-accent" href="{html.escape(plan_href, quote=True)}" '
-        f'style="text-decoration:none;color:#fff">{"Plan this road trip" if kind == "between" else "Plan this trip"} →</a>'
-    )
+    label = "Plan this road trip" if kind == "between" else "Plan this trip"
+    button = _plan_anchor(plan_href, f"{label} →")
     updated = page_dates.updated_line(page_dates.for_programmatic(kind, page["slug"]))
     related = programmatic.related(page)
     merged_hub = None
@@ -9700,15 +9803,19 @@ def render_programmatic_page(page):
         + f'<p class="eyebrow">{esc(eyebrow)}</p>'
         + f"<h1>{esc(page['h1'])}</h1>"
         + f'<p class="lede">{esc(page.get("intro"))}</p>'
+        + _see_also_html(page)
+        + _criterion_line(page)
         + updated
         + f'<p class="planner-cta">{button}</p>'
         + "</div></section>"
         + '<div class="text-layout pg-layout">'
         + _toc_html(toc)
         + '<article class="text-article">'
+        + (_hub_intro_html(merged_hub) if merged_hub else "")
         + main
         + all_lists
         + place_guides
+        + (_related_hubs_html(merged_hub) if merged_hub else "")
         + '<section id="more"><h2>Related</h2>' + "".join(more) + "</section>"
         + '<section id="faq"><h2>Frequently asked questions</h2>' + faqs + "</section>"
         + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
@@ -9717,7 +9824,7 @@ def render_programmatic_page(page):
         + '<aside><div class="aside-stack">'
         + '<div class="aside-card is-dark"><small>AI trip planner</small>'
         + "Turn this list into a fresh, custom day-by-day plan."
-        + f'<a href="{html.escape(plan_href, quote=True)}" style="color:#fff">Plan it →</a></div>'
+        + _plan_anchor(plan_href, "Plan it →", css="", style="color:#fff") + "</div>"
         + "</div></aside>"
         + "</div>"
     )
@@ -9872,9 +9979,11 @@ def render_pg_hub(hub, number=1):
         + "</div></section>"
         + '<div class="text-layout pg-index">'
         + '<article class="text-article"><section id="all">'
+        + (_hub_intro_html(hub) if number == 1 else "")
         + _pg_link_list(rows, "planner-links pg-hub-list")
         + _pg_pager(hub, number)
         + "</section>"
+        + (_related_hubs_html(hub) if number == 1 else "")
         + (('<section id="more"><h2>Related</h2>' + _pg_link_list(extra, "planner-links pg-related") + "</section>") if extra else "")
         + "</article></div>"
     )
@@ -9927,8 +10036,12 @@ def _pg_hub_response(hub, number):
 
 
 def _pg_response(kind, slug):
-    if slug != slug.lower():
-        return RedirectResponse(f"{PG_INDEX[kind][0]}/{slug.lower()}", status_code=301)
+    lowered = slug.lower()
+    target = programmatic.programmatic_redirects().get(f"{PG_INDEX[kind][0]}/{lowered}")
+    if slug != lowered:
+        return RedirectResponse(target or f"{PG_INDEX[kind][0]}/{lowered}", status_code=301)
+    if target:
+        return RedirectResponse(target, status_code=301)
     page = programmatic.get(kind, slug)
     hub = programmatic.get_hub(kind, slug)
     if page and (programmatic.is_verified(page) or not hub or not hub["children"]):
@@ -10006,17 +10119,69 @@ def place_plan_href(place):
     return "/?" + urlencode({"where": where}) + "#plan"
 
 
+def _trim_words(text, limit):
+    text = " ".join(str(text or "").split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit + 1]
+    if " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return cut.rstrip(" ,;:-")
+
+
+# Checked against each place's own airports, road times and best-time text.
+PLACE_SEO_OVERRIDES = {
+    "port-isaac": (
+        "Port Isaac, Cornwall: When to Go and How to Get There",
+        "Port Isaac, Cornwall: best time to visit (spring and autumn), Newquay as the nearest airport (about 35 min by road), and Padstow, Fowey and St Ives nearby.",
+    ),
+    "oeschinensee": (
+        "Oeschinensee: Closest Airport, Getting There, Best Time",
+        "Oeschinensee above Kandersteg: Bern (BRN) is the closest airport, about 55 min by road. Times from Interlaken, Zermatt, Lucerne. Best June to September.",
+    ),
+    "koh-rong": (
+        "Koh Rong, Cambodia: Nearest Airports and When to Go",
+        "Nearest airports to Koh Rong, Cambodia: Dara Sakor (DSY), Sihanouk International (KOS) and Phú Quốc (PQC), plus the best time to visit (Nov to Mar).",
+    ),
+    "voss": (
+        "Voss, Vestland, Norway: Getting There and When to Go",
+        "Voss in Vestland, Norway: road times from Bergen (1 h 55 min) and Flåm (1 h 10 min), nearest airport Bergen (BGO), best time June to September.",
+    ),
+}
+
+
 def _place_title(place):
-    where = ", ".join(bit for bit in (place["name"], place.get("country")) if bit)
-    return f"{where}: When to Go and How to Get There | TripAssembler"
+    override = PLACE_SEO_OVERRIDES.get(place.get("slug"))
+    if override:
+        return override[0]
+    name = place.get("name") or ""
+    country = place.get("country") or ""
+    where = ", ".join(bit for bit in (name, country) if bit)
+    has_airport = bool(place.get("airports"))
+    tail = "Nearest Airport and When to Go" if has_airport else "How to Get There and When to Go"
+    title = f"{where}: {tail}" if where else tail
+    if len(title) > 60 and name:
+        title = f"{name}: {tail}"
+    if len(title) > 60 and name:
+        short = "Nearest Airport" if has_airport else "How to Get There"
+        title = f"{name}: {short}"
+    return _trim_words(title, 60)
 
 
 def _place_meta(place):
-    count = len(programmatic.live_mentions(place))
-    where = ", ".join(bit for bit in (place["name"], place.get("country")) if bit)
-    text = (f"{where}: why it is on {count} of our lists and road trips, the best time to visit, "
-            "nearest airports, road times and places nearby.")
-    return text[:160]
+    override = PLACE_SEO_OVERRIDES.get(place.get("slug"))
+    if override:
+        return override[1]
+    name = place.get("name") or ""
+    country = place.get("country") or ""
+    where = ", ".join(bit for bit in (name, country) if bit)
+    codes = [a.get("iata") for a in (place.get("airports") or []) if a.get("iata")][:3]
+    if codes:
+        text = (f"{where}: nearest airports ({', '.join(codes)}), road times, "
+                "the best time to visit and places to pair it with.")
+    else:
+        text = f"{where}: road times, the best time to visit and places to pair it with."
+    return _trim_words(text, 155)
 
 
 def _place_points(place):
@@ -10083,16 +10248,17 @@ def render_place_page(place):
     url = BASE_URL + place["path"]
     crumbs = programmatic.place_breadcrumbs(place)
     plan_href = place_plan_href(place)
-    button = (
-        f'<a class="btn-pill btn-accent" href="{html.escape(plan_href, quote=True)}" '
-        'style="text-decoration:none;color:#fff">Plan a trip here →</a>'
-    )
+    button = _plan_anchor(plan_href, "Plan a trip here →")
     mentions = programmatic.live_mentions(place)
     location = programmatic.place_location_line(place)
     where = programmatic.place_location_tail(place)
+    paths = [m.get("path") or "" for m in mentions]
+    if mentions and all(path.startswith("/between/") for path in paths):
+        on_line = f"It is on {len(mentions)} of our road trips."
+    else:
+        on_line = f"It is on {len(mentions)} of our best-places lists and road trips."
     lede = (f"{location}. " if location else "") + (
-        f"It is on {len(mentions)} of our best-places lists and road trips. Here is why, when to go, "
-        "how to get there and what to pair it with."
+        f"{on_line} Here is why, when to go, how to get there and what to pair it with."
     )
     blurbs = "".join(
         f'<li><a href="{esc(m["path"])}">{esc(m["h1"])}</a>: {esc(m["why"])}</li>' for m in mentions if m.get("why")
@@ -10106,6 +10272,15 @@ def render_place_page(place):
     )
     on_pages = _pg_link_list([(m["path"], m["h1"]) for m in mentions] + programmatic.place_stay_links(place),
                             "planner-links pg-related")
+    country_hub = programmatic.place_country_hub_link(place)
+    country_html = ""
+    if country_hub:
+        country_html = f'<p><a href="{esc(country_hub[0])}">{esc(country_hub[1])}</a></p>'
+    faqs = "".join(
+        f"<h3>{esc(item.get('question') or '')}</h3><p>{esc(item.get('answer') or '')}</p>"
+        for item in (place.get("faqs") or []) if item.get("question") and item.get("answer")
+    )
+    faq_html = f'<section id="faq"><h2>Frequently asked questions</h2>{faqs}</section>' if faqs else ""
     toc = [("about", "About"), ("map", "Map"), ("when", "When to go"), ("getting-there", "Getting there"),
            ("nearby", "Nearby"), ("lists", "On these pages")]
     body = (
@@ -10120,21 +10295,24 @@ def render_place_page(place):
         + '<div class="text-layout pg-layout">'
         + _toc_html(toc)
         + '<article class="text-article">'
-        + f'<section id="about"><h2>Why it made our lists</h2><ul class="pg-facts">{blurbs}</ul></section>'
+        + f'<section id="about"><h2>Why it made our lists</h2><ul class="pg-facts">{blurbs}</ul>'
+        + _see_also_html(place)
+        + "</section>"
         + '<section id="map"><h2>Map</h2>' + _place_map_html(place) + "</section>"
         + '<section id="when"><h2>Best time to visit</h2>' + best_time_html + "</section>"
         + '<section id="getting-there"><h2>How to get there</h2>' + _place_getting_there(place) + "</section>"
         + f'<section id="nearby"><h2>Pair it with</h2><ul class="pg-facts">{nearby_html}</ul></section>'
         + '<section id="lists"><h2>' + ("On these lists, road trips and where-to-stay guides"
                                        if programmatic.place_stay_links(place) else "On these lists and road trips")
-        + "</h2>" + on_pages + "</section>"
+        + "</h2>" + country_html + on_pages + "</section>"
+        + faq_html
         + '<section id="start" class="planner-start"><h2>Plan a trip here</h2>'
         + f"<p>{button}</p></section>"
         + "</article>"
         + '<aside><div class="aside-stack">'
         + '<div class="aside-card is-dark"><small>AI trip planner</small>'
         + f"Turn {esc(place['name'])} into a fresh, custom day-by-day plan."
-        + f'<a href="{html.escape(plan_href, quote=True)}" style="color:#fff">Plan it →</a></div>'
+        + _plan_anchor(plan_href, "Plan it →", css="", style="color:#fff") + "</div>"
         + "</div></aside>"
         + "</div>"
     )
@@ -10546,7 +10724,23 @@ def fix_stored_route_map(document):
     return document
 
 
+def rewrite_stored_redirects(document):
+    """Point stored-page hrefs at the current slug so a retired URL is not linked."""
+    if not document or 'href="/pages/' not in document:
+        return document
+
+    def replacer(match):
+        slug = match.group(1)
+        target = follow_redirect(slug)
+        if target and target != slug and live_page(target):
+            return f'href="/pages/{target}.html"'
+        return match.group(0)
+
+    return re.sub(r'href="/pages/([a-z0-9-]+)\.html"', replacer, document)
+
+
 def finish_served_page(slug, document):
+    document = rewrite_stored_redirects(document)
     document = fix_stored_route_map(document)
     document = apply_tagline(document)
     document = ensure_breadcrumb(document, slug)

@@ -110,7 +110,7 @@ class StayDataTests(unittest.TestCase):
         self.assertGreater(seen, 0, "expected example hotels on at least one page")
 
     def test_topic_rows_cover_the_stay_queries(self):
-        keys = {p["suggested_page"] for p in stays(verified_only=False)}
+        keys = {p["suggested_page"] for p in programmatic.load_pages().values() if p.get("kind") == "where-to-stay"}
         folder = os.path.join(ROOT, "content", "programmatic", "topics")
         topics = set()
         for name in os.listdir(folder):
