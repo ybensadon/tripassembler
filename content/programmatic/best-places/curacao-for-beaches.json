@@ -1,0 +1,176 @@
+{
+ "best_season": "Curacao is dry for most of the year. Rain is more likely from October to January.",
+ "country": "Curacao",
+ "country_codes": [
+  "cw",
+  "nl"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Curacao",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Cas Abao, Mambo Beach, Jan Thiel, Playa Lagun, Kokomo Beach and Grote Knip. Cas Abao comes first: a beach with clear water on the south-west coast.",
+   "question": "What are the best beaches in Curacao?"
+  },
+  {
+   "answer": "Curacao is dry for most of the year. Rain is more likely from October to January.",
+   "question": "When is the best time to visit Curacao for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 42 km (26 mi) apart, between Jan Thiel and Grote Knip. Playa Lagun and Grote Knip are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Curacao?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Curacao plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Curacao for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Curacao",
+ "intro": "Curacao has sheltered coves, long beaches and clear water, mostly on the south and west coasts.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Curacao: Cas Abao, Mambo Beach, Jan Thiel and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/curacao-for-beaches",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Cas Abao Beach, Cas Abou, Curacao, Netherlands",
+   "lat": 12.22784,
+   "lon": -69.09211,
+   "name": "Cas Abao",
+   "osm": {
+    "class": "natural",
+    "id": 199379765,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A beach with clear water on the south-west coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mambo Beach, Koraal Specht, Curacao, Netherlands",
+   "lat": 12.08654,
+   "lon": -68.89902,
+   "name": "Mambo Beach",
+   "osm": {
+    "class": "natural",
+    "id": 395118963,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A beach with bars and restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jan Thiel, Curacao, Netherlands",
+   "lat": 12.08521,
+   "lon": -68.87656,
+   "name": "Jan Thiel",
+   "osm": {
+    "class": "place",
+    "id": 9507152,
+    "kind": "neighbourhood",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A beach area with restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lagun (zone), Curacao, Netherlands",
+   "lat": 12.3355,
+   "lon": -69.14106,
+   "name": "Playa Lagun",
+   "osm": {
+    "class": "boundary",
+    "id": 9507060,
+    "kind": "area",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A small beach cove."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kokomo Beach, Curacao, Netherlands",
+   "lat": 12.161,
+   "lon": -69.00465,
+   "name": "Kokomo Beach",
+   "osm": {
+    "class": "natural",
+    "id": 313159339,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A beach on the south coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kenepa Grandi Beach, Knip, Curacao, Netherlands",
+   "lat": 12.35204,
+   "lon": -69.15131,
+   "name": "Grote Knip",
+   "osm": {
+    "class": "natural",
+    "id": 144117256,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A wide beach on the west coast."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Curacao"
+ },
+ "primary_query": "best beaches in curacao",
+ "query_source": "autocomplete",
+ "region": "Curacao",
+ "rejected_candidates": [
+  {
+   "name": "Playa Kenepa",
+   "reason": "not a place (highway=bus_stop)"
+  },
+  {
+   "name": "Porto Mari",
+   "reason": "not a place (shop=yes)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "curacao-for-beaches",
+ "source_hash": "3674889fb0c500ff",
+ "suggested_page": "best-places-to-visit-in-curacao-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Curacao | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:58:09+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   11.777,
+   12.592,
+   -69.3673493,
+   -68.4413348
+  ],
+  "region_query": "Curacao",
+  "status": "verified"
+ }
+}

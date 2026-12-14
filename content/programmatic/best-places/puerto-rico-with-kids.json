@@ -1,0 +1,186 @@
+{
+ "best_season": "December to April is drier and the most popular. Summer and autumn are hotter, with more rain and a risk of tropical storms.",
+ "country": "Puerto Rico",
+ "country_codes": [
+  "pr",
+  "us"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Puerto Rico",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: El Yunque National Forest, Culebra, Vieques, Camuy River Cave Park, Rincon and Ponce. El Yunque National Forest comes first: a rainforest with waterfalls and trails.",
+   "question": "What are the best places to visit in Puerto Rico with kids?"
+  },
+  {
+   "answer": "For with kids, start with Culebra, Vieques, Camuy River Cave Park, Rincon and Ponce. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Puerto Rico with family?"
+  },
+  {
+   "answer": "For with kids, start with Culebra, Vieques, Camuy River Cave Park, Rincon and Ponce. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to go in Puerto Rico with kids?"
+  },
+  {
+   "answer": "For with kids, start with Culebra, Vieques, Camuy River Cave Park, Rincon and Ponce. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to visit in Puerto Rico for families?"
+  },
+  {
+   "answer": "For with kids, start with Culebra, Vieques, Camuy River Cave Park, Rincon and Ponce. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to go in Puerto Rico for families?"
+  },
+  {
+   "answer": "December to April is drier and the most popular. Summer and autumn are hotter, with more rain and a risk of tropical storms.",
+   "question": "When is the best time to visit Puerto Rico with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Puerto Rico with Kids",
+ "intro": "Puerto Rico has beaches, a walkable old city, rainforest and small islands. Families can see a lot from one or two bases.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Puerto Rico with Kids: El Yunque National Forest, Culebra and more, with why each fits, a map and when to go.",
+ "path": "/best-places/puerto-rico-with-kids",
+ "places": [
+  {
+   "area": "Puerto Rico",
+   "geocoded_as": "El Yunque National Forest, Río Grande, Puerto Rico, United States",
+   "lat": 18.29552,
+   "lon": -65.78371,
+   "name": "El Yunque National Forest",
+   "osm": {
+    "class": "leisure",
+    "id": 14175177,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A rainforest with waterfalls and trails."
+  },
+  {
+   "area": "Puerto Rico",
+   "geocoded_as": "Culebra, Puerto Rico, United States",
+   "lat": 18.31368,
+   "lon": -65.28262,
+   "name": "Culebra",
+   "osm": {
+    "class": "boundary",
+    "id": 4468164,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A small island with a shallow, calm beach."
+  },
+  {
+   "area": "Puerto Rico",
+   "geocoded_as": "Vieques, Puerto Rico, 00765, United States",
+   "lat": 18.12167,
+   "lon": -65.45712,
+   "name": "Vieques",
+   "osm": {
+    "class": "boundary",
+    "id": 4468003,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An island known for wild horses and a bioluminescent bay."
+  },
+  {
+   "area": "Puerto Rico",
+   "geocoded_as": "Camuy, Puerto Rico, United States",
+   "lat": 18.41771,
+   "lon": -66.86238,
+   "name": "Camuy River Cave Park",
+   "osm": {
+    "class": "boundary",
+    "id": 4467841,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A cave and river park in the north-west."
+  },
+  {
+   "area": "Puerto Rico",
+   "geocoded_as": "Rincón, Puerto Rico, 00677, United States",
+   "lat": 18.33621,
+   "lon": -67.23212,
+   "name": "Rincon",
+   "osm": {
+    "class": "boundary",
+    "id": 4468060,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A west-coast surf town."
+  },
+  {
+   "area": "Puerto Rico",
+   "geocoded_as": "Ponce, Puerto Rico, United States",
+   "lat": 18.06682,
+   "lon": -66.61404,
+   "name": "Ponce",
+   "osm": {
+    "class": "boundary",
+    "id": 4467915,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A southern city with a historic centre and a museum."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Puerto Rico",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in puerto rico with kids",
+ "query_source": "autocomplete",
+ "region": "Puerto Rico",
+ "rejected_candidates": [
+  {
+   "name": "Old San Juan",
+   "reason": "not a place (shop=clothes)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "puerto-rico-with-kids",
+ "source_hash": "e2c372035bb4cbb3",
+ "suggested_page": "best-places-to-visit-in-puerto-rico-with-kids",
+ "supporting_queries": [
+  "best places to visit in puerto rico with family",
+  "best places to go in puerto rico with kids",
+  "best places to visit in puerto rico for families",
+  "best places to go in puerto rico for families"
+ ],
+ "title": "Best Places to Visit in Puerto Rico with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:38:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   17.7306659,
+   18.6663822,
+   -68.1109184,
+   -65.1100908
+  ],
+  "region_query": "Puerto Rico",
+  "status": "verified"
+ }
+}

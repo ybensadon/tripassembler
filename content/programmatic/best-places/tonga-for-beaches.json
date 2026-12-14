@@ -1,0 +1,166 @@
+{
+ "best_season": "May to October is drier and cooler. November to April is wetter, with a cyclone risk.",
+ "country": "Tonga",
+ "country_codes": [
+  "to"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Tonga",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Tongatapu, Ha'apai, Vava'u, Nuku'alofa, Eua and Uoleva. Tongatapu comes first: the main island, with beaches on its south and west coasts.",
+   "question": "What are the best beaches in Tonga?"
+  },
+  {
+   "answer": "May to October is drier and cooler. November to April is wetter, with a cyclone risk.",
+   "question": "When is the best time to visit Tonga for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 322 km (200 mi) apart, between Vava'u and Eua. Tongatapu and Nuku'alofa are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Tonga?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Tonga plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Tonga for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Tonga",
+ "intro": "Tonga's beaches are spread across island groups, with clear water and quiet shores.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Tonga: Tongatapu, Ha'apai, Vava'u and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/tonga-for-beaches",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Tongatapu, Tonga",
+   "lat": -21.16671,
+   "lon": -175.1982,
+   "name": "Tongatapu",
+   "osm": {
+    "class": "boundary",
+    "id": 3772680,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The main island, with beaches on its south and west coasts."
+  },
+  {
+   "area": "Haʻapai",
+   "geocoded_as": "Haʻapai, Vahe Lulunga, Haʻapai, Tonga",
+   "lat": -19.74792,
+   "lon": -175.06842,
+   "name": "Ha'apai",
+   "osm": {
+    "class": "place",
+    "id": 14303126,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An island group with quiet beaches."
+  },
+  {
+   "area": "Vavaʻu",
+   "geocoded_as": "Vavaʻu, Vahe Hihifo, Vavaʻu, Tonga",
+   "lat": -18.62315,
+   "lon": -174.00214,
+   "name": "Vava'u",
+   "osm": {
+    "class": "place",
+    "id": 11775451,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An island group known for sailing and whales in season."
+  },
+  {
+   "area": "Tongatapu",
+   "geocoded_as": "Nuku'alofa, Vahe Kolofo'ou, Tongatapu, Tonga",
+   "lat": -21.13434,
+   "lon": -175.20181,
+   "name": "Nuku'alofa",
+   "osm": {
+    "class": "place",
+    "id": 1082208696,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The capital on Tongatapu."
+  },
+  {
+   "area": "ʻEua",
+   "geocoded_as": "ʻEua, Tonga",
+   "lat": -21.39522,
+   "lon": -174.89878,
+   "name": "Eua",
+   "osm": {
+    "class": "boundary",
+    "id": 7247527,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An island with cliffs and beaches."
+  },
+  {
+   "area": "Haʻapai",
+   "geocoded_as": "Uoleva, Haʻapai, Tonga",
+   "lat": -19.84688,
+   "lon": -174.40245,
+   "name": "Uoleva",
+   "osm": {
+    "class": "place",
+    "id": 5817200,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A small island in Ha'apai with beaches."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Tonga"
+ },
+ "primary_query": "best beaches in tonga",
+ "query_source": "autocomplete",
+ "region": "Tonga",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "tonga-for-beaches",
+ "source_hash": "e2770ba7c956ca09",
+ "suggested_page": "best-places-to-visit-in-tonga-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Tonga | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:00:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -24.1635435,
+   -15.3655722,
+   -179.3950218,
+   -173.5295458
+  ],
+  "region_query": "Tonga",
+  "status": "verified"
+ }
+}

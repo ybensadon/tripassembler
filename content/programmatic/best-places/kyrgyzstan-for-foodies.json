@@ -1,0 +1,171 @@
+{
+ "best_season": "June to September is best for mountain trips. Winter is cold.",
+ "country": "Kyrgyzstan",
+ "country_codes": [
+  "kg"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Kyrgyzstan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Bishkek, Osh, Karakol, Jalal-Abad, Naryn and Issyk-Kul. Bishkek comes first: the capital, with markets and restaurants.",
+   "question": "What are the best places to eat in Kyrgyzstan?"
+  },
+  {
+   "answer": "June to September is best for mountain trips. Winter is cold.",
+   "question": "When is the best time to visit Kyrgyzstan for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 509 km (316 mi) apart, between Osh and Karakol. Karakol and Issyk-Kul are the closest pair, about 108 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kyrgyzstan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kyrgyzstan plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kyrgyzstan for food?"
+  }
+ ],
+ "h1": "Best Places to Eat in Kyrgyzstan",
+ "intro": "Kyrgyz food reflects nomadic traditions, with bread, noodles, grilled meats and dairy, found in markets and family-run cafes.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Eat in Kyrgyzstan: Bishkek, Osh, Karakol and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/kyrgyzstan-for-foodies",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Bishkek City, Kyrgyzstan",
+   "lat": 42.87614,
+   "lon": 74.60367,
+   "name": "Bishkek",
+   "osm": {
+    "class": "boundary",
+    "id": 8493930,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with markets and restaurants."
+  },
+  {
+   "area": "Osh Region",
+   "geocoded_as": "Osh Region, Kyrgyzstan",
+   "lat": 40.10828,
+   "lon": 73.19314,
+   "name": "Osh",
+   "osm": {
+    "class": "boundary",
+    "id": 178020,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A southern city with a large bazaar."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Karakol City, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.49174,
+   "lon": 78.39686,
+   "name": "Karakol",
+   "osm": {
+    "class": "boundary",
+    "id": 15585749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A town near Issyk-Kul, known for a Sunday market."
+  },
+  {
+   "area": "Jalal-Abad Region",
+   "geocoded_as": "Jalal-Abad Region, Kyrgyzstan",
+   "lat": 41.48044,
+   "lon": 72.46495,
+   "name": "Jalal-Abad",
+   "osm": {
+    "class": "boundary",
+    "id": 178024,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A town in the south-west."
+  },
+  {
+   "area": "Naryn Region",
+   "geocoded_as": "Naryn Region, Kyrgyzstan",
+   "lat": 41.28453,
+   "lon": 75.46063,
+   "name": "Naryn",
+   "osm": {
+    "class": "boundary",
+    "id": 1251542,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A mountain town on the road to China."
+  },
+  {
+   "area": "Issyk-Kul Region",
+   "geocoded_as": "Issyk-Kul, Issyk-Kul Region, Kyrgyzstan",
+   "lat": 42.46204,
+   "lon": 77.07899,
+   "name": "Issyk-Kul",
+   "osm": {
+    "class": "water",
+    "id": 1082659,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A large mountain lake with lakeside towns."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Kyrgyzstan"
+ },
+ "primary_query": "best places to eat in kyrgyzstan",
+ "query_source": "autocomplete",
+ "region": "Kyrgyzstan",
+ "rejected_candidates": [
+  {
+   "name": "Osh Bazaar",
+   "reason": "not a place (amenity=marketplace)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "kyrgyzstan-for-foodies",
+ "source_hash": "58b6db4ca31bf51b",
+ "suggested_page": "best-places-to-visit-in-kyrgyzstan-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Eat in Kyrgyzstan | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:00:42+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   39.1822561,
+   43.2669041,
+   69.2649523,
+   80.1878333
+  ],
+  "region_query": "Kyrgyzstan",
+  "status": "verified"
+ }
+}

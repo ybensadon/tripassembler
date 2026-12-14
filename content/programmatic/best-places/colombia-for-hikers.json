@@ -1,0 +1,196 @@
+{
+ "best_season": "December to March and July to August are drier. Rain is more likely in April, May and October to November.",
+ "country": "Colombia",
+ "country_codes": [
+  "co"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Colombia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Ciudad Perdida, Valle de Cocora, Los Nevados National Park, Tayrona National Park, Chingaza National Park, Cerro de Monserrate, Guatape and Sierra Nevada de Santa Marta. Ciudad Perdida comes first: an ancient city reached by a multi-day jungle trek from the Sierra Nevada.",
+   "question": "What are the best hikes in Colombia?"
+  },
+  {
+   "answer": "December to March and July to August are drier. Rain is more likely in April, May and October to November.",
+   "question": "When is the best time to visit Colombia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 760 km (472 mi) apart, between Valle de Cocora and Tayrona National Park. Valle de Cocora and Los Nevados National Park are the closest pair, about 19 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Colombia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Colombia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Colombia for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Colombia",
+ "intro": "Colombia's hiking includes Andean peaks, coffee hills, jungle trails and the Lost City trek. Altitude and weather vary a lot by region.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Colombia: Ciudad Perdida, Valle de Cocora, Los Nevados National Park and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/colombia-for-hikers",
+ "places": [
+  {
+   "area": "Magdalena",
+   "geocoded_as": "Ciudad Perdida - (Teyuna), Santa Marta, Magdalena, RAP Caribe, Colombia",
+   "lat": 11.03785,
+   "lon": -73.92578,
+   "name": "Ciudad Perdida",
+   "osm": {
+    "class": "place",
+    "id": 13449309362,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "An ancient city reached by a multi-day jungle trek from the Sierra Nevada."
+  },
+  {
+   "area": "Quindío",
+   "geocoded_as": "Valle del Cocora - Palma de Cera, Cocora, Salento, Fría, Quindío, RAP Eje Cafetero, Colombia",
+   "lat": 4.63711,
+   "lon": -75.47833,
+   "name": "Valle de Cocora",
+   "osm": {
+    "class": "natural",
+    "id": 625655033,
+    "kind": "grassland",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A valley of tall wax palms with walking trails."
+  },
+  {
+   "area": "Risaralda",
+   "geocoded_as": "Parque Nacional Natural Los Nevados, Villamaría, Centro, Risaralda, RAP Eje Cafetero, Colombia",
+   "lat": 4.78497,
+   "lon": -75.40177,
+   "name": "Los Nevados National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 911601,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A park of snow-capped volcanoes in the Andes."
+  },
+  {
+   "area": "Magdalena",
+   "geocoded_as": "Parque Nacional Natural Tayrona, Santa Marta, Magdalena, RAP Caribe, Colombia",
+   "lat": 11.32356,
+   "lon": -74.05181,
+   "name": "Tayrona National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 59062607,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A coastal park with beaches and jungle trails."
+  },
+  {
+   "area": "Cundinamarca",
+   "geocoded_as": "Parque Nacional Natural Chingaza, Guasca, Oriente, Cundinamarca, RAP (Especial) Central, Colombia",
+   "lat": 4.56916,
+   "lon": -73.74311,
+   "name": "Chingaza National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 912597,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A high-altitude park near Bogota."
+  },
+  {
+   "area": "Bogota, Capital District",
+   "geocoded_as": "Cerro de Monserrate, Bogota, Capital District, RAP (Especial) Central, 110311, Colombia",
+   "lat": 4.60725,
+   "lon": -74.05431,
+   "name": "Cerro de Monserrate",
+   "osm": {
+    "class": "natural",
+    "id": 753703692,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A hill above Bogota reached by trail or cable car."
+  },
+  {
+   "area": "Antioquia",
+   "geocoded_as": "Guatapé, Oriente, Antioquia, RAP del Agua y la Montaña, Colombia",
+   "lat": 6.23422,
+   "lon": -75.16175,
+   "name": "Guatape",
+   "osm": {
+    "class": "boundary",
+    "id": 1350599,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A town with a large rock that can be climbed by stairs."
+  },
+  {
+   "area": "Magdalena",
+   "geocoded_as": "Sierra Nevada de Santa Marta, Aracataca, Magdalena, RAP Caribe, Colombia",
+   "lat": 10.835,
+   "lon": -73.675,
+   "name": "Sierra Nevada de Santa Marta",
+   "osm": {
+    "class": "natural",
+    "id": 5653607524,
+    "kind": "mountain_range",
+    "type": "node"
+   },
+   "rank": 8,
+   "why": "A mountain range on the Caribbean coast."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Colombia"
+ },
+ "primary_query": "best hikes in colombia",
+ "query_source": "autocomplete",
+ "region": "Colombia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "colombia-for-hikers",
+ "source_hash": "441f2572d8fa13be",
+ "suggested_page": "best-places-to-visit-in-colombia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in Colombia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:49:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   -4.2280906,
+   16.0495518,
+   -82.1243611,
+   -66.8511118
+  ],
+  "region_query": "Colombia",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "best_season": "May to October is drier, with cooler nights. November to April is wetter and hotter.",
+ "country": "French Polynesia",
+ "country_codes": [
+  "pf",
+  "fr"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "French Polynesia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Bora Bora, Moorea, Matira Beach, Taha'a, Rangiroa, Fakarava and Tahiti. Bora Bora comes first: an island with a lagoon and overwater bungalows.",
+   "question": "What are the best beaches in French Polynesia?"
+  },
+  {
+   "answer": "May to October is drier, with cooler nights. November to April is wetter and hotter.",
+   "question": "When is the best time to visit French Polynesia for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 655 km (407 mi) apart, between Matira Beach and Fakarava. Bora Bora and Matira Beach are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in French Polynesia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom French Polynesia plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to French Polynesia for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in French Polynesia",
+ "intro": "French Polynesia has lagoon beaches, white sand and coral islands across several island groups.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in French Polynesia: Bora Bora, Moorea, Matira Beach and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/french-polynesia-for-beaches",
+ "places": [
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Bora-Bora, Leeward Islands, French Polynesia, 98730, France",
+   "lat": -16.50435,
+   "lon": -151.73669,
+   "name": "Bora Bora",
+   "osm": {
+    "class": "place",
+    "id": 19251452,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "An island with a lagoon and overwater bungalows."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Mo’orea, Windward Islands, French Polynesia, 98728, France",
+   "lat": -17.53331,
+   "lon": -149.8386,
+   "name": "Moorea",
+   "osm": {
+    "class": "place",
+    "id": 10045248,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An island with bays and beaches."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Matira Beach, Nunue, Bora-Bora, Leeward Islands, French Polynesia, 98730, France",
+   "lat": -16.5376,
+   "lon": -151.73952,
+   "name": "Matira Beach",
+   "osm": {
+    "class": "natural",
+    "id": 96471663,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A beach on Bora Bora."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Taha’a, Leeward Islands, French Polynesia, France",
+   "lat": -16.63083,
+   "lon": -151.50392,
+   "name": "Taha'a",
+   "osm": {
+    "class": "boundary",
+    "id": 6082563,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "An island known for vanilla farms and a lagoon."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Rangiroa, Tuamotu-Gambier, French Polynesia, 98775, France",
+   "lat": -15.12245,
+   "lon": -147.54621,
+   "name": "Rangiroa",
+   "osm": {
+    "class": "boundary",
+    "id": 6062926,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A large atoll with beaches and diving."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Fakarava, Tuamotu-Gambier, French Polynesia, 98763, France",
+   "lat": -16.05638,
+   "lon": -145.61859,
+   "name": "Fakarava",
+   "osm": {
+    "class": "boundary",
+    "id": 6062901,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "An atoll with clear water."
+  },
+  {
+   "area": "French Polynesia",
+   "geocoded_as": "Tahiti, Windward Islands, French Polynesia, France",
+   "lat": -17.68734,
+   "lon": -149.44517,
+   "name": "Tahiti",
+   "osm": {
+    "class": "place",
+    "id": 3992237,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "The main island, with black-sand beaches."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "French Polynesia"
+ },
+ "primary_query": "best beaches in french polynesia",
+ "query_source": "autocomplete",
+ "region": "French Polynesia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "french-polynesia-for-beaches",
+ "source_hash": "e3cfe52cda5285b4",
+ "suggested_page": "best-places-to-visit-in-french-polynesia-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in French Polynesia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:05:24+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -28.0990232,
+   -7.6592173,
+   -154.9360599,
+   -134.244799
+  ],
+  "region_query": "French Polynesia",
+  "status": "verified"
+ }
+}

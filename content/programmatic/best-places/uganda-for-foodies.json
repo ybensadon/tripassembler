@@ -1,0 +1,171 @@
+{
+ "best_season": "June to September and December to February are drier. Markets run all year.",
+ "country": "Uganda",
+ "country_codes": [
+  "ug"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Uganda",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Kampala, Nakasero Market, Jinja, Entebbe, Fort Portal and Mbale. Kampala comes first: the capital, with markets, street food and restaurants.",
+   "question": "What are the best places to eat in Uganda?"
+  },
+  {
+   "answer": "June to September and December to February are drier. Markets run all year.",
+   "question": "When is the best time to visit Uganda for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 438 km (272 mi) apart, between Fort Portal and Mbale. Kampala and Nakasero Market are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Uganda?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Uganda plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Uganda for food?"
+  }
+ ],
+ "h1": "Best Places to Eat in Uganda",
+ "intro": "Ugandan food centres on staples such as matoke, beans and grilled meats, with markets and street food in the cities. These places are good for food-focused visits.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Eat in Uganda: Kampala, Nakasero Market, Jinja and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/uganda-for-foodies",
+ "places": [
+  {
+   "area": "Central Region",
+   "geocoded_as": "Kampala, Central Region, Uganda",
+   "lat": 0.31771,
+   "lon": 32.58135,
+   "name": "Kampala",
+   "osm": {
+    "class": "boundary",
+    "id": 5457274,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with markets, street food and restaurants."
+  },
+  {
+   "area": "Central Region",
+   "geocoded_as": "Nakasero Market, Kampala, Central Region, Uganda",
+   "lat": 0.31177,
+   "lon": 32.58051,
+   "name": "Nakasero Market",
+   "osm": {
+    "class": "place",
+    "id": 9626381835,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A central market with fruit, vegetables and spices."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jinja, Eastern Region, Uganda",
+   "lat": 0.57516,
+   "lon": 33.28053,
+   "name": "Jinja",
+   "osm": {
+    "class": "boundary",
+    "id": 3498111,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A town on the Nile, with cafes and restaurants."
+  },
+  {
+   "area": "Central Region",
+   "geocoded_as": "Entebbe City, Central Region, Uganda",
+   "lat": 0.06117,
+   "lon": 32.46986,
+   "name": "Entebbe",
+   "osm": {
+    "class": "boundary",
+    "id": 14723820,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A town on Lake Victoria, with restaurants near the lake."
+  },
+  {
+   "area": "Western Region",
+   "geocoded_as": "Fort Portal City, Western Region, Uganda",
+   "lat": 0.65619,
+   "lon": 30.27794,
+   "name": "Fort Portal",
+   "osm": {
+    "class": "boundary",
+    "id": 14693932,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A town in the west, near tea plantations and crater lakes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mbale, Eastern Region, Uganda",
+   "lat": 0.97657,
+   "lon": 34.20219,
+   "name": "Mbale",
+   "osm": {
+    "class": "boundary",
+    "id": 3498160,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A town in the east near Mount Elgon."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Uganda"
+ },
+ "primary_query": "best places to eat in uganda",
+ "query_source": "autocomplete",
+ "region": "Uganda",
+ "rejected_candidates": [
+  {
+   "name": "Owino Market",
+   "reason": "not a place (amenity=marketplace)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "uganda-for-foodies",
+ "source_hash": "4bfad3668758451c",
+ "suggested_page": "best-places-to-visit-in-uganda-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Eat in Uganda | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:47:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -1.4823179,
+   4.2340766,
+   29.573433,
+   35.000308
+  ],
+  "region_query": "Uganda",
+  "status": "verified"
+ }
+}

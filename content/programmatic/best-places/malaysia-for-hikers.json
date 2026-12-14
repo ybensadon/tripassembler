@@ -1,0 +1,202 @@
+{
+ "best_season": "The dry season varies by coast. March to October is drier on the west coast, while the east coast is wetter from November to February.",
+ "country": "Malaysia",
+ "country_codes": [
+  "my"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Malaysia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Mount Kinabalu, Taman Negara, Penang Hill, Cameron Highlands, Bako National Park, Gunung Mulu National Park, Fraser's Hill and Langkawi. Mount Kinabalu comes first: the highest peak in Malaysia, climbed with a permit and guide.",
+   "question": "What are the best hikes in Malaysia?"
+  },
+  {
+   "answer": "For hiking, start with Taman Negara, Penang Hill, Cameron Highlands, Fraser's Hill and Langkawi. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Malaysia?"
+  },
+  {
+   "answer": "The dry season varies by coast. March to October is drier on the west coast, while the east coast is wetter from November to February.",
+   "question": "When is the best time to visit Malaysia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,854 km (1,152 mi) apart, between Mount Kinabalu and Langkawi. Cameron Highlands and Fraser's Hill are the closest pair, about 93 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Malaysia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Malaysia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Malaysia for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Malaysia",
+ "intro": "Malaysia's hiking includes rainforest trails, highland walks and Mount Kinabalu in Borneo.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Malaysia: Mount Kinabalu, Taman Negara, Penang Hill and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/malaysia-for-hikers",
+ "places": [
+  {
+   "area": "Sabah",
+   "geocoded_as": "Mount Kinabalu, Ranau, West Coast Division, Sabah, Malaysia",
+   "lat": 6.07507,
+   "lon": 116.5587,
+   "name": "Mount Kinabalu",
+   "osm": {
+    "class": "natural",
+    "id": 777468533,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The highest peak in Malaysia, climbed with a permit and guide."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Pahang National Park, Pahang, Malaysia",
+   "lat": 4.52523,
+   "lon": 102.26007,
+   "name": "Taman Negara",
+   "osm": {
+    "class": "boundary",
+    "id": 18174316,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A large rainforest park with trails and a canopy walk."
+  },
+  {
+   "area": "Penang",
+   "geocoded_as": "Penang Hill, North-East, George Town, Penang, 11300, Malaysia",
+   "lat": 5.42465,
+   "lon": 100.26889,
+   "name": "Penang Hill",
+   "osm": {
+    "class": "place",
+    "id": 18182549,
+    "kind": "suburb",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A hill above George Town with trails and a funicular."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Cameron Highlands, Pahang, Malaysia",
+   "lat": 4.47108,
+   "lon": 101.37517,
+   "name": "Cameron Highlands",
+   "osm": {
+    "class": "boundary",
+    "id": 10744325,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A hill area with tea plantations and forest walks."
+  },
+  {
+   "area": "Sarawak",
+   "geocoded_as": "Bako National Park, Kampung Selabat, Kuching, Kuching Division, Sarawak, Malaysia",
+   "lat": 1.72071,
+   "lon": 110.4784,
+   "name": "Bako National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 142163335,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A coastal park in Borneo with trails and beaches."
+  },
+  {
+   "area": "Sarawak",
+   "geocoded_as": "Gunung Mulu National Park, Marudi, Miri Division, Sarawak, Malaysia",
+   "lat": 4.08681,
+   "lon": 114.90412,
+   "name": "Gunung Mulu National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 14725880,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A park in Borneo with caves and peaks."
+  },
+  {
+   "area": "Pahang",
+   "geocoded_as": "Fraser's Hill, Raub, Pahang, Malaysia",
+   "lat": 3.71188,
+   "lon": 101.73622,
+   "name": "Fraser's Hill",
+   "osm": {
+    "class": "place",
+    "id": 21151112,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A hill station with forest trails."
+  },
+  {
+   "area": "Kedah",
+   "geocoded_as": "Langkawi, Kedah, Malaysia",
+   "lat": 6.37004,
+   "lon": 99.79286,
+   "name": "Langkawi",
+   "osm": {
+    "class": "boundary",
+    "id": 4763405,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "An island group with a cable car and forest trails."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Malaysia"
+ },
+ "primary_query": "best hikes in malaysia",
+ "query_source": "autocomplete",
+ "region": "Malaysia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "malaysia-for-hikers",
+ "source_hash": "534fd52ff96b1d1a",
+ "suggested_page": "best-places-to-visit-in-malaysia-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in malaysia"
+ ],
+ "title": "Best Hikes in Malaysia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:14:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   0.8538205,
+   8.3801468,
+   98.7365109,
+   119.4699634
+  ],
+  "region_query": "Malaysia",
+  "status": "verified"
+ }
+}

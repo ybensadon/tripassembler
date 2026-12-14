@@ -1,0 +1,175 @@
+{
+ "best_season": "June to September is warmest, though the sea stays cool. The weather is changeable all year.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Ireland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Inch Beach, Ballybunion, Curracloe Beach, Keem Bay, Coumeenoole Beach and Lahinch. Inch Beach comes first: a long sandy beach on the Dingle Peninsula.",
+   "question": "What are the best beaches in Ireland?"
+  },
+  {
+   "answer": "June to September is warmest, though the sea stays cool. The weather is changeable all year.",
+   "question": "When is the best time to visit Ireland for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 308 km (191 mi) apart, between Curracloe Beach and Keem Bay. Inch Beach and Coumeenoole Beach are the closest pair, about 34 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Ireland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Ireland plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Ireland for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Ireland",
+ "intro": "Ireland's coast has long sandy strands, coves and surf beaches, especially in the west and south.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Ireland: Inch Beach, Ballybunion, Curracloe Beach and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/ireland-for-beaches",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Inch Beach, Ireland",
+   "lat": 52.12448,
+   "lon": -9.96834,
+   "name": "Inch Beach",
+   "osm": {
+    "class": "natural",
+    "id": 2789155,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A long sandy beach on the Dingle Peninsula."
+  },
+  {
+   "area": "Munster",
+   "geocoded_as": "Ballybunion, County Kerry, Munster, Ireland",
+   "lat": 52.51116,
+   "lon": -9.67014,
+   "name": "Ballybunion",
+   "osm": {
+    "class": "place",
+    "id": 14578468,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A seaside town with beaches and cliffs."
+  },
+  {
+   "area": "The Borough District of Wexford",
+   "geocoded_as": "Curracloe, The Borough District of Wexford, County Wexford, Leinster, Y21 DP62, Ireland",
+   "lat": 52.39298,
+   "lon": -6.3882,
+   "name": "Curracloe Beach",
+   "osm": {
+    "class": "place",
+    "id": 389152721,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A long beach in County Wexford."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Keem Bay, Ireland",
+   "lat": 53.967,
+   "lon": -10.19024,
+   "name": "Keem Bay",
+   "osm": {
+    "class": "natural",
+    "id": 2250714281,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A sheltered bay on Achill Island."
+  },
+  {
+   "area": "Kenmare Municipal District",
+   "geocoded_as": "Coumeenoole Beach, Toghroinn ceantair Dún Chaoin, Kenmare Municipal District, County Kerry, Munster, Ireland",
+   "lat": 52.10941,
+   "lon": -10.46385,
+   "name": "Coumeenoole Beach",
+   "osm": {
+    "class": "natural",
+    "id": 2790576,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A beach on the Dingle Peninsula."
+  },
+  {
+   "area": "Munster",
+   "geocoded_as": "Lahinch, County Clare, Munster, Ireland",
+   "lat": 52.93215,
+   "lon": -9.34591,
+   "name": "Lahinch",
+   "osm": {
+    "class": "place",
+    "id": 14597986,
+    "kind": "village",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A surf town in County Clare."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Ireland"
+ },
+ "primary_query": "best beaches in ireland",
+ "query_source": "autocomplete",
+ "region": "Ireland",
+ "rejected_candidates": [
+  {
+   "name": "Dog's Bay",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Portstewart Strand",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "ireland-for-beaches",
+ "source_hash": "06edf8f6d515ef66",
+ "suggested_page": "best-places-to-visit-in-ireland-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Ireland | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:00:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   51.222,
+   55.636,
+   -11.0133788,
+   -5.6582363
+  ],
+  "region_query": "Ireland",
+  "status": "verified"
+ }
+}

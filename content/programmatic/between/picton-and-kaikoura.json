@@ -1,0 +1,380 @@
+{
+ "best_season": "Summer is warm and settled. Winter can bring storms, and the coast road can be affected by slips.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Kaikōura, Kaikōura District, Canterbury, 7300, New Zealand",
+  "label": "Kaikoura",
+  "lat": -42.4006,
+  "lon": 173.68114,
+  "name": "Kaikoura",
+  "osm": {
+   "id": 205039578,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Picton, good stops are Blenheim, Seddon, Ward, Kekerengu and Clarence. Blenheim comes first: a town in the Marlborough wine region.",
+   "question": "What are the best stops between Picton and Kaikoura?"
+  },
+  {
+   "answer": "The most direct road route is about 156 km (97 mi), roughly 2 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 159 km (99 mi) and 2 h 25 min of driving.",
+   "question": "How long is the drive from Picton to Kaikoura?"
+  },
+  {
+   "answer": "On this route, Ward is the stop closest to halfway, about 73 km (46 mi) from Picton by road.",
+   "question": "What is halfway between Picton and Kaikoura?"
+  },
+  {
+   "answer": "Blenheim: A town in the Marlborough wine region. Seddon: A small town in the Awatere Valley. Ward: A small settlement near the coast.",
+   "question": "What is there to see between Picton and Kaikoura?"
+  },
+  {
+   "answer": "Summer is warm and settled. Winter can bring storms, and the coast road can be affected by slips.",
+   "question": "When is the best time to drive from Picton to Kaikoura?"
+  },
+  {
+   "answer": "Yes. Start from Picton, set Kaikoura as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Picton to Kaikoura road trip?"
+  }
+ ],
+ "h1": "Places to Stop Between Picton and Kaikoura",
+ "intro": "The coastal road south from Picton follows the Marlborough Sounds and the Kaikoura coast, with seals and sea views along the way.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Picton and Kaikoura: Blenheim, Seddon, Ward and more. About 159 km with every stop, each leg mapped with drive times.",
+ "path": "/between/picton-and-kaikoura",
+ "plan": {
+  "interests": "Road trip with stops: Blenheim, Seddon, Ward, Kekerengu",
+  "origin": "Picton",
+  "travel_mode": "drive",
+  "where": "Kaikoura"
+ },
+ "primary_query": "places to stop between picton and kaikoura",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Ohau Point",
+   "reason": "detour 2338 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 156189,
+  "direct_duration_s": 7794,
+  "distance_m": 158621,
+  "duration_s": 8584,
+  "geometry": [
+   [
+    174.0068,
+    -41.2909
+   ],
+   [
+    173.9793,
+    -41.3112
+   ],
+   [
+    173.947,
+    -41.374
+   ],
+   [
+    173.9688,
+    -41.4154
+   ],
+   [
+    173.9587,
+    -41.4216
+   ],
+   [
+    173.9656,
+    -41.482
+   ],
+   [
+    173.9547,
+    -41.5118
+   ],
+   [
+    174.0152,
+    -41.5293
+   ],
+   [
+    174.0406,
+    -41.5452
+   ],
+   [
+    174.0331,
+    -41.5674
+   ],
+   [
+    174.0771,
+    -41.6521
+   ],
+   [
+    174.0731,
+    -41.6714
+   ],
+   [
+    174.0801,
+    -41.6913
+   ],
+   [
+    174.0942,
+    -41.6953
+   ],
+   [
+    174.1343,
+    -41.7374
+   ],
+   [
+    174.1493,
+    -41.7768
+   ],
+   [
+    174.1375,
+    -41.8265
+   ],
+   [
+    174.1169,
+    -41.8551
+   ],
+   [
+    174.1081,
+    -41.9089
+   ],
+   [
+    174.0055,
+    -42.0018
+   ],
+   [
+    173.9872,
+    -42.0096
+   ],
+   [
+    173.9849,
+    -42.0255
+   ],
+   [
+    173.9364,
+    -42.0847
+   ],
+   [
+    173.9217,
+    -42.1276
+   ],
+   [
+    173.9285,
+    -42.1552
+   ],
+   [
+    173.9111,
+    -42.1582
+   ],
+   [
+    173.8709,
+    -42.2146
+   ],
+   [
+    173.8308,
+    -42.2481
+   ],
+   [
+    173.7567,
+    -42.2875
+   ],
+   [
+    173.7467,
+    -42.3012
+   ],
+   [
+    173.7514,
+    -42.3118
+   ],
+   [
+    173.72,
+    -42.3102
+   ],
+   [
+    173.7172,
+    -42.3257
+   ],
+   [
+    173.6752,
+    -42.3515
+   ],
+   [
+    173.6812,
+    -42.4006
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 28279,
+    "duration_s": 1490,
+    "from": "Picton",
+    "to": "Blenheim"
+   },
+   {
+    "distance_m": 24533,
+    "duration_s": 1276,
+    "from": "Blenheim",
+    "to": "Seddon"
+   },
+   {
+    "distance_m": 20639,
+    "duration_s": 1009,
+    "from": "Seddon",
+    "to": "Ward"
+   },
+   {
+    "distance_m": 24033,
+    "duration_s": 1192,
+    "from": "Ward",
+    "to": "Kekerengu"
+   },
+   {
+    "distance_m": 20297,
+    "duration_s": 1338,
+    "from": "Kekerengu",
+    "to": "Clarence"
+   },
+   {
+    "distance_m": 40840,
+    "duration_s": 2280,
+    "from": "Clarence",
+    "to": "Kaikoura"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "picton-and-kaikoura",
+ "source_hash": "f1d06382348610ff",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Picton, Marlborough District, Marlborough, 7220, New Zealand",
+  "label": "Picton",
+  "lat": -41.29092,
+  "lon": 174.00691,
+  "name": "Picton",
+  "osm": {
+   "id": 53442053,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Marlborough",
+   "detour_m": 868,
+   "geocoded_as": "Blenheim, Marlborough District, Marlborough, 7201, New Zealand",
+   "lat": -41.51187,
+   "lon": 173.95459,
+   "name": "Blenheim",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 56041485,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town in the Marlborough wine region."
+  },
+  {
+   "area": "Marlborough",
+   "detour_m": 0,
+   "geocoded_as": "Seddon, Marlborough District, Marlborough, 7210, New Zealand",
+   "lat": -41.6712,
+   "lon": 174.07337,
+   "name": "Seddon",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 1093449345,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A small town in the Awatere Valley."
+  },
+  {
+   "area": "Marlborough",
+   "detour_m": 292,
+   "geocoded_as": "Ward, Marlborough District, Marlborough, 7248, New Zealand",
+   "lat": -41.82642,
+   "lon": 174.13799,
+   "name": "Ward",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 1935933157,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A small settlement near the coast."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 1086,
+   "geocoded_as": "Kekerengu, Kaikōura District, Canterbury, New Zealand",
+   "lat": -42.00194,
+   "lon": 174.00548,
+   "name": "Kekerengu",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 1235181380,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A small coastal settlement north of Kaikoura."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 186,
+   "geocoded_as": "Clarence, Kaikōura District, Canterbury, New Zealand",
+   "lat": -42.15522,
+   "lon": 173.92836,
+   "name": "Clarence",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 267834926,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A small settlement near the Clarence River mouth."
+  }
+ ],
+ "suggested_page": "picton-to-kaikoura-road-trip",
+ "supporting_queries": [
+  "where to stop between picton and kaikoura"
+ ],
+ "title": "Places to Stop Between Picton and Kaikoura | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:45:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-14T14:45:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

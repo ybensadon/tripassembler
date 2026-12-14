@@ -1,0 +1,171 @@
+{
+ "best_season": "November to March is cooler and best for walking. Summer heat makes outdoor walks difficult.",
+ "country": "Qatar",
+ "country_codes": [
+  "qa"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Qatar",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Inland Sea, Zekreet, Purple Island, Aspire Park, Al Khor and Dukhan. Inland Sea comes first: a sea inlet among dunes in the south.",
+   "question": "What are the best hikes in Qatar?"
+  },
+  {
+   "answer": "November to March is cooler and best for walking. Summer heat makes outdoor walks difficult.",
+   "question": "When is the best time to visit Qatar for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 124 km (77 mi) apart, between Inland Sea and Al Khor. Zekreet and Dukhan are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Qatar?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Qatar plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Qatar for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Qatar",
+ "intro": "Qatar is mostly flat desert, so walks are short and easy, often along the coast, in parks or among dunes. Go early or late in the day.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Qatar: Inland Sea, Zekreet, Purple Island and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/qatar-for-hikers",
+ "places": [
+  {
+   "area": "Al Wakrah",
+   "geocoded_as": "Inland Sea Beach, Al Wakrah, Qatar",
+   "lat": 24.64521,
+   "lon": 51.41724,
+   "name": "Inland Sea",
+   "osm": {
+    "class": "natural",
+    "id": 1250254919,
+    "kind": "sand",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A sea inlet among dunes in the south."
+  },
+  {
+   "area": "Al Shahaniya",
+   "geocoded_as": "Zekreet, Al Shahaniya, Qatar",
+   "lat": 25.48496,
+   "lon": 50.84681,
+   "name": "Zekreet",
+   "osm": {
+    "class": "place",
+    "id": 2052620861,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A desert area in the west with rock formations."
+  },
+  {
+   "area": "Al Khor and Al Thakhira",
+   "geocoded_as": "Purple Island, Al Khor and Al Thakhira, Qatar",
+   "lat": 25.69185,
+   "lon": 51.54982,
+   "name": "Purple Island",
+   "osm": {
+    "class": "place",
+    "id": 13211705,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A mangrove island near Al Khor."
+  },
+  {
+   "area": "Al Rayyan",
+   "geocoded_as": "Aspire Park, Mehairja, Al Rayyan, Qatar",
+   "lat": 25.26191,
+   "lon": 51.43723,
+   "name": "Aspire Park",
+   "osm": {
+    "class": "leisure",
+    "id": 151612937,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A large park in Doha with walking paths."
+  },
+  {
+   "area": "Al Khor and Al Thakhira",
+   "geocoded_as": "Al Khor and Al Thakhira, Qatar",
+   "lat": 25.75678,
+   "lon": 51.32698,
+   "name": "Al Khor",
+   "osm": {
+    "class": "boundary",
+    "id": 27329,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A coastal town north of Doha with mangroves."
+  },
+  {
+   "area": "Al Shahaniya",
+   "geocoded_as": "Dukhan, Al Shahaniya, Qatar",
+   "lat": 25.41886,
+   "lon": 50.78762,
+   "name": "Dukhan",
+   "osm": {
+    "class": "place",
+    "id": 3930895157,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A town on the west coast near desert landscapes."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Qatar"
+ },
+ "primary_query": "best hikes in qatar",
+ "query_source": "autocomplete",
+ "region": "Qatar",
+ "rejected_candidates": [
+  {
+   "name": "Al Thakira",
+   "reason": "name mismatch: Al Khor and Al Thakhira, Qatar"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "qatar-for-hikers",
+ "source_hash": "c02a1bfb67e4a281",
+ "suggested_page": "best-places-to-visit-in-qatar-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in Qatar | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:48:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   24.4707534,
+   26.434565,
+   50.5675,
+   52.638011
+  ],
+  "region_query": "Qatar",
+  "status": "verified"
+ }
+}

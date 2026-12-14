@@ -1,0 +1,344 @@
+{
+ "best_season": "Summer is warm and settled. Winter brings frost and occasional snow.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Christchurch, Christchurch City, Canterbury, New Zealand",
+  "label": "Christchurch",
+  "lat": -43.53095,
+  "lon": 172.63643,
+  "name": "Christchurch",
+  "osm": {
+   "id": 2730349,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Timaru, good stops are Temuka, Geraldine, Ashburton, Dunsandel and Rolleston. Temuka comes first: a town with a pottery history.",
+   "question": "What are the best stops between Timaru and Christchurch?"
+  },
+  {
+   "answer": "The most direct road route is about 164 km (102 mi), roughly 2 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 177 km (110 mi) and 2 h 40 min of driving.",
+   "question": "How long is the drive from Timaru to Christchurch?"
+  },
+  {
+   "answer": "On this route, Ashburton is the stop closest to halfway, about 88 km (55 mi) from Timaru by road.",
+   "question": "What is halfway between Timaru and Christchurch?"
+  },
+  {
+   "answer": "Temuka: A town with a pottery history. Geraldine: A town with craft shops and cafes. Ashburton: A farming town with a large park.",
+   "question": "What is there to see between Timaru and Christchurch?"
+  },
+  {
+   "answer": "Summer is warm and settled. Winter brings frost and occasional snow.",
+   "question": "When is the best time to drive from Timaru to Christchurch?"
+  },
+  {
+   "answer": "Yes. Start from Timaru, set Christchurch as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Timaru to Christchurch road trip?"
+  }
+ ],
+ "h1": "Stops Between Timaru and Christchurch",
+ "intro": "North from Timaru, the main road crosses the Canterbury Plains past farming towns to Christchurch.",
+ "kind": "between",
+ "meta_description": "Stops Between Timaru and Christchurch: Temuka, Geraldine, Ashburton and more. About 177 km with every stop, each leg mapped with drive times.",
+ "path": "/between/timaru-and-christchurch",
+ "plan": {
+  "interests": "Road trip with stops: Temuka, Geraldine, Ashburton, Dunsandel",
+  "origin": "Timaru",
+  "travel_mode": "drive",
+  "where": "Christchurch"
+ },
+ "primary_query": "stops between timaru and christchurch",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Rakaia",
+   "reason": "detour 62 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 163576,
+  "direct_duration_s": 8440,
+  "distance_m": 176958,
+  "duration_s": 9629,
+  "geometry": [
+   [
+    171.2509,
+    -44.3932
+   ],
+   [
+    171.2383,
+    -44.3826
+   ],
+   [
+    171.2364,
+    -44.3428
+   ],
+   [
+    171.2797,
+    -44.2437
+   ],
+   [
+    171.2714,
+    -44.2173
+   ],
+   [
+    171.2785,
+    -44.1851
+   ],
+   [
+    171.2425,
+    -44.092
+   ],
+   [
+    171.2606,
+    -44.0487
+   ],
+   [
+    171.2716,
+    -44.0432
+   ],
+   [
+    171.3027,
+    -44.0377
+   ],
+   [
+    171.37,
+    -44.0673
+   ],
+   [
+    171.4197,
+    -44.045
+   ],
+   [
+    171.5543,
+    -44.0107
+   ],
+   [
+    171.7506,
+    -43.9026
+   ],
+   [
+    171.8479,
+    -43.8385
+   ],
+   [
+    172.0192,
+    -43.765
+   ],
+   [
+    172.0897,
+    -43.6996
+   ],
+   [
+    172.1969,
+    -43.6604
+   ],
+   [
+    172.379,
+    -43.5907
+   ],
+   [
+    172.3848,
+    -43.5964
+   ],
+   [
+    172.3838,
+    -43.589
+   ],
+   [
+    172.4484,
+    -43.5658
+   ],
+   [
+    172.5503,
+    -43.5646
+   ],
+   [
+    172.5846,
+    -43.5461
+   ],
+   [
+    172.6367,
+    -43.5474
+   ],
+   [
+    172.636,
+    -43.5306
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 18356,
+    "duration_s": 1189,
+    "from": "Timaru",
+    "to": "Temuka"
+   },
+   {
+    "distance_m": 17886,
+    "duration_s": 1093,
+    "from": "Temuka",
+    "to": "Geraldine"
+   },
+   {
+    "distance_m": 51477,
+    "duration_s": 2661,
+    "from": "Geraldine",
+    "to": "Ashburton"
+   },
+   {
+    "distance_m": 45810,
+    "duration_s": 2335,
+    "from": "Ashburton",
+    "to": "Dunsandel"
+   },
+   {
+    "distance_m": 18294,
+    "duration_s": 948,
+    "from": "Dunsandel",
+    "to": "Rolleston"
+   },
+   {
+    "distance_m": 25136,
+    "duration_s": 1403,
+    "from": "Rolleston",
+    "to": "Christchurch"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "timaru-and-christchurch",
+ "source_hash": "a3be52f72d6f7969",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Timaru, Timaru District, Canterbury, 7910, New Zealand",
+  "label": "Timaru",
+  "lat": -44.39303,
+  "lon": 171.25098,
+  "name": "Timaru",
+  "osm": {
+   "id": 410464091,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Canterbury",
+   "detour_m": 460,
+   "geocoded_as": "Temuka, Timaru District, Canterbury, 7920, New Zealand",
+   "lat": -44.24396,
+   "lon": 171.27973,
+   "name": "Temuka",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 268423992,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town with a pottery history."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 13515,
+   "geocoded_as": "Geraldine, Timaru District, Canterbury, 7930, New Zealand",
+   "lat": -44.0921,
+   "lon": 171.24259,
+   "name": "Geraldine",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 173798403,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town with craft shops and cafes."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 137,
+   "geocoded_as": "Ashburton, Ashburton District, Canterbury, 7700, New Zealand",
+   "lat": -43.90244,
+   "lon": 171.75033,
+   "name": "Ashburton",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 259582542,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A farming town with a large park."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 917,
+   "geocoded_as": "Dunsandel, Selwyn District, Canterbury, 7682, New Zealand",
+   "lat": -43.66101,
+   "lon": 172.19708,
+   "name": "Dunsandel",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 289335732,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A small settlement on the plains."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 1388,
+   "geocoded_as": "Rolleston, Selwyn District, Canterbury, New Zealand",
+   "lat": -43.59665,
+   "lon": 172.385,
+   "name": "Rolleston",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 19463672,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A growing town south-west of Christchurch."
+  }
+ ],
+ "suggested_page": "timaru-to-christchurch-road-trip",
+ "supporting_queries": [
+  "where to stop between timaru and christchurch"
+ ],
+ "title": "Stops Between Timaru and Christchurch | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:46:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-14T14:46:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}
