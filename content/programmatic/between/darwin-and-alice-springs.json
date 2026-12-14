@@ -1,0 +1,354 @@
+{
+ "best_season": "May to September is the dry season and the best time to drive. October to April is hot and wet, and roads can flood.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Alice Springs, Northern Territory, Australia",
+  "label": "Alice Springs",
+  "lat": -23.69839,
+  "lon": 133.88129,
+  "name": "Alice Springs",
+  "osm": {
+   "id": 11716659,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Darwin, good stops are Adelaide River, Katherine, Mataranka, Daly Waters, Elliott and Tennant Creek. Adelaide River comes first: a small town on the Adelaide River, south of Darwin.",
+   "question": "What are the best stops between Darwin and Alice Springs?"
+  },
+  {
+   "answer": "The most direct road route is about 1,491 km (927 mi), roughly 15 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 1,504 km (934 mi) and 15 h 40 min of driving.",
+   "question": "How long is the drive from Darwin to Alice Springs?"
+  },
+  {
+   "answer": "On this route, Elliott is the stop closest to halfway, about 744 km (462 mi) from Darwin by road.",
+   "question": "What is halfway between Darwin and Alice Springs?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Darwin to Alice Springs into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Darwin to Alice Springs road trip?"
+  },
+  {
+   "answer": "Adelaide River: A small town on the Adelaide River, south of Darwin. Katherine: A town near Katherine Gorge in Nitmiluk National Park. Mataranka: A town known for thermal pools and palm-lined springs.",
+   "question": "What is there to see between Darwin and Alice Springs?"
+  },
+  {
+   "answer": "May to September is the dry season and the best time to drive. October to April is hot and wet, and roads can flood.",
+   "question": "When is the best time to drive from Darwin to Alice Springs?"
+  }
+ ],
+ "h1": "Stops Between Darwin and Alice Springs",
+ "intro": "The Stuart Highway links Darwin and Alice Springs across the Northern Territory, passing Katherine, hot springs and desert country. It is a long drive, so split it over several days.",
+ "kind": "between",
+ "meta_description": "Stops Between Darwin and Alice Springs: Adelaide River, Katherine, Mataranka and more. About 1,504 km with every stop, each leg mapped with drive times.",
+ "path": "/between/darwin-and-alice-springs",
+ "plan": {
+  "interests": "Road trip with stops: Adelaide River, Katherine, Mataranka, Daly Waters",
+  "origin": "Darwin",
+  "travel_mode": "drive",
+  "where": "Alice Springs"
+ },
+ "primary_query": "stops between darwin and alice springs",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 1491472,
+  "direct_duration_s": 54706,
+  "distance_m": 1503607,
+  "duration_s": 56257,
+  "geometry": [
+   [
+    130.8411,
+    -12.4604
+   ],
+   [
+    131.0729,
+    -12.5612
+   ],
+   [
+    131.107,
+    -13.2388
+   ],
+   [
+    131.4485,
+    -13.5793
+   ],
+   [
+    131.8387,
+    -13.8171
+   ],
+   [
+    132.0765,
+    -14.2905
+   ],
+   [
+    132.2636,
+    -14.4646
+   ],
+   [
+    133.0694,
+    -14.9266
+   ],
+   [
+    133.2107,
+    -15.5628
+   ],
+   [
+    133.4346,
+    -15.9374
+   ],
+   [
+    133.3737,
+    -16.2562
+   ],
+   [
+    133.4383,
+    -17.3698
+   ],
+   [
+    133.5427,
+    -17.5554
+   ],
+   [
+    133.7128,
+    -17.9204
+   ],
+   [
+    133.7334,
+    -18.2202
+   ],
+   [
+    134.1423,
+    -18.9772
+   ],
+   [
+    134.19,
+    -19.648
+   ],
+   [
+    134.2749,
+    -20.533
+   ],
+   [
+    134.1365,
+    -21.213
+   ],
+   [
+    133.4842,
+    -21.9729
+   ],
+   [
+    133.3277,
+    -22.5475
+   ],
+   [
+    133.4213,
+    -22.8102
+   ],
+   [
+    133.7586,
+    -23.2015
+   ],
+   [
+    133.8814,
+    -23.6981
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 111978,
+    "duration_s": 4850,
+    "from": "Darwin",
+    "to": "Adelaide River"
+   },
+   {
+    "distance_m": 203270,
+    "duration_s": 7599,
+    "from": "Adelaide River",
+    "to": "Katherine"
+   },
+   {
+    "distance_m": 106677,
+    "duration_s": 4167,
+    "from": "Katherine",
+    "to": "Mataranka"
+   },
+   {
+    "distance_m": 167207,
+    "duration_s": 6206,
+    "from": "Mataranka",
+    "to": "Daly Waters"
+   },
+   {
+    "distance_m": 154985,
+    "duration_s": 6073,
+    "from": "Daly Waters",
+    "to": "Elliott"
+   },
+   {
+    "distance_m": 253015,
+    "duration_s": 9120,
+    "from": "Elliott",
+    "to": "Tennant Creek"
+   },
+   {
+    "distance_m": 506476,
+    "duration_s": 18242,
+    "from": "Tennant Creek",
+    "to": "Alice Springs"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "darwin-and-alice-springs",
+ "source_hash": "450c6a3115dfe6fe",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Darwin, Northern Territory, 0800, Australia",
+  "label": "Darwin",
+  "lat": -12.46044,
+  "lon": 130.84105,
+  "name": "Darwin",
+  "osm": {
+   "id": 1639099539,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "",
+   "detour_m": 540,
+   "geocoded_as": "Adelaide River, Northern Territory, 0846, Australia",
+   "lat": -13.23877,
+   "lon": 131.10701,
+   "name": "Adelaide River",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11716605,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on the Adelaide River, south of Darwin."
+  },
+  {
+   "area": "",
+   "detour_m": 404,
+   "geocoded_as": "Katherine, Northern Territory, 0850, Australia",
+   "lat": -14.46462,
+   "lon": 132.2636,
+   "name": "Katherine",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11716419,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town near Katherine Gorge in Nitmiluk National Park."
+  },
+  {
+   "area": "",
+   "detour_m": 142,
+   "geocoded_as": "Mataranka, Northern Territory, Australia",
+   "lat": -14.92788,
+   "lon": 133.06906,
+   "name": "Mataranka",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11716430,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town known for thermal pools and palm-lined springs."
+  },
+  {
+   "area": "",
+   "detour_m": 10086,
+   "geocoded_as": "Daly Waters, Northern Territory, Australia",
+   "lat": -16.26098,
+   "lon": 133.37897,
+   "name": "Daly Waters",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11716434,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small settlement with a historic pub."
+  },
+  {
+   "area": "",
+   "detour_m": 674,
+   "geocoded_as": "Elliott, Northern Territory, Australia",
+   "lat": -17.55586,
+   "lon": 133.54341,
+   "name": "Elliott",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 11716396,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on the highway."
+  },
+  {
+   "area": "",
+   "detour_m": 290,
+   "geocoded_as": "Tennant Creek, Northern Territory, 0860, Australia",
+   "lat": -19.64817,
+   "lon": 134.18998,
+   "name": "Tennant Creek",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 11716689,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town with gold-mining history and a museum."
+  }
+ ],
+ "suggested_page": "darwin-to-alice-springs-road-trip",
+ "supporting_queries": [
+  "road trip from darwin to alice springs",
+  "where to stop between darwin and alice springs"
+ ],
+ "title": "Stops Between Darwin and Alice Springs | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:40:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-14T14:41:06+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

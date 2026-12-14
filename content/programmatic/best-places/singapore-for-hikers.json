@@ -1,0 +1,202 @@
+{
+ "best_season": "Singapore is hot and humid all year, with rain in every month. Mornings are cooler for walks.",
+ "country": "Singapore",
+ "country_codes": [
+  "sg"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Singapore",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: MacRitchie Reservoir, Bukit Timah Nature Reserve, Southern Ridges, Pulau Ubin, Labrador Nature Reserve, Sungei Buloh Wetland Reserve, Botanic Gardens and Henderson Waves. MacRitchie Reservoir comes first: a reservoir with forest trails and a treetop walk.",
+   "question": "What are the best hikes in Singapore?"
+  },
+  {
+   "answer": "For hiking, start with Pulau Ubin. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Singapore?"
+  },
+  {
+   "answer": "Singapore is hot and humid all year, with rain in every month. Mornings are cooler for walks.",
+   "question": "When is the best time to visit Singapore for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 27 km (17 mi) apart, between Pulau Ubin and Sungei Buloh Wetland Reserve. Labrador Nature Reserve and Henderson Waves are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Singapore?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Singapore plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Singapore for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Singapore",
+ "intro": "Singapore has forest trails, hill walks and coastal paths, many linked by park connectors.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Singapore: MacRitchie Reservoir, Bukit Timah Nature Reserve and more, with why each fits, a map and when to go.",
+ "path": "/best-places/singapore-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "MacRitchie Reservoir, North Region, Singapore",
+   "lat": 1.34482,
+   "lon": 103.82394,
+   "name": "MacRitchie Reservoir",
+   "osm": {
+    "class": "water",
+    "id": 4569326,
+    "kind": "reservoir",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A reservoir with forest trails and a treetop walk."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bukit Timah Nature Reserve, Singapore",
+   "lat": 1.35408,
+   "lon": 103.77944,
+   "name": "Bukit Timah Nature Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 11105973,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A forest reserve with the highest hill in Singapore."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Southern Ridges, Mini Golf Ruins, Sentosa, Fort Siloso, Southern Islands, Central Region, Singapore, 099706, Singapore",
+   "lat": 1.25557,
+   "lon": 103.81774,
+   "name": "Southern Ridges",
+   "osm": {
+    "class": "tourism",
+    "id": 2248167729,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A chain of parks linked by walkways, including a curved bridge."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Pulau Ubin, Singapore, 508309, Singapore",
+   "lat": 1.41345,
+   "lon": 103.96594,
+   "name": "Pulau Ubin",
+   "osm": {
+    "class": "place",
+    "id": 2243165,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "An island with trails and villages, reached by boat."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Labrador Nature Reserve, Bukit Merah, Central Region, Singapore",
+   "lat": 1.26615,
+   "lon": 103.80274,
+   "name": "Labrador Nature Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 15727863,
+    "kind": "park",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A coastal park with trails and wartime relics."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sungei Buloh Wetland Reserve, 301, North Region, Singapore, 718925, Singapore",
+   "lat": 1.44494,
+   "lon": 103.72429,
+   "name": "Sungei Buloh Wetland Reserve",
+   "osm": {
+    "class": "leisure",
+    "id": 7497140,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A wetland reserve with boardwalks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Singapore Botanic Gardens, 1, Central Region, Singapore, 259569, Singapore",
+   "lat": 1.31463,
+   "lon": 103.81562,
+   "name": "Botanic Gardens",
+   "osm": {
+    "class": "leisure",
+    "id": 47257476,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A large garden with trails and lakes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Henderson Waves, Henderson Waves Bridge, Telok Blangah Drive, Telok Blangah, Bukit Merah, Central Region, Singapore, 100059, Singapore",
+   "lat": 1.27605,
+   "lon": 103.81541,
+   "name": "Henderson Waves",
+   "osm": {
+    "class": "tourism",
+    "id": 5486212721,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 8,
+   "why": "A wave-shaped bridge on the Southern Ridges."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Singapore"
+ },
+ "primary_query": "best hikes in singapore",
+ "query_source": "autocomplete",
+ "region": "Singapore",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "singapore-for-hikers",
+ "source_hash": "3d21e9f998ff8ea8",
+ "suggested_page": "best-places-to-visit-in-singapore-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in singapore"
+ ],
+ "title": "Best Hikes in Singapore | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:57:08+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   1.1266175,
+   1.5143183,
+   103.5655797,
+   104.5712337
+  ],
+  "region_query": "Singapore",
+  "status": "verified"
+ }
+}

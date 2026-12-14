@@ -1,0 +1,182 @@
+{
+ "best_season": "December to April is the dry season. The rainy season can make some mountain roads muddy.",
+ "country": "Costa Rica",
+ "country_codes": [
+  "cr"
+ ],
+ "criterion": "scenic-drives",
+ "criterion_label": "for scenic drives",
+ "criterion_noun": "scenic drives",
+ "destination": "Costa Rica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Cerro de la Muerte, Monteverde, Arenal Volcano, Lake Arenal, Nicoya Peninsula, Chirripo National Park and Orosi Valley. Cerro de la Muerte comes first: a high mountain pass on the Pan-American Highway.",
+   "question": "What are the best scenic drives in Costa Rica?"
+  },
+  {
+   "answer": "December to April is the dry season. The rainy season can make some mountain roads muddy.",
+   "question": "When is the best time to visit Costa Rica for scenic drives?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 230 km (143 mi) apart, between Nicoya Peninsula and Chirripo National Park. Arenal Volcano and Lake Arenal are the closest pair, about 17 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Costa Rica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Costa Rica plan made for scenic drives, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Costa Rica for scenic drives?"
+  }
+ ],
+ "h1": "Best Scenic Drives in Costa Rica",
+ "intro": "Costa Rica's scenic drives cross mountains, cloud forest and coasts. Roads can be winding, so allow extra time.",
+ "kind": "best-places",
+ "meta_description": "Best Scenic Drives in Costa Rica: Cerro de la Muerte, Monteverde, Arenal Volcano and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/costa-rica-for-scenic-drives",
+ "places": [
+  {
+   "area": "Paraíso",
+   "geocoded_as": "Parque Nacional Tapantí - Macizo Cerro de la Muerte, Paraíso, Cartago Province, Costa Rica",
+   "lat": 9.6764,
+   "lon": -83.72114,
+   "name": "Cerro de la Muerte",
+   "osm": {
+    "class": "boundary",
+    "id": 10323073,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A high mountain pass on the Pan-American Highway."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Monteverde, Puntarenas Province, 61201, Costa Rica",
+   "lat": 10.29115,
+   "lon": -84.81364,
+   "name": "Monteverde",
+   "osm": {
+    "class": "boundary",
+    "id": 6150825,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A cloud forest area reached by winding mountain roads."
+  },
+  {
+   "area": "Alajuela Province",
+   "geocoded_as": "Arenal Volcano, La Fortuna, San Carlos, Alajuela Province, 21007, Costa Rica",
+   "lat": 10.46208,
+   "lon": -84.70341,
+   "name": "Arenal Volcano",
+   "osm": {
+    "class": "natural",
+    "id": 276216895,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A volcano near La Fortuna, seen from roads around the lake."
+  },
+  {
+   "area": "Tilarán",
+   "geocoded_as": "Lake Arenal, Tilarán, Guanacaste, 50801, Costa Rica",
+   "lat": 10.49206,
+   "lon": -84.85203,
+   "name": "Lake Arenal",
+   "osm": {
+    "class": "water",
+    "id": 75917,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A large lake surrounded by hills."
+  },
+  {
+   "area": "Guanacaste",
+   "geocoded_as": "Nicoya Peninsula, Guanacaste, Costa Rica",
+   "lat": 10.0911,
+   "lon": -85.50111,
+   "name": "Nicoya Peninsula",
+   "osm": {
+    "class": "natural",
+    "id": 11489708,
+    "kind": "peninsula",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A peninsula with beaches and coastal roads."
+  },
+  {
+   "area": "Pérez Zeledón",
+   "geocoded_as": "Chirripó National Park, Pérez Zeledón, San Jose Province, Costa Rica",
+   "lat": 9.47829,
+   "lon": -83.49178,
+   "name": "Chirripo National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 10313715,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A mountain park in the south."
+  },
+  {
+   "area": "Paraíso",
+   "geocoded_as": "Orosi Valley Lodge, Avenida 3, Medalla Milagrosa, Orosi, Paraíso, Cartago Province, 30203, Costa Rica",
+   "lat": 9.79561,
+   "lon": -83.85376,
+   "name": "Orosi Valley",
+   "osm": {
+    "class": "tourism",
+    "id": 7108212085,
+    "kind": "apartment",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A green valley with coffee farms and viewpoints."
+  }
+ ],
+ "plan": {
+  "where": "Costa Rica"
+ },
+ "primary_query": "scenic drives in costa rica",
+ "query_source": "autocomplete",
+ "region": "Costa Rica",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "costa-rica-for-scenic-drives",
+ "source_hash": "56f9d613c5434291",
+ "suggested_page": "best-places-to-visit-in-costa-rica-for-scenic-drives",
+ "supporting_queries": [
+  "best scenic drives in costa rica"
+ ],
+ "title": "Best Scenic Drives in Costa Rica | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:54:35+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   5.4991601,
+   11.2195684,
+   -87.1019965,
+   -82.4299043
+  ],
+  "region_query": "Costa Rica",
+  "status": "verified"
+ }
+}

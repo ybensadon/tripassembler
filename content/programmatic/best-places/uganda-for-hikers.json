@@ -1,0 +1,181 @@
+{
+ "best_season": "June to September and December to February are drier. Trails can be muddy in the rainy months.",
+ "country": "Uganda",
+ "country_codes": [
+  "ug"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Uganda",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Rwenzori Mountains National Park, Bwindi Impenetrable National Park, Mgahinga Gorilla National Park, Mount Elgon, Sipi Falls, Kibale National Park and Lake Bunyonyi. Rwenzori Mountains National Park comes first: a mountain range with glaciers and multi-day treks.",
+   "question": "What are the best hikes in Uganda?"
+  },
+  {
+   "answer": "June to September and December to February are drier. Trails can be muddy in the rainy months.",
+   "question": "When is the best time to visit Uganda for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 609 km (378 mi) apart, between Mgahinga Gorilla National Park and Mount Elgon. Mount Elgon and Sipi Falls are the closest pair, about 29 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Uganda?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Uganda plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Uganda for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Uganda",
+ "intro": "Uganda's hiking ranges from rainforest walks to volcano climbs in the Rwenzori and Mgahinga parks. Many routes need a guide or permit.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Uganda: Rwenzori Mountains National Park, Bwindi Impenetrable National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/uganda-for-hikers",
+ "places": [
+  {
+   "area": "Kasese",
+   "geocoded_as": "Rwenzori Mountains National Park, Kasese, Western Region, Uganda",
+   "lat": 0.42072,
+   "lon": 29.98696,
+   "name": "Rwenzori Mountains National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 4576934,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A mountain range with glaciers and multi-day treks."
+  },
+  {
+   "area": "Kanungu",
+   "geocoded_as": "Bwindi Impenetrable National Park, Mpungu Sub-County, Kanungu, Western Region, Uganda",
+   "lat": -1.00376,
+   "lon": 29.64877,
+   "name": "Bwindi Impenetrable National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 934542,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A rainforest park known for gorilla trekking."
+  },
+  {
+   "area": "Kisoro",
+   "geocoded_as": "Mgahinga Gorilla National Park, Chana, Cyanika, Kisoro, Western Region, Uganda",
+   "lat": -1.36177,
+   "lon": 29.64457,
+   "name": "Mgahinga Gorilla National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 2316697,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A park of volcanoes on the borders with Rwanda and Congo."
+  },
+  {
+   "area": "Bududa",
+   "geocoded_as": "Mount Elgon, Bugisa sub-region, Bududa, Eastern Region, Uganda",
+   "lat": 1.11833,
+   "lon": 34.52667,
+   "name": "Mount Elgon",
+   "osm": {
+    "class": "natural",
+    "id": 3911610775,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A large extinct volcano on the Kenya border."
+  },
+  {
+   "area": "Kapchorwa",
+   "geocoded_as": "Sipi Falls Lodge, Mbale-Sironko-Kapchorwa Highway, Kapmweshok, Sipi, Kapchorwa, Eastern Region, Uganda",
+   "lat": 1.33617,
+   "lon": 34.37752,
+   "name": "Sipi Falls",
+   "osm": {
+    "class": "tourism",
+    "id": 3858750368,
+    "kind": "guest_house",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A series of waterfalls on the slopes of Mount Elgon."
+  },
+  {
+   "area": "Kamwenge",
+   "geocoded_as": "Kibale National Park, Kamwenge, Western Region, Uganda",
+   "lat": 0.44957,
+   "lon": 30.43014,
+   "name": "Kibale National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 220701103,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A forest park known for chimpanzees."
+  },
+  {
+   "area": "Rubanda",
+   "geocoded_as": "Lake Bunyonyi, Hamukaaka, Rubanda, Western Region, Uganda",
+   "lat": -1.31673,
+   "lon": 29.90546,
+   "name": "Lake Bunyonyi",
+   "osm": {
+    "class": "water",
+    "id": 5650239,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A lake in the south-west with islands and walks."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Uganda"
+ },
+ "primary_query": "best hikes in uganda",
+ "query_source": "autocomplete",
+ "region": "Uganda",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "uganda-for-hikers",
+ "source_hash": "74ffac24a4de62dc",
+ "suggested_page": "best-places-to-visit-in-uganda-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in Uganda | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:47:14+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -1.4823179,
+   4.2340766,
+   29.573433,
+   35.000308
+  ],
+  "region_query": "Uganda",
+  "status": "verified"
+ }
+}

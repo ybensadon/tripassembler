@@ -1,0 +1,182 @@
+{
+ "best_season": "Aruba is dry and sunny most of the year, with a short wetter spell late in the year.",
+ "country": "Aruba",
+ "country_codes": [
+  "aw",
+  "nl"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Aruba",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Eagle Beach, Palm Beach, Baby Beach, Arashi Beach, Mangel Halto, Boca Catalina and Dos Playa. Eagle Beach comes first: a wide beach with divi-divi trees.",
+   "question": "What are the best beaches in Aruba?"
+  },
+  {
+   "answer": "Aruba is dry and sunny most of the year, with a short wetter spell late in the year.",
+   "question": "When is the best time to visit Aruba for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 29 km (18 mi) apart, between Baby Beach and Arashi Beach. Arashi Beach and Boca Catalina are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Aruba?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Aruba plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Aruba for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Aruba",
+ "intro": "Aruba has calm west-coast beaches and wilder shores on the north and east, with clear water.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Aruba: Eagle Beach, Palm Beach, Baby Beach and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/aruba-for-beaches",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Eagle Beach, Bushiri, Oranjestad West, Oranjestad, Aruba, Netherlands",
+   "lat": 12.54656,
+   "lon": -70.05991,
+   "name": "Eagle Beach",
+   "osm": {
+    "class": "natural",
+    "id": 25590792,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A wide beach with divi-divi trees."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Palm Beach, Aruba, Netherlands",
+   "lat": 12.57044,
+   "lon": -70.03941,
+   "name": "Palm Beach",
+   "osm": {
+    "class": "place",
+    "id": 378040153,
+    "kind": "neighbourhood",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A long beach lined with resorts."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Baby Beach, San Nicolaas, Aruba, Netherlands",
+   "lat": 12.41325,
+   "lon": -69.8836,
+   "name": "Baby Beach",
+   "osm": {
+    "class": "natural",
+    "id": 1406786,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A shallow lagoon beach."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Arashi Beach, Noord overig, Aruba, Netherlands",
+   "lat": 12.60993,
+   "lon": -70.0532,
+   "name": "Arashi Beach",
+   "osm": {
+    "class": "natural",
+    "id": 461766965,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A beach near the north-west tip."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mangel Halto, Pos Chikito, Aruba, Netherlands",
+   "lat": 12.46341,
+   "lon": -69.96843,
+   "name": "Mangel Halto",
+   "osm": {
+    "class": "natural",
+    "id": 463354310,
+    "kind": "wood",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A sheltered beach with mangroves and snorkelling."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Boca Catalina, Malmok, Malmok Beach, Aruba, Netherlands",
+   "lat": 12.60492,
+   "lon": -70.05183,
+   "name": "Boca Catalina",
+   "osm": {
+    "class": "natural",
+    "id": 690840582,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A small bay for snorkelling."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Dos Playa, Aruba, Netherlands",
+   "lat": 12.50556,
+   "lon": -69.91876,
+   "name": "Dos Playa",
+   "osm": {
+    "class": "natural",
+    "id": 6694922,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A pair of beaches on the rugged east coast."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Aruba"
+ },
+ "primary_query": "best beaches in aruba",
+ "query_source": "autocomplete",
+ "region": "Aruba",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "aruba-for-beaches",
+ "source_hash": "c09e982452362959",
+ "suggested_page": "best-places-to-visit-in-aruba-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Aruba | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:58:21+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   12.2578295,
+   12.823,
+   -70.2695876,
+   -69.661226
+  ],
+  "region_query": "Aruba",
+  "status": "verified"
+ }
+}

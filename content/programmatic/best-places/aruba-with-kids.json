@@ -1,0 +1,179 @@
+{
+ "best_season": "Aruba is dry and sunny most of the year, with a short wetter spell late in the year.",
+ "country": "Aruba",
+ "country_codes": [
+  "aw",
+  "nl"
+ ],
+ "criterion": "kids",
+ "criterion_label": "with kids",
+ "criterion_noun": "families with kids",
+ "destination": "Aruba",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Palm Beach, Eagle Beach, Baby Beach, Arikok National Park, Butterfly Farm and Oranjestad. Palm Beach comes first: a long beach lined with resorts.",
+   "question": "What are the best places to visit in Aruba with kids?"
+  },
+  {
+   "answer": "For with kids, start with Palm Beach, Arikok National Park and Oranjestad. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Aruba with kids?"
+  },
+  {
+   "answer": "Aruba is dry and sunny most of the year, with a short wetter spell late in the year.",
+   "question": "When is the best time to visit Aruba with kids?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 25 km (15 mi) apart, between Baby Beach and Butterfly Farm. Palm Beach and Butterfly Farm are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Aruba?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Aruba plan made for families with kids, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Aruba with kids?"
+  }
+ ],
+ "h1": "Best Places to Visit in Aruba with Kids",
+ "intro": "Aruba is small and easy to get around, with calm beaches, a national park and caves. Families often stay near the beaches.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Aruba with Kids: Palm Beach, Eagle Beach, Baby Beach and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/aruba-with-kids",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Palm Beach, Aruba, Netherlands",
+   "lat": 12.57044,
+   "lon": -70.03941,
+   "name": "Palm Beach",
+   "osm": {
+    "class": "place",
+    "id": 378040153,
+    "kind": "neighbourhood",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A long beach lined with resorts."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Eagle Beach, Bushiri, Oranjestad West, Oranjestad, Aruba, Netherlands",
+   "lat": 12.54656,
+   "lon": -70.05991,
+   "name": "Eagle Beach",
+   "osm": {
+    "class": "natural",
+    "id": 25590792,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A wide beach with low-rise hotels."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Baby Beach, San Nicolaas, Aruba, Netherlands",
+   "lat": 12.41325,
+   "lon": -69.8836,
+   "name": "Baby Beach",
+   "osm": {
+    "class": "natural",
+    "id": 1406786,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A shallow lagoon beach at the south-eastern tip."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Arikok National Park, Pos Chikito, Aruba, Netherlands",
+   "lat": 12.49314,
+   "lon": -69.92548,
+   "name": "Arikok National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 9910182,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A park with caves, dunes and rocky coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "The Butterfly Farm, J.E. Irausquin Boulevard, Aruba, Netherlands",
+   "lat": 12.56371,
+   "lon": -70.04995,
+   "name": "Butterfly Farm",
+   "osm": {
+    "class": "tourism",
+    "id": 38451837,
+    "kind": "attraction",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A garden with butterflies."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Oranjestad, Aruba, Netherlands",
+   "lat": 12.5201,
+   "lon": -70.03713,
+   "name": "Oranjestad",
+   "osm": {
+    "class": "boundary",
+    "id": 14034189,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The capital, with colourful buildings and a harbour."
+  }
+ ],
+ "plan": {
+  "interests": "kid-friendly sights",
+  "where": "Aruba",
+  "who": "Family with kids"
+ },
+ "primary_query": "best places to visit in aruba with kids",
+ "query_source": "autocomplete",
+ "region": "Aruba",
+ "rejected_candidates": [
+  {
+   "name": "California Lighthouse",
+   "reason": "not a place (man_made=lighthouse)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "aruba-with-kids",
+ "source_hash": "f8bfd9fb5eb16db8",
+ "suggested_page": "best-places-to-visit-in-aruba-with-kids",
+ "supporting_queries": [
+  "where to go in aruba with kids"
+ ],
+ "title": "Best Places to Visit in Aruba with Kids | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:43:28+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   12.2578295,
+   12.823,
+   -70.2695876,
+   -69.661226
+  ],
+  "region_query": "Aruba",
+  "status": "verified"
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "best_season": "May to October is best. Snow can stay on high trails into early summer.",
+ "country": "North Macedonia",
+ "country_codes": [
+  "mk"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "North Macedonia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Mavrovo National Park, Galicica National Park, Pelister National Park, Mount Korab, Lake Ohrid and Vodno. Mavrovo National Park comes first: a mountain park with lakes and trails.",
+   "question": "What are the best hikes in North Macedonia?"
+  },
+  {
+   "answer": "May to October is best. Snow can stay on high trails into early summer.",
+   "question": "When is the best time to visit North Macedonia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 120 km (75 mi) apart, between Lake Ohrid and Vodno. Galicica National Park and Lake Ohrid are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in North Macedonia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom North Macedonia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to North Macedonia for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in North Macedonia",
+ "intro": "North Macedonia has mountain parks, lake trails and canyon walks, with peaks in the west.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in North Macedonia: Mavrovo National Park, Galicica National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/north-macedonia-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Mavrovo National Park, North Macedonia",
+   "lat": 41.68426,
+   "lon": 20.67737,
+   "name": "Mavrovo National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6197529,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A mountain park with lakes and trails."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Galicica National Park, Leko's trail, Racha, Ramne, Municipality of Ohrid, 6000, North Macedonia",
+   "lat": 41.10638,
+   "lon": 20.81588,
+   "name": "Galicica National Park",
+   "osm": {
+    "class": "tourism",
+    "id": 6779300685,
+    "kind": "information",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A mountain park between two lakes."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Pelister National Park, North Macedonia",
+   "lat": 40.96385,
+   "lon": 21.23829,
+   "name": "Pelister National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 6194687,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A mountain park near Bitola."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Korab Waterfall, Ribnica, Municipality of Mavrovo and Rostusha, North Macedonia",
+   "lat": 41.76777,
+   "lon": 20.54607,
+   "name": "Mount Korab",
+   "osm": {
+    "class": "waterway",
+    "id": 10078528115,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The highest peak in the country."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lake Ohrid, 6330, North Macedonia",
+   "lat": 41.03727,
+   "lon": 20.71949,
+   "name": "Lake Ohrid",
+   "osm": {
+    "class": "water",
+    "id": 2905270,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An ancient lake with lakeside walks."
+  },
+  {
+   "area": "City of Skopje",
+   "geocoded_as": "Vodno, Centar, Municipality of Centar, Skopje, City of Skopje, 1000, North Macedonia",
+   "lat": 41.98726,
+   "lon": 21.41415,
+   "name": "Vodno",
+   "osm": {
+    "class": "place",
+    "id": 367222080,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A mountain above Skopje with trails."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "North Macedonia"
+ },
+ "primary_query": "best hikes in north macedonia",
+ "query_source": "autocomplete",
+ "region": "North Macedonia",
+ "rejected_candidates": [
+  {
+   "name": "Matka Canyon",
+   "reason": "not a place (junction=yes)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "north-macedonia-for-hikers",
+ "source_hash": "42745cbc15076dfe",
+ "suggested_page": "best-places-to-visit-in-north-macedonia-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in North Macedonia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:06:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   40.852478,
+   42.3739044,
+   20.4529023,
+   23.0341407
+  ],
+  "region_query": "North Macedonia",
+  "status": "verified"
+ }
+}

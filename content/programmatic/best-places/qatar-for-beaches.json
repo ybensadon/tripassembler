@@ -1,0 +1,181 @@
+{
+ "best_season": "November to April is best for the beach. Summer is very hot.",
+ "country": "Qatar",
+ "country_codes": [
+  "qa"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Qatar",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Katara Beach, Al Wakrah Beach, Fuwairit Beach, Sealine Beach, Purple Island, Al Khor and Doha Corniche. Katara Beach comes first: a beach beside the Katara cultural district.",
+   "question": "What are the best beaches in Qatar?"
+  },
+  {
+   "answer": "November to April is best for the beach. Summer is very hot.",
+   "question": "When is the best time to visit Qatar for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 131 km (81 mi) apart, between Fuwairit Beach and Sealine Beach. Katara Beach and Doha Corniche are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Qatar?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Qatar plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Qatar for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Qatar",
+ "intro": "Qatar's beaches range from city beaches in Doha to quieter stretches on the north and west coasts.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Qatar: Katara Beach, Al Wakrah Beach, Fuwairit Beach and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/qatar-for-beaches",
+ "places": [
+  {
+   "area": "Doha",
+   "geocoded_as": "Katara Beach, Doha, Qatar",
+   "lat": 25.35873,
+   "lon": 51.52744,
+   "name": "Katara Beach",
+   "osm": {
+    "class": "natural",
+    "id": 13211710,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A beach beside the Katara cultural district."
+  },
+  {
+   "area": "Al Wakrah",
+   "geocoded_as": "Al Wakrah, Qatar",
+   "lat": 25.15666,
+   "lon": 51.60132,
+   "name": "Al Wakrah Beach",
+   "osm": {
+    "class": "place",
+    "id": 1363470272,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A beach by the coastal town of Al Wakrah."
+  },
+  {
+   "area": "Ash Shamal",
+   "geocoded_as": "Fuwairit Beach, Fuwayrit, Ash Shamal, Qatar",
+   "lat": 26.03197,
+   "lon": 51.37363,
+   "name": "Fuwairit Beach",
+   "osm": {
+    "class": "natural",
+    "id": 133979843,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A beach in the north, known for turtle nesting in season."
+  },
+  {
+   "area": "Al Wakrah",
+   "geocoded_as": "Sealine Beach Resort, Sealine Road, Al Wakrah, Qatar",
+   "lat": 24.86088,
+   "lon": 51.51491,
+   "name": "Sealine Beach",
+   "osm": {
+    "class": "tourism",
+    "id": 156202454,
+    "kind": "hotel",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A beach in the south-east near the dunes."
+  },
+  {
+   "area": "Al Khor and Al Thakhira",
+   "geocoded_as": "Purple Island, Al Khor and Al Thakhira, Qatar",
+   "lat": 25.69185,
+   "lon": 51.54982,
+   "name": "Purple Island",
+   "osm": {
+    "class": "place",
+    "id": 13211705,
+    "kind": "islet",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A mangrove island near Al Khor."
+  },
+  {
+   "area": "Al Khor and Al Thakhira",
+   "geocoded_as": "Al Khor and Al Thakhira, Qatar",
+   "lat": 25.75678,
+   "lon": 51.32698,
+   "name": "Al Khor",
+   "osm": {
+    "class": "boundary",
+    "id": 27329,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A coastal town north of Doha."
+  },
+  {
+   "area": "Doha",
+   "geocoded_as": "Corniche Walkway Park, Mina District, Doha Port, Doha, Qatar",
+   "lat": 25.29186,
+   "lon": 51.54159,
+   "name": "Doha Corniche",
+   "osm": {
+    "class": "leisure",
+    "id": 154027169,
+    "kind": "park",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "The waterfront promenade along Doha Bay."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Qatar"
+ },
+ "primary_query": "best beaches in qatar",
+ "query_source": "autocomplete",
+ "region": "Qatar",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "qatar-for-beaches",
+ "source_hash": "10c653460ec9d33a",
+ "suggested_page": "best-places-to-visit-in-qatar-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Qatar | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:48:53+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   24.4707534,
+   26.434565,
+   50.5675,
+   52.638011
+  ],
+  "region_query": "Qatar",
+  "status": "verified"
+ }
+}

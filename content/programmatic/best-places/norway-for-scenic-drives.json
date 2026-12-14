@@ -1,0 +1,176 @@
+{
+ "best_season": "June to August has the longest days. Winter roads can be icy, and some mountain roads close.",
+ "country": "Norway",
+ "country_codes": [
+  "no"
+ ],
+ "criterion": "scenic-drives",
+ "criterion_label": "for scenic drives",
+ "criterion_noun": "scenic drives",
+ "destination": "Norway",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Trollstigen, Geirangerfjord, Lofoten, Sognefjord, Flam and Jotunheimen. Trollstigen comes first: a mountain road with hairpin bends and a viewpoint.",
+   "question": "What are the best scenic drives in Norway?"
+  },
+  {
+   "answer": "June to August has the longest days. Winter roads can be icy, and some mountain roads close.",
+   "question": "When is the best time to visit Norway for scenic drives?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 892 km (554 mi) apart, between Lofoten and Flam. Sognefjord and Flam are the closest pair, about 48 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Norway?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Norway plan made for scenic drives, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Norway for scenic drives?"
+  }
+ ],
+ "h1": "Best Scenic Drives in Norway",
+ "intro": "Norway's scenic routes follow fjords, mountain passes and island roads, many with ferries. Distances are long, so plan a few routes.",
+ "kind": "best-places",
+ "meta_description": "Best Scenic Drives in Norway: Trollstigen, Geirangerfjord, Lofoten and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/norway-for-scenic-drives",
+ "places": [
+  {
+   "area": "Møre og Romsdal",
+   "geocoded_as": "Trollstigen, Stigrøra bru, Rauma, Møre og Romsdal, Norway",
+   "lat": 62.45467,
+   "lon": 7.6669,
+   "name": "Trollstigen",
+   "osm": {
+    "class": "tourism",
+    "id": 283345942,
+    "kind": "viewpoint",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A mountain road with hairpin bends and a viewpoint."
+  },
+  {
+   "area": "Møre og Romsdal",
+   "geocoded_as": "Geirangerfjord, Geiranger, Stranda, Møre og Romsdal, Norway",
+   "lat": 62.10314,
+   "lon": 7.09886,
+   "name": "Geirangerfjord",
+   "osm": {
+    "class": "natural",
+    "id": 351531275,
+    "kind": "bay",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A fjord with waterfalls, reached by mountain roads."
+  },
+  {
+   "area": "Nordland",
+   "geocoded_as": "Lofoten Krigsminnemuseum, Fiskergata, Svolvær, Vågan, Nordland, 8300, Norway",
+   "lat": 68.23116,
+   "lon": 14.56482,
+   "name": "Lofoten",
+   "osm": {
+    "class": "tourism",
+    "id": 6301902085,
+    "kind": "museum",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "Islands with fishing villages, beaches and mountains."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sognefjorden, Norway",
+   "lat": 61.09191,
+   "lon": 6.36853,
+   "name": "Sognefjord",
+   "osm": {
+    "class": "natural",
+    "id": 413063461,
+    "kind": "bay",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Norway's longest fjord."
+  },
+  {
+   "area": "Vestland",
+   "geocoded_as": "Flåm, Aurland, Vestland, 5743, Norway",
+   "lat": 60.86245,
+   "lon": 7.11374,
+   "name": "Flam",
+   "osm": {
+    "class": "place",
+    "id": 298018688,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A village at the end of a fjord, with a scenic railway."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jotunheimen, Norway",
+   "lat": 61.55292,
+   "lon": 8.53071,
+   "name": "Jotunheimen",
+   "osm": {
+    "class": "natural",
+    "id": 8512564,
+    "kind": "mountain_range",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A mountain range with a scenic road across the plateau."
+  }
+ ],
+ "plan": {
+  "where": "Norway"
+ },
+ "primary_query": "scenic drives in norway",
+ "query_source": "autocomplete",
+ "region": "Norway",
+ "rejected_candidates": [
+  {
+   "name": "Atlantic Ocean Road",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Hardangerfjord",
+   "reason": "not a place (highway=residential)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "norway-for-scenic-drives",
+ "source_hash": "ccb0b00e8001bc19",
+ "suggested_page": "best-places-to-visit-in-norway-for-scenic-drives",
+ "supporting_queries": [
+  "best scenic drives in norway"
+ ],
+ "title": "Best Scenic Drives in Norway | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:13:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -54.654,
+   81.0280176,
+   -9.6846279,
+   34.6889114
+  ],
+  "region_query": "Norway",
+  "status": "verified"
+ }
+}

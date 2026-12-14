@@ -1,0 +1,465 @@
+{
+ "best_season": "May to October is drier and cooler. November to April is hot and humid, with heavy rain.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Airlie Beach, Queensland, Australia",
+  "label": "Airlie Beach",
+  "lat": -20.27249,
+  "lon": 148.71815,
+  "name": "Airlie Beach",
+  "osm": {
+   "id": 11677047,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Townsville, good stops are Ayr, Home Hill, Bowen, Proserpine and Shute Harbour. Ayr comes first: a sugar town in the Burdekin district.",
+   "question": "What are the best stops between Townsville and Airlie Beach?"
+  },
+  {
+   "answer": "The most direct road route is about 276 km (172 mi), roughly 3 h 45 min of driving without traffic or breaks. With every stop on this page it becomes about 322 km (200 mi) and 4 h 35 min of driving.",
+   "question": "How long is the drive from Townsville to Airlie Beach?"
+  },
+  {
+   "answer": "On this route, Bowen is the stop closest to halfway, about 205 km (127 mi) from Townsville by road.",
+   "question": "What is halfway between Townsville and Airlie Beach?"
+  },
+  {
+   "answer": "Ayr: A sugar town in the Burdekin district. Home Hill: A sugar town south of the Burdekin River. Bowen: A coastal town with beaches and a long history of farming.",
+   "question": "What is there to see between Townsville and Airlie Beach?"
+  },
+  {
+   "answer": "May to October is drier and cooler. November to April is hot and humid, with heavy rain.",
+   "question": "When is the best time to drive from Townsville to Airlie Beach?"
+  },
+  {
+   "answer": "Yes. Start from Townsville, set Airlie Beach as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Townsville to Airlie Beach road trip?"
+  }
+ ],
+ "h1": "Stops Between Townsville and Airlie Beach",
+ "intro": "The Bruce Highway south from Townsville passes sugar country and coastal towns on the way to Airlie Beach and the Whitsundays.",
+ "kind": "between",
+ "meta_description": "Stops Between Townsville and Airlie Beach: Ayr, Home Hill, Bowen and more. About 322 km with every stop, each leg mapped with drive times.",
+ "path": "/between/townsville-and-airlie-beach",
+ "plan": {
+  "interests": "Road trip with stops: Ayr, Home Hill, Bowen, Proserpine",
+  "origin": "Townsville",
+  "travel_mode": "drive",
+  "where": "Airlie Beach"
+ },
+ "primary_query": "stops between townsville and airlie beach",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Collinsville",
+   "reason": "detour 172 km off the A-to-B route (limit 69 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 276435,
+  "direct_duration_s": 13423,
+  "distance_m": 321652,
+  "duration_s": 16378,
+  "geometry": [
+   [
+    146.8237,
+    -19.2568
+   ],
+   [
+    146.8411,
+    -19.275
+   ],
+   [
+    146.8448,
+    -19.3304
+   ],
+   [
+    146.8748,
+    -19.3565
+   ],
+   [
+    146.9111,
+    -19.3804
+   ],
+   [
+    147.0201,
+    -19.3948
+   ],
+   [
+    147.0476,
+    -19.4418
+   ],
+   [
+    147.0394,
+    -19.5122
+   ],
+   [
+    147.0718,
+    -19.5249
+   ],
+   [
+    147.1084,
+    -19.5588
+   ],
+   [
+    147.2191,
+    -19.57
+   ],
+   [
+    147.2809,
+    -19.5572
+   ],
+   [
+    147.3333,
+    -19.5718
+   ],
+   [
+    147.3538,
+    -19.5543
+   ],
+   [
+    147.3854,
+    -19.5575
+   ],
+   [
+    147.4047,
+    -19.5756
+   ],
+   [
+    147.3883,
+    -19.6323
+   ],
+   [
+    147.4134,
+    -19.6596
+   ],
+   [
+    147.4305,
+    -19.6931
+   ],
+   [
+    147.5482,
+    -19.813
+   ],
+   [
+    147.6737,
+    -19.8732
+   ],
+   [
+    147.8847,
+    -19.9331
+   ],
+   [
+    147.9897,
+    -19.985
+   ],
+   [
+    148.0452,
+    -19.9649
+   ],
+   [
+    148.0667,
+    -19.9695
+   ],
+   [
+    148.1032,
+    -20.0114
+   ],
+   [
+    148.1245,
+    -20.0075
+   ],
+   [
+    148.1494,
+    -20.0194
+   ],
+   [
+    148.2462,
+    -20.0122
+   ],
+   [
+    148.2274,
+    -20.0108
+   ],
+   [
+    148.2141,
+    -20.029
+   ],
+   [
+    148.2465,
+    -20.0741
+   ],
+   [
+    148.2559,
+    -20.1277
+   ],
+   [
+    148.3137,
+    -20.1538
+   ],
+   [
+    148.4006,
+    -20.2271
+   ],
+   [
+    148.4649,
+    -20.2591
+   ],
+   [
+    148.517,
+    -20.3042
+   ],
+   [
+    148.5468,
+    -20.3086
+   ],
+   [
+    148.556,
+    -20.3628
+   ],
+   [
+    148.586,
+    -20.3932
+   ],
+   [
+    148.5832,
+    -20.4018
+   ],
+   [
+    148.588,
+    -20.3797
+   ],
+   [
+    148.6198,
+    -20.38
+   ],
+   [
+    148.6224,
+    -20.3496
+   ],
+   [
+    148.6455,
+    -20.3428
+   ],
+   [
+    148.6575,
+    -20.3108
+   ],
+   [
+    148.6922,
+    -20.2775
+   ],
+   [
+    148.7143,
+    -20.2662
+   ],
+   [
+    148.7374,
+    -20.2833
+   ],
+   [
+    148.7479,
+    -20.271
+   ],
+   [
+    148.7758,
+    -20.2905
+   ],
+   [
+    148.7908,
+    -20.2884
+   ],
+   [
+    148.7758,
+    -20.2905
+   ],
+   [
+    148.7481,
+    -20.2711
+   ],
+   [
+    148.7422,
+    -20.2836
+   ],
+   [
+    148.7183,
+    -20.2726
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 88988,
+    "duration_s": 4293,
+    "from": "Townsville",
+    "to": "Ayr"
+   },
+   {
+    "distance_m": 11172,
+    "duration_s": 702,
+    "from": "Ayr",
+    "to": "Home Hill"
+   },
+   {
+    "distance_m": 104709,
+    "duration_s": 4979,
+    "from": "Home Hill",
+    "to": "Bowen"
+   },
+   {
+    "distance_m": 67337,
+    "duration_s": 3258,
+    "from": "Bowen",
+    "to": "Proserpine"
+   },
+   {
+    "distance_m": 37321,
+    "duration_s": 2292,
+    "from": "Proserpine",
+    "to": "Shute Harbour"
+   },
+   {
+    "distance_m": 12125,
+    "duration_s": 855,
+    "from": "Shute Harbour",
+    "to": "Airlie Beach"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "townsville-and-airlie-beach",
+ "source_hash": "0ae6f27710295e54",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Townsville, Queensland, 4810, Australia",
+  "label": "Townsville",
+  "lat": -19.25694,
+  "lon": 146.82395,
+  "name": "Townsville",
+  "osm": {
+   "id": 31446304,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Queensland",
+   "detour_m": 812,
+   "geocoded_as": "Ayr, Queensland, Australia",
+   "lat": -19.57586,
+   "lon": 147.40446,
+   "name": "Ayr",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11677008,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A sugar town in the Burdekin district."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 346,
+   "geocoded_as": "Home Hill, Queensland, Australia",
+   "lat": -19.65946,
+   "lon": 147.41359,
+   "name": "Home Hill",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11677009,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A sugar town south of the Burdekin River."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 6633,
+   "geocoded_as": "Bowen, Queensland, 4805, Australia",
+   "lat": -20.01213,
+   "lon": 148.24629,
+   "name": "Bowen",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11677017,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town with beaches and a long history of farming."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 13699,
+   "geocoded_as": "Proserpine, Queensland, Australia",
+   "lat": -20.40181,
+   "lon": 148.58321,
+   "name": "Proserpine",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11677060,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town near the turn-off to Airlie Beach."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 23727,
+   "geocoded_as": "Shute Harbour, Queensland, Australia",
+   "lat": -20.28931,
+   "lon": 148.7904,
+   "name": "Shute Harbour",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 11677052,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A harbour near Airlie Beach with boats to the islands."
+  }
+ ],
+ "suggested_page": "townsville-to-airlie-beach-road-trip",
+ "supporting_queries": [
+  "best stops between townsville and airlie beach",
+  "places to stop between townsville and airlie beach"
+ ],
+ "title": "Stops Between Townsville and Airlie Beach | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:41:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-14T14:41:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

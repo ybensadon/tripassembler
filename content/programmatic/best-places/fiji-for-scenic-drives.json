@@ -1,0 +1,159 @@
+{
+ "best_season": "May to October is drier and cooler. November to April is wetter, with a cyclone risk.",
+ "country": "Fiji",
+ "country_codes": [
+  "fj"
+ ],
+ "criterion": "scenic-drives",
+ "criterion_label": "for scenic drives",
+ "criterion_noun": "scenic drives",
+ "destination": "Fiji",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Coral Coast, Nadi, Suva, Pacific Harbour and Lautoka. Coral Coast comes first: a southern coast road with beaches and resorts.",
+   "question": "What are the best scenic drives in Fiji?"
+  },
+  {
+   "answer": "May to October is drier and cooler. November to April is wetter, with a cyclone risk.",
+   "question": "When is the best time to visit Fiji for scenic drives?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 121 km (75 mi) apart, between Suva and Lautoka. Nadi and Lautoka are the closest pair, about 22 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Fiji?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Fiji plan made for scenic drives, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Fiji for scenic drives?"
+  }
+ ],
+ "h1": "Best Scenic Drives in Fiji",
+ "intro": "Fiji's scenic drives are mostly on Viti Levu, along the coast and into the hills, with villages and beaches along the way.",
+ "kind": "best-places",
+ "meta_description": "Best Scenic Drives in Fiji: Coral Coast, Nadi, Suva and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/fiji-for-scenic-drives",
+ "places": [
+  {
+   "area": "Western",
+   "geocoded_as": "Fiji Hideaway Resort and Spa Coral Coast, Queens Road, Nadroga-Navosa, Western, Fiji",
+   "lat": -18.19659,
+   "lon": 177.6509,
+   "name": "Coral Coast",
+   "osm": {
+    "class": "leisure",
+    "id": 703792203,
+    "kind": "resort",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A southern coast road with beaches and resorts."
+  },
+  {
+   "area": "Western",
+   "geocoded_as": "Nadi, Ba, Western, Fiji",
+   "lat": -17.79927,
+   "lon": 177.41785,
+   "name": "Nadi",
+   "osm": {
+    "class": "place",
+    "id": 1747350047,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A town on the west coast, the usual arrival point and a start for island drives."
+  },
+  {
+   "area": "Central",
+   "geocoded_as": "Suva, Rewa, Central, Fiji",
+   "lat": -18.14159,
+   "lon": 178.44217,
+   "name": "Suva",
+   "osm": {
+    "class": "place",
+    "id": 2289652909,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The capital, with a harbour and hills."
+  },
+  {
+   "area": "Central",
+   "geocoded_as": "Pacific Harbour, Serua, Central, Fiji",
+   "lat": -18.23815,
+   "lon": 178.07633,
+   "name": "Pacific Harbour",
+   "osm": {
+    "class": "place",
+    "id": 2067995636,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A resort area on the south coast."
+  },
+  {
+   "area": "Western",
+   "geocoded_as": "Lautoka, Ba, Western, Fiji",
+   "lat": -17.60461,
+   "lon": 177.44828,
+   "name": "Lautoka",
+   "osm": {
+    "class": "place",
+    "id": 259289305,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A city on the west coast, near sugar fields."
+  }
+ ],
+ "plan": {
+  "where": "Fiji"
+ },
+ "primary_query": "scenic drives in fiji",
+ "query_source": "autocomplete",
+ "region": "Fiji",
+ "rejected_candidates": [
+  {
+   "name": "Nausori Highlands",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Sigatoka Valley",
+   "reason": "not a place (shop=agrarian)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "fiji-for-scenic-drives",
+ "source_hash": "659ccd36b335d4f8",
+ "suggested_page": "best-places-to-visit-in-fiji-for-scenic-drives",
+ "supporting_queries": [],
+ "title": "Best Scenic Drives in Fiji | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T15:01:29+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   -21.9434274,
+   -12.2613866,
+   -180.0,
+   180.0
+  ],
+  "region_query": "Fiji",
+  "status": "verified"
+ }
+}

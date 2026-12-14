@@ -1,0 +1,187 @@
+{
+ "best_season": "December to February is cold, with snow in the mountains and ski resorts open.",
+ "country": "Slovenia",
+ "country_codes": [
+  "si"
+ ],
+ "criterion": "winter",
+ "criterion_label": "in winter",
+ "criterion_noun": "a winter trip",
+ "destination": "Slovenia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Ljubljana, Lake Bled, Kranjska Gora, Bohinj, Maribor, Piran and Postojna Cave. Ljubljana comes first: the capital, with a castle and a riverside centre.",
+   "question": "What are the best places to visit in Slovenia in winter?"
+  },
+  {
+   "answer": "For in winter, start with Ljubljana, Kranjska Gora, Bohinj, Maribor and Piran. Each one is on the map above with a note on why it fits.",
+   "question": "Where to go in Slovenia in winter?"
+  },
+  {
+   "answer": "December to February is cold, with snow in the mountains and ski resorts open.",
+   "question": "What is Slovenia like in winter?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 197 km (122 mi) apart, between Maribor and Piran. Lake Bled and Bohinj are the closest pair, about 16 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Slovenia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Slovenia plan made for a winter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Slovenia in winter?"
+  }
+ ],
+ "h1": "Best Places to Visit in Slovenia in Winter",
+ "intro": "Winter in Slovenia suits Ljubljana's festive streets, Lake Bled in snow and skiing in the Julian Alps.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Slovenia in Winter: Ljubljana, Lake Bled, Kranjska Gora and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/slovenia-in-winter",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Ljubljana, Upravna Enota Ljubljana, 1000, Slovenia",
+   "lat": 46.05003,
+   "lon": 14.50693,
+   "name": "Ljubljana",
+   "osm": {
+    "class": "place",
+    "id": 6968827,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The capital, with a castle and a riverside centre."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Lake Bled, Bled, Slovenia",
+   "lat": 46.36391,
+   "lon": 14.09381,
+   "name": "Lake Bled",
+   "osm": {
+    "class": "water",
+    "id": 646,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A lake with an island church and a castle."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kranjska Gora, Slovenia",
+   "lat": 46.45021,
+   "lon": 13.84341,
+   "name": "Kranjska Gora",
+   "osm": {
+    "class": "boundary",
+    "id": 1675593,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A mountain resort town with skiing."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Bohinj, Slovenia",
+   "lat": 46.30203,
+   "lon": 13.90902,
+   "name": "Bohinj",
+   "osm": {
+    "class": "boundary",
+    "id": 1675775,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A quieter alpine lake area."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Maribor, 2000, Slovenia",
+   "lat": 46.55764,
+   "lon": 15.64559,
+   "name": "Maribor",
+   "osm": {
+    "class": "place",
+    "id": 36667529,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A city with a ski slope on Pohorje."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Piran / Pirano, Upravna enota Piran / Unità amministrativa Pirano, 6630, Slovenia",
+   "lat": 45.52849,
+   "lon": 13.56845,
+   "name": "Piran",
+   "osm": {
+    "class": "place",
+    "id": 29098903,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A coastal town on a peninsula."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Postojna Cave, Pot pastirčka Jakoba, Sovič, Veliki Otok, Postojna, 6230, Slovenia",
+   "lat": 45.78271,
+   "lon": 14.20386,
+   "name": "Postojna Cave",
+   "osm": {
+    "class": "natural",
+    "id": 290383802,
+    "kind": "cave_entrance",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A large cave system with an underground train."
+  }
+ ],
+ "plan": {
+  "when": "Winter",
+  "where": "Slovenia"
+ },
+ "primary_query": "best places to visit in slovenia in winter",
+ "query_source": "autocomplete",
+ "region": "Slovenia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "slovenia-in-winter",
+ "source_hash": "271bd5d60a4b4f26",
+ "suggested_page": "best-places-to-visit-in-slovenia-in-winter",
+ "supporting_queries": [
+  "where to go in slovenia in winter"
+ ],
+ "title": "Best Places to Visit in Slovenia in Winter | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:55:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   45.4214681,
+   46.8766816,
+   13.3754696,
+   16.596705
+  ],
+  "region_query": "Slovenia",
+  "status": "verified"
+ }
+}

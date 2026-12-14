@@ -1,0 +1,418 @@
+{
+ "best_season": "May to October is drier and cooler. November to April is hot and humid, with heavy rain.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Rockhampton, Queensland, 4700, Australia",
+  "label": "Rockhampton",
+  "lat": -23.37821,
+  "lon": 150.51342,
+  "name": "Rockhampton",
+  "osm": {
+   "id": 2014326094,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Mackay, good stops are Sarina, Koumala, Carmila, St Lawrence, Marlborough and The Caves. Sarina comes first: a small coastal town south of Mackay.",
+   "question": "What are the best stops between Mackay and Rockhampton?"
+  },
+  {
+   "answer": "The most direct road route is about 335 km (208 mi), roughly 4 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 386 km (240 mi) and 6 h of driving.",
+   "question": "How long is the drive from Mackay to Rockhampton?"
+  },
+  {
+   "answer": "On this route, St Lawrence is the stop closest to halfway, about 187 km (116 mi) from Mackay by road.",
+   "question": "What is halfway between Mackay and Rockhampton?"
+  },
+  {
+   "answer": "Sarina: A small coastal town south of Mackay. Koumala: A small settlement south of Sarina. Carmila: A small settlement on the highway.",
+   "question": "What is there to see between Mackay and Rockhampton?"
+  },
+  {
+   "answer": "May to October is drier and cooler. November to April is hot and humid, with heavy rain.",
+   "question": "When is the best time to drive from Mackay to Rockhampton?"
+  },
+  {
+   "answer": "Yes. Start from Mackay, set Rockhampton as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Mackay to Rockhampton road trip?"
+  }
+ ],
+ "h1": "Stops Between Mackay and Rockhampton",
+ "intro": "The Bruce Highway between Mackay and Rockhampton runs through sugar and cattle country, with beaches a short detour away.",
+ "kind": "between",
+ "meta_description": "Stops Between Mackay and Rockhampton: Sarina, Koumala, Carmila and more. About 386 km with every stop, each leg mapped with drive times.",
+ "path": "/between/mackay-and-rockhampton",
+ "plan": {
+  "interests": "Road trip with stops: Sarina, Koumala, Carmila, St Lawrence",
+  "origin": "Mackay",
+  "travel_mode": "drive",
+  "where": "Rockhampton"
+ },
+ "primary_query": "stops between mackay and rockhampton",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 334710,
+  "direct_duration_s": 15401,
+  "distance_m": 386023,
+  "duration_s": 21547,
+  "geometry": [
+   [
+    149.1865,
+    -21.1423
+   ],
+   [
+    149.1536,
+    -21.167
+   ],
+   [
+    149.1388,
+    -21.2695
+   ],
+   [
+    149.189,
+    -21.3132
+   ],
+   [
+    149.2108,
+    -21.4029
+   ],
+   [
+    149.1658,
+    -21.4161
+   ],
+   [
+    149.1646,
+    -21.4359
+   ],
+   [
+    149.1658,
+    -21.4161
+   ],
+   [
+    149.2108,
+    -21.4029
+   ],
+   [
+    149.2278,
+    -21.589
+   ],
+   [
+    149.2817,
+    -21.6212
+   ],
+   [
+    149.3642,
+    -21.7166
+   ],
+   [
+    149.3685,
+    -21.8834
+   ],
+   [
+    149.358,
+    -21.9007
+   ],
+   [
+    149.3769,
+    -21.8776
+   ],
+   [
+    149.4061,
+    -21.9043
+   ],
+   [
+    149.5345,
+    -22.1194
+   ],
+   [
+    149.4818,
+    -22.249
+   ],
+   [
+    149.4757,
+    -22.3615
+   ],
+   [
+    149.4552,
+    -22.3711
+   ],
+   [
+    149.3988,
+    -22.3235
+   ],
+   [
+    149.4693,
+    -22.3721
+   ],
+   [
+    149.4623,
+    -22.4136
+   ],
+   [
+    149.5239,
+    -22.5166
+   ],
+   [
+    149.548,
+    -22.6321
+   ],
+   [
+    149.6874,
+    -22.7222
+   ],
+   [
+    149.7731,
+    -22.7444
+   ],
+   [
+    149.8136,
+    -22.7896
+   ],
+   [
+    149.855,
+    -22.8181
+   ],
+   [
+    149.9559,
+    -22.8318
+   ],
+   [
+    150.0486,
+    -22.8964
+   ],
+   [
+    150.0798,
+    -22.8795
+   ],
+   [
+    150.1161,
+    -22.8901
+   ],
+   [
+    150.2191,
+    -22.9638
+   ],
+   [
+    150.2785,
+    -23.0962
+   ],
+   [
+    150.363,
+    -23.1353
+   ],
+   [
+    150.4018,
+    -23.1295
+   ],
+   [
+    150.4636,
+    -23.174
+   ],
+   [
+    150.5095,
+    -23.2789
+   ],
+   [
+    150.5133,
+    -23.3782
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 41908,
+    "duration_s": 2230,
+    "from": "Mackay",
+    "to": "Sarina"
+   },
+   {
+    "distance_m": 40304,
+    "duration_s": 2544,
+    "from": "Sarina",
+    "to": "Koumala"
+   },
+   {
+    "distance_m": 35835,
+    "duration_s": 1891,
+    "from": "Koumala",
+    "to": "Carmila"
+   },
+   {
+    "distance_m": 69382,
+    "duration_s": 3678,
+    "from": "Carmila",
+    "to": "St Lawrence"
+   },
+   {
+    "distance_m": 82056,
+    "duration_s": 5395,
+    "from": "St Lawrence",
+    "to": "Marlborough"
+   },
+   {
+    "distance_m": 91514,
+    "duration_s": 4353,
+    "from": "Marlborough",
+    "to": "The Caves"
+   },
+   {
+    "distance_m": 25024,
+    "duration_s": 1456,
+    "from": "The Caves",
+    "to": "Rockhampton"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "mackay-and-rockhampton",
+ "source_hash": "17b5d054714cf970",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Mackay, Queensland, 4740, Australia",
+  "label": "Mackay",
+  "lat": -21.14196,
+  "lon": 149.18651,
+  "name": "Mackay",
+  "osm": {
+   "id": 1875557678,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Queensland",
+   "detour_m": 17918,
+   "geocoded_as": "Sarina, Queensland, 4737, Australia",
+   "lat": -21.43581,
+   "lon": 149.16459,
+   "name": "Sarina",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11676598,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small coastal town south of Mackay."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 3768,
+   "geocoded_as": "Koumala, Queensland, 4738, Australia",
+   "lat": -21.62254,
+   "lon": 149.28149,
+   "name": "Koumala",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11676587,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small settlement south of Sarina."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 6856,
+   "geocoded_as": "Carmila, Queensland, 4739, Australia",
+   "lat": -21.88021,
+   "lon": 149.3635,
+   "name": "Carmila",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11677512,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small settlement on the highway."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 19137,
+   "geocoded_as": "St Lawrence, Queensland, Australia",
+   "lat": -22.37138,
+   "lon": 149.4551,
+   "name": "St Lawrence",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11677515,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town near the coast."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 0,
+   "geocoded_as": "Marlborough, Queensland, Australia",
+   "lat": -22.78966,
+   "lon": 149.81351,
+   "name": "Marlborough",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 11677517,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town in cattle country."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 3635,
+   "geocoded_as": "The Caves, Queensland, Australia",
+   "lat": -23.17507,
+   "lon": 150.46553,
+   "name": "The Caves",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 11676472,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small village north of Rockhampton, named for limestone caves."
+  }
+ ],
+ "suggested_page": "mackay-to-rockhampton-road-trip",
+ "supporting_queries": [
+  "places to stop between mackay and rockhampton",
+  "where to stop between mackay and rockhampton"
+ ],
+ "title": "Stops Between Mackay and Rockhampton | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:42:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-14T14:42:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

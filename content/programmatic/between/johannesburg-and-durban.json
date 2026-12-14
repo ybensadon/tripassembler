@@ -1,0 +1,363 @@
+{
+ "best_season": "May to September is dry and mild. Summer brings afternoon thunderstorms.",
+ "country": "South Africa",
+ "country_codes": [
+  "za"
+ ],
+ "end": {
+  "country_code": "za",
+  "geocoded_as": "Durban, eThekwini Metropolitan Municipality, KwaZulu-Natal, 4057, South Africa",
+  "label": "Durban",
+  "lat": -29.86181,
+  "lon": 31.00991,
+  "name": "Durban",
+  "osm": {
+   "id": 27564996,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Johannesburg, good stops are Heidelberg, Villiers, Harrismith, Van Reenen, Ladysmith and Estcourt. Heidelberg comes first: a small town south-east of Johannesburg.",
+   "question": "What are the best stops between Johannesburg and Durban?"
+  },
+  {
+   "answer": "The most direct road route is about 568 km (353 mi), roughly 6 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 621 km (386 mi) and 7 h 35 min of driving.",
+   "question": "How long is the drive from Johannesburg to Durban?"
+  },
+  {
+   "answer": "On this route, Van Reenen is the stop closest to halfway, about 308 km (192 mi) from Johannesburg by road.",
+   "question": "What is halfway between Johannesburg and Durban?"
+  },
+  {
+   "answer": "The route on this page runs Johannesburg, Heidelberg, Villiers, Harrismith, Van Reenen, Ladysmith, Estcourt, then Durban, about 621 km (386 mi) in total.",
+   "question": "What is the route from Johannesburg to Durban?"
+  },
+  {
+   "answer": "Heidelberg: A small town south-east of Johannesburg. Villiers: A small town on the Vaal River. Harrismith: A town in the Free State near the mountains.",
+   "question": "What is there to see between Johannesburg and Durban?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Johannesburg to Durban into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Johannesburg to Durban road trip?"
+  }
+ ],
+ "h1": "Stops Between Johannesburg and Durban",
+ "intro": "The N3 from Johannesburg to Durban crosses the highveld and the Drakensberg foothills before dropping to the KwaZulu-Natal coast.",
+ "kind": "between",
+ "meta_description": "Stops Between Johannesburg and Durban: Heidelberg, Villiers, Harrismith and more. About 621 km with every stop, each leg mapped with drive times.",
+ "path": "/between/johannesburg-and-durban",
+ "plan": {
+  "interests": "Road trip with stops: Heidelberg, Villiers, Harrismith, Van Reenen",
+  "origin": "Johannesburg",
+  "travel_mode": "drive",
+  "where": "Durban"
+ },
+ "primary_query": "stops between johannesburg and durban",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 567524,
+  "direct_duration_s": 23371,
+  "distance_m": 620600,
+  "duration_s": 27157,
+  "geometry": [
+   [
+    28.0497,
+    -26.2046
+   ],
+   [
+    28.1361,
+    -26.2118
+   ],
+   [
+    28.1566,
+    -26.2944
+   ],
+   [
+    28.3591,
+    -26.4972
+   ],
+   [
+    28.4012,
+    -26.7025
+   ],
+   [
+    28.6007,
+    -27.0299
+   ],
+   [
+    28.7599,
+    -27.2717
+   ],
+   [
+    28.8434,
+    -27.5771
+   ],
+   [
+    28.9509,
+    -27.7375
+   ],
+   [
+    28.9888,
+    -28.0088
+   ],
+   [
+    29.1333,
+    -28.2784
+   ],
+   [
+    29.3804,
+    -28.3744
+   ],
+   [
+    29.4118,
+    -28.4196
+   ],
+   [
+    29.5584,
+    -28.4538
+   ],
+   [
+    29.6099,
+    -28.5874
+   ],
+   [
+    29.782,
+    -28.5582
+   ],
+   [
+    29.6099,
+    -28.5874
+   ],
+   [
+    29.6135,
+    -28.6251
+   ],
+   [
+    29.8227,
+    -29.0223
+   ],
+   [
+    29.868,
+    -29.0103
+   ],
+   [
+    30.1813,
+    -29.4714
+   ],
+   [
+    30.3935,
+    -29.5885
+   ],
+   [
+    30.5032,
+    -29.7243
+   ],
+   [
+    30.649,
+    -29.7368
+   ],
+   [
+    30.7824,
+    -29.8233
+   ],
+   [
+    31.0098,
+    -29.862
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 53820,
+    "duration_s": 2290,
+    "from": "Johannesburg",
+    "to": "Heidelberg"
+   },
+   {
+    "distance_m": 69075,
+    "duration_s": 2935,
+    "from": "Heidelberg",
+    "to": "Villiers"
+   },
+   {
+    "distance_m": 153700,
+    "duration_s": 6683,
+    "from": "Villiers",
+    "to": "Harrismith"
+   },
+   {
+    "distance_m": 31708,
+    "duration_s": 1520,
+    "from": "Harrismith",
+    "to": "Van Reenen"
+   },
+   {
+    "distance_m": 61278,
+    "duration_s": 3031,
+    "from": "Van Reenen",
+    "to": "Ladysmith"
+   },
+   {
+    "distance_m": 79342,
+    "duration_s": 3347,
+    "from": "Ladysmith",
+    "to": "Estcourt"
+   },
+   {
+    "distance_m": 171676,
+    "duration_s": 7352,
+    "from": "Estcourt",
+    "to": "Durban"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "johannesburg-and-durban",
+ "source_hash": "7daa631787c44e2b",
+ "start": {
+  "country_code": "za",
+  "geocoded_as": "Johannesburg, City of Johannesburg Metropolitan Municipality, Gauteng, 2001, South Africa",
+  "label": "Johannesburg",
+  "lat": -26.205,
+  "lon": 28.04972,
+  "name": "Johannesburg",
+  "osm": {
+   "id": 261833893,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Gauteng",
+   "detour_m": 3686,
+   "geocoded_as": "Heidelberg, Lesedi Local Municipality, Sedibeng District Municipality, Gauteng, 6800, South Africa",
+   "lat": -26.49722,
+   "lon": 28.35917,
+   "name": "Heidelberg",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 262720504,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town south-east of Johannesburg."
+  },
+  {
+   "area": "Free State",
+   "detour_m": 2582,
+   "geocoded_as": "Villiers, Mafube Local Municipality, Fezile Dabi District Municipality, Free State, 9840, South Africa",
+   "lat": -27.02972,
+   "lon": 28.60083,
+   "name": "Villiers",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 262722412,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town on the Vaal River."
+  },
+  {
+   "area": "Free State",
+   "detour_m": 0,
+   "geocoded_as": "iNtabazwe, Harrismith, Maluti-a-Phofung Ward 22, Maluti-a-Phofung Local Municipality, Thabo Mofutsanyana District Municipality, Free State, 9880, South Africa",
+   "lat": -28.27842,
+   "lon": 29.13324,
+   "name": "Harrismith",
+   "order": 3,
+   "osm": {
+    "class": "landuse",
+    "id": 159479666,
+    "kind": "residential",
+    "type": "way"
+   },
+   "why": "A town in the Free State near the mountains."
+  },
+  {
+   "area": "KwaZulu-Natal",
+   "detour_m": 2865,
+   "geocoded_as": "Van Reenen, Alfred Duma Local Municipality, Uthukela District Municipality, KwaZulu-Natal, South Africa",
+   "lat": -28.37432,
+   "lon": 29.38046,
+   "name": "Van Reenen",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 262718201,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A small settlement at a mountain pass."
+  },
+  {
+   "area": "KwaZulu-Natal",
+   "detour_m": 38753,
+   "geocoded_as": "uMnambithi, Alfred Duma Local Municipality, Uthukela District Municipality, KwaZulu-Natal, 3058, South Africa",
+   "lat": -28.55802,
+   "lon": 29.78169,
+   "name": "Ladysmith",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 51745922,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A town with Anglo-Boer War history."
+  },
+  {
+   "area": "KwaZulu-Natal",
+   "detour_m": 5612,
+   "geocoded_as": "Estcourt, Umtshezi Local Municipality, Uthukela District Municipality, KwaZulu-Natal, South Africa",
+   "lat": -29.01028,
+   "lon": 29.86861,
+   "name": "Estcourt",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 95831525,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town in the KwaZulu-Natal midlands."
+  }
+ ],
+ "suggested_page": "johannesburg-to-durban-road-trip",
+ "supporting_queries": [
+  "scenic route from johannesburg to durban",
+  "where to stop between johannesburg and durban",
+  "road trip from johannesburg to durban"
+ ],
+ "title": "Stops Between Johannesburg and Durban | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-14T14:52:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-14T14:53:04+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
