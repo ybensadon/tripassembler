@@ -456,13 +456,47 @@ def sentence_case(h1, proper):
     return s[0].upper() + s[1:]
 
 
-def trim_desc(parts, limit=158):
+def trim_desc(parts, limit=155):
     text = ''
     for p in parts:
         cand = (text + ' ' + p).strip()
         if len(cand) > limit: break
         text = cand
-    return text
+    return trim_meta(text, limit)
+
+
+def trim_meta(text, limit=155):
+    text = ' '.join((text or '').split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit + 1]
+    if ' ' in cut:
+        cut = cut.rsplit(' ', 1)[0]
+    return cut.rstrip(' ,;:-')
+
+
+def fit_title(h1):
+    """Keep the brand suffix only when the whole title still fits in 60 characters."""
+    suffix = ' | TripAssembler'
+    if len(h1) + len(suffix) <= 60:
+        return h1 + suffix
+    return h1
+
+
+def _article(h1):
+    sys.path.insert(0, REPO)
+    import programmatic
+    return programmatic.with_article_text(h1)
+
+
+def _redirect_blocklist():
+    path = os.path.join(DATA, 'redirects.json')
+    try:
+        with open(path, encoding='utf-8') as handle:
+            data = json.load(handle) or {}
+    except (OSError, ValueError):
+        return set()
+    return {str(key) for key in data if str(key).startswith('/')}
 
 
 def lead(why):
@@ -491,7 +525,7 @@ def page_best_places(t, v):
     dest = t['destination']; country = t['country']
     noun, label_fallback, plan = crit_info(t['criteria'])
     noun = t.get('noun') or noun
-    h1 = t['h1']
+    h1 = _article(t['h1'])
     tail = re.split(re.escape(dest), h1, flags=re.I)[-1].strip() if re.search(re.escape(dest), h1, flags=re.I) else ''
     label = t.get('label') or (fix_months(tail.lower()) if tail else label_fallback)
     proper = [dest, country, t.get('region') or '']
@@ -533,7 +567,7 @@ def page_best_places(t, v):
                      'answer': f"As the crow flies, the places on this list are at most {round(far[0]):,} km ({round(far[0] / 1.609344):,} mi) apart, between {far[1]} and {far[2]}. {near[1]} and {near[2]} are the closest pair, about {max(1, round(near[0])):,} km apart, so they fit well on the same day or two."})
     faqs.append({'question': f"Can TripAssembler plan a trip to {phrase}?",
                  'answer': f"Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom {dest} plan made for {noun}, with places to stay and each day laid out."})
-    title = f"{h1} | TripAssembler"
+    title = fit_title(h1)
     desc = trim_desc([f"{h1}: {', '.join(names[:3])} and more,", "with why each one fits, a map with every place, and when to go."])
     if not desc.endswith('go.'):
         desc = trim_desc([f"{h1}: {', '.join(names[:2])} and more,", "with why each fits, a map and when to go."])
@@ -562,7 +596,7 @@ def page_between(t, v):
     sa, sb = slugify(A), slugify(B)
     slug = f"{x}-and-{y}"
     if sa.startswith(y) or sb.startswith(x): slug = f"{y}-and-{x}"
-    h1 = t['h1']
+    h1 = _article(t['h1'])
     reasons = list(v['reasons'])
     if len(stops) < MIN_STOPS:
         reasons.append(f"only {len(stops)} stops matched near the route (minimum {MIN_STOPS})")
@@ -621,7 +655,7 @@ def page_between(t, v):
     if not any('plan' in f['question'].lower() for f in faqs):
         faqs.append({'question': f"Can TripAssembler plan my {A} to {B} road trip?",
                      'answer': f"Yes. Start from {A}, set {B} as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out."})
-    title = f"{h1} | TripAssembler"
+    title = fit_title(h1)
     if route:
         desc = trim_desc([f"{h1}: {', '.join(names[:3])} and more.", f"About {km(route['distance_m']):,} km with every stop,", "each leg mapped with drive times."])
     else:
@@ -652,7 +686,7 @@ def page_stay(t, v, hotels, hotel_rejected):
     noun, label, plan = crit_info(t['criteria'])
     noun = t.get('noun') or noun
     label = t.get('label') or label
-    h1 = t['h1']
+    h1 = _article(t['h1'])
     where = dest if dest == country or not country or country == 'Multi-country' else f"{dest}, {country}"
     plan = dict(plan, where=where)
     areas = []
@@ -693,7 +727,7 @@ def page_stay(t, v, hotels, hotel_rejected):
     faqs.append({'question': f"When is the best time to visit {dest}?", 'answer': t['season']})
     faqs.append({'question': f"Can TripAssembler plan a trip to {dest}?",
                  'answer': f"Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom {dest} plan made for {noun}, with places to stay and each day laid out."})
-    title = f"{h1} | TripAssembler"
+    title = fit_title(h1)
     end = "with why each area fits, a map and example hotels." if hotels else "with why each area fits, a map and when to go."
     desc = trim_desc([f"{h1}: {', '.join(names[:3])} and more,", end])
     if not desc.endswith('.'):
@@ -801,6 +835,16 @@ def main(argv=None):
                 # Nothing survived the gate: no page at all (not even a noindex one), just the report.
                 not_written.append({'path': page['path'], 'reasons': page['verification']['reasons']})
                 continue
+            if page['path'] in _redirect_blocklist():
+                not_written.append({'path': page['path'], 'reasons': ['redirected; do not recreate']})
+                continue
+            if fresh and not existing and page.get('kind') == 'best-places':
+                sys.path.insert(0, REPO)
+                import programmatic
+                overlap = programmatic.list_overlap(page, programmatic.pages('best-places'))
+                if overlap:
+                    not_written.append({'path': page['path'], 'reasons': [f'overlaps {overlap} (Jaccard >= 0.80)']})
+                    continue
             out_files[(kind, slug)] = page
     finally:
         net.save()

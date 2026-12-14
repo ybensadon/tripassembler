@@ -62,8 +62,12 @@ class PlaceDataTests(unittest.TestCase):
         for place in programmatic.places():
             mentions = programmatic.live_mentions(place)
             with self.subTest(place=place["slug"]):
-                self.assertGreaterEqual(len(mentions), programmatic.PLACE_MIN_MENTIONS)
-                self.assertGreaterEqual(len([m for m in mentions if m["why"]]), programmatic.PLACE_MIN_BLURBS)
+                # A place that was on enough pages before a merge stays up with one mention.
+                if programmatic._grandfathered(place):
+                    self.assertGreaterEqual(len(mentions), 1)
+                else:
+                    self.assertGreaterEqual(len(mentions), programmatic.PLACE_MIN_MENTIONS)
+                    self.assertGreaterEqual(len([m for m in mentions if m["why"]]), programmatic.PLACE_MIN_BLURBS)
                 self.assertGreaterEqual(len(programmatic.nearby_places(place)), programmatic.PLACE_MIN_NEARBY)
                 self.assertTrue(place["towns"] or any(a.get("drive_s") for a in place["airports"]))
                 for km, other in programmatic.nearby_places(place):
@@ -90,6 +94,13 @@ class PlacePageTests(unittest.TestCase):
         cls.indexable = programmatic.places()
         cls.thin = [p for p in programmatic.places(indexable_only=False) if not programmatic.place_indexable(p)]
         cls.sample = max(cls.indexable, key=lambda p: len(programmatic.live_mentions(p)))
+
+    def test_place_titles_and_metas_fit(self):
+        import app
+        for place in programmatic.places(indexable_only=False):
+            with self.subTest(place=place["slug"]):
+                self.assertLessEqual(len(app._place_title(place)), 60)
+                self.assertLessEqual(len(app._place_meta(place)), 155)
 
     def test_place_page_content_schema_and_cta(self):
         place = self.sample
@@ -266,7 +277,7 @@ class StayPlaceLinkTests(unittest.TestCase):
             guides = set(hrefs(guides_section(self.client.get(page["path"]).text)))
             with self.subTest(stay=page["slug"]):
                 self.assertFalse(guides & thin)
-        nicaragua = next(p for p in programmatic.pages("where-to-stay") if p["slug"] == "nicaragua-with-kids")
+        nicaragua = programmatic.get("where-to-stay", "nicaragua-with-kids")
         self.assertNotIn("/places/granada", [path for path, _ in programmatic.stay_place_links(nicaragua)])
 
 

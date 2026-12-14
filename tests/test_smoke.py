@@ -2169,6 +2169,7 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn("original artwork", credits.text)
 
     def test_destination_hubs_about_privacy_and_redirects(self):
+        import trip_seo
 
         index = self.client.get("/destinations")
         self.assertEqual(index.status_code, 200)
@@ -2184,7 +2185,7 @@ class SmokeTests(unittest.TestCase):
             page = self.client.get(f"/destinations/{token}")
             self.assertEqual(page.status_code, 200, token)
             display = groups[token]["display"]
-            self.assertIn(f"{display} Itineraries &amp; Where to Stay", page.text)
+            self.assertIn(html.escape(trip_seo.hub_page_title(display)), page.text)
             self.assertIn("BreadcrumbList", page.text)
             self.assertIn("ItemList", page.text)
             self.assertIn('href="/destinations"', page.text)

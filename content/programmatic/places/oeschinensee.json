@@ -33,6 +33,12 @@
  ],
  "area": "Bern",
  "country": "Switzerland",
+ "faqs": [
+  {
+   "answer": "Bern Airport (BRN) is the closest, about 55 min by road.",
+   "question": "What is the closest airport to Oeschinensee?"
+  }
+ ],
  "kind": "places",
  "lat": 46.4985,
  "lon": 7.72684,
@@ -61,6 +67,13 @@
   "way:4806832"
  ],
  "path": "/places/oeschinensee",
+ "see_also": [
+  {
+   "anchor": "Switzerland for first timers",
+   "sentence": "Interlaken, on our {link} list, is about 50 min by road from here.",
+   "to": "/best-places/switzerland-for-first-timers"
+  }
+ ],
  "slug": "oeschinensee",
  "sources": {
   "airports": "OurAirports (public domain): large and medium airports with scheduled service",
