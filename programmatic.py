@@ -26,7 +26,100 @@ MIN_STOPS = 4
 MIN_AREAS = 4
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
+# Search title and meta limits already used for these pages.
+META_LIMIT = 155
+TITLE_LIMIT = 60
+TITLE_SUFFIX = " | TripAssembler"
+# A cut that stops on one of these is still mid-sentence ("…and when to", "…with drive").
+DANGLING_META_WORDS = frozenset({"to", "with", "and", "drive"})
+
 _cache = {"stamp": None, "pages": None}
+
+
+def _norm(text):
+    return " ".join(str(text or "").split())
+
+
+def _last_word(text):
+    words = re.findall(r"[A-Za-z0-9']+", text or "")
+    return words[-1].lower() if words else ""
+
+
+def meta_is_complete(text, limit=META_LIMIT):
+    """A meta that ends on a finished sentence and stays within the limit."""
+    text = _norm(text)
+    return bool(text) and len(text) <= limit and text[-1] in ".!?" and _last_word(text) not in DANGLING_META_WORDS
+
+
+def fit_meta(variants, limit=META_LIMIT):
+    """First complete sentence variant that fits. Never cuts mid-sentence or mid-word."""
+    for raw in variants or []:
+        text = _norm(raw)
+        if meta_is_complete(text, limit):
+            return text
+    return ""
+
+
+def fit_document_title(heading, extra="", limit=TITLE_LIMIT):
+    """Original heading, plus the brand suffix only when the whole title fits.
+
+    The heading is never shortened or reworded to make room for the brand.
+    `extra` is an existing page suffix such as ", Page 2", kept in full.
+    When the heading itself is already over the limit, it is returned unchanged.
+    """
+    text = _norm(heading) + (extra or "")
+    branded = text + TITLE_SUFFIX
+    if len(branded) <= limit:
+        return branded
+    return text
+
+
+def _name_lead(h1, names, count, comma):
+    shown = ", ".join(names[:count])
+    return f"{h1}: {shown} and more" + ("," if comma else ".")
+
+
+def compose_list_meta(kind, h1, names, distance_m=None, hotels=False, limit=META_LIMIT):
+    """Meta for a best-places, between or where-to-stay page.
+
+    The full template is used when it fits. Otherwise a shorter complete sentence:
+    fewer example places, or the last clause dropped, still ending with a period.
+    """
+    names = [name for name in (names or []) if name]
+    variants = []
+
+    def counts(builder):
+        for count in (3, 2, 1):
+            if len(names) >= count:
+                variants.append(builder(count))
+
+    if kind == "between":
+        if distance_m is not None:
+            km = f"{round(distance_m / 1000):,}"
+            counts(lambda n: f"{_name_lead(h1, names, n, False)} About {km} km with every stop, each leg mapped with drive times.")
+            counts(lambda n: f"{_name_lead(h1, names, n, False)} About {km} km with every stop.")
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} mapped in order.")
+    elif kind == "where-to-stay":
+        tail = "with why each area fits, a map and example hotels." if hotels else "with why each area fits, a map and when to go."
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} {tail}")
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} with why each fits and a map.")
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} with a map.")
+    else:
+        counts(lambda n: (
+            f"{_name_lead(h1, names, n, True)} with why each one fits, a map with every place, and when to go."
+            if n >= 3 else
+            f"{_name_lead(h1, names, n, True)} with why each fits, a map and when to go."
+        ))
+        counts(lambda n: (
+            f"{_name_lead(h1, names, n, True)} with why each one fits, a map with every place."
+            if n >= 3 else
+            f"{_name_lead(h1, names, n, True)} with why each fits and a map."
+        ))
+        counts(lambda n: f"{_name_lead(h1, names, n, True)} with a map.")
+    if names:
+        variants.append(f"{h1}: {names[0]} and more.")
+    variants.append(f"{h1}.")
+    return fit_meta(variants, limit)
 
 
 def _stamp():

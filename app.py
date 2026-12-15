@@ -9877,20 +9877,9 @@ def render_programmatic_index(kind):
             f'<h2 id="more-lists">More {_PG_NOUN[kind]}s</h2>'
             + _pg_link_list([(p["path"], p["h1"]) for p in sorted(loose, key=lambda p: p["h1"].lower())], "planner-links pg-hub-list")
         )
-    if kind == "where-to-stay":
-        title = "Where to Stay: Best Areas by Trip Style | TripAssembler"
-        heading = "Where to Stay, by Trip Style"
-        lede = ("The best areas and neighbourhoods to stay in, for first visits, families, couples and more, "
-                "each with why it fits and a map. Browse by trip style or by country.")
-    elif kind == "best-places":
-        title = "Best Places to Visit by Trip Style | TripAssembler"
-        heading = "Best Places to Visit by Trip Style"
-        lede = ("Ranked places for hiking, couples, kids, beaches, winter and more, each with why it fits "
-                "and a map of every place. Browse by trip style or by country.")
-    else:
-        title = "Road Trip Stops Between Cities | TripAssembler"
-        heading = "Road Trip Stops Between Cities"
-        lede = "Stops between two places, in driving order, with the distance and drive time for every leg. Browse by country."
+    title = pg_index_title(kind)
+    heading, lede = _pg_index_copy(kind)
+    meta = pg_index_meta(kind)
     listed = [programmatic.hub_link(h) for h in style_hubs + country_hubs] + [(p["path"], p["h1"]) for p in loose]
     items = [
         {"@type": "ListItem", "position": index, "name": label, "url": BASE_URL + path}
@@ -9911,7 +9900,7 @@ def render_programmatic_index(kind):
         + "</article></div>"
     )
     head = (
-        _share_head(title, lede, url)
+        _share_head(title, meta, url)
         + _json_ld_script({"@context": "https://schema.org", "@type": "ItemList", "name": heading,
                            "numberOfItems": len(items), "itemListElement": items})
         + breadcrumb_script(crumbs)
@@ -9921,6 +9910,76 @@ def render_programmatic_index(kind):
 
 
 _PG_NOUN = {"best-places": "list", "between": "route", "where-to-stay": "guide"}
+
+
+def _pg_index_copy(kind):
+    if kind == "where-to-stay":
+        heading = "Where to Stay, by Trip Style"
+        lede = ("The best areas and neighbourhoods to stay in, for first visits, families, couples and more, "
+                "each with why it fits and a map. Browse by trip style or by country.")
+    elif kind == "best-places":
+        heading = "Best Places to Visit by Trip Style"
+        lede = ("Ranked places for hiking, couples, kids, beaches, winter and more, each with why it fits "
+                "and a map of every place. Browse by trip style or by country.")
+    else:
+        heading = "Road Trip Stops Between Cities"
+        lede = "Stops between two places, in driving order, with the distance and drive time for every leg. Browse by country."
+    return heading, lede
+
+
+def pg_index_title(kind):
+    if kind == "where-to-stay":
+        heading = "Where to Stay: Best Areas by Trip Style"
+    elif kind == "best-places":
+        heading = "Best Places to Visit by Trip Style"
+    else:
+        heading = "Road Trip Stops Between Cities"
+    return programmatic.fit_document_title(heading)
+
+
+def pg_index_meta(kind):
+    """Index meta. The visible lede stays as written; the meta drops a sentence when that lede is over the limit."""
+    _heading, lede = _pg_index_copy(kind)
+    shorter = lede.rsplit(". ", 1)[0] + "." if ". " in lede else lede
+    return programmatic.fit_meta([lede, shorter])
+
+
+def places_hub_title():
+    return programmatic.fit_document_title("Places to Visit: When to Go and How to Get There")
+
+
+def places_hub_meta():
+    count = len(programmatic.places())
+    full = (f"{count} places from our best-places lists and road trips, each with the best time to visit, "
+            "nearest airports, road times and places to pair it with.")
+    short = f"{count} places from our lists and road trips, with the best time to visit, airports and road times."
+    return programmatic.fit_meta([full, short])
+
+
+def pg_hub_title(hub, number=1):
+    extra = f", Page {number}" if number > 1 else ""
+    return programmatic.fit_document_title(hub["title"], extra=extra)
+
+
+def pg_hub_meta(hub):
+    kind = hub["kind"]
+    count = len(hub["children"])
+    noun = _PG_NOUN[kind]
+    if kind == "where-to-stay":
+        if hub["type"] == "criterion":
+            lede = (f"{count} {noun}{'' if count == 1 else 's'} to the best areas to stay "
+                    f"{hub['tail'][0].lower() + hub['tail'][1:]}, each with why every area fits and a map.")
+        else:
+            lede = f"{count} {noun}{'' if count == 1 else 's'} to the best areas to stay in {hub['crumb']}, by trip style, each with a map."
+    elif hub["type"] == "criterion":
+        lede = (f"{count} ranked {noun}{'' if count == 1 else 's'} of places {hub['tail'][0].lower() + hub['tail'][1:]}, "
+                "each with why every place fits and a map.")
+    elif kind == "best-places":
+        lede = f"{count} ranked {noun}{'' if count == 1 else 's'} for {hub['crumb']}, by trip style, each with a map of every place."
+    else:
+        lede = f"{count} {noun}{'' if count == 1 else 's'} with stops in driving order, the distance and drive time for every leg."
+    shorter = lede.rsplit(". ", 1)[0] + "." if ". " in lede else lede
+    return programmatic.fit_meta([lede, shorter])
 
 
 def _pg_pager(hub, number):
@@ -9944,22 +10003,9 @@ def render_pg_hub(hub, number=1):
     size = programmatic.HUB_PAGE_SIZE
     children = hub["children"][(number - 1) * size:number * size]
     heading = hub["heading"][0].upper() + hub["heading"][1:]
-    title = hub["title"] + (f", Page {number}" if number > 1 else "") + " | TripAssembler"
+    title = pg_hub_title(hub, number)
     count = len(hub["children"])
-    noun = _PG_NOUN[kind]
-    if kind == "where-to-stay":
-        if hub["type"] == "criterion":
-            lede = (f"{count} {noun}{'' if count == 1 else 's'} to the best areas to stay "
-                    f"{hub['tail'][0].lower() + hub['tail'][1:]}, each with why every area fits and a map.")
-        else:
-            lede = f"{count} {noun}{'' if count == 1 else 's'} to the best areas to stay in {hub['crumb']}, by trip style, each with a map."
-    elif hub["type"] == "criterion":
-        lede = (f"{count} ranked {noun}{'' if count == 1 else 's'} of places {hub['tail'][0].lower() + hub['tail'][1:]}, "
-                "each with why every place fits and a map.")
-    elif kind == "best-places":
-        lede = f"{count} ranked {noun}{'' if count == 1 else 's'} for {hub['crumb']}, by trip style, each with a map of every place."
-    else:
-        lede = f"{count} {noun}{'' if count == 1 else 's'} with stops in driving order, the distance and drive time for every leg."
+    lede = pg_hub_meta(hub)
     if kind == "between":
         rows = [(p["path"], p["h1"]) for p in children]
     else:
@@ -10165,7 +10211,7 @@ def _place_title(place):
     if len(title) > 60 and name:
         short = "Nearest Airport" if has_airport else "How to Get There"
         title = f"{name}: {short}"
-    return _trim_words(title, 60)
+    return title
 
 
 def _place_meta(place):
@@ -10177,11 +10223,15 @@ def _place_meta(place):
     where = ", ".join(bit for bit in (name, country) if bit)
     codes = [a.get("iata") for a in (place.get("airports") or []) if a.get("iata")][:3]
     if codes:
-        text = (f"{where}: nearest airports ({', '.join(codes)}), road times, "
+        full = (f"{where}: nearest airports ({', '.join(codes)}), road times, "
                 "the best time to visit and places to pair it with.")
+        short = f"{where}: nearest airports ({', '.join(codes)}), road times and the best time to visit."
+        shorter = f"{name}: nearest airports, road times and when to go."
     else:
-        text = f"{where}: road times, the best time to visit and places to pair it with."
-    return _trim_words(text, 155)
+        full = f"{where}: road times, the best time to visit and places to pair it with."
+        short = f"{where}: road times and the best time to visit."
+        shorter = f"{name}: road times and when to go."
+    return programmatic.fit_meta([full, short, shorter, f"{name}: when to go and how to get there."])
 
 
 def _place_points(place):
@@ -10337,10 +10387,8 @@ def render_places_hub():
         + _pg_link_list(sorted(items, key=lambda pair: pair[1].lower()), "planner-links pg-hub-list")
         for country, items in sorted(by_country.items())
     )
-    count = sum(len(items) for items in by_country.values())
-    title = "Places to Visit: When to Go and How to Get There | TripAssembler"
-    desc = (f"{count} places from our best-places lists and road trips, each with the best time to visit, "
-            "nearest airports, road times and places to pair it with.")[:160]
+    title = places_hub_title()
+    desc = places_hub_meta()
     body = (
         '<section class="text-hero"><div class="wrap">'
         + breadcrumb_nav_from(crumbs)
