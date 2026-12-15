@@ -10211,9 +10211,7 @@ def _place_title(place):
     if len(title) > 60 and name:
         short = "Nearest Airport" if has_airport else "How to Get There"
         title = f"{name}: {short}"
-    if len(title) <= 60:
-        return title
-    return programmatic._clip_title_words(title, 60) or name or title[:60]
+    return title
 
 
 def _place_meta(place):

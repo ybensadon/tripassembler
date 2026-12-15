@@ -497,7 +497,7 @@ def trim_meta(text, limit=155):
 
 
 def fit_title(h1):
-    """Brand suffix within 60 characters. Shorten the heading instead of dropping the brand."""
+    """Original heading. Append the brand only when the full title still fits in 60 characters."""
     return _programmatic().fit_document_title(h1)
 
 

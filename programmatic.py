@@ -33,37 +33,6 @@ TITLE_SUFFIX = " | TripAssembler"
 # A cut that stops on one of these is still mid-sentence ("…and when to", "…with drive").
 DANGLING_META_WORDS = frozenset({"to", "with", "and", "drive"})
 
-# Mild title shortenings, least destructive first. Applied one at a time, then stacked.
-_TITLE_SUBS = (
-    (" to Visit in ", " in "),
-    (" to Visit:", ":"),
-    (" to Visit ", " "),
-    ("Where to Stop Between ", "Stops Between "),
-    ("Best Places to Stop Between ", "Stops Between "),
-    ("Places to Stop Between ", "Stops Between "),
-    ("Things to See Between ", "Stops Between "),
-    ("Best Places to Visit Between ", "Between "),
-    (": Stops Along the Way", ""),
-    ("What to Do on a Road Trip from ", "Road Trip from "),
-    ("Best Road Trip from ", "Road Trip from "),
-    (" on a First Visit", ""),
-    (" for First Time Visitors", " for First Timers"),
-    (" for the First Time", " for First Timers"),
-    (": Best Places to Visit", ""),
-    ("Most Beautiful Towns and Places to Visit in ", "Best Places in "),
-    (" with Sightseeing Stops", ""),
-    ("Best Area to Stay in ", "Where to Stay in "),
-    ("Best Place to Stay in ", "Where to Stay in "),
-    ("Best Places to Stay in ", "Where to Stay in "),
-    (" for Surfing and Water Sports", " for Water Sports"),
-    (" National Park", ""),
-    (": Every List", ""),
-    (": Every Route", ""),
-    (": Every Guide", ""),
-    (" | By Country", ""),
-    (" | By Destination", ""),
-)
-
 _cache = {"stamp": None, "pages": None}
 
 
@@ -91,75 +60,18 @@ def fit_meta(variants, limit=META_LIMIT):
     return ""
 
 
-def _title_variants(heading):
-    """Shorter complete phrasings of a heading, mildest first."""
-    heading = _norm(heading)
-    variants = []
-
-    def add(text):
-        text = _norm(text).strip(" -–—|,")
-        if text and text not in variants:
-            variants.append(text)
-
-    add(heading)
-    for src, dst in _TITLE_SUBS:
-        if src in heading:
-            add(heading.replace(src, dst, 1))
-    stacked = heading
-    for src, dst in _TITLE_SUBS:
-        if src in stacked:
-            stacked = _norm(stacked.replace(src, dst, 1)).strip(" -–—|,")
-            add(stacked)
-    for text in list(variants):
-        add(re.sub(r"^Best Places to Visit in ", "Places in ", text, count=1))
-        add(re.sub(r"^Best Places in ", "Places in ", text, count=1))
-        add(re.sub(r"^Best Places to Visit in ", "", text, count=1))
-        add(re.sub(r"^Best Places in ", "", text, count=1))
-        add(re.sub(r"^Best Places to Visit ", "", text, count=1))
-    match = re.match(
-        r"^(?:Where to Stop|Best Places to Stop|Places to Stop|Things to See|Stops) Between (.+)$",
-        heading,
-    )
-    if match:
-        add("Stops: " + match.group(1))
-        add(match.group(1))
-    match = re.match(r"^Drive from (.+?) to (.+?)(?:: Stops Along the Way)?$", heading)
-    if match:
-        add(f"{match.group(1)} to {match.group(2)}")
-    return variants
-
-
-def _clip_title_words(text, room):
-    dangling = DANGLING_META_WORDS | {"for", "in", "on", "of", "a", "the", "from", "between"}
-    words = _norm(text).split()
-    while words and len(" ".join(words)) > room:
-        words.pop()
-    while len(words) > 2 and words[-1].lower().strip(":,") in dangling:
-        words.pop()
-    return " ".join(words)
-
-
 def fit_document_title(heading, extra="", limit=TITLE_LIMIT):
-    """Heading plus the brand suffix. Shorten the heading so the suffix still fits.
+    """Original heading, plus the brand suffix only when the whole title fits.
 
-    `extra` is a page suffix such as ", Page 2". It stays in front of the brand.
-    A "| By Country" clause is dropped when a page number needs the room, so the
-    number does not land after that clause.
+    The heading is never shortened or reworded to make room for the brand.
+    `extra` is an existing page suffix such as ", Page 2", kept in full.
+    When the heading itself is already over the limit, it is returned unchanged.
     """
-    heading = _norm(heading)
-    page = extra or ""
-    if page:
-        heading = heading.replace(" | By Country", "").replace(" | By Destination", "")
-    suffix = page + TITLE_SUFFIX
-    room = limit - len(suffix)
-    if room < 8:
-        suffix = TITLE_SUFFIX
-        room = limit - len(suffix)
-    for cand in _title_variants(heading):
-        if len(cand) <= room:
-            return cand + suffix
-    clipped = _clip_title_words(heading, room)
-    return (clipped or "Trip") + suffix
+    text = _norm(heading) + (extra or "")
+    branded = text + TITLE_SUFFIX
+    if len(branded) <= limit:
+        return branded
+    return text
 
 
 def _name_lead(h1, names, count, comma):
