@@ -119,7 +119,7 @@ class ReadyToBookTest(unittest.TestCase):
         self.assertIn("budget=%24150-300%2Fnight", href)
         self.assertIn("must=Walkable%2C+Kitchen", href)
         self.assertIn("when=4+nights", href)
-        self.assertTrue(href.endswith("#origin"))
+        self.assertTrue(href.endswith("#plan"))
         self.assertNotIn("origin=", href.split("#")[0])
 
     def test_assembling_done_redirect_opens_ready_state(self):

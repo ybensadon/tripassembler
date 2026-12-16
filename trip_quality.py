@@ -325,13 +325,20 @@ def classify_fields(fields, context=None, example=None):
     ):
         return result(REJECTED, ["rate_limited"])
 
-    # Definitive tests: not saved.
-    for field in (origin, where):
+    # Definitive tests: not saved. Origin is checked only when the traveler
+    # sent one, or when the trip is a road trip that has to start somewhere.
+    style = str(f.get("trip_style") or "")
+    mode = str(f.get("travel_mode") or "")
+    origin_required = style == "road_trip_home" or mode == "drive"
+    place_fields = [where]
+    if origin_required or origin.strip():
+        place_fields.append(origin)
+    for field in place_fields:
         if is_placeholder(field):
             return result(REJECTED, ["placeholder_location"])
         if not has_letters(field):
             return result(REJECTED, ["not_a_place"])
-    if same_place(origin, where):
+    if origin.strip() and same_place(origin, where):
         return result(REJECTED, ["same_origin_destination"])
     if example and matches_example(f, example):
         return result(REJECTED, ["example_defaults"])

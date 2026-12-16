@@ -25,6 +25,7 @@ def strip_stored_disclosure(document):
 
 FORM_FIELDS = (
     "origin", "where", "budget", "who", "must", "when", "interests", "travel_mode", "flight_priority",
+    "trip_style", "pace", "budget_level", "spend_more", "budget_total", "budget_currency",
 )
 GROUPS = (("stay", "Stay"), ("getting", "Getting there"), ("do", "Do"), ("map", "Map"))
 _URL_RE = re.compile(r"^https?://[^\s\"'<>]+$", re.I)
@@ -56,10 +57,74 @@ def _is_search_link(url):
     )
 
 
-def google_flights_url(origin, destination):
-    return "https://www.google.com/travel/flights?" + urlencode(
-        {"q": f"Flights from {origin} to {destination}"}
-    )
+# What a Google Flights URL can reliably carry, checked live on 2026-12-16.
+# The public `q` parameter is a natural-language search. These shapes filled
+# the Google Flights form when the page loaded (a datacenter IP is often
+# stopped by the "unusual traffic" interstitial, so each shape was checked
+# on a load that got past it):
+#   * "Flights from SFO to KIX" showed San Francisco (SFO) and Osaka (KIX).
+#   * "on 2027-06-01 through 2027-06-08" filled Departure Tue, Jun 1 and
+#     Return Tue, Jun 8, and selected Round trip.
+#   * "One way flights from SFO to KIX on 2027-04-10" selected One way.
+#   * "2 adults" showed passenger count 2. "2 adults 1 child" showed 3.
+#   * "business class" and "first class" selected those cabins.
+# "premium economy" did not. The form stayed on Economy, so that cabin is
+# left out of the link. Date flexibility and a stops cap have no confirmed
+# `q` form. The undocumented `tfs` protobuf can pack them, and its field
+# numbers have changed before, so this builder does not write `tfs`.
+# Infants use the same counted-people wording as children ("1 infant").
+# That wording was not loaded on its own.
+def _flight_people_phrase(adults=1, children=0, infants=0):
+    try:
+        adults = int(adults or 0)
+        children = int(children or 0)
+        infants = int(infants or 0)
+    except (TypeError, ValueError):
+        return ""
+    adults = max(0, min(adults, 9))
+    children = max(0, min(children, 9))
+    infants = max(0, min(infants, 9))
+    if adults == 1 and children == 0 and infants == 0:
+        return ""
+    parts = []
+    if adults:
+        parts.append("1 adult" if adults == 1 else f"{adults} adults")
+    if children:
+        parts.append("1 child" if children == 1 else f"{children} children")
+    if infants:
+        parts.append("1 infant" if infants == 1 else f"{infants} infants")
+    return " ".join(parts)
+
+
+def google_flights_url(origin, destination, depart="", return_date="", one_way=False,
+                       adults=1, children=0, infants=0, cabin=""):
+    """Google Flights link. Only the `q` parts checked above are included.
+
+    A call with just origin and destination stays the historical
+    "Flights from X to Y" link.
+    """
+    origin = _t(origin, 120)
+    destination = _t(destination, 120)
+    if one_way:
+        sentence = f"One way flights from {origin} to {destination}"
+    else:
+        sentence = f"Flights from {origin} to {destination}"
+    depart = _t(depart, 10)
+    return_date = _t(return_date, 10)
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", depart):
+        sentence += f" on {depart}"
+        if not one_way and re.fullmatch(r"\d{4}-\d{2}-\d{2}", return_date):
+            sentence += f" through {return_date}"
+    people = _flight_people_phrase(adults, children, infants)
+    if people:
+        sentence += f" {people}"
+    # Economy is Google's default, and "premium economy" did not select a cabin.
+    key = _t(cabin, 40).lower()
+    if key in {"business", "business class"}:
+        sentence += " business class"
+    elif key in {"first", "first class"}:
+        sentence += " first class"
+    return "https://www.google.com/travel/flights?" + urlencode({"q": sentence})
 
 
 def driving_url(origin, destination):
@@ -289,7 +354,7 @@ def plan_href(assembly):
     length = _t(assembly.get("length_label"), 40)
     if length:
         pairs.append(("when", length))
-    return "/?" + urlencode(pairs) + "#origin"
+    return "/?" + urlencode(pairs) + "#plan"
 
 
 def _div_end(document, start):
@@ -347,7 +412,7 @@ def decorate_page(document, slug, assembly, items):
 
 READY_SCRIPT = r"""<script id="trip-ready-script">
 (function () {
-  var fields = ["origin", "where", "budget", "who", "must", "when", "interests", "travel_mode", "flight_priority"];
+  var fields = ["where", "budget", "who", "must", "when", "interests", "travel_mode", "trip_style", "pace", "budget_level", "spend_more", "budget_total", "budget_currency", "origin"];
   function canonical() {
     var link = document.querySelector('link[rel="canonical"]');
     return (link && link.href) || (location.origin + location.pathname);
@@ -396,9 +461,13 @@ READY_SCRIPT = r"""<script id="trip-ready-script">
         var draft = JSON.parse(localStorage.getItem("tripassembler-draft") || "null");
         if (draft && draft.where) {
           var query = new URLSearchParams();
+          var road = draft.trip_style === "road_trip_home" || draft.travel_mode === "drive";
           for (var i = 0; i < fields.length; i++) {
-            var value = String(draft[fields[i]] || "").trim();
-            if (value) query.set(fields[i], value);
+            var name = fields[i];
+            if (name === "origin" && !road) continue;
+            if (name === "flight_priority") continue;
+            var value = String(draft[name] || "").trim();
+            if (value) query.set(name, value);
           }
           change.href = "/?" + query.toString() + "#plan";
         }

@@ -295,15 +295,14 @@ class AutosuggestTests(unittest.TestCase):
             css = client.get("/site.css").text
         self.assertIn('id="whereSuggest"', page)
         self.assertIn('name="dest_place"', page)
-        self.assertIn('id="originSuggest"', page)
+        self.assertIn('id="startSuggest"', page)
         self.assertIn("place-suggest-script", page)
         self.assertIn(".place-suggest", css)
         self.assertIn(".hp-field { position: relative;", css)
         form = page.split('<form id="plan"', 1)[1].split("</form>", 1)[0]
-        front = form.split('<details class="hp-more"', 1)[0]
-        self.assertIn('name="where"', front)
-        self.assertIn('name="dest_place"', front)
-        self.assertNotIn('name="budget"', front)
+        self.assertIn('name="where"', form)
+        self.assertIn('name="dest_place"', form)
+        self.assertIn('class="tf-grid"', form)
 
 
 if __name__ == "__main__":

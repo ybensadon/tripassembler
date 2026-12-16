@@ -1,4 +1,4 @@
-from fastapi import FastAPI, Form, Request
+from fastapi import FastAPI, Form, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response
 from starlette.middleware.gzip import GZipMiddleware
 from openai import AsyncOpenAI
@@ -33,6 +33,8 @@ import page_dates
 import programmatic
 import indexnow
 import trip_review
+import trip_form
+import flights
 
 app = FastAPI()
 
@@ -354,6 +356,7 @@ Schema:
 {
   "title": "search query of about 40 characters, such as Best Walkable Hotels in Amsterdam",
   "location": "City or region, Country",
+  "trip_style": {"choice": "one_base | several_stops | road_trip_home", "reason": "one short sentence"},
   "summary": "2-3 sentence overview a traveler would bookmark",
   "who": "who this trip is for",
   "best_time": "best months or season, and why",
@@ -422,7 +425,14 @@ Schema:
 }
 
 Rules:
-- Match the requested destination, origin, travel mode, flight priority, length, budget, group, and must-haves. If a constraint is a poor fit (no ocean in an inland city, pets rarely allowed), say so and plan the closest honest version.
+- Match the requested destination, origin when one is given, travel mode, trip style, length, budget, group, and must-haves. If a constraint is a poor fit (no ocean in an inland city, pets rarely allowed), say so and plan the closest honest version.
+- trip_style.choice is one_base, several_stops, or road_trip_home. Choose the trip style. Use one_base when the destination is one city, island or resort area and the pace is relaxed or balanced, or the trip is short. Use several_stops when the destination is a region or country, the traveler lists several places, or the length and pace suit moving on. Use road_trip_home only when the traveler says they are driving from home and names a start. If the traveler chose a style, use it. Give a one-sentence reason.
+- For one_base, the stays are in one area and days are outings from it. For several_stops, each base gets its own nights and stays, and the days move along the route.
+- Budget level, when the request includes one: interpret the level relative to typical prices at this destination. Keep it cheap means the lowest-cost stays, meals and transport that still fit the must-haves. Mid-range means typical mid-priced options. Comfortable means better-located or higher-rated stays and some paid experiences. Splurge means top stays and special experiences. Use the destination's own price level, not the traveler's home prices. Do not invent prices.
+- Spend more on, when the request names categories: keep the overall level, but put more of the budget into the named categories and keep the others at or below the level.
+- Set budget, when the request includes an amount and currency: plan within that total for lodging, food, activities and local transport. Say when a pick would push past it. It overrides the level only where they conflict.
+- If the request has no budget level and no set budget, plan a mid-range trip without saying that was the traveler's choice.
+- Do not treat a missing Flight priority line as a choice. The trip form does not send one. Order flight_options by a flight priority only when the request includes that line.
 - getting_there is required. getting_there.origin is the traveler's origin exactly as given.
 - mode_recommendation.mode is fly, drive, or train. Respect Fly, Drive, or Either. If they chose Drive, lead with the drive and keep flights as a backup.
 - best_airports: destination airports that actually serve this trip, with IATA codes and why each one fits the neighborhood they will stay in.
@@ -811,8 +821,15 @@ def fields_from(
     origin="",
     travel_mode="",
     flight_priority="",
+    trip_style="",
+    pace="",
+    budget_level="",
+    spend_more="",
+    budget_total="",
+    budget_currency="",
 ):
     where, origin = split_from_to(where, origin)
+    amount = trip_form.normalize_amount(budget_total)
     return {
         "origin": origin,
         "where": where,
@@ -823,16 +840,26 @@ def fields_from(
         "must": clean_field(must, 400),
         "when": clean_field(when, 240),
         "interests": clean_field(interests, 240),
+        "trip_style": trip_form.normalize_trip_style(trip_style),
+        "pace": trip_form.normalize_pace(pace),
+        "budget_level": trip_form.normalize_budget_level(budget_level),
+        "spend_more": ",".join(trip_form.normalize_spend(spend_more)),
+        "budget_total": "" if amount is None else amount,
+        "budget_currency": trip_form.normalize_currency(budget_currency),
+        "budget_total_raw": clean_field(budget_total, 40),
+        "budget_currency_raw": clean_field(budget_currency, 12),
     }
 
 
 def present_fields(fields):
-    """Fill the mode and priority the form shows when the traveler left them alone."""
-    out = dict(fields or {})
-    if not out.get("travel_mode"):
-        out["travel_mode"] = "either"
-    if not out.get("flight_priority"):
-        out["flight_priority"] = "fewest_stops"
+    """Fill travel mode. A road trip drives from its start. Flight priority is not invented."""
+    out = trip_form.apply_style_mode(fields or {})
+    priority = normalize_priority(out.get("flight_priority"))
+    out["flight_priority"] = priority
+    if not trip_form.is_road_trip(out):
+        # The new form does not send an origin unless the trip is a road trip.
+        # An old link that still carries one (fly or either) is kept so it does not error.
+        pass
     return out
 
 
@@ -847,21 +874,43 @@ def compose_request(
     origin="",
     travel_mode="",
     flight_priority="",
+    trip_style="",
+    pace="",
+    budget_level="",
+    spend_more="",
+    budget_total="",
+    budget_currency="",
 ):
-    """Turn the home form into one structured planner request."""
-    mode = _MODE_LABELS.get(normalize_mode(travel_mode), "")
-    priority = _PRIORITY_LABELS.get(normalize_priority(flight_priority), "")
+    """Turn the home form into one structured planner request.
+
+    Flight priority is accepted from old clients and then dropped. The trip
+    form does not send it.
+    """
+    del flight_priority
+    mode_key = normalize_mode(travel_mode)
+    mode = _MODE_LABELS.get(mode_key, "")
+    pace_text = trip_form.normalize_pace(pace)
+    interest_text = " ".join(str(interests or "").split())
+    if pace_text and pace_text.lower() not in interest_text.lower():
+        interest_text = ", ".join(bit for bit in (pace_text, interest_text) if bit)
     labeled = [
         ("Where", where),
         ("Flying or driving from", origin),
         ("Travel mode", mode),
-        ("Flight priority", priority),
         ("Budget", budget),
         ("Who's coming and space needed", who),
         ("Must-haves and vibe", must),
         ("Timing and other notes", when),
-        ("Pace and interests", interests),
+        ("Pace and interests", interest_text),
     ]
+    labeled.extend(trip_form.prompt_lines({
+        "trip_style": trip_style,
+        "travel_mode": travel_mode,
+        "budget_level": budget_level,
+        "spend_more": spend_more,
+        "budget_total": budget_total,
+        "budget_currency": budget_currency,
+    }))
     lines = ["Plan a trip with these constraints:"]
     wrote = False
     for label, value in labeled:
@@ -952,6 +1001,12 @@ def retry_query(fields):
         "must",
         "when",
         "interests",
+        "trip_style",
+        "pace",
+        "budget_level",
+        "spend_more",
+        "budget_total",
+        "budget_currency",
     ):
         value = str((fields or {}).get(key) or "").strip()
         if value:
@@ -2962,7 +3017,7 @@ def plan_from_link(location):
     location = " ".join(str(location or "").split())
     if not location:
         return ""
-    href = "/?" + urlencode({"where": location}) + "#origin"
+    href = "/?" + urlencode({"where": location}) + "#plan"
     return (
         '<p class="plan-own"><a href="'
         + html.escape(href, quote=True)
@@ -3129,9 +3184,33 @@ def getting_there_to_html(assembly):
 
     if transport:
         parts.append(f'<h3 id="getting-around">Getting around</h3><p>{esc(transport)}</p>')
+    parts.append(_flights_need_link(assembly))
     parts.append(plan_from_link(assembly.get("location")))
     parts.append("</div>")
     return "".join(parts)
+
+
+def _flights_need_link(assembly):
+    """Prefill /flights from the trip. Real dates only, and no prices."""
+    if not isinstance(assembly, dict):
+        return ""
+    location = " ".join(str(assembly.get("location") or "").split())
+    if not location:
+        return ""
+    traveler = assembly.get("traveler") if isinstance(assembly.get("traveler"), dict) else {}
+    dates = trip_form.iso_dates(traveler.get("when") or assembly.get("when") or "")
+    href = flights.flights_href(
+        to=location,
+        origin=traveler_origin(assembly),
+        depart=dates[0] if dates else "",
+        return_date=dates[1] if len(dates) > 1 else "",
+        slug=str(assembly.get("slug") or ""),
+    )
+    return (
+        '<p class="tf-flights-link">Need flights? <a href="'
+        + html.escape(href, quote=True)
+        + '">Search flights <span aria-hidden="true">→</span></a></p>'
+    )
 
 
 def selected_place_fields(fields, dest_place, dest_lat, dest_lng, origin_place, origin_lat, origin_lng):
@@ -3190,9 +3269,25 @@ def apply_traveler(assembly, fields):
     if not isinstance(assembly, dict):
         return assembly
     fields = fields or {}
+    fields = trip_form.apply_style_mode(fields)
     origin = clean_field(fields.get("origin"), 120)
+    if not trip_form.is_road_trip(fields) and not origin:
+        origin = ""
     mode = normalize_mode(fields.get("travel_mode")) or "either"
-    priority = normalize_priority(fields.get("flight_priority")) or "fewest_stops"
+    priority = normalize_priority(fields.get("flight_priority"))
+    chosen_style = trip_form.normalize_trip_style(fields.get("trip_style"))
+    model_style = assembly.get("trip_style")
+    if isinstance(model_style, dict):
+        model_choice = trip_form.normalize_trip_style(model_style.get("choice") or model_style.get("style"))
+        reason = clean_field(model_style.get("reason"), 200)
+    else:
+        model_choice = trip_form.normalize_trip_style(model_style)
+        reason = ""
+    style = chosen_style or model_choice
+    if style:
+        assembly["trip_style"] = style
+        if reason and not chosen_style:
+            assembly["trip_style_reason"] = reason
     block = assembly.get("getting_there")
     if not isinstance(block, dict):
         block = {}
@@ -3460,28 +3555,83 @@ def meta_description(summary, max_len=155):
 _DETAIL_KEYS = ("budget", "who", "when", "interests")
 
 
+def _chip_buttons(field, options, selected, multi=False):
+    chosen = {item for item in (selected or [])} if multi else ({selected} if selected else set())
+    parts = []
+    for label, value in options:
+        on = "true" if value in chosen else "false"
+        multi_attr = ' data-multi="1"' if multi else ""
+        parts.append(
+            f'<button type="button" class="chip" data-field="{html.escape(field, quote=True)}"'
+            f'{multi_attr} aria-pressed="{on}" data-value="{html.escape(value, quote=True)}">'
+            f"{html.escape(label)}</button>"
+        )
+    return "".join(parts)
+
+
+def _known_values(options):
+    return {value.casefold() for _label, value in options}
+
+
+def _own_hidden(value, options):
+    text = " ".join(str(value or "").split())
+    if not text or text.casefold() in _known_values(options):
+        return " hidden", "false"
+    return "", "true"
+
+
 def render_home(error="", values=None):
     values = present_fields(values or {})
-    origin = values.get("origin", "")
+    road = trip_form.is_road_trip(values)
+    origin = values.get("origin", "") if road else ""
     mode = values.get("travel_mode") or "either"
-    priority = values.get("flight_priority") or "fewest_stops"
-    strength = trip_strength(
-        values.get("where", ""),
-        values.get("budget", ""),
-        values.get("who", ""),
-        values.get("must", ""),
-        values.get("when", ""),
-        values.get("interests", ""),
-        origin=origin,
+    style = values.get("trip_style") or ""
+    when = values.get("when", "")
+    who = values.get("who", "")
+    interests = values.get("interests", "")
+    must = values.get("must", "")
+    pace = values.get("pace", "")
+    level = values.get("budget_level", "")
+    spend = [part for part in str(values.get("spend_more") or "").split(",") if part]
+    where_bad = bool(error) and "destination" in error.lower()
+    start_bad = bool(error) and error == trip_form.DRIVE_START_ERROR
+    amount_bad = bool(error) and error == trip_form.AMOUNT_ERROR
+    currency_bad = bool(error) and error == trip_form.CURRENCY_ERROR
+    when_hidden, when_expanded = _own_hidden(when, trip_form.WHEN_CHIPS)
+    who_hidden, who_expanded = _own_hidden(who, trip_form.WHO_CHIPS)
+    interest_values = {value.casefold() for _label, value in trip_form.INTEREST_CHIPS}
+    interest_extra = [
+        part.strip() for part in str(interests or "").split(",")
+        if part.strip() and part.strip().casefold() not in interest_values
+    ]
+    interests_open = bool(interest_extra)
+    dates = trip_form.iso_dates(when)
+    flights_href = flights.flights_href(
+        to=values.get("where", ""),
+        depart=dates[0] if dates else "",
+        return_date=dates[1] if len(dates) > 1 else "",
     )
+    sentence = trip_form.summary_sentence({
+        **values,
+        "origin": origin,
+        "trip_style": style,
+    })
+    summary_class = "is-empty" if sentence == trip_form.EMPTY_SUMMARY else "is-ready"
+    set_open = bool(values.get("budget_total") or values.get("budget_currency") or amount_bad or currency_bad)
+    currency = values.get("budget_currency") or ""
+    currency_options = ['<option value="">Choose</option>']
+    for code in trip_form.CURRENCIES:
+        selected = " selected" if code == currency else ""
+        currency_options.append(f'<option value="{code}"{selected}>{code}</option>')
+    style_hints = {
+        "": "Skip this and we'll suggest one from your answers. You can change it on your trip.",
+        "one_base": "One hotel or rental, with day trips.",
+        "several_stops": "Move between places during the trip. No home start needed.",
+        "road_trip_home": "Drive from home, with stops along the way.",
+    }
     with open(HOME_TEMPLATE, encoding="utf-8") as handle:
         doc = handle.read()
     error_html = f'<div class="hp-error" role="alert"><p>{esc(error)}</p></div>' if error else ""
-    origin_bad = bool(error) and error == ORIGIN_ERROR
-    details_open = any(values.get(key) for key in _DETAIL_KEYS) or mode != "either" or priority != "fewest_stops"
-    segments = "".join(
-        f'<i class="{"is-on" if index < strength["score"] else ""}"></i>' for index in range(_STRENGTH_MAX)
-    )
     return fill_template(doc, {
         "%%ERROR%%": error_html,
         "%%HEADER%%": site_header_html(home=True, overlay=True),
@@ -3491,27 +3641,55 @@ def render_home(error="", values=None):
         "%%FOOTER%%": site_footer_html(),
         "%%ORIGIN%%": html.escape(origin, quote=True),
         "%%WHERE%%": html.escape(values.get("where", ""), quote=True),
-        "%%TRAVEL_MODE%%": html.escape(mode, quote=True),
-        "%%FLIGHT_PRIORITY%%": html.escape(priority, quote=True),
-        "%%MODE_FLY%%": "true" if mode == "fly" else "false",
-        "%%MODE_DRIVE%%": "true" if mode == "drive" else "false",
-        "%%MODE_EITHER%%": "true" if mode == "either" else "false",
-        "%%PRI_STOPS%%": "true" if priority == "fewest_stops" else "false",
-        "%%PRI_SHORT%%": "true" if priority == "shortest" else "false",
-        "%%PRI_PRICE%%": "true" if priority == "lowest_price" else "false",
-        "%%ORIGIN_INVALID%%": "true" if origin_bad else "false",
-        "%%ORIGIN_ERROR_HIDDEN%%": "" if origin_bad else " hidden",
-        "%%PRIORITY_HIDDEN%%": " hidden" if mode == "drive" else "",
-        "%%DETAILS_OPEN%%": " open" if details_open else "",
+        "%%WHERE_INVALID%%": "true" if where_bad else "false",
+        "%%START_INVALID%%": "true" if start_bad else "false",
+        "%%START_ERROR_HIDDEN%%": "" if start_bad else " hidden",
+        "%%AMOUNT_INVALID%%": "true" if amount_bad else "false",
+        "%%AMOUNT_ERROR_HIDDEN%%": "" if amount_bad else " hidden",
+        "%%CURRENCY_INVALID%%": "true" if currency_bad else "false",
+        "%%CURRENCY_ERROR_HIDDEN%%": "" if currency_bad else " hidden",
+        "%%TRAVEL_MODE%%": html.escape("drive" if road else mode, quote=True),
+        "%%TRIP_STYLE%%": html.escape(style, quote=True),
+        "%%STYLE_HINT%%": esc(style_hints.get(style, style_hints[""])),
+        "%%PACE%%": html.escape(pace, quote=True),
+        "%%BUDGET_LEVEL%%": html.escape(level, quote=True),
+        "%%SPEND%%": html.escape(",".join(spend), quote=True),
         "%%BUDGET%%": html.escape(values.get("budget", ""), quote=True),
-        "%%WHO%%": html.escape(values.get("who", ""), quote=True),
-        "%%MUST%%": html.escape(values.get("must", ""), quote=True),
-        "%%WHEN%%": html.escape(values.get("when", ""), quote=True),
-        "%%INTERESTS%%": html.escape(values.get("interests", ""), quote=True),
-        "%%SCORE%%": str(strength["score"]),
-        "%%SCORE_SEGMENTS%%": segments,
-        "%%STRENGTH_LABEL%%": esc(strength_text(strength)),
-        "%%STRENGTH_TIP%%": esc(strength["tip"]),
+        "%%BUDGET_TOTAL%%": html.escape(values.get("budget_total", ""), quote=True),
+        "%%WHO%%": html.escape(who, quote=True),
+        "%%MUST%%": html.escape(must, quote=True),
+        "%%WHEN%%": html.escape(when, quote=True),
+        "%%INTERESTS%%": html.escape(interests, quote=True),
+        "%%WHEN_CHIPS%%": _chip_buttons("when", trip_form.WHEN_CHIPS, when if when.casefold() in _known_values(trip_form.WHEN_CHIPS) else ""),
+        "%%WHO_CHIPS%%": _chip_buttons("who", trip_form.WHO_CHIPS, who if who.casefold() in _known_values(trip_form.WHO_CHIPS) else ""),
+        "%%PACE_CHIPS%%": _chip_buttons("pace", trip_form.PACE_CHIPS, pace),
+        "%%STYLE_CHIPS%%": _chip_buttons("trip_style", (
+            ("One base", "one_base"),
+            ("Several stops", "several_stops"),
+            ("Road trip from home", "road_trip_home"),
+        ), style),
+        "%%INTEREST_CHIPS%%": _chip_buttons("interests", trip_form.INTEREST_CHIPS, [
+            part.strip() for part in interests.split(",") if part.strip()
+        ], multi=True) + _chip_buttons("must", trip_form.MUST_CHIPS, [
+            part.strip() for part in must.split(",") if part.strip()
+        ], multi=True),
+        "%%BUDGET_CHIPS%%": _chip_buttons("budget_level", trip_form.BUDGET_CHIPS, level),
+        "%%SPEND_CHIPS%%": _chip_buttons("spend_more", trip_form.SPEND_CHIPS, spend, multi=True),
+        "%%WHEN_OWN_HIDDEN%%": when_hidden,
+        "%%WHEN_EXPANDED%%": when_expanded,
+        "%%WHO_OWN_HIDDEN%%": who_hidden,
+        "%%WHO_EXPANDED%%": who_expanded,
+        "%%INTERESTS_OWN_HIDDEN%%": "" if interests_open else " hidden",
+        "%%INTERESTS_EXPANDED%%": "true" if interests_open else "false",
+        "%%DRIVE_HIDDEN%%": "" if road else " hidden",
+        "%%DEST_SPAN%%": "c6" if road else "c12",
+        "%%ORIGIN_DISABLED%%": "" if road else " disabled",
+        "%%SET_EXPANDED%%": "true" if set_open else "false",
+        "%%SET_HIDDEN%%": "" if set_open else " hidden",
+        "%%CURRENCY_OPTIONS%%": "".join(currency_options),
+        "%%SUMMARY%%": esc(sentence),
+        "%%SUMMARY_CLASS%%": summary_class,
+        "%%FLIGHTS_HREF%%": html.escape(flights_href, quote=True),
         "%%FORM_TS%%": html.escape(issue_form_token(), quote=True),
         "%%HONEYPOT%%": HONEYPOT_FIELD,
         "%%JSON_LD%%": home_json_ld(),
@@ -3564,6 +3742,7 @@ PLAN_HREF = "/#plan"
 PLAN_LABEL = "Plan a trip"
 NAV_ITEMS = (
     ("destinations", "Destinations", "/destinations"),
+    ("flights", "Flights", "/flights"),
     ("saved", "Saved", "/saved"),
     ("about", "About", "/about"),
 )
@@ -4250,8 +4429,8 @@ def who_behind_html(heading="h2"):
             "and a day-by-day itinerary.</p>"
         )
     paragraphs.append(
-        "<p>You say where you leave from, where you want to go, how many nights, who is coming, "
-        "a budget, and one must-have such as no car, a private pool, or a published pet policy. "
+        "<p>You say where you want to go, how long, who is coming, "
+        "how you want to stay, and a budget level or a must-have such as no car, a private pool, or a published pet policy. "
         "The planner assembles a trip around those facts. You can also browse published itineraries "
         "built the same way.</p>"
     )
@@ -4283,6 +4462,7 @@ def site_footer_html():
         '<p class="site-footer-tag">Custom assemblies for real travel constraints. No account to create.</p></div>'
         '<div><p class="site-footer-h">Explore</p><ul>'
         '<li><a href="/destinations">Destinations</a></li>'
+        '<li><a href="/flights">Flights</a></li>'
         '<li><a href="/ai-trip-planner">AI trip planner</a></li>'
         '<li><a href="/itinerary-planner">Itinerary planner</a></li>'
         '<li><a href="/best-places">Best places to visit</a></li>'
@@ -4345,9 +4525,10 @@ SITE_CRITICAL_CSS = (
 )
 
 
-def site_shell(title, body_html, head_extra="", script="", active="", overlay=False, robots=""):
+def site_shell(title, body_html, head_extra="", script="", active="", overlay=False, robots="", body_class=""):
     """The redesigned site pages: paper background, shared header and footer."""
     robots_tag = f'<meta name="robots" content="{esc(robots)}">\n' if robots else ""
+    css = "site-page" + (f" {body_class}" if body_class else "")
     return (
         "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n"
         '<meta charset="UTF-8">\n'
@@ -4360,7 +4541,7 @@ def site_shell(title, body_html, head_extra="", script="", active="", overlay=Fa
         + site_head_html()
         + '<link rel="preconnect" href="https://images.unsplash.com">\n'
         + (head_extra or "")
-        + '</head>\n<body class="site-page">\n'
+        + f'</head>\n<body class="{css}">\n'
         + site_header_html(active=active, overlay=overlay)
         + "\n"
         + body_html
@@ -5830,7 +6011,7 @@ def build_trip_html(assembly, records, slug):
         overview_html=trip_view.overview_html(assembly, route),
         itinerary_html=itinerary_html,
         open_route_html=fragments["open"],
-        getting_there_html=getting_there_to_html(assembly),
+        getting_there_html=getting_there_to_html(_with_slug(assembly, slug)),
         stays_html=trip_view.stays_html(assembly, hotels_html),
         attractions_html=attractions_to_html(assembly.get("attractions")),
         routes_html=routes_to_html(assembly.get("scenic_routes")),
@@ -7003,12 +7184,20 @@ async def home(
     interests: str = "",
     travel_mode: str = "",
     flight_priority: str = "",
+    trip_style: str = "",
+    pace: str = "",
+    budget_level: str = "",
+    spend_more: str = "",
+    budget_total: str = "",
+    budget_currency: str = "",
 ):
     fields = fields_from(
         where, budget, who, must, when, interests,
         origin=origin, travel_mode=travel_mode, flight_priority=flight_priority,
+        trip_style=trip_style, pace=pace, budget_level=budget_level, spend_more=spend_more,
+        budget_total=budget_total, budget_currency=budget_currency,
     )
-    if example == "1" and not any(fields.values()):
+    if example == "1" and not any(value for key, value in fields.items() if key not in {"travel_mode", "budget_total_raw", "budget_currency_raw"}):
         fields = dict(EXAMPLE_FIELDS)
     return render_home(values=fields)
 
@@ -7075,6 +7264,12 @@ async def assemble(
     interests: str = Form(""),
     travel_mode: str = Form(""),
     flight_priority: str = Form(""),
+    trip_style: str = Form(""),
+    pace: str = Form(""),
+    budget_level: str = Form(""),
+    spend_more: str = Form(""),
+    budget_total: str = Form(""),
+    budget_currency: str = Form(""),
     form_ts: str = Form(""),
     website: str = Form(""),
     request: str = Form(""),
@@ -7089,6 +7284,8 @@ async def assemble(
     fields = present_fields(fields_from(
         where, budget, who, must, when, interests,
         origin=origin, travel_mode=travel_mode, flight_priority=flight_priority,
+        trip_style=trip_style, pace=pace, budget_level=budget_level, spend_more=spend_more,
+        budget_total=budget_total, budget_currency=budget_currency,
     ))
     fields.update(selected_place_fields(
         fields, dest_place, dest_lat, dest_lng, origin_place, origin_lat, origin_lng,
@@ -7106,8 +7303,15 @@ async def assemble(
             render_home("Add a destination so we know where to plan.", fields),
             status_code=400,
         )
-    if not fields["origin"] or len(fields["origin"]) < 2:
-        return HTMLResponse(render_home(ORIGIN_ERROR, fields), status_code=400)
+    if trip_form.is_road_trip(fields) and (not fields["origin"] or len(fields["origin"]) < 2):
+        return HTMLResponse(render_home(trip_form.DRIVE_START_ERROR, fields), status_code=400)
+    budget_issues = trip_form.budget_problems({
+        "budget_total": budget_total,
+        "budget_currency": budget_currency,
+    })
+    if budget_issues:
+        message = budget_issues.get("budget_total") or budget_issues.get("budget_currency")
+        return HTMLResponse(render_home(message, fields), status_code=400)
     free_text = clean_field(request, 400)
     screen, quality = screen_submission(http_request, fields, free_text, engaged)
     quality["inputs"] = trip_review.clean_inputs(fields, free_text)
@@ -7138,9 +7342,14 @@ async def assemble(
         must=fields["must"],
         when=fields["when"],
         interests=fields["interests"],
-        origin=fields["origin"],
+        origin=fields["origin"] if trip_form.is_road_trip(fields) or fields.get("origin") else "",
         travel_mode=fields["travel_mode"],
-        flight_priority=fields["flight_priority"],
+        trip_style=fields.get("trip_style") or "",
+        pace=fields.get("pace") or "",
+        budget_level=fields.get("budget_level") or "",
+        spend_more=fields.get("spend_more") or "",
+        budget_total=fields.get("budget_total") or "",
+        budget_currency=fields.get("budget_currency") or "",
         request=free_text,
     )
     spawn(run_job(job_id, request_text))
@@ -8071,7 +8280,7 @@ def render_destination_hub(token):
         intro = trip_seo.hub_intro(display, country, trips)
         paragraphs = {"when": " ".join(intro.split())}
     place = f"{display}, {country}" if country else display
-    plan_href = "/?" + urlencode({"where": place}) + "#origin"
+    plan_href = "/?" + urlencode({"where": place}) + "#plan"
     photo = guide["photo"]
     count = len(trips)
     hub_updated = page_dates.latest_among(trip.get("slug") for trip in trips if trip.get("slug"))
@@ -8308,12 +8517,12 @@ def render_about():
     article = (
         '<section id="what"><h2>What this site does</h2>'
         "<p>TripAssembler turns a few real constraints into a day-by-day trip. "
-        "You say where you are coming from, where you want to go, how many nights, who is coming, "
-        "what you want to spend, and one must-have. The result is how to get there, neighborhoods, "
+        "You say where you want to go, how long, who is coming, "
+        "how you want to stay, and what matters. The result is how to get there, neighborhoods, "
         "a few places to stay, and a plan for the days.</p>"
         '<div class="mini-cards">'
         '<div class="mini-card"><div class="step">1</div><strong>Your constraints</strong>'
-        "<span>From, to, nights, who, budget, one must-have</span></div>"
+        "<span>Where, how long, who's coming, budget, what matters</span></div>"
         '<div class="mini-card"><div class="step">2</div><strong>Assembled</strong>'
         "<span>Getting there, neighborhoods, stays, days</span></div>"
         '<div class="mini-card"><div class="step">3</div><strong>Your call</strong>'
@@ -8894,6 +9103,7 @@ def sitemap_groups():
         "landing": [
             {"loc": f"{BASE_URL}/", "lastmod": site_lastmod},
             {"loc": f"{BASE_URL}/destinations", "lastmod": site_lastmod},
+            {"loc": f"{BASE_URL}/flights", "lastmod": site_lastmod},
             {"loc": f"{BASE_URL}/about", "lastmod": page_dates.for_page("about")},
             {"loc": f"{BASE_URL}/contact", "lastmod": page_dates.for_page("contact")},
             {"loc": f"{BASE_URL}/privacy", "lastmod": page_dates.for_page("privacy")},
@@ -8923,6 +9133,55 @@ def _urlset(urls):
             parts.append(f"  <url><loc>{loc}</loc></url>")
     parts.append("</urlset>")
     return Response(content="\n".join(parts) + "\n", media_type="application/xml")
+
+
+@app.get("/flights", response_class=HTMLResponse)
+async def flights_page(
+    search: str = "",
+    kind: str = "round",
+    origin: str = Query("", alias="from"),
+    to: str = "",
+    depart: str = "",
+    return_date: str = Query("", alias="return"),
+    adults: str = "1",
+    children: str = "0",
+    infants: str = "0",
+    cabin: str = "economy",
+    flex: str = "exact",
+    stops: str = "any",
+    trip: str = "",
+):
+    raw = {
+        "search": search, "kind": kind, "origin": origin, "to": to, "depart": depart,
+        "return": return_date, "adults": adults, "children": children, "infants": infants,
+        "cabin": cabin, "flex": flex, "stops": stops, "trip": trip,
+    }
+    body, _state, _errors = flights.page_body(raw)
+    queried = any(str(value or "").strip() for value in (
+        search, origin, to, depart, return_date, trip,
+    ))
+    description = (
+        "Find the airports that serve a destination, how long the ride into town takes, "
+        "and typical routes. Compare live fares on Google Flights."
+    )
+    url = html.escape(BASE_URL + "/flights", quote=True)
+    head = (
+        f'<link rel="canonical" href="{url}">\n'
+        f'<meta name="description" content="{esc(description)}">\n'
+        '<meta property="og:title" content="Search flights | TripAssembler">\n'
+        f'<meta property="og:description" content="{esc(description)}">\n'
+        f'<meta property="og:url" content="{url}">\n'
+        '<meta property="og:type" content="website">\n'
+    )
+    return HTMLResponse(site_shell(
+        "Search flights | TripAssembler",
+        body,
+        head_extra=head,
+        script=flights.FORM_SCRIPT,
+        active="flights",
+        body_class="fs-page",
+        robots="noindex" if queried else "",
+    ))
 
 
 @app.get("/sitemap.xml")
@@ -9230,8 +9489,8 @@ def _planner_page(path, title_tag, description, crumb, eyebrow, heading, lede, c
 def render_ai_trip_planner():
     steps = [
         ("Tell us your constraints",
-         "Where you are coming from, where you want to go, how many nights, who is coming, "
-         "a budget, and one must-have."),
+         "Where you want to go, how long, who is coming, "
+         "how you want to stay, and what matters."),
         ("AI builds a fresh plan",
          "The AI trip planner turns those details into a custom trip: how to get there, "
          "the neighborhoods that fit, a few places to stay, and a plan for each day."),
@@ -9246,9 +9505,9 @@ def render_ai_trip_planner():
                    "constraints: how to get there, the neighborhoods that fit, places to stay, "
                    "and what to do each day."},
         {"question": "What do I need to enter?",
-         "answer": "Where you are coming from, a destination, how many nights, who is coming, "
-                   "a budget, and one must-have, such as no car, a private pool, or a quiet "
-                   "place at night. Add interests if you like."},
+         "answer": "A destination, how long, who is coming, "
+                   "how you want to stay, and what matters, such as no car, a private pool, or a quiet "
+                   "place at night. A budget level is optional."},
         {"question": "Is each trip plan custom?",
          "answer": "Yes. Every plan is built fresh for the constraints you enter, so it fits "
                    "your trip rather than a one-size-fits-all template."},
@@ -9279,8 +9538,8 @@ def render_ai_trip_planner():
         "AI trip planner",
         "AI trip planner",
         "AI Trip Planner for Fresh, Custom Trips",
-        "Tell us where you are coming from, where you want to go, and one must-have. "
-        "Our AI trip planner builds a fresh, custom day-by-day trip around them.",
+        "Tell us where you want to go and what matters. "
+        "Our AI trip planner builds a fresh, custom day-by-day trip around your answers.",
         "Plan my trip with AI →",
         "How the AI trip planner works",
         "Three short steps from a few constraints to a custom trip plan.",
@@ -9298,8 +9557,7 @@ def render_ai_trip_planner():
 def render_itinerary_planner():
     steps = [
         ("Set up your trip",
-         "Enter where you leave from, your destination, the number of nights, who is "
-         "coming, a budget, and one must-have."),
+         "Enter where you're going, how long, who's coming, a budget level, and what matters."),
         ("Get a day-by-day itinerary",
          "Your trip itinerary is laid out day by day, with how to get there, the "
          "neighborhoods that fit, and a few places to stay."),

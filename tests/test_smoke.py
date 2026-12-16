@@ -298,36 +298,37 @@ class SmokeTests(unittest.TestCase):
         response = self.client.get("/")
         self.assertEqual(response.status_code, 200)
         text = response.text
-        self.assertIn('name="origin"', text)
-        self.assertIn('id="origin"', text)
         self.assertIn('name="where"', text)
+        self.assertIn('id="where"', text)
         self.assertIn('name="travel_mode"', text)
-        self.assertIn('name="flight_priority"', text)
+        self.assertNotIn('name="flight_priority"', text)
+        self.assertNotIn(">From<", text)
         self.assertIn('name="budget"', text)
         self.assertIn('name="who"', text)
         self.assertIn('name="must"', text)
         self.assertIn('name="when"', text)
         self.assertIn('name="interests"', text)
+        self.assertIn('name="trip_style"', text)
+        self.assertIn('name="budget_level"', text)
         self.assertIn('name="form_ts"', text)
-        self.assertIn("Under $150/night", text)
-        self.assertIn("$150–300/night", text)
+        self.assertIn("Where are you going?", text)
+        self.assertIn("How do you want to stay?", text)
+        self.assertIn("Keep it cheap", text)
         self.assertIn("Family with kids", text)
         self.assertIn("Pet-friendly", text)
-        self.assertIn("This weekend", text)
-        self.assertIn("Relaxed pace", text)
+        self.assertIn("About a week", text)
+        self.assertIn("Relaxed", text)
         self.assertIn("Try an example", text)
-        self.assertIn("Fewest stops", text)
-        self.assertIn("Shortest trip", text)
-        self.assertIn("Lowest price", text)
-        self.assertIn(">Fly<", text)
-        self.assertIn(">Drive<", text)
-        self.assertIn(">Either<", text)
-        self.assertIn("origin_provided", text)
-        self.assertIn("flight_priority", text)
+        self.assertIn("Need flights?", text)
+        self.assertIn('href="/flights"', text)
+        self.assertNotIn("Fewest stops", text)
+        self.assertNotIn("origin_provided", text)
+        self.assertIn("trip_style", text)
         self.assertIn('type="button"', text)
         self.assertIn('action="/assemble"', text)
-        self.assertIn("role=\"meter\"", text)
-        self.assertIn("Add a destination so we know where to plan.", text)
+        self.assertNotIn('role="meter"', text)
+        self.assertIn("Start with where", text)
+        self.assertIn('href="/flights">Flights</a>', text)
         self.assertIn('class="site-header', text)
         self.assertNotIn("perfect stay", text.lower())
         self.assertNotIn("Most-saved trips", text)
@@ -339,11 +340,12 @@ class SmokeTests(unittest.TestCase):
 
     def test_example_and_strength_tip(self):
         example = self.client.get("/", params={"example": "1"})
-        self.assertIn('value="New York"', example.text)
         self.assertIn('value="Reykjavik, Iceland"', example.text)
-        self.assertIn('value="fewest_stops"', example.text)
-        self.assertIn("Ready to assemble", example.text)
-        self.assertIn('aria-valuenow="6"', example.text)
+        self.assertIn('value="Couple"', example.text)
+        self.assertIn("5 nights in June", example.text)
+        self.assertNotIn('value="New York"', example.text)
+        self.assertNotIn("fewest_stops", example.text)
+        self.assertIn("Reykjavik, Iceland", example.text.split('id="tripSummary"', 1)[1][:400])
         partial = self.client.get("/", params={
             "origin": "New York",
             "where": "Lisbon, Portugal",
@@ -351,10 +353,17 @@ class SmokeTests(unittest.TestCase):
             "budget": "Under $150/night",
             "must": "Walkable",
         })
-        self.assertIn("Add how many nights for a better day-by-day plan.", partial.text)
-        self.assertIn('aria-valuenow="5"', partial.text)
-        needs_origin = self.client.get("/", params={"where": "Lisbon, Portugal"})
-        self.assertIn("Add where you're flying or driving from.", needs_origin.text)
+        self.assertIn('value="Lisbon, Portugal"', partial.text)
+        self.assertIn('value="Couple"', partial.text)
+        self.assertNotIn('name="origin" value="New York"', partial.text)
+        road = self.client.get("/", params={
+            "origin": "Accra",
+            "where": "Lagos",
+            "travel_mode": "drive",
+        })
+        self.assertIn('name="origin" value="Accra"', road.text)
+        self.assertIn("road_trip_home", road.text)
+        self.assertIn("A road trip from Accra to Lagos", road.text)
 
     def test_home_escapes_query(self):
         response = self.client.get("/", params={"where": '<script>alert(1)</script>'})
@@ -438,23 +447,18 @@ class SmokeTests(unittest.TestCase):
     def test_home_plan_card_layout(self):
         text = self.client.get("/").text
         form = text.split('<form id="plan"', 1)[1].split("</form>", 1)[0]
-        front, rest = form.split('<details class="hp-more"', 1)
-        details = rest.split("</details>", 1)[0]
-        for name in ("origin", "where", "must"):
-            self.assertIn(f'name="{name}"', front)
-        for name in ("budget", "who", "when", "interests", "travel_mode", "flight_priority"):
-            self.assertIn(f'name="{name}"', details)
-            self.assertNotIn(f'name="{name}"', front)
-        for chip in ("No car", "Private pool"):
-            self.assertIn(f'data-value="{chip}"', front)
-        self.assertIn('data-value="Family with kids"', details)
-        self.assertIn("<summary>", details)
-        self.assertNotIn(" open>", text.split('<details class="hp-more"', 1)[1][:40])
-        self.assertIn("0 of 6 · Add a destination", form)
+        self.assertIn('class="tf-grid"', form)
+        for name in ("where", "who", "when", "interests", "must", "trip_style", "pace", "budget_level", "spend_more"):
+            self.assertIn(f'name="{name}"', form)
+        self.assertNotIn('name="flight_priority"', form)
+        self.assertIn('id="driveStart" hidden', form)
+        for chip in ("No car", "Private pool", "Family with kids", "Keep it cheap", "Road trip from home"):
+            self.assertIn(chip, form)
+        self.assertIn('id="tripSummary"', form)
+        self.assertNotIn("0 of 6", form)
         filled = self.client.get("/", params={"example": "1"}).text
-        self.assertIn('<details class="hp-more" id="moreDetails" open>', filled)
-        self.assertIn("6 of 6 · Ready to assemble", filled)
-        self.assertEqual(filled.count('<i class="is-on">'), 6)
+        self.assertIn('value="Reykjavik, Iceland"', filled)
+        self.assertIn("Food", filled)
 
     def test_compose_and_places(self):
         text = app.compose_request(
@@ -475,7 +479,8 @@ class SmokeTests(unittest.TestCase):
             flight_priority="fewest_stops",
         )
         self.assertIn("Flying or driving from: SFO", with_origin)
-        self.assertIn("Flight priority: Fewest stops", with_origin)
+        self.assertNotIn("Flight priority", with_origin)
+        self.assertIn("Trip style:", with_origin)
         self.assertIn("getting_there", app.PROMPT)
         self.assertIn("Do not invent flight numbers", app.PROMPT)
         self.assertIn("first point is the arrival airport", app.PROMPT)
@@ -592,14 +597,29 @@ class SmokeTests(unittest.TestCase):
         self.assertEqual(missing.status_code, 400)
         self.assertIn("destination", missing.text.lower())
         self.assertNotEqual(missing.status_code, 500)
+        async def hold(**kwargs):
+            return _Resp(json.dumps(ASSEMBLY))
+
+        app.client = FakeClient(hold)
         no_origin = self.client.post("/assemble", data={
             "where": "Lisbon, Portugal",
+            "who": "Couple",
+            "when": "4 nights",
+            "must": "Walkable",
             "form_ts": form_token(),
-        })
-        self.assertEqual(no_origin.status_code, 400)
-        self.assertIn("flying or driving from", no_origin.text.lower())
-        self.assertIn("Lisbon, Portugal", no_origin.text)
-        self.assertEqual(app.JOBS, {})
+            "formEngagedMs": "20000",
+        }, follow_redirects=False)
+        self.assertEqual(no_origin.status_code, 303, no_origin.text[:400])
+        self.assertIn("Lisbon, Portugal", no_origin.text if no_origin.status_code != 303 else "Lisbon, Portugal")
+        self.assertTrue(app.JOBS)
+        deadline = time.time() + 5
+        while time.time() < deadline and not app.client.calls:
+            time.sleep(0.03)
+        self.assertTrue(app.client.calls)
+        prompt = app.client.calls[0]["messages"][0]["content"].split("Trip request:", 1)[-1]
+        self.assertNotIn("Flight priority", prompt)
+        self.assertNotIn("Flying or driving from", prompt)
+        self.assertIn("Trip style: not specified", prompt)
 
     def test_form_timing_token(self):
         now = time.time()
@@ -645,14 +665,16 @@ class SmokeTests(unittest.TestCase):
     def test_origin_parse_drive_priority_and_getting_there(self):
         parsed = self.client.get("/", params={"where": "from SFO to Lisbon, Portugal"})
         self.assertEqual(parsed.status_code, 200)
-        self.assertIn('value="SFO"', parsed.text)
         self.assertIn('value="Lisbon, Portugal"', parsed.text)
+        self.assertNotIn('value="SFO"', parsed.text)
         driven = self.client.get("/", params={
             "origin": "Boston",
             "where": "Portland, Maine",
             "travel_mode": "drive",
         })
-        self.assertIn('id="priorityChips" hidden', driven.text)
+        self.assertIn('name="origin" value="Boston"', driven.text)
+        self.assertIn("road_trip_home", driven.text)
+        self.assertNotIn("flight_priority", driven.text)
         drive_trip = {
             "title": "Maine coast",
             "location": "Portland, Maine",
@@ -701,7 +723,7 @@ class SmokeTests(unittest.TestCase):
         prompt = app.client.calls[0]["messages"][0]["content"]
         self.assertIn("Flying or driving from: Boston", prompt)
         self.assertIn("Where: Lisbon, Portugal", prompt)
-        self.assertIn("Flight priority: Shortest trip", prompt)
+        self.assertNotIn("Flight priority:", prompt.split("Trip request:", 1)[-1])
         page = self.client.get(body["redirect"])
         self.assertIn("<h2>Getting there</h2>", page.text)
         self.assertIn("Boston", page.text)
@@ -960,7 +982,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("getting_there", prompt)
         self.assertIn("Do not invent flight numbers", prompt)
         self.assertIn("Flying or driving from: Boston", prompt)
-        self.assertIn("Flight priority: Lowest price", prompt)
+        self.assertNotIn("Flight priority:", prompt.split("Trip request:", 1)[-1])
         self.assertIn("Reykjavik, Iceland", prompt)
         self.assertIn("Pace and interests: Food, Nature", prompt)
 
@@ -1983,8 +2005,9 @@ class SmokeTests(unittest.TestCase):
                 )
                 self.assert_new_trip_header(response.text)
             self.assertIn('gtag("event", "generate_trip"', pages["/"].text)
-            self.assertIn("origin_provided", pages["/"].text)
-            self.assertIn("flight_priority", pages["/"].text)
+            self.assertIn("trip_style", pages["/"].text)
+            self.assertNotIn("origin_provided", pages["/"].text)
+            self.assertNotIn("flight_priority", pages["/"].text)
             self.assertIn("trip_ready", pages["/pages/amsterdam-canal-belt-walkable.html"].text)
             self.assertNotIn("trip_ready", pages["/"].text)
             self.assertNotIn("trip_ready", pages["/this-page-does-not-exist"].text)
@@ -2193,7 +2216,8 @@ class SmokeTests(unittest.TestCase):
             self.assert_heading_order(page.text, token)
             self.assertIn(f"Getting to {display}", page.text, token)
             self.assertIn("Planning from a specific city? Build your own trip", page.text, token)
-            self.assertIn("#origin", page.text, token)
+            self.assertIn("#plan", page.text, token)
+            self.assertNotIn("#origin", page.text, token)
             intro = self._guide_copy(page.text)
             self.assertTrue(intro, token)
             words = re.sub(r"<[^>]+>", " ", intro).split()
@@ -3486,7 +3510,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn('data-value="No car"', home)
         self.assertIn('data-value="Private pool">Private pool<', home)
         self.assertIn('data-value="Family with kids"', home)
-        self.assertIn("e.g. no car, private pool, quiet at night, pet policy in writing", home)
+        self.assertIn("e.g. temples, a day trip to Nara", home)
         self.assertNotIn("Kitchen", app.EXAMPLE_FIELDS["must"])
         self.assertIn("No car", app.EXAMPLE_FIELDS["must"])
         for card in ("london-quiet-romantic-getaway", "new-york-quiet-romantic-getaway",
