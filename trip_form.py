@@ -234,6 +234,16 @@ def _pace_label(pace):
     }.get(key, "")
 
 
+def format_amount(amount):
+    """Group digits the way en-US Intl.NumberFormat does, so 2500 is 2,500."""
+    text = str(amount or "")
+    if "." in text:
+        whole, frac = text.split(".", 1)
+        grouped = f"{int(whole):,}"
+        return f"{grouped}.{frac}" if frac else grouped
+    return f"{int(text):,}"
+
+
 def _interest_phrase(interests, must):
     items = []
     for raw in (interests, must):
@@ -271,7 +281,7 @@ def summary_sentence(fields):
     if length and where:
         sentence = f"{length} in {where}"
     elif where:
-        sentence = where
+        sentence = f"A trip to {where}"
     elif length:
         sentence = length
     else:
@@ -295,17 +305,17 @@ def summary_sentence(fields):
         bits.append(f"with {interests}")
     level = BUDGET_LEVEL_LABELS.get(normalize_budget_level(fields.get("budget_level")), "")
     if level:
-        bits.append(level)
+        bits.append(f"on a {level} budget")
     spend = [SPEND_LABELS[key] for key in normalize_spend(fields.get("spend_more"))]
     if spend:
         phrase = spend[0] if len(spend) == 1 else (
             f"{spend[0]} and {spend[1]}" if len(spend) == 2 else ", ".join(spend[:-1]) + f", and {spend[-1]}"
         )
-        bits.append(f"spend more on {phrase}")
+        bits.append(f"spending more on {phrase}")
     amount = normalize_amount(fields.get("budget_total"))
     currency = normalize_currency(fields.get("budget_currency"))
     if amount and currency:
-        bits.append(f"budget {amount} {currency}")
+        bits.append(f"with a total budget of {format_amount(amount)} {currency}")
     if not bits:
         return EMPTY_SUMMARY
     text = bits[0]

@@ -28,15 +28,13 @@ FLEX = ("exact", "1", "3", "7")
 FLEX_LABELS = {"exact": "Exact dates", "1": "± 1 day", "3": "± 3 days", "7": "± 1 week"}
 STOPS = ("any", "nonstop", "1")
 STOPS_LABELS = {"any": "Any", "nonstop": "Nonstop only", "1": "1 stop at most"}
+STOPS_SUMMARY = {"any": "Any stops", "nonstop": "Nonstop only", "1": "1 stop at most"}
 _DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _PRICE_RE = re.compile(r"[$€£¥]|(\b\d[\d,]*(?:\.\d+)?\s*(?:usd|eur|gbp|dollars|euros|pounds)\b)", re.I)
 
-# Shown next to the outbound link so the page says what the URL actually carries.
 HANDOFF_NOTE = (
-    "The link carries the route, the dates, and the passenger count. "
-    "Cabin is included for Business and First. Economy is Google Flights' own default, "
-    "so it is left as Economy there. Premium economy, date flexibility, and stops "
-    "did not stick in a Google Flights link, so they stay on this page only."
+    "Opens Google Flights in a new tab with your route, dates and travelers. "
+    "Set stops and date flexibility there. Google's terms and privacy policy apply there."
 )
 
 
@@ -253,8 +251,8 @@ def _chip_row(name, options, selected, label):
     for value, text in options:
         on = "true" if value == selected else "false"
         buttons.append(
-            f'<button type="button" class="chip" data-field="{esc(name)}" data-value="{esc(value)}" '
-            f'aria-pressed="{on}">{esc(text)}</button>'
+            f'<button type="button" class="chip" data-field="{esc(name)}" data-label="{esc(text)}" '
+            f'data-value="{esc(value)}" aria-pressed="{on}">{esc(text)}</button>'
         )
     return f'<div class="chips" role="group" aria-label="{esc(label)}">{"".join(buttons)}</div>'
 
@@ -281,8 +279,8 @@ def form_html(state, errors, prefill_note=""):
   <div class="fs-top">
     <span class="choice-label" id="tripKindLabel">Trip</span>
     <div class="tf-type fs-kind" role="group" aria-labelledby="tripKindLabel">
-      <button type="button" class="chip" data-field="kind" data-value="round" aria-pressed="{"true" if not one_way else "false"}">Round trip</button>
-      <button type="button" class="chip" data-field="kind" data-value="one" aria-pressed="{"true" if one_way else "false"}">One way</button>
+      <button type="button" class="chip" data-field="kind" data-label="Round trip" data-value="round" aria-pressed="{"true" if not one_way else "false"}">Round trip</button>
+      <button type="button" class="chip" data-field="kind" data-label="One way" data-value="one" aria-pressed="{"true" if one_way else "false"}">One way</button>
     </div>
     <input type="hidden" id="fsKind" name="kind" value="{esc(kind)}">
   </div>
@@ -464,7 +462,7 @@ def results_html(state):
         _people_label(state),
         CABIN_LABELS.get(state.get("cabin"), "Economy"),
         FLEX_LABELS.get(state.get("flex"), "Exact dates"),
-        STOPS_LABELS.get(state.get("stops"), "Any"),
+        STOPS_SUMMARY.get(state.get("stops"), "Any stops"),
     ])
     arrow = "→" if state.get("kind") == "one" else "⇄"
     airports = _airport_table(place) if place else ""
@@ -484,8 +482,7 @@ def results_html(state):
         "to see current flights, times, and prices.</p>"
         f'<a class="hp-submit fs-out" href="{esc(url)}" target="_blank" rel="noopener noreferrer">'
         'Search Google Flights <span aria-hidden="true">↗</span></a>'
-        f'<p class="hint">{esc(HANDOFF_NOTE)} Opens Google Flights in a new tab. '
-        "Google's terms and privacy policy apply there.</p>"
+        f'<p class="hint">{esc(HANDOFF_NOTE)}</p>'
         "</div>"
     )
     return (

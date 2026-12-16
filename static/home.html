@@ -56,7 +56,7 @@
         <input type="hidden" name="dest_lng" id="dest_lng" value="">
       </div>
       <div class="hp-field tf-block c6" id="driveStart"%%DRIVE_HIDDEN%%>
-        <label class="tf-q" for="start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 17h14M3 17v-4l2-5h14l2 5v4"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg> Where does the drive start? <span class="tf-req">required for road trips</span></label>
+        <label class="tf-q" for="start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 17h14M3 17v-4l2-5h14l2 5v4"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg> Where does the drive start? <span class="tf-req tf-req-long">required for road trips</span><span class="tf-req tf-req-short">required</span></label>
         <input id="start" type="text" name="origin" value="%%ORIGIN%%" placeholder="City or town" autocomplete="off" aria-invalid="%%START_INVALID%%"%%ORIGIN_DISABLED%% role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="startSuggest">
         <ul class="place-suggest" id="startSuggest" role="listbox" aria-label="Matching places" hidden></ul>
         <input type="hidden" name="origin_place" id="origin_place" value=""%%ORIGIN_DISABLED%%>
@@ -89,6 +89,7 @@
         <div class="chips tf-answers" role="group" aria-labelledby="qStyle">%%STYLE_CHIPS%%</div>
         <input type="hidden" name="trip_style" id="trip_style" value="%%TRIP_STYLE%%">
         <div class="hint" id="tripStyleHint">%%STYLE_HINT%%</div>
+        <p class="tf-start-jump" id="startJump"><a href="#driveStart" id="startJumpLink">Add where the drive starts ↑</a></p>
       </div>
       <div class="hp-field tf-block c4">
         <p class="tf-q" id="qPace">What pace?</p>
@@ -117,7 +118,7 @@
         <input type="hidden" name="spend_more" id="spend_more" value="%%SPEND%%">
       </div>
       <div class="hp-field tf-block c12 tf-setbudget-block">
-        <button type="button" class="tf-own-toggle tf-setbudget-toggle" id="setBudgetToggle" aria-expanded="%%SET_EXPANDED%%" aria-controls="setBudget">Have a set budget?</button>
+        <button type="button" class="tf-own-toggle tf-setbudget-toggle" id="setBudgetToggle" aria-expanded="%%SET_EXPANDED%%" aria-controls="setBudget">%%SET_LABEL%%</button>
         <div class="tf-setbudget" id="setBudget"%%SET_HIDDEN%%>
           <div class="tf-grid tf-setbudget-grid">
             <div class="hp-field c3">
@@ -228,7 +229,7 @@
     var who = whoLabels[whoKey] || val("who");
     var sentence = "";
     if (length && where) sentence = length + " in " + where;
-    else if (where) sentence = where;
+    else if (where) sentence = "A trip to " + where;
     else if (length) sentence = length;
     if (who) sentence = sentence ? sentence + " for " + who : who.charAt(0).toUpperCase() + who.slice(1);
     var bits = [];
@@ -248,13 +249,16 @@
     var withBits = joinAnd(interests);
     if (withBits) bits.push("with " + withBits);
     var level = levelLabels[val("budget_level")];
-    if (level) bits.push(level);
-    var spend = splitList(val("spend_more").replace(/,/g, ",")).map(function (item) { return spendLabels[item] || ""; }).filter(Boolean);
+    if (level) bits.push("on a " + level + " budget");
+    var spend = splitList(val("spend_more")).map(function (item) { return spendLabels[item] || ""; }).filter(Boolean);
     var spendText = joinAnd(spend);
-    if (spendText) bits.push("spend more on " + spendText);
-    var amount = val("budgetTotal");
+    if (spendText) bits.push("spending more on " + spendText);
+    var amount = val("budgetTotal").replace(/,/g, "");
     var currency = val("budgetCurrency");
-    if (/^\d+(\.\d{1,2})?$/.test(amount.replace(/,/g, "")) && currency) bits.push("budget " + amount.replace(/,/g, "") + " " + currency);
+    if (/^\d+(\.\d{1,2})?$/.test(amount) && currency) {
+      var grouped = new Intl.NumberFormat(undefined, { maximumFractionDigits: 2 }).format(Number(amount));
+      bits.push("with a total budget of " + grouped + " " + currency);
+    }
     if (!bits.length) return "Start with where you’re going. Tap any answers that fit.";
     var text = bits[0];
     if (bits.length > 1) text += ", " + bits.slice(1).join(", ");
@@ -299,6 +303,15 @@
     }
   }
 
+  function syncSetBudget() {
+    var box = document.getElementById("setBudget");
+    var btn = document.getElementById("setBudgetToggle");
+    if (!box || !btn) return;
+    var open = !box.hidden;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? "Remove set budget" : "Have a set budget?";
+  }
+
   function syncRoad(announce) {
     var road = val("trip_style") === "road_trip_home";
     var start = document.getElementById("driveStart");
@@ -324,6 +337,8 @@
     else if (mode && mode.value === "drive" && !road) mode.value = "either";
     var hint = document.getElementById("tripStyleHint");
     if (hint) hint.textContent = styleHints[val("trip_style")] || styleHints[""];
+    var jump = document.getElementById("startJump");
+    if (jump) jump.classList.toggle("is-on", road);
     if (announce && road && !was) {
       var live = document.getElementById("roadAnnounce");
       if (live) live.textContent = "Starting point added for a road trip from home.";
@@ -384,10 +399,17 @@
     }
     if (own && own.id === "setBudgetToggle") {
       var box = document.getElementById("setBudget");
-      var openBudget = box.hidden;
-      box.hidden = !openBudget;
-      own.setAttribute("aria-expanded", openBudget ? "true" : "false");
-      if (openBudget) document.getElementById("budgetTotal").focus();
+      if (!box.hidden) {
+        document.getElementById("budgetTotal").value = "";
+        document.getElementById("budgetCurrency").value = "";
+        box.hidden = true;
+      } else {
+        box.hidden = false;
+        document.getElementById("budgetTotal").focus();
+      }
+      syncSetBudget();
+      renderSummary();
+      saveDraft();
       return;
     }
     var btn = event.target.closest ? event.target.closest("#plan .chip") : null;
@@ -508,8 +530,20 @@
     });
   }
 
+  var jumpLink = document.getElementById("startJumpLink");
+  if (jumpLink) {
+    jumpLink.addEventListener("click", function (event) {
+      event.preventDefault();
+      var field = document.getElementById("start");
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (field && field.scrollIntoView) field.scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "center"});
+      if (field && field.focus) field.focus();
+    });
+  }
+
   restoreDraft();
   syncRoad(false);
+  syncSetBudget();
   syncChips();
   renderSummary();
   syncFlights();

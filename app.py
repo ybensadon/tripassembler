@@ -3563,7 +3563,8 @@ def _chip_buttons(field, options, selected, multi=False):
         multi_attr = ' data-multi="1"' if multi else ""
         parts.append(
             f'<button type="button" class="chip" data-field="{html.escape(field, quote=True)}"'
-            f'{multi_attr} aria-pressed="{on}" data-value="{html.escape(value, quote=True)}">'
+            f'{multi_attr} aria-pressed="{on}" data-label="{html.escape(label, quote=True)}" '
+            f'data-value="{html.escape(value, quote=True)}">'
             f"{html.escape(label)}</button>"
         )
     return "".join(parts)
@@ -3684,6 +3685,7 @@ def render_home(error="", values=None):
         "%%DRIVE_HIDDEN%%": "" if road else " hidden",
         "%%DEST_SPAN%%": "c6" if road else "c12",
         "%%ORIGIN_DISABLED%%": "" if road else " disabled",
+        "%%SET_LABEL%%": "Remove set budget" if set_open else "Have a set budget?",
         "%%SET_EXPANDED%%": "true" if set_open else "false",
         "%%SET_HIDDEN%%": "" if set_open else " hidden",
         "%%CURRENCY_OPTIONS%%": "".join(currency_options),

@@ -959,14 +959,14 @@ def _hero_photo(assembly, records, slug=""):
 
 
 _STYLE_LINE = {
-    "one_base": "one base",
-    "several_stops": "several stops",
-    "road_trip_home": "a road trip from home",
+    "one_base": "One base",
+    "several_stops": "Several stops",
+    "road_trip_home": "Road trip from home",
 }
 
 
 def _planned_as_html(assembly):
-    """'Planned as: several stops · Change' when a style was chosen or inferred."""
+    """'Planned as: Several stops · Change' when a style was chosen or inferred."""
     assembly = assembly if isinstance(assembly, dict) else {}
     raw = assembly.get("trip_style")
     if isinstance(raw, dict):

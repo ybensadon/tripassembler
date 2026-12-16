@@ -46,13 +46,18 @@ class SummaryAndQualityTests(unittest.TestCase):
         self.assertEqual(
             filled,
             "About a week in Kyoto, Japan for 2 adults, from one base, at a relaxed pace, "
-            "with food and museums, comfortable, spend more on food.",
+            "with food and museums, on a comfortable budget, spending more on food.",
         )
         road = trip_form.summary_sentence({
             "where": "Lagos", "origin": "Accra", "travel_mode": "drive",
         })
         self.assertEqual(road, "A road trip from Accra to Lagos, with stops along the way.")
         self.assertEqual(trip_form.summary_sentence({}), trip_form.EMPTY_SUMMARY)
+        total = trip_form.summary_sentence({
+            "where": "Kyoto, Japan", "budget_total": "2500", "budget_currency": "USD",
+        })
+        self.assertEqual(total, "A trip to Kyoto, Japan, with a total budget of 2,500 USD.")
+        self.assertTrue(total.startswith("A trip to "))
 
     def test_missing_origin_is_not_rejected(self):
         fields = dict(GOOD)
@@ -71,6 +76,23 @@ class SummaryAndQualityTests(unittest.TestCase):
         self.assertEqual(verdict["tier"], tq.PUBLIC)
         same = tq.classify_fields(dict(GOOD, origin="Lisbon", where="Lisbon, Portugal"), {})
         self.assertEqual(same["reasons"], ["same_origin_destination"])
+
+
+class StopsSummaryTests(unittest.TestCase):
+    def test_results_summary_never_uses_a_bare_any(self):
+        import flights
+        self.assertEqual(
+            flights.STOPS_SUMMARY,
+            {"any": "Any stops", "nonstop": "Nonstop only", "1": "1 stop at most"},
+        )
+        for stops, label in flights.STOPS_SUMMARY.items():
+            state = flights.normalize_query({
+                "search": "1", "from": "SFO", "to": "Kyoto, Japan",
+                "depart": "2027-04-10", "return": "2027-04-17", "stops": stops,
+            })
+            html_out = flights.results_html(state)
+            self.assertIn(label, html_out)
+            self.assertNotRegex(html_out, r"· Any(?! stops)")
 
 
 class GoogleFlightsUrlTests(unittest.TestCase):
