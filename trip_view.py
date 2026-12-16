@@ -958,6 +958,42 @@ def _hero_photo(assembly, records, slug=""):
     return None
 
 
+_STYLE_LINE = {
+    "one_base": "One base",
+    "several_stops": "Several stops",
+    "road_trip_home": "Road trip from home",
+}
+
+
+def _planned_as_html(assembly):
+    """'Planned as: Several stops · Change' when a style was chosen or inferred."""
+    assembly = assembly if isinstance(assembly, dict) else {}
+    raw = assembly.get("trip_style")
+    if isinstance(raw, dict):
+        raw = raw.get("choice") or raw.get("style") or ""
+    style = str(raw or "").strip()
+    if style not in _STYLE_LINE:
+        return ""
+    if style == "road_trip_home":
+        origin = ""
+        block = assembly.get("getting_there") if isinstance(assembly.get("getting_there"), dict) else {}
+        origin = str(block.get("origin") or assembly.get("origin") or "").strip()
+        if len(origin) < 2:
+            return ""
+    other = "several_stops" if style == "one_base" else "one_base"
+    location = _text(assembly.get("location"))
+    pairs = []
+    if location:
+        pairs.append(("where", location))
+    pairs.append(("trip_style", other))
+    from urllib.parse import urlencode
+    href = "/?" + urlencode(pairs) + "#plan"
+    return (
+        f'<p class="planned-as">Planned as: {esc(_STYLE_LINE[style])} · '
+        f'<a href="{esc(href)}">Change</a></p>'
+    )
+
+
 def hero_html(assembly, records, route, points, crumbs="", slug="", updated=""):
     title = _text((assembly or {}).get("title")) or "Your trip"
     summary = _text((assembly or {}).get("summary"))
@@ -980,18 +1016,19 @@ def hero_html(assembly, records, route, points, crumbs="", slug="", updated=""):
     if location:
         location_html = f'<p class="trip-location"><strong>Location:</strong> {esc(location)}</p>'
     updated_html = page_dates.updated_line(updated, css="hero-updated") if updated else ""
+    planned_html = _planned_as_html(assembly)
     if photo:
         media = _img(photo, title or location or "Trip", eager=True)
         credit = _credit(photo)
         return (
             f'<section class="trip-hero has-photo">{media}'
             f'<div class="hero-shade"></div><div class="hero-copy">{crumbs}{kicker_html}'
-            f'<h1 class="trip-title">{esc(title)}</h1>{updated_html}{summary_html}{chip_row}{location_html}</div>'
+            f'<h1 class="trip-title">{esc(title)}</h1>{planned_html}{updated_html}{summary_html}{chip_row}{location_html}</div>'
             f'{credit}</section>'
         )
     return (
         f'<section class="trip-hero no-photo"><div class="hero-copy">{crumbs}{kicker_html}'
-        f'<h1 class="trip-title">{esc(title)}</h1>{updated_html}{summary_html}{chip_row}{location_html}</div></section>'
+        f'<h1 class="trip-title">{esc(title)}</h1>{planned_html}{updated_html}{summary_html}{chip_row}{location_html}</div></section>'
     )
 
 
@@ -1119,7 +1156,7 @@ def _plan_href(location):
     location = _text(location)
     if not location:
         return ""
-    return "/?" + urlencode({"where": location}) + "#origin"
+    return "/?" + urlencode({"where": location}) + "#plan"
 
 
 def nav_html(assembly, actions_html):

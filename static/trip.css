@@ -94,6 +94,15 @@
 .trip-hero.no-photo .hero-updated { color: var(--ink-mute, #6b645b); }
 .hero-updated time { font-style: normal; }
 
+.planned-as {
+  margin: 10px 0 0;
+  font-size: 15px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.92);
+}
+.planned-as a { color: inherit; font-weight: 600; text-underline-offset: 3px; }
+.trip-hero.no-photo .planned-as { color: var(--ink, #1c1a17); }
+
 .hero-summary {
   max-width: 62ch;
   margin: 14px 0 0;

@@ -38,7 +38,7 @@
       <span class="hp-kicker"><span aria-hidden="true"></span>AI trip planner · Fresh every time · day-by-day</span>
       <span class="hp-title">Assemble the <em>perfect</em> trip.</span>
     </h1>
-    <p class="hp-lede">Your constraints, not a wish list. Where you’re coming from, a destination, how many nights, who’s coming, a budget, and one must-have are enough for a strong day-by-day plan.</p>
+    <p class="hp-lede">Your constraints, not a wish list. Pick a destination, tap what fits, and get a day-by-day plan built around your answers.</p>
   </div>
   <button type="button" class="hp-pause" id="heroPause" aria-pressed="false" aria-controls="heroSlides" hidden>Pause photos</button>
 </section>
@@ -46,130 +46,107 @@
 <div class="hp-plan-wrap">
   <form id="plan" class="hp-plan" action="/assemble" method="post">
     %%ERROR%%
-    <div class="hp-front">
-      <div class="hp-field">
-        <label for="origin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg> From</label>
-        <input id="origin" type="text" name="origin" value="%%ORIGIN%%" placeholder="City or airport, e.g. SFO" required aria-invalid="%%ORIGIN_INVALID%%" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="originSuggest">
-        <ul class="place-suggest" id="originSuggest" role="listbox" aria-label="Matching places" hidden></ul>
-        <input type="hidden" name="origin_place" id="origin_place" value="">
-        <input type="hidden" name="origin_lat" id="origin_lat" value="">
-        <input type="hidden" name="origin_lng" id="origin_lng" value="">
-        <p class="field-error" id="originError"%%ORIGIN_ERROR_HIDDEN%%>Add a city or airport so we can plan how you get there.</p>
-        <div class="chips" role="group" aria-label="Origin suggestions">
-          <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="New York">New York</button>
-          <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="London">London</button>
-          <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="Los Angeles">Los Angeles</button>
-          <button type="button" class="chip" data-target="origin" data-mode="replace" data-value="Chicago">Chicago</button>
-        </div>
-      </div>
-      <div class="hp-field">
-        <label for="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> To</label>
-        <input id="where" type="text" name="where" value="%%WHERE%%" placeholder="City and country, e.g. Kyoto, Japan" required autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="whereSuggest">
+    <div class="tf-grid" id="planGrid">
+      <div class="hp-field tf-block %%DEST_SPAN%%" id="destBlock">
+        <label class="tf-q" for="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Where are you going? <span class="tf-req">required</span></label>
+        <input id="where" type="text" name="where" value="%%WHERE%%" placeholder="City, region, or country" required aria-invalid="%%WHERE_INVALID%%" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="whereSuggest">
         <ul class="place-suggest" id="whereSuggest" role="listbox" aria-label="Matching places" hidden></ul>
         <input type="hidden" name="dest_place" id="dest_place" value="">
         <input type="hidden" name="dest_lat" id="dest_lat" value="">
         <input type="hidden" name="dest_lng" id="dest_lng" value="">
-        <div class="hint">City and country work best. You can also type “from SFO to Lisbon”.</div>
       </div>
-      <div class="hp-field">
-        <label for="must"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> One must-have</label>
-        <input id="must" type="text" name="must" value="%%MUST%%" placeholder="e.g. no car, private pool, quiet at night, pet policy in writing" autocomplete="off">
-        <div class="hint">A deal-breaker, not a wish list.</div>
+      <div class="hp-field tf-block c6" id="driveStart"%%DRIVE_HIDDEN%%>
+        <label class="tf-q" for="start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 17h14M3 17v-4l2-5h14l2 5v4"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg> Where does the drive start? <span class="tf-req tf-req-long">required for road trips</span><span class="tf-req tf-req-short">required</span></label>
+        <input id="start" type="text" name="origin" value="%%ORIGIN%%" placeholder="City or town" autocomplete="off" aria-invalid="%%START_INVALID%%"%%ORIGIN_DISABLED%% role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="startSuggest">
+        <ul class="place-suggest" id="startSuggest" role="listbox" aria-label="Matching places" hidden></ul>
+        <input type="hidden" name="origin_place" id="origin_place" value=""%%ORIGIN_DISABLED%%>
+        <input type="hidden" name="origin_lat" id="origin_lat" value=""%%ORIGIN_DISABLED%%>
+        <input type="hidden" name="origin_lng" id="origin_lng" value=""%%ORIGIN_DISABLED%%>
+        <p class="field-error" id="startError"%%START_ERROR_HIDDEN%%>Add where the drive starts so the map can begin there.</p>
+        <div class="hint">The route map starts here and follows your stops to the destination.</div>
       </div>
-    </div>
-    <div class="chips hp-must-chips" role="group" aria-label="Must-have suggestions">
-      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Walkable">Walkable</button>
-      <button type="button" class="chip" data-target="must" data-mode="append" data-value="No car">No car</button>
-      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Private pool">Private pool</button>
-      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Quiet">Quiet</button>
-      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Near beach">Near beach</button>
-      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Pet-friendly">Pet-friendly</button>
-      <button type="button" class="chip" data-target="must" data-mode="append" data-value="Great food scene">Great food scene</button>
-    </div>
-
-    <details class="hp-more" id="moreDetails"%%DETAILS_OPEN%%>
-      <summary><span class="hp-more-title">More details</span> <span class="hp-more-sub">Budget, who’s coming, timing, pace</span></summary>
-      <div class="hp-more-grid">
-        <div class="hp-field">
-          <label for="budget"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Budget</label>
-          <input id="budget" type="text" name="budget" value="%%BUDGET%%" placeholder="Nightly budget, e.g. under $200/night">
-          <div class="chips" role="group" aria-label="Budget suggestions">
-            <button type="button" class="chip" data-target="budget" data-mode="replace" data-value="Under $150/night">Under $150/night</button>
-            <button type="button" class="chip" data-target="budget" data-mode="replace" data-value="$150–300/night">$150–300/night</button>
-            <button type="button" class="chip" data-target="budget" data-mode="replace" data-value="Luxury">Luxury</button>
-          </div>
-          <div class="hint">A nightly range beats “cheap” or “nice”.</div>
+      <p id="roadAnnounce" class="tf-vh" role="status" aria-live="polite"></p>
+      <div class="hp-field tf-block c6">
+        <p class="tf-q" id="qLen">How long?</p>
+        <div class="chips tf-answers" role="group" aria-labelledby="qLen">%%WHEN_CHIPS%%</div>
+        <button type="button" class="tf-own-toggle" aria-expanded="%%WHEN_EXPANDED%%" aria-controls="whenWrap">+ Or type your own</button>
+        <div class="tf-own" id="whenWrap"%%WHEN_OWN_HIDDEN%%>
+          <label class="tf-own-label" for="when">Or type your own</label>
+          <input id="when" type="text" name="when" value="%%WHEN%%" placeholder="e.g. 5 nights, or June 10–15" autocomplete="off">
         </div>
-        <div class="hp-field">
-          <label for="who"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> Who’s coming and space needed</label>
-          <input id="who" type="text" name="who" value="%%WHO%%" placeholder="e.g. 2 adults and 1 child, 2 bedrooms">
-          <div class="chips" role="group" aria-label="Travel party suggestions">
-            <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Solo">Solo</button>
-            <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Couple">Couple</button>
-            <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Family with kids">Family with kids</button>
-            <button type="button" class="chip" data-target="who" data-mode="replace" data-value="Group of friends">Group of friends</button>
-          </div>
-          <div class="hint">Plus bedrooms or pets if they change the stay.</div>
+      </div>
+      <div class="hp-field tf-block c6">
+        <p class="tf-q" id="qWho">Who’s coming?</p>
+        <div class="chips tf-answers" role="group" aria-labelledby="qWho">%%WHO_CHIPS%%</div>
+        <button type="button" class="tf-own-toggle" aria-expanded="%%WHO_EXPANDED%%" aria-controls="whoWrap">+ Or type your own</button>
+        <div class="tf-own" id="whoWrap"%%WHO_OWN_HIDDEN%%>
+          <label class="tf-own-label" for="who">Or type your own</label>
+          <input id="who" type="text" name="who" value="%%WHO%%" placeholder="e.g. 2 adults and 1 child, 2 bedrooms" autocomplete="off">
         </div>
-        <div class="hp-field">
-          <label for="when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Timing and other notes</label>
-          <input id="when" type="text" name="when" value="%%WHEN%%" placeholder="e.g. 4 nights in early December">
-          <div class="chips" role="group" aria-label="Timing suggestions">
-            <button type="button" class="chip" data-target="when" data-mode="append" data-value="This weekend">This weekend</button>
-            <button type="button" class="chip" data-target="when" data-mode="append" data-value="Next month">Next month</button>
-            <button type="button" class="chip" data-target="when" data-mode="append" data-value="1 week">1 week</button>
-            <button type="button" class="chip" data-target="when" data-mode="append" data-value="Flexible dates">Flexible dates</button>
-          </div>
-          <div class="hint">Nights plus a month or dates. Length is what makes the day-by-day plan.</div>
+      </div>
+      <div class="hp-field tf-block c12 tf-style">
+        <p class="tf-q" id="qStyle">How do you want to stay? <span class="optional">optional</span></p>
+        <div class="chips tf-answers" role="group" aria-labelledby="qStyle">%%STYLE_CHIPS%%</div>
+        <input type="hidden" name="trip_style" id="trip_style" value="%%TRIP_STYLE%%">
+        <div class="hint" id="tripStyleHint">%%STYLE_HINT%%</div>
+        <p class="tf-start-jump" id="startJump"><a href="#driveStart" id="startJumpLink">Add where the drive starts ↑</a></p>
+      </div>
+      <div class="hp-field tf-block c4">
+        <p class="tf-q" id="qPace">What pace?</p>
+        <div class="chips tf-answers" role="group" aria-labelledby="qPace">%%PACE_CHIPS%%</div>
+        <input type="hidden" name="pace" id="pace" value="%%PACE%%">
+      </div>
+      <div class="hp-field tf-block c8">
+        <p class="tf-q" id="qInt">What matters to you? <span class="optional">pick any</span></p>
+        <div class="chips tf-answers" role="group" aria-labelledby="qInt">%%INTEREST_CHIPS%%</div>
+        <button type="button" class="tf-own-toggle" aria-expanded="%%INTERESTS_EXPANDED%%" aria-controls="interestsWrap">+ Add something else</button>
+        <div class="tf-own" id="interestsWrap"%%INTERESTS_OWN_HIDDEN%%>
+          <label class="tf-own-label" for="interests">Add something else</label>
+          <input id="interests" type="text" name="interests" value="%%INTERESTS%%" placeholder="e.g. temples, a day trip to Nara" autocomplete="off">
         </div>
-        <div class="hp-field">
-          <label for="interests"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg> Pace and interests <span class="optional">optional</span></label>
-          <input id="interests" type="text" name="interests" value="%%INTERESTS%%" placeholder="e.g. relaxed pace, food, museums">
-          <div class="chips" role="group" aria-label="Pace and interest suggestions">
-            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Relaxed pace">Relaxed pace</button>
-            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Packed itinerary">Packed itinerary</button>
-            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Food">Food</button>
-            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Nature">Nature</button>
-            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Museums">Museums</button>
-            <button type="button" class="chip" data-target="interests" data-mode="append" data-value="Nightlife">Nightlife</button>
-          </div>
-        </div>
-        <div class="hp-field hp-travel">
-          <span class="choice-label" id="modeLabel">Fly or drive</span>
-          <div class="segment" role="group" aria-labelledby="modeLabel">
-            <button type="button" class="chip" data-target="travel_mode" data-mode="replace" data-value="fly" aria-pressed="%%MODE_FLY%%">Fly</button>
-            <button type="button" class="chip" data-target="travel_mode" data-mode="replace" data-value="drive" aria-pressed="%%MODE_DRIVE%%">Drive</button>
-            <button type="button" class="chip" data-target="travel_mode" data-mode="replace" data-value="either" aria-pressed="%%MODE_EITHER%%">Either</button>
-          </div>
-          <input type="hidden" id="travel_mode" name="travel_mode" value="%%TRAVEL_MODE%%">
-          <div id="priorityChips"%%PRIORITY_HIDDEN%%>
-            <span class="choice-label" id="priorityLabel">Flight priority</span>
-            <div class="chips" role="group" aria-labelledby="priorityLabel">
-              <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="fewest_stops" aria-pressed="%%PRI_STOPS%%">Fewest stops</button>
-              <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="shortest" aria-pressed="%%PRI_SHORT%%">Shortest trip</button>
-              <button type="button" class="chip" data-target="flight_priority" data-mode="replace" data-value="lowest_price" aria-pressed="%%PRI_PRICE%%">Lowest price</button>
+        <input type="hidden" name="must" id="must" value="%%MUST%%">
+      </div>
+      <div class="hp-field tf-block c6">
+        <p class="tf-q" id="qBud">What budget level? <span class="optional">optional</span></p>
+        <div class="chips tf-answers" role="group" aria-labelledby="qBud">%%BUDGET_CHIPS%%</div>
+        <input type="hidden" name="budget_level" id="budget_level" value="%%BUDGET_LEVEL%%">
+        <div class="hint">We match the level to prices where you’re going.</div>
+      </div>
+      <div class="hp-field tf-block c6">
+        <p class="tf-q" id="qSpend">Where to spend more? <span class="optional">optional, pick any</span></p>
+        <div class="chips tf-answers" role="group" aria-labelledby="qSpend">%%SPEND_CHIPS%%</div>
+        <input type="hidden" name="spend_more" id="spend_more" value="%%SPEND%%">
+      </div>
+      <div class="hp-field tf-block c12 tf-setbudget-block">
+        <button type="button" class="tf-own-toggle tf-setbudget-toggle" id="setBudgetToggle" aria-expanded="%%SET_EXPANDED%%" aria-controls="setBudget">%%SET_LABEL%%</button>
+        <div class="tf-setbudget" id="setBudget"%%SET_HIDDEN%%>
+          <div class="tf-grid tf-setbudget-grid">
+            <div class="hp-field c3">
+              <label class="tf-q tf-q-small" for="budgetTotal">Total for the trip</label>
+              <input id="budgetTotal" type="text" inputmode="decimal" name="budget_total" value="%%BUDGET_TOTAL%%" placeholder="Amount" autocomplete="off" aria-invalid="%%AMOUNT_INVALID%%">
+              <p class="field-error" id="amountError"%%AMOUNT_ERROR_HIDDEN%%>Enter the amount in numbers.</p>
             </div>
-            <input type="hidden" id="flight_priority" name="flight_priority" value="%%FLIGHT_PRIORITY%%">
+            <div class="hp-field c3">
+              <label class="tf-q tf-q-small" for="budgetCurrency">Currency</label>
+              <select id="budgetCurrency" name="budget_currency" class="tf-select" aria-invalid="%%CURRENCY_INVALID%%">%%CURRENCY_OPTIONS%%</select>
+              <p class="field-error" id="currencyError"%%CURRENCY_ERROR_HIDDEN%%>Choose a currency.</p>
+            </div>
           </div>
-          <div class="hint">We use From for the flights, a drive, and the ride from the airport.</div>
+          <div class="hint">Optional. Lodging, food, and getting around at the destination. Flights are planned separately.</div>
         </div>
       </div>
-    </details>
-
-    <div class="hp-summary" id="planSummary" aria-label="Your plan so far"></div>
-
+    </div>
+    <input type="hidden" id="travel_mode" name="travel_mode" value="%%TRAVEL_MODE%%">
+    <input type="hidden" id="budget" name="budget" value="%%BUDGET%%">
     <div class="hp-hp" aria-hidden="true">
       <label for="%%HONEYPOT%%">Leave this field empty</label>
       <input id="%%HONEYPOT%%" type="text" name="%%HONEYPOT%%" value="" tabindex="-1" autocomplete="off">
     </div>
     <input type="hidden" name="form_ts" value="%%FORM_TS%%">
     <input type="hidden" name="formEngagedMs" id="formEngagedMs" value="">
-
-    <div class="hp-plan-foot">
-      <div class="hp-strength">
-        <div id="strengthMeter" class="hp-meter" role="meter" aria-valuemin="0" aria-valuemax="6" aria-valuenow="%%SCORE%%" aria-labelledby="strengthLabel" aria-describedby="strengthTip">%%SCORE_SEGMENTS%%</div>
-        <div class="hp-strength-text"><strong id="strengthLabel">%%STRENGTH_LABEL%%</strong> <span class="hint" id="strengthTip">%%STRENGTH_TIP%%</span></div>
-      </div>
+    <p class="tf-flights-link">Need flights? <a id="flightsLink" href="%%FLIGHTS_HREF%%">Search flights <span aria-hidden="true">→</span></a></p>
+    <div class="hp-plan-foot tf-foot">
+      <p class="tf-live %%SUMMARY_CLASS%%" id="tripSummary" role="status" aria-live="polite">%%SUMMARY%%</p>
       <div class="hp-actions">
         <a class="hp-example" href="/?example=1">Try an example</a>
         <button type="submit" class="hp-submit">Assemble my trip <span aria-hidden="true">→</span></button>
@@ -177,7 +154,6 @@
     </div>
   </form>
 </div>
-
 <main class="hp-main">
   <section class="hp-section" aria-labelledby="hp-trips-title">
     <div class="wrap">
@@ -206,183 +182,183 @@
 (function () {
   var form = document.getElementById("plan");
   if (!form) return;
-  var fields = ["origin", "where", "budget", "who", "must", "when", "interests", "travel_mode", "flight_priority"];
+  var fields = ["where", "origin", "budget", "who", "must", "when", "interests", "travel_mode", "trip_style", "pace", "budget_level", "spend_more", "budget_total", "budget_currency"];
   var draftKey = "tripassembler-draft";
-  var tips = {
-    where: "Add a destination so we know where to plan.",
-    origin: "Add where you're flying or driving from.",
-    when: "Add how many nights for a better day-by-day plan.",
-    who: "Say who’s coming so the stays fit your group.",
-    budget: "Add a nightly budget so picks match what you want to spend.",
-    must: "Add one must-have — no car, a private pool, quiet, the beach."
+  var whenChips = {"2 nights": "A weekend", "3–4 nights": "3–4 nights", "3-4 nights": "3–4 nights", "7 nights": "About a week", "14 nights": "2 weeks"};
+  var whoLabels = {"solo": "solo", "couple": "2 adults", "family with kids": "a family with kids", "group of friends": "a group of friends"};
+  var paceLabels = {"relaxed pace": "at a relaxed pace", "balanced pace": "at a balanced pace", "packed itinerary": "at a packed pace"};
+  var levelLabels = {cheap: "keep it cheap", mid: "mid-range", comfortable: "comfortable", splurge: "splurge"};
+  var spendLabels = {stays: "stays", food: "food", experiences: "experiences", getting_around: "getting around"};
+  var styleHints = {
+    "": "Skip this and we’ll suggest one from your answers. You can change it on your trip.",
+    one_base: "One hotel or rental, with day trips.",
+    several_stops: "Move between places during the trip. No home start needed.",
+    road_trip_home: "Drive from home, with stops along the way."
   };
-  var labels = [
-    "Add a destination",
-    "Just started",
-    "Fill in a few more details",
-    "Good shape",
-    "Strong",
-    "Almost ready",
-    "Ready to assemble"
-  ];
 
   function val(id) {
     var el = document.getElementById(id);
     return el ? el.value.trim() : "";
   }
-
-  function whenOk(text) {
-    return /\d|week|night|day|weekend|month|flexible|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec/i.test(text);
+  function splitList(text) {
+    return text.split(",").map(function (part) { return part.trim(); }).filter(Boolean);
+  }
+  function joinAnd(items) {
+    if (!items.length) return "";
+    if (items.length === 1) return items[0];
+    if (items.length === 2) return items[0] + " and " + items[1];
+    return items.slice(0, -1).join(", ") + ", and " + items[items.length - 1];
+  }
+  function lowerFirst(text) {
+    if (!text) return "";
+    return text.charAt(0).toLowerCase() + text.slice(1);
   }
 
-  function strength() {
-    var have = {
-      where: val("where").length > 1,
-      origin: val("origin").length > 1,
-      when: whenOk(val("when")),
-      who: val("who").length > 0,
-      budget: val("budget").length > 0,
-      must: val("must").length > 0 || val("interests").length > 0
-    };
-    var order = ["where", "origin", "when", "who", "budget", "must"];
-    var score = 0;
-    var tip = "This is enough detail for a strong day-by-day plan.";
-    for (var i = 0; i < order.length; i++) {
-      if (have[order[i]]) score += 1;
-      else if (tip.indexOf("enough detail") !== -1) tip = tips[order[i]];
+  function summary() {
+    var where = val("where");
+    var origin = val("start");
+    var style = val("trip_style");
+    var road = style === "road_trip_home";
+    if (road && where && origin && !document.getElementById("start").disabled) {
+      return "A road trip from " + origin + " to " + where + ", with stops along the way.";
     }
-    return { score: score, tip: tip, label: labels[score] };
-  }
-
-  function renderStrength() {
-    var s = strength();
-    var meter = document.getElementById("strengthMeter");
-    var tip = document.getElementById("strengthTip");
-    var label = document.getElementById("strengthLabel");
-    if (meter) {
-      meter.setAttribute("aria-valuenow", String(s.score));
-      var segs = meter.querySelectorAll("i");
-      for (var i = 0; i < segs.length; i++) segs[i].className = i < s.score ? "is-on" : "";
+    if (road && where) return "A road trip to " + where + ", with stops along the way.";
+    var when = val("when");
+    var length = whenChips[when] || when;
+    var whoKey = val("who").toLowerCase();
+    var who = whoLabels[whoKey] || val("who");
+    var sentence = "";
+    if (length && where) sentence = length + " in " + where;
+    else if (where) sentence = "A trip to " + where;
+    else if (length) sentence = length;
+    if (who) sentence = sentence ? sentence + " for " + who : who.charAt(0).toUpperCase() + who.slice(1);
+    var bits = [];
+    if (sentence) bits.push(sentence);
+    if (style === "one_base") bits.push("from one base");
+    else if (style === "several_stops") bits.push("moving between several stops");
+    var pace = paceLabels[val("pace").toLowerCase()];
+    if (pace) bits.push(pace);
+    var interests = splitList(val("interests")).concat(splitList(val("must"))).map(lowerFirst);
+    var seen = {};
+    interests = interests.filter(function (item) {
+      var key = item.toLowerCase();
+      if (seen[key]) return false;
+      seen[key] = 1;
+      return true;
+    });
+    var withBits = joinAnd(interests);
+    if (withBits) bits.push("with " + withBits);
+    var level = levelLabels[val("budget_level")];
+    if (level) bits.push("on a " + level + " budget");
+    var spend = splitList(val("spend_more")).map(function (item) { return spendLabels[item] || ""; }).filter(Boolean);
+    var spendText = joinAnd(spend);
+    if (spendText) bits.push("spending more on " + spendText);
+    var amount = val("budgetTotal").replace(/,/g, "");
+    var currency = val("budgetCurrency");
+    if (/^\d+(\.\d{1,2})?$/.test(amount) && currency) {
+      var grouped = new Intl.NumberFormat(undefined, { maximumFractionDigits: 2 }).format(Number(amount));
+      bits.push("with a total budget of " + grouped + " " + currency);
     }
-    if (tip) tip.textContent = s.tip;
-    if (label) label.textContent = s.score + " of 6 · " + s.label;
-    renderSummary();
-  }
-
-  function nightsText(text) {
-    var m = text.match(/(\d+)\s*(night|day|week)/i);
-    if (!m) return text.length > 18 ? text.slice(0, 18) + "…" : text;
-    var n = parseInt(m[1], 10);
-    var unit = m[2].toLowerCase();
-    return n + " " + unit + (n === 1 ? "" : "s");
-  }
-
-  function shortText(text, max) {
-    text = text.replace(/\s+/g, " ").trim();
-    return text.length > max ? text.slice(0, max - 1) + "…" : text;
+    if (!bits.length) return "Start with where you’re going. Tap any answers that fit.";
+    var text = bits[0];
+    if (bits.length > 1) text += ", " + bits.slice(1).join(", ");
+    if (text.charAt(text.length - 1) !== ".") text += ".";
+    return text;
   }
 
   function renderSummary() {
-    var box = document.getElementById("planSummary");
-    if (!box) return;
-    var items = [
-      ["origin", "✈︎", "From", 18],
-      ["where", "📍", "To", 24],
-      ["when", "🌙", "Nights", 18],
-      ["who", "👥", "Who", 18],
-      ["budget", "$", "Budget", 18],
-      ["must", "★", "Must-have", 22]
-    ];
-    box.textContent = "";
-    for (var i = 0; i < items.length; i++) {
-      var key = items[i][0];
-      var value = val(key);
-      if (!value && (key === "origin" || key === "where" || key === "must")) continue;
-      var btn = document.createElement("button");
-      btn.type = "button";
-      btn.setAttribute("data-focus", key);
-      if (value) {
-        btn.className = "hp-sum is-set";
-        var icon = document.createElement("span");
-        icon.setAttribute("aria-hidden", "true");
-        icon.textContent = items[i][1] + " ";
-        btn.appendChild(icon);
-        btn.appendChild(document.createTextNode(key === "when" ? nightsText(value) : shortText(value, items[i][3])));
-        btn.setAttribute("aria-label", items[i][2] + ": " + value + ". Edit");
-      } else {
-        btn.className = "hp-sum";
-        btn.textContent = "+ " + items[i][2];
-      }
-      box.appendChild(btn);
-    }
+    var el = document.getElementById("tripSummary");
+    if (!el) return;
+    var text = summary();
+    el.textContent = text;
+    var empty = text.indexOf("Start with where") === 0;
+    el.className = "tf-live " + (empty ? "is-empty" : "is-ready");
   }
 
-  function openDetailsIfFilled() {
-    var more = document.getElementById("moreDetails");
-    if (!more || more.open) return;
-    var keys = ["budget", "who", "when", "interests"];
-    for (var i = 0; i < keys.length; i++) if (val(keys[i])) { more.open = true; return; }
+  function syncFlights() {
+    var link = document.getElementById("flightsLink");
+    if (!link) return;
+    var params = new URLSearchParams();
+    if (val("where")) params.set("to", val("where"));
+    var dates = val("when").match(/\d{4}-\d{2}-\d{2}/g) || [];
+    if (dates[0]) params.set("depart", dates[0]);
+    if (dates[1]) params.set("return", dates[1]);
+    var query = params.toString();
+    link.href = "/flights" + (query ? "?" + query : "");
   }
 
-  var summaryBox = document.getElementById("planSummary");
-  if (summaryBox) {
-    summaryBox.addEventListener("click", function (event) {
-      var btn = event.target && event.target.closest ? event.target.closest("[data-focus]") : null;
-      if (!btn) return;
-      var key = btn.getAttribute("data-focus");
-      var more = document.getElementById("moreDetails");
-      var el = document.getElementById(key);
-      if (more && el && more.contains(el)) more.open = true;
-      if (el && el.focus) el.focus();
-    });
-  }
-
-  function syncPriority() {
-    var box = document.getElementById("priorityChips");
-    if (!box) return;
-    var drive = val("travel_mode") === "drive";
-    box.hidden = drive;
-  }
-
-  function splitFromTo() {
-    var whereEl = document.getElementById("where");
-    var originEl = document.getElementById("origin");
-    if (!whereEl) return;
-    var match = whereEl.value.match(/^\s*from\s+(.+?)\s+to\s+(.+?)\s*$/i);
-    if (!match) return;
-    var fromCity = match[1].trim();
-    var toCity = match[2].trim();
-    if (toCity) whereEl.value = toCity;
-    if (originEl && !originEl.value.trim() && fromCity) originEl.value = fromCity;
+  function listHas(text, piece) {
+    return splitList(text).some(function (part) { return part.toLowerCase() === piece.toLowerCase(); });
   }
 
   function syncChips() {
-    var chips = document.querySelectorAll(".chip");
+    var chips = document.querySelectorAll("#plan .chip");
     for (var i = 0; i < chips.length; i++) {
       var btn = chips[i];
-      var input = document.getElementById(btn.getAttribute("data-target"));
+      var input = document.getElementById(btn.getAttribute("data-field"));
       if (!input) continue;
-      var value = (btn.getAttribute("data-value") || "").toLowerCase();
-      var mode = btn.getAttribute("data-mode") || "append";
-      var cur = input.value.trim().toLowerCase();
-      var on = mode === "replace" ? cur === value : value && cur.indexOf(value) !== -1;
+      var piece = btn.getAttribute("data-value") || "";
+      var on = btn.getAttribute("data-multi") === "1" ? listHas(input.value, piece) : input.value.trim().toLowerCase() === piece.toLowerCase();
       btn.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+  }
+
+  function syncSetBudget() {
+    var box = document.getElementById("setBudget");
+    var btn = document.getElementById("setBudgetToggle");
+    if (!box || !btn) return;
+    var open = !box.hidden;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? "Remove set budget" : "Have a set budget?";
+  }
+
+  function syncRoad(announce) {
+    var road = val("trip_style") === "road_trip_home";
+    var start = document.getElementById("driveStart");
+    var input = document.getElementById("start");
+    var dest = document.getElementById("destBlock");
+    var was = start && !start.hidden;
+    if (start) start.hidden = !road;
+    if (input) {
+      input.disabled = !road;
+      if (road) input.setAttribute("required", "");
+      else input.removeAttribute("required");
+    }
+    ["origin_place", "origin_lat", "origin_lng"].forEach(function (id) {
+      var hidden = document.getElementById(id);
+      if (hidden) hidden.disabled = !road;
+    });
+    if (dest) {
+      dest.classList.toggle("c6", road);
+      dest.classList.toggle("c12", !road);
+    }
+    var mode = document.getElementById("travel_mode");
+    if (mode && road) mode.value = "drive";
+    else if (mode && mode.value === "drive" && !road) mode.value = "either";
+    var hint = document.getElementById("tripStyleHint");
+    if (hint) hint.textContent = styleHints[val("trip_style")] || styleHints[""];
+    var jump = document.getElementById("startJump");
+    if (jump) jump.classList.toggle("is-on", road);
+    if (announce && road && !was) {
+      var live = document.getElementById("roadAnnounce");
+      if (live) live.textContent = "Starting point added for a road trip from home.";
     }
   }
 
   function saveDraft() {
     try {
       var data = {};
-      for (var i = 0; i < fields.length; i++) data[fields[i]] = val(fields[i]);
+      for (var i = 0; i < fields.length; i++) {
+        var name = fields[i];
+        var el = document.getElementById(name === "origin" ? "start" : name === "budget_total" ? "budgetTotal" : name === "budget_currency" ? "budgetCurrency" : name);
+        data[name] = el && !el.disabled ? el.value.trim() : "";
+      }
+      if (val("trip_style") !== "road_trip_home") data.origin = "";
       localStorage.setItem(draftKey, JSON.stringify(data));
     } catch (e) {}
   }
 
-  // A link can prefill some fields (Make it mine sends the destination). The
-  // saved draft still fills every field the link left empty. Fields tied to a
-  // destination come back only when the draft was for the same place.
-  var portable = {origin: 1, who: 1, budget: 1, travel_mode: 1, flight_priority: 1};
-  var defaults = {travel_mode: "either", flight_priority: "fewest_stops"};
+  var portable = {origin: 1, who: 1, budget: 1, travel_mode: 1, trip_style: 1, pace: 1, budget_level: 1, spend_more: 1, budget_total: 1, budget_currency: 1};
   function restoreDraft() {
     var data;
     try {
@@ -393,105 +369,139 @@
     if (!data) return;
     var here = val("where").toLowerCase();
     var samePlace = !here || String(data.where || "").trim().toLowerCase() === here;
+    var savedRoad = data.trip_style === "road_trip_home" || data.travel_mode === "drive";
     for (var j = 0; j < fields.length; j++) {
       var name = fields[j];
-      var el = document.getElementById(name);
+      if (name === "origin" && !savedRoad) continue;
+      var el = document.getElementById(name === "origin" ? "start" : name === "budget_total" ? "budgetTotal" : name === "budget_currency" ? "budgetCurrency" : name);
       var saved = String(data[name] || "").trim();
-      if (!el || !saved) continue;
-      var cur = el.value.trim();
-      var empty = !cur || (defaults[name] && cur === defaults[name]);
-      if (!empty) continue;
+      if (!el || !saved || el.value.trim()) continue;
       if (samePlace || portable[name]) el.value = saved;
     }
-  }
-
-  var chipButtons = document.querySelectorAll(".chip");
-  for (var c = 0; c < chipButtons.length; c++) {
-    chipButtons[c].addEventListener("click", function () {
-      var input = document.getElementById(this.getAttribute("data-target"));
-      if (!input) return;
-      var value = this.getAttribute("data-value") || "";
-      var mode = this.getAttribute("data-mode") || "append";
-      var cur = input.value.trim();
-      var low = cur.toLowerCase();
-      var piece = value.toLowerCase();
-      if (mode === "replace") {
-        var choices = [];
-        var group = this.parentNode.querySelectorAll(".chip");
-        for (var g = 0; g < group.length; g++) choices.push((group[g].getAttribute("data-value") || "").toLowerCase());
-        if (!cur || choices.indexOf(low) !== -1) input.value = value;
-        else if (low.indexOf(piece) === -1) input.value = cur + ", " + value;
-      } else if (low.indexOf(piece) === -1) {
-        input.value = cur ? cur + ", " + value : value;
-      }
-      syncChips();
-      syncPriority();
-      renderStrength();
-      saveDraft();
-    });
-  }
-
-  for (var f = 0; f < fields.length; f++) {
-    var field = document.getElementById(fields[f]);
-    if (!field) continue;
-    field.addEventListener("input", function () {
-      if (this.id === "where") splitFromTo();
-      syncChips();
-      syncPriority();
-      renderStrength();
-      saveDraft();
-    });
+    if (savedRoad && val("start") && !val("trip_style")) {
+      var style = document.getElementById("trip_style");
+      if (style) style.value = "road_trip_home";
+    }
   }
 
   form.addEventListener("click", function (event) {
-    var button = event.target && event.target.closest ? event.target.closest("button[type='submit']") : null;
-    if (!button || button.form !== form) return;
-    splitFromTo();
+    var own = event.target.closest ? event.target.closest(".tf-own-toggle") : null;
+    if (own && own.id !== "setBudgetToggle") {
+      var wrap = document.getElementById(own.getAttribute("aria-controls"));
+      var open = wrap && wrap.hidden;
+      if (wrap) wrap.hidden = !open;
+      own.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open && wrap) {
+        var input = wrap.querySelector("input, textarea");
+        if (input) input.focus();
+      }
+      return;
+    }
+    if (own && own.id === "setBudgetToggle") {
+      var box = document.getElementById("setBudget");
+      if (!box.hidden) {
+        document.getElementById("budgetTotal").value = "";
+        document.getElementById("budgetCurrency").value = "";
+        box.hidden = true;
+      } else {
+        box.hidden = false;
+        document.getElementById("budgetTotal").focus();
+      }
+      syncSetBudget();
+      renderSummary();
+      saveDraft();
+      return;
+    }
+    var btn = event.target.closest ? event.target.closest("#plan .chip") : null;
+    if (!btn) return;
+    var input = document.getElementById(btn.getAttribute("data-field"));
+    if (!input) return;
+    var piece = btn.getAttribute("data-value") || "";
+    if (btn.getAttribute("data-multi") === "1") {
+      var parts = splitList(input.value);
+      var idx = -1;
+      for (var p = 0; p < parts.length; p++) if (parts[p].toLowerCase() === piece.toLowerCase()) idx = p;
+      if (idx >= 0) parts.splice(idx, 1);
+      else parts.push(piece);
+      input.value = input.id === "spend_more" ? parts.join(",") : parts.join(", ");
+    } else if (input.value.trim().toLowerCase() === piece.toLowerCase()) {
+      input.value = "";
+    } else {
+      input.value = piece;
+    }
     syncChips();
-    renderStrength();
+    syncRoad(true);
+    renderSummary();
+    syncFlights();
     saveDraft();
-  }, true);
+  });
 
-  var originInput = document.getElementById("origin");
-  if (originInput) {
-    originInput.addEventListener("invalid", function (event) {
-      event.preventDefault();
-      var err = document.getElementById("originError");
-      if (err) err.hidden = false;
-      originInput.setAttribute("aria-invalid", "true");
-      if (originInput.focus) originInput.focus();
+  ["where", "start", "when", "who", "interests", "budgetTotal", "budgetCurrency"].forEach(function (id) {
+    var field = document.getElementById(id);
+    if (!field) return;
+    field.addEventListener("input", function () {
+      if (id === "start") {
+        var err = document.getElementById("startError");
+        if (err) err.hidden = true;
+        field.setAttribute("aria-invalid", "false");
+      }
+      if (id === "where") {
+        field.setAttribute("aria-invalid", "false");
+      }
+      syncChips();
+      renderSummary();
+      syncFlights();
+      saveDraft();
     });
-    originInput.addEventListener("input", function () {
-      var err = document.getElementById("originError");
-      if (err) err.hidden = true;
-      originInput.setAttribute("aria-invalid", "false");
-    });
+  });
+
+  function showError(id, errorId) {
+    var input = document.getElementById(id);
+    var err = document.getElementById(errorId);
+    if (err) err.hidden = false;
+    if (input) {
+      input.setAttribute("aria-invalid", "true");
+      input.focus();
+    }
   }
 
-  // How long the visitor worked on the form, for the server's quality check.
-  var engagedFrom = 0;
-  var openedAt = Date.now();
-  function markEngaged() { if (!engagedFrom) engagedFrom = Date.now(); }
-  form.addEventListener("input", markEngaged, true);
-  form.addEventListener("focusin", markEngaged, true);
-  form.addEventListener("submit", function () {
-    var out = document.getElementById("formEngagedMs");
-    if (out) out.value = String(Date.now() - (engagedFrom || openedAt));
-  }, true);
-
-  form.addEventListener("submit", function (e) {
+  form.addEventListener("submit", function (event) {
+    var where = document.getElementById("where");
+    if (!where.value.trim()) {
+      event.preventDefault();
+      where.setAttribute("aria-invalid", "true");
+      where.focus();
+      return;
+    }
+    if (val("trip_style") === "road_trip_home" && !val("start")) {
+      event.preventDefault();
+      showError("start", "startError");
+      return;
+    }
+    var amount = val("budgetTotal").replace(/,/g, "").replace(/\s/g, "");
+    var currency = val("budgetCurrency");
+    if (amount && !/^\d+(\.\d{1,2})?$/.test(amount)) {
+      event.preventDefault();
+      showError("budgetTotal", "amountError");
+      return;
+    }
+    if (amount && !currency) {
+      event.preventDefault();
+      showError("budgetCurrency", "currencyError");
+      return;
+    }
     saveDraft();
     var btn = form.querySelector("button[type='submit']");
     if (btn && btn.dataset.submitted === "1") {
-      e.preventDefault();
+      event.preventDefault();
       return;
     }
+    var engaged = document.getElementById("formEngagedMs");
+    if (engaged) engaged.value = String(Date.now() - (engagedFrom || openedAt));
     if (typeof gtag === "function") {
-      var fromField = document.getElementById("origin");
-      var priorityField = document.getElementById("flight_priority");
       gtag("event", "generate_trip", {
-        origin_provided: !!(fromField && fromField.value.trim()),
-        flight_priority: (priorityField && priorityField.value.trim()) || "fewest_stops"
+        trip_style: val("trip_style") || "unspecified",
+        budget_level: val("budget_level") || ""
       });
     }
     if (!btn) return;
@@ -499,6 +509,12 @@
     btn.textContent = "Starting your assembly…";
     setTimeout(function () { btn.disabled = true; }, 0);
   });
+
+  var engagedFrom = 0;
+  var openedAt = Date.now();
+  function markEngaged() { if (!engagedFrom) engagedFrom = Date.now(); }
+  form.addEventListener("input", markEngaged, true);
+  form.addEventListener("focusin", markEngaged, true);
 
   var newTrip = document.querySelector("header a.header-new");
   if (newTrip) {
@@ -514,14 +530,27 @@
     });
   }
 
+  var jumpLink = document.getElementById("startJumpLink");
+  if (jumpLink) {
+    jumpLink.addEventListener("click", function (event) {
+      event.preventDefault();
+      var field = document.getElementById("start");
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (field && field.scrollIntoView) field.scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "center"});
+      if (field && field.focus) field.focus();
+    });
+  }
+
   restoreDraft();
-  openDetailsIfFilled();
+  syncRoad(false);
+  syncSetBudget();
   syncChips();
-  syncPriority();
-  renderStrength();
-  if ((window.location.hash || "").replace("#", "").toLowerCase() === "origin") {
-    var fromBox = document.getElementById("origin");
-    if (fromBox && fromBox.focus) fromBox.focus({preventScroll: true});
+  renderSummary();
+  syncFlights();
+  var hash = (window.location.hash || "").replace("#", "").toLowerCase();
+  if (hash === "origin" || hash === "plan") {
+    var focus = document.getElementById("where");
+    if (focus && focus.focus) focus.focus({preventScroll: true});
   }
 })();
 </script>
@@ -678,7 +707,7 @@
     });
     input.addEventListener("blur", function () { setTimeout(close, 120); });
   }
-  setup("origin", "originSuggest", "origin");
+  setup("start", "startSuggest", "origin");
   setup("where", "whereSuggest", "dest");
 })();
 </script>
