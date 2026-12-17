@@ -2,7 +2,12 @@
 
 The key is public by design: it is also served at /{INDEXNOW_KEY}.txt.
 Automatic pings run when a public trip is saved on Render, or when
-INDEXNOW_ENABLED is on. They never run during the unit tests. A manual
+INDEXNOW_ENABLED is on. Programmatic pages (best-places, between,
+where-to-stay, places, and their hubs) are committed with a deploy, so a
+Render boot compares the programmatic sitemap URLs and lastmod values with
+the snapshot of the last boot (on the persistent pages disk) and pings only
+the URLs that are new or updated. That check runs in a background thread and
+never delays startup. They never run during the unit tests. A manual
 CLI is available as `python3 -m indexnow`. This module never raises to
 its callers, and it does not submit URLs for any other host.
 """
@@ -10,9 +15,12 @@ its callers, and it does not submit URLs for any other host.
 from __future__ import annotations
 
 import argparse
+import json
 import logging
 import os
 import sys
+import threading
+import time
 from urllib.parse import urlparse
 
 import httpx
@@ -123,6 +131,118 @@ def notify_published(slug, public=True):
     if not is_enabled():
         return {"ok": False, "reason": "disabled"}
     return ping([slug])
+
+
+# ---- Programmatic pages: diff the sitemap on boot ---------------------------
+
+SNAPSHOT_NAME = "indexnow_programmatic.json"
+SNAPSHOT_VERSION = 1
+# Give the new instance time to be the one serving /{key}.txt before IndexNow fetches it.
+STARTUP_DELAY_SECONDS = 60
+_PROGRAMMATIC_PREFIXES = ("/best-places", "/between", "/where-to-stay", "/places")
+
+
+def snapshot_path(pages_dir):
+    return os.path.join(pages_dir, SNAPSHOT_NAME)
+
+
+def programmatic_url_map(groups):
+    """{absolute URL: lastmod} for the programmatic sitemap groups only.
+
+    ``groups`` is app.sitemap_groups(). Those groups list only verified,
+    indexable, canonical programmatic URLs (unverified pages, thin hubs and
+    redirect sources are left out), so every URL here may be pinged.
+    """
+    current = {}
+    for name in ("best-places", "between", "where-to-stay", "places", "hubs"):
+        for item in (groups or {}).get(name) or []:
+            url = absolute_url((item or {}).get("loc"))
+            if not url:
+                continue
+            path = urlparse(url).path
+            if name == "hubs" and not path.startswith(_PROGRAMMATIC_PREFIXES):
+                continue  # destination hubs are not programmatic pages
+            current[url] = str(item.get("lastmod") or "")
+    return current
+
+
+def load_snapshot(path):
+    try:
+        with open(path, encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return None
+    urls = data.get("urls") if isinstance(data, dict) else None
+    return urls if isinstance(urls, dict) else None
+
+
+def save_snapshot(path, urls):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    tmp = f"{path}.{os.getpid()}.tmp"
+    with open(tmp, "w", encoding="utf-8") as handle:
+        json.dump({"version": SNAPSHOT_VERSION, "urls": dict(sorted(urls.items()))}, handle, indent=1)
+        handle.write("\n")
+    os.replace(tmp, path)
+
+
+def changed_urls(previous, current):
+    """URLs that are new or whose lastmod changed. Removed URLs are not pinged."""
+    return [url for url, lastmod in current.items() if previous.get(url) != lastmod]
+
+
+def notify_programmatic_changes(current, path, client=None, enabled=None):
+    """Ping IndexNow for new or updated programmatic URLs since the saved snapshot.
+
+    The first run (no snapshot yet) only records the snapshot, so a deploy never
+    mass-pings the whole programmatic catalog. Never raises.
+    """
+    try:
+        if enabled is None:
+            enabled = is_enabled()
+        if not enabled:
+            return {"ok": False, "reason": "disabled"}
+        if not current:
+            return {"ok": False, "reason": "no-urls"}
+        previous = load_snapshot(path)
+        if previous is None:
+            save_snapshot(path, current)
+            log.info("IndexNow: recorded %d programmatic URLs; nothing pinged on the first run", len(current))
+            return {"ok": True, "reason": "baseline", "count": 0}
+        changed = changed_urls(previous, current)
+        if not changed:
+            if previous != current:
+                save_snapshot(path, current)  # only removals
+            return {"ok": True, "reason": "unchanged", "count": 0}
+        result = ping(changed, client=client)
+        if result.get("ok"):
+            save_snapshot(path, current)
+            log.info("IndexNow: pinged %d new or updated programmatic URL(s)", len(changed))
+        else:
+            log.warning("IndexNow: programmatic ping failed (%s); will retry on the next boot",
+                        result.get("status") or result.get("reason"))
+        result = dict(result)
+        result["urls"] = changed
+        return result
+    except Exception:
+        log.exception("IndexNow programmatic check failed")
+        return {"ok": False, "reason": "error"}
+
+
+def start_programmatic_notify(current_fn, path, delay=STARTUP_DELAY_SECONDS, client=None):
+    """Run the programmatic IndexNow diff in a daemon thread. Returns 'disabled' or 'started'."""
+    if not is_enabled():
+        return "disabled"
+
+    def run():
+        try:
+            if delay:
+                time.sleep(delay)
+            notify_programmatic_changes(current_fn(), path, client=client)
+        except Exception:
+            log.exception("IndexNow programmatic check failed")
+
+    threading.Thread(target=run, name="indexnow-programmatic", daemon=True).start()
+    return "started"
 
 
 def main(argv=None, client=None):

@@ -3639,7 +3639,10 @@ def render_home(error="", values=None):
         "%%BASE_URL%%": html.escape(BASE_URL, quote=True),
         "%%STYLES%%": html.escape(STYLES_HREF, quote=True),
         "%%SITE_HEAD%%": site_head_html(),
-        "%%FOOTER%%": site_footer_html(),
+        "%%FOOTER%%": (
+            ('<div class="wrap">' + page_dates.updated_line(page_dates.for_page("home")) + "</div>")
+            if page_dates.for_page("home") else ""
+        ) + site_footer_html(),
         "%%ORIGIN%%": html.escape(origin, quote=True),
         "%%WHERE%%": html.escape(values.get("where", ""), quote=True),
         "%%WHERE_INVALID%%": "true" if where_bad else "false",
@@ -3708,10 +3711,8 @@ def home_json_ld():
     description = (
         "Tell us your real constraints. We assemble a fresh custom comparison of the best options."
     )
-    payload = {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
+    published, modified = page_dates.for_page_pair("home")
+    website = {
                 "@type": "WebSite",
                 "name": "TripAssembler",
                 "url": BASE_URL + "/",
@@ -3721,7 +3722,15 @@ def home_json_ld():
                     "target": BASE_URL + "/?where={search_term_string}",
                     "query-input": "required name=search_term_string",
                 },
-            },
+            }
+    if published:
+        website["datePublished"] = published
+    if modified:
+        website["dateModified"] = modified
+    payload = {
+        "@context": "https://schema.org",
+        "@graph": [
+            website,
             {
                 "@type": "Organization",
                 "name": "TripAssembler",
@@ -6713,6 +6722,14 @@ async def _app_lifespan(_application):
             log.warning("programmatic related.json is %s; building Related links in the background", status)
     except Exception:  # never keep the app from starting
         log.exception("Related links warm-up failed to start")
+    # IndexNow: ping programmatic pages that are new or updated since the last boot (background thread).
+    try:
+        indexnow.start_programmatic_notify(
+            lambda: indexnow.programmatic_url_map(sitemap_groups()),
+            indexnow.snapshot_path(PAGES_DIR),
+        )
+    except Exception:  # never keep the app from starting
+        log.exception("IndexNow programmatic check failed to start")
     yield
 
 
@@ -7850,6 +7867,30 @@ def trip_card_html(trip, token="", photo=None, wiki_image=None, show_place=True,
     )
 
 
+def trip_dates_span(trips):
+    """(earliest published, latest modified) across trip dicts with a slug."""
+    pairs = []
+    for trip in trips or []:
+        slug = trip.get("slug") if isinstance(trip, dict) else None
+        if slug:
+            pairs.append(trip_date_pair(slug, created_at=trip.get("created_at")))
+    return page_dates.span_of(pairs)
+
+
+def page_dates_ld(url, name, published, modified, page_type="WebPage"):
+    """A WebPage (or CollectionPage) JSON-LD node carrying real publish/updated dates, or ''."""
+    published = page_dates.parse_iso(published)
+    modified = page_dates.parse_iso(modified)
+    if not modified and not published:
+        return ""
+    node = {"@context": "https://schema.org", "@type": page_type, "name": name, "url": url}
+    if published:
+        node["datePublished"] = published
+    if modified or published:
+        node["dateModified"] = modified or published
+    return _json_ld_script(node)
+
+
 def _json_ld_script(payload):
     data = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     return f'<script type="application/ld+json">{data}</script>\n'
@@ -8026,15 +8067,21 @@ def render_destinations_index():
         f'({esc(trip_seo.plural(trip_count, "itinerary"))})</summary>'
         f'<div class="all-trips-grid">{"".join(index_blocks)}</div></details>'
     )
-    payload = {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
+    dest_published, dest_modified = page_dates.for_page_pair("destinations")
+    collection = {
                 "@type": "CollectionPage",
                 "name": "Destinations",
                 "url": url,
                 "description": description,
-            },
+            }
+    if dest_published:
+        collection["datePublished"] = dest_published
+    if dest_modified:
+        collection["dateModified"] = dest_modified
+    payload = {
+        "@context": "https://schema.org",
+        "@graph": [
+            collection,
             {
                 "@type": "ItemList",
                 "name": "City guides",
@@ -8056,7 +8103,8 @@ def render_destinations_index():
         + '<div class="dest-head-grid"><div>'
         '<h1>Where to <em>next</em></h1>'
         '<p class="lede">Every published itinerary, grouped by city. '
-        "A city with more than one trip, or a written guide, has its own page.</p></div>"
+        "A city with more than one trip, or a written guide, has its own page.</p>"
+        + page_dates.updated_line(dest_modified) + "</div>"
         '<div class="stat-row">'
         f'<div class="stat"><strong>{trip_count}</strong><span>{"itinerary" if trip_count == 1 else "itineraries"}</span></div>'
         f'<div class="stat"><strong>{city_count}</strong><span>{"city" if city_count == 1 else "cities"}</span></div>'
@@ -8435,9 +8483,16 @@ def render_destination_hub(token):
             "url": f"{BASE_URL}/pages/{trip.get('slug')}.html",
         })
     crumbs = [("Home", "/"), ("Destinations", "/destinations"), (display, "")]
+    hub_published, hub_modified = trip_dates_span(trips)
+    hub_collection = {"@type": "CollectionPage", "name": title, "url": url}
+    if hub_published:
+        hub_collection["datePublished"] = hub_published
+    if hub_modified:
+        hub_collection["dateModified"] = hub_modified
     payload = {
         "@context": "https://schema.org",
         "@graph": [
+            hub_collection,
             {
                 "@type": "ItemList",
                 "name": f"{display} itineraries",
@@ -8486,7 +8541,8 @@ def _toc_html(entries):
     )
 
 
-def _text_page(title_tag, description, url, crumb, eyebrow, heading, lede, toc, article, aside, active=""):
+def _text_page(title_tag, description, url, crumb, eyebrow, heading, lede, toc, article, aside, active="",
+               dates=(None, None)):
     crumbs = [("Home", "/"), (crumb, "")]
     body = (
         '<section class="text-hero"><div class="wrap">'
@@ -8494,6 +8550,7 @@ def _text_page(title_tag, description, url, crumb, eyebrow, heading, lede, toc, 
         + f'<p class="eyebrow">{esc(eyebrow)}</p>'
         + f"<h1>{esc(heading)}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
+        + page_dates.updated_line(dates[1])
         + "</div></section>"
         + '<div class="text-layout">'
         + _toc_html(toc)
@@ -8501,7 +8558,12 @@ def _text_page(title_tag, description, url, crumb, eyebrow, heading, lede, toc, 
         + f'<aside><div class="aside-stack">{aside}</div></aside>'
         + "</div>"
     )
-    head = _share_head(title_tag, description, url) + breadcrumb_script(crumbs) + "\n"
+    head = (
+        _share_head(title_tag, description, url)
+        + page_dates_ld(url, heading, dates[0], dates[1])
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
     return site_shell(title_tag, body, head, TOC_SCRIPT, active=active)
 
 
@@ -8570,8 +8632,7 @@ def render_about():
         "About TripAssembler",
         "A few real constraints in, a day-by-day trip out: how to get there, neighborhoods, "
         "a few places to stay, and a plan for the days.",
-        toc, article, aside, active="about",
-    )
+        toc, article, aside, active="about", dates=page_dates.for_page_pair("about"))
 
 
 def render_privacy():
@@ -8648,8 +8709,7 @@ def render_privacy():
     return _text_page(
         title + " | TripAssembler", description, url, "Privacy", "The short version", "Privacy",
         "No accounts, no sign-in, no profile. A trip you save is kept in this browser only.",
-        toc, article, aside,
-    )
+        toc, article, aside, dates=page_dates.for_page_pair("privacy"))
 
 
 # ---- Saved trips -----------------------------------------------------------
@@ -8902,8 +8962,7 @@ def render_contact():
     return _text_page(
         title + " | TripAssembler", description, url, "Contact", "Contact",
         "Contact TripAssembler",
-        lede, toc, article, aside, active="",
-    )
+        lede, toc, article, aside, active="", dates=page_dates.for_page_pair("contact"))
 
 
 @app.get("/about")
@@ -9174,6 +9233,10 @@ async def flights_page(
         "and typical routes. Compare live fares on Google Flights."
     )
     url = html.escape(BASE_URL + "/flights", quote=True)
+    flights_published, flights_modified = page_dates.for_page_pair("flights")
+    flights_line = page_dates.updated_line(flights_modified)
+    if flights_line:
+        body = body.replace("</p>" + chr(10) + "</div></section>", "</p>" + chr(10) + flights_line + chr(10) + "</div></section>", 1)
     head = (
         f'<link rel="canonical" href="{url}">\n'
         f'<meta name="description" content="{esc(description)}">\n'
@@ -9181,6 +9244,7 @@ async def flights_page(
         f'<meta property="og:description" content="{esc(description)}">\n'
         f'<meta property="og:url" content="{url}">\n'
         '<meta property="og:type" content="website">\n'
+        + page_dates_ld(BASE_URL + "/flights", "Search flights", flights_published, flights_modified)
     )
     return HTMLResponse(site_shell(
         "Search flights | TripAssembler",
@@ -9437,6 +9501,7 @@ def _planner_json_ld(url, how_name, how_description, steps, faqs):
 def _planner_page(path, title_tag, description, crumb, eyebrow, heading, lede, cta_label,
                   how_heading, how_intro, steps, faqs, hubs, trips, examples_intro, aside):
     url = BASE_URL + path
+    published, modified = page_dates.for_page_pair(path.strip("/"))
     crumbs = [("Home", "/"), (crumb, "")]
     plan_button = (
         f'<a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">'
@@ -9448,6 +9513,7 @@ def _planner_page(path, title_tag, description, crumb, eyebrow, heading, lede, c
         + f'<p class="eyebrow">{esc(eyebrow)}</p>'
         + f"<h1>{esc(heading)}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
+        + page_dates.updated_line(modified)
         + f'<p class="planner-cta">{plan_button}</p>'
         + "</div></section>"
         + '<div class="text-layout">'
@@ -9489,6 +9555,7 @@ def _planner_page(path, title_tag, description, crumb, eyebrow, heading, lede, c
     head = (
         _share_head(title_tag, description, url)
         + _planner_json_ld(url, how_heading, how_intro, steps, faqs)
+        + page_dates_ld(url, heading, published, modified)
         + breadcrumb_script(crumbs)
         + "\n"
     )
@@ -10095,9 +10162,11 @@ def render_programmatic_page(page):
         + "</div></aside>"
         + "</div>"
     )
+    published, modified = page_dates.programmatic_pair(kind, page["slug"])
     head = (
         _share_head(page["title"], page.get("meta_description") or "", url)
         + pg_json_ld(page, url)
+        + page_dates_ld(url, page["h1"], published, modified)
         + breadcrumb_script(crumbs)
         + "\n"
     )
@@ -10146,6 +10215,7 @@ def render_programmatic_index(kind):
         )
     title = pg_index_title(kind)
     heading, lede = _pg_index_copy(kind)
+    published, modified = page_dates.programmatic_span(kind)
     meta = pg_index_meta(kind)
     listed = [programmatic.hub_link(h) for h in style_hubs + country_hubs] + [(p["path"], p["h1"]) for p in loose]
     items = [
@@ -10158,6 +10228,7 @@ def render_programmatic_index(kind):
         + f'<p class="eyebrow">{esc(index_label)}</p>'
         + f"<h1>{esc(heading)}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
+        + page_dates.updated_line(modified)
         + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Plan a trip →</a></p>'
         + "</div></section>"
         + '<div class="text-layout pg-index">'
@@ -10170,6 +10241,7 @@ def render_programmatic_index(kind):
         _share_head(title, meta, url)
         + _json_ld_script({"@context": "https://schema.org", "@type": "ItemList", "name": heading,
                            "numberOfItems": len(items), "itemListElement": items})
+        + page_dates_ld(url, heading, published, modified, "CollectionPage")
         + breadcrumb_script(crumbs)
         + "\n"
     )
@@ -10273,6 +10345,9 @@ def render_pg_hub(hub, number=1):
     title = pg_hub_title(hub, number)
     count = len(hub["children"])
     lede = pg_hub_meta(hub)
+    published, modified = page_dates.programmatic_span(
+        pages=[(kind, p["slug"]) for p in hub["children"]]
+    )
     if kind == "between":
         rows = [(p["path"], p["h1"]) for p in children]
     else:
@@ -10288,6 +10363,7 @@ def render_pg_hub(hub, number=1):
         + f'<p class="eyebrow">{esc(PG_INDEX[kind][1])}</p>'
         + f"<h1>{esc(heading)}{esc(f' (page {number})') if number > 1 else ''}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
+        + page_dates.updated_line(modified)
         + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Plan a trip →</a></p>'
         + "</div></section>"
         + '<div class="text-layout pg-index">'
@@ -10310,6 +10386,7 @@ def render_pg_hub(hub, number=1):
         + head_links
         + _json_ld_script({"@context": "https://schema.org", "@type": "ItemList", "name": heading,
                            "numberOfItems": count, "itemListElement": items})
+        + page_dates_ld(url, heading, published, modified, "CollectionPage")
         + breadcrumb_script(crumbs)
         + "\n"
     )
@@ -10636,6 +10713,7 @@ def render_place_page(place):
     head = (
         _share_head(_place_title(place), _place_meta(place), url)
         + place_json_ld(place, url)
+        + page_dates_ld(url, place["name"], *page_dates.programmatic_pair("places", place["slug"]))
         + breadcrumb_script(crumbs)
         + "\n"
     )
@@ -10656,18 +10734,25 @@ def render_places_hub():
     )
     title = places_hub_title()
     desc = places_hub_meta()
+    published, modified = page_dates.programmatic_span("places")
     body = (
         '<section class="text-hero"><div class="wrap">'
         + breadcrumb_nav_from(crumbs)
         + '<p class="eyebrow">Places</p>'
         + f"<h1>{esc(programmatic.PLACES_LABEL)}</h1>"
         + f'<p class="lede">{esc(desc)}</p>'
+        + page_dates.updated_line(modified)
         + "</div></section>"
         + '<div class="text-layout pg-layout"><article class="text-article">'
         + sections
         + "</article></div>"
     )
-    head = _share_head(title, desc, url) + breadcrumb_script(crumbs) + "\n"
+    head = (
+        _share_head(title, desc, url)
+        + page_dates_ld(url, programmatic.PLACES_LABEL, published, modified, "CollectionPage")
+        + breadcrumb_script(crumbs)
+        + "\n"
+    )
     return site_shell(title, body, head)
 
 
