@@ -307,6 +307,9 @@ def main():
     reasons = Counter(r for p in thin for r in programmatic.place_problems(p))
     print('thin reasons:', dict(reasons))
 
+    sys.path.insert(0, HERE)
+    import build_related
+    build_related.main([])
 
 if __name__ == '__main__':
     main()
