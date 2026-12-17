@@ -23,6 +23,11 @@ MANIFEST_PATH = os.path.join(ROOT_DIR, "content", "page_dates.json")
 PROGRAMMATIC_DIR = os.path.join(ROOT_DIR, "content", "programmatic")
 PROGRAMMATIC_KINDS = ("best-places", "between", "where-to-stay", "places")
 APP_PATH = os.path.join(ROOT_DIR, "app.py")
+# Pages rendered from a template or module file: name -> path relative to the repo root.
+PAGE_FILES = {
+    "home": os.path.join("static", "home.html"),
+    "flights": "flights.py",
+}
 TZ = ZoneInfo("America/Los_Angeles")
 
 _ISO = re.compile(r"^(\d{4})-(\d{2})-(\d{2})")
@@ -31,6 +36,7 @@ _DATE_KEYS_PUB = ("published", "published_at", "date_published")
 
 # Source slices whose text hash is stored for About, Privacy, Contact, and the landing pages.
 PAGE_FUNCTIONS = {
+    "destinations": "render_destinations_index",
     "about": "render_about",
     "privacy": "render_privacy",
     "contact": "render_contact",
@@ -209,6 +215,50 @@ def for_page(name):
     return parse_iso(entry.get("modified"))
 
 
+def for_page_pair(name):
+    """(published, modified) for a static page from the manifest; published may be None."""
+    entry = (load_manifest().get("pages") or {}).get(name) or {}
+    if not isinstance(entry, dict):
+        return None, None
+    modified = parse_iso(entry.get("modified"))
+    published = parse_iso(entry.get("published"))
+    if published and modified and published > modified:
+        published = modified
+    return published, modified
+
+
+def programmatic_pair(kind, slug):
+    """(published, modified) for a programmatic page, from the manifest."""
+    entry = (load_manifest().get("programmatic") or {}).get(f"{kind}/{slug}") or {}
+    if not isinstance(entry, dict):
+        return None, None
+    modified = parse_iso(entry.get("modified"))
+    published = parse_iso(entry.get("published")) or modified
+    if published and modified and published > modified:
+        published = modified
+    return published, modified
+
+
+def span_of(pairs):
+    """(earliest published, latest modified) across (published, modified) pairs."""
+    pairs = list(pairs or [])
+    published = [parse_iso(p) or parse_iso(m) for p, m in pairs]
+    published = [d for d in published if d]
+    modified = [parse_iso(m) or parse_iso(p) for p, m in pairs]
+    modified = [d for d in modified if d]
+    return (min(published) if published else None), (max(modified) if modified else None)
+
+
+def programmatic_span(kind=None, pages=None):
+    """Date span of programmatic pages: one kind, or the given [(kind, slug)] list."""
+    manifest = load_manifest().get("programmatic") or {}
+    if pages is None:
+        keys = [k for k in manifest if kind is None or k.startswith(f"{kind}/")]
+    else:
+        keys = [f"{k}/{s}" for k, s in pages]
+    return span_of(programmatic_pair(*key.split("/", 1)) for key in keys if key in manifest)
+
+
 def for_programmatic(kind, slug):
     """modified date (YYYY-MM-DD) for a programmatic page, from the manifest."""
     entry = (load_manifest().get("programmatic") or {}).get(f"{kind}/{slug}") or {}
@@ -246,9 +296,15 @@ def _trip_payload(path):
 def _page_payload(name, previous=None):
     previous = previous if isinstance(previous, dict) else {}
     func = PAGE_FUNCTIONS.get(name)
+    rel_file = PAGE_FILES.get(name)
     source = function_source(APP_PATH, func) if func else ""
-    digest = sha256_bytes(source.encode("utf-8")) if source else sha256_file(APP_PATH)
+    if rel_file:
+        digest = sha256_file(os.path.join(ROOT_DIR, rel_file))
+    else:
+        digest = sha256_bytes(source.encode("utf-8")) if source else sha256_file(APP_PATH)
     dates = git_dates(APP_PATH) if not func else None
+    if rel_file:
+        dates = git_dates(os.path.join(ROOT_DIR, rel_file))
     # Prefer a function-level git history when we can get it.
     if func and git_available():
         out = _git("log", "-L", f":{func}:app.py", "--format=%cs")
@@ -263,7 +319,13 @@ def _page_payload(name, previous=None):
         modified = today_iso()
     elif not modified:
         modified = today_iso()
-    return {"modified": modified, "sha256": digest}
+    # First commit that added the page source. Kept once stored, so a later
+    # regeneration without git history cannot lose it.
+    published = parse_iso(previous.get("published")) or (dates[0] if dates else None)
+    payload = {"modified": modified, "sha256": digest}
+    if published:
+        payload["published"] = min(published, modified)
+    return payload
 
 
 def build_manifest(previous=None):
@@ -286,7 +348,7 @@ def build_manifest(previous=None):
             trips[slug] = _trip_payload(path)
     pages = {}
     prev_pages = previous.get("pages") or {}
-    for name in PAGE_FUNCTIONS:
+    for name in list(PAGE_FUNCTIONS) + list(PAGE_FILES):
         pages[name] = _page_payload(name, prev_pages.get(name))
     programmatic = {}
     for kind in PROGRAMMATIC_KINDS:
@@ -328,6 +390,10 @@ def manifest_is_current():
             return False
         if stored.get("modified") != entry.get("modified"):
             return False
+        if stored.get("published") != entry.get("published"):
+            return False
+    if set(current.get("pages") or {}) != set(built["pages"]):
+        return False
     extra = set(current.get("trips") or {}) - set(built["trips"])
     if extra:
         return False
