@@ -1392,12 +1392,15 @@ def arrival_airport(assembly):
     if not isinstance(assembly, dict):
         return None
     block = assembly.get("getting_there") if isinstance(assembly.get("getting_there"), dict) else {}
+    location = str(assembly.get("location") or "")
     for item in block.get("best_airports") or []:
         if not isinstance(item, dict):
             continue
         code = " ".join(str(item.get("code") or "").split())
         name = " ".join(str(item.get("name") or "").split())
         if not (code or name):
+            continue
+        if _prompt_example_leak(name, location):
             continue
         if code and name and not _has_code(name, code):
             label = f"{name} ({code})"
@@ -11158,6 +11161,10 @@ def rewrite_stored_redirects(document):
 
 
 def finish_served_page(slug, document):
+    import page_repairs
+    document, _ = page_repairs.strip_prompt_example_leaks(
+        document, location=location_from_html(document), slug=slug
+    )
     document = rewrite_stored_redirects(document)
     document = fix_stored_route_map(document)
     document = apply_tagline(document)
