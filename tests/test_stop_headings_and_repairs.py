@@ -106,8 +106,10 @@ class RetitledTripTests(unittest.TestCase):
 
     def test_trip_title_matches_its_listed_constraint_copy(self):
         import app
+        # london-river-park-mayfair-luxury left this list in the Dec 17 refresh: its
+        # constraints are now trip details, not a copy of the title.
         for slug in ("paris-shared-palace-pools", "rome-monte-mario-or-shared-spa-pool",
-                     "london-central-premier-inns", "london-river-park-mayfair-luxury",
+                     "london-central-premier-inns",
                      "amsterdam-hotels-with-a-pool"):
             trip = app.load_curated(slug)
             self.assertEqual(trip["constraints"][0], trip["title"], slug)

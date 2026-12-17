@@ -1,77 +1,84 @@
 {
   "slug": "london-river-park-mayfair-luxury",
-  "title": "London Hotels on the Thames: The Savoy vs Park and Mayfair",
+  "title": "London Hotels on the Thames with River-View Rooms",
   "location": "London, United Kingdom",
-  "summary": "London hotels do not face the ocean. The luxury version of that search is a Thames-side room, a park view, or a Mayfair townhouse, with Brighton as the separate beach trip.",
-  "who": "Travelers who searched for an ocean-view suite and should hear the geography before they pay for the wrong window.",
-  "best_time": "May, June, and September, when the park is worth crossing. The hotels cost the same in January. The river looks better at dusk in any month.",
+  "summary": "Three nights in a London hotel on the Thames, in a room that faces the river. All four hotels here are on the riverbank and sell river-view rooms by name: The Savoy on the Victoria Embankment side of the Strand, Sea Containers London and London Marriott Hotel County Hall on the South Bank, and The Tower Hotel beside Tower Bridge. The catch is the same at all four: only some rooms face the water. Book the river-view or bridge-view room type, not just the hotel.",
+  "who": "Someone who searched for a hotel on the Thames and wants to wake up looking at the river, not at a courtyard or the street.",
+  "best_time": "Any month. A river view is a room type, not a season, and the Uber Boat river buses run seven days a week. The Tower Hotel's riverside lawn bar opens only in the warmer months.",
   "nights": 3,
   "length_label": "3 nights",
-  "hook": "4 nights · River, park, or Mayfair",
+  "hook": "3 nights · Four hotels on the Thames · Book the river-view room",
   "budget": {
-    "lodging_per_night": "$800–1,600",
-    "per_day_total": "$950–1,900"
+    "lodging_per_night": "",
+    "per_day_total": ""
   },
   "constraints": [
-    "London Hotels on the Thames: The Savoy vs Park and Mayfair",
-    "One grand hotel",
-    "A walk at dusk"
+    "Every hotel on the Thames riverbank",
+    "Book a named river-view or Tower Bridge view room",
+    "Walk the river or take the Uber Boat between them"
   ],
   "neighborhoods": [
     {
-      "name": "The Strand and the Embankment",
-      "why": "The Savoy is the only one of the three with a real river room. The walk is the Victoria Embankment, not a beach."
+      "name": "The Strand and the Victoria Embankment",
+      "why": "The Savoy faces the river across Embankment Gardens. Embankment Pier is about 450 m on foot by OpenStreetMap's route."
     },
     {
-      "name": "Mayfair and Park Lane",
-      "why": "Four Seasons faces Hyde Park. Claridge's faces Brook Street. Both are a taxi from the water, which is the correct relationship."
+      "name": "South Bank",
+      "why": "Sea Containers London is at 20 Upper Ground with its own entrance off the Thames walkway; the hotel puts Southwark station 5 minutes away on foot and Waterloo 12. London Marriott Hotel County Hall is in County Hall by Westminster Bridge, about 470 m on foot from London Eye (Waterloo) Pier."
+    },
+    {
+      "name": "Tower Bridge and St Katharine Docks",
+      "why": "The Tower Hotel is on St Katharine's Way next to Tower Bridge, about 560 m on foot from Tower Pier by OpenStreetMap's route."
     }
   ],
   "hotels": [
     {
       "name": "The Savoy",
-      "area": "Strand",
-      "why": "The river hotel. A river-facing room looks at the Thames and the South Bank. A Strand room looks at traffic. Those are different purchases. Email the words 'river-facing' and keep the reply. The Embankment walk starts at the door.",
-      "price_range": "$800–1,800",
-      "url": "https://www.thesavoy.com/",
+      "area": "Strand, above the Victoria Embankment",
+      "why": "The hotel calls itself one of London's few hotels with true riverside views, and Monet painted the Thames from it between 1899 and 1901. It has 263 rooms and suites in Edwardian or Art Deco style, and many face the river, but not all: the Luxury King rooms can have a city, courtyard or partial river view. For the water, book a river-view room or suite by name, such as the Personality River View Suite or the 63 m² Grand River View Suite. River View Suite guests get the Savoy's butler service. Fairmont says room rates exclude a 5% discretionary service charge.",
+      "price_range": "Live rate on thesavoylondon.com",
+      "url": "https://www.thesavoylondon.com/",
       "url_kind": "official"
     },
     {
-      "name": "Four Seasons Hotel London at Park Lane",
-      "area": "Park Lane",
-      "why": "A grand hotel on the park, with Hyde Park as the view. It does not face the river and it does not face the sea. Book it for the park and for Mayfair, and take a taxi when you want the Embankment.",
-      "price_range": "$900–1,800",
-      "url": "https://www.fourseasons.com/london/",
+      "name": "Sea Containers London",
+      "area": "20 Upper Ground, South Bank",
+      "why": "Right on the river, with a second entrance straight off the Thames walkway. The Riverview Deluxe Room and the Riverview Deluxe Double Double (twin double beds) sit above the Thames with wall-to-wall windows, and the Riverview Balcony Suite and Thames Apartments are the bigger options. Other room types look at the skyline instead, so pick a Riverview category. Agua Spa, the 12th Knot rooftop bar and Gordon Ramsay at Sea Containers are in the building. Check-in 3 pm, check-out noon, 24-hour reception, and you must be 18 to check in. Dogs up to 9 kg (20 lb) are £35 per stay plus a £100 deposit.",
+      "price_range": "Live rate on seacontainerslondon.com",
+      "url": "https://www.seacontainerslondon.com/",
       "url_kind": "official"
     },
     {
-      "name": "Claridge's",
-      "area": "Brook Street, Mayfair",
-      "why": "The Mayfair hotel. The windows look at the neighborhood, not at water of any kind. Afternoon tea is a separate reservation and it sells out. The evening dress code is real enough that you should not arrive in train clothes.",
-      "price_range": "$900–1,800",
-      "url": "https://www.claridges.co.uk/",
-      "url_kind": "official",
-      "image": {
-        "src": "https://library.maybourne.com/transform/445fa452-4fc4-4cf6-8fa5-fcd7dbca4914/CLA-EXTERIOR-01-jpeg",
-        "title": "Claridge's"
-      },
-      "image_url": "https://library.maybourne.com/transform/445fa452-4fc4-4cf6-8fa5-fcd7dbca4914/CLA-EXTERIOR-01-jpeg"
+      "name": "London Marriott Hotel County Hall",
+      "area": "County Hall, Westminster Bridge Road, South Bank",
+      "why": "In the old County Hall by the London Eye, looking across the river at Big Ben and the Houses of Parliament. The view rooms are named for it: balcony rooms, top-floor Balcony Suites with a private balcony over the Thames, the Big Ben Balcony Suite, and one- and two-bedroom River Thames View Suites that suit families. Suite guests get M Club Lounge access. The Club, the hotel's fitness centre, has space to swim as well as a gym. Gillray's Steakhouse & Bar is on the river side.",
+      "price_range": "Live rate on marriott.com",
+      "url": "https://www.marriott.com/en-gb/hotels/lonch-london-marriott-hotel-county-hall/overview/",
+      "url_kind": "official"
+    },
+    {
+      "name": "The Tower Hotel",
+      "area": "St Katharine's Way, next to Tower Bridge",
+      "why": "The Tower Bridge hotel, with the bridge as the view in its named rooms: Standard Double and Standard Twin with Tower Bridge View, and Executive King and Executive Twin Tower Bridge View rooms with Nespresso machines. Book one of those categories; the other room types don't list the bridge view. The Lawn, on the Thames riverbank, serves drinks in season, and guests can use the gym, pool, steam room and sauna at Fitness First in St Katharine Docks, about a 10-minute walk.",
+      "price_range": "Live rate on towerhotellondon.com",
+      "url": "https://www.towerhotellondon.com/",
+      "url_kind": "official"
     }
   ],
   "itinerary": [
     {
       "day": 1,
-      "title": "The water you actually get",
-      "description": "The Thames at dusk, from a room or from the pavement.",
-      "morning": "Check in. If you are at The Savoy, confirm the room faces the river before you unpack. If it does not, ask to move while the desk still has options. Park Lane and Claridge's guests should not expect this conversation to produce water.",
-      "afternoon": "Walk the Victoria Embankment from the Savoy toward Westminster as the light goes, or start at Westminster if you took a taxi from Mayfair. This is the view. Barges, the London Eye in the distance, the South Bank lights. Call it a river.",
-      "evening": "Dinner at Rules, on Maiden Lane, if you booked. It is older than these hotels and it is a short walk from the Savoy. Mayfair guests can eat nearer Brook Street and do the river tomorrow instead.",
+      "title": "Check in, check the window",
+      "description": "Make sure the room you were given is the room you booked.",
+      "morning": "Arrive and check in. If the room doesn't face the river and you booked a river-view or bridge-view category, say so at the desk straight away.",
+      "afternoon": "Walk the river from your door: the Victoria Embankment from The Savoy, the South Bank walkway from Sea Containers or County Hall, the riverside by Tower Bridge from The Tower Hotel.",
+      "evening": "Dinner by the water: the River Restaurant at The Savoy, Gordon Ramsay at Sea Containers, or Gillray's at County Hall.",
       "activities": [
-        "Check in. If you are at The Savoy, confirm the room faces the river before you unpack. If it does not, ask to move while the desk still has options. Park Lane and Claridge's guests should not expect this conversation to produce water.",
-        "Walk the Victoria Embankment from the Savoy toward Westminster as the light goes, or start at Westminster if you took a taxi from Mayfair. This is the view. Barges, the London Eye in the distance, the South Bank lights. Call it a river.",
-        "Dinner at Rules, on Maiden Lane, if you booked. It is older than these hotels and it is a short walk from the Savoy. Mayfair guests can eat nearer Brook Street and do the river tomorrow instead."
+        "Arrive and check in. If the room doesn't face the river and you booked a river-view or bridge-view category, say so at the desk straight away.",
+        "Walk the river from your door: the Victoria Embankment from The Savoy, the South Bank walkway from Sea Containers or County Hall, the riverside by Tower Bridge from The Tower Hotel.",
+        "Dinner by the water: the River Restaurant at The Savoy, Gordon Ramsay at Sea Containers, or Gillray's at County Hall."
       ],
-      "tips": "A Strand-facing Savoy room is a fine hotel and the wrong answer to this search.",
+      "tips": "A Luxury King room at The Savoy can face the city or the courtyard. That's the room type to avoid if you came for the river.",
       "wiki_title": "River Thames",
       "image": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Thames_Sunset_panorama_-_Feb_2008.jpg/960px-London_Thames_Sunset_panorama_-_Feb_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -83,54 +90,55 @@
     },
     {
       "day": 2,
-      "title": "One gallery, then the park",
-      "description": "Hyde Park is the Four Seasons reason to exist. Everyone else can still walk it.",
-      "morning": "National Gallery at opening. The Sainsbury Wing, then one set of rooms you care about. Ninety minutes. The building is free and it will still exhaust you if you try to be complete.",
-      "afternoon": "Hyde Park from Park Lane to the Serpentine and back. Sit. Claridge's is a 15-minute walk from the park gate. The Savoy is a taxi or a long Embankment-plus-Mall walk; take the taxi and keep the energy for the park.",
-      "evening": "If you booked afternoon tea, it is today, and it was booked weeks ago. Claridge's is the room people mean. One sitting. Then a light dinner, because tea is dinner.",
+      "title": "The river by boat",
+      "description": "Use the Uber Boat as the way around, not a tour.",
+      "morning": "Walk to the nearest pier: Embankment from The Savoy, London Eye (Waterloo) from County Hall, Bankside or Blackfriars from Sea Containers, Tower from The Tower Hotel. The RB1, the main route, runs early to late seven days a week through Westminster, the London Eye, Tower and Greenwich.",
+      "afternoon": "Ride east to Greenwich, or west toward Westminster, and walk back along a stretch of the bank.",
+      "evening": "Back at the hotel for the evening view from the room you paid for.",
       "activities": [
-        "National Gallery at opening. The Sainsbury Wing, then one set of rooms you care about. Ninety minutes. The building is free and it will still exhaust you if you try to be complete.",
-        "Hyde Park from Park Lane to the Serpentine and back. Sit. Claridge's is a 15-minute walk from the park gate. The Savoy is a taxi or a long Embankment-plus-Mall walk; take the taxi and keep the energy for the park.",
-        "If you booked afternoon tea, it is today, and it was booked weeks ago. Claridge's is the room people mean. One sitting. Then a light dinner, because tea is dinner."
+        "Walk to the nearest pier: Embankment from The Savoy, London Eye (Waterloo) from County Hall, Bankside or Blackfriars from Sea Containers, Tower from The Tower Hotel. The RB1, the main route, runs early to late seven days a week through Westminster, the London Eye, Tower and Greenwich.",
+        "Ride east to Greenwich, or west toward Westminster, and walk back along a stretch of the bank.",
+        "Back at the hotel for the evening view from the room you paid for."
       ],
-      "tips": "Tea without a reservation is a lobby and a refusal. Have a backup restaurant.",
-      "wiki_title": "National Gallery",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG/960px-Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 339,
-        "page": "https://en.wikipedia.org/wiki/National_Gallery",
-        "title": "National Gallery"
-      }
+      "tips": "The river is split into West, Central and East zones; buy a ticket that covers every zone you cross. Piers are step-free except Cadogan, London Bridge City and Wandsworth Riverside Quarter.",
+      "wiki_title": "Thames Clippers"
     },
     {
       "day": 3,
-      "title": "Mayfair in the morning, then the station",
-      "description": "A short Mayfair walk, then the station. A second museum does not fit a checkout.",
-      "morning": "Brook Street, Burlington Arcade, and a coffee. The arcade is a straight roofed street of shops. You do not need to buy anything. St James's Park if you would rather have trees than windows.",
-      "afternoon": "Leave from Green Park if you are in Mayfair, or from Charing Cross if you are at the Savoy. Heathrow is the Elizabeth line from a central station, not a romantic taxi across the city at 4 p.m. unless the fare is already in the budget.",
-      "evening": "Eat before the platform. The hotel breakfast is the one to pay for on the morning you are not rushing.",
+      "title": "Tower Bridge to the South Bank",
+      "description": "A long walk on the river between the two ends of this page.",
+      "morning": "Start at Tower Bridge and cross it.",
+      "afternoon": "Walk west along the South Bank toward Westminster Bridge, past Sea Containers and County Hall.",
+      "evening": "A drink with a river view: 12th Knot on the Sea Containers roof, or The Lawn at The Tower Hotel when it's open.",
       "activities": [
-        "Brook Street, Burlington Arcade, and a coffee. The arcade is a straight roofed street of shops. You do not need to buy anything. St James's Park if you would rather have trees than windows.",
-        "Leave from Green Park if you are in Mayfair, or from Charing Cross if you are at the Savoy. Heathrow is the Elizabeth line from a central station, not a romantic taxi across the city at 4 p.m. unless the fare is already in the budget.",
-        "Eat before the platform. The hotel breakfast is the one to pay for on the morning you are not rushing."
+        "Start at Tower Bridge and cross it.",
+        "Walk west along the South Bank toward Westminster Bridge, past Sea Containers and County Hall.",
+        "A drink with a river view: 12th Knot on the Sea Containers roof, or The Lawn at The Tower Hotel when it's open."
       ],
-      "tips": "Brighton is an hour by train and it is not a morning add-on. The sea is a separate trip.",
-      "wiki_title": "Burlington Arcade",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Burlington_Arcade%2C_north_entrance.jpg/960px-Burlington_Arcade%2C_north_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 449,
-        "page": "https://en.wikipedia.org/wiki/Burlington_Arcade",
-        "title": "Burlington Arcade"
-      }
+      "tips": "If the walk is too long, the Uber Boat stops at Tower, Bankside and London Eye (Waterloo) piers along the same stretch.",
+      "wiki_title": "South Bank"
+    },
+    {
+      "day": 4,
+      "title": "Check out and go",
+      "description": "A last look at the river, then the airport.",
+      "morning": "Breakfast with the view, then check out (noon at Sea Containers).",
+      "afternoon": "Heathrow by train: the Heathrow Express from Paddington, the Elizabeth line, or the Piccadilly line.",
+      "evening": "Fly home.",
+      "activities": [
+        "Breakfast with the view, then check out (noon at Sea Containers).",
+        "Heathrow by train: the Heathrow Express from Paddington, the Elizabeth line, or the Piccadilly line.",
+        "Fly home."
+      ],
+      "tips": "Heathrow says the Heathrow Express takes 15 minutes from Paddington and the Elizabeth line reaches central London in under 45 minutes.",
+      "wiki_title": "Victoria Embankment"
     }
   ],
   "attractions": [
     {
       "name": "River Thames",
-      "why": "The only water in this booking. Brown, tidal, and worth a dusk walk.",
-      "tip": "A Savoy river room, or the Embankment on foot. Not the Atlantic.",
+      "why": "The reason for this booking. All four hotels are on its banks.",
+      "tip": "Walk it at dusk from the Embankment or the South Bank.",
       "wiki_title": "River Thames",
       "image": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Thames_Sunset_panorama_-_Feb_2008.jpg/960px-London_Thames_Sunset_panorama_-_Feb_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -141,133 +149,105 @@
       }
     },
     {
-      "name": "Hyde Park, London",
-      "why": "The view from Park Lane, and the walk for the other two hotels.",
-      "tip": "Serpentine, then back. A festival weekend is not a quiet luxury morning.",
-      "wiki_title": "Hyde Park, London",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hyde_Park_London_from_the_air.jpg/960px-Hyde_Park_London_from_the_air.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 427,
-        "page": "https://en.wikipedia.org/wiki/Hyde_Park,_London",
-        "title": "Hyde Park, London"
-      }
+      "name": "Victoria Embankment",
+      "why": "The river walk outside The Savoy, with Embankment Pier for the Uber Boat.",
+      "tip": "Embankment Pier is about 450 m on foot from The Savoy.",
+      "wiki_title": "Victoria Embankment"
     },
     {
-      "name": "National Gallery",
-      "why": "The one museum, because it is free and it is near the Savoy.",
-      "tip": "Opening time. One wing.",
-      "wiki_title": "National Gallery",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG/960px-Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 339,
-        "page": "https://en.wikipedia.org/wiki/National_Gallery",
-        "title": "National Gallery"
-      }
+      "name": "South Bank",
+      "why": "The riverside walk that links Sea Containers London and County Hall.",
+      "tip": "Sea Containers has its own entrance off the Thames walkway.",
+      "wiki_title": "South Bank"
     },
     {
-      "name": "St James's Park",
-      "why": "The green piece between Mayfair and the river.",
-      "tip": "A morning walk if Hyde Park was yesterday.",
-      "wiki_title": "St James's Park",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/St_James%27s_Park_Lake_%E2%80%93_East_from_the_Blue_Bridge_-_2012-10-06.jpg/960px-St_James%27s_Park_Lake_%E2%80%93_East_from_the_Blue_Bridge_-_2012-10-06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 325,
-        "page": "https://en.wikipedia.org/wiki/St_James%27s_Park",
-        "title": "St James's Park"
-      }
+      "name": "Tower Bridge",
+      "why": "The view from The Tower Hotel's bridge-view rooms, and a walk from its door.",
+      "tip": "Book a room type with Tower Bridge View in its name.",
+      "wiki_title": "Tower Bridge"
     },
     {
-      "name": "Waterloo Bridge",
-      "why": "The best ordinary viewpoint, a few minutes from the Savoy.",
-      "tip": "Stand in the middle. The City one way, Westminster the other.",
-      "wiki_title": "Waterloo Bridge",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/River_Thames_and_Waterloo_Bridge%2C_London-17Aug2009.jpg/960px-River_Thames_and_Waterloo_Bridge%2C_London-17Aug2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 425,
-        "page": "https://en.wikipedia.org/wiki/Waterloo_Bridge",
-        "title": "Waterloo Bridge"
-      }
-    },
-    {
-      "name": "Burlington Arcade",
-      "why": "A short, covered Mayfair walk on the last morning.",
-      "tip": "Look, then coffee. It is not a duty-free itinerary.",
-      "wiki_title": "Burlington Arcade",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Burlington_Arcade%2C_north_entrance.jpg/960px-Burlington_Arcade%2C_north_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 449,
-        "page": "https://en.wikipedia.org/wiki/Burlington_Arcade",
-        "title": "Burlington Arcade"
-      }
+      "name": "Uber Boat by Thames Clippers",
+      "why": "River buses that stop at 24 piers between Putney and Barking Riverside, seven days a week.",
+      "tip": "Bikes ride free; most piers are step-free.",
+      "wiki_title": "Thames Clippers"
     }
   ],
   "scenic_routes": [
     {
-      "name": "Victoria Embankment",
-      "detail": "From The Savoy to Westminster Bridge along the river.",
-      "distance": "About 2 km, 40 minutes"
+      "name": "The Savoy to Embankment Pier",
+      "detail": "Down through Embankment Gardens to the river and the pier.",
+      "distance": "About 450 m on foot (OpenStreetMap)"
     },
     {
-      "name": "South Bank return",
-      "detail": "Across Waterloo Bridge and back on the South Bank to the bridge you came from.",
-      "distance": "About 3 km, 1 hour"
+      "name": "County Hall to London Eye (Waterloo) Pier",
+      "detail": "Along the South Bank past the London Eye.",
+      "distance": "About 470 m on foot (OpenStreetMap)"
     },
     {
-      "name": "Park Lane to the Serpentine",
-      "detail": "From the Four Seasons side of Hyde Park to the water and back by Albert Gate.",
-      "distance": "About 4 km, 90 minutes"
+      "name": "The Tower Hotel to Tower Pier",
+      "detail": "Past Tower Bridge on the north bank.",
+      "distance": "About 560 m on foot (OpenStreetMap)"
     }
   ],
-  "transport": "Taxis are reasonable on this budget for the park-to-river hop and the airport. Walk the Embankment and Mayfair. The Elizabeth line is the adult way to Heathrow even from a palace, because a Friday taxi is a queue with leather seats.",
+  "transport": "Walk the river and use the Uber Boat by Thames Clippers between the hotels. The RB1, its main route, runs from early morning to late at night seven days a week and stops at Westminster, the London Eye, Tower and Greenwich; the river is divided into West, Central and East zones and your ticket must cover each one you cross. Bikes ride free and most piers are step-free. On land, Sea Containers London says Southwark station (Jubilee line) is a 5-minute walk, Blackfriars 7 minutes and Waterloo 12. From Heathrow, the Heathrow Express runs non-stop to Paddington in 15 minutes and the Elizabeth line reaches central London in under 45 minutes, Heathrow says.",
   "food": [
     {
-      "name": "Afternoon tea",
-      "where": "Claridge's, if you booked it",
-      "note": "One sitting, planned before the trip. It replaces dinner. The unbooked version is a disappointment in a nice lobby."
+      "name": "The River Restaurant by Gordon Ramsay",
+      "where": "The Savoy",
+      "note": "All-day dining with a seasonal menu, named for the river."
     },
     {
-      "name": "Dinner at Rules",
-      "where": "Rules, Maiden Lane",
-      "note": "Game, pudding, a short walk from the Savoy. Book. It is a London restaurant, not a hotel restaurant."
+      "name": "Gordon Ramsay at Sea Containers",
+      "where": "Sea Containers London, 20 Upper Ground",
+      "note": "Riverside dining, and the room where well-behaved dogs are allowed."
     },
     {
-      "name": "Lunch at The Wolseley",
-      "where": "The Wolseley, Piccadilly",
-      "note": "Breakfast or a late lunch. The grand café, useful when you want the room without a tasting menu."
+      "name": "12th Knot",
+      "where": "Sea Containers London rooftop",
+      "note": "The hotel's rooftop bar, with views over the river."
     },
     {
-      "name": "A normal breakfast",
-      "where": "A coffee on Brook Street or the Strand",
-      "note": "Pay for the hotel breakfast once. The other mornings, walk."
+      "name": "Gillray's Steakhouse & Bar",
+      "where": "London Marriott Hotel County Hall",
+      "note": "British dining on the banks of the Thames next to the London Eye."
+    },
+    {
+      "name": "The Lawn",
+      "where": "The Tower Hotel",
+      "note": "Outdoor drinks on the riverbank, open seasonally."
     }
   ],
   "tips": [
-    "Write 'river-facing room' to The Savoy. A courtyard or a Strand room will not become the Thames because you asked at 9 p.m.",
-    "Four Seasons Park Lane faces the park. Claridge's faces Mayfair. Neither is a consolation ocean.",
-    "Corinthia London, on Whitehall Place, is the other grand hotel near the river. Most of its rooms are not river-front. Treat it as a spa hotel with a short walk to the Embankment.",
-    "Do not bolt Brighton onto this stay as a 'morning by the sea.' The train is an hour each way and the day disappears."
+    "Book the room type, not the hotel. Every hotel here also sells rooms that face the city, a courtyard or the street.",
+    "The Savoy's rates exclude a 5% discretionary service charge, Fairmont says.",
+    "Sea Containers London holds £100 a night on your card for incidentals, and takes dogs up to 9 kg for £35 per stay plus a £100 deposit.",
+    "London has no sea view. If you wanted the coast, look at a Brighton seafront hotel instead."
   ],
   "faqs": [
     {
-      "question": "Which room actually sees water?",
-      "answer": "A river-facing room at The Savoy. Ask for that phrase. Many Savoy rooms look at the courtyard or the Strand."
+      "question": "Which London hotels are right on the Thames?",
+      "answer": "The Savoy on the Embankment side of the Strand, Sea Containers London and London Marriott Hotel County Hall on the South Bank, and The Tower Hotel beside Tower Bridge. All four are on the riverbank and sell rooms that face the water."
     },
     {
-      "question": "Is the Thames worth the rate?",
-      "answer": "At dusk, from the Embankment or from a river room, yes. The water is brown. The sea is in Brighton."
+      "question": "Which rooms at The Savoy face the river?",
+      "answer": "The ones named for it, such as the Personality River View Suite and the Grand River View Suite. Fairmont says the Luxury King rooms can have a city, courtyard or partial river view, so don't book that category for the Thames."
     },
     {
-      "question": "Can I see the ocean from anywhere in these hotels?",
-      "answer": "No. Not from the roof, not from a suite, not on a clear day."
+      "question": "Do any Thames hotels have balconies over the river?",
+      "answer": "Yes. London Marriott Hotel County Hall has balcony rooms and top-floor Balcony Suites looking at Big Ben and the Houses of Parliament, and Sea Containers London has a Riverview Balcony Suite."
     },
     {
-      "question": "What if The Savoy is full?",
-      "answer": "Stay at Claridge's or the Four Seasons and walk the Embankment for the water. Do not rebrand a park view as a sea view."
+      "question": "Is there a hotel with a view of Tower Bridge?",
+      "answer": "The Tower Hotel, on St Katharine's Way. Its Standard and Executive rooms with Tower Bridge View in the name are the ones that face the bridge."
+    },
+    {
+      "question": "Are any hotels on the Thames dog friendly?",
+      "answer": "Sea Containers London takes dogs up to 9 kg (20 lb) for £35 per stay plus a £100 deposit. Dogs can stay in the bedrooms and eat at Gordon Ramsay at Sea Containers, but not in the bars."
+    },
+    {
+      "question": "Can you get between Thames hotels by boat?",
+      "answer": "Yes, on the Uber Boat by Thames Clippers. Embankment Pier is about 450 m from The Savoy, London Eye (Waterloo) Pier about 470 m from County Hall, Bankside and Blackfriars piers serve Sea Containers, and Tower Pier is about 560 m from The Tower Hotel."
     }
   ],
   "map_places": [
@@ -288,128 +268,106 @@
       "name": "The Savoy",
       "city": "London",
       "country": "United Kingdom",
+      "wiki_title": "Savoy Hotel"
+    },
+    {
+      "name": "Sea Containers London",
+      "city": "London",
+      "country": "United Kingdom",
+      "wiki_title": "Sea Containers House"
+    },
+    {
+      "name": "London Marriott Hotel County Hall",
+      "city": "London",
+      "country": "United Kingdom",
+      "wiki_title": "County Hall, London"
+    },
+    {
+      "name": "The Tower Hotel",
+      "city": "London",
+      "country": "United Kingdom",
       "wiki_title": ""
     },
     {
-      "name": "Hyde Park",
+      "name": "Tower Bridge",
       "city": "London",
       "country": "United Kingdom",
-      "wiki_title": "Hyde Park, London",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hyde_Park_London_from_the_air.jpg/960px-Hyde_Park_London_from_the_air.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 427,
-        "page": "https://en.wikipedia.org/wiki/Hyde_Park,_London",
-        "title": "Hyde Park, London"
-      }
-    },
-    {
-      "name": "National Gallery",
-      "city": "London",
-      "country": "United Kingdom",
-      "wiki_title": "National Gallery",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG/960px-Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_036.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 339,
-        "page": "https://en.wikipedia.org/wiki/National_Gallery",
-        "title": "National Gallery"
-      }
-    },
-    {
-      "name": "Waterloo Bridge",
-      "city": "London",
-      "country": "United Kingdom",
-      "wiki_title": "Waterloo Bridge",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/River_Thames_and_Waterloo_Bridge%2C_London-17Aug2009.jpg/960px-River_Thames_and_Waterloo_Bridge%2C_London-17Aug2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 425,
-        "page": "https://en.wikipedia.org/wiki/Waterloo_Bridge",
-        "title": "Waterloo Bridge"
-      }
-    },
-    {
-      "name": "Burlington Arcade",
-      "city": "London",
-      "country": "United Kingdom",
-      "wiki_title": "Burlington Arcade",
-      "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Burlington_Arcade%2C_north_entrance.jpg/960px-Burlington_Arcade%2C_north_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-        "width": 640,
-        "height": 449,
-        "page": "https://en.wikipedia.org/wiki/Burlington_Arcade",
-        "title": "Burlington Arcade"
-      }
+      "wiki_title": "Tower Bridge"
     }
   ],
-  "budget_notes": "A room at these three is often $800–1,600, and a confirmed river room or a park suite goes above that. Afternoon tea and a Rules dinner are the two meals to plan; the rest can be a Wolseley lunch and a bakery. The National Gallery is free. The ocean you searched for is a Brighton hotel, not a line item on this bill.",
+  "budget_notes": "Room rates are live on each hotel's site, and river-view categories cost more than the same hotel's other rooms. Published extras: a 5% discretionary service charge at The Savoy; at Sea Containers a £100-a-night card hold, dogs £35 per stay plus a £100 deposit, and parking at £45 per 24 hours Sunday to Thursday and £49.99 Friday to Sunday. Heathrow lists the Elizabeth line to central London at £13.90 and the Heathrow Express from £10 booked ahead.",
   "card_image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Thames_Sunset_panorama_-_Feb_2008.jpg/960px-London_Thames_Sunset_panorama_-_Feb_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "title": "River Thames",
     "page": "https://en.wikipedia.org/wiki/River_Thames"
   },
-  "meta_description": "No London hotel faces the ocean. The Savoy gives you the Thames, Four Seasons Park Lane gives Hyde Park, Claridge's gives Mayfair. May, June, September.",
+  "meta_description": "Four London hotels on the Thames with river-view rooms: The Savoy, Sea Containers, Marriott County Hall and The Tower Hotel. Which rooms face the water.",
   "getting_there": {
     "origin": "",
     "mode_recommendation": {
       "mode": "fly",
-      "reason": "Heathrow is the long-haul arrival. A low-cost ticket into Gatwick, Stansted, or Luton can be cheaper and means a longer train. This trip stays in The Strand and the Embankment."
+      "reason": "Fly into Heathrow and take the train in. The Heathrow Express reaches Paddington in 15 minutes, and the Elizabeth line reaches central London in under 45."
     },
     "best_airports": [
       {
         "code": "LHR",
         "name": "London Heathrow",
-        "why": "The main long-haul airport. The Elizabeth line reaches the center."
+        "why": "Heathrow Express non-stop to Paddington every 15 minutes, the Elizabeth line every 30 minutes, or the Piccadilly line every 10 minutes, by Heathrow's own figures."
       },
       {
         "code": "LGW",
         "name": "London Gatwick",
-        "why": "A common long-haul and leisure airport. The train into London is longer than Heathrow's."
-      },
-      {
-        "code": "LCY",
-        "name": "London City",
-        "why": "Short European flights only. Useful if the fare and the neighborhood both fit."
+        "why": "The other big London airport. Price the train into central London before you choose it over Heathrow."
       }
     ],
     "flight_options": [
       {
-        "routing": "New York, Boston, or Washington to LHR",
-        "airlines": "British Airways, Virgin Atlantic, American, Delta, and United commonly cover these pairs",
-        "travel_time": "about 7 to 8 hours eastbound",
-        "stops": "nonstop",
-        "tradeoff": "Usually the simplest trip from the East Coast. A one-stop can cost less and takes longer.",
-        "tip": "Nonstops from the large Northeast airports are the common pattern. Confirm the season with the airline before you count on one."
-      },
-      {
-        "routing": "San Francisco or Los Angeles to LHR",
-        "airlines": "British Airways and United are typical on the nonstop",
-        "travel_time": "about 10 to 11 hours",
-        "stops": "nonstop",
-        "tradeoff": "A nonstop avoids a connection and usually costs more than stopping once.",
-        "tip": "A one-stop via the East Coast or another European hub is the cheaper-and-longer backup."
-      },
-      {
-        "routing": "A low-cost arrival into LGW, STN, or LTN",
-        "airlines": "European low-cost carriers, plus some long-haul flights into Gatwick",
-        "travel_time": "similar air time, plus a longer train",
+        "routing": "Any flight into LHR",
+        "airlines": "Depends on your origin",
+        "travel_time": "Depends on your origin",
         "stops": "nonstop or 1-stop",
-        "tradeoff": "Usually cheaper than the obvious nonstop, and it adds time on the ground or a connection.",
-        "tip": "Stansted and Luton are the airports to check when the Heathrow fare looks high. Budget the train into the center."
+        "tradeoff": "The most flights and three rail options into town.",
+        "tip": "Heathrow Express from £10 if booked ahead, Elizabeth line £13.90 to zone 1, Tube from £5.50 (Heathrow's prices)."
       }
     ],
     "ground_transfer": {
-      "mode": "Elizabeth line, Heathrow Express, or a taxi",
-      "time": "about 30 to 60 minutes from Heathrow",
-      "cost": "Contactless rail is the cheaper typical arrival. A taxi costs more.",
-      "detail": "From Heathrow, the Elizabeth line is the usual ride toward The Strand and the Embankment. Gatwick uses the Thameslink or Gatwick Express and takes longer."
+      "mode": "Heathrow Express, Elizabeth line or Piccadilly line",
+      "time": "15 minutes to Paddington by Heathrow Express; under 45 minutes to central London by Elizabeth line; under an hour by Tube",
+      "cost": "From £10 booked ahead (Heathrow Express), £13.90 (Elizabeth line), from £5.50 (Tube), per Heathrow",
+      "detail": "Then a short taxi or Tube ride to the river. Sea Containers gives Southwark, Blackfriars and Waterloo as its nearest stations."
     },
     "booking_tips": [
-      "An open-jaw ticket, into London and home from Paris or Amsterdam, is worth comparing if you will leave by train.",
-      "Fares move with the season and the day of the week. This is a pattern, not a quote.",
-      "Name the neighborhood to the taxi. Heathrow and Gatwick are not interchangeable once you are tired."
+      "Book the river-view or Tower Bridge view room type by name.",
+      "At The Savoy, avoid the Luxury King category if the river is the point.",
+      "Sea Containers check-in is 18+ with ID and a credit card."
     ],
     "drive_option": null
-  }
+  },
+  "see_also": [
+    {
+      "to": "/destinations/london",
+      "anchor": "London itineraries and where to stay",
+      "sentence": "More London stays: {link}."
+    },
+    {
+      "to": "/pages/london-quiet-romantic-getaway.html",
+      "anchor": "quiet townhouse hotels from Marylebone to Notting Hill",
+      "sentence": "Prefer a quiet street to the river? See {link}."
+    },
+    {
+      "to": "/pages/london-central-premier-inns.html",
+      "anchor": "Premier Inns in central London",
+      "sentence": "On a smaller budget, see {link}."
+    },
+    {
+      "to": "/pages/london-two-bedroom-kitchen-apartments.html",
+      "anchor": "central London apartments with two bedrooms",
+      "sentence": "With children, {link} may suit you better."
+    },
+    {
+      "to": "/pages/brighton-seafront-and-lanes-hotels.html",
+      "anchor": "Brighton seafront hotels",
+      "sentence": "For a real sea view, see {link}."
+    }
+  ]
 }

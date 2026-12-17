@@ -1988,15 +1988,19 @@ def hub_intro_text(hub):
     return opener
 
 
-def see_also_problems(record):
-    """Reasons a page's see_also block is invalid. Empty means it can be rendered."""
+def see_also_problems(record, limit=2):
+    """Reasons a page's see_also block is invalid. Empty means it can be rendered.
+
+    `limit` is the most sentences allowed: 2 on programmatic and places pages,
+    5 on trip pages."""
     items = record.get("see_also") or []
     if not isinstance(items, list):
         return ["see_also is not a list"]
     found = []
-    if len(items) > 2:
-        found.append("more than 2 see_also sentences")
+    if len(items) > limit:
+        found.append(f"more than {limit} see_also sentences")
     anchors = []
+    seen = set()
     for item in items:
         if not isinstance(item, dict):
             found.append("see_also entry is not an object")
@@ -2008,6 +2012,9 @@ def see_also_problems(record):
             found.append(f"{target} sentence must contain {{link}} once")
         if not anchor:
             found.append(f"{target} is missing an anchor")
+        elif anchor.strip().casefold() in seen:
+            found.append(f"{target} repeats the anchor {anchor!r}")
+        seen.add(anchor.strip().casefold())
         anchors.append(anchor)
         if not _see_also_target_ok(target):
             found.append(f"{target} is missing, redirected or noindex")

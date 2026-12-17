@@ -6019,7 +6019,7 @@ def build_trip_html(assembly, records, slug):
         hero_html=hero_html,
         nav_html=trip_view.nav_html(assembly, actions),
         layout_class=fragments["layout"],
-        overview_html=trip_view.overview_html(assembly, route),
+        overview_html=trip_view.overview_html(assembly, route) + _trip_see_also_html(assembly),
         itinerary_html=itinerary_html,
         open_route_html=fragments["open"],
         getting_there_html=getting_there_to_html(_with_slug(assembly, slug)),
@@ -10014,6 +10014,24 @@ def _plan_anchor(href, label, css="btn-pill btn-accent", style="text-decoration:
     rel = ' rel="nofollow"' if str(href or "").startswith("/?") else ""
     style_attr = f' style="{style}"' if style else ""
     return f'<a class="{css}" href="{html.escape(href, quote=True)}"{rel}{style_attr}>{label}</a>'
+
+
+TRIP_SEE_ALSO_LIMIT = 5
+
+
+def _trip_see_also_html(assembly):
+    """Contextual see_also sentences at the end of a trip page's Overview (up to 5)."""
+    items = (assembly or {}).get("see_also") or []
+    if not items or programmatic.see_also_problems(assembly, limit=TRIP_SEE_ALSO_LIMIT):
+        return ""
+    sentences = []
+    for item in items[:TRIP_SEE_ALSO_LIMIT]:
+        before, after = str(item.get("sentence") or "").split("{link}", 1)
+        link = f'<a href="{esc(item.get("to") or "")}">{esc(item.get("anchor") or "")}</a>'
+        sentences.append(esc(before) + link + esc(after))
+    if not sentences:
+        return ""
+    return f'<p class="pg-seealso">{" ".join(sentences)}</p>'
 
 
 def _see_also_html(record):
