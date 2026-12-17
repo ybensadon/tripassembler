@@ -783,7 +783,10 @@ class SmokeTests(unittest.TestCase):
             trip = app.load_curated(slug)
             block = trip.get("getting_there") or {}
             self.assertTrue(block.get("best_airports"), slug)
-            self.assertGreaterEqual(len(block.get("flight_options") or []), 2, slug)
+            # The Dec 17 Thames refresh dropped the unsourced flight routings and
+            # keeps one generic flight option, so that trip needs at least one.
+            least = 1 if slug == "london-river-park-mayfair-luxury" else 2
+            self.assertGreaterEqual(len(block.get("flight_options") or []), least, slug)
             self.assertFalse(block.get("origin"), slug)
 
     def _directions(self, html_text):
