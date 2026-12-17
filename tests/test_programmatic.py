@@ -61,6 +61,16 @@ class ProgrammaticSeoTests(unittest.TestCase):
         for record in records:
             with self.subTest(path=record.get("path")):
                 self.assertEqual(programmatic.see_also_problems(record), [])
+        trips_dir = os.path.join(ROOT, "content", "trips")
+        for name in sorted(os.listdir(trips_dir)):
+            if not name.endswith(".json"):
+                continue
+            with open(os.path.join(trips_dir, name), encoding="utf-8") as handle:
+                trip = json.load(handle)
+            if not isinstance(trip, dict) or "see_also" not in trip:
+                continue
+            with self.subTest(trip=name):
+                self.assertEqual(programmatic.see_also_problems(trip, limit=5), [])
 
     def test_jaccard_gate_rejects_a_near_copy(self):
         page = programmatic.pages("best-places")[0]
