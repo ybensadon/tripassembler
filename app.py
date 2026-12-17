@@ -6706,6 +6706,13 @@ def prepare_persistent_state():
 @asynccontextmanager
 async def _app_lifespan(_application):
     prepare_persistent_state()
+    # Related links: use the precomputed file, or build them off the request path if it is missing or stale.
+    try:
+        status = programmatic.start_related_warmup()
+        if status != "fresh":
+            log.warning("programmatic related.json is %s; building Related links in the background", status)
+    except Exception:  # never keep the app from starting
+        log.exception("Related links warm-up failed to start")
     yield
 
 

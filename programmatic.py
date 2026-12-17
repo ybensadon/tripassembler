@@ -13,10 +13,12 @@ the hub links and the sibling lists.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import os
 import re
+import threading
 
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(ROOT_DIR, "content", "programmatic")
@@ -122,7 +124,43 @@ def compose_list_meta(kind, h1, names, distance_m=None, hotels=False, limit=META
     return fit_meta(variants, limit)
 
 
+# _stamp() lists and stats every page file, and related-link building calls it thousands of
+# times. On the web server the committed data never changes while the process runs, so the
+# stamp is remembered per process. It is recomputed when the data folder's own mtime changes
+# (a file added, removed or replaced), when DATA_DIR changes, when load_pages() finds its
+# cache cleared (tests reset it after editing files), or after reset_data_caches().
+_stamp_memo = {"dir": None, "sig": None, "value": None}
+
+
+def reset_data_caches():
+    """Forget remembered stamps and loaded data, e.g. after editing data files in local dev or tests."""
+    _stamp_memo.update(dir=None, sig=None, value=None)
+    _cache.update(stamp=None, pages=None)
+    _place_cache.update(stamp=None, places=None, derived=None)
+    _topup_cache.update(key=None, data=None, selected=None)
+
+
 def _stamp():
+    return _stamp_inner(force=_cache.get("pages") is None)
+
+
+def _stamp_inner(force=False):
+    sig = []
+    for kind in KINDS:
+        try:
+            sig.append(os.stat(os.path.join(DATA_DIR, kind)).st_mtime_ns)
+        except OSError:
+            sig.append(None)
+    sig = tuple(sig)
+    memo = _stamp_memo
+    if not force and memo["value"] is not None and memo["dir"] == DATA_DIR and memo["sig"] == sig:
+        return memo["value"]
+    value = _stamp_files()
+    memo.update(dir=DATA_DIR, sig=sig, value=value)
+    return value
+
+
+def _stamp_files():
     parts = []
     for kind in KINDS:
         folder = os.path.join(DATA_DIR, kind)
@@ -836,11 +874,162 @@ _scored_sink = {}
 _topup_cache = {"key": None, "data": None, "selected": None}
 
 
+# ---- Precomputed Related links --------------------------------------------------------
+# _ensure_topup() ranks Related links for every page at once. On the small web instance that
+# took minutes of CPU, and it ran inside the first request for a programmatic page after each
+# deploy. scripts/programmatic/build_related.py runs it at build time and writes related.json,
+# keyed by a hash of every input. At runtime the file is used when the key still matches;
+# otherwise the links are computed as before (in a background thread when the app starts).
+
+RELATED_FILE_NAME = "related.json"
+RELATED_FORMAT = 1
+_related_state = {"warming": False, "thread": None}
+_topup_lock = threading.Lock()
+
+
+def related_file_path():
+    return os.path.join(DATA_DIR, RELATED_FILE_NAME)
+
+
+def _hash_file(digest, label, path):
+    digest.update(label.encode("utf-8") + b"\0")
+    try:
+        with open(path, "rb") as handle:
+            digest.update(hashlib.sha256(handle.read()).digest())
+    except OSError:
+        digest.update(b"missing")
+    digest.update(b"\0")
+
+
+def related_data_key():
+    """Hash of everything the Related links depend on: page data, places, redirects, countries, trips."""
+    digest = hashlib.sha256()
+    digest.update(f"related-format-{RELATED_FORMAT}\0".encode("utf-8"))
+    for kind in KINDS + ("places",):
+        folder = os.path.join(DATA_DIR, kind)
+        try:
+            names = sorted(n for n in os.listdir(folder) if n.endswith(".json"))
+        except OSError:
+            names = []
+        for name in names:
+            _hash_file(digest, f"{kind}/{name}", os.path.join(folder, name))
+    _hash_file(digest, "redirects", os.path.join(DATA_DIR, "redirects.json"))
+    _hash_file(digest, "countries", COUNTRIES_PATH)
+    _hash_file(digest, "content/redirects", os.path.join(ROOT_DIR, "content", "redirects.json"))
+    for name in ("private.json", "gone.json"):
+        _hash_file(digest, "content/" + name, os.path.join(ROOT_DIR, "content", name))
+    try:
+        trips = sorted(n for n in os.listdir(TRIPS_DIR) if n.endswith(".json"))
+    except OSError:
+        trips = []
+    for name in trips:
+        _hash_file(digest, "trips/" + name, os.path.join(TRIPS_DIR, name))
+    return digest.hexdigest()
+
+
+def _topup_key():
+    load_pages()
+    load_places()
+    return (_cache.get("stamp"), _place_cache.get("stamp"), id(_fill_ranked), id(programmatic_redirects()))
+
+
+def _topup_ready():
+    return _topup_cache["data"] is not None and _topup_cache["key"] == _topup_key()
+
+
+def _related_warming():
+    thread = _related_state["thread"]
+    return bool(_related_state["warming"] and thread is not None and thread.is_alive())
+
+
+def _load_precomputed_related():
+    """Use content/programmatic/related.json when it was built from the current data."""
+    if _fill_ranked is not _FILL_RANKED_ORIGINAL:
+        return False  # tests replace the fill step to see the links without it
+    try:
+        with open(related_file_path(), encoding="utf-8") as handle:
+            stored = json.load(handle)
+    except (OSError, ValueError):
+        return False
+    if not isinstance(stored, dict) or stored.get("format") != RELATED_FORMAT:
+        return False
+    if stored.get("key") != related_data_key():
+        return False
+    selected, extras = stored.get("selected"), stored.get("extras")
+    if not isinstance(selected, dict) or not isinstance(extras, dict):
+        return False
+    pairs = lambda links: [(str(a), str(b)) for a, b in links]
+    try:
+        selected = {path: pairs(links) for path, links in selected.items()}
+        extras = {path: pairs(links) for path, links in extras.items()}
+    except (TypeError, ValueError):
+        return False
+    _topup_cache.update(key=_topup_key(), data=extras, selected=selected)
+    return True
+
+
+def related_precomputed_status():
+    """'fresh' when related.json matches the current data, else 'missing' or 'stale'."""
+    path = related_file_path()
+    if not os.path.isfile(path):
+        return "missing"
+    try:
+        with open(path, encoding="utf-8") as handle:
+            stored = json.load(handle)
+    except (OSError, ValueError):
+        return "stale"
+    if isinstance(stored, dict) and stored.get("format") == RELATED_FORMAT and stored.get("key") == related_data_key():
+        return "fresh"
+    return "stale"
+
+
+def build_related_payload():
+    """Compute the Related links for every page and return what related.json stores."""
+    with _topup_lock:
+        _topup_cache.update(key=None, data=None, selected=None)
+        _compute_topup()
+        selected = {path: [list(link) for link in links] for path, links in sorted(_topup_cache["selected"].items())}
+        extras = {path: [list(link) for link in links] for path, links in sorted(_topup_cache["data"].items()) if links}
+    return {"format": RELATED_FORMAT, "key": related_data_key(), "selected": selected, "extras": extras}
+
+
+def start_related_warmup():
+    """App startup: load related.json, or build the links in a background thread if it is missing or stale.
+
+    Returns the precomputed status. Requests that arrive while the thread runs get the
+    ranked links without the fill step (see related()).
+    """
+    with _topup_lock:
+        if _topup_ready():
+            return "fresh"
+        if _load_precomputed_related():
+            return "fresh"
+    status = related_precomputed_status()
+    if _related_warming():
+        return status
+
+    def run():
+        try:
+            _ensure_topup()
+        finally:
+            _related_state["warming"] = False
+
+    thread = threading.Thread(target=run, name="related-links-warmup", daemon=True)
+    _related_state.update(warming=True, thread=thread)
+    thread.start()
+    return status
+
+
 def related(page):
     """Ranked, capped Related links for a page: [(path, label)]. Only indexable targets."""
     if _RELATED_PASS["base"]:
         return _related_select(page)
-    _ensure_topup()
+    if not _topup_ready():
+        if _related_warming():
+            # A background warm-up is still building the full links: answer now with the
+            # ranked links only, instead of blocking every request until it finishes.
+            return _related_select(page)
+        _ensure_topup()
     out = list(_topup_cache["selected"].get(page.get("path"), []))
     have = {path for path, _label in out}
     for path, label in _topup_cache["data"].get(page.get("path"), []):
@@ -988,11 +1177,18 @@ def _related_select(page):
 
 def _ensure_topup():
     """Add still-relevant links so indexable pages are not left under 3 contextual inbound."""
-    load_pages()
-    load_places()
-    key = (_cache.get("stamp"), _place_cache.get("stamp"), id(_fill_ranked), id(programmatic_redirects()))
-    if _topup_cache["key"] == key and _topup_cache["data"] is not None:
+    if _topup_ready():
         return
+    with _topup_lock:
+        if _topup_ready():
+            return
+        if _load_precomputed_related():
+            return
+        _compute_topup()
+
+
+def _compute_topup():
+    key = _topup_key()
     _RELATED_PASS["base"] = True
     _scored_sink.clear()
     selected = {}
@@ -2105,8 +2301,10 @@ def related_relevance(source_countries, source_points, source_criteria, target, 
     return relevant, tier, km
 
 
+
 def _fill_ranked(source_countries, source_points, source_criteria, exclude, source_is_criterion_hub=False):
     ranked = []
+    inbound = _static_inbound()
     for path, target in related_targets().items():
         if path in exclude or path in INDEX_PATH.values() or is_redirected(path):
             continue
@@ -2121,8 +2319,10 @@ def _fill_ranked(source_countries, source_points, source_criteria, exclude, sour
         hub_rank = 2
         if hub is not None and hub.get("merged") is None:
             hub_rank = 0 if hub["type"] == "country" else 1
-        inbound = _static_inbound()
         ranked.append(((tier, style, km if km is not None else 1e9, hub_rank,
                         inbound.get(path, 0), path), path, target["label"]))
     ranked.sort(key=lambda r: r[0])
     return [(path, label) for _key, path, label in ranked]
+
+
+_FILL_RANKED_ORIGINAL = _fill_ranked

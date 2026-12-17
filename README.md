@@ -121,9 +121,21 @@ git-ignored; override with `--cache DIR` or `TA_PG_CACHE`). Then run the tests:
 env -u UNSPLASH_ACCESS_KEY python3 -m unittest discover -s tests
 ```
 
-Hubs (`/best-places/{country}`, `/best-places/for-{criterion}`, `/between/{country}`), breadcrumbs,
-Related links and the sitemap index are derived from the page data at request time, so new
-pages appear in them automatically. A new country needs one entry in
+Hubs (`/best-places/{country}`, `/best-places/for-{criterion}`, `/between/{country}`), breadcrumbs and the sitemap index are derived from the page data at request time, so new
+pages appear in them automatically. Related links are precomputed into
+`content/programmatic/related.json`: `build.py` and `build_places.py` rewrite it at the end of
+each run, so a batch needs no extra step. If the page data, places, redirects, countries or
+trips change some other way, regenerate it from the repo root:
+
+```
+env -u UNSPLASH_ACCESS_KEY python3 scripts/programmatic/build_related.py
+env -u UNSPLASH_ACCESS_KEY python3 scripts/programmatic/build_related.py --check   # exits 1 when missing or stale
+```
+
+`tests/test_related_precomputed.py` fails when the committed file is missing or stale. The web
+server reads the file at startup instead of ranking Related links for every page on the first
+request. If the file is missing or stale, it builds the links in a background thread, and pages
+show the ranked links without the fill step until that finishes. A new country needs one entry in
 `content/programmatic/countries.json` (code, region, neighbours); the build report lists any
 page whose country is missing there.
 

@@ -909,6 +909,9 @@ def main(argv=None):
         page_dates.write_manifest()
         print('refreshed content/page_dates.json')
 
+    sys.path.insert(0, HERE)
+    import build_related
+    build_related.main([])
 
 def _between_slugs(t):
     if t['template'] != 'between': return []
