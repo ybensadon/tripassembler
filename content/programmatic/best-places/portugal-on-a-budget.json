@@ -1,0 +1,197 @@
+{
+ "best_season": "Spring and autumn are mild. Summer is hot and busier, and prices are often higher in peak season.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "criterion": "budget",
+ "criterion_label": "on a budget",
+ "criterion_noun": "a budget trip",
+ "destination": "Portugal",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Lisbon, Porto, Coimbra, Braga, Evora, Lagos, Aveiro and Peniche. Lisbon comes first: Free viewpoints, trams and inexpensive local food.",
+   "question": "What are the best places to visit in Portugal on a budget?"
+  },
+  {
+   "answer": "Spring and autumn are mild. Summer is hot and busier, and prices are often higher in peak season.",
+   "question": "When is the best time to visit Portugal on a budget?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 495 km (308 mi) apart, between Braga and Lagos. Porto and Braga are the closest pair, about 47 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Portugal?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Portugal plan made for a budget trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Portugal on a budget?"
+  }
+ ],
+ "h1": "Best Places to Visit in Portugal on a Budget",
+ "intro": "Portugal can be good value compared with much of western Europe, with affordable food, public transport and free sights. Inland towns and the north are often cheaper than resort areas.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Portugal on a Budget: Lisbon, Porto, Coimbra and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/portugal-on-a-budget",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Lisbon, Portugal",
+   "lat": 38.70775,
+   "lon": -9.13659,
+   "name": "Lisbon",
+   "osm": {
+    "class": "boundary",
+    "id": 5400890,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Free viewpoints, trams and inexpensive local food."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Porto, Portugal",
+   "lat": 41.15022,
+   "lon": -8.61035,
+   "name": "Porto",
+   "osm": {
+    "class": "boundary",
+    "id": 3372453,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A walkable city with affordable food and river views."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Coimbra, Portugal",
+   "lat": 40.21119,
+   "lon": -8.42915,
+   "name": "Coimbra",
+   "osm": {
+    "class": "boundary",
+    "id": 5379538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A university city with student-friendly prices."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Braga, Portugal",
+   "lat": 41.55106,
+   "lon": -8.428,
+   "name": "Braga",
+   "osm": {
+    "class": "boundary",
+    "id": 4115866,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A northern city with churches and a historic centre."
+  },
+  {
+   "area": "Évora",
+   "geocoded_as": "Évora, Portugal",
+   "lat": 38.57077,
+   "lon": -7.90928,
+   "name": "Evora",
+   "osm": {
+    "class": "boundary",
+    "id": 5402589,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A walled Alentejo city with Roman ruins."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Lagos, Faro, Portugal",
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "osm": {
+    "class": "boundary",
+    "id": 5404104,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "An Algarve town with hostels and beaches."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Aveiro, Portugal",
+   "lat": 40.6405,
+   "lon": -8.65378,
+   "name": "Aveiro",
+   "osm": {
+    "class": "boundary",
+    "id": 5325138,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A canal city known for colourful boats."
+  },
+  {
+   "area": "Leiria",
+   "geocoded_as": "Peniche, Leiria, Portugal",
+   "lat": 39.35687,
+   "lon": -9.37868,
+   "name": "Peniche",
+   "osm": {
+    "class": "boundary",
+    "id": 3991125,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "A surf town with a fishing harbour."
+  }
+ ],
+ "plan": {
+  "budget": "Budget",
+  "interests": "backpacking",
+  "where": "Portugal"
+ },
+ "primary_query": "best places to visit in portugal on a budget",
+ "query_source": "autocomplete",
+ "region": "Portugal",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "portugal-on-a-budget",
+ "source_hash": "df48469b358e856f",
+ "suggested_page": "best-places-to-visit-in-portugal-on-a-budget",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Portugal on a Budget | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:20:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   29.828247,
+   42.1543112,
+   -31.5575303,
+   -6.1891593
+  ],
+  "region_query": "Portugal",
+  "status": "verified"
+ }
+}

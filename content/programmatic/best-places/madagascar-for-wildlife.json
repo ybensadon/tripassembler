@@ -1,0 +1,186 @@
+{
+ "best_season": "April to November is drier. December to March is wetter, with a risk of cyclones.",
+ "country": "Madagascar",
+ "country_codes": [
+  "mg"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for wildlife",
+ "criterion_noun": "a wildlife trip",
+ "destination": "Madagascar",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Ranomafana National Park, Isalo National Park, Kirindy, Avenue of the Baobabs, Nosy Be, Tsingy de Bemaraha and Ankarana. Ranomafana National Park comes first: Rainforest in the south-east with several lemur species.",
+   "question": "What are the best places to see wildlife in Madagascar?"
+  },
+  {
+   "answer": "April to November is drier. December to March is wetter, with a risk of cyclones.",
+   "question": "When is the best time to visit Madagascar for wildlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,133 km (704 mi) apart, between Isalo National Park and Ankarana. Kirindy and Avenue of the Baobabs are the closest pair, about 27 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Madagascar?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Madagascar plan made for a wildlife trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Madagascar for wildlife?"
+  }
+ ],
+ "h1": "Best Places to See Wildlife in Madagascar",
+ "intro": "Madagascar is known for animals found nowhere else, especially lemurs. National parks and reserves protect forests, wetlands and reefs.",
+ "kind": "best-places",
+ "meta_description": "Best Places to See Wildlife in Madagascar: Ranomafana National Park, Isalo National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/madagascar-for-wildlife",
+ "places": [
+  {
+   "area": "Vatovavy",
+   "geocoded_as": "Ranomafana National Park, Ifanadiana, Vatovavy, Province de Fianarantsoa, Madagascar",
+   "lat": -21.2202,
+   "lon": 47.42606,
+   "name": "Ranomafana National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 5185264,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Rainforest in the south-east with several lemur species."
+  },
+  {
+   "area": "Ihorombe",
+   "geocoded_as": "Isalo National Park, Ihosy, Ihorombe, Province de Fianarantsoa, Madagascar",
+   "lat": -22.42646,
+   "lon": 45.28385,
+   "name": "Isalo National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 1155249,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "Sandstone canyons and grasslands with lemurs."
+  },
+  {
+   "area": "Menabe",
+   "geocoded_as": "Kirindy, Morondava, Menabe, Province de Toliara, Madagascar",
+   "lat": -20.06747,
+   "lon": 44.59571,
+   "name": "Kirindy",
+   "osm": {
+    "class": "place",
+    "id": 7611340107,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A dry forest known for the fossa and nocturnal lemurs."
+  },
+  {
+   "area": "Menabe",
+   "geocoded_as": "Avenue of the Baobabs, Allée des Baobabs, Bekonzay, Morondava, Menabe, Province de Toliara, Madagascar",
+   "lat": -20.25033,
+   "lon": 44.41927,
+   "name": "Avenue of the Baobabs",
+   "osm": {
+    "class": "tourism",
+    "id": 724521813,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A road lined with tall baobab trees near Morondava."
+  },
+  {
+   "area": "Diana Region",
+   "geocoded_as": "Nosy Be, Diana Region, Antsiranana Province, Madagascar",
+   "lat": -13.31193,
+   "lon": 48.25344,
+   "name": "Nosy Be",
+   "osm": {
+    "class": "place",
+    "id": 8099596,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "An island off the north-west coast, with nearby reserves and marine life."
+  },
+  {
+   "area": "Melaky",
+   "geocoded_as": "Tsingy de Bemaraha Strict Nature Reserve, Antsalova, Melaky, Province de Mahajanga, Madagascar",
+   "lat": -18.45891,
+   "lon": 44.74356,
+   "name": "Tsingy de Bemaraha",
+   "osm": {
+    "class": "boundary",
+    "id": 32767425,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "Limestone pinnacles with lemurs and birds."
+  },
+  {
+   "area": "Diana Region",
+   "geocoded_as": "Ankarana Special Reserve, Ambilobe, Diana Region, Antsiranana Province, 202, Madagascar",
+   "lat": -12.91876,
+   "lon": 49.13256,
+   "name": "Ankarana",
+   "osm": {
+    "class": "leisure",
+    "id": 32702379,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A reserve with limestone formations, caves and lemurs."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "Madagascar"
+ },
+ "primary_query": "best places to see wildlife in madagascar",
+ "query_source": "autocomplete",
+ "region": "Madagascar",
+ "rejected_candidates": [
+  {
+   "name": "Andasibe-Mantadia National Park",
+   "reason": "not a place (information=board)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "madagascar-for-wildlife",
+ "source_hash": "1782f5c4b14509ca",
+ "suggested_page": "best-places-to-visit-in-madagascar-for-wildlife",
+ "supporting_queries": [],
+ "title": "Best Places to See Wildlife in Madagascar | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:19:28+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -25.784021,
+   -11.732889,
+   42.9680076,
+   50.6727307
+  ],
+  "region_query": "Madagascar",
+  "status": "verified"
+ }
+}

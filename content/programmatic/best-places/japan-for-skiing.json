@@ -1,0 +1,200 @@
+{
+ "best_season": "December to March, with the deepest powder in January and February.",
+ "country": "Japan",
+ "country_codes": [
+  "jp"
+ ],
+ "criterion": "skiing",
+ "criterion_label": "for skiing",
+ "criterion_noun": "a ski trip",
+ "destination": "Japan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Niseko, Furano, Rusutsu, Hakuba, Nozawa Onsen, Zao Onsen and Myoko. Niseko comes first: Deep powder and a big international ski village.",
+   "question": "What are the best places to ski in Japan?"
+  },
+  {
+   "answer": "For skiing, start with Niseko, Furano, Rusutsu, Hakuba and Nozawa Onsen. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to ski in Japan in January?"
+  },
+  {
+   "answer": "For skiing, start with Niseko, Furano, Rusutsu, Hakuba and Nozawa Onsen. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to ski in Japan in December?"
+  },
+  {
+   "answer": "For skiing, start with Niseko, Furano, Rusutsu, Hakuba and Nozawa Onsen. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to ski in Japan in February?"
+  },
+  {
+   "answer": "For skiing, start with Niseko, Furano, Rusutsu, Hakuba and Nozawa Onsen. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to ski in Japan in March?"
+  },
+  {
+   "answer": "December to March, with the deepest powder in January and February.",
+   "question": "When is the best time to visit Japan for skiing?"
+  }
+ ],
+ "h1": "Best Places to Ski in Japan",
+ "intro": "Japan is known for light, dry powder snow, especially in Hokkaido and the mountains of Honshu. Ski towns range from international resorts to small hot-spring villages.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Ski in Japan: Niseko, Furano, Rusutsu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/japan-for-skiing",
+ "places": [
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Niseko, Abuta County, Shiribeshi Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 42.80494,
+   "lon": 140.68805,
+   "name": "Niseko",
+   "osm": {
+    "class": "boundary",
+    "id": 4087840,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Deep powder and a big international ski village."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Furano, Kamikawa Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 43.34231,
+   "lon": 142.3835,
+   "name": "Furano",
+   "osm": {
+    "class": "boundary",
+    "id": 4064385,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A quieter town with long runs."
+  },
+  {
+   "area": "Hokkaido Region",
+   "geocoded_as": "Rusutsu, Abuta County, Shiribeshi Subprefecture, Hokkaido Prefecture, Hokkaido Region, Japan",
+   "lat": 42.73742,
+   "lon": 140.87548,
+   "name": "Rusutsu",
+   "osm": {
+    "class": "boundary",
+    "id": 4085906,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Tree skiing on three mountains."
+  },
+  {
+   "area": "Kita-Azumi County",
+   "geocoded_as": "Hakuba, Kita-Azumi County, Nagano Prefecture, Japan",
+   "lat": 36.6981,
+   "lon": 137.86207,
+   "name": "Hakuba",
+   "osm": {
+    "class": "boundary",
+    "id": 4759944,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A valley of ski resorts in the Japanese Alps."
+  },
+  {
+   "area": "Shimotakai County",
+   "geocoded_as": "Nozawaonsen, Shimotakai County, Nagano Prefecture, 389-2502, Japan",
+   "lat": 36.93146,
+   "lon": 138.45534,
+   "name": "Nozawa Onsen",
+   "osm": {
+    "class": "boundary",
+    "id": 4760024,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A hot-spring village with a ski area above it."
+  },
+  {
+   "area": "Yamagata Prefecture",
+   "geocoded_as": "Zao-onsen, Yamagata, Yamagata Prefecture, 990-2301, Japan",
+   "lat": 38.16793,
+   "lon": 140.40034,
+   "name": "Zao Onsen",
+   "osm": {
+    "class": "place",
+    "id": 8527320886,
+    "kind": "quarter",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A hot-spring resort known for snow-covered trees."
+  },
+  {
+   "area": "Niigata Prefecture",
+   "geocoded_as": "Myoko, Niigata Prefecture, Japan",
+   "lat": 37.02525,
+   "lon": 138.25364,
+   "name": "Myoko",
+   "osm": {
+    "class": "boundary",
+    "id": 4516355,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A ski area in Niigata known for heavy snowfall."
+  }
+ ],
+ "plan": {
+  "interests": "skiing",
+  "when": "Winter",
+  "where": "Japan"
+ },
+ "primary_query": "best places to ski in japan",
+ "query_source": "autocomplete",
+ "region": "Japan",
+ "rejected_candidates": [
+  {
+   "name": "Shiga Kogen",
+   "reason": "not a place (craft=brewery)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "japan-for-skiing",
+ "source_hash": "d45a34983708f5fe",
+ "suggested_page": "best-places-to-visit-in-japan-for-skiing",
+ "supporting_queries": [
+  "best places to ski in japan in january",
+  "best places to ski in japan in december",
+  "best places to ski in japan in february",
+  "best places to ski in japan in march"
+ ],
+ "title": "Best Places to Ski in Japan | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:18:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   20.2145811,
+   45.7112046,
+   122.7141754,
+   154.205541
+  ],
+  "region_query": "Japan",
+  "status": "verified"
+ }
+}

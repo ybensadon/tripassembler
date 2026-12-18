@@ -1,0 +1,405 @@
+{
+ "best_season": "December to March is warmest. Winter can bring frost, fog and occasional snow on the coast road.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Dunedin, Dunedin City, Otago, 9054, New Zealand",
+  "label": "Dunedin",
+  "lat": -45.8741,
+  "lon": 170.50358,
+  "name": "Dunedin",
+  "osm": {
+   "id": 1037917163,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Christchurch, good stops are Ashburton, Geraldine, Timaru, Oamaru, Moeraki Boulders and Palmerston. Ashburton comes first: a farming town on the Canterbury Plains.",
+   "question": "What are the best stops between Christchurch and Dunedin?"
+  },
+  {
+   "answer": "The most direct road route is about 360 km (224 mi), roughly 5 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 377 km (234 mi) and 5 h 25 min of driving.",
+   "question": "How long is the drive from Christchurch to Dunedin?"
+  },
+  {
+   "answer": "On this route, Timaru is the stop closest to halfway, about 177 km (110 mi) from Christchurch by road.",
+   "question": "What is halfway between Christchurch and Dunedin?"
+  },
+  {
+   "answer": "Ashburton: A farming town on the Canterbury Plains. Geraldine: A small town known for food shops and crafts. Timaru: A port town with a Victorian centre and a penguin colony nearby.",
+   "question": "What is there to see between Christchurch and Dunedin?"
+  },
+  {
+   "answer": "December to March is warmest. Winter can bring frost, fog and occasional snow on the coast road.",
+   "question": "When is the best time to drive from Christchurch to Dunedin?"
+  },
+  {
+   "answer": "Yes. Start from Christchurch, set Dunedin as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Christchurch to Dunedin road trip?"
+  }
+ ],
+ "h1": "Stops Between Christchurch and Dunedin",
+ "intro": "Christchurch to Dunedin follows the east coast of the South Island, past farmland, old towns and wildlife colonies. It is a relaxed drive with plenty of short stops.",
+ "kind": "between",
+ "meta_description": "Stops Between Christchurch and Dunedin: Ashburton, Geraldine, Timaru and more. About 377 km with every stop, each leg mapped with drive times.",
+ "path": "/between/christchurch-and-dunedin",
+ "plan": {
+  "interests": "Road trip with stops: Ashburton, Geraldine, Timaru, Oamaru",
+  "origin": "Christchurch",
+  "travel_mode": "drive",
+  "where": "Dunedin"
+ },
+ "primary_query": "stops between christchurch and dunedin",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 360480,
+  "direct_duration_s": 18358,
+  "distance_m": 376675,
+  "duration_s": 19434,
+  "geometry": [
+   [
+    172.636,
+    -43.5306
+   ],
+   [
+    172.6337,
+    -43.5476
+   ],
+   [
+    172.5843,
+    -43.5463
+   ],
+   [
+    172.5533,
+    -43.5643
+   ],
+   [
+    172.4471,
+    -43.5662
+   ],
+   [
+    172.0909,
+    -43.699
+   ],
+   [
+    172.0192,
+    -43.765
+   ],
+   [
+    171.8479,
+    -43.8385
+   ],
+   [
+    171.7506,
+    -43.9026
+   ],
+   [
+    171.5543,
+    -44.0107
+   ],
+   [
+    171.37,
+    -44.0673
+   ],
+   [
+    171.3027,
+    -44.0377
+   ],
+   [
+    171.2716,
+    -44.0432
+   ],
+   [
+    171.2425,
+    -44.092
+   ],
+   [
+    171.2082,
+    -44.1171
+   ],
+   [
+    171.2517,
+    -44.2393
+   ],
+   [
+    171.2774,
+    -44.2504
+   ],
+   [
+    171.2364,
+    -44.3428
+   ],
+   [
+    171.2509,
+    -44.3932
+   ],
+   [
+    171.1479,
+    -44.597
+   ],
+   [
+    171.1352,
+    -44.6932
+   ],
+   [
+    171.0767,
+    -44.8342
+   ],
+   [
+    171.0982,
+    -44.9361
+   ],
+   [
+    170.9698,
+    -45.1
+   ],
+   [
+    170.865,
+    -45.134
+   ],
+   [
+    170.7824,
+    -45.2257
+   ],
+   [
+    170.8264,
+    -45.3479
+   ],
+   [
+    170.8393,
+    -45.3991
+   ],
+   [
+    170.8082,
+    -45.4598
+   ],
+   [
+    170.7153,
+    -45.484
+   ],
+   [
+    170.6892,
+    -45.581
+   ],
+   [
+    170.5978,
+    -45.6345
+   ],
+   [
+    170.5711,
+    -45.6725
+   ],
+   [
+    170.5687,
+    -45.7468
+   ],
+   [
+    170.5505,
+    -45.7875
+   ],
+   [
+    170.5148,
+    -45.8013
+   ],
+   [
+    170.5036,
+    -45.8741
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 86966,
+    "duration_s": 4350,
+    "from": "Christchurch",
+    "to": "Ashburton"
+   },
+   {
+    "distance_m": 51478,
+    "duration_s": 2658,
+    "from": "Ashburton",
+    "to": "Geraldine"
+   },
+   {
+    "distance_m": 38786,
+    "duration_s": 2108,
+    "from": "Geraldine",
+    "to": "Timaru"
+   },
+   {
+    "distance_m": 85816,
+    "duration_s": 4386,
+    "from": "Timaru",
+    "to": "Oamaru"
+   },
+   {
+    "distance_m": 37640,
+    "duration_s": 2018,
+    "from": "Oamaru",
+    "to": "Moeraki Boulders"
+   },
+   {
+    "distance_m": 22034,
+    "duration_s": 1135,
+    "from": "Moeraki Boulders",
+    "to": "Palmerston"
+   },
+   {
+    "distance_m": 53954,
+    "duration_s": 2780,
+    "from": "Palmerston",
+    "to": "Dunedin"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "christchurch-and-dunedin",
+ "source_hash": "ce458b4708e41ee9",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Christchurch, Christchurch City, Canterbury, New Zealand",
+  "label": "Christchurch",
+  "lat": -43.53095,
+  "lon": 172.63643,
+  "name": "Christchurch",
+  "osm": {
+   "id": 2730349,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Canterbury",
+   "detour_m": 136,
+   "geocoded_as": "Ashburton, Ashburton District, Canterbury, 7700, New Zealand",
+   "lat": -43.90244,
+   "lon": 171.75033,
+   "name": "Ashburton",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 259582542,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A farming town on the Canterbury Plains."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 13515,
+   "geocoded_as": "Geraldine, Timaru District, Canterbury, 7930, New Zealand",
+   "lat": -44.0921,
+   "lon": 171.24259,
+   "name": "Geraldine",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 173798403,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town known for food shops and crafts."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 655,
+   "geocoded_as": "Timaru, Timaru District, Canterbury, 7910, New Zealand",
+   "lat": -44.39303,
+   "lon": 171.25098,
+   "name": "Timaru",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 410464091,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A port town with a Victorian centre and a penguin colony nearby."
+  },
+  {
+   "area": "Otago",
+   "detour_m": 579,
+   "geocoded_as": "Ōamaru, Waitaki District, Otago, 9444, New Zealand",
+   "lat": -45.09998,
+   "lon": 170.96979,
+   "name": "Oamaru",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 206015894,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town with a historic limestone quarter and blue penguins."
+  },
+  {
+   "area": "Otago",
+   "detour_m": 1213,
+   "geocoded_as": "Moeraki Boulders / Kaihinaki, Boulders low tide free access, Moeraki, Waitaki District, Otago, 9410, New Zealand",
+   "lat": -45.34517,
+   "lon": 170.82624,
+   "name": "Moeraki Boulders",
+   "order": 5,
+   "osm": {
+    "class": "natural",
+    "id": 322013741,
+    "kind": "rock",
+    "type": "node"
+   },
+   "why": "Large round boulders on a beach south of Oamaru."
+  },
+  {
+   "area": "Otago",
+   "detour_m": 97,
+   "geocoded_as": "Palmerston, Waitaki District, Otago, 9430, New Zealand",
+   "lat": -45.48424,
+   "lon": 170.71532,
+   "name": "Palmerston",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 997385082,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A small town inland from the coast."
+  }
+ ],
+ "suggested_page": "christchurch-to-dunedin-road-trip",
+ "supporting_queries": [
+  "best stops between christchurch and dunedin"
+ ],
+ "title": "Stops Between Christchurch and Dunedin | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:13:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-18T14:13:32+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "best_season": "August to October brings wildflowers and milder weather. Summer is very hot, especially inland.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Kalbarri, Western Australia, Australia",
+  "label": "Kalbarri",
+  "lat": -27.711,
+  "lon": 114.16382,
+  "name": "Kalbarri",
+  "osm": {
+   "id": 11689939,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Perth, good stops are Lancelin, The Pinnacles, Cervantes, Jurien Bay, Dongara and Geraldton. Lancelin comes first: a coastal town known for sand dunes and windsurfing.",
+   "question": "What are the best stops between Perth and Kalbarri?"
+  },
+  {
+   "answer": "The most direct road route is about 573 km (356 mi), roughly 6 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 605 km (376 mi) and 7 h 40 min of driving.",
+   "question": "How long is the drive from Perth to Kalbarri?"
+  },
+  {
+   "answer": "On this route, Jurien Bay is the stop closest to halfway, about 251 km (156 mi) from Perth by road.",
+   "question": "What is halfway between Perth and Kalbarri?"
+  },
+  {
+   "answer": "August to October brings wildflowers and milder weather. Summer is very hot, especially inland.",
+   "question": "When is the best time to drive from Perth to Kalbarri?"
+  },
+  {
+   "answer": "Yes. Start from Perth, set Kalbarri as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Perth to Kalbarri road trip?"
+  }
+ ],
+ "h1": "Stops Between Perth and Kalbarri",
+ "intro": "Perth to Kalbarri heads north along the coast and through wildflower country to Kalbarri National Park, known for river gorges and sea cliffs.",
+ "kind": "between",
+ "meta_description": "Stops Between Perth and Kalbarri: Lancelin, The Pinnacles, Cervantes and more. About 605 km with every stop, each leg mapped with drive times.",
+ "path": "/between/perth-and-kalbarri",
+ "plan": {
+  "interests": "Road trip with stops: Lancelin, The Pinnacles, Cervantes, Jurien Bay",
+  "origin": "Perth",
+  "travel_mode": "drive",
+  "where": "Kalbarri"
+ },
+ "primary_query": "stops between perth and kalbarri",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 573114,
+  "direct_duration_s": 24955,
+  "distance_m": 605065,
+  "duration_s": 27540,
+  "geometry": [
+   [
+    115.8606,
+    -31.9559
+   ],
+   [
+    115.8021,
+    -31.891
+   ],
+   [
+    115.6535,
+    -31.407
+   ],
+   [
+    115.5893,
+    -31.3189
+   ],
+   [
+    115.5031,
+    -31.2798
+   ],
+   [
+    115.3903,
+    -31.0553
+   ],
+   [
+    115.3301,
+    -31.0225
+   ],
+   [
+    115.384,
+    -31.0497
+   ],
+   [
+    115.3643,
+    -30.8635
+   ],
+   [
+    115.3162,
+    -30.8058
+   ],
+   [
+    115.2079,
+    -30.7862
+   ],
+   [
+    115.1097,
+    -30.5908
+   ],
+   [
+    115.1548,
+    -30.6032
+   ],
+   [
+    115.0654,
+    -30.5008
+   ],
+   [
+    115.0874,
+    -30.443
+   ],
+   [
+    115.0406,
+    -30.3039
+   ],
+   [
+    115.0564,
+    -30.2449
+   ],
+   [
+    114.9708,
+    -30.0136
+   ],
+   [
+    114.9975,
+    -29.8267
+   ],
+   [
+    114.9601,
+    -29.7069
+   ],
+   [
+    115.018,
+    -29.468
+   ],
+   [
+    115.0063,
+    -29.2608
+   ],
+   [
+    114.9309,
+    -29.2508
+   ],
+   [
+    114.8771,
+    -29.0797
+   ],
+   [
+    114.7759,
+    -28.9854
+   ],
+   [
+    114.7843,
+    -28.9112
+   ],
+   [
+    114.6252,
+    -28.783
+   ],
+   [
+    114.6443,
+    -28.3694
+   ],
+   [
+    114.389,
+    -28.2781
+   ],
+   [
+    114.2201,
+    -28.1129
+   ],
+   [
+    114.1315,
+    -27.7971
+   ],
+   [
+    114.1638,
+    -27.7109
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 126865,
+    "duration_s": 6154,
+    "from": "Perth",
+    "to": "Lancelin"
+   },
+   {
+    "distance_m": 76641,
+    "duration_s": 3404,
+    "from": "Lancelin",
+    "to": "The Pinnacles"
+   },
+   {
+    "distance_m": 20081,
+    "duration_s": 1113,
+    "from": "The Pinnacles",
+    "to": "Cervantes"
+   },
+   {
+    "distance_m": 27112,
+    "duration_s": 1346,
+    "from": "Cervantes",
+    "to": "Jurien Bay"
+   },
+   {
+    "distance_m": 131133,
+    "duration_s": 5617,
+    "from": "Jurien Bay",
+    "to": "Dongara"
+   },
+   {
+    "distance_m": 68102,
+    "duration_s": 2914,
+    "from": "Dongara",
+    "to": "Geraldton"
+   },
+   {
+    "distance_m": 155132,
+    "duration_s": 6991,
+    "from": "Geraldton",
+    "to": "Kalbarri"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "perth-and-kalbarri",
+ "source_hash": "f4a3a5b005a60c2d",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Perth, Western Australia, 6000, Australia",
+  "label": "Perth",
+  "lat": -31.9559,
+  "lon": 115.86058,
+  "name": "Perth",
+  "osm": {
+   "id": 29277817,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Western Australia",
+   "detour_m": 10286,
+   "geocoded_as": "Lancelin, Western Australia, Australia",
+   "lat": -31.02253,
+   "lon": 115.33019,
+   "name": "Lancelin",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11689585,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town known for sand dunes and windsurfing."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 6378,
+   "geocoded_as": "pinnacles desert, Pinnacles Drive, Nambung, Western Australia, 6521, Australia",
+   "lat": -30.60196,
+   "lon": 115.15743,
+   "name": "The Pinnacles",
+   "order": 2,
+   "osm": {
+    "class": "tourism",
+    "id": 5492633021,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "why": "Limestone spires in Nambung National Park."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 2006,
+   "geocoded_as": "Cervantes, Western Australia, 6511, Australia",
+   "lat": -30.50174,
+   "lon": 115.06599,
+   "name": "Cervantes",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11689594,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A fishing town near the Pinnacles Desert."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 0,
+   "geocoded_as": "Jurien Bay, Western Australia, 6516, Australia",
+   "lat": -30.30405,
+   "lon": 115.0406,
+   "name": "Jurien Bay",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11689593,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town known for sea lions."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 613,
+   "geocoded_as": "Dongara, Western Australia, Australia",
+   "lat": -29.25081,
+   "lon": 114.9314,
+   "name": "Dongara",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 11689903,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town with a historic port nearby."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 2021,
+   "geocoded_as": "Geraldton, Western Australia, 6530, Australia",
+   "lat": -28.78297,
+   "lon": 114.6239,
+   "name": "Geraldton",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 35469724,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A port city with beaches and a hilltop memorial."
+  }
+ ],
+ "suggested_page": "perth-to-kalbarri-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Perth and Kalbarri | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:14:52+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-18T14:15:00+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

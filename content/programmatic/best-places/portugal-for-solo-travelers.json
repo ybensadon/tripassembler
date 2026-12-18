@@ -1,0 +1,196 @@
+{
+ "best_season": "Spring and autumn are mild. Summer is hot and busy, especially on the coast.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "criterion": "solo",
+ "criterion_label": "for solo travelers",
+ "criterion_noun": "solo travelers",
+ "destination": "Portugal",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Lisbon, Porto, Lagos, Coimbra, Sintra, Evora, Ericeira and Faro. Lisbon comes first: the capital, with trams, viewpoints and lively neighbourhoods.",
+   "question": "What are the best places to visit in Portugal for solo travelers?"
+  },
+  {
+   "answer": "Spring and autumn are mild. Summer is hot and busy, especially on the coast.",
+   "question": "When is the best time to visit Portugal for solo travelers?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 463 km (288 mi) apart, between Porto and Faro. Sintra and Ericeira are the closest pair, about 15 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Portugal?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Portugal plan made for solo travelers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Portugal for solo travelers?"
+  }
+ ],
+ "h1": "Best Places to Visit in Portugal for Solo Travelers",
+ "intro": "Portugal is easy to travel alone, with walkable cities, hostels, trains and a relaxed cafe culture. Many solo travelers combine cities with coast or countryside.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Portugal for Solo Travelers: Lisbon, Porto, Lagos and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/portugal-for-solo-travelers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Lisbon, Portugal",
+   "lat": 38.70775,
+   "lon": -9.13659,
+   "name": "Lisbon",
+   "osm": {
+    "class": "boundary",
+    "id": 5400890,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with trams, viewpoints and lively neighbourhoods."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Porto, Portugal",
+   "lat": 41.15022,
+   "lon": -8.61035,
+   "name": "Porto",
+   "osm": {
+    "class": "boundary",
+    "id": 3372453,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A riverside city known for port wine cellars."
+  },
+  {
+   "area": "Faro",
+   "geocoded_as": "Lagos, Faro, Portugal",
+   "lat": 37.1028,
+   "lon": -8.67287,
+   "name": "Lagos",
+   "osm": {
+    "class": "boundary",
+    "id": 5404104,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An Algarve town with beaches, hostels and boat trips."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Coimbra, Portugal",
+   "lat": 40.21119,
+   "lon": -8.42915,
+   "name": "Coimbra",
+   "osm": {
+    "class": "boundary",
+    "id": 5379538,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A university city with a historic centre."
+  },
+  {
+   "area": "Lisbon",
+   "geocoded_as": "Sintra, Lisbon, Portugal",
+   "lat": 38.83554,
+   "lon": -9.35224,
+   "name": "Sintra",
+   "osm": {
+    "class": "boundary",
+    "id": 5400893,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A town of palaces and gardens near Lisbon."
+  },
+  {
+   "area": "Évora",
+   "geocoded_as": "Évora, Portugal",
+   "lat": 38.57077,
+   "lon": -7.90928,
+   "name": "Evora",
+   "osm": {
+    "class": "boundary",
+    "id": 5402589,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A walled Alentejo city with Roman ruins."
+  },
+  {
+   "area": "Lisbon",
+   "geocoded_as": "Ericeira, Mafra, Lisbon, Portugal",
+   "lat": 38.96324,
+   "lon": -9.41708,
+   "name": "Ericeira",
+   "osm": {
+    "class": "boundary",
+    "id": 6522363,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A surf town on the coast north of Lisbon."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Faro, Portugal",
+   "lat": 37.01629,
+   "lon": -7.93518,
+   "name": "Faro",
+   "osm": {
+    "class": "boundary",
+    "id": 5404220,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "The Algarve's main city, with an old town and nearby islands."
+  }
+ ],
+ "plan": {
+  "where": "Portugal",
+  "who": "Solo traveler"
+ },
+ "primary_query": "best places to visit in portugal solo",
+ "query_source": "autocomplete",
+ "region": "Portugal",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "portugal-for-solo-travelers",
+ "source_hash": "6386a8655faea05a",
+ "suggested_page": "best-places-to-visit-in-portugal-for-solo-travelers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Portugal for Solo Travelers",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:19:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   29.828247,
+   42.1543112,
+   -31.5575303,
+   -6.1891593
+  ],
+  "region_query": "Portugal",
+  "status": "verified"
+ }
+}

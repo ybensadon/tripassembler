@@ -1,0 +1,211 @@
+{
+ "best_season": "May to September has the longest days. Winter is cold and wet, with short days.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "history-culture",
+ "criterion_label": "for history",
+ "criterion_noun": "history lovers",
+ "destination": "Scotland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 9 places: Edinburgh, Stirling, Skara Brae, Culloden, St Andrews, Glasgow, Urquhart Castle, Callanish Stones and Fort George. Edinburgh comes first: the capital, with a castle, the Royal Mile and the Old Town.",
+   "question": "What are the best places to visit in Scotland for history?"
+  },
+  {
+   "answer": "May to September has the longest days. Winter is cold and wet, with short days.",
+   "question": "When is the best time to visit Scotland for history?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 359 km (223 mi) apart, between Skara Brae and Glasgow. Culloden and Fort George are the closest pair, about 11 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Scotland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Scotland plan made for history lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Scotland for history?"
+  }
+ ],
+ "h1": "Best Places to Visit in Scotland for History",
+ "intro": "Scotland's history is told through castles, battlefields, ancient stones and old towns. Sites range from city centres to remote islands.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Scotland for History: Edinburgh, Stirling, Skara Brae and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/scotland-for-history-lovers",
+ "places": [
+  {
+   "area": "Scotland",
+   "geocoded_as": "City of Edinburgh, Scotland, United Kingdom",
+   "lat": 55.95335,
+   "lon": -3.18837,
+   "name": "Edinburgh",
+   "osm": {
+    "class": "boundary",
+    "id": 1920901,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with a castle, the Royal Mile and the Old Town."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Stirling, Scotland, FK8 2DD, United Kingdom",
+   "lat": 56.11812,
+   "lon": -3.936,
+   "name": "Stirling",
+   "osm": {
+    "class": "place",
+    "id": 21091709,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A city with a castle and the nearby Bannockburn battlefield."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Skara Brae, Orkney Islands, Scotland, KW16 3LR, United Kingdom",
+   "lat": 59.04872,
+   "lon": -3.3418,
+   "name": "Skara Brae",
+   "osm": {
+    "class": "boundary",
+    "id": 249805919,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A Neolithic village on Orkney."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Culloden, Inverness, Highland, Scotland, United Kingdom",
+   "lat": 57.48915,
+   "lon": -4.13489,
+   "name": "Culloden",
+   "osm": {
+    "class": "boundary",
+    "id": 12450455,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "The battlefield of the 1746 battle near Inverness."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "St Andrews, Fife, Scotland, KY16 9NU, United Kingdom",
+   "lat": 56.34037,
+   "lon": -2.79504,
+   "name": "St Andrews",
+   "osm": {
+    "class": "place",
+    "id": 21511530,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A university town with cathedral ruins and a castle."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Glasgow, Glasgow City, Scotland, G2 1AR, United Kingdom",
+   "lat": 55.86115,
+   "lon": -4.25017,
+   "name": "Glasgow",
+   "osm": {
+    "class": "place",
+    "id": 11127374,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A city with medieval cathedral and Victorian architecture."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Urquhart Castle, Urquhart Castle Drive, Strone, Lewiston, Highland, Scotland, IV63 6XL, United Kingdom",
+   "lat": 57.32411,
+   "lon": -4.44199,
+   "name": "Urquhart Castle",
+   "osm": {
+    "class": "historic",
+    "id": 1006531166,
+    "kind": "castle",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "Castle ruins on the shore of Loch Ness."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Callanish Stones, A858, Breasclete, Western Isles, Scotland, HS2 9DZ, United Kingdom",
+   "lat": 58.19759,
+   "lon": -6.74515,
+   "name": "Callanish Stones",
+   "osm": {
+    "class": "historic",
+    "id": 7228359281,
+    "kind": "archaeological_site",
+    "type": "node"
+   },
+   "rank": 8,
+   "why": "A stone circle on the Isle of Lewis."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "The Highlanders' Museum, Skinner Road, Ardersier, Highland, Scotland, IV2 7TD, United Kingdom",
+   "lat": 57.58427,
+   "lon": -4.07116,
+   "name": "Fort George",
+   "osm": {
+    "class": "tourism",
+    "id": 6783208571,
+    "kind": "museum",
+    "type": "node"
+   },
+   "rank": 9,
+   "why": "An 18th-century fortress near Inverness."
+  }
+ ],
+ "plan": {
+  "interests": "history, culture",
+  "where": "Scotland, United Kingdom"
+ },
+ "primary_query": "best places to visit in scotland for history",
+ "query_source": "autocomplete",
+ "region": "Scotland",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "scotland-for-history-lovers",
+ "source_hash": "2aa4d484b6861926",
+ "suggested_page": "best-places-to-visit-in-scotland-for-history-lovers",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Scotland for History | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:19:21+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 9,
+  "reasons": [],
+  "region_bbox": [
+   54.4339831,
+   61.061,
+   -14.015517,
+   -0.3209221
+  ],
+  "region_query": "Scotland",
+  "status": "verified"
+ }
+}

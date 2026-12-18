@@ -1,0 +1,412 @@
+{
+ "best_season": "Spring and autumn are mild. Summer is hot and busy, and winter is mild but wetter.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "end": {
+  "country_code": "pt",
+  "geocoded_as": "Lisbon, Portugal",
+  "label": "Lisbon",
+  "lat": 38.70775,
+  "lon": -9.13659,
+  "name": "Lisbon",
+  "osm": {
+   "id": 5400890,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Faro, good stops are Loule, Almodovar, Beja, Alcacer do Sal, Setubal and Sesimbra. Loule comes first: an Algarve town known for its covered market.",
+   "question": "What are the best stops between Faro and Lisbon?"
+  },
+  {
+   "answer": "The most direct road route is about 278 km (173 mi), roughly 3 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 384 km (239 mi) and 5 h 30 min of driving.",
+   "question": "How long is the drive from Faro to Lisbon?"
+  },
+  {
+   "answer": "On this route, Beja is the stop closest to halfway, about 161 km (100 mi) from Faro by road.",
+   "question": "What is halfway between Faro and Lisbon?"
+  },
+  {
+   "answer": "Loule: An Algarve town known for its covered market. Almodovar: A small town in the hills north of the Algarve. Beja: An Alentejo town with a castle and a convent.",
+   "question": "What is there to see between Faro and Lisbon?"
+  },
+  {
+   "answer": "Spring and autumn are mild. Summer is hot and busy, and winter is mild but wetter.",
+   "question": "When is the best time to drive from Faro to Lisbon?"
+  },
+  {
+   "answer": "Yes. Start from Faro, set Lisbon as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Faro to Lisbon road trip?"
+  }
+ ],
+ "h1": "Stops Between Faro and Lisbon",
+ "intro": "Faro to Lisbon runs north from the Algarve through the Alentejo, past cork oak plains, hill towns and the coast south of the capital. The drive passes castles and whitewashed villages.",
+ "kind": "between",
+ "meta_description": "Stops Between Faro and Lisbon: Loule, Almodovar, Beja and more. About 384 km with every stop, each leg mapped with drive times.",
+ "path": "/between/faro-and-lisbon",
+ "plan": {
+  "interests": "Road trip with stops: Loule, Almodovar, Beja, Alcacer do Sal",
+  "origin": "Faro",
+  "travel_mode": "drive",
+  "where": "Lisbon"
+ },
+ "primary_query": "stops between faro and lisbon",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Evora",
+   "reason": "detour 80 km off the A-to-B route (limit 69 km)"
+  },
+  {
+   "name": "Montemor-o-Novo",
+   "reason": "detour 81 km off the A-to-B route (limit 69 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 277630,
+  "direct_duration_s": 11176,
+  "distance_m": 383938,
+  "duration_s": 19715,
+  "geometry": [
+   [
+    -7.9352,
+    37.0162
+   ],
+   [
+    -8.0233,
+    37.14
+   ],
+   [
+    -8.0534,
+    37.1197
+   ],
+   [
+    -8.1319,
+    37.1508
+   ],
+   [
+    -8.2116,
+    37.156
+   ],
+   [
+    -8.2663,
+    37.2844
+   ],
+   [
+    -8.2613,
+    37.4049
+   ],
+   [
+    -8.1814,
+    37.5203
+   ],
+   [
+    -8.147,
+    37.5059
+   ],
+   [
+    -8.0603,
+    37.5116
+   ],
+   [
+    -8.0962,
+    37.7023
+   ],
+   [
+    -7.9826,
+    37.802
+   ],
+   [
+    -7.9514,
+    37.8651
+   ],
+   [
+    -7.8705,
+    37.9123
+   ],
+   [
+    -7.8651,
+    38.0154
+   ],
+   [
+    -8.0455,
+    38.0685
+   ],
+   [
+    -8.1035,
+    38.0621
+   ],
+   [
+    -8.2405,
+    38.0999
+   ],
+   [
+    -8.4138,
+    38.1187
+   ],
+   [
+    -8.5101,
+    38.1928
+   ],
+   [
+    -8.5231,
+    38.2478
+   ],
+   [
+    -8.4866,
+    38.38
+   ],
+   [
+    -8.5116,
+    38.4195
+   ],
+   [
+    -8.5123,
+    38.3727
+   ],
+   [
+    -8.5304,
+    38.4685
+   ],
+   [
+    -8.6095,
+    38.543
+   ],
+   [
+    -8.6406,
+    38.6017
+   ],
+   [
+    -8.8644,
+    38.582
+   ],
+   [
+    -8.8932,
+    38.5245
+   ],
+   [
+    -9.0306,
+    38.5212
+   ],
+   [
+    -9.1034,
+    38.4616
+   ],
+   [
+    -9.0996,
+    38.4437
+   ],
+   [
+    -9.1049,
+    38.6093
+   ],
+   [
+    -9.1664,
+    38.647
+   ],
+   [
+    -9.1796,
+    38.7015
+   ],
+   [
+    -9.1368,
+    38.7083
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 17044,
+    "duration_s": 1113,
+    "from": "Faro",
+    "to": "Loule"
+   },
+   {
+    "distance_m": 77475,
+    "duration_s": 3499,
+    "from": "Loule",
+    "to": "Almodovar"
+   },
+   {
+    "distance_m": 66273,
+    "duration_s": 3323,
+    "from": "Almodovar",
+    "to": "Beja"
+   },
+   {
+    "distance_m": 97329,
+    "duration_s": 4631,
+    "from": "Beja",
+    "to": "Alcacer do Sal"
+   },
+   {
+    "distance_m": 58130,
+    "duration_s": 2628,
+    "from": "Alcacer do Sal",
+    "to": "Setubal"
+   },
+   {
+    "distance_m": 27651,
+    "duration_s": 2052,
+    "from": "Setubal",
+    "to": "Sesimbra"
+   },
+   {
+    "distance_m": 40036,
+    "duration_s": 2469,
+    "from": "Sesimbra",
+    "to": "Lisbon"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "faro-and-lisbon",
+ "source_hash": "8b30ceaacbba47ce",
+ "start": {
+  "country_code": "pt",
+  "geocoded_as": "Faro, Portugal",
+  "label": "Faro",
+  "lat": 37.01629,
+  "lon": -7.93518,
+  "name": "Faro",
+  "osm": {
+   "id": 5404220,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Faro",
+   "detour_m": 3720,
+   "geocoded_as": "Loulé, Faro, Portugal",
+   "lat": 37.13995,
+   "lon": -8.02332,
+   "name": "Loule",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 5404221,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An Algarve town known for its covered market."
+  },
+  {
+   "area": "Beja",
+   "detour_m": 24141,
+   "geocoded_as": "Almodôvar, Beja, Portugal",
+   "lat": 37.51161,
+   "lon": -8.06032,
+   "name": "Almodovar",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 5403266,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town in the hills north of the Algarve."
+  },
+  {
+   "area": "",
+   "detour_m": 45635,
+   "geocoded_as": "Beja, Portugal",
+   "lat": 38.01545,
+   "lon": -7.86504,
+   "name": "Beja",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 5403215,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An Alentejo town with a castle and a convent."
+  },
+  {
+   "area": "Setúbal",
+   "detour_m": 11939,
+   "geocoded_as": "Alcácer do Sal, Setúbal, Portugal",
+   "lat": 38.37297,
+   "lon": -8.51227,
+   "name": "Alcacer do Sal",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 5401847,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the Sado River with a castle."
+  },
+  {
+   "area": "Setúbal",
+   "detour_m": 16356,
+   "geocoded_as": "Setúbal, Portugal",
+   "lat": 38.52418,
+   "lon": -8.89323,
+   "name": "Setubal",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 5401851,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A port city on the Sado estuary, near the Arrabida hills."
+  },
+  {
+   "area": "Setúbal",
+   "detour_m": 36663,
+   "geocoded_as": "Sesimbra, Setúbal, Portugal",
+   "lat": 38.44369,
+   "lon": -9.09963,
+   "name": "Sesimbra",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 5401850,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A fishing town with a castle and beaches."
+  }
+ ],
+ "suggested_page": "faro-to-lisbon-road-trip",
+ "supporting_queries": [
+  "stops from faro to lisbon",
+  "train stops between faro and lisbon",
+  "faro to lisbon bus or train"
+ ],
+ "title": "Stops Between Faro and Lisbon | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:15:15+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-18T14:15:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

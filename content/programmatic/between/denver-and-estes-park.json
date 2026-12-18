@@ -1,0 +1,411 @@
+{
+ "best_season": "June to September is best for Rocky Mountain National Park. Winter can bring snow and icy roads.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Estes Park, Larimer County, Colorado, 80517, United States",
+  "label": "Estes Park",
+  "lat": 40.37719,
+  "lon": -105.52322,
+  "name": "Estes Park",
+  "osm": {
+   "id": 112474,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Denver, good stops are Boulder, Nederland, Lyons, Pinewood Springs, Estes Park Aerial Tramway and Glen Haven. Boulder comes first: a university city at the foot of the Flatirons.",
+   "question": "What are the best stops between Denver and Estes Park?"
+  },
+  {
+   "answer": "The most direct road route is about 104 km (65 mi), roughly 1 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 184 km (114 mi) and 3 h 15 min of driving.",
+   "question": "How long is the drive from Denver to Estes Park?"
+  },
+  {
+   "answer": "On this route, Nederland is the stop closest to halfway, about 72 km (45 mi) from Denver by road.",
+   "question": "What is halfway between Denver and Estes Park?"
+  },
+  {
+   "answer": "June to September is best for Rocky Mountain National Park. Winter can bring snow and icy roads.",
+   "question": "When is the best time to drive from Denver to Estes Park?"
+  },
+  {
+   "answer": "Yes. Start from Denver, set Estes Park as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Denver to Estes Park road trip?"
+  }
+ ],
+ "h1": "Stops Between Denver and Estes Park",
+ "intro": "Denver to Estes Park heads north-west from the city into the foothills of the Rockies. Estes Park is the eastern gateway to Rocky Mountain National Park.",
+ "kind": "between",
+ "meta_description": "Stops Between Denver and Estes Park: Boulder, Nederland, Lyons and more. About 184 km with every stop, each leg mapped with drive times.",
+ "path": "/between/denver-and-estes-park",
+ "plan": {
+  "interests": "Road trip with stops: Boulder, Nederland, Lyons, Pinewood Springs",
+  "origin": "Denver",
+  "travel_mode": "drive",
+  "where": "Estes Park"
+ },
+ "primary_query": "stops between denver and estes park",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 103843,
+  "direct_duration_s": 5852,
+  "distance_m": 183868,
+  "duration_s": 11806,
+  "geometry": [
+   [
+    -104.9855,
+    39.7392
+   ],
+   [
+    -104.9948,
+    39.7667
+   ],
+   [
+    -104.9822,
+    39.8272
+   ],
+   [
+    -105.0375,
+    39.8408
+   ],
+   [
+    -105.0918,
+    39.9149
+   ],
+   [
+    -105.2368,
+    39.9877
+   ],
+   [
+    -105.2577,
+    40.0001
+   ],
+   [
+    -105.2583,
+    40.0147
+   ],
+   [
+    -105.2705,
+    40.015
+   ],
+   [
+    -105.3252,
+    40.0154
+   ],
+   [
+    -105.3357,
+    40.0052
+   ],
+   [
+    -105.3848,
+    39.9995
+   ],
+   [
+    -105.4065,
+    40.0045
+   ],
+   [
+    -105.4176,
+    39.9921
+   ],
+   [
+    -105.5105,
+    39.9614
+   ],
+   [
+    -105.4176,
+    39.9921
+   ],
+   [
+    -105.4065,
+    40.0045
+   ],
+   [
+    -105.3703,
+    40.0008
+   ],
+   [
+    -105.3355,
+    40.0052
+   ],
+   [
+    -105.3258,
+    40.0153
+   ],
+   [
+    -105.2793,
+    40.0158
+   ],
+   [
+    -105.2822,
+    40.149
+   ],
+   [
+    -105.2544,
+    40.179
+   ],
+   [
+    -105.2492,
+    40.1995
+   ],
+   [
+    -105.249,
+    40.2123
+   ],
+   [
+    -105.2705,
+    40.2247
+   ],
+   [
+    -105.2862,
+    40.231
+   ],
+   [
+    -105.2881,
+    40.2481
+   ],
+   [
+    -105.3085,
+    40.2486
+   ],
+   [
+    -105.3259,
+    40.2383
+   ],
+   [
+    -105.3563,
+    40.2732
+   ],
+   [
+    -105.4408,
+    40.3499
+   ],
+   [
+    -105.4894,
+    40.3732
+   ],
+   [
+    -105.5224,
+    40.3714
+   ],
+   [
+    -105.5226,
+    40.3908
+   ],
+   [
+    -105.4933,
+    40.4016
+   ],
+   [
+    -105.4493,
+    40.4537
+   ],
+   [
+    -105.493,
+    40.4018
+   ],
+   [
+    -105.5226,
+    40.3908
+   ],
+   [
+    -105.5227,
+    40.3769
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 45481,
+    "duration_s": 2431,
+    "from": "Denver",
+    "to": "Boulder"
+   },
+   {
+    "distance_m": 26938,
+    "duration_s": 1893,
+    "from": "Boulder",
+    "to": "Nederland"
+   },
+   {
+    "distance_m": 51741,
+    "duration_s": 3369,
+    "from": "Nederland",
+    "to": "Lyons"
+   },
+   {
+    "distance_m": 12795,
+    "duration_s": 841,
+    "from": "Lyons",
+    "to": "Pinewood Springs"
+   },
+   {
+    "distance_m": 21807,
+    "duration_s": 1421,
+    "from": "Pinewood Springs",
+    "to": "Estes Park Aerial Tramway"
+   },
+   {
+    "distance_m": 12988,
+    "duration_s": 984,
+    "from": "Estes Park Aerial Tramway",
+    "to": "Glen Haven"
+   },
+   {
+    "distance_m": 12118,
+    "duration_s": 866,
+    "from": "Glen Haven",
+    "to": "Estes Park"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "denver-and-estes-park",
+ "source_hash": "c4725ca8f5a6569f",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Denver, Colorado, United States",
+  "label": "Denver",
+  "lat": 39.73924,
+  "lon": -104.98486,
+  "name": "Denver",
+  "osm": {
+   "id": 1411339,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Colorado",
+   "detour_m": 2385,
+   "geocoded_as": "Boulder, Boulder County, Colorado, United States",
+   "lat": 40.01499,
+   "lon": -105.27054,
+   "name": "Boulder",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 112298,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A university city at the foot of the Flatirons."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 35483,
+   "geocoded_as": "Nederland, Boulder County, Colorado, 80466, United States",
+   "lat": 39.96138,
+   "lon": -105.51083,
+   "name": "Nederland",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 17935951,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A mountain town in the foothills west of Boulder."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 0,
+   "geocoded_as": "Lyons, Boulder County, Colorado, 80540, United States",
+   "lat": 40.22443,
+   "lon": -105.27053,
+   "name": "Lyons",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 112278,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town at the junction of two creeks, near sandstone cliffs."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 390,
+   "geocoded_as": "Pinewood Springs, Larimer County, Colorado, 80520, United States",
+   "lat": 40.27332,
+   "lon": -105.35666,
+   "name": "Pinewood Springs",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 151706480,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A small community in the hills along the road."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 1940,
+   "geocoded_as": "Estes Park Aerial Tramway, 420, East Riverside Drive, Estes Park, Larimer County, Colorado, 80517, United States",
+   "lat": 40.3714,
+   "lon": -105.5226,
+   "name": "Estes Park Aerial Tramway",
+   "order": 5,
+   "osm": {
+    "class": "aerialway",
+    "id": 326078063,
+    "kind": "station",
+    "type": "way"
+   },
+   "why": "A cable car to a summit with views over Estes Park."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 22090,
+   "geocoded_as": "Glen Haven, Larimer County, Colorado, 80532, United States",
+   "lat": 40.45387,
+   "lon": -105.44916,
+   "name": "Glen Haven",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 151456880,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "why": "A small mountain community near Estes Park."
+  }
+ ],
+ "suggested_page": "denver-to-estes-park-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Denver and Estes Park | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:17:41+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-18T14:17:44+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

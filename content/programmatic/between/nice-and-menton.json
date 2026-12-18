@@ -1,0 +1,668 @@
+{
+ "best_season": "April to June and September to October are mild. July and August are hot and busy.",
+ "country": "France",
+ "country_codes": [
+  "fr"
+ ],
+ "end": {
+  "country_code": "fr",
+  "geocoded_as": "Menton, Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, 06500, France",
+  "label": "Menton",
+  "lat": 43.77535,
+  "lon": 7.50292,
+  "name": "Menton",
+  "osm": {
+   "id": 74727,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Nice, good stops are Villefranche-sur-Mer, Beaulieu-sur-Mer, Eze, Cap d'Ail, Roquebrune-Cap-Martin and Cap Martin. Villefranche-sur-Mer comes first: a harbour town with colourful houses and a deep bay.",
+   "question": "What are the best stops between Nice and Menton?"
+  },
+  {
+   "answer": "The most direct road route is about 30 km (19 mi), roughly 30 min of driving without traffic or breaks. With every stop on this page it becomes about 41 km (26 mi) and 1 h 20 min of driving.",
+   "question": "How long is the drive from Nice to Menton?"
+  },
+  {
+   "answer": "On this route, Eze is the stop closest to halfway, about 18 km (11 mi) from Nice by road.",
+   "question": "What is halfway between Nice and Menton?"
+  },
+  {
+   "answer": "Villefranche-sur-Mer: A harbour town with colourful houses and a deep bay. Beaulieu-sur-Mer: A small resort town with villas and a harbour. Eze: A hilltop village with views over the coast.",
+   "question": "What is there to see between Nice and Menton?"
+  },
+  {
+   "answer": "April to June and September to October are mild. July and August are hot and busy.",
+   "question": "When is the best time to drive from Nice to Menton?"
+  },
+  {
+   "answer": "Yes. Start from Nice, set Menton as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Nice to Menton road trip?"
+  }
+ ],
+ "h1": "Stops Between Nice and Menton",
+ "intro": "Nice to Menton follows the French Riviera coast east toward the Italian border, passing seaside towns and the principality of Monaco. Trains and the coast road both stop along the way.",
+ "kind": "between",
+ "meta_description": "Stops Between Nice and Menton: Villefranche-sur-Mer, Beaulieu-sur-Mer, Eze and more. About 41 km with every stop, each leg mapped with drive times.",
+ "path": "/between/nice-and-menton",
+ "plan": {
+  "interests": "Road trip with stops: Villefranche-sur-Mer, Beaulieu-sur-Mer, Eze, Cap d'Ail",
+  "origin": "Nice",
+  "travel_mode": "drive",
+  "where": "Menton"
+ },
+ "primary_query": "stops between nice and menton",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Monaco",
+   "reason": "detour 623 km off the A-to-B route (limit 40 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 30039,
+  "direct_duration_s": 1901,
+  "distance_m": 41267,
+  "duration_s": 4782,
+  "geometry": [
+   [
+    7.2685,
+    43.7008
+   ],
+   [
+    7.2659,
+    43.6999
+   ],
+   [
+    7.2664,
+    43.6991
+   ],
+   [
+    7.2728,
+    43.7014
+   ],
+   [
+    7.2747,
+    43.704
+   ],
+   [
+    7.2881,
+    43.7002
+   ],
+   [
+    7.2942,
+    43.7025
+   ],
+   [
+    7.2946,
+    43.6972
+   ],
+   [
+    7.301,
+    43.706
+   ],
+   [
+    7.3023,
+    43.7058
+   ],
+   [
+    7.3043,
+    43.7026
+   ],
+   [
+    7.305,
+    43.7038
+   ],
+   [
+    7.3053,
+    43.7005
+   ],
+   [
+    7.31,
+    43.7043
+   ],
+   [
+    7.3141,
+    43.7083
+   ],
+   [
+    7.3188,
+    43.7068
+   ],
+   [
+    7.3266,
+    43.7018
+   ],
+   [
+    7.3274,
+    43.7059
+   ],
+   [
+    7.3304,
+    43.7069
+   ],
+   [
+    7.3331,
+    43.7105
+   ],
+   [
+    7.3343,
+    43.7097
+   ],
+   [
+    7.3338,
+    43.7088
+   ],
+   [
+    7.3343,
+    43.7097
+   ],
+   [
+    7.3344,
+    43.7078
+   ],
+   [
+    7.3307,
+    43.7093
+   ],
+   [
+    7.3291,
+    43.7079
+   ],
+   [
+    7.3265,
+    43.7086
+   ],
+   [
+    7.3244,
+    43.7066
+   ],
+   [
+    7.3221,
+    43.7067
+   ],
+   [
+    7.3233,
+    43.7088
+   ],
+   [
+    7.3196,
+    43.7083
+   ],
+   [
+    7.3181,
+    43.7099
+   ],
+   [
+    7.3196,
+    43.7106
+   ],
+   [
+    7.3204,
+    43.7133
+   ],
+   [
+    7.3248,
+    43.7122
+   ],
+   [
+    7.3305,
+    43.714
+   ],
+   [
+    7.3391,
+    43.7205
+   ],
+   [
+    7.3436,
+    43.7211
+   ],
+   [
+    7.344,
+    43.723
+   ],
+   [
+    7.3468,
+    43.7236
+   ],
+   [
+    7.35,
+    43.7269
+   ],
+   [
+    7.3567,
+    43.728
+   ],
+   [
+    7.3582,
+    43.7297
+   ],
+   [
+    7.3618,
+    43.7298
+   ],
+   [
+    7.362,
+    43.7289
+   ],
+   [
+    7.3618,
+    43.7298
+   ],
+   [
+    7.3643,
+    43.7312
+   ],
+   [
+    7.3672,
+    43.729
+   ],
+   [
+    7.3723,
+    43.7286
+   ],
+   [
+    7.3746,
+    43.7311
+   ],
+   [
+    7.3779,
+    43.7303
+   ],
+   [
+    7.3792,
+    43.7315
+   ],
+   [
+    7.3813,
+    43.7312
+   ],
+   [
+    7.3874,
+    43.7335
+   ],
+   [
+    7.3904,
+    43.7324
+   ],
+   [
+    7.391,
+    43.7288
+   ],
+   [
+    7.3889,
+    43.7266
+   ],
+   [
+    7.3893,
+    43.7254
+   ],
+   [
+    7.3929,
+    43.7246
+   ],
+   [
+    7.397,
+    43.7261
+   ],
+   [
+    7.401,
+    43.7251
+   ],
+   [
+    7.3967,
+    43.7252
+   ],
+   [
+    7.3932,
+    43.7236
+   ],
+   [
+    7.3967,
+    43.7241
+   ],
+   [
+    7.3974,
+    43.7237
+   ],
+   [
+    7.3953,
+    43.7229
+   ],
+   [
+    7.397,
+    43.7231
+   ],
+   [
+    7.3989,
+    43.7217
+   ],
+   [
+    7.4083,
+    43.7226
+   ],
+   [
+    7.413,
+    43.7299
+   ],
+   [
+    7.4168,
+    43.732
+   ],
+   [
+    7.4205,
+    43.7369
+   ],
+   [
+    7.4268,
+    43.7375
+   ],
+   [
+    7.4292,
+    43.7387
+   ],
+   [
+    7.4312,
+    43.7459
+   ],
+   [
+    7.4402,
+    43.7507
+   ],
+   [
+    7.4392,
+    43.7504
+   ],
+   [
+    7.44,
+    43.7515
+   ],
+   [
+    7.4374,
+    43.7519
+   ],
+   [
+    7.4415,
+    43.754
+   ],
+   [
+    7.4462,
+    43.7547
+   ],
+   [
+    7.4521,
+    43.7627
+   ],
+   [
+    7.4524,
+    43.7681
+   ],
+   [
+    7.4567,
+    43.7642
+   ],
+   [
+    7.4585,
+    43.7661
+   ],
+   [
+    7.459,
+    43.765
+   ],
+   [
+    7.4585,
+    43.7661
+   ],
+   [
+    7.4565,
+    43.7643
+   ],
+   [
+    7.458,
+    43.7648
+   ],
+   [
+    7.4597,
+    43.7635
+   ],
+   [
+    7.4623,
+    43.7637
+   ],
+   [
+    7.469,
+    43.7585
+   ],
+   [
+    7.4711,
+    43.7612
+   ],
+   [
+    7.4744,
+    43.7572
+   ],
+   [
+    7.4777,
+    43.7559
+   ],
+   [
+    7.4822,
+    43.7554
+   ],
+   [
+    7.4846,
+    43.7532
+   ],
+   [
+    7.4812,
+    43.7566
+   ],
+   [
+    7.4847,
+    43.7621
+   ],
+   [
+    7.4905,
+    43.7678
+   ],
+   [
+    7.503,
+    43.7752
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 6511,
+    "duration_s": 863,
+    "from": "Nice",
+    "to": "Villefranche-sur-Mer"
+   },
+   {
+    "distance_m": 3455,
+    "duration_s": 455,
+    "from": "Villefranche-sur-Mer",
+    "to": "Beaulieu-sur-Mer"
+   },
+   {
+    "distance_m": 7650,
+    "duration_s": 796,
+    "from": "Beaulieu-sur-Mer",
+    "to": "Eze"
+   },
+   {
+    "distance_m": 6520,
+    "duration_s": 681,
+    "from": "Eze",
+    "to": "Cap d'Ail"
+   },
+   {
+    "distance_m": 9675,
+    "duration_s": 1093,
+    "from": "Cap d'Ail",
+    "to": "Roquebrune-Cap-Martin"
+   },
+   {
+    "distance_m": 3288,
+    "duration_s": 436,
+    "from": "Roquebrune-Cap-Martin",
+    "to": "Cap Martin"
+   },
+   {
+    "distance_m": 4168,
+    "duration_s": 458,
+    "from": "Cap Martin",
+    "to": "Menton"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "nice-and-menton",
+ "source_hash": "291c6b4cd384d10e",
+ "start": {
+  "country_code": "fr",
+  "geocoded_as": "Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, France",
+  "label": "Nice",
+  "lat": 43.70094,
+  "lon": 7.26839,
+  "name": "Nice",
+  "osm": {
+   "id": 170100,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "detour_m": 7567,
+   "geocoded_as": "Villefranche-sur-Mer, Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, 06230, France",
+   "lat": 43.70423,
+   "lon": 7.30997,
+   "name": "Villefranche-sur-Mer",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 174961,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A harbour town with colourful houses and a deep bay."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "detour_m": 105,
+   "geocoded_as": "Beaulieu-sur-Mer, Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, 06310, France",
+   "lat": 43.7088,
+   "lon": 7.33375,
+   "name": "Beaulieu-sur-Mer",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 174955,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small resort town with villas and a harbour."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "detour_m": 1886,
+   "geocoded_as": "Èze, Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, 06360, France",
+   "lat": 43.72889,
+   "lon": 7.36207,
+   "name": "Eze",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 174959,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A hilltop village with views over the coast."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "detour_m": 2823,
+   "geocoded_as": "Cap-d'Ail, Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, 06320, France",
+   "lat": 43.72305,
+   "lon": 7.39694,
+   "name": "Cap d'Ail",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 174956,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town with a cliff path by the sea."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "detour_m": 0,
+   "geocoded_as": "Roquebrune-Cap-Martin, Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, 06190, France",
+   "lat": 43.76506,
+   "lon": 7.45994,
+   "name": "Roquebrune-Cap-Martin",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 174558,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal commune with a medieval village and a cape."
+  },
+  {
+   "area": "Provence-Alpes-Côte d'Azur",
+   "detour_m": 116,
+   "geocoded_as": "Cap Martin, Roquebrune-Cap-Martin, Nice, Maritime Alps, Provence-Alpes-Côte d'Azur, Metropolitan France, 06190, France",
+   "lat": 43.75586,
+   "lon": 7.47773,
+   "name": "Cap Martin",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 6306993321,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "why": "A wooded cape with a coastal path between Monaco and Menton."
+  }
+ ],
+ "suggested_page": "nice-to-menton-road-trip",
+ "supporting_queries": [
+  "stations between nice and menton",
+  "stops from nice to menton",
+  "train stops between nice and menton"
+ ],
+ "title": "Stops Between Nice and Menton | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:17:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-18T14:17:06+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

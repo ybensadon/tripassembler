@@ -1,0 +1,429 @@
+{
+ "best_season": "Spring, from September to November, brings wildflowers. Summer is hot inland, and winter is cooler and wetter.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Esperance, Western Australia, 6450, Australia",
+  "label": "Esperance",
+  "lat": -33.85823,
+  "lon": 121.89316,
+  "name": "Esperance",
+  "osm": {
+   "id": 1918583620,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Perth, good stops are Armadale, Brookton, Corrigin, Hyden, Wave Rock and Lake King. Armadale comes first: a suburb on the south-eastern edge of Perth.",
+   "question": "What are the best stops between Perth and Esperance?"
+  },
+  {
+   "answer": "The most direct road route is about 694 km (431 mi), roughly 8 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 764 km (475 mi) and 10 h 05 min of driving.",
+   "question": "How long is the drive from Perth to Esperance?"
+  },
+  {
+   "answer": "On this route, Wave Rock is the stop closest to halfway, about 381 km (237 mi) from Perth by road.",
+   "question": "What is halfway between Perth and Esperance?"
+  },
+  {
+   "answer": "Armadale: A suburb on the south-eastern edge of Perth. Brookton: A small wheat-belt town. Corrigin: A wheat-belt town known for its wildflower displays.",
+   "question": "What is there to see between Perth and Esperance?"
+  },
+  {
+   "answer": "Spring, from September to November, brings wildflowers. Summer is hot inland, and winter is cooler and wetter.",
+   "question": "When is the best time to drive from Perth to Esperance?"
+  },
+  {
+   "answer": "Yes. Start from Perth, set Esperance as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Perth to Esperance road trip?"
+  }
+ ],
+ "h1": "Stops Between Perth and Esperance",
+ "intro": "Perth to Esperance runs south-east through farmland and goldfields country to the white beaches of the south coast. Stops include historic towns and national parks.",
+ "kind": "between",
+ "meta_description": "Stops Between Perth and Esperance: Armadale, Brookton, Corrigin and more. About 764 km with every stop, each leg mapped with drive times.",
+ "path": "/between/perth-and-esperance",
+ "plan": {
+  "interests": "Road trip with stops: Armadale, Brookton, Corrigin, Hyden",
+  "origin": "Perth",
+  "travel_mode": "drive",
+  "where": "Esperance"
+ },
+ "primary_query": "stops between perth and esperance",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 693946,
+  "direct_duration_s": 30114,
+  "distance_m": 763649,
+  "duration_s": 36312,
+  "geometry": [
+   [
+    115.8606,
+    -31.9559
+   ],
+   [
+    115.8586,
+    -32.1233
+   ],
+   [
+    116.1077,
+    -32.1783
+   ],
+   [
+    116.0823,
+    -32.1338
+   ],
+   [
+    116.1208,
+    -32.105
+   ],
+   [
+    116.2824,
+    -32.1994
+   ],
+   [
+    116.6107,
+    -32.3108
+   ],
+   [
+    116.711,
+    -32.394
+   ],
+   [
+    116.8715,
+    -32.4011
+   ],
+   [
+    117.0482,
+    -32.355
+   ],
+   [
+    117.2671,
+    -32.3088
+   ],
+   [
+    117.2865,
+    -32.3367
+   ],
+   [
+    117.5068,
+    -32.3332
+   ],
+   [
+    117.5505,
+    -32.3715
+   ],
+   [
+    117.7996,
+    -32.3409
+   ],
+   [
+    117.8047,
+    -32.3681
+   ],
+   [
+    117.813,
+    -32.4123
+   ],
+   [
+    117.7996,
+    -32.3409
+   ],
+   [
+    117.8864,
+    -32.334
+   ],
+   [
+    117.9962,
+    -32.4602
+   ],
+   [
+    118.2584,
+    -32.4581
+   ],
+   [
+    118.2773,
+    -32.4957
+   ],
+   [
+    118.3749,
+    -32.5138
+   ],
+   [
+    118.7578,
+    -32.4951
+   ],
+   [
+    118.8641,
+    -32.449
+   ],
+   [
+    118.8985,
+    -32.4422
+   ],
+   [
+    119.0073,
+    -32.4715
+   ],
+   [
+    119.0522,
+    -32.5281
+   ],
+   [
+    119.2888,
+    -32.5356
+   ],
+   [
+    119.4922,
+    -32.7443
+   ],
+   [
+    119.6106,
+    -32.9311
+   ],
+   [
+    119.5828,
+    -33.0007
+   ],
+   [
+    119.6887,
+    -33.087
+   ],
+   [
+    119.7162,
+    -33.2201
+   ],
+   [
+    119.9638,
+    -33.4542
+   ],
+   [
+    120.012,
+    -33.5761
+   ],
+   [
+    120.3406,
+    -33.5947
+   ],
+   [
+    120.4842,
+    -33.6542
+   ],
+   [
+    120.7998,
+    -33.6776
+   ],
+   [
+    121.0871,
+    -33.7742
+   ],
+   [
+    121.5594,
+    -33.6994
+   ],
+   [
+    121.7711,
+    -33.7649
+   ],
+   [
+    121.8934,
+    -33.8584
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 49726,
+    "duration_s": 3114,
+    "from": "Perth",
+    "to": "Armadale"
+   },
+   {
+    "distance_m": 116648,
+    "duration_s": 6869,
+    "from": "Armadale",
+    "to": "Brookton"
+   },
+   {
+    "distance_m": 81411,
+    "duration_s": 3520,
+    "from": "Brookton",
+    "to": "Corrigin"
+   },
+   {
+    "distance_m": 128762,
+    "duration_s": 6248,
+    "from": "Corrigin",
+    "to": "Hyden"
+   },
+   {
+    "distance_m": 4797,
+    "duration_s": 449,
+    "from": "Hyden",
+    "to": "Wave Rock"
+   },
+   {
+    "distance_m": 123732,
+    "duration_s": 5188,
+    "from": "Wave Rock",
+    "to": "Lake King"
+   },
+   {
+    "distance_m": 258572,
+    "duration_s": 10923,
+    "from": "Lake King",
+    "to": "Esperance"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "perth-and-esperance",
+ "source_hash": "75f0cf982dd22c16",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Perth, Western Australia, 6000, Australia",
+  "label": "Perth",
+  "lat": -31.9559,
+  "lon": 115.86058,
+  "name": "Perth",
+  "osm": {
+   "id": 29277817,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Western Australia",
+   "detour_m": 8162,
+   "geocoded_as": "City of Armadale, Western Australia, Australia",
+   "lat": -32.17919,
+   "lon": 116.10668,
+   "name": "Armadale",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11689426,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A suburb on the south-eastern edge of Perth."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 15809,
+   "geocoded_as": "Shire of Brookton, Western Australia, 6306, Australia",
+   "lat": -32.35546,
+   "lon": 117.04846,
+   "name": "Brookton",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11690525,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small wheat-belt town."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 31572,
+   "geocoded_as": "Shire of Corrigin, Western Australia, Australia",
+   "lat": -32.36873,
+   "lon": 117.80015,
+   "name": "Corrigin",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11689526,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A wheat-belt town known for its wildflower displays."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 19474,
+   "geocoded_as": "Hyden, Western Australia, Australia",
+   "lat": -32.44873,
+   "lon": 118.864,
+   "name": "Hyden",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11690138,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town near Wave Rock, a curved granite formation."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 23799,
+   "geocoded_as": "Wave Rock, Hippo's Yawn Loop, Hyden, Western Australia, 6359, Australia",
+   "lat": -32.44366,
+   "lon": 118.89764,
+   "name": "Wave Rock",
+   "order": 5,
+   "osm": {
+    "class": "tourism",
+    "id": 1650789284,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "why": "A wave-shaped granite rock near Hyden."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 349,
+   "geocoded_as": "Lake King, Western Australia, 6356, Australia",
+   "lat": -33.08702,
+   "lon": 119.68877,
+   "name": "Lake King",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 11688982,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town beside salt lakes."
+  }
+ ],
+ "suggested_page": "perth-to-esperance-road-trip",
+ "supporting_queries": [
+  "stops from perth to esperance"
+ ],
+ "title": "Stops Between Perth and Esperance | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:14:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-18T14:14:23+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
