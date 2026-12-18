@@ -204,5 +204,156 @@ class PromptExampleLeakTests(unittest.TestCase):
         self.assertEqual(len(lisbon), 1)
 
 
+TOKYO_COUPLES_SLUG = "best-walkable-hotels-in-tokyo-for-couples-202612052222-fd1e"
+TOKYO_KYOTO_FAMILY_SLUG = "family-friendly-tokyo-and-kyoto-itinerary-202612080254-8a9f"
+CHICAGO_SLUG = "best-wheelchair-accessible-hotels-in-chicago-202612022154-3463"
+TOKYO_FOOD_SLUG = "best-walkable-hotels-in-tokyo-for-food-lovers-202612010117-99cc"
+TOKYO_WALK_SLUG = "best-walkable-hotels-in-tokyo-202612040242-f582"
+
+TOKYO_COUPLES_PAGE = (
+    '<html><head><title>Best Walkable Hotels in Tokyo for Couples | TripAssembler</title></head><body>'
+    '<h1 class="trip-title">Best Walkable Hotels in Tokyo for Couples</h1>'
+    '<p><strong>Location:</strong> Tokyo, Japan</p>'
+    '<section class="day" id="day1"><details class="day-fold" open><ol class="day-stops">'
+    '<li class="stop" id="stop-3"><h3>Shinjuku</h3></li></ol></details></section>'
+    '<section class="day" id="route-stops"><details class="day-fold"><summary class="day-head">'
+    '<span class="day-kicker">Route</span><h2>Also on the route</h2></summary><div class="day-body">'
+    '<ol class="day-stops"><li class="stop" id="stop-32"><article class="stop-card is-plain">'
+    '<div class="stop-title-row"><h3>Humberto Delgado Airport</h3></div>'
+    '<p>Humberto Delgado Airport, Tokyo, Japan</p>'
+    '<a class="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=Humberto+Delgado+Airport,Tokyo,Japan">Open in Maps</a>'
+    '</article></li></ol></div></details></section>'
+    '<p class="map-links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Narita+International+Airport+%28NRT%29'
+    '&amp;destination=Roppongi,Tokyo,Japan&amp;waypoints=Humberto+Delgado+Airport,Tokyo,Japan|Shinjuku,Tokyo,Japan|Ginza,Tokyo,Japan">'
+    'Open route in Google Maps</a></p>'
+    '<script type="application/json" id="trip-map-data">{"points": ['
+    '{"n": 3, "label": "Shinjuku, Tokyo, Japan", "lat": 35.701, "lng": 139.709, "day": 1, "hotel": false}, '
+    '{"n": 32, "label": "Humberto Delgado Airport, Tokyo, Japan", "lat": 35.76527778, "lng": 140.38555556, "day": null, "hotel": false}'
+    ']}</script>'
+    '<script type="application/json" id="trip-ready-data">{"links": ['
+    '{"url": "https://www.google.com/maps/dir/?api=1\\u0026origin=Narita+International+Airport+%28NRT%29'
+    '\\u0026destination=Roppongi,Tokyo,Japan\\u0026waypoints=Humberto+Delgado+Airport,Tokyo,Japan|Shinjuku,Tokyo,Japan"}]}</script>'
+    '</body></html>'
+)
+
+TOKYO_KYOTO_FAMILY_PAGE = (
+    '<html><head><title>Family-Friendly Tokyo and Kyoto Itinerary | TripAssembler</title></head><body>'
+    '<h1 class="trip-title">Family-Friendly Tokyo and Kyoto Itinerary</h1>'
+    '<p><strong>Location:</strong> Tokyo and Kyoto, Japan</p>'
+    '<section class="day" id="day1"><details class="day-fold" open><div class="day-body"><ol class="day-stops">'
+    '<li class="stop" id="stop-1"><article><h3>Narita International Airport (NRT)</h3></article></li>'
+    '<li class="stop" id="stop-2"><article class="stop-card is-plain">'
+    '<div class="stop-title-row"><h3>Humberto Delgado Airport (LIS)</h3></div>'
+    '<a class="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=Humberto+Delgado+Airport+%28LIS%29,Tokyo,Japan">Open in Maps</a>'
+    '</article></li>'
+    '<li class="stop" id="stop-3"><article><h3>Shinjuku Gyoen</h3></article></li>'
+    '</ol></div></details></section>'
+    '<p class="map-links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Narita+International+Airport+%28NRT%29'
+    '&amp;destination=Gion+District,Kyoto,Japan&amp;waypoints=Humberto+Delgado+Airport+%28LIS%29,Tokyo,Japan|Shinjuku+Gyoen,Tokyo,Japan">'
+    'Open route in Google Maps</a></p>'
+    '<script type="application/json" id="trip-ready-data">{"links": ['
+    '{"url": "https://www.google.com/maps/dir/?api=1\\u0026origin=Narita+International+Airport+%28NRT%29'
+    '\\u0026destination=Gion+District,Kyoto,Japan\\u0026waypoints=Humberto+Delgado+Airport+%28LIS%29,Tokyo,Japan|Shinjuku+Gyoen,Tokyo,Japan"}]}</script>'
+    '</body></html>'
+)
+
+LISBON_GENUINE_PAGE = (
+    '<html><head><title>Best Quiet Hotels in Lisbon for Couples | TripAssembler</title></head><body>'
+    '<h1 class="trip-title">Best Quiet Hotels in Lisbon for Couples</h1>'
+    '<p><strong>Location:</strong> Lisbon, Portugal</p>'
+    '<section class="day" id="day1"><ol class="day-stops">'
+    '<li class="stop" id="stop-1"><article><h3>Humberto Delgado Airport</h3>'
+    '<p>Humberto Delgado Airport, Lisbon, Portugal</p></article></li>'
+    '</ol></section>'
+    '<p class="map-links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Humberto+Delgado+Airport,Lisbon,Portugal'
+    '&amp;destination=Alfama,Lisbon,Portugal&amp;waypoints=Humberto+Delgado+Airport,Lisbon,Portugal|Chiado,Lisbon,Portugal">Open route</a></p>'
+    '<script type="application/json" id="trip-map-data">{"points": ['
+    '{"n": 1, "label": "Humberto Delgado Airport, Lisbon, Portugal", "lat": 38.774, "lng": -9.134, "day": 1, "hotel": false}'
+    ']}</script>'
+    '</body></html>'
+)
+
+
+class StrayLisbonAirportRepairTests(unittest.TestCase):
+    def test_all_five_flagged_slugs_are_registered_in_repairs(self):
+        for slug in (
+            TOKYO_FOOD_SLUG,
+            CHICAGO_SLUG,
+            TOKYO_WALK_SLUG,
+            TOKYO_COUPLES_SLUG,
+            TOKYO_KYOTO_FAMILY_SLUG,
+        ):
+            self.assertIn(slug, page_repairs.REPAIRS)
+
+    def test_foldable_route_section_and_map_pin_and_ready_data_are_cleaned(self):
+        fixed, changed = page_repairs.repair_document(TOKYO_COUPLES_SLUG, TOKYO_COUPLES_PAGE)
+        self.assertTrue(changed)
+        self.assertNotIn("Humberto", fixed)
+        self.assertNotIn("Also on the route", fixed)
+        self.assertIn("waypoints=Shinjuku,Tokyo,Japan|Ginza,Tokyo,Japan", fixed)
+        map_match = re.search(r'<script type="application/json" id="trip-map-data">(.*?)</script>', fixed, re.S)
+        points = json.loads(map_match.group(1))["points"]
+        self.assertEqual([p["label"] for p in points], ["Shinjuku, Tokyo, Japan"])
+        ready_match = re.search(r'<script type="application/json" id="trip-ready-data">(.*?)</script>', fixed, re.S)
+        ready = json.loads(ready_match.group(1))
+        self.assertNotIn("Humberto", ready["links"][0]["url"])
+        self.assertIn("waypoints=Shinjuku,Tokyo,Japan", ready["links"][0]["url"])
+        again, changed_again = page_repairs.repair_document(TOKYO_COUPLES_SLUG, fixed)
+        self.assertFalse(changed_again)
+        self.assertEqual(again, fixed)
+
+    def test_day_stop_with_iata_code_and_encoded_waypoint_is_cleaned(self):
+        fixed, changed = page_repairs.repair_document(TOKYO_KYOTO_FAMILY_SLUG, TOKYO_KYOTO_FAMILY_PAGE)
+        self.assertTrue(changed)
+        self.assertNotIn("Humberto", fixed)
+        self.assertNotIn("(LIS)", fixed)
+        self.assertIn("Narita International Airport (NRT)", fixed)
+        self.assertIn("Shinjuku Gyoen", fixed)
+        self.assertIn("waypoints=Shinjuku+Gyoen,Tokyo,Japan", fixed)
+        ready_match = re.search(r'<script type="application/json" id="trip-ready-data">(.*?)</script>', fixed, re.S)
+        ready = json.loads(ready_match.group(1))
+        self.assertNotIn("Humberto", ready["links"][0]["url"])
+        self.assertIn("waypoints=Shinjuku+Gyoen,Tokyo,Japan", ready["links"][0]["url"])
+
+    def test_serve_time_strip_cleans_unlisted_non_lisbon_pages_but_keeps_lisbon_trips(self):
+        import app
+        cleaned = app.finish_served_page("unlisted-tokyo-trip-202612050000-abcd", TOKYO_COUPLES_PAGE)
+        self.assertNotIn("Humberto", cleaned)
+        self.assertIn("Shinjuku", cleaned)
+
+        lisbon_out, lisbon_changed = page_repairs.strip_prompt_example_leaks(
+            LISBON_GENUINE_PAGE,
+            location="Lisbon, Portugal",
+            slug="best-quiet-hotels-in-lisbon-for-couples-202612010423-f57f",
+        )
+        self.assertFalse(lisbon_changed)
+        self.assertEqual(lisbon_out, LISBON_GENUINE_PAGE)
+        served_lisbon = app.finish_served_page(
+            "best-quiet-hotels-in-lisbon-for-couples-202612010423-f57f",
+            LISBON_GENUINE_PAGE,
+        )
+        self.assertIn("Humberto Delgado Airport", served_lisbon)
+
+    def test_arrival_airport_drops_prompt_example_leak_for_non_lisbon_trips(self):
+        import app
+        leaked_tokyo = {
+            "location": "Tokyo, Japan",
+            "getting_there": {
+                "best_airports": [
+                    {"code": "LIS", "name": "Humberto Delgado Airport"},
+                    {"code": "HND", "name": "Tokyo Haneda Airport"},
+                ]
+            },
+        }
+        self.assertEqual(app.arrival_airport(leaked_tokyo)["code"], "HND")
+        lisbon_trip = {
+            "location": "Lisbon, Portugal",
+            "getting_there": {
+                "best_airports": [{"code": "LIS", "name": "Humberto Delgado Airport"}]
+            },
+        }
+        self.assertEqual(app.arrival_airport(lisbon_trip)["code"], "LIS")
+
+
 if __name__ == "__main__":
     unittest.main()
