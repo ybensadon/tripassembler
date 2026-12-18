@@ -1,0 +1,192 @@
+{
+ "best_season": "December to April is the dry season on the Pacific side. May to November is greener and wetter.",
+ "country": "Costa Rica",
+ "country_codes": [
+  "cr"
+ ],
+ "criterion": "adventure",
+ "criterion_label": "for adventure",
+ "criterion_noun": "an adventure trip",
+ "destination": "Costa Rica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: La Fortuna, Monteverde, Tamarindo, Jaco, Manuel Antonio, Rincon de la Vieja and Turrialba. La Fortuna comes first: a town near Arenal Volcano, known for zip lines and hot springs.",
+   "question": "What are the best places for adventure in Costa Rica?"
+  },
+  {
+   "answer": "For adventure, start with La Fortuna, Monteverde, Tamarindo, Jaco and Manuel Antonio. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to stay in Costa Rica for adventure?"
+  },
+  {
+   "answer": "December to April is the dry season on the Pacific side. May to November is greener and wetter.",
+   "question": "When is the best time to visit Costa Rica for adventure?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 240 km (149 mi) apart, between Tamarindo and Turrialba. La Fortuna and Monteverde are the closest pair, about 27 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Costa Rica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Costa Rica plan made for an adventure trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Costa Rica for adventure?"
+  }
+ ],
+ "h1": "Best Places for Adventure in Costa Rica",
+ "intro": "Costa Rica is known for zip lines, rafting, surfing and volcano hikes. Adventure bases are spread between cloud forest, volcanoes and the coasts.",
+ "kind": "best-places",
+ "meta_description": "Best Places for Adventure in Costa Rica: La Fortuna, Monteverde, Tamarindo and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/costa-rica-for-adventure",
+ "places": [
+  {
+   "area": "Alajuela Province",
+   "geocoded_as": "La Fortuna, San Carlos, Alajuela Province, 21007, Costa Rica",
+   "lat": 10.47168,
+   "lon": -84.64444,
+   "name": "La Fortuna",
+   "osm": {
+    "class": "boundary",
+    "id": 6362231,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A town near Arenal Volcano, known for zip lines and hot springs."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Monteverde, Puntarenas Province, 61201, Costa Rica",
+   "lat": 10.29115,
+   "lon": -84.81364,
+   "name": "Monteverde",
+   "osm": {
+    "class": "boundary",
+    "id": 6150825,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A cloud forest area known for canopy tours and hanging bridges."
+  },
+  {
+   "area": "Santa Cruz",
+   "geocoded_as": "Tamarindo, Santa Cruz, Guanacaste, 50309, Costa Rica",
+   "lat": 10.29841,
+   "lon": -85.83995,
+   "name": "Tamarindo",
+   "osm": {
+    "class": "boundary",
+    "id": 6411126,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A Pacific beach town known for surfing."
+  },
+  {
+   "area": "Garabito",
+   "geocoded_as": "Jacó, Garabito, Puntarenas Province, 61101, Costa Rica",
+   "lat": 9.61564,
+   "lon": -84.62813,
+   "name": "Jaco",
+   "osm": {
+    "class": "boundary",
+    "id": 5720534,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A surf town on the central Pacific coast."
+  },
+  {
+   "area": "Quepos",
+   "geocoded_as": "Manuel Antonio, Quepos, Puntarenas Province, 60601, Costa Rica",
+   "lat": 9.40857,
+   "lon": -84.15476,
+   "name": "Manuel Antonio",
+   "osm": {
+    "class": "place",
+    "id": 12100653086,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A national park with beaches, wildlife and trails."
+  },
+  {
+   "area": "Alajuela Province",
+   "geocoded_as": "Volcán Rincón de la Vieja, Curubandé, Upala, Alajuela Province, 50105, Costa Rica",
+   "lat": 10.83136,
+   "lon": -85.33654,
+   "name": "Rincon de la Vieja",
+   "osm": {
+    "class": "natural",
+    "id": 367992484,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A volcano national park with hot springs and mud pots."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Turrialba, Cartago Province, 30501, Costa Rica",
+   "lat": 9.90732,
+   "lon": -83.6826,
+   "name": "Turrialba",
+   "osm": {
+    "class": "boundary",
+    "id": 6278852,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A town known for white-water rafting on the Pacuare and Reventazon rivers."
+  }
+ ],
+ "plan": {
+  "interests": "adventure sports",
+  "where": "Costa Rica"
+ },
+ "primary_query": "best places for adventure in costa rica",
+ "query_source": "autocomplete",
+ "region": "Costa Rica",
+ "rejected_candidates": [
+  {
+   "name": "Puerto Viejo de Talamanca",
+   "reason": "not a place (amenity=restaurant)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "costa-rica-for-adventure",
+ "source_hash": "b782c24f91e9c6b4",
+ "suggested_page": "best-places-to-visit-in-costa-rica-for-adventure",
+ "supporting_queries": [
+  "best places to stay in costa rica for adventure"
+ ],
+ "title": "Best Places for Adventure in Costa Rica | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:19:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   5.4991601,
+   11.2195684,
+   -87.1019965,
+   -82.4299043
+  ],
+  "region_query": "Costa Rica",
+  "status": "verified"
+ }
+}

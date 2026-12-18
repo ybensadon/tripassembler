@@ -1,0 +1,396 @@
+{
+ "best_season": "December to March is warmest and busiest. Winter is mild but wetter.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Paihia, Bay of Islands, Far North District, Northland, New Zealand",
+  "label": "Paihia",
+  "lat": -35.28124,
+  "lon": 174.09209,
+  "name": "Paihia",
+  "osm": {
+   "id": 1442884916,
+   "type": "way"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Auckland, good stops are Orewa, Warkworth, Whangarei, Whangarei Falls, Kawakawa and Russell. Orewa comes first: a beach town north of Auckland on the Hibiscus Coast.",
+   "question": "What are the best stops between Auckland and Paihia?"
+  },
+  {
+   "answer": "The most direct road route is about 226 km (141 mi), roughly 3 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 261 km (162 mi) and 4 h 20 min of driving.",
+   "question": "How long is the drive from Auckland to Paihia?"
+  },
+  {
+   "answer": "On this route, Whangarei is the stop closest to halfway, about 168 km (104 mi) from Auckland by road.",
+   "question": "What is halfway between Auckland and Paihia?"
+  },
+  {
+   "answer": "December to March is warmest and busiest. Winter is mild but wetter.",
+   "question": "When is the best time to drive from Auckland to Paihia?"
+  },
+  {
+   "answer": "Yes. Start from Auckland, set Paihia as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Auckland to Paihia road trip?"
+  }
+ ],
+ "h1": "Stops Between Auckland and Paihia",
+ "intro": "Auckland to Paihia heads north through vineyards, beaches and kauri forest to the Bay of Islands. The drive is a popular part of a North Island road trip.",
+ "kind": "between",
+ "meta_description": "Stops Between Auckland and Paihia: Orewa, Warkworth, Whangarei and more. About 261 km with every stop, each leg mapped with drive times.",
+ "path": "/between/auckland-and-paihia",
+ "plan": {
+  "interests": "Road trip with stops: Orewa, Warkworth, Whangarei, Whangarei Falls",
+  "origin": "Auckland",
+  "travel_mode": "drive",
+  "where": "Paihia"
+ },
+ "primary_query": "stops between auckland and paihia",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Matakana",
+   "reason": "detour 410 km off the A-to-B route (limit 56 km)"
+  },
+  {
+   "name": "Waipu",
+   "reason": "detour 1211 km off the A-to-B route (limit 56 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 226193,
+  "direct_duration_s": 11550,
+  "distance_m": 260975,
+  "duration_s": 15505,
+  "geometry": [
+   [
+    174.7639,
+    -36.8523
+   ],
+   [
+    174.7414,
+    -36.8376
+   ],
+   [
+    174.761,
+    -36.7986
+   ],
+   [
+    174.6631,
+    -36.6512
+   ],
+   [
+    174.6632,
+    -36.5872
+   ],
+   [
+    174.6916,
+    -36.5858
+   ],
+   [
+    174.6632,
+    -36.5873
+   ],
+   [
+    174.6806,
+    -36.5366
+   ],
+   [
+    174.6339,
+    -36.4675
+   ],
+   [
+    174.6307,
+    -36.4017
+   ],
+   [
+    174.6426,
+    -36.3883
+   ],
+   [
+    174.6658,
+    -36.3976
+   ],
+   [
+    174.5519,
+    -36.3357
+   ],
+   [
+    174.5093,
+    -36.2323
+   ],
+   [
+    174.451,
+    -36.1905
+   ],
+   [
+    174.4144,
+    -36.003
+   ],
+   [
+    174.4518,
+    -35.9552
+   ],
+   [
+    174.4524,
+    -35.9173
+   ],
+   [
+    174.3903,
+    -35.8596
+   ],
+   [
+    174.2976,
+    -35.8165
+   ],
+   [
+    174.3195,
+    -35.7276
+   ],
+   [
+    174.335,
+    -35.6845
+   ],
+   [
+    174.2824,
+    -35.6041
+   ],
+   [
+    174.2783,
+    -35.5424
+   ],
+   [
+    174.0994,
+    -35.4751
+   ],
+   [
+    174.0672,
+    -35.3801
+   ],
+   [
+    174.0887,
+    -35.3751
+   ],
+   [
+    174.0935,
+    -35.333
+   ],
+   [
+    174.1488,
+    -35.2885
+   ],
+   [
+    174.1215,
+    -35.2618
+   ],
+   [
+    174.1492,
+    -35.2873
+   ],
+   [
+    174.1212,
+    -35.3128
+   ],
+   [
+    174.1033,
+    -35.3124
+   ],
+   [
+    174.092,
+    -35.2813
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 37677,
+    "duration_s": 2043,
+    "from": "Auckland",
+    "to": "Orewa"
+   },
+   {
+    "distance_m": 30015,
+    "duration_s": 1544,
+    "from": "Orewa",
+    "to": "Warkworth"
+   },
+   {
+    "distance_m": 100073,
+    "duration_s": 5262,
+    "from": "Warkworth",
+    "to": "Whangarei"
+   },
+   {
+    "distance_m": 5761,
+    "duration_s": 578,
+    "from": "Whangarei",
+    "to": "Whangarei Falls"
+   },
+   {
+    "distance_m": 50520,
+    "duration_s": 2526,
+    "from": "Whangarei Falls",
+    "to": "Kawakawa"
+   },
+   {
+    "distance_m": 21443,
+    "duration_s": 1920,
+    "from": "Kawakawa",
+    "to": "Russell"
+   },
+   {
+    "distance_m": 15486,
+    "duration_s": 1633,
+    "from": "Russell",
+    "to": "Paihia"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "auckland-and-paihia",
+ "source_hash": "613bef9d782e1ca8",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Auckland, Waitematā, Auckland, 1010, New Zealand",
+  "label": "Auckland",
+  "lat": -36.85209,
+  "lon": 174.76318,
+  "name": "Auckland",
+  "osm": {
+   "id": 292806332,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Auckland",
+   "detour_m": 5991,
+   "geocoded_as": "Ōrewa, Hibiscus and Bays, Auckland, 0931, New Zealand",
+   "lat": -36.58576,
+   "lon": 174.6915,
+   "name": "Orewa",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 795264556,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A beach town north of Auckland on the Hibiscus Coast."
+  },
+  {
+   "area": "Auckland",
+   "detour_m": 5077,
+   "geocoded_as": "Warkworth, Rodney, Auckland, 0910, New Zealand",
+   "lat": -36.39767,
+   "lon": 174.66585,
+   "name": "Warkworth",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 251601939,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town on a river, with vineyards nearby."
+  },
+  {
+   "area": "Northland",
+   "detour_m": 497,
+   "geocoded_as": "Whangārei, Whangārei District, Northland, 0101, New Zealand",
+   "lat": -35.72753,
+   "lon": 174.31942,
+   "name": "Whangarei",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 71374851,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "The largest city in Northland, with a waterfall and harbour walks."
+  },
+  {
+   "area": "Northland",
+   "detour_m": 3002,
+   "geocoded_as": "Whangārei Falls, Glenbervie, Whangārei District, Northland, 0112, New Zealand",
+   "lat": -35.6844,
+   "lon": 174.33581,
+   "name": "Whangarei Falls",
+   "order": 4,
+   "osm": {
+    "class": "waterway",
+    "id": 735174541,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "why": "A waterfall in a park just north of Whangarei."
+  },
+  {
+   "area": "Northland",
+   "detour_m": 848,
+   "geocoded_as": "Kawakawa, Bay of Islands, Far North District, Northland, 0210, New Zealand",
+   "lat": -35.38003,
+   "lon": 174.06718,
+   "name": "Kawakawa",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 278968954,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town known for its public toilets designed by Hundertwasser."
+  },
+  {
+   "area": "Northland",
+   "detour_m": 20531,
+   "geocoded_as": "Russell, Bay of Islands, Far North District, Northland, 0202, New Zealand",
+   "lat": -35.26179,
+   "lon": 174.12153,
+   "name": "Russell",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 251192130,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A historic waterfront village across the bay from Paihia."
+  }
+ ],
+ "suggested_page": "auckland-to-paihia-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Auckland and Paihia | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:13:12+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-18T14:13:15+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

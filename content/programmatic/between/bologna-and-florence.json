@@ -1,0 +1,406 @@
+{
+ "best_season": "April to June and September to October are mild. Summer is hot, and winter can be foggy in the Po Valley.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "end": {
+  "country_code": "it",
+  "geocoded_as": "Florence, Tuscany, Italy",
+  "label": "Florence",
+  "lat": 43.7698,
+  "lon": 11.25564,
+  "name": "Florence",
+  "osm": {
+   "id": 42602,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Bologna, good stops are Pianoro, Monzuno, Loiano, Monghidoro, Firenzuola and Scarperia. Pianoro comes first: a town in the hills south of Bologna.",
+   "question": "What are the best stops between Bologna and Florence?"
+  },
+  {
+   "answer": "The most direct road route is about 109 km (68 mi), roughly 1 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 130 km (81 mi) and 2 h 35 min of driving.",
+   "question": "How long is the drive from Bologna to Florence?"
+  },
+  {
+   "answer": "On this route, Firenzuola is the stop closest to halfway, about 75 km (46 mi) from Bologna by road.",
+   "question": "What is halfway between Bologna and Florence?"
+  },
+  {
+   "answer": "Pianoro: A town in the hills south of Bologna. Monzuno: A hill town in the Apennines. Loiano: A village in the mountains south of Bologna.",
+   "question": "What is there to see between Bologna and Florence?"
+  },
+  {
+   "answer": "April to June and September to October are mild. Summer is hot, and winter can be foggy in the Po Valley.",
+   "question": "When is the best time to drive from Bologna to Florence?"
+  },
+  {
+   "answer": "Yes. Start from Bologna, set Florence as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Bologna to Florence road trip?"
+  }
+ ],
+ "h1": "Stops Between Bologna and Florence",
+ "intro": "Bologna to Florence crosses the Apennine mountains between Emilia-Romagna and Tuscany. The route passes hill towns, and the fast train goes through tunnels under the mountains.",
+ "kind": "between",
+ "meta_description": "Stops Between Bologna and Florence: Pianoro, Monzuno, Loiano and more. About 130 km with every stop, each leg mapped with drive times.",
+ "path": "/between/bologna-and-florence",
+ "plan": {
+  "interests": "Road trip with stops: Pianoro, Monzuno, Loiano, Monghidoro",
+  "origin": "Bologna",
+  "travel_mode": "drive",
+  "where": "Florence"
+ },
+ "primary_query": "stops between bologna and florence",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 108931,
+  "direct_duration_s": 5387,
+  "distance_m": 130307,
+  "duration_s": 9314,
+  "geometry": [
+   [
+    11.3418,
+    44.4937
+   ],
+   [
+    11.3781,
+    44.4753
+   ],
+   [
+    11.3721,
+    44.4545
+   ],
+   [
+    11.3519,
+    44.4425
+   ],
+   [
+    11.3435,
+    44.3855
+   ],
+   [
+    11.3404,
+    44.366
+   ],
+   [
+    11.2913,
+    44.3115
+   ],
+   [
+    11.2923,
+    44.2682
+   ],
+   [
+    11.2666,
+    44.2794
+   ],
+   [
+    11.2801,
+    44.2685
+   ],
+   [
+    11.2959,
+    44.2691
+   ],
+   [
+    11.3003,
+    44.2774
+   ],
+   [
+    11.3234,
+    44.2683
+   ],
+   [
+    11.3338,
+    44.2406
+   ],
+   [
+    11.3188,
+    44.2198
+   ],
+   [
+    11.3383,
+    44.1729
+   ],
+   [
+    11.3227,
+    44.1584
+   ],
+   [
+    11.3286,
+    44.1407
+   ],
+   [
+    11.3203,
+    44.1376
+   ],
+   [
+    11.3325,
+    44.1347
+   ],
+   [
+    11.3433,
+    44.1171
+   ],
+   [
+    11.3792,
+    44.1192
+   ],
+   [
+    11.379,
+    44.0803
+   ],
+   [
+    11.3979,
+    44.0585
+   ],
+   [
+    11.3753,
+    44.0407
+   ],
+   [
+    11.3783,
+    44.0297
+   ],
+   [
+    11.3549,
+    43.9961
+   ],
+   [
+    11.3396,
+    43.9855
+   ],
+   [
+    11.3301,
+    43.9586
+   ],
+   [
+    11.311,
+    43.9528
+   ],
+   [
+    11.283,
+    43.9169
+   ],
+   [
+    11.2914,
+    43.8698
+   ],
+   [
+    11.301,
+    43.8627
+   ],
+   [
+    11.2862,
+    43.8148
+   ],
+   [
+    11.2588,
+    43.7898
+   ],
+   [
+    11.2706,
+    43.7703
+   ],
+   [
+    11.2578,
+    43.7706
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 16057,
+    "duration_s": 1501,
+    "from": "Bologna",
+    "to": "Pianoro"
+   },
+   {
+    "distance_m": 20613,
+    "duration_s": 1448,
+    "from": "Pianoro",
+    "to": "Monzuno"
+   },
+   {
+    "distance_m": 9910,
+    "duration_s": 746,
+    "from": "Monzuno",
+    "to": "Loiano"
+   },
+   {
+    "distance_m": 7883,
+    "duration_s": 487,
+    "from": "Loiano",
+    "to": "Monghidoro"
+   },
+   {
+    "distance_m": 20232,
+    "duration_s": 1197,
+    "from": "Monghidoro",
+    "to": "Firenzuola"
+   },
+   {
+    "distance_m": 22081,
+    "duration_s": 1342,
+    "from": "Firenzuola",
+    "to": "Scarperia"
+   },
+   {
+    "distance_m": 33531,
+    "duration_s": 2592,
+    "from": "Scarperia",
+    "to": "Florence"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "bologna-and-florence",
+ "source_hash": "e66b87a8c381ed32",
+ "start": {
+  "country_code": "it",
+  "geocoded_as": "Bologna, Emilia-Romagna, Italy",
+  "label": "Bologna",
+  "lat": 44.49382,
+  "lon": 11.34263,
+  "name": "Bologna",
+  "osm": {
+   "id": 43172,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 7634,
+   "geocoded_as": "Pianoro, Unione dei comuni Savena-Idice, Bologna, Emilia-Romagna, 40065, Italy",
+   "lat": 44.38563,
+   "lon": 11.34354,
+   "name": "Pianoro",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 43050,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town in the hills south of Bologna."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 19468,
+   "geocoded_as": "Monzuno, Unione dell'Appennino Bolognese, Bologna, Emilia-Romagna, 40036, Italy",
+   "lat": 44.27926,
+   "lon": 11.26641,
+   "name": "Monzuno",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 42983,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A hill town in the Apennines."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 9811,
+   "geocoded_as": "Loiano, Unione dei comuni Savena-Idice, Bologna, Emilia-Romagna, 40050, Italy",
+   "lat": 44.26833,
+   "lon": 11.32343,
+   "name": "Loiano",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 42989,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A village in the mountains south of Bologna."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 11394,
+   "geocoded_as": "Monghidoro, Unione dei comuni Savena-Idice, Bologna, Emilia-Romagna, 40063, Italy",
+   "lat": 44.21986,
+   "lon": 11.31875,
+   "name": "Monghidoro",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 42949,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A mountain village on the old road over the Apennines."
+  },
+  {
+   "area": "Tuscany",
+   "detour_m": 21224,
+   "geocoded_as": "Firenzuola, Unione Montana dei Comuni del Mugello, Florence, Tuscany, 50033, Italy",
+   "lat": 44.11908,
+   "lon": 11.37923,
+   "name": "Firenzuola",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 42831,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town in the Tuscan Apennines, known for stone."
+  },
+  {
+   "area": "Tuscany",
+   "detour_m": 7980,
+   "geocoded_as": "Scarperia, Scarperia e San Piero, Unione Montana dei Comuni del Mugello, Florence, Tuscany, 50038, Italy",
+   "lat": 43.99608,
+   "lon": 11.35507,
+   "name": "Scarperia",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 61753467,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A medieval town in the Mugello valley."
+  }
+ ],
+ "suggested_page": "bologna-to-florence-road-trip",
+ "supporting_queries": [
+  "train stops between bologna and florence",
+  "train stations between florence and bologna"
+ ],
+ "title": "Stops Between Bologna and Florence | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-18T14:16:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-18T14:16:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
