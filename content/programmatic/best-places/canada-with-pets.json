@@ -1,0 +1,211 @@
+{
+ "best_season": "June to September is warmest. Winter is cold with snow in most of the country.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "criterion": "pets",
+ "criterion_label": "with pets",
+ "criterion_noun": "a trip with your dog",
+ "destination": "Canada",
+ "faqs": [
+  {
+   "answer": "Our list ranks 9 places: Vancouver, Victoria, Calgary, Toronto, Ottawa, Quebec City, Halifax, Canmore and Kelowna. Vancouver comes first: Beaches, seawall paths and large parks such as Stanley Park.",
+   "question": "What are the best places to travel with dogs in Canada?"
+  },
+  {
+   "answer": "June to September is warmest. Winter is cold with snow in most of the country.",
+   "question": "When is the best time to visit Canada with pets?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 4,474 km (2,780 mi) apart, between Victoria and Halifax. Calgary and Canmore are the closest pair, about 91 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Canada?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Canada plan made for a trip with your dog, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Canada with pets?"
+  }
+ ],
+ "h1": "Best Places to Travel with Dogs in Canada",
+ "intro": "Canada has city parks, lakes, beaches and trails where dogs are often welcome. Rules differ by park and province, and some national park trails limit dogs, so check before you go.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Travel with Dogs in Canada: Vancouver, Victoria, Calgary and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/canada-with-pets",
+ "places": [
+  {
+   "area": "British Columbia",
+   "geocoded_as": "Vancouver, Metro Vancouver Regional District, British Columbia, Canada",
+   "lat": 49.26087,
+   "lon": -123.11395,
+   "name": "Vancouver",
+   "osm": {
+    "class": "boundary",
+    "id": 1852574,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Beaches, seawall paths and large parks such as Stanley Park."
+  },
+  {
+   "area": "British Columbia",
+   "geocoded_as": "Victoria, Capital Regional District, British Columbia, Canada",
+   "lat": 48.42832,
+   "lon": -123.36495,
+   "name": "Victoria",
+   "osm": {
+    "class": "boundary",
+    "id": 2221062,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A harbour city with waterfront walks and parks."
+  },
+  {
+   "area": "Alberta",
+   "geocoded_as": "Calgary, Alberta, Canada",
+   "lat": 51.04561,
+   "lon": -114.05754,
+   "name": "Calgary",
+   "osm": {
+    "class": "boundary",
+    "id": 3227127,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "Riverside paths and parks along the Bow and Elbow rivers."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Toronto, Ontario, Canada",
+   "lat": 43.65348,
+   "lon": -79.38393,
+   "name": "Toronto",
+   "osm": {
+    "class": "boundary",
+    "id": 324211,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "Lakefront trails, parks and dog-friendly neighbourhoods."
+  },
+  {
+   "area": "Ontario",
+   "geocoded_as": "Ottawa, Eastern Ontario, Ontario, Canada",
+   "lat": 45.42088,
+   "lon": -75.69011,
+   "name": "Ottawa",
+   "osm": {
+    "class": "boundary",
+    "id": 4136816,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "Canal paths and riverside trails."
+  },
+  {
+   "area": "Quebec",
+   "geocoded_as": "Quebec, Urban agglomeration of Québec, Capitale-Nationale, Quebec, Canada",
+   "lat": 46.81374,
+   "lon": -71.20841,
+   "name": "Quebec City",
+   "osm": {
+    "class": "boundary",
+    "id": 2319206,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "Old town streets and parks along the St. Lawrence."
+  },
+  {
+   "area": "Nova Scotia",
+   "geocoded_as": "Halifax, Halifax Regional Municipality, Halifax County, Nova Scotia, Canada",
+   "lat": 44.64862,
+   "lon": -63.58595,
+   "name": "Halifax",
+   "osm": {
+    "class": "boundary",
+    "id": 9092218,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A harbour city with waterfront walks and nearby beaches."
+  },
+  {
+   "area": "Alberta",
+   "geocoded_as": "Canmore, Town of Canmore, Alberta, T1W 3L8, Canada",
+   "lat": 51.08982,
+   "lon": -115.36058,
+   "name": "Canmore",
+   "osm": {
+    "class": "place",
+    "id": 1644583266,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 8,
+   "why": "A mountain town with valley trails near Banff."
+  },
+  {
+   "area": "British Columbia",
+   "geocoded_as": "Kelowna, Westbank First Nation #9, Regional District of Central Okanagan, British Columbia, Canada",
+   "lat": 49.88792,
+   "lon": -119.4959,
+   "name": "Kelowna",
+   "osm": {
+    "class": "boundary",
+    "id": 2221794,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 9,
+   "why": "A lakeside city in the Okanagan with beaches and trails."
+  }
+ ],
+ "plan": {
+  "interests": "dog-friendly",
+  "where": "Canada"
+ },
+ "primary_query": "best places to travel with dogs in canada",
+ "query_source": "autocomplete",
+ "region": "Canada",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "canada-with-pets",
+ "source_hash": "17b4ebd1a5c4f045",
+ "suggested_page": "best-places-to-visit-in-canada-with-pets",
+ "supporting_queries": [],
+ "title": "Best Places to Travel with Dogs in Canada | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:27:07+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 9,
+  "reasons": [],
+  "region_bbox": [
+   41.6765597,
+   83.3362128,
+   -141.00275,
+   -52.3237664
+  ],
+  "region_query": "Canada",
+  "status": "verified"
+ }
+}

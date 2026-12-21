@@ -1,0 +1,217 @@
+{
+ "best_season": "May to September has the longest days. Midges are common in the Highlands in summer, and winter is short on daylight.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "criterion": "pets",
+ "criterion_label": "with pets",
+ "criterion_noun": "a trip with your dog",
+ "destination": "Scotland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 9 places: Edinburgh, St Andrews, Oban, Fort William, Aviemore, Pitlochry, Nairn, Troon and Largs. Edinburgh comes first: Parks, Arthur's Seat and coastal paths at Portobello.",
+   "question": "What are the best places to visit with dogs in Scotland?"
+  },
+  {
+   "answer": "For with pets, start with Edinburgh, St Andrews, Oban, Fort William and Aviemore. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best dog friendly places to visit in Scotland?"
+  },
+  {
+   "answer": "May to September has the longest days. Midges are common in the Highlands in summer, and winter is short on daylight.",
+   "question": "When is the best time to visit Scotland with pets?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 232 km (144 mi) apart, between Nairn and Troon. Troon and Largs are the closest pair, about 31 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Scotland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Scotland plan made for a trip with your dog, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Scotland with pets?"
+  }
+ ],
+ "h1": "Best Places to Visit with Dogs in Scotland",
+ "intro": "Scotland has beaches, forests, lochs and towns with parks and coastal walks where dogs are welcome. Rules vary by beach, trail and season, so check local signs before you go.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit with Dogs in Scotland: Edinburgh, St Andrews, Oban and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/scotland-with-pets",
+ "places": [
+  {
+   "area": "Scotland",
+   "geocoded_as": "City of Edinburgh, Scotland, United Kingdom",
+   "lat": 55.95335,
+   "lon": -3.18837,
+   "name": "Edinburgh",
+   "osm": {
+    "class": "boundary",
+    "id": 1920901,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Parks, Arthur's Seat and coastal paths at Portobello."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "St Andrews, Fife, Scotland, KY16 9NU, United Kingdom",
+   "lat": 56.34037,
+   "lon": -2.79504,
+   "name": "St Andrews",
+   "osm": {
+    "class": "place",
+    "id": 21511530,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A coastal town with long sandy beaches."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Oban, Argyll and Bute, Scotland, PA34 4AT, United Kingdom",
+   "lat": 56.41202,
+   "lon": -5.47237,
+   "name": "Oban",
+   "osm": {
+    "class": "place",
+    "id": 26238533,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A west coast harbour town with walks along the seafront."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Fort William, Highland, Scotland, PH33 6AJ, United Kingdom",
+   "lat": 56.81783,
+   "lon": -5.11095,
+   "name": "Fort William",
+   "osm": {
+    "class": "place",
+    "id": 17917137,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A Highland town at the foot of Ben Nevis, with forest and lochside walks."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Aviemore, Highland, Scotland, PH22 1RN, United Kingdom",
+   "lat": 57.19375,
+   "lon": -3.82893,
+   "name": "Aviemore",
+   "osm": {
+    "class": "place",
+    "id": 26500540,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A Cairngorms resort town with forest trails."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Pitlochry, Perth and Kinross, Scotland, PH16 5AB, United Kingdom",
+   "lat": 56.70362,
+   "lon": -3.73551,
+   "name": "Pitlochry",
+   "osm": {
+    "class": "place",
+    "id": 260624619,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A Perthshire town with riverside and woodland walks."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Nairn, Highland, Scotland, IV12 4BW, United Kingdom",
+   "lat": 57.58501,
+   "lon": -3.86815,
+   "name": "Nairn",
+   "osm": {
+    "class": "place",
+    "id": 21533411,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A Moray Firth town with a long sandy beach."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Troon, South Ayrshire, Scotland, KA10 6AZ, United Kingdom",
+   "lat": 55.54379,
+   "lon": -4.66391,
+   "name": "Troon",
+   "osm": {
+    "class": "place",
+    "id": 961435288,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 8,
+   "why": "An Ayrshire seaside town with sandy beaches."
+  },
+  {
+   "area": "Scotland",
+   "geocoded_as": "Largs, North Ayrshire, Scotland, KA30 8LX, United Kingdom",
+   "lat": 55.79488,
+   "lon": -4.8695,
+   "name": "Largs",
+   "osm": {
+    "class": "place",
+    "id": 25935219,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 9,
+   "why": "A seaside town on the Firth of Clyde with a promenade."
+  }
+ ],
+ "plan": {
+  "interests": "dog-friendly",
+  "where": "Scotland, United Kingdom"
+ },
+ "primary_query": "best places to visit with dogs in scotland",
+ "query_source": "autocomplete",
+ "region": "Scotland",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "scotland-with-pets",
+ "source_hash": "521afd9ea95b0216",
+ "suggested_page": "best-places-to-visit-in-scotland-with-pets",
+ "supporting_queries": [
+  "best dog friendly places to visit in scotland"
+ ],
+ "title": "Best Places to Visit with Dogs in Scotland | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:27:04+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 9,
+  "reasons": [],
+  "region_bbox": [
+   54.4339831,
+   61.061,
+   -14.015517,
+   -0.3209221
+  ],
+  "region_query": "Scotland",
+  "status": "verified"
+ }
+}

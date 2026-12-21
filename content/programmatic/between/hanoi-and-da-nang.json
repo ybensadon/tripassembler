@@ -1,0 +1,428 @@
+{
+ "best_season": "February to April is mild in the north. September to November can bring storms to the central coast.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "end": {
+  "country_code": "vn",
+  "geocoded_as": "Đà Nẵng, Vietnam",
+  "label": "Da Nang",
+  "lat": 16.0685,
+  "lon": 108.22402,
+  "name": "Da Nang",
+  "osm": {
+   "id": 1891418,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Hanoi, good stops are Ninh Binh, Thanh Hoa, Vinh, Ha Tinh, Dong Hoi and Hue. Ninh Binh comes first: a city known for limestone karsts and river caves.",
+   "question": "What are the best stops between Hanoi and Da Nang?"
+  },
+  {
+   "answer": "The most direct road route is about 771 km (479 mi), roughly 10 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 857 km (533 mi) and 12 h 20 min of driving.",
+   "question": "How long is the drive from Hanoi to Da Nang?"
+  },
+  {
+   "answer": "On this route, Ha Tinh is the stop closest to halfway, about 412 km (256 mi) from Hanoi by road.",
+   "question": "What is halfway between Hanoi and Da Nang?"
+  },
+  {
+   "answer": "February to April is mild in the north. September to November can bring storms to the central coast.",
+   "question": "When is the best time to drive from Hanoi to Da Nang?"
+  },
+  {
+   "answer": "Yes. Start from Hanoi, set Da Nang as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Hanoi to Da Nang road trip?"
+  }
+ ],
+ "h1": "Stops Between Hanoi and Da Nang",
+ "intro": "Hanoi to Da Nang runs south along the narrow middle of Vietnam, passing limestone country, coastal cities and the historic town of Hue. It is a long trip by road or train.",
+ "kind": "between",
+ "meta_description": "Stops Between Hanoi and Da Nang: Ninh Binh, Thanh Hoa, Vinh and more. About 857 km with every stop, each leg mapped with drive times.",
+ "path": "/between/hanoi-and-da-nang",
+ "plan": {
+  "interests": "Road trip with stops: Ninh Binh, Thanh Hoa, Vinh, Ha Tinh",
+  "origin": "Hanoi",
+  "travel_mode": "drive",
+  "where": "Da Nang"
+ },
+ "primary_query": "stops between hanoi and da nang",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Dong Ha",
+   "reason": "name mismatch: Ấp Đông Hà, Xã Tân Đông, Tây Ninh Province, Vietnam"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 770550,
+  "direct_duration_s": 37213,
+  "distance_m": 857232,
+  "duration_s": 44266,
+  "geometry": [
+   [
+    105.8538,
+    21.0282
+   ],
+   [
+    106.0135,
+    20.2857
+   ],
+   [
+    105.9718,
+    20.2572
+   ],
+   [
+    105.9294,
+    20.1621
+   ],
+   [
+    105.7998,
+    20.2372
+   ],
+   [
+    105.779,
+    20.1645
+   ],
+   [
+    105.6322,
+    20.1101
+   ],
+   [
+    105.5431,
+    19.9553
+   ],
+   [
+    105.4812,
+    19.9789
+   ],
+   [
+    105.4054,
+    19.9098
+   ],
+   [
+    105.3892,
+    19.8271
+   ],
+   [
+    105.4555,
+    19.6774
+   ],
+   [
+    105.3759,
+    19.5899
+   ],
+   [
+    105.395,
+    19.482
+   ],
+   [
+    105.4506,
+    19.4531
+   ],
+   [
+    105.4787,
+    19.2796
+   ],
+   [
+    105.5916,
+    19.0865
+   ],
+   [
+    105.6007,
+    18.885
+   ],
+   [
+    105.7003,
+    18.8144
+   ],
+   [
+    105.6902,
+    18.7357
+   ],
+   [
+    105.6869,
+    18.5691
+   ],
+   [
+    105.78,
+    18.448
+   ],
+   [
+    105.7628,
+    18.3502
+   ],
+   [
+    106.2103,
+    18.1781
+   ],
+   [
+    106.3142,
+    18.0544
+   ],
+   [
+    106.4802,
+    17.9859
+   ],
+   [
+    106.4406,
+    17.7046
+   ],
+   [
+    106.509,
+    17.6665
+   ],
+   [
+    106.6044,
+    17.4667
+   ],
+   [
+    106.7044,
+    17.3298
+   ],
+   [
+    106.9634,
+    17.1243
+   ],
+   [
+    107.0741,
+    16.95
+   ],
+   [
+    107.0796,
+    16.8472
+   ],
+   [
+    107.316,
+    16.6116
+   ],
+   [
+    107.557,
+    16.4784
+   ],
+   [
+    107.6509,
+    16.5572
+   ],
+   [
+    107.6873,
+    16.5398
+   ],
+   [
+    107.8418,
+    16.3745
+   ],
+   [
+    107.9188,
+    16.3493
+   ],
+   [
+    107.9031,
+    16.2789
+   ],
+   [
+    108.0574,
+    16.2626
+   ],
+   [
+    108.1524,
+    16.0673
+   ],
+   [
+    108.2239,
+    16.0685
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 94335,
+    "duration_s": 4547,
+    "from": "Hanoi",
+    "to": "Ninh Binh"
+   },
+   {
+    "distance_m": 89848,
+    "duration_s": 4551,
+    "from": "Ninh Binh",
+    "to": "Thanh Hoa"
+   },
+   {
+    "distance_m": 175272,
+    "duration_s": 8379,
+    "from": "Thanh Hoa",
+    "to": "Vinh"
+   },
+   {
+    "distance_m": 52577,
+    "duration_s": 3212,
+    "from": "Vinh",
+    "to": "Ha Tinh"
+   },
+   {
+    "distance_m": 163486,
+    "duration_s": 8599,
+    "from": "Ha Tinh",
+    "to": "Dong Hoi"
+   },
+   {
+    "distance_m": 182493,
+    "duration_s": 9100,
+    "from": "Dong Hoi",
+    "to": "Hue"
+   },
+   {
+    "distance_m": 99220,
+    "duration_s": 5878,
+    "from": "Hue",
+    "to": "Da Nang"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "hanoi-and-da-nang",
+ "source_hash": "d9ef1d7854d851c3",
+ "start": {
+  "country_code": "vn",
+  "geocoded_as": "Hà Nội, Vietnam",
+  "label": "Hanoi",
+  "lat": 21.02833,
+  "lon": 105.85404,
+  "name": "Hanoi",
+  "osm": {
+   "id": 1903516,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Ninh Bình Province",
+   "detour_m": 1523,
+   "geocoded_as": "Hoa Lư Ward, Ninh Bình Province, Vietnam",
+   "lat": 20.25725,
+   "lon": 105.97189,
+   "name": "Ninh Binh",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 19539208,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city known for limestone karsts and river caves."
+  },
+  {
+   "area": "Thanh Hóa Province",
+   "detour_m": 65422,
+   "geocoded_as": "Thanh Hóa Province, Vietnam",
+   "lat": 19.97816,
+   "lon": 105.48161,
+   "name": "Thanh Hoa",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1898590,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal province capital in north-central Vietnam."
+  },
+  {
+   "area": "Nghệ An Province",
+   "detour_m": 3830,
+   "geocoded_as": "Vinh, Nghệ An Province, 43212, Vietnam",
+   "lat": 18.73584,
+   "lon": 105.69061,
+   "name": "Vinh",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 7033300,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "why": "A city in Nghe An province."
+  },
+  {
+   "area": "Hà Tĩnh Province",
+   "detour_m": 16807,
+   "geocoded_as": "Hà Tĩnh Province, Vietnam",
+   "lat": 18.35048,
+   "lon": 105.7623,
+   "name": "Ha Tinh",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1898458,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A province capital on the road south."
+  },
+  {
+   "area": "Quảng Trị Province",
+   "detour_m": 0,
+   "geocoded_as": "Dong Hoi, Đồng Hới Ward, Quảng Trị Province, Vietnam",
+   "lat": 17.46681,
+   "lon": 106.60448,
+   "name": "Dong Hoi",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 13004000359,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A coastal city in Quang Binh, near Phong Nha caves."
+  },
+  {
+   "area": "Huế",
+   "detour_m": 12886,
+   "geocoded_as": "Huế, Vietnam",
+   "lat": 16.55305,
+   "lon": 107.69004,
+   "name": "Hue",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 1891483,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The former imperial capital, with a citadel and royal tombs."
+  }
+ ],
+ "suggested_page": "hanoi-to-da-nang-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Hanoi and Da Nang | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:23:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:23:56+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

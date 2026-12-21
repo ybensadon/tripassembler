@@ -1,0 +1,363 @@
+{
+ "best_season": "Spring and autumn are mild. Summer is hot on the central plateau, and the Basque coast is cooler and wetter.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "end": {
+  "country_code": "es",
+  "geocoded_as": "San Sebastián, Gipuzkoa, Autonomous Community of the Basque Country, Spain",
+  "label": "San Sebastian",
+  "lat": 43.32242,
+  "lon": -1.98389,
+  "name": "San Sebastian",
+  "osm": {
+   "id": 346465,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Madrid, good stops are Aranda de Duero, Lerma, Burgos, Pancorbo, Miranda de Ebro and Vitoria-Gasteiz. Aranda de Duero comes first: a town in the Ribera del Duero wine region.",
+   "question": "What are the best stops between Madrid and San Sebastian?"
+  },
+  {
+   "answer": "The most direct road route is about 453 km (281 mi), roughly 5 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 464 km (288 mi) and 5 h 50 min of driving.",
+   "question": "How long is the drive from Madrid to San Sebastian?"
+  },
+  {
+   "answer": "On this route, Burgos is the stop closest to halfway, about 243 km (151 mi) from Madrid by road.",
+   "question": "What is halfway between Madrid and San Sebastian?"
+  },
+  {
+   "answer": "Spring and autumn are mild. Summer is hot on the central plateau, and the Basque coast is cooler and wetter.",
+   "question": "When is the best time to drive from Madrid to San Sebastian?"
+  },
+  {
+   "answer": "Yes. Start from Madrid, set San Sebastian as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Madrid to San Sebastian road trip?"
+  }
+ ],
+ "h1": "Stops Between Madrid and San Sebastian",
+ "intro": "Madrid to San Sebastian runs north across Castile and Burgos, over the hills into the Basque Country and down to the coast. It is a long drive, often broken with a stop in Burgos or Vitoria.",
+ "kind": "between",
+ "meta_description": "Stops Between Madrid and San Sebastian: Aranda de Duero, Lerma, Burgos and more. About 464 km with every stop, each leg mapped with drive times.",
+ "path": "/between/madrid-and-san-sebastian",
+ "plan": {
+  "interests": "Road trip with stops: Aranda de Duero, Lerma, Burgos, Pancorbo",
+  "origin": "Madrid",
+  "travel_mode": "drive",
+  "where": "San Sebastian"
+ },
+ "primary_query": "best stops between madrid and san sebastian",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 452912,
+  "direct_duration_s": 18593,
+  "distance_m": 463999,
+  "duration_s": 21067,
+  "geometry": [
+   [
+    -3.7037,
+    40.4176
+   ],
+   [
+    -3.6571,
+    40.4174
+   ],
+   [
+    -3.6722,
+    40.4905
+   ],
+   [
+    -3.5873,
+    40.5712
+   ],
+   [
+    -3.6106,
+    40.6821
+   ],
+   [
+    -3.5674,
+    40.7366
+   ],
+   [
+    -3.6177,
+    40.7924
+   ],
+   [
+    -3.5985,
+    40.8854
+   ],
+   [
+    -3.6415,
+    40.9586
+   ],
+   [
+    -3.5802,
+    41.2121
+   ],
+   [
+    -3.7169,
+    41.5144
+   ],
+   [
+    -3.6851,
+    41.6715
+   ],
+   [
+    -3.778,
+    41.9697
+   ],
+   [
+    -3.7558,
+    42.0265
+   ],
+   [
+    -3.6812,
+    42.3448
+   ],
+   [
+    -3.111,
+    42.6354
+   ],
+   [
+    -2.975,
+    42.6793
+   ],
+   [
+    -2.8714,
+    42.7118
+   ],
+   [
+    -2.7132,
+    42.8777
+   ],
+   [
+    -2.6583,
+    42.8805
+   ],
+   [
+    -2.6615,
+    42.8506
+   ],
+   [
+    -2.6253,
+    42.9536
+   ],
+   [
+    -2.436,
+    43.0864
+   ],
+   [
+    -2.4349,
+    43.1961
+   ],
+   [
+    -2.3562,
+    43.2853
+   ],
+   [
+    -2.2854,
+    43.2593
+   ],
+   [
+    -2.0266,
+    43.2858
+   ],
+   [
+    -1.9837,
+    43.3222
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 161067,
+    "duration_s": 7003,
+    "from": "Madrid",
+    "to": "Aranda de Duero"
+   },
+   {
+    "distance_m": 42911,
+    "duration_s": 1952,
+    "from": "Aranda de Duero",
+    "to": "Lerma"
+   },
+   {
+    "distance_m": 38746,
+    "duration_s": 1814,
+    "from": "Lerma",
+    "to": "Burgos"
+   },
+   {
+    "distance_m": 62110,
+    "duration_s": 2857,
+    "from": "Burgos",
+    "to": "Pancorbo"
+   },
+   {
+    "distance_m": 13415,
+    "duration_s": 751,
+    "from": "Pancorbo",
+    "to": "Miranda de Ebro"
+   },
+   {
+    "distance_m": 44078,
+    "duration_s": 2075,
+    "from": "Miranda de Ebro",
+    "to": "Vitoria-Gasteiz"
+   },
+   {
+    "distance_m": 101672,
+    "duration_s": 4614,
+    "from": "Vitoria-Gasteiz",
+    "to": "San Sebastian"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "madrid-and-san-sebastian",
+ "source_hash": "7680d460a2bf688a",
+ "start": {
+  "country_code": "es",
+  "geocoded_as": "Madrid, Community of Madrid, Spain",
+  "label": "Madrid",
+  "lat": 40.41678,
+  "lon": -3.70351,
+  "name": "Madrid",
+  "osm": {
+   "id": 5326784,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Castile and León",
+   "detour_m": 0,
+   "geocoded_as": "Aranda de Duero, Burgos, Castile and León, Spain",
+   "lat": 41.67151,
+   "lon": -3.68512,
+   "name": "Aranda de Duero",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 343553,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town in the Ribera del Duero wine region."
+  },
+  {
+   "area": "Castile and León",
+   "detour_m": 50,
+   "geocoded_as": "Lerma, Burgos, Castile and León, 09340, Spain",
+   "lat": 42.02623,
+   "lon": -3.75593,
+   "name": "Lerma",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 345543,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic hill town south of Burgos."
+  },
+  {
+   "area": "Castile and León",
+   "detour_m": 852,
+   "geocoded_as": "Burgos, Castile and León, Spain",
+   "lat": 42.34485,
+   "lon": -3.68125,
+   "name": "Burgos",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 344165,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city known for its Gothic cathedral, on the Camino de Santiago."
+  },
+  {
+   "area": "Castile and León",
+   "detour_m": 1477,
+   "geocoded_as": "Pancorbo, Burgos, Castile and León, 09280, Spain",
+   "lat": 42.63536,
+   "lon": -3.11099,
+   "name": "Pancorbo",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 345056,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A village in a rocky gorge north of Burgos."
+  },
+  {
+   "area": "Castile and León",
+   "detour_m": 1343,
+   "geocoded_as": "Miranda de Ebro, Burgos, Castile and León, 09200, Spain",
+   "lat": 42.68009,
+   "lon": -2.97472,
+   "name": "Miranda de Ebro",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 344449,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the Ebro river."
+  },
+  {
+   "area": "Autonomous Community of the Basque Country",
+   "detour_m": 9471,
+   "geocoded_as": "Vitoria-Gasteiz, Gasteizko kuadrilla, Álava, Autonomous Community of the Basque Country, Spain",
+   "lat": 42.85058,
+   "lon": -2.66145,
+   "name": "Vitoria-Gasteiz",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 344337,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The capital of the Basque Country, with a medieval old town."
+  }
+ ],
+ "suggested_page": "madrid-to-san-sebastian-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Madrid and San Sebastian | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:26:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:26:25+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

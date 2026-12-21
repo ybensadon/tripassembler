@@ -1,0 +1,186 @@
+{
+ "best_season": "December to April is drier on the Pacific side. The Caribbean coast is often drier in September and October.",
+ "country": "Costa Rica",
+ "country_codes": [
+  "cr"
+ ],
+ "criterion": "off-the-beaten-path",
+ "criterion_label": "off the beaten path",
+ "criterion_noun": "a quieter trip",
+ "destination": "Costa Rica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Tortuguero, Drake Bay, San Gerardo de Dota, Cahuita, Uvita, Turrialba and Montezuma. Tortuguero comes first: a Caribbean village reached by boat, known for canals and turtles.",
+   "question": "What are the best off the beaten path places in Costa Rica?"
+  },
+  {
+   "answer": "December to April is drier on the Pacific side. The Caribbean coast is often drier in September and October.",
+   "question": "When is the best time to visit Costa Rica off the beaten path?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 313 km (194 mi) apart, between Tortuguero and Montezuma. San Gerardo de Dota and Turrialba are the closest pair, about 41 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Costa Rica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Costa Rica plan made for a quieter trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Costa Rica off the beaten path?"
+  }
+ ],
+ "h1": "Best Off the Beaten Path Places in Costa Rica",
+ "intro": "Beyond the most visited parks and beaches, Costa Rica has remote peninsulas, mountain valleys and Caribbean villages with a slower pace.",
+ "kind": "best-places",
+ "meta_description": "Best Off the Beaten Path Places in Costa Rica: Tortuguero, Drake Bay and more, with why each fits, a map and when to go.",
+ "path": "/best-places/costa-rica-off-the-beaten-path",
+ "places": [
+  {
+   "area": "Nicoya",
+   "geocoded_as": "Tortuguero, Quebrada Honda, Nicoya, Guanacaste, 50204, Costa Rica",
+   "lat": 10.18665,
+   "lon": -85.27557,
+   "name": "Tortuguero",
+   "osm": {
+    "class": "place",
+    "id": 3291550110,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A Caribbean village reached by boat, known for canals and turtles."
+  },
+  {
+   "area": "Puntarenas Province",
+   "geocoded_as": "Bahía Drake, Agujitas de Drake, Puntarenas Province, 60506, Costa Rica",
+   "lat": 8.70467,
+   "lon": -83.65501,
+   "name": "Drake Bay",
+   "osm": {
+    "class": "natural",
+    "id": 3611901926,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A remote bay on the Osa Peninsula."
+  },
+  {
+   "area": "Dota",
+   "geocoded_as": "San Gerardo, Copey, Dota, San Jose Province, 11703, Costa Rica",
+   "lat": 9.55725,
+   "lon": -83.8052,
+   "name": "San Gerardo de Dota",
+   "osm": {
+    "class": "place",
+    "id": 378731320,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A cloud forest valley in the Talamanca mountains."
+  },
+  {
+   "area": "Talamanca",
+   "geocoded_as": "Cahuita, Talamanca, Limón Province, 70403, Costa Rica",
+   "lat": 9.73848,
+   "lon": -82.84076,
+   "name": "Cahuita",
+   "osm": {
+    "class": "boundary",
+    "id": 5710008,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A Caribbean village beside a national park."
+  },
+  {
+   "area": "Osa",
+   "geocoded_as": "Uvita, Bahía Ballena, Osa, Puntarenas Province, 60504, Costa Rica",
+   "lat": 9.1731,
+   "lon": -83.7364,
+   "name": "Uvita",
+   "osm": {
+    "class": "place",
+    "id": 377777907,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A Pacific coast town near Marino Ballena National Park."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Turrialba, Cartago Province, 30501, Costa Rica",
+   "lat": 9.90732,
+   "lon": -83.6826,
+   "name": "Turrialba",
+   "osm": {
+    "class": "boundary",
+    "id": 6278852,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A valley town known for rafting and volcano views."
+  },
+  {
+   "area": "Corredores",
+   "geocoded_as": "Montezuma, Abrojo Guaymí, Corredor, Corredores, Puntarenas Province, 61001, Costa Rica",
+   "lat": 8.66909,
+   "lon": -82.87477,
+   "name": "Montezuma",
+   "osm": {
+    "class": "place",
+    "id": 7247603315,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A small beach village on the Nicoya Peninsula."
+  }
+ ],
+ "plan": {
+  "interests": "off the beaten path",
+  "where": "Costa Rica"
+ },
+ "primary_query": "best off the beaten path places in costa rica",
+ "query_source": "autocomplete",
+ "region": "Costa Rica",
+ "rejected_candidates": [
+  {
+   "name": "Puerto Viejo de Talamanca",
+   "reason": "not a place (amenity=restaurant)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "costa-rica-off-the-beaten-path",
+ "source_hash": "8fa724ff6343edc2",
+ "suggested_page": "best-places-to-visit-in-costa-rica-off-the-beaten-path",
+ "supporting_queries": [],
+ "title": "Best Off the Beaten Path Places in Costa Rica",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:27:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   5.4991601,
+   11.2195684,
+   -87.1019965,
+   -82.4299043
+  ],
+  "region_query": "Costa Rica",
+  "status": "verified"
+ }
+}

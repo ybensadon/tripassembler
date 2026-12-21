@@ -1,0 +1,405 @@
+{
+ "best_season": "Spring and autumn are mild. Summer is hot and busy on the Brazilian coast, and beach towns are crowded in January.",
+ "country": "Argentina",
+ "country_codes": [
+  "ar",
+  "uy",
+  "br"
+ ],
+ "end": {
+  "country_code": "br",
+  "geocoded_as": "Rio de Janeiro, Southeast Region, Brazil",
+  "label": "Rio de Janeiro",
+  "lat": -22.91101,
+  "lon": -43.20937,
+  "name": "Rio de Janeiro",
+  "osm": {
+   "id": 22076541,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Buenos Aires, good stops are Colonia del Sacramento, Montevideo, Punta del Este, Chuy, Porto Alegre and Florianopolis. Colonia del Sacramento comes first: a historic riverside town in Uruguay, reached by ferry from Buenos Aires.",
+   "question": "Where should I stop on the drive from Buenos Aires to Rio de Janeiro?"
+  },
+  {
+   "answer": "The most direct road route is about 2,634 km (1,636 mi), roughly 33 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 3,127 km (1,943 mi) and 42 h 25 min of driving.",
+   "question": "How long is the drive from Buenos Aires to Rio de Janeiro?"
+  },
+  {
+   "answer": "On this route, Porto Alegre is the stop closest to halfway, about 1,534 km (953 mi) from Buenos Aires by road.",
+   "question": "What is halfway between Buenos Aires and Rio de Janeiro?"
+  },
+  {
+   "answer": "Spring and autumn are mild. Summer is hot and busy on the Brazilian coast, and beach towns are crowded in January.",
+   "question": "When is the best time to drive from Buenos Aires to Rio de Janeiro?"
+  },
+  {
+   "answer": "Yes. Start from Buenos Aires, set Rio de Janeiro as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Buenos Aires to Rio de Janeiro road trip?"
+  }
+ ],
+ "h1": "Buenos Aires to Rio de Janeiro Road Trip Stops",
+ "intro": "Buenos Aires to Rio de Janeiro is a long overland trip that crosses Argentina, Uruguay and southern Brazil, passing river cities, beaches and coastal towns. Check border rules before you plan it.",
+ "kind": "between",
+ "meta_description": "Buenos Aires to Rio de Janeiro Road Trip Stops: Colonia del Sacramento and more. About 3,127 km with every stop, each leg mapped with drive times.",
+ "path": "/between/buenos-aires-and-rio-de-janeiro",
+ "plan": {
+  "interests": "Road trip with stops: Colonia del Sacramento, Montevideo, Punta del Este, Chuy",
+  "origin": "Buenos Aires",
+  "travel_mode": "drive",
+  "where": "Rio de Janeiro"
+ },
+ "primary_query": "road trip from buenos aires to rio de janeiro",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 2633665,
+  "direct_duration_s": 122063,
+  "distance_m": 3127348,
+  "duration_s": 152728,
+  "geometry": [
+   [
+    -58.3891,
+    -34.6096
+   ],
+   [
+    -59.0173,
+    -34.1224
+   ],
+   [
+    -58.4972,
+    -32.9778
+   ],
+   [
+    -58.0206,
+    -33.2277
+   ],
+   [
+    -58.3888,
+    -33.8708
+   ],
+   [
+    -57.8846,
+    -34.19
+   ],
+   [
+    -57.8434,
+    -34.4695
+   ],
+   [
+    -57.0713,
+    -34.3605
+   ],
+   [
+    -56.1913,
+    -34.9058
+   ],
+   [
+    -55.6894,
+    -34.749
+   ],
+   [
+    -54.9443,
+    -34.9635
+   ],
+   [
+    -54.9074,
+    -34.7913
+   ],
+   [
+    -53.6856,
+    -34.1339
+   ],
+   [
+    -53.4561,
+    -33.6936
+   ],
+   [
+    -52.7333,
+    -32.9072
+   ],
+   [
+    -52.5284,
+    -32.2811
+   ],
+   [
+    -52.2616,
+    -32.0723
+   ],
+   [
+    -52.4042,
+    -31.7458
+   ],
+   [
+    -52.0109,
+    -31.2989
+   ],
+   [
+    -52.0506,
+    -30.9991
+   ],
+   [
+    -51.5852,
+    -30.7106
+   ],
+   [
+    -51.2304,
+    -30.0324
+   ],
+   [
+    -50.2611,
+    -29.8796
+   ],
+   [
+    -49.4315,
+    -28.8443
+   ],
+   [
+    -48.7342,
+    -28.3448
+   ],
+   [
+    -48.6783,
+    -27.6555
+   ],
+   [
+    -48.5494,
+    -27.597
+   ],
+   [
+    -48.862,
+    -26.0138
+   ],
+   [
+    -49.1804,
+    -25.5726
+   ],
+   [
+    -48.8529,
+    -25.1156
+   ],
+   [
+    -48.2623,
+    -24.9238
+   ],
+   [
+    -47.7785,
+    -24.4234
+   ],
+   [
+    -47.3787,
+    -24.2622
+   ],
+   [
+    -46.8089,
+    -23.5118
+   ],
+   [
+    -46.0109,
+    -23.2986
+   ],
+   [
+    -44.8538,
+    -22.5571
+   ],
+   [
+    -44.312,
+    -22.4498
+   ],
+   [
+    -43.2096,
+    -22.9111
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 480374,
+    "duration_s": 23840,
+    "from": "Buenos Aires",
+    "to": "Colonia del Sacramento"
+   },
+   {
+    "distance_m": 179854,
+    "duration_s": 8999,
+    "from": "Colonia del Sacramento",
+    "to": "Montevideo"
+   },
+   {
+    "distance_m": 134114,
+    "duration_s": 8299,
+    "from": "Montevideo",
+    "to": "Punta del Este"
+   },
+   {
+    "distance_m": 219997,
+    "duration_s": 11959,
+    "from": "Punta del Este",
+    "to": "Chuy"
+   },
+   {
+    "distance_m": 519799,
+    "duration_s": 25746,
+    "from": "Chuy",
+    "to": "Porto Alegre"
+   },
+   {
+    "distance_m": 456439,
+    "duration_s": 20253,
+    "from": "Porto Alegre",
+    "to": "Florianopolis"
+   },
+   {
+    "distance_m": 1136771,
+    "duration_s": 53632,
+    "from": "Florianopolis",
+    "to": "Rio de Janeiro"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "buenos-aires-and-rio-de-janeiro",
+ "source_hash": "a703dac38444c284",
+ "start": {
+  "country_code": "ar",
+  "geocoded_as": "Buenos Aires, Comuna 1, Autonomous City of Buenos Aires, Argentina",
+  "label": "Buenos Aires",
+  "lat": -34.60956,
+  "lon": -58.38879,
+  "name": "Buenos Aires",
+  "osm": {
+   "id": 1224652,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Colonia",
+   "detour_m": 305079,
+   "geocoded_as": "Colonia del Sacramento, Colonia, 70000, Uruguay",
+   "lat": -34.46986,
+   "lon": -57.84337,
+   "name": "Colonia del Sacramento",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 2862754,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic riverside town in Uruguay, reached by ferry from Buenos Aires."
+  },
+  {
+   "area": "",
+   "detour_m": 312721,
+   "geocoded_as": "Montevideo, Uruguay",
+   "lat": -34.90589,
+   "lon": -56.19131,
+   "name": "Montevideo",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 2929054,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The capital of Uruguay, with a long waterfront promenade."
+  },
+  {
+   "area": "Maldonado",
+   "detour_m": 362236,
+   "geocoded_as": "Punta Del Este, Maldonado, 20100, Uruguay",
+   "lat": -34.96323,
+   "lon": -54.944,
+   "name": "Punta del Este",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2470435,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A beach resort on the Uruguayan coast."
+  },
+  {
+   "area": "Rocha",
+   "detour_m": 336690,
+   "geocoded_as": "Chuy, Rocha, 27100, Uruguay",
+   "lat": -33.69379,
+   "lon": -53.45611,
+   "name": "Chuy",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2608352,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A border town between Uruguay and Brazil."
+  },
+  {
+   "area": "Rio Grande do Sul",
+   "detour_m": 114059,
+   "geocoded_as": "Porto Alegre, Rio Grande do Sul, South Region, Brazil",
+   "lat": -30.0325,
+   "lon": -51.23038,
+   "name": "Porto Alegre",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 20676578,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The capital of Rio Grande do Sul in southern Brazil."
+  },
+  {
+   "area": "Santa Catarina",
+   "detour_m": 118854,
+   "geocoded_as": "Florianópolis, Santa Catarina, South Region, Brazil",
+   "lat": -27.5973,
+   "lon": -48.54961,
+   "name": "Florianopolis",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 296561,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An island city in Santa Catarina, known for its beaches."
+  }
+ ],
+ "suggested_page": "buenos-aires-to-rio-de-janeiro-road-trip",
+ "supporting_queries": [],
+ "title": "Buenos Aires to Rio de Janeiro Road Trip Stops",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:22:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:22:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

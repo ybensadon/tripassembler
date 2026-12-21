@@ -1,0 +1,484 @@
+{
+ "best_season": "May to September is mild. Winter is cold, with snow possible.",
+ "country": "Germany",
+ "country_codes": [
+  "de",
+  "cz"
+ ],
+ "end": {
+  "country_code": "cz",
+  "geocoded_as": "Prague, Czechia",
+  "label": "Prague",
+  "lat": 50.08747,
+  "lon": 14.42125,
+  "name": "Prague",
+  "osm": {
+   "id": 435514,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Munich, good stops are Freising, Landshut, Regensburg, Cham, Furth im Wald and Domazlice. Freising comes first: a cathedral town north of Munich.",
+   "question": "What are the best stops between Munich and Prague?"
+  },
+  {
+   "answer": "The most direct road route is about 383 km (238 mi), roughly 4 h of driving without traffic or breaks. With every stop on this page it becomes about 405 km (251 mi) and 5 h 45 min of driving.",
+   "question": "How long is the drive from Munich to Prague?"
+  },
+  {
+   "answer": "On this route, Cham is the stop closest to halfway, about 215 km (134 mi) from Munich by road.",
+   "question": "What is halfway between Munich and Prague?"
+  },
+  {
+   "answer": "May to September is mild. Winter is cold, with snow possible.",
+   "question": "When is the best time to drive from Munich to Prague?"
+  },
+  {
+   "answer": "Yes. Start from Munich, set Prague as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Munich to Prague road trip?"
+  }
+ ],
+ "h1": "Stops Between Munich and Prague",
+ "intro": "Munich to Prague runs north-east through Bavaria and the Upper Palatinate, crosses into Bohemia and passes Pilsen on the way to Prague.",
+ "kind": "between",
+ "meta_description": "Stops Between Munich and Prague: Freising, Landshut, Regensburg and more. About 405 km with every stop, each leg mapped with drive times.",
+ "path": "/between/munich-and-prague",
+ "plan": {
+  "interests": "Road trip with stops: Freising, Landshut, Regensburg, Cham",
+  "origin": "Munich",
+  "travel_mode": "drive",
+  "where": "Prague"
+ },
+ "primary_query": "stops between munich and prague",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 383035,
+  "direct_duration_s": 14451,
+  "distance_m": 404530,
+  "duration_s": 20592,
+  "geometry": [
+   [
+    11.5749,
+    48.1367
+   ],
+   [
+    11.5938,
+    48.1404
+   ],
+   [
+    11.5936,
+    48.1759
+   ],
+   [
+    11.6469,
+    48.2564
+   ],
+   [
+    11.6236,
+    48.3164
+   ],
+   [
+    11.7262,
+    48.3497
+   ],
+   [
+    11.7441,
+    48.4007
+   ],
+   [
+    11.7733,
+    48.4009
+   ],
+   [
+    11.7797,
+    48.3862
+   ],
+   [
+    11.89,
+    48.4059
+   ],
+   [
+    12.0729,
+    48.5335
+   ],
+   [
+    12.1518,
+    48.5365
+   ],
+   [
+    12.1886,
+    48.5847
+   ],
+   [
+    12.2333,
+    48.6008
+   ],
+   [
+    12.1358,
+    48.7509
+   ],
+   [
+    12.1474,
+    48.7968
+   ],
+   [
+    12.0764,
+    48.8904
+   ],
+   [
+    12.0929,
+    48.9598
+   ],
+   [
+    12.065,
+    48.9768
+   ],
+   [
+    12.0608,
+    49.0088
+   ],
+   [
+    12.0765,
+    49.0287
+   ],
+   [
+    12.1139,
+    49.0275
+   ],
+   [
+    12.0983,
+    49.0198
+   ],
+   [
+    12.1144,
+    49.0206
+   ],
+   [
+    12.1011,
+    49.0491
+   ],
+   [
+    12.1381,
+    49.0667
+   ],
+   [
+    12.2373,
+    49.0829
+   ],
+   [
+    12.2784,
+    49.1722
+   ],
+   [
+    12.3129,
+    49.1998
+   ],
+   [
+    12.5195,
+    49.202
+   ],
+   [
+    12.5396,
+    49.2205
+   ],
+   [
+    12.6605,
+    49.1995
+   ],
+   [
+    12.6663,
+    49.2178
+   ],
+   [
+    12.7161,
+    49.2189
+   ],
+   [
+    12.7499,
+    49.2653
+   ],
+   [
+    12.8453,
+    49.3082
+   ],
+   [
+    12.859,
+    49.4026
+   ],
+   [
+    12.8895,
+    49.4316
+   ],
+   [
+    12.9297,
+    49.4403
+   ],
+   [
+    12.9433,
+    49.5266
+   ],
+   [
+    13.0557,
+    49.5484
+   ],
+   [
+    13.0867,
+    49.5881
+   ],
+   [
+    13.2259,
+    49.6785
+   ],
+   [
+    13.2304,
+    49.707
+   ],
+   [
+    13.2808,
+    49.7086
+   ],
+   [
+    13.3151,
+    49.6775
+   ],
+   [
+    13.4213,
+    49.6828
+   ],
+   [
+    13.4692,
+    49.7245
+   ],
+   [
+    13.7489,
+    49.7989
+   ],
+   [
+    13.7857,
+    49.8347
+   ],
+   [
+    13.8739,
+    49.8554
+   ],
+   [
+    14.0411,
+    49.9489
+   ],
+   [
+    14.1606,
+    49.9933
+   ],
+   [
+    14.2204,
+    50.0362
+   ],
+   [
+    14.2742,
+    50.0477
+   ],
+   [
+    14.2966,
+    50.0767
+   ],
+   [
+    14.4074,
+    50.0976
+   ],
+   [
+    14.4207,
+    50.0879
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 41327,
+    "duration_s": 2332,
+    "from": "Munich",
+    "to": "Freising"
+   },
+   {
+    "distance_m": 40840,
+    "duration_s": 2090,
+    "from": "Freising",
+    "to": "Landshut"
+   },
+   {
+    "distance_m": 70006,
+    "duration_s": 3160,
+    "from": "Landshut",
+    "to": "Regensburg"
+   },
+   {
+    "distance_m": 62794,
+    "duration_s": 3437,
+    "from": "Regensburg",
+    "to": "Cham"
+   },
+   {
+    "distance_m": 19588,
+    "duration_s": 1085,
+    "from": "Cham",
+    "to": "Furth im Wald"
+   },
+   {
+    "distance_m": 18747,
+    "duration_s": 1328,
+    "from": "Furth im Wald",
+    "to": "Domazlice"
+   },
+   {
+    "distance_m": 151227,
+    "duration_s": 7160,
+    "from": "Domazlice",
+    "to": "Prague"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "munich-and-prague",
+ "source_hash": "f4f65d9d15d92f09",
+ "start": {
+  "country_code": "de",
+  "geocoded_as": "Munich, Bavaria, Germany",
+  "label": "Munich",
+  "lat": 48.13711,
+  "lon": 11.57538,
+  "name": "Munich",
+  "osm": {
+   "id": 62428,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Bavaria",
+   "detour_m": 20385,
+   "geocoded_as": "Freising, Landkreis Freising, Bavaria, Germany",
+   "lat": 48.40083,
+   "lon": 11.74396,
+   "name": "Freising",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 30005,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A cathedral town north of Munich."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 15512,
+   "geocoded_as": "Landshut, Bavaria, Germany",
+   "lat": 48.53622,
+   "lon": 12.15166,
+   "name": "Landshut",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 62484,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the Isar with a historic old town."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 8682,
+   "geocoded_as": "Regensburg, Bavaria, Germany",
+   "lat": 49.01953,
+   "lon": 12.09749,
+   "name": "Regensburg",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 62411,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Danube city with a medieval old town, a UNESCO World Heritage site."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 0,
+   "geocoded_as": "Cham, Landkreis Cham, Bavaria, 93413, Germany",
+   "lat": 49.21782,
+   "lon": 12.66638,
+   "name": "Cham",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 960533,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town in the Upper Palatinate."
+  },
+  {
+   "area": "Bavaria",
+   "detour_m": 0,
+   "geocoded_as": "Furth im Wald, Landkreis Cham, Bavaria, 93437, Germany",
+   "lat": 49.30816,
+   "lon": 12.84528,
+   "name": "Furth im Wald",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 959921,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Bavarian town near the Czech border."
+  },
+  {
+   "area": "Plzeň Region",
+   "detour_m": 0,
+   "geocoded_as": "Domažlice, okres Domažlice, Plzeň Region, 344 01, Czechia",
+   "lat": 49.44035,
+   "lon": 12.92975,
+   "name": "Domazlice",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 438629,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town in western Bohemia."
+  }
+ ],
+ "suggested_page": "munich-to-prague-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Munich and Prague | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:26:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:26:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
