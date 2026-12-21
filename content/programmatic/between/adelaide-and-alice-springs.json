@@ -1,0 +1,379 @@
+{
+ "best_season": "April to October is cooler and more comfortable. Summer days in the outback are very hot, so plan long drives for early morning.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Alice Springs, Northern Territory, Australia",
+  "label": "Alice Springs",
+  "lat": -23.69839,
+  "lon": 133.88129,
+  "name": "Alice Springs",
+  "osm": {
+   "id": 11716659,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Adelaide, good stops are Port Wakefield, Port Pirie, Port Augusta, Pimba, Woomera and Glendambo. Port Wakefield comes first: a small town at the head of Gulf St Vincent.",
+   "question": "What are the best stops between Adelaide and Alice Springs?"
+  },
+  {
+   "answer": "The most direct road route is about 1,531 km (951 mi), roughly 17 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 1,560 km (969 mi) and 17 h 55 min of driving.",
+   "question": "How long is the drive from Adelaide to Alice Springs?"
+  },
+  {
+   "answer": "On this route, Glendambo is the stop closest to halfway, about 622 km (386 mi) from Adelaide by road.",
+   "question": "What is halfway between Adelaide and Alice Springs?"
+  },
+  {
+   "answer": "April to October is cooler and more comfortable. Summer days in the outback are very hot, so plan long drives for early morning.",
+   "question": "When is the best time to drive from Adelaide to Alice Springs?"
+  },
+  {
+   "answer": "Yes. Start from Adelaide, set Alice Springs as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Adelaide to Alice Springs road trip?"
+  }
+ ],
+ "h1": "Stops Between Adelaide and Alice Springs",
+ "intro": "Adelaide to Alice Springs follows the Stuart Highway north through the Flinders Ranges country and the South Australian outback. It is a long drive, so most trips break it with overnight stops.",
+ "kind": "between",
+ "meta_description": "Stops Between Adelaide and Alice Springs: Port Wakefield, Port Pirie and more. About 1,560 km with every stop, each leg mapped with drive times.",
+ "path": "/between/adelaide-and-alice-springs",
+ "plan": {
+  "interests": "Road trip with stops: Port Wakefield, Port Pirie, Port Augusta, Pimba",
+  "origin": "Adelaide",
+  "travel_mode": "drive",
+  "where": "Alice Springs"
+ },
+ "primary_query": "stops between adelaide and alice springs",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 1530934,
+  "direct_duration_s": 62188,
+  "distance_m": 1559706,
+  "duration_s": 64600,
+  "geometry": [
+   [
+    138.6,
+    -34.9286
+   ],
+   [
+    138.514,
+    -34.5998
+   ],
+   [
+    138.1545,
+    -34.1855
+   ],
+   [
+    138.2246,
+    -33.5633
+   ],
+   [
+    138.1839,
+    -33.316
+   ],
+   [
+    138.0055,
+    -33.1779
+   ],
+   [
+    138.0682,
+    -33.1068
+   ],
+   [
+    137.9391,
+    -32.685
+   ],
+   [
+    137.7637,
+    -32.491
+   ],
+   [
+    137.4436,
+    -32.1351
+   ],
+   [
+    137.1195,
+    -31.5232
+   ],
+   [
+    136.8038,
+    -31.2557
+   ],
+   [
+    136.8255,
+    -31.1999
+   ],
+   [
+    136.8044,
+    -31.2593
+   ],
+   [
+    136.37,
+    -31.2341
+   ],
+   [
+    135.8845,
+    -31.1034
+   ],
+   [
+    135.7501,
+    -30.9682
+   ],
+   [
+    135.3899,
+    -30.6178
+   ],
+   [
+    134.9537,
+    -29.196
+   ],
+   [
+    134.2078,
+    -28.4928
+   ],
+   [
+    134.0154,
+    -27.776
+   ],
+   [
+    133.3841,
+    -26.9647
+   ],
+   [
+    133.2521,
+    -26.5873
+   ],
+   [
+    133.1912,
+    -26.033
+   ],
+   [
+    133.2989,
+    -25.842
+   ],
+   [
+    133.2132,
+    -25.6265
+   ],
+   [
+    133.1796,
+    -24.719
+   ],
+   [
+    133.254,
+    -24.515
+   ],
+   [
+    133.4655,
+    -24.3375
+   ],
+   [
+    133.4431,
+    -24.2435
+   ],
+   [
+    133.8788,
+    -23.7895
+   ],
+   [
+    133.8814,
+    -23.6981
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 99691,
+    "duration_s": 4580,
+    "from": "Adelaide",
+    "to": "Port Wakefield"
+   },
+   {
+    "distance_m": 127478,
+    "duration_s": 5571,
+    "from": "Port Wakefield",
+    "to": "Port Pirie"
+   },
+   {
+    "distance_m": 92957,
+    "duration_s": 4192,
+    "from": "Port Pirie",
+    "to": "Port Augusta"
+   },
+   {
+    "distance_m": 172957,
+    "duration_s": 7220,
+    "from": "Port Augusta",
+    "to": "Pimba"
+   },
+   {
+    "distance_m": 7455,
+    "duration_s": 565,
+    "from": "Pimba",
+    "to": "Woomera"
+   },
+   {
+    "distance_m": 121021,
+    "duration_s": 5290,
+    "from": "Woomera",
+    "to": "Glendambo"
+   },
+   {
+    "distance_m": 938148,
+    "duration_s": 37182,
+    "from": "Glendambo",
+    "to": "Alice Springs"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "adelaide-and-alice-springs",
+ "source_hash": "fee892d0f195a49a",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Adelaide, South Australia, Australia",
+  "label": "Adelaide",
+  "lat": -34.92818,
+  "lon": 138.59993,
+  "name": "Adelaide",
+  "osm": {
+   "id": 11381689,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "South Australia",
+   "detour_m": 213,
+   "geocoded_as": "Port Wakefield, South Australia, 5550, Australia",
+   "lat": -34.18535,
+   "lon": 138.15538,
+   "name": "Port Wakefield",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6603707,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town at the head of Gulf St Vincent."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 11263,
+   "geocoded_as": "Port Pirie, South Australia, Australia",
+   "lat": -33.17912,
+   "lon": 138.00586,
+   "name": "Port Pirie",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6375992,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A port town on the Spencer Gulf."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 627,
+   "geocoded_as": "Port Augusta, South Australia, Australia",
+   "lat": -32.49088,
+   "lon": 137.76399,
+   "name": "Port Augusta",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 6360802,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town at the top of the Spencer Gulf, where roads north and west meet."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 1277,
+   "geocoded_as": "Pimba, South Australia, Australia",
+   "lat": -31.25574,
+   "lon": 136.80379,
+   "name": "Pimba",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 6249405,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A roadhouse stop near Woomera."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 15547,
+   "geocoded_as": "Woomera, South Australia, Australia",
+   "lat": -31.19991,
+   "lon": 136.82535,
+   "name": "Woomera",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 6249404,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small outback town known for its rocket range history."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 790,
+   "geocoded_as": "Glendambo, South Australia, Australia",
+   "lat": -30.96838,
+   "lon": 135.75021,
+   "name": "Glendambo",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 6209206,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A roadhouse town on the Stuart Highway."
+  }
+ ],
+ "suggested_page": "adelaide-to-alice-springs-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Adelaide and Alice Springs | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:21:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:21:41+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

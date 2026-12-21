@@ -1,0 +1,387 @@
+{
+ "best_season": "Spring and autumn are mild. Summer is hot inland, so plan long drives for early morning.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Adelaide, South Australia, Australia",
+  "label": "Adelaide",
+  "lat": -34.92818,
+  "lon": 138.59993,
+  "name": "Adelaide",
+  "osm": {
+   "id": 11381689,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Sydney, good stops are Goulburn, Gundagai, Wagga Wagga, Narrandera, Hay and Balranald. Goulburn comes first: a historic inland city south-west of Sydney.",
+   "question": "What are the best stops between Sydney and Adelaide?"
+  },
+  {
+   "answer": "The most direct road route is about 1,374 km (854 mi), roughly 16 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 1,425 km (885 mi) and 17 h 35 min of driving.",
+   "question": "How long is the drive from Sydney to Adelaide?"
+  },
+  {
+   "answer": "On this route, Hay is the stop closest to halfway, about 763 km (474 mi) from Sydney by road.",
+   "question": "What is halfway between Sydney and Adelaide?"
+  },
+  {
+   "answer": "Spring and autumn are mild. Summer is hot inland, so plan long drives for early morning.",
+   "question": "When is the best time to drive from Sydney to Adelaide?"
+  },
+  {
+   "answer": "Yes. Start from Sydney, set Adelaide as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Sydney to Adelaide road trip?"
+  }
+ ],
+ "h1": "Stops Between Sydney and Adelaide",
+ "intro": "Sydney to Adelaide crosses New South Wales and Victoria, with a choice of inland routes through the Riverina or a longer coastal route. It is a multi-day drive for most travelers.",
+ "kind": "between",
+ "meta_description": "Stops Between Sydney and Adelaide: Goulburn, Gundagai, Wagga Wagga and more. About 1,425 km with every stop, each leg mapped with drive times.",
+ "path": "/between/sydney-and-adelaide",
+ "plan": {
+  "interests": "Road trip with stops: Goulburn, Gundagai, Wagga Wagga, Narrandera",
+  "origin": "Sydney",
+  "travel_mode": "drive",
+  "where": "Adelaide"
+ },
+ "primary_query": "stops between sydney and adelaide",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 1373980,
+  "direct_duration_s": 59749,
+  "distance_m": 1424614,
+  "duration_s": 63364,
+  "geometry": [
+   [
+    151.2077,
+    -33.8698
+   ],
+   [
+    151.1509,
+    -33.9387
+   ],
+   [
+    150.8794,
+    -33.9521
+   ],
+   [
+    150.6355,
+    -34.2857
+   ],
+   [
+    150.2034,
+    -34.6265
+   ],
+   [
+    149.7196,
+    -34.7523
+   ],
+   [
+    149.3971,
+    -34.8229
+   ],
+   [
+    149.0117,
+    -34.8372
+   ],
+   [
+    148.7612,
+    -34.7665
+   ],
+   [
+    148.3281,
+    -34.8157
+   ],
+   [
+    148.171,
+    -34.9096
+   ],
+   [
+    148.1007,
+    -35.0627
+   ],
+   [
+    147.795,
+    -35.2182
+   ],
+   [
+    147.3697,
+    -35.114
+   ],
+   [
+    147.2006,
+    -34.8169
+   ],
+   [
+    146.7807,
+    -34.7395
+   ],
+   [
+    146.8043,
+    -34.6114
+   ],
+   [
+    146.6992,
+    -34.597
+   ],
+   [
+    146.5281,
+    -34.763
+   ],
+   [
+    145.9807,
+    -34.5844
+   ],
+   [
+    145.8364,
+    -34.5986
+   ],
+   [
+    145.6237,
+    -34.4817
+   ],
+   [
+    144.8437,
+    -34.5088
+   ],
+   [
+    143.9615,
+    -34.7271
+   ],
+   [
+    143.6846,
+    -34.7328
+   ],
+   [
+    143.563,
+    -34.6395
+   ],
+   [
+    143.4905,
+    -34.9298
+   ],
+   [
+    143.2826,
+    -35.0555
+   ],
+   [
+    142.7069,
+    -35.0214
+   ],
+   [
+    140.2348,
+    -35.3792
+   ],
+   [
+    139.4854,
+    -35.2869
+   ],
+   [
+    139.3269,
+    -35.1477
+   ],
+   [
+    138.9925,
+    -35.1152
+   ],
+   [
+    138.6,
+    -34.9286
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 193665,
+    "duration_s": 8571,
+    "from": "Sydney",
+    "to": "Goulburn"
+   },
+   {
+    "distance_m": 180726,
+    "duration_s": 7625,
+    "from": "Goulburn",
+    "to": "Gundagai"
+   },
+   {
+    "distance_m": 81999,
+    "duration_s": 3879,
+    "from": "Gundagai",
+    "to": "Wagga Wagga"
+   },
+   {
+    "distance_m": 104522,
+    "duration_s": 5154,
+    "from": "Wagga Wagga",
+    "to": "Narrandera"
+   },
+   {
+    "distance_m": 202108,
+    "duration_s": 8959,
+    "from": "Narrandera",
+    "to": "Hay"
+   },
+   {
+    "distance_m": 132069,
+    "duration_s": 5580,
+    "from": "Hay",
+    "to": "Balranald"
+   },
+   {
+    "distance_m": 529525,
+    "duration_s": 23595,
+    "from": "Balranald",
+    "to": "Adelaide"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "sydney-and-adelaide",
+ "source_hash": "05a0bc743c40f1f5",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Sydney, New South Wales, Australia",
+  "label": "Sydney",
+  "lat": -33.86984,
+  "lon": 151.20828,
+  "name": "Sydney",
+  "osm": {
+   "id": 5750005,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "New South Wales",
+   "detour_m": 0,
+   "geocoded_as": "Goulburn, New South Wales, Australia",
+   "lat": -34.75239,
+   "lon": 149.7198,
+   "name": "Goulburn",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6074534,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic inland city south-west of Sydney."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 0,
+   "geocoded_as": "Gundagai, New South Wales, Australia",
+   "lat": -35.06273,
+   "lon": 148.10068,
+   "name": "Gundagai",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 5989501,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the Murrumbidgee River, known for the Dog on the Tuckerbox."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 1282,
+   "geocoded_as": "Wagga Wagga, New South Wales, 2650, Australia",
+   "lat": -35.11399,
+   "lon": 147.36978,
+   "name": "Wagga Wagga",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 113724008,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A regional city in the Riverina."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 6743,
+   "geocoded_as": "Narrandera Shire Council, New South Wales, 2700, Australia",
+   "lat": -34.59265,
+   "lon": 146.70004,
+   "name": "Narrandera",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 6322034,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Riverina town on the Murrumbidgee River."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 3326,
+   "geocoded_as": "Hay, New South Wales, Australia",
+   "lat": -34.50879,
+   "lon": 144.84366,
+   "name": "Hay",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 5742602,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the Hay Plains, with historic buildings."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 7280,
+   "geocoded_as": "Balranald, New South Wales, 2715, Australia",
+   "lat": -34.63945,
+   "lon": 143.56297,
+   "name": "Balranald",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 5738770,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on the Murrumbidgee River near the Victorian border."
+  }
+ ],
+ "suggested_page": "sydney-to-adelaide-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Sydney and Adelaide | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:21:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:22:04+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

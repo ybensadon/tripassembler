@@ -1,0 +1,395 @@
+{
+ "best_season": "May to September is mild with long days. Winter is cold and dark, with snow possible.",
+ "country": "Sweden",
+ "country_codes": [
+  "se"
+ ],
+ "end": {
+  "country_code": "se",
+  "geocoded_as": "Gothenburg, Göteborgs Stad, Västra Götaland County, 411 10, Sweden",
+  "label": "Gothenburg",
+  "lat": 57.70723,
+  "lon": 11.96702,
+  "name": "Gothenburg",
+  "osm": {
+   "id": 25930131,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Stockholm, good stops are Strangnas, Eskilstuna, Orebro, Mariestad, Skovde and Skara. Strangnas comes first: a cathedral town on Lake Malaren.",
+   "question": "What are the best stops between Stockholm and Gothenburg?"
+  },
+  {
+   "answer": "The most direct road route is about 468 km (291 mi), roughly 5 h 45 min of driving without traffic or breaks. With every stop on this page it becomes about 508 km (316 mi) and 7 h 10 min of driving.",
+   "question": "How long is the drive from Stockholm to Gothenburg?"
+  },
+  {
+   "answer": "On this route, Orebro is the stop closest to halfway, about 203 km (126 mi) from Stockholm by road.",
+   "question": "What is halfway between Stockholm and Gothenburg?"
+  },
+  {
+   "answer": "May to September is mild with long days. Winter is cold and dark, with snow possible.",
+   "question": "When is the best time to drive from Stockholm to Gothenburg?"
+  },
+  {
+   "answer": "Yes. Start from Stockholm, set Gothenburg as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Stockholm to Gothenburg road trip?"
+  }
+ ],
+ "h1": "Stops Between Stockholm and Gothenburg",
+ "intro": "Stockholm to Gothenburg crosses Sweden from east to west, passing lakes, canal towns and forests between the Baltic and the west coast.",
+ "kind": "between",
+ "meta_description": "Stops Between Stockholm and Gothenburg: Strangnas, Eskilstuna, Orebro and more. About 508 km with every stop, each leg mapped with drive times.",
+ "path": "/between/stockholm-and-gothenburg",
+ "plan": {
+  "interests": "Road trip with stops: Strangnas, Eskilstuna, Orebro, Mariestad",
+  "origin": "Stockholm",
+  "travel_mode": "drive",
+  "where": "Gothenburg"
+ },
+ "primary_query": "best stops between stockholm and gothenburg",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 467975,
+  "direct_duration_s": 20758,
+  "distance_m": 508231,
+  "duration_s": 25872,
+  "geometry": [
+   [
+    18.0713,
+    59.3252
+   ],
+   [
+    17.6273,
+    59.1763
+   ],
+   [
+    17.1962,
+    59.2326
+   ],
+   [
+    17.0204,
+    59.329
+   ],
+   [
+    17.0266,
+    59.3764
+   ],
+   [
+    16.906,
+    59.357
+   ],
+   [
+    16.7773,
+    59.3806
+   ],
+   [
+    16.688,
+    59.3685
+   ],
+   [
+    16.5264,
+    59.387
+   ],
+   [
+    16.5055,
+    59.372
+   ],
+   [
+    16.4161,
+    59.406
+   ],
+   [
+    16.1668,
+    59.4183
+   ],
+   [
+    15.8907,
+    59.3973
+   ],
+   [
+    15.8944,
+    59.431
+   ],
+   [
+    15.5936,
+    59.3737
+   ],
+   [
+    15.4665,
+    59.3178
+   ],
+   [
+    15.2658,
+    59.3064
+   ],
+   [
+    15.2154,
+    59.2751
+   ],
+   [
+    15.1485,
+    59.248
+   ],
+   [
+    15.0104,
+    59.0705
+   ],
+   [
+    14.4423,
+    58.943
+   ],
+   [
+    14.1275,
+    58.8112
+   ],
+   [
+    14.0276,
+    58.7977
+   ],
+   [
+    13.8755,
+    58.7116
+   ],
+   [
+    13.8226,
+    58.7095
+   ],
+   [
+    13.7988,
+    58.5686
+   ],
+   [
+    13.8517,
+    58.4863
+   ],
+   [
+    13.8463,
+    58.3904
+   ],
+   [
+    13.4402,
+    58.3849
+   ],
+   [
+    13.1655,
+    58.3437
+   ],
+   [
+    12.9476,
+    58.2457
+   ],
+   [
+    12.7775,
+    58.0176
+   ],
+   [
+    12.5253,
+    57.9222
+   ],
+   [
+    12.4118,
+    57.8129
+   ],
+   [
+    12.2168,
+    57.7427
+   ],
+   [
+    11.9669,
+    57.7074
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 80371,
+    "duration_s": 4330,
+    "from": "Stockholm",
+    "to": "Strangnas"
+   },
+   {
+    "distance_m": 33505,
+    "duration_s": 1642,
+    "from": "Strangnas",
+    "to": "Eskilstuna"
+   },
+   {
+    "distance_m": 89266,
+    "duration_s": 4295,
+    "from": "Eskilstuna",
+    "to": "Orebro"
+   },
+   {
+    "distance_m": 110470,
+    "duration_s": 5346,
+    "from": "Orebro",
+    "to": "Mariestad"
+   },
+   {
+    "distance_m": 38125,
+    "duration_s": 2192,
+    "from": "Mariestad",
+    "to": "Skovde"
+   },
+   {
+    "distance_m": 27079,
+    "duration_s": 1722,
+    "from": "Skovde",
+    "to": "Skara"
+   },
+   {
+    "distance_m": 129415,
+    "duration_s": 6346,
+    "from": "Skara",
+    "to": "Gothenburg"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "stockholm-and-gothenburg",
+ "source_hash": "5f08bdc4196cf053",
+ "start": {
+  "country_code": "se",
+  "geocoded_as": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+  "label": "Stockholm",
+  "lat": 59.32512,
+  "lon": 18.07109,
+  "name": "Stockholm",
+  "osm": {
+   "id": 25929985,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Södermanland County",
+   "detour_m": 22660,
+   "geocoded_as": "Strängnäs, Strängnäs kommun, Södermanland County, 645 31, Sweden",
+   "lat": 59.37632,
+   "lon": 17.02682,
+   "name": "Strangnas",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 59773306,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A cathedral town on Lake Malaren."
+  },
+  {
+   "area": "Södermanland County",
+   "detour_m": 21707,
+   "geocoded_as": "Eskilstuna, Eskilstuna kommun, Södermanland County, 632 20, Sweden",
+   "lat": 59.37174,
+   "lon": 16.50515,
+   "name": "Eskilstuna",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 28898845,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A city in Sodermanland."
+  },
+  {
+   "area": "Örebro County",
+   "detour_m": 18823,
+   "geocoded_as": "Örebro, Örebro kommun, Örebro County, 703 61, Sweden",
+   "lat": 59.27473,
+   "lon": 15.21512,
+   "name": "Orebro",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 27593232,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A city with a castle on an island in the Svartan river."
+  },
+  {
+   "area": "Västra Götaland County",
+   "detour_m": 19742,
+   "geocoded_as": "Mariestad, Mariestads kommun, Västra Götaland County, 542 30, Sweden",
+   "lat": 58.70932,
+   "lon": 13.82288,
+   "name": "Mariestad",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 27430678,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town on the shore of Lake Vanern."
+  },
+  {
+   "area": "Västra Götaland County",
+   "detour_m": 29743,
+   "geocoded_as": "Skövde, Skövde kommun, Västra Götaland County, 541 50, Sweden",
+   "lat": 58.38963,
+   "lon": 13.84563,
+   "name": "Skovde",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 25508588,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town in Vastra Gotaland."
+  },
+  {
+   "area": "Västra Götaland County",
+   "detour_m": 19196,
+   "geocoded_as": "Skara, Skara kommun, Västra Götaland County, 532 39, Sweden",
+   "lat": 58.38461,
+   "lon": 13.43977,
+   "name": "Skara",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 26458262,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A cathedral town in Vastra Gotaland."
+  }
+ ],
+ "suggested_page": "stockholm-to-gothenburg-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Stockholm and Gothenburg | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:25:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:25:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

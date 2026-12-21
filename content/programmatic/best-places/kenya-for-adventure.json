@@ -1,0 +1,186 @@
+{
+ "best_season": "June to October and January to February are drier. The long rains usually fall from March to May.",
+ "country": "Kenya",
+ "country_codes": [
+  "ke"
+ ],
+ "criterion": "adventure",
+ "criterion_label": "for adventure",
+ "criterion_noun": "an adventure trip",
+ "destination": "Kenya",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Mount Kenya, Hell's Gate National Park, Mount Longonot, Sagana, Watamu, Diani Beach and Lake Naivasha. Mount Kenya comes first: Africa's second-highest mountain, with multi-day trekking routes.",
+   "question": "What are the best places for adventure in Kenya?"
+  },
+  {
+   "answer": "June to October and January to February are drier. The long rains usually fall from March to May.",
+   "question": "When is the best time to visit Kenya for adventure?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 533 km (331 mi) apart, between Diani Beach and Lake Naivasha. Hell's Gate National Park and Mount Longonot are the closest pair, about 15 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Kenya?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Kenya plan made for an adventure trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Kenya for adventure?"
+  }
+ ],
+ "h1": "Best Places for Adventure in Kenya",
+ "intro": "Kenya offers hiking, climbing, rafting, kitesurfing and wildlife trips, from volcanic hills near Nairobi to the Rift Valley lakes and the coast.",
+ "kind": "best-places",
+ "meta_description": "Best Places for Adventure in Kenya: Mount Kenya, Hell's Gate National Park and more, with why each fits, a map and when to go.",
+ "path": "/best-places/kenya-for-adventure",
+ "places": [
+  {
+   "area": "Embu",
+   "geocoded_as": "Mount Kenya, Manyatta, Embu, Kenya",
+   "lat": -0.15271,
+   "lon": 37.30921,
+   "name": "Mount Kenya",
+   "osm": {
+    "class": "natural",
+    "id": 294560693,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Africa's second-highest mountain, with multi-day trekking routes."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Hell's Gate National Park, Olkaria ward, Naivasha, Nakuru, Kenya",
+   "lat": -0.88964,
+   "lon": 36.31885,
+   "name": "Hell's Gate National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 132380405,
+    "kind": "national_park",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A Rift Valley park where visitors can walk and cycle among wildlife."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Mount Longonot, Mai Mahiu ward, Naivasha, Nakuru, Kenya",
+   "lat": -0.91617,
+   "lon": 36.44729,
+   "name": "Mount Longonot",
+   "osm": {
+    "class": "natural",
+    "id": 653558341,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A volcanic crater hike in the Rift Valley."
+  },
+  {
+   "area": "Kirinyaga County",
+   "geocoded_as": "Sagana, Kariti ward, Kirinyaga West, Kirinyaga County, Kenya",
+   "lat": -0.66653,
+   "lon": 37.20815,
+   "name": "Sagana",
+   "osm": {
+    "class": "place",
+    "id": 677841479,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A town on the Tana River known for white-water rafting."
+  },
+  {
+   "area": "Kilifi County",
+   "geocoded_as": "Watamu, Kilifi North, Kilifi County, Kenya",
+   "lat": -3.35,
+   "lon": 40.0166,
+   "name": "Watamu",
+   "osm": {
+    "class": "place",
+    "id": 678389611,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A coast town with reefs, kayaking and diving."
+  },
+  {
+   "area": "Kwale",
+   "geocoded_as": "Diani Beach, Ukunda, Ukunda ward, Msambweni, Kwale, 80401, Kenya",
+   "lat": -4.31249,
+   "lon": 39.57936,
+   "name": "Diani Beach",
+   "osm": {
+    "class": "natural",
+    "id": 16249276,
+    "kind": "beach",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A south coast beach known for kitesurfing and diving."
+  },
+  {
+   "area": "Nakuru",
+   "geocoded_as": "Lake Naivasha, Naivasha, Nakuru, 20117, Kenya",
+   "lat": -0.75864,
+   "lon": 36.35538,
+   "name": "Lake Naivasha",
+   "osm": {
+    "class": "water",
+    "id": 5609597,
+    "kind": "lake",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A Rift Valley lake with boat trips and cycling nearby."
+  }
+ ],
+ "plan": {
+  "interests": "adventure sports",
+  "where": "Kenya"
+ },
+ "primary_query": "best places for adventure in kenya",
+ "query_source": "autocomplete",
+ "region": "Kenya",
+ "rejected_candidates": [
+  {
+   "name": "Aberdare National Park",
+   "reason": "not a place (information=board)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "kenya-for-adventure",
+ "source_hash": "5da38c315a86cebb",
+ "suggested_page": "best-places-to-visit-in-kenya-for-adventure",
+ "supporting_queries": [],
+ "title": "Best Places for Adventure in Kenya | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:27:08+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -4.8995204,
+   5.45808,
+   33.9096888,
+   41.9067502
+  ],
+  "region_query": "Kenya",
+  "status": "verified"
+ }
+}

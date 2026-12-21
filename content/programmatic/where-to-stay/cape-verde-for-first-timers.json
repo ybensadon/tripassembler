@@ -1,0 +1,184 @@
+{
+ "areas": [
+  {
+   "area": "Sal",
+   "geocoded_as": "Santa Maria, Sal, 4111, Cape Verde",
+   "lat": 16.59869,
+   "lon": -22.90503,
+   "name": "Santa Maria",
+   "osm": {
+    "class": "landuse",
+    "id": 14592144,
+    "kind": "residential",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The main beach resort town on Sal."
+  },
+  {
+   "area": "Boa Vista",
+   "geocoded_as": "Sal Rei, Boa Vista, 5110, Cape Verde",
+   "lat": 16.17597,
+   "lon": -22.91698,
+   "name": "Sal Rei",
+   "osm": {
+    "class": "place",
+    "id": 2444366506,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The main town on Boa Vista, near long beaches."
+  },
+  {
+   "area": "São Vicente",
+   "geocoded_as": "Mindelo, São Vicente, 2110, Cape Verde",
+   "lat": 16.88731,
+   "lon": -24.98641,
+   "name": "Mindelo",
+   "osm": {
+    "class": "place",
+    "id": 146154210,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The cultural centre of Sao Vicente, with music and a harbour."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Praia, Platô, Praia, 7600, Cape Verde",
+   "lat": 14.91628,
+   "lon": -23.50951,
+   "name": "Praia",
+   "osm": {
+    "class": "place",
+    "id": 28095099,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "The capital, on Santiago."
+  },
+  {
+   "area": "Ribeira Grande de Santiago",
+   "geocoded_as": "Ribeira Grande de Santiago (Cidade Velha), Ribeira Grande de Santiago, 7629, Cape Verde",
+   "lat": 14.91585,
+   "lon": -23.60484,
+   "name": "Cidade Velha",
+   "osm": {
+    "class": "place",
+    "id": 302133293,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A historic town on Santiago, a UNESCO World Heritage site."
+  },
+  {
+   "area": "Sal",
+   "geocoded_as": "Espargos, Sal, 4110, Cape Verde",
+   "lat": 16.7578,
+   "lon": -22.94315,
+   "name": "Espargos",
+   "osm": {
+    "class": "place",
+    "id": 28094953,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A town on Sal near the airport."
+  },
+  {
+   "area": "São Filipe",
+   "geocoded_as": "São Filipe, 8220, Cape Verde",
+   "lat": 14.92143,
+   "lon": -24.44202,
+   "name": "Sao Filipe",
+   "osm": {
+    "class": "boundary",
+    "id": 4021363,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A town on Fogo near the volcano."
+  }
+ ],
+ "best_season": "November to June is drier. The islands are windy, especially from December to March.",
+ "country": "Cape Verde",
+ "country_codes": [
+  "cv"
+ ],
+ "criterion": "first-timers",
+ "criterion_label": "for first timers",
+ "criterion_noun": "a first visit",
+ "destination": "Cape Verde",
+ "faqs": [
+  {
+   "answer": "For a first visit, start with Santa Maria: the main beach resort town on Sal. Other good areas are Sal Rei, Mindelo, Praia, Cidade Velha, Espargos and Sao Filipe.",
+   "question": "What is the best area to stay in Cape Verde for first timers?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 270 km (168 mi) apart, between Mindelo and Praia. Praia and Cidade Velha are the closest pair, about 10 km apart.",
+   "question": "How far apart are these areas in Cape Verde?"
+  },
+  {
+   "answer": "November to June is drier. The islands are windy, especially from December to March.",
+   "question": "When is the best time to visit Cape Verde?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Cape Verde plan made for a first visit, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Cape Verde?"
+  }
+ ],
+ "h1": "Where to Stay in Cape Verde for First Time",
+ "hotels": [],
+ "intro": "Cape Verde is a group of islands, each with a different feel, from beach resorts on Sal and Boa Vista to mountains on Santo Antao and the historic centre of Santiago. First-time visitors usually choose an island by beach, hiking or culture.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Cape Verde for First Time: Santa Maria, Sal Rei, Mindelo and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/cape-verde-for-first-timers",
+ "plan": {
+  "interests": "first visit, top sights",
+  "where": "Cape Verde"
+ },
+ "primary_query": "where to stay in cape verde for first time",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "cape-verde-for-first-timers",
+ "source_hash": "f47c264223ece6f8",
+ "suggested_page": "where-to-stay-in-cape-verde-for-first-timers",
+ "supporting_queries": [],
+ "title": "Where to Stay in Cape Verde for First Time | TripAssembler",
+ "verification": {
+  "area_count": 7,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:29:11+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   14.6066229,
+   17.407117,
+   -25.5731073,
+   -22.4547752
+  ],
+  "region_query": "Cape Verde",
+  "status": "verified"
+ }
+}

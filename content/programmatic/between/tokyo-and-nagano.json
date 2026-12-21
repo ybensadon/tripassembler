@@ -1,0 +1,460 @@
+{
+ "best_season": "Spring and autumn are pleasant. Winter brings snow to the mountains around Nagano.",
+ "country": "Japan",
+ "country_codes": [
+  "jp"
+ ],
+ "end": {
+  "country_code": "jp",
+  "geocoded_as": "Nagano Prefecture, Japan",
+  "label": "Nagano",
+  "lat": 36.11439,
+  "lon": 138.0319,
+  "name": "Nagano",
+  "osm": {
+   "id": 3560284,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Tokyo, good stops are Kawagoe, Takasaki, Annaka and Komoro. Kawagoe comes first: a city in Saitama known for its old warehouse district.",
+   "question": "What are the best stops between Tokyo and Nagano?"
+  },
+  {
+   "answer": "The most direct road route is about 207 km (128 mi), roughly 3 h 45 min of driving without traffic or breaks. With every stop on this page it becomes about 265 km (165 mi) and 5 h 05 min of driving.",
+   "question": "How long is the drive from Tokyo to Nagano?"
+  },
+  {
+   "answer": "On this route, Annaka is the stop closest to halfway, about 136 km (84 mi) from Tokyo by road.",
+   "question": "What is halfway between Tokyo and Nagano?"
+  },
+  {
+   "answer": "Spring and autumn are pleasant. Winter brings snow to the mountains around Nagano.",
+   "question": "When is the best time to drive from Tokyo to Nagano?"
+  },
+  {
+   "answer": "Yes. Start from Tokyo, set Nagano as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Tokyo to Nagano road trip?"
+  }
+ ],
+ "h1": "Stops Between Tokyo and Nagano",
+ "intro": "Tokyo to Nagano heads north-west through Saitama and Gunma into the mountains of Nagano, passing hot-spring towns and old post towns. The trip is quick by train and longer by road.",
+ "kind": "between",
+ "meta_description": "Stops Between Tokyo and Nagano: Kawagoe, Takasaki, Annaka and more. About 265 km with every stop, each leg mapped with drive times.",
+ "path": "/between/tokyo-and-nagano",
+ "plan": {
+  "interests": "Road trip with stops: Kawagoe, Takasaki, Annaka, Komoro",
+  "origin": "Tokyo",
+  "travel_mode": "drive",
+  "where": "Nagano"
+ },
+ "primary_query": "stops between tokyo and nagano",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Karuizawa",
+   "reason": "detour 52 km off the A-to-B route (limit 51 km)"
+  },
+  {
+   "name": "Ueda",
+   "reason": "detour 65 km off the A-to-B route (limit 51 km)"
+  },
+  {
+   "name": "Sakaki",
+   "reason": "detour 83 km off the A-to-B route (limit 51 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 206730,
+  "direct_duration_s": 13398,
+  "distance_m": 264750,
+  "duration_s": 18274,
+  "geometry": [
+   [
+    139.7631,
+    35.677
+   ],
+   [
+    139.7502,
+    35.7024
+   ],
+   [
+    139.7309,
+    35.711
+   ],
+   [
+    139.7072,
+    35.7408
+   ],
+   [
+    139.7034,
+    35.7664
+   ],
+   [
+    139.6441,
+    35.7868
+   ],
+   [
+    139.648,
+    35.8149
+   ],
+   [
+    139.5944,
+    35.9094
+   ],
+   [
+    139.4854,
+    35.9251
+   ],
+   [
+    139.4581,
+    35.8932
+   ],
+   [
+    139.4471,
+    35.9089
+   ],
+   [
+    139.4142,
+    35.9218
+   ],
+   [
+    139.3811,
+    35.9604
+   ],
+   [
+    139.388,
+    36.0022
+   ],
+   [
+    139.3775,
+    36.0355
+   ],
+   [
+    139.3063,
+    36.0708
+   ],
+   [
+    139.2737,
+    36.1087
+   ],
+   [
+    139.229,
+    36.1365
+   ],
+   [
+    139.1417,
+    36.2454
+   ],
+   [
+    139.0989,
+    36.2652
+   ],
+   [
+    139.0936,
+    36.3036
+   ],
+   [
+    139.0585,
+    36.341
+   ],
+   [
+    139.0135,
+    36.3334
+   ],
+   [
+    139.0028,
+    36.3221
+   ],
+   [
+    138.9913,
+    36.333
+   ],
+   [
+    138.9405,
+    36.3358
+   ],
+   [
+    138.89,
+    36.3257
+   ],
+   [
+    138.8248,
+    36.3059
+   ],
+   [
+    138.7886,
+    36.321
+   ],
+   [
+    138.7716,
+    36.3206
+   ],
+   [
+    138.7745,
+    36.3129
+   ],
+   [
+    138.7677,
+    36.326
+   ],
+   [
+    138.7227,
+    36.3443
+   ],
+   [
+    138.6787,
+    36.3177
+   ],
+   [
+    138.6836,
+    36.3045
+   ],
+   [
+    138.6677,
+    36.2881
+   ],
+   [
+    138.6425,
+    36.2894
+   ],
+   [
+    138.5743,
+    36.2672
+   ],
+   [
+    138.5255,
+    36.2692
+   ],
+   [
+    138.4804,
+    36.2848
+   ],
+   [
+    138.4571,
+    36.3139
+   ],
+   [
+    138.4262,
+    36.3271
+   ],
+   [
+    138.3521,
+    36.3385
+   ],
+   [
+    138.3188,
+    36.2973
+   ],
+   [
+    138.317,
+    36.2758
+   ],
+   [
+    138.2581,
+    36.2759
+   ],
+   [
+    138.2632,
+    36.2504
+   ],
+   [
+    138.2298,
+    36.1372
+   ],
+   [
+    138.2,
+    36.1511
+   ],
+   [
+    138.186,
+    36.1516
+   ],
+   [
+    138.184,
+    36.1408
+   ],
+   [
+    138.175,
+    36.1546
+   ],
+   [
+    138.1432,
+    36.1346
+   ],
+   [
+    138.1196,
+    36.1351
+   ],
+   [
+    138.0922,
+    36.1007
+   ],
+   [
+    138.0663,
+    36.0856
+   ],
+   [
+    138.0366,
+    36.0837
+   ],
+   [
+    138.0276,
+    36.0919
+   ],
+   [
+    138.038,
+    36.1039
+   ],
+   [
+    138.0315,
+    36.1147
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 45337,
+    "duration_s": 2872,
+    "from": "Tokyo",
+    "to": "Kawagoe"
+   },
+   {
+    "distance_m": 78353,
+    "duration_s": 4146,
+    "from": "Kawagoe",
+    "to": "Takasaki"
+   },
+   {
+    "distance_m": 11851,
+    "duration_s": 1071,
+    "from": "Takasaki",
+    "to": "Annaka"
+   },
+   {
+    "distance_m": 54526,
+    "duration_s": 3775,
+    "from": "Annaka",
+    "to": "Komoro"
+   },
+   {
+    "distance_m": 74684,
+    "duration_s": 6410,
+    "from": "Komoro",
+    "to": "Nagano"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "tokyo-and-nagano",
+ "source_hash": "a625f1500916e868",
+ "start": {
+  "country_code": "jp",
+  "geocoded_as": "Tokyo, Japan",
+  "label": "Tokyo",
+  "lat": 35.67686,
+  "lon": 139.76389,
+  "name": "Tokyo",
+  "osm": {
+   "id": 1543125,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Saitama Prefecture",
+   "detour_m": 39151,
+   "geocoded_as": "Kawagoe, Saitama Prefecture, Japan",
+   "lat": 35.92511,
+   "lon": 139.48569,
+   "name": "Kawagoe",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 1768985,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city in Saitama known for its old warehouse district."
+  },
+  {
+   "area": "Gunma Prefecture",
+   "detour_m": 44445,
+   "geocoded_as": "Takasaki, Gunma Prefecture, Japan",
+   "lat": 36.3221,
+   "lon": 139.00328,
+   "name": "Takasaki",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 3555552,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city in Gunma and a rail junction."
+  },
+  {
+   "area": "Gunma Prefecture",
+   "detour_m": 42377,
+   "geocoded_as": "Annaka, Gunma Prefecture, Japan",
+   "lat": 36.32561,
+   "lon": 138.88963,
+   "name": "Annaka",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 3562186,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city in Gunma on the old Nakasendo route."
+  },
+  {
+   "area": "Nagano Prefecture",
+   "detour_m": 46785,
+   "geocoded_as": "Komoro, Nagano Prefecture, Japan",
+   "lat": 36.32725,
+   "lon": 138.42597,
+   "name": "Komoro",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 3594017,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A castle town in Nagano."
+  }
+ ],
+ "suggested_page": "tokyo-to-nagano-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Tokyo and Nagano | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:24:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:24:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 4
+ }
+}

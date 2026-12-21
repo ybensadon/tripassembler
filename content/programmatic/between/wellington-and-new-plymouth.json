@@ -1,0 +1,395 @@
+{
+ "best_season": "December to March is warmest. Winter is wetter and cooler on the west coast.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "New Plymouth, New Plymouth District, Taranaki, 4310, New Zealand",
+  "label": "New Plymouth",
+  "lat": -39.05799,
+  "lon": 174.08065,
+  "name": "New Plymouth",
+  "osm": {
+   "id": 60024508,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Wellington, good stops are Porirua, Paraparaumu, Otaki, Levin, Whanganui and Hawera. Porirua comes first: a harbour city just north of Wellington.",
+   "question": "What are the best stops between Wellington and New Plymouth?"
+  },
+  {
+   "answer": "The most direct road route is about 352 km (219 mi), roughly 4 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 360 km (224 mi) and 5 h 15 min of driving.",
+   "question": "How long is the drive from Wellington to New Plymouth?"
+  },
+  {
+   "answer": "On this route, Whanganui is the stop closest to halfway, about 202 km (125 mi) from Wellington by road.",
+   "question": "What is halfway between Wellington and New Plymouth?"
+  },
+  {
+   "answer": "December to March is warmest. Winter is wetter and cooler on the west coast.",
+   "question": "When is the best time to drive from Wellington to New Plymouth?"
+  },
+  {
+   "answer": "Yes. Start from Wellington, set New Plymouth as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Wellington to New Plymouth road trip?"
+  }
+ ],
+ "h1": "Stops Between Wellington and New Plymouth",
+ "intro": "Wellington to New Plymouth follows the west coast of the North Island through the Kapiti Coast, Whanganui and Taranaki, with Mount Taranaki visible on clear days near the end.",
+ "kind": "between",
+ "meta_description": "Stops Between Wellington and New Plymouth: Porirua, Paraparaumu, Otaki and more. About 360 km with every stop, each leg mapped with drive times.",
+ "path": "/between/wellington-and-new-plymouth",
+ "plan": {
+  "interests": "Road trip with stops: Porirua, Paraparaumu, Otaki, Levin",
+  "origin": "Wellington",
+  "travel_mode": "drive",
+  "where": "New Plymouth"
+ },
+ "primary_query": "stops between wellington and new plymouth",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 352440,
+  "direct_duration_s": 17641,
+  "distance_m": 360464,
+  "duration_s": 18790,
+  "geometry": [
+   [
+    174.7766,
+    -41.2893
+   ],
+   [
+    174.8144,
+    -41.2465
+   ],
+   [
+    174.8398,
+    -41.1354
+   ],
+   [
+    174.842,
+    -41.1514
+   ],
+   [
+    174.8773,
+    -41.1547
+   ],
+   [
+    174.9278,
+    -41.1065
+   ],
+   [
+    175.006,
+    -40.9142
+   ],
+   [
+    175.1474,
+    -40.7587
+   ],
+   [
+    175.2119,
+    -40.7251
+   ],
+   [
+    175.2866,
+    -40.6218
+   ],
+   [
+    175.2995,
+    -40.5935
+   ],
+   [
+    175.2649,
+    -40.5665
+   ],
+   [
+    175.282,
+    -40.481
+   ],
+   [
+    175.3273,
+    -40.3522
+   ],
+   [
+    175.4241,
+    -40.2201
+   ],
+   [
+    175.3919,
+    -40.1994
+   ],
+   [
+    175.3535,
+    -40.1249
+   ],
+   [
+    175.2367,
+    -40.0768
+   ],
+   [
+    175.1672,
+    -39.9931
+   ],
+   [
+    175.0509,
+    -39.9486
+   ],
+   [
+    175.0517,
+    -39.9327
+   ],
+   [
+    174.9972,
+    -39.8753
+   ],
+   [
+    174.8712,
+    -39.8222
+   ],
+   [
+    174.7424,
+    -39.8108
+   ],
+   [
+    174.6426,
+    -39.7636
+   ],
+   [
+    174.5873,
+    -39.7735
+   ],
+   [
+    174.4918,
+    -39.7444
+   ],
+   [
+    174.4751,
+    -39.7571
+   ],
+   [
+    174.3769,
+    -39.6311
+   ],
+   [
+    174.2837,
+    -39.5894
+   ],
+   [
+    174.2668,
+    -39.5113
+   ],
+   [
+    174.3014,
+    -39.4714
+   ],
+   [
+    174.2968,
+    -39.3611
+   ],
+   [
+    174.2073,
+    -39.1561
+   ],
+   [
+    174.1221,
+    -39.1324
+   ],
+   [
+    174.0806,
+    -39.0578
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 21539,
+    "duration_s": 1217,
+    "from": "Wellington",
+    "to": "Porirua"
+   },
+   {
+    "distance_m": 35506,
+    "duration_s": 1682,
+    "from": "Porirua",
+    "to": "Paraparaumu"
+   },
+   {
+    "distance_m": 23797,
+    "duration_s": 1285,
+    "from": "Paraparaumu",
+    "to": "Otaki"
+   },
+   {
+    "distance_m": 21055,
+    "duration_s": 1324,
+    "from": "Otaki",
+    "to": "Levin"
+   },
+   {
+    "distance_m": 99894,
+    "duration_s": 4984,
+    "from": "Levin",
+    "to": "Whanganui"
+   },
+   {
+    "distance_m": 89009,
+    "duration_s": 4478,
+    "from": "Whanganui",
+    "to": "Hawera"
+   },
+   {
+    "distance_m": 69664,
+    "duration_s": 3820,
+    "from": "Hawera",
+    "to": "New Plymouth"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "wellington-and-new-plymouth",
+ "source_hash": "760d0bfc8a143e40",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Wellington, Wellington City, Wellington, 6011, New Zealand",
+  "label": "Wellington",
+  "lat": -41.2888,
+  "lon": 174.77721,
+  "name": "Wellington",
+  "osm": {
+   "id": 204648,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Wellington",
+   "detour_m": 4687,
+   "geocoded_as": "Porirua, Porirua City, Wellington, 5240, New Zealand",
+   "lat": -41.13542,
+   "lon": 174.83978,
+   "name": "Porirua",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 57805233,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A harbour city just north of Wellington."
+  },
+  {
+   "area": "Wellington",
+   "detour_m": 1201,
+   "geocoded_as": "Paraparaumu, Kāpiti Coast District, Wellington, 5032, New Zealand",
+   "lat": -40.91446,
+   "lon": 175.0062,
+   "name": "Paraparaumu",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 178430759,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A Kapiti Coast town with beaches and shops."
+  },
+  {
+   "area": "Wellington",
+   "detour_m": 1585,
+   "geocoded_as": "Ōtaki, Kāpiti Coast District, Wellington, 5512, New Zealand",
+   "lat": -40.75854,
+   "lon": 175.14702,
+   "name": "Otaki",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 178431340,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A Kapiti Coast town known for its cafes and markets."
+  },
+  {
+   "area": "Manawatū-Whanganui",
+   "detour_m": 235,
+   "geocoded_as": "Levin, Horowhenua District, Manawatū-Whanganui, 5510, New Zealand",
+   "lat": -40.62182,
+   "lon": 175.28659,
+   "name": "Levin",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 57843878,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town in the Horowhenua district."
+  },
+  {
+   "area": "Manawatū-Whanganui",
+   "detour_m": 15,
+   "geocoded_as": "Whanganui, Whanganui District, Manawatū-Whanganui, 4500, New Zealand",
+   "lat": -39.93249,
+   "lon": 175.05193,
+   "name": "Whanganui",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 60023047,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A riverside city with galleries and a riverfront walk."
+  },
+  {
+   "area": "Taranaki",
+   "detour_m": 299,
+   "geocoded_as": "Hāwera, South Taranaki District, Taranaki, 4610, New Zealand",
+   "lat": -39.58935,
+   "lon": 174.28372,
+   "name": "Hawera",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 71293386,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A South Taranaki town with a water tower and dairy country around it."
+  }
+ ],
+ "suggested_page": "wellington-to-new-plymouth-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Wellington and New Plymouth | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:22:31+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:22:37+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

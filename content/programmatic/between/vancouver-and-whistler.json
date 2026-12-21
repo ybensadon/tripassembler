@@ -1,0 +1,391 @@
+{
+ "best_season": "December to March is ski season. June to September is best for hiking and mountain biking.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "end": {
+  "country_code": "ca",
+  "geocoded_as": "Whistler, Squamish-Lillooet Regional District, British Columbia, Canada",
+  "label": "Whistler",
+  "lat": 50.11719,
+  "lon": -122.9543,
+  "name": "Whistler",
+  "osm": {
+   "id": 7858397,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Vancouver, good stops are West Vancouver, Horseshoe Bay, Lions Bay, Britannia Beach, Squamish and Brackendale. West Vancouver comes first: a municipality across the Lions Gate Bridge from downtown.",
+   "question": "What are the best stops between Vancouver and Whistler?"
+  },
+  {
+   "answer": "The most direct road route is about 124 km (77 mi), roughly 2 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 135 km (84 mi) and 2 h 30 min of driving.",
+   "question": "How long is the drive from Vancouver to Whistler?"
+  },
+  {
+   "answer": "On this route, Squamish is the stop closest to halfway, about 73 km (45 mi) from Vancouver by road.",
+   "question": "What is halfway between Vancouver and Whistler?"
+  },
+  {
+   "answer": "December to March is ski season. June to September is best for hiking and mountain biking.",
+   "question": "When is the best time to drive from Vancouver to Whistler?"
+  },
+  {
+   "answer": "Yes. Start from Vancouver, set Whistler as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Vancouver to Whistler road trip?"
+  }
+ ],
+ "h1": "Stops Between Vancouver and Whistler",
+ "intro": "Vancouver to Whistler follows the Sea-to-Sky Highway along Howe Sound and up into the Coast Mountains. It is a short, scenic drive.",
+ "kind": "between",
+ "meta_description": "Stops Between Vancouver and Whistler: West Vancouver, Horseshoe Bay, Lions Bay and more. About 135 km with every stop, each leg mapped with drive times.",
+ "path": "/between/vancouver-and-whistler",
+ "plan": {
+  "interests": "Road trip with stops: West Vancouver, Horseshoe Bay, Lions Bay, Britannia Beach",
+  "origin": "Vancouver",
+  "travel_mode": "drive",
+  "where": "Whistler"
+ },
+ "primary_query": "stops between vancouver and whistler",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 124484,
+  "direct_duration_s": 7504,
+  "distance_m": 134767,
+  "duration_s": 8917,
+  "geometry": [
+   [
+    -123.1139,
+    49.2611
+   ],
+   [
+    -123.1201,
+    49.2838
+   ],
+   [
+    -123.1453,
+    49.3041
+   ],
+   [
+    -123.1273,
+    49.3267
+   ],
+   [
+    -123.1595,
+    49.3314
+   ],
+   [
+    -123.1551,
+    49.3434
+   ],
+   [
+    -123.2519,
+    49.3517
+   ],
+   [
+    -123.2557,
+    49.3602
+   ],
+   [
+    -123.2751,
+    49.3622
+   ],
+   [
+    -123.2739,
+    49.3744
+   ],
+   [
+    -123.275,
+    49.369
+   ],
+   [
+    -123.2338,
+    49.4172
+   ],
+   [
+    -123.2356,
+    49.4587
+   ],
+   [
+    -123.2602,
+    49.5253
+   ],
+   [
+    -123.2342,
+    49.5526
+   ],
+   [
+    -123.2061,
+    49.6262
+   ],
+   [
+    -123.2127,
+    49.6411
+   ],
+   [
+    -123.1602,
+    49.6723
+   ],
+   [
+    -123.1453,
+    49.7044
+   ],
+   [
+    -123.1561,
+    49.6982
+   ],
+   [
+    -123.1453,
+    49.7044
+   ],
+   [
+    -123.1477,
+    49.7257
+   ],
+   [
+    -123.1347,
+    49.7339
+   ],
+   [
+    -123.1378,
+    49.7659
+   ],
+   [
+    -123.1499,
+    49.7667
+   ],
+   [
+    -123.1378,
+    49.7659
+   ],
+   [
+    -123.1214,
+    49.8109
+   ],
+   [
+    -123.1611,
+    49.8673
+   ],
+   [
+    -123.1678,
+    49.941
+   ],
+   [
+    -123.1233,
+    50.0154
+   ],
+   [
+    -123.1253,
+    50.0499
+   ],
+   [
+    -123.0858,
+    50.0778
+   ],
+   [
+    -122.9987,
+    50.09
+   ],
+   [
+    -122.9899,
+    50.1021
+   ],
+   [
+    -122.954,
+    50.1172
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 11951,
+    "duration_s": 1101,
+    "from": "Vancouver",
+    "to": "West Vancouver"
+   },
+   {
+    "distance_m": 13444,
+    "duration_s": 925,
+    "from": "West Vancouver",
+    "to": "Horseshoe Bay"
+   },
+   {
+    "distance_m": 12143,
+    "duration_s": 782,
+    "from": "Horseshoe Bay",
+    "to": "Lions Bay"
+   },
+   {
+    "distance_m": 21793,
+    "duration_s": 1453,
+    "from": "Lions Bay",
+    "to": "Britannia Beach"
+   },
+   {
+    "distance_m": 13497,
+    "duration_s": 971,
+    "from": "Britannia Beach",
+    "to": "Squamish"
+   },
+   {
+    "distance_m": 10076,
+    "duration_s": 790,
+    "from": "Squamish",
+    "to": "Brackendale"
+   },
+   {
+    "distance_m": 51864,
+    "duration_s": 2894,
+    "from": "Brackendale",
+    "to": "Whistler"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "vancouver-and-whistler",
+ "source_hash": "09cacd6a31957e0c",
+ "start": {
+  "country_code": "ca",
+  "geocoded_as": "Vancouver, Metro Vancouver Regional District, British Columbia, Canada",
+  "label": "Vancouver",
+  "lat": 49.26087,
+  "lon": -123.11395,
+  "name": "Vancouver",
+  "osm": {
+   "id": 1852574,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "British Columbia",
+   "detour_m": 1048,
+   "geocoded_as": "West Vancouver, Metro Vancouver Regional District, British Columbia, Canada",
+   "lat": 49.33112,
+   "lon": -123.15948,
+   "name": "West Vancouver",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 1524231,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A municipality across the Lions Gate Bridge from downtown."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 2372,
+   "geocoded_as": "Horseshoe Bay, West Vancouver, Metro Vancouver Regional District, British Columbia, V7W 2G9, Canada",
+   "lat": 49.37444,
+   "lon": -123.27392,
+   "name": "Horseshoe Bay",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 3928036719,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "why": "A ferry terminal village at the start of the Sea-to-Sky Highway."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 71,
+   "geocoded_as": "Lions Bay, Metro Vancouver Regional District, British Columbia, V0N 2E0, Canada",
+   "lat": 49.45875,
+   "lon": -123.23533,
+   "name": "Lions Bay",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 7873809,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small village on Howe Sound."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 1908,
+   "geocoded_as": "Britannia Beach, Area D (Elaho/Garibaldi), Squamish-Lillooet Regional District, British Columbia, V8B 1E7, Canada",
+   "lat": 49.62639,
+   "lon": -123.20601,
+   "name": "Britannia Beach",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 52553894,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A former mining village with a mining museum."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 2529,
+   "geocoded_as": "Squamish, Squamish-Lillooet Regional District, British Columbia, Canada",
+   "lat": 49.69807,
+   "lon": -123.15586,
+   "name": "Squamish",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2238688,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on Howe Sound, known for climbing and outdoor sports."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 2354,
+   "geocoded_as": "Brackendale, Area D (Elaho/Garibaldi), Squamish-Lillooet Regional District, British Columbia, V0N 1T0, Canada",
+   "lat": 49.76667,
+   "lon": -123.15,
+   "name": "Brackendale",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 52553898,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "why": "A Squamish neighbourhood known for wintering bald eagles."
+  }
+ ],
+ "suggested_page": "vancouver-to-whistler-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Vancouver and Whistler | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:26:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:26:42+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

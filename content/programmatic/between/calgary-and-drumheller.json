@@ -1,0 +1,391 @@
+{
+ "best_season": "May to September is best for walking the badlands. Winter is cold, with snow possible.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "end": {
+  "country_code": "ca",
+  "geocoded_as": "Drumheller, Alberta, Canada",
+  "label": "Drumheller",
+  "lat": 51.4016,
+  "lon": -112.61852,
+  "name": "Drumheller",
+  "osm": {
+   "id": 6633892,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Calgary, good stops are Strathmore, Rockyford, Standard, Carbon, Rosebud and East Coulee. Strathmore comes first: a town east of Calgary on the Trans-Canada Highway.",
+   "question": "What are the best stops between Calgary and Drumheller?"
+  },
+  {
+   "answer": "The most direct road route is about 140 km (87 mi), roughly 1 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 275 km (171 mi) and 4 h 05 min of driving.",
+   "question": "How long is the drive from Calgary to Drumheller?"
+  },
+  {
+   "answer": "On this route, Standard is the stop closest to halfway, about 118 km (73 mi) from Calgary by road.",
+   "question": "What is halfway between Calgary and Drumheller?"
+  },
+  {
+   "answer": "May to September is best for walking the badlands. Winter is cold, with snow possible.",
+   "question": "When is the best time to drive from Calgary to Drumheller?"
+  },
+  {
+   "answer": "Yes. Start from Calgary, set Drumheller as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Calgary to Drumheller road trip?"
+  }
+ ],
+ "h1": "Stops Between Calgary and Drumheller",
+ "intro": "Calgary to Drumheller is a short drive east across the prairies into the Alberta badlands, home to dinosaur fossils and hoodoos. It works well as a day trip.",
+ "kind": "between",
+ "meta_description": "Stops Between Calgary and Drumheller: Strathmore, Rockyford, Standard and more. About 275 km with every stop, each leg mapped with drive times.",
+ "path": "/between/calgary-and-drumheller",
+ "plan": {
+  "interests": "Road trip with stops: Strathmore, Rockyford, Standard, Carbon",
+  "origin": "Calgary",
+  "travel_mode": "drive",
+  "where": "Drumheller"
+ },
+ "primary_query": "stops between calgary and drumheller",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 140052,
+  "direct_duration_s": 6649,
+  "distance_m": 275119,
+  "duration_s": 14692,
+  "geometry": [
+   [
+    -114.0581,
+    51.0456
+   ],
+   [
+    -114.0498,
+    51.0503
+   ],
+   [
+    -113.9978,
+    51.0456
+   ],
+   [
+    -113.9815,
+    51.0523
+   ],
+   [
+    -113.9779,
+    51.0667
+   ],
+   [
+    -113.8299,
+    51.0667
+   ],
+   [
+    -113.8151,
+    51.0629
+   ],
+   [
+    -113.7976,
+    51.0376
+   ],
+   [
+    -113.4002,
+    51.0377
+   ],
+   [
+    -113.3924,
+    51.0443
+   ],
+   [
+    -113.3887,
+    51.0377
+   ],
+   [
+    -113.1445,
+    51.0376
+   ],
+   [
+    -113.1411,
+    51.2339
+   ],
+   [
+    -113.1445,
+    51.1834
+   ],
+   [
+    -112.9817,
+    51.1834
+   ],
+   [
+    -112.981,
+    51.1121
+   ],
+   [
+    -112.9817,
+    51.1834
+   ],
+   [
+    -113.1445,
+    51.1834
+   ],
+   [
+    -113.1393,
+    51.4822
+   ],
+   [
+    -113.1516,
+    51.4857
+   ],
+   [
+    -113.1394,
+    51.4824
+   ],
+   [
+    -113.1461,
+    51.3869
+   ],
+   [
+    -112.9702,
+    51.387
+   ],
+   [
+    -112.9503,
+    51.3
+   ],
+   [
+    -112.9702,
+    51.387
+   ],
+   [
+    -112.901,
+    51.3885
+   ],
+   [
+    -112.8769,
+    51.4158
+   ],
+   [
+    -112.7305,
+    51.4165
+   ],
+   [
+    -112.6941,
+    51.4543
+   ],
+   [
+    -112.6229,
+    51.4101
+   ],
+   [
+    -112.529,
+    51.3763
+   ],
+   [
+    -112.4956,
+    51.3389
+   ],
+   [
+    -112.5313,
+    51.3775
+   ],
+   [
+    -112.6107,
+    51.4069
+   ],
+   [
+    -112.622,
+    51.4024
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 51729,
+    "duration_s": 2625,
+    "from": "Calgary",
+    "to": "Strathmore"
+   },
+   {
+    "distance_m": 40337,
+    "duration_s": 1999,
+    "from": "Strathmore",
+    "to": "Rockyford"
+   },
+   {
+    "distance_m": 25680,
+    "duration_s": 1460,
+    "from": "Rockyford",
+    "to": "Standard"
+   },
+   {
+    "distance_m": 54816,
+    "duration_s": 2865,
+    "from": "Standard",
+    "to": "Carbon"
+   },
+   {
+    "distance_m": 35320,
+    "duration_s": 1938,
+    "from": "Carbon",
+    "to": "Rosebud"
+   },
+   {
+    "distance_m": 54188,
+    "duration_s": 3021,
+    "from": "Rosebud",
+    "to": "East Coulee"
+   },
+   {
+    "distance_m": 13049,
+    "duration_s": 784,
+    "from": "East Coulee",
+    "to": "Drumheller"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "calgary-and-drumheller",
+ "source_hash": "4af1bd5647292e5e",
+ "start": {
+  "country_code": "ca",
+  "geocoded_as": "Calgary, Alberta, Canada",
+  "label": "Calgary",
+  "lat": 51.04561,
+  "lon": -114.05754,
+  "name": "Calgary",
+  "osm": {
+   "id": 3227127,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Alberta",
+   "detour_m": 6674,
+   "geocoded_as": "Strathmore, Alberta, Canada",
+   "lat": 51.04418,
+   "lon": -113.3926,
+   "name": "Strathmore",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 4263925,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town east of Calgary on the Trans-Canada Highway."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 11828,
+   "geocoded_as": "Rockyford, Wheatland County, Alberta, T0J 2R0, Canada",
+   "lat": 51.23405,
+   "lon": -113.14135,
+   "name": "Rockyford",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 5462577724,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A village in Wheatland County."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 5529,
+   "geocoded_as": "Village of Standard, Alberta, Canada",
+   "lat": 51.11245,
+   "lon": -112.98021,
+   "name": "Standard",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 21299291,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small village east of Strathmore."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 16156,
+   "geocoded_as": "Carbon, Alberta, T0M 0L0, Canada",
+   "lat": 51.48594,
+   "lon": -113.15163,
+   "name": "Carbon",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 10613318,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A village north-east of Calgary."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 8258,
+   "geocoded_as": "Rosebud, Wheatland County, Alberta, T0J 2T0, Canada",
+   "lat": 51.3,
+   "lon": -112.95,
+   "name": "Rosebud",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 51969696,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A hamlet in a river valley, known for its dinner theatre."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 26151,
+   "geocoded_as": "East Coulee, Drumheller, Alberta, T0J 1B0, Canada",
+   "lat": 51.33895,
+   "lon": -112.49565,
+   "name": "East Coulee",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 51969637,
+    "kind": "suburb",
+    "type": "node"
+   },
+   "why": "A former coal-mining hamlet in the Red Deer River valley."
+  }
+ ],
+ "suggested_page": "calgary-to-drumheller-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Calgary and Drumheller | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-21T14:22:16+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-21T14:22:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
