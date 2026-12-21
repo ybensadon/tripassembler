@@ -6779,12 +6779,47 @@ def render_not_found():
     return site_shell("Page not found | TripAssembler", body, overlay=True, robots="noindex")
 
 
+# Public HTML pages that set no Cache-Control of their own (hubs, destinations,
+# about, programmatic pages, ...). Short freshness plus stale-while-revalidate so
+# repeat visitors and crawlers can reuse a copy while it refreshes.
+_PUBLIC_PAGE_CACHE = "public, max-age=300, stale-while-revalidate=3600"
+_PUBLIC_PAGE_PREFIXES = (
+    "/between",
+    "/best-places",
+    "/where-to-stay",
+    "/places",
+    "/destinations",
+    "/pages/",
+)
+_PUBLIC_PAGE_PATHS = frozenset(
+    {"/", "/about", "/contact", "/privacy", "/flights", "/ai-trip-planner", "/itinerary-planner"}
+)
+
+
+def _is_public_page_path(path):
+    if path in _PUBLIC_PAGE_PATHS:
+        return True
+    return any(
+        path == prefix.rstrip("/") or path.startswith(prefix.rstrip("/") + "/")
+        for prefix in _PUBLIC_PAGE_PREFIXES
+    )
+
+
 @app.middleware("http")
 async def cache_headers(request, call_next):
     response = await call_next(request)
-    if response.status_code != 200:
+    if response.status_code != 200 or request.method not in {"GET", "HEAD"}:
         return response
     path = request.url.path
+    if (
+        "cache-control" not in response.headers
+        and "set-cookie" not in response.headers
+        and response.headers.get("content-type", "").startswith("text/html")
+        and _is_public_page_path(path)
+    ):
+        # Only pages that chose no policy. Private or noindex trip pages,
+        # /saved, /api/*, admin, and job pages keep the headers they set.
+        response.headers["Cache-Control"] = _PUBLIC_PAGE_CACHE
     if path in {"/styles.css", "/trip.css", "/site.css"} or (path.startswith("/pages/") and path not in {"/pages", "/pages/"}):
         # Trip HTML sets a short max-age itself because the saved/shared count is live.
         # A versioned stylesheet sets a longer Cache-Control itself.
@@ -9021,7 +9056,6 @@ _STATIC_CACHE = {"Cache-Control": "public, max-age=86400"}
 _ICON_FILES = {
     "favicon.ico": "image/x-icon",
     "apple-touch-icon.png": "image/png",
-    "og-share.png": "image/png",
     "logo-512.png": "image/png",
     "icon-192.png": "image/png",
     "icon-512.png": "image/png",
@@ -9049,9 +9083,20 @@ async def apple_touch_icon():
     return _static_asset("apple-touch-icon.png")
 
 
+# The share card is a 1200x630 photo. As a JPEG it is ~147 KB instead of ~981 KB
+# as a PNG. The /og-share.png URL stays the same because every og:image and
+# twitter:image tag, and links shared elsewhere, point at it; the Content-Type
+# (image/jpeg) tells clients the real format.
+OG_SHARE_FILE = "og-share.jpg"
+
+
 @app.get("/og-share.png")
-async def og_share_png():
-    return _static_asset("og-share.png")
+@app.get("/og-share.jpg")
+async def og_share_image():
+    path = os.path.join(STATIC_DIR, OG_SHARE_FILE)
+    if not os.path.isfile(path) or not _inside(path, STATIC_DIR):
+        return HTMLResponse(render_not_found(), status_code=404)
+    return FileResponse(path, media_type="image/jpeg", headers=_STATIC_CACHE)
 
 
 @app.get("/logo-512.png")
