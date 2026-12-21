@@ -126,6 +126,24 @@ ASSEMBLY = {
 }
 
 
+def _jpeg_size(body):
+    """(width, height) from the first SOF marker of a JPEG."""
+    i = 2
+    while i + 9 < len(body):
+        if body[i] != 0xFF:
+            i += 1
+            continue
+        marker = body[i + 1]
+        if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
+            i += 2
+            continue
+        length = int.from_bytes(body[i + 2:i + 4], "big")
+        if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+            return int.from_bytes(body[i + 7:i + 9], "big"), int.from_bytes(body[i + 5:i + 7], "big")
+        i += 2 + length
+    raise AssertionError("no JPEG SOF marker")
+
+
 class _Msg:
     def __init__(self, content):
         self.content = content
@@ -2112,13 +2130,10 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("/logo-512.png", home.text)
         image = self.client.get("/og-share.png")
         self.assertEqual(image.status_code, 200)
-        self.assertEqual(image.headers["content-type"], "image/png")
-        self.assertTrue(image.content.startswith(b"\x89PNG"))
-        # 1200x630 PNG: IHDR width and height are the first two big-endian ints after the header.
-        self.assertGreater(len(image.content), 24)
-        width = int.from_bytes(image.content[16:20], "big")
-        height = int.from_bytes(image.content[20:24], "big")
-        self.assertEqual((width, height), (1200, 630))
+        # The share card is served as a JPEG (same /og-share.png URL) to save bandwidth.
+        self.assertEqual(image.headers["content-type"], "image/jpeg")
+        self.assertTrue(image.content.startswith(b"\xff\xd8\xff"))
+        self.assertEqual(_jpeg_size(image.content), (1200, 630))
 
 
     def _png_size(self, body):
