@@ -137,16 +137,17 @@ class RelatedFillTests(unittest.TestCase):
         links = [p for p, _ in programmatic.related(page)]
         self.assertLessEqual(len(links), programmatic.RELATED_CAP)
         # Every related link must be a nearby US route: the US route hub, a route sharing an endpoint
-        # (within 20 km), or a route within RELATED_NEAR_KM (600 km) by stored endpoints. This is a
-        # property check, so later batches can add or reorder nearby routes without breaking it.
+        # (within 20 km), or a route within RELATED_NEAR_KM (600 km) by stored endpoints. Once two
+        # US best-places lists exist, the US best-places country hub is also a ranked related link.
+        # This is a property check, so later batches can add or reorder nearby routes without breaking it.
         source = programmatic.page_points(page, endpoints_only=True)
         ends = [page.get("start") or {}, page.get("end") or {}]
 
         def is_nearby_us_route(path):
             target = self.targets[path]
             hub = target.get("hub")
-            if (path.startswith("/between/") and hub is not None
-                    and hub.get("type") == "country" and hub.get("country") == "United States"):
+            if (hub is not None and hub.get("type") == "country" and hub.get("country") == "United States"
+                    and path in ("/between/united-states", "/best-places/united-states")):
                 return True
             other = target.get("page")
             if other is not None and other.get("kind") == "between":

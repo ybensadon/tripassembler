@@ -1,0 +1,119 @@
+# Follow-up to daily batch 2026-12-23: stay guides whose CSV slugs missed the where-to-stay -(for|with)- rule, plus Colorado skiing.
+# Stay keys use {destination}-for-{criterion}, matching existing pages such as mauritius-for-snorkeling and dubai-with-kids.
+# Every topic is a real autocomplete query from the daily CSV. Blurbs are AI-drafted from general knowledge; places must pass the geocoder gate.
+
+== where-to-stay-in-amalfi-coast-for-without-a-car
+query: where to stay in amalfi coast without a car
+source: autocomplete
+destination: Amalfi Coast
+country: Italy
+area: Amalfi Coast
+criteria: without-a-car
+h1: Where to Stay in Amalfi Coast without a Car
+cc: it
+region: Amalfi Coast
+noun: a trip without a car
+label: without a car
+season: April to June and September to October are milder for walking and ferries. July and August are hottest and busiest, and winter ferry service is thinner.
+intro: The Amalfi Coast is a string of cliff towns linked by the SS163 road, local buses and seasonal ferries. Without a car, pick a base on that corridor so beaches, harbours and the next town stay reachable on foot or by boat.
+- Sorrento {Sorrento, Italy} :: The usual rail and ferry gateway, with a walkable centre, a harbour and boats toward Capri and the coast.
+- Positano {Positano, Italy} :: A steep village of stairs and lanes above the beach, served by ferries and the coastal road.
+- Amalfi {Amalfi, Italy} :: The historic harbour town at the centre of the coast, with buses inland to Ravello and ferries along the shore.
+- Praiano {Praiano, Italy} :: A quieter village between Positano and Amalfi, with coastal paths and bus stops on the main road.
+- Maiori {Maiori, Italy} :: A flatter seafront town with a long beach and easier walking than the cliff villages.
+- Minori {Minori, Italy} :: A small harbour town next to Maiori, linked by a short coastal path and local buses.
+- Cetara {Cetara, Italy} :: A fishing village east of Amalfi with a harbour and a stop on the coastal road.
+- Vietri sul Mare {Vietri sul Mare, Italy} :: The eastern gateway town, close to Salerno, with ceramics workshops and coastal transport links.
+
+== where-to-stay-in-madeira-for-without-a-car
+query: where to stay in madeira without a car
+source: autocomplete
+destination: Madeira
+country: Portugal
+area: Madeira
+criteria: without-a-car
+h1: Where to Stay in Madeira without a Car
+cc: pt
+region: Madeira
+noun: a trip without a car
+label: without a car
+season: April to October is warmer for levada walks and the coast. Winter is milder than mainland Europe but wetter in the mountains, and sea fog can sit on the north shore.
+intro: Madeira is a steep island of coastal towns, levada paths and mountain roads. Without a car, stay where buses, the Funchal seafront and organised walks already meet, then day-trip rather than changing bases.
+- Funchal {Funchal, Madeira} :: The capital and main bus hub, with a seafront promenade, the old town and boats along the south coast.
+- Camara de Lobos {Câmara de Lobos, Madeira} :: A fishing village just west of Funchal, reached by local bus along the coast road.
+- Canico {Caniço, Madeira} :: A south-coast town east of Funchal with hotels, a seafront and bus links into the capital.
+- Santa Cruz {Santa Cruz, Madeira} :: The town beside the airport, useful for a late arrival and connected to Funchal by bus.
+- Machico {Machico, Madeira} :: A bay town on the east coast with a sandy beach and buses toward the airport and Funchal.
+- Ribeira Brava {Ribeira Brava, Madeira} :: A south-west town at a valley mouth, a bus hub for inland villages and the west coast.
+- Santana {Santana, Madeira} :: A north-coast town known for traditional houses, reached by bus across the mountains from Funchal.
+- Porto Moniz {Porto Moniz, Madeira} :: A north-west village with natural lava pools, at the end of the coastal bus route.
+
+== where-to-stay-in-malta-for-without-a-car
+query: where to stay in malta without a car
+also: where to stay in malta without car
+source: autocomplete
+destination: Malta
+country: Malta
+area: Malta
+criteria: without-a-car
+h1: Where to Stay in Malta without a Car
+cc: mt
+region: Malta
+noun: a trip without a car
+label: without a car
+season: April to June and September to October are warm without the peak summer heat. July and August are hottest, and winter is mild with more rain and wind.
+intro: Malta is small, and most visitors use buses, ferries and walking rather than a car. Stay in a town on the harbour or north-coast bus network so Valletta, beaches and Gozo boats stay practical without driving.
+- Valletta {Valletta, Malta} :: The capital peninsula, walkable end to end, with the main bus terminus just outside the city gate.
+- Sliema {Sliema, Malta} :: A harbour town with a seafront promenade, frequent buses and ferries across to Valletta.
+- St Julian's {San Giljan, Malta} :: A busy bay next to Sliema, with hotels, restaurants and buses along the coast road.
+- Bugibba {Bugibba, Malta} :: A north-coast resort area with a promenade and buses toward Mellieha and Valletta.
+- Mellieha {Mellieħa, Malta} :: A hill town above Mellieha Bay, with buses to the sandy north beaches.
+- Mdina {Mdina, Malta} :: The silent walled city inland, reached by bus from Valletta and nearby Rabat.
+- Marsaskala {Marsaskala, Malta} :: A south-east bay town with a waterfront and buses toward Valletta.
+- Victoria {Victoria, Gozo} :: Gozo's main town, reached by ferry from Cirkewwa and local buses across the island.
+
+== where-to-stay-in-dubai-for-budget
+query: where to stay in dubai on a budget
+source: autocomplete
+destination: Dubai
+country: United Arab Emirates
+area: Dubai
+criteria: budget
+h1: Where to Stay in Dubai on a Budget
+cc: ae
+region: Dubai
+season: November to March is the most comfortable time. Summer is very hot, so cheaper inland stays still need air-conditioning and shorter outdoor walks.
+intro: Dubai's lower-cost stays cluster in older creek-side districts and inland neighbourhoods on the metro, rather than on the beachfront. Pick a base with a metro or bus link so Downtown, the creek and the coast stay reachable without a taxi every trip.
+- Deira {Deira, Dubai} :: The older creek-side district with markets, budget hotels and metro and abra boat links.
+- Bur Dubai {Bur Dubai, Dubai} :: Across the creek from Deira, with heritage lanes, museums and metro stations.
+- Karama {Al Karama, Dubai} :: A dense residential district known for inexpensive restaurants and a short hop to Bur Dubai.
+- Satwa {Al Satwa, Dubai} :: An inland neighbourhood between the creek and Jumeirah, with simpler hotels and bus routes.
+- Al Barsha {Al Barsha, Dubai} :: An inland district near Mall of the Emirates, with metro access and mid-range hotels.
+- Al Nahda {Al Nahda, Dubai} :: A residential area on the Sharjah side of Dubai, with apartments and bus links into the city.
+- International City {International City, Dubai} :: A planned inland community with lower-cost apartments and buses toward the metro.
+- Discovery Gardens {Discovery Gardens, Dubai} :: An apartment district near Ibn Battuta, on the metro line toward the Marina and the airport.
+
+== best-places-to-visit-in-colorado-for-skiing
+query: best places to ski in colorado
+also: best ski resorts in colorado
+source: autocomplete
+tier: deferred
+destination: Colorado
+country: United States
+area: Colorado
+criteria: skiing
+h1: Best Places to Ski in Colorado
+cc: us
+region: Colorado
+season: December to April is the main ski season in the Rockies, with high resorts often staying open into April. Early season snow varies, and spring skiing is common in March.
+intro: Colorado's ski towns sit in the Rocky Mountains, from the Front Range valleys west of Denver to the high country around Aspen and Telluride. Bases range from walkable Victorian towns to purpose-built resort villages.
+- Aspen {Aspen, Colorado} :: A historic silver-mining town with several ski mountains and a walkable downtown.
+- Vail {Vail, Colorado} :: A large resort village in a Gore Range valley, known for long groomed runs.
+- Breckenridge {Breckenridge, Colorado} :: A former mining town with a Main Street and skiing on the peaks above.
+- Steamboat Springs {Steamboat Springs, Colorado} :: A ranch town in northern Colorado with a ski mountain and hot springs.
+- Telluride {Telluride, Colorado} :: A box-canyon town in the San Juan Mountains with a free gondola to Mountain Village.
+- Winter Park {Winter Park, Colorado} :: A Grand County resort town on the west side of the Continental Divide.
+- Crested Butte {Crested Butte, Colorado} :: A former coal town with a historic centre and skiing on Mount Crested Butte.
+- Keystone {Keystone, Colorado} :: A Summit County resort village beside a lake, close to other Front Range ski towns.
+- Beaver Creek {Beaver Creek, Colorado} :: A purpose-built resort village in the Vail Valley with ski-in lodging.
+- Snowmass Village {Snowmass Village, Colorado} :: A resort village next to Aspen, with skiing on a large mountain and shuttle links into town.
