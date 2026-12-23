@@ -1,0 +1,403 @@
+{
+ "best_season": "Spring and autumn are mild for driving. Winter can be cold around the Southern Tablelands, and summer days inland can be hot.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Canberra, District of Canberra Central, Australian Capital Territory, 2600, Australia",
+  "label": "Canberra",
+  "lat": -35.29759,
+  "lon": 149.10127,
+  "name": "Canberra",
+  "osm": {
+   "id": 21674637,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Melbourne, good stops are Seymour, Euroa, Benalla, Wangaratta, Albury and Holbrook. Seymour comes first: a Goulburn River town north of Melbourne with heritage railway history.",
+   "question": "What are the best stops between Melbourne and Canberra?"
+  },
+  {
+   "answer": "The most direct road route is about 660 km (410 mi), roughly 7 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 678 km (421 mi) and 8 h 35 min of driving.",
+   "question": "How long is the drive from Melbourne to Canberra?"
+  },
+  {
+   "answer": "On this route, Albury is the stop closest to halfway, about 331 km (206 mi) from Melbourne by road.",
+   "question": "What is halfway between Melbourne and Canberra?"
+  },
+  {
+   "answer": "Spring and autumn are mild for driving. Winter can be cold around the Southern Tablelands, and summer days inland can be hot.",
+   "question": "When is the best time to drive from Melbourne to Canberra?"
+  },
+  {
+   "answer": "Yes. Start from Melbourne, set Canberra as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Melbourne to Canberra road trip?"
+  }
+ ],
+ "h1": "Stops Between Melbourne and Canberra",
+ "intro": "Melbourne to Canberra follows the Hume Freeway north-east through regional Victoria and southern New South Wales before turning onto the Federal Highway. The corridor passes historic gold-rush and river towns.",
+ "kind": "between",
+ "meta_description": "Stops Between Melbourne and Canberra: Seymour, Euroa, Benalla and more. About 678 km with every stop, each leg mapped with drive times.",
+ "path": "/between/melbourne-and-canberra",
+ "plan": {
+  "interests": "Road trip with stops: Seymour, Euroa, Benalla, Wangaratta",
+  "origin": "Melbourne",
+  "travel_mode": "drive",
+  "where": "Canberra"
+ },
+ "primary_query": "stops between melbourne and canberra",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 660144,
+  "direct_duration_s": 28589,
+  "distance_m": 677993,
+  "duration_s": 30884,
+  "geometry": [
+   [
+    144.9632,
+    -37.8143
+   ],
+   [
+    144.915,
+    -37.699
+   ],
+   [
+    144.951,
+    -37.5044
+   ],
+   [
+    145.0529,
+    -37.3036
+   ],
+   [
+    145.1002,
+    -37.0309
+   ],
+   [
+    145.1359,
+    -37.0243
+   ],
+   [
+    145.2718,
+    -36.8785
+   ],
+   [
+    145.5907,
+    -36.7453
+   ],
+   [
+    145.5815,
+    -36.7721
+   ],
+   [
+    145.5414,
+    -36.7731
+   ],
+   [
+    145.6959,
+    -36.6536
+   ],
+   [
+    145.9834,
+    -36.5517
+   ],
+   [
+    146.2305,
+    -36.464
+   ],
+   [
+    146.3229,
+    -36.3562
+   ],
+   [
+    146.4844,
+    -36.1765
+   ],
+   [
+    146.6202,
+    -36.1574
+   ],
+   [
+    146.7384,
+    -36.0792
+   ],
+   [
+    146.8879,
+    -36.111
+   ],
+   [
+    146.9135,
+    -36.0738
+   ],
+   [
+    146.9739,
+    -36.0392
+   ],
+   [
+    147.0047,
+    -35.9276
+   ],
+   [
+    147.1527,
+    -35.9122
+   ],
+   [
+    147.3177,
+    -35.7149
+   ],
+   [
+    147.5265,
+    -35.5874
+   ],
+   [
+    147.6658,
+    -35.3859
+   ],
+   [
+    147.6495,
+    -35.3216
+   ],
+   [
+    147.8264,
+    -35.1792
+   ],
+   [
+    148.0646,
+    -35.1048
+   ],
+   [
+    148.1703,
+    -34.9098
+   ],
+   [
+    148.3272,
+    -34.8156
+   ],
+   [
+    148.6688,
+    -34.8196
+   ],
+   [
+    148.7612,
+    -34.7662
+   ],
+   [
+    148.9469,
+    -34.815
+   ],
+   [
+    149.0305,
+    -34.9626
+   ],
+   [
+    149.061,
+    -35.172
+   ],
+   [
+    149.1225,
+    -35.2254
+   ],
+   [
+    149.0702,
+    -35.2978
+   ],
+   [
+    149.1,
+    -35.2988
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 100059,
+    "duration_s": 5028,
+    "from": "Melbourne",
+    "to": "Seymour"
+   },
+   {
+    "distance_m": 62117,
+    "duration_s": 2673,
+    "from": "Seymour",
+    "to": "Euroa"
+   },
+   {
+    "distance_m": 55624,
+    "duration_s": 2484,
+    "from": "Euroa",
+    "to": "Benalla"
+   },
+   {
+    "distance_m": 40447,
+    "duration_s": 1983,
+    "from": "Benalla",
+    "to": "Wangaratta"
+   },
+   {
+    "distance_m": 73064,
+    "duration_s": 3455,
+    "from": "Wangaratta",
+    "to": "Albury"
+   },
+   {
+    "distance_m": 62801,
+    "duration_s": 2855,
+    "from": "Albury",
+    "to": "Holbrook"
+   },
+   {
+    "distance_m": 283880,
+    "duration_s": 12407,
+    "from": "Holbrook",
+    "to": "Canberra"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "melbourne-and-canberra",
+ "source_hash": "955b5f9e1d35fd0a",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Melbourne, Victoria, Australia",
+  "label": "Melbourne",
+  "lat": -37.81425,
+  "lon": 144.96317,
+  "name": "Melbourne",
+  "osm": {
+   "id": 4246124,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Victoria",
+   "detour_m": 3076,
+   "geocoded_as": "Seymour, Victoria, Australia",
+   "lat": -37.02415,
+   "lon": 145.13624,
+   "name": "Seymour",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 2454151,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Goulburn River town north of Melbourne with heritage railway history."
+  },
+  {
+   "area": "Victoria",
+   "detour_m": 14824,
+   "geocoded_as": "Euroa, Victoria, 3666, Australia",
+   "lat": -36.77329,
+   "lon": 145.58293,
+   "name": "Euroa",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 2530930,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A quiet country town near the Strathbogie Ranges with cafes and riverside parks."
+  },
+  {
+   "area": "Victoria",
+   "detour_m": 0,
+   "geocoded_as": "Benalla, Victoria, 3672, Australia",
+   "lat": -36.55176,
+   "lon": 145.98336,
+   "name": "Benalla",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2556986,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A regional town known for its botanical gardens, lake and street art."
+  },
+  {
+   "area": "Victoria",
+   "detour_m": 0,
+   "geocoded_as": "Wangaratta, Victoria, 3677, Australia",
+   "lat": -36.35643,
+   "lon": 146.32283,
+   "name": "Wangaratta",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2562060,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A regional hub near the King Valley wine region and Ovens River."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 1740,
+   "geocoded_as": "Albury, New South Wales, Australia",
+   "lat": -36.07377,
+   "lon": 146.91353,
+   "name": "Albury",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 5901440,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A border city on the Murray River paired with Wodonga."
+  },
+  {
+   "area": "New South Wales",
+   "detour_m": 0,
+   "geocoded_as": "Holbrook, New South Wales, Australia",
+   "lat": -35.715,
+   "lon": 147.31778,
+   "name": "Holbrook",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 5972812,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A highway town known for its full-size submarine park."
+  }
+ ],
+ "suggested_page": "melbourne-to-canberra-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Melbourne and Canberra | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:16:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:16:12+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

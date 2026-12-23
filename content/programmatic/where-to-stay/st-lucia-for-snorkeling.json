@@ -1,0 +1,183 @@
+{
+ "areas": [
+  {
+   "area": "Soufrière",
+   "geocoded_as": "Soufrière, Saint Lucia",
+   "lat": 13.85223,
+   "lon": -61.02383,
+   "name": "Soufriere",
+   "osm": {
+    "class": "boundary",
+    "id": 9303838,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The main base near the Pitons, close to Anse Chastanet and Sugar Beach marine reserves."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Marigot Bay, Anse La Raye, LC00 123, Saint Lucia",
+   "lat": 13.96723,
+   "lon": -61.02895,
+   "name": "Marigot Bay",
+   "osm": {
+    "class": "natural",
+    "id": 6333356162,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A sheltered west coast bay with calm water and boat access to southern reefs."
+  },
+  {
+   "area": "Gros Islet",
+   "geocoded_as": "Rodney Bay, Gros Islet, LC01 601, Saint Lucia",
+   "lat": 14.07483,
+   "lon": -60.95269,
+   "name": "Rodney Bay",
+   "osm": {
+    "class": "place",
+    "id": 3994580740,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A lively northern resort area with Reduit Beach and boat trips down the coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Gros Islet, Saint Lucia",
+   "lat": 14.08013,
+   "lon": -60.9525,
+   "name": "Gros Islet",
+   "osm": {
+    "class": "place",
+    "id": 9316447,
+    "kind": "village",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A northern coastal town near Pigeon Island National Park and clear shoreline reefs."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Anse La Raye, Saint Lucia",
+   "lat": 13.91466,
+   "lon": -61.00775,
+   "name": "Anse La Raye",
+   "osm": {
+    "class": "boundary",
+    "id": 9304002,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A quiet west coast fishing village between Marigot Bay and Soufrière."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Canaries, Saint Lucia",
+   "lat": 13.89507,
+   "lon": -61.02882,
+   "name": "Canaries",
+   "osm": {
+    "class": "boundary",
+    "id": 9333382,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A small coastal village south of Anse La Raye on the scenic west coast road."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Laborie, Saint Lucia",
+   "lat": 13.78964,
+   "lon": -61.00488,
+   "name": "Laborie",
+   "osm": {
+    "class": "boundary",
+    "id": 9303813,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A relaxed southern coastal village with a sheltered reef bay."
+  }
+ ],
+ "best_season": "December to April is the drier season with the calmest water visibility. June to November is wetter and brings hurricane season.",
+ "country": "Saint Lucia",
+ "country_codes": [
+  "lc"
+ ],
+ "criterion": "snorkeling",
+ "criterion_label": "for snorkeling",
+ "criterion_noun": "snorkeling",
+ "destination": "St Lucia",
+ "faqs": [
+  {
+   "answer": "For snorkeling, start with Soufriere: the main base near the Pitons, close to Anse Chastanet and Sugar Beach marine reserves. Other good areas are Marigot Bay, Rodney Bay, Gros Islet, Anse La Raye, Canaries and Laborie.",
+   "question": "What is the best area to stay in St Lucia for snorkeling?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 33 km (20 mi) apart, between Gros Islet and Laborie. Rodney Bay and Gros Islet are the closest pair, about 1 km apart.",
+   "question": "How far apart are these areas in St Lucia?"
+  },
+  {
+   "answer": "December to April is the drier season with the calmest water visibility. June to November is wetter and brings hurricane season.",
+   "question": "When is the best time to visit St Lucia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom St Lucia plan made for snorkeling, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to St Lucia?"
+  }
+ ],
+ "h1": "Where to Stay in St Lucia for Snorkeling",
+ "hotels": [],
+ "intro": "St Lucia's best snorkeling sits along the sheltered Caribbean west coast, especially inside the marine reserves around Soufrière and the Pitons.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in St Lucia for Snorkeling: Soufriere, Marigot Bay, Rodney Bay and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/st-lucia-for-snorkeling",
+ "plan": {
+  "where": "St Lucia, Saint Lucia"
+ },
+ "primary_query": "where to stay in st lucia for snorkeling",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "st-lucia-for-snorkeling",
+ "source_hash": "80cfa681cdcd9ff5",
+ "suggested_page": "where-to-stay-in-st-lucia-for-snorkeling",
+ "supporting_queries": [],
+ "title": "Where to Stay in St Lucia for Snorkeling | TripAssembler",
+ "verification": {
+  "area_count": 7,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:23:47+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   13.5060753,
+   14.2725,
+   -61.2855618,
+   -60.6640451
+  ],
+  "region_query": "St Lucia",
+  "status": "verified"
+ }
+}

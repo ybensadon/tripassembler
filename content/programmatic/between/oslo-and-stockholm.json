@@ -1,0 +1,412 @@
+{
+ "best_season": "May to September is mild with long daylight hours. Winter brings cold weather, snow and short days across inland Sweden.",
+ "country": "Norway",
+ "country_codes": [
+  "no",
+  "se"
+ ],
+ "end": {
+  "country_code": "se",
+  "geocoded_as": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+  "label": "Stockholm",
+  "lat": 59.32512,
+  "lon": 18.07109,
+  "name": "Stockholm",
+  "osm": {
+   "id": 25929985,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Oslo, good stops are Askim, Karlstad, Kristinehamn, Karlskoga, Orebro and Arboga. Askim comes first: a town in Indre Østfold south-east of Oslo along the E18.",
+   "question": "What are the best stops between Oslo and Stockholm?"
+  },
+  {
+   "answer": "The most direct road route is about 526 km (327 mi), roughly 7 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 532 km (331 mi) and 7 h 35 min of driving.",
+   "question": "How long is the drive from Oslo to Stockholm?"
+  },
+  {
+   "answer": "On this route, Kristinehamn is the stop closest to halfway, about 267 km (166 mi) from Oslo by road.",
+   "question": "What is halfway between Oslo and Stockholm?"
+  },
+  {
+   "answer": "May to September is mild with long daylight hours. Winter brings cold weather, snow and short days across inland Sweden.",
+   "question": "When is the best time to drive from Oslo to Stockholm?"
+  },
+  {
+   "answer": "Yes. Start from Oslo, set Stockholm as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Oslo to Stockholm road trip?"
+  }
+ ],
+ "h1": "Stops Between Oslo and Stockholm",
+ "intro": "Oslo to Stockholm follows the E18 east across the Norwegian-Swedish border, skirting the northern shores of Lake Vänern and Lake Mälaren.",
+ "kind": "between",
+ "meta_description": "Stops Between Oslo and Stockholm: Askim, Karlstad, Kristinehamn and more. About 532 km with every stop, each leg mapped with drive times.",
+ "path": "/between/oslo-and-stockholm",
+ "plan": {
+  "interests": "Road trip with stops: Askim, Karlstad, Kristinehamn, Karlskoga",
+  "origin": "Oslo",
+  "travel_mode": "drive",
+  "where": "Stockholm"
+ },
+ "primary_query": "stops between oslo and stockholm",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 525774,
+  "direct_duration_s": 25521,
+  "distance_m": 532289,
+  "duration_s": 27419,
+  "geometry": [
+   [
+    10.7385,
+    59.9135
+   ],
+   [
+    10.8033,
+    59.8986
+   ],
+   [
+    10.8467,
+    59.8202
+   ],
+   [
+    10.781,
+    59.7427
+   ],
+   [
+    10.8035,
+    59.6916
+   ],
+   [
+    10.9576,
+    59.6275
+   ],
+   [
+    11.1641,
+    59.5831
+   ],
+   [
+    11.5482,
+    59.5383
+   ],
+   [
+    11.6727,
+    59.4784
+   ],
+   [
+    11.8227,
+    59.5088
+   ],
+   [
+    11.9158,
+    59.497
+   ],
+   [
+    12.0756,
+    59.4453
+   ],
+   [
+    12.1309,
+    59.3954
+   ],
+   [
+    12.2871,
+    59.3581
+   ],
+   [
+    12.3378,
+    59.2981
+   ],
+   [
+    12.5638,
+    59.2558
+   ],
+   [
+    12.6804,
+    59.2761
+   ],
+   [
+    12.8141,
+    59.2477
+   ],
+   [
+    12.9645,
+    59.2551
+   ],
+   [
+    13.1577,
+    59.3703
+   ],
+   [
+    13.2798,
+    59.3926
+   ],
+   [
+    13.5014,
+    59.3811
+   ],
+   [
+    13.7321,
+    59.4172
+   ],
+   [
+    14.0709,
+    59.3541
+   ],
+   [
+    14.1108,
+    59.311
+   ],
+   [
+    14.516,
+    59.3293
+   ],
+   [
+    14.831,
+    59.252
+   ],
+   [
+    15.1314,
+    59.2395
+   ],
+   [
+    15.2154,
+    59.2751
+   ],
+   [
+    15.2682,
+    59.3066
+   ],
+   [
+    15.5226,
+    59.3312
+   ],
+   [
+    15.5895,
+    59.3722
+   ],
+   [
+    15.7709,
+    59.4138
+   ],
+   [
+    15.8396,
+    59.3942
+   ],
+   [
+    16.1661,
+    59.4182
+   ],
+   [
+    16.6796,
+    59.3687
+   ],
+   [
+    16.9506,
+    59.3683
+   ],
+   [
+    17.2006,
+    59.2308
+   ],
+   [
+    17.6287,
+    59.1762
+   ],
+   [
+    18.0713,
+    59.3252
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 58249,
+    "duration_s": 3363,
+    "from": "Oslo",
+    "to": "Askim"
+   },
+   {
+    "distance_m": 165559,
+    "duration_s": 8462,
+    "from": "Askim",
+    "to": "Karlstad"
+   },
+   {
+    "distance_m": 43202,
+    "duration_s": 2302,
+    "from": "Karlstad",
+    "to": "Kristinehamn"
+   },
+   {
+    "distance_m": 25380,
+    "duration_s": 1404,
+    "from": "Kristinehamn",
+    "to": "Karlskoga"
+   },
+   {
+    "distance_m": 47159,
+    "duration_s": 2476,
+    "from": "Karlskoga",
+    "to": "Orebro"
+   },
+   {
+    "distance_m": 43818,
+    "duration_s": 2281,
+    "from": "Orebro",
+    "to": "Arboga"
+   },
+   {
+    "distance_m": 148922,
+    "duration_s": 7132,
+    "from": "Arboga",
+    "to": "Stockholm"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "oslo-and-stockholm",
+ "source_hash": "679beb3825fa81ed",
+ "start": {
+  "country_code": "no",
+  "geocoded_as": "Oslo, Norway",
+  "label": "Oslo",
+  "lat": 59.91333,
+  "lon": 10.73897,
+  "name": "Oslo",
+  "osm": {
+   "id": 406091,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Østfold",
+   "detour_m": 2037,
+   "geocoded_as": "Askim, Indre Østfold, Østfold, 1830, Norway",
+   "lat": 59.58322,
+   "lon": 11.16419,
+   "name": "Askim",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 31264074,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town in Indre Østfold south-east of Oslo along the E18."
+  },
+  {
+   "area": "Värmland County",
+   "detour_m": 809,
+   "geocoded_as": "Karlstad, Karlstads kommun, Värmland County, 652 24, Sweden",
+   "lat": 59.38091,
+   "lon": 13.50276,
+   "name": "Karlstad",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 25975135,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A sunny Värmland city on the Klarälven river delta at the top of Lake Vänern."
+  },
+  {
+   "area": "Värmland County",
+   "detour_m": 3461,
+   "geocoded_as": "Kristinehamn, Kristinehamns kommun, Värmland County, 681 21, Sweden",
+   "lat": 59.31136,
+   "lon": 14.11176,
+   "name": "Kristinehamn",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 25869331,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A lakeside town on Lake Vänern with a harbour and archipelago views."
+  },
+  {
+   "area": "Örebro County",
+   "detour_m": 1511,
+   "geocoded_as": "Karlskoga, Karlskoga kommun, Örebro County, 691 32, Sweden",
+   "lat": 59.32917,
+   "lon": 14.51769,
+   "name": "Karlskoga",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 25597313,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A town in Örebro County associated with Alfred Nobel's estate at Björkborn."
+  },
+  {
+   "area": "Örebro County",
+   "detour_m": 306,
+   "geocoded_as": "Örebro, Örebro kommun, Örebro County, 703 61, Sweden",
+   "lat": 59.27473,
+   "lon": 15.21512,
+   "name": "Orebro",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 27593232,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "A historic city with a moated castle in the centre and an open-air wooden quarter."
+  },
+  {
+   "area": "Västmanland County",
+   "detour_m": 0,
+   "geocoded_as": "Arboga, Arboga kommun, Västmanland County, 732 30, Sweden",
+   "lat": 59.39419,
+   "lon": 15.83966,
+   "name": "Arboga",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 49871511,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A medieval town with timber buildings along the Arboga River."
+  }
+ ],
+ "suggested_page": "oslo-to-stockholm-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Oslo and Stockholm | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:20:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:20:34+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

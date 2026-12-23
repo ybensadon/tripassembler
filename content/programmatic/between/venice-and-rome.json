@@ -1,0 +1,403 @@
+{
+ "best_season": "April to June and September to October offer the best weather for city stops. Summer is hot across northern and central Italy.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "end": {
+  "country_code": "it",
+  "geocoded_as": "Rome, Roma Capitale, Lazio, Italy",
+  "label": "Rome",
+  "lat": 41.89332,
+  "lon": 12.48293,
+  "name": "Rome",
+  "osm": {
+   "id": 41485,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Venice, good stops are Padua, Ferrara, Bologna, Florence, Arezzo and Orvieto. Padua comes first: a historic university city west of Venice, home to the Scrovegni Chapel.",
+   "question": "What are the best stops between Venice and Rome?"
+  },
+  {
+   "answer": "The most direct road route is about 530 km (330 mi), roughly 5 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 626 km (389 mi) and 9 h of driving.",
+   "question": "How long is the drive from Venice to Rome?"
+  },
+  {
+   "answer": "On this route, Florence is the stop closest to halfway, about 317 km (197 mi) from Venice by road.",
+   "question": "What is halfway between Venice and Rome?"
+  },
+  {
+   "answer": "April to June and September to October offer the best weather for city stops. Summer is hot across northern and central Italy.",
+   "question": "When is the best time to drive from Venice to Rome?"
+  },
+  {
+   "answer": "Yes. Start from Venice, set Rome as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Venice to Rome road trip?"
+  }
+ ],
+ "h1": "Stops Between Venice and Rome",
+ "intro": "Venice to Rome runs south-west through the Veneto, Emilia-Romagna, Tuscany and Umbria, linking major Renaissance cities and hilltop towns along the A13 and A1.",
+ "kind": "between",
+ "meta_description": "Stops Between Venice and Rome: Padua, Ferrara, Bologna and more. About 626 km with every stop, each leg mapped with drive times.",
+ "path": "/between/venice-and-rome",
+ "plan": {
+  "interests": "Road trip with stops: Padua, Ferrara, Bologna, Florence",
+  "origin": "Venice",
+  "travel_mode": "drive",
+  "where": "Rome"
+ },
+ "primary_query": "stops between venice and rome",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 530311,
+  "direct_duration_s": 20208,
+  "distance_m": 626024,
+  "duration_s": 32268,
+  "geometry": [
+   [
+    12.3191,
+    45.4373
+   ],
+   [
+    12.2241,
+    45.4828
+   ],
+   [
+    11.8955,
+    45.3985
+   ],
+   [
+    11.7755,
+    45.2546
+   ],
+   [
+    11.7715,
+    45.1221
+   ],
+   [
+    11.5709,
+    44.9083
+   ],
+   [
+    11.5503,
+    44.7933
+   ],
+   [
+    11.8282,
+    44.766
+   ],
+   [
+    11.5508,
+    44.794
+   ],
+   [
+    11.3418,
+    44.4937
+   ],
+   [
+    11.2569,
+    44.4844
+   ],
+   [
+    11.2679,
+    44.3413
+   ],
+   [
+    11.1871,
+    44.2656
+   ],
+   [
+    11.1923,
+    44.1325
+   ],
+   [
+    11.2449,
+    44.0601
+   ],
+   [
+    11.1514,
+    43.813
+   ],
+   [
+    11.1651,
+    43.7713
+   ],
+   [
+    11.2578,
+    43.7706
+   ],
+   [
+    11.4426,
+    43.6891
+   ],
+   [
+    11.5597,
+    43.5467
+   ],
+   [
+    11.6525,
+    43.5693
+   ],
+   [
+    11.764,
+    43.5173
+   ],
+   [
+    11.85,
+    43.4865
+   ],
+   [
+    11.7571,
+    43.3948
+   ],
+   [
+    11.7715,
+    43.2502
+   ],
+   [
+    11.9581,
+    42.9309
+   ],
+   [
+    12.0379,
+    42.8602
+   ],
+   [
+    12.0503,
+    42.7718
+   ],
+   [
+    12.1499,
+    42.7141
+   ],
+   [
+    12.109,
+    42.7186
+   ],
+   [
+    12.2063,
+    42.6939
+   ],
+   [
+    12.2634,
+    42.5257
+   ],
+   [
+    12.416,
+    42.4471
+   ],
+   [
+    12.4996,
+    42.2909
+   ],
+   [
+    12.5913,
+    42.235
+   ],
+   [
+    12.6156,
+    42.1581
+   ],
+   [
+    12.4697,
+    41.9476
+   ],
+   [
+    12.4818,
+    41.8937
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 39998,
+    "duration_s": 2330,
+    "from": "Venice",
+    "to": "Padua"
+   },
+   {
+    "distance_m": 102779,
+    "duration_s": 5241,
+    "from": "Padua",
+    "to": "Ferrara"
+   },
+   {
+    "distance_m": 64975,
+    "duration_s": 4235,
+    "from": "Ferrara",
+    "to": "Bologna"
+   },
+   {
+    "distance_m": 108931,
+    "duration_s": 5387,
+    "from": "Bologna",
+    "to": "Florence"
+   },
+   {
+    "distance_m": 68145,
+    "duration_s": 4121,
+    "from": "Florence",
+    "to": "Arezzo"
+   },
+   {
+    "distance_m": 118087,
+    "duration_s": 5412,
+    "from": "Arezzo",
+    "to": "Orvieto"
+   },
+   {
+    "distance_m": 123109,
+    "duration_s": 5542,
+    "from": "Orvieto",
+    "to": "Rome"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "venice-and-rome",
+ "source_hash": "66c4f83145e51e3e",
+ "start": {
+  "country_code": "it",
+  "geocoded_as": "Venice, Venezia, Veneto, 30121-30176, Italy",
+  "label": "Venice",
+  "lat": 45.43719,
+  "lon": 12.33459,
+  "name": "Venice",
+  "osm": {
+   "id": 44741,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Veneto",
+   "detour_m": 2474,
+   "geocoded_as": "Padua, Province of Padua, Veneto, 35121-35143, Italy",
+   "lat": 45.39843,
+   "lon": 11.89568,
+   "name": "Padua",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 44836,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic university city west of Venice, home to the Scrovegni Chapel."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 50630,
+   "geocoded_as": "Ferrara, Emilia-Romagna, Italy",
+   "lat": 44.76676,
+   "lon": 11.82794,
+   "name": "Ferrara",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 43292,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A walled Renaissance city with a moated Este castle and wide cycling streets."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 4026,
+   "geocoded_as": "Bologna, Emilia-Romagna, Italy",
+   "lat": 44.49382,
+   "lon": 11.34263,
+   "name": "Bologna",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 43172,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lively food capital with medieval porticoes and piazzas."
+  },
+  {
+   "area": "Tuscany",
+   "detour_m": 5301,
+   "geocoded_as": "Florence, Tuscany, Italy",
+   "lat": 43.7698,
+   "lon": 11.25564,
+   "name": "Florence",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 42602,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Tuscany's capital, a natural midpoint for Renaissance art and architecture."
+  },
+  {
+   "area": "Tuscany",
+   "detour_m": 20562,
+   "geocoded_as": "Arezzo, Tuscany, Italy",
+   "lat": 43.51714,
+   "lon": 11.76393,
+   "name": "Arezzo",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 42366,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Tuscan hilltop city known for Piazza Grande and frescoes by Piero della Francesca."
+  },
+  {
+   "area": "Umbria",
+   "detour_m": 12720,
+   "geocoded_as": "Orvieto, Terni, Umbria, 05018, Italy",
+   "lat": 42.71862,
+   "lon": 12.10879,
+   "name": "Orvieto",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 42117,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An Umbrian town perched on volcanic rock with a dramatic Gothic cathedral."
+  }
+ ],
+ "suggested_page": "venice-to-rome-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Venice and Rome | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:19:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:19:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

@@ -1,0 +1,419 @@
+{
+ "best_season": "December to March is warmest for walking around Cradle Mountain. Winter brings snow, ice and short daylight hours in the highlands.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Cradle Mountain, Cradle Mount Summit Track, Cradle Mountain, Tasmania, 7306, Australia",
+  "label": "Cradle Mountain",
+  "lat": -41.68464,
+  "lon": 145.9513,
+  "name": "Cradle Mountain",
+  "osm": {
+   "id": 59141009,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Hobart, good stops are Kempton, Oatlands, Ross, Campbell Town, Perth and Deloraine. Kempton comes first: a small Midlands heritage village north of Hobart with sandstone buildings.",
+   "question": "What are the best stops between Hobart and Cradle Mountain?"
+  },
+  {
+   "answer": "The most direct road route is about 328 km (204 mi), roughly 4 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 333 km (207 mi) and 4 h 40 min of driving.",
+   "question": "How long is the drive from Hobart to Cradle Mountain?"
+  },
+  {
+   "answer": "On this route, Perth is the stop closest to halfway, about 182 km (113 mi) from Hobart by road.",
+   "question": "What is halfway between Hobart and Cradle Mountain?"
+  },
+  {
+   "answer": "December to March is warmest for walking around Cradle Mountain. Winter brings snow, ice and short daylight hours in the highlands.",
+   "question": "When is the best time to drive from Hobart to Cradle Mountain?"
+  },
+  {
+   "answer": "Yes. Start from Hobart, set Cradle Mountain as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Hobart to Cradle Mountain road trip?"
+  }
+ ],
+ "h1": "Stops Between Hobart and Cradle Mountain",
+ "intro": "Hobart to Cradle Mountain runs north through Tasmania's Midlands heritage highway before climbing west through the Central Highlands or via Deloraine and Sheffield.",
+ "kind": "between",
+ "meta_description": "Stops Between Hobart and Cradle Mountain: Kempton, Oatlands, Ross and more. About 333 km with every stop, each leg mapped with drive times.",
+ "path": "/between/hobart-and-cradle-mountain",
+ "plan": {
+  "interests": "Road trip with stops: Kempton, Oatlands, Ross, Campbell Town",
+  "origin": "Hobart",
+  "travel_mode": "drive",
+  "where": "Cradle Mountain"
+ },
+ "primary_query": "stops between hobart and cradle mountain",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 327952,
+  "direct_duration_s": 15496,
+  "distance_m": 333078,
+  "duration_s": 16685,
+  "geometry": [
+   [
+    147.3283,
+    -42.8826
+   ],
+   [
+    147.3014,
+    -42.8362
+   ],
+   [
+    147.2516,
+    -42.8143
+   ],
+   [
+    147.2259,
+    -42.7487
+   ],
+   [
+    147.2782,
+    -42.6872
+   ],
+   [
+    147.2229,
+    -42.6304
+   ],
+   [
+    147.229,
+    -42.5802
+   ],
+   [
+    147.1995,
+    -42.5292
+   ],
+   [
+    147.1834,
+    -42.4682
+   ],
+   [
+    147.257,
+    -42.4409
+   ],
+   [
+    147.2625,
+    -42.4049
+   ],
+   [
+    147.3307,
+    -42.373
+   ],
+   [
+    147.3446,
+    -42.3235
+   ],
+   [
+    147.3727,
+    -42.3018
+   ],
+   [
+    147.4108,
+    -42.2625
+   ],
+   [
+    147.3863,
+    -42.1799
+   ],
+   [
+    147.4929,
+    -42.0302
+   ],
+   [
+    147.4955,
+    -41.9284
+   ],
+   [
+    147.4464,
+    -41.8346
+   ],
+   [
+    147.3543,
+    -41.7636
+   ],
+   [
+    147.1728,
+    -41.5731
+   ],
+   [
+    147.1787,
+    -41.5828
+   ],
+   [
+    147.1168,
+    -41.5844
+   ],
+   [
+    147.047,
+    -41.5367
+   ],
+   [
+    146.9803,
+    -41.5534
+   ],
+   [
+    146.8457,
+    -41.5153
+   ],
+   [
+    146.6606,
+    -41.5247
+   ],
+   [
+    146.5338,
+    -41.4619
+   ],
+   [
+    146.5257,
+    -41.4191
+   ],
+   [
+    146.4907,
+    -41.3952
+   ],
+   [
+    146.4404,
+    -41.4122
+   ],
+   [
+    146.4029,
+    -41.3917
+   ],
+   [
+    146.3315,
+    -41.3847
+   ],
+   [
+    146.291,
+    -41.4312
+   ],
+   [
+    146.2573,
+    -41.4354
+   ],
+   [
+    146.2172,
+    -41.4694
+   ],
+   [
+    146.0956,
+    -41.475
+   ],
+   [
+    146.0612,
+    -41.5541
+   ],
+   [
+    145.977,
+    -41.5427
+   ],
+   [
+    145.9501,
+    -41.5564
+   ],
+   [
+    145.9289,
+    -41.5954
+   ],
+   [
+    145.9615,
+    -41.6499
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 48587,
+    "duration_s": 2555,
+    "from": "Hobart",
+    "to": "Kempton"
+   },
+   {
+    "distance_m": 35211,
+    "duration_s": 1575,
+    "from": "Kempton",
+    "to": "Oatlands"
+   },
+   {
+    "distance_m": 36580,
+    "duration_s": 1714,
+    "from": "Oatlands",
+    "to": "Ross"
+   },
+   {
+    "distance_m": 12018,
+    "duration_s": 678,
+    "from": "Ross",
+    "to": "Campbell Town"
+   },
+   {
+    "distance_m": 50026,
+    "duration_s": 2315,
+    "from": "Campbell Town",
+    "to": "Perth"
+   },
+   {
+    "distance_m": 50209,
+    "duration_s": 2328,
+    "from": "Perth",
+    "to": "Deloraine"
+   },
+   {
+    "distance_m": 100447,
+    "duration_s": 5521,
+    "from": "Deloraine",
+    "to": "Cradle Mountain"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "hobart-and-cradle-mountain",
+ "source_hash": "e651b1c2c52c287b",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Hobart, Tasmania, Australia",
+  "label": "Hobart",
+  "lat": -42.88251,
+  "lon": 147.32812,
+  "name": "Hobart",
+  "osm": {
+   "id": 10632745,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Tasmania",
+   "detour_m": 0,
+   "geocoded_as": "Kempton, Tasmania, Australia",
+   "lat": -42.52915,
+   "lon": 147.1996,
+   "name": "Kempton",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 10624826,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small Midlands heritage village north of Hobart with sandstone buildings."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 38,
+   "geocoded_as": "Oatlands, Tasmania, Australia",
+   "lat": -42.30187,
+   "lon": 147.37287,
+   "name": "Oatlands",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 10622291,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic Georgian town known for its sandstone cottages and Callington Mill."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 0,
+   "geocoded_as": "Ross, Tasmania, 7209, Australia",
+   "lat": -42.03017,
+   "lon": 147.49301,
+   "name": "Ross",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 10604251,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A quiet Midlands village with a 19th-century stone bridge and bakery."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 353,
+   "geocoded_as": "Campbell Town, Tasmania, 7210, Australia",
+   "lat": -41.92842,
+   "lon": 147.49588,
+   "name": "Campbell Town",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 10604273,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A highway stop on the Elizabeth River with historic convict-built red brick bridge."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 3158,
+   "geocoded_as": "Perth, Tasmania, 7300, Australia",
+   "lat": -41.57302,
+   "lon": 147.17198,
+   "name": "Perth",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 10604247,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on the South Esk River south of Launceston."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 1928,
+   "geocoded_as": "Deloraine, Tasmania, Australia",
+   "lat": -41.52509,
+   "lon": 146.65993,
+   "name": "Deloraine",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 10598716,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A riverside town in the Meander Valley known for crafts and galleries."
+  }
+ ],
+ "suggested_page": "hobart-to-cradle-mountain-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Hobart and Cradle Mountain | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:16:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:16:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

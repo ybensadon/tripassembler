@@ -1,0 +1,339 @@
+{
+ "best_season": "September to April is warm along the Garden Route. Winter is cooler and drier inland, with crisp mornings in the Karoo.",
+ "country": "South Africa",
+ "country_codes": [
+  "za"
+ ],
+ "end": {
+  "country_code": "za",
+  "geocoded_as": "Knysna, George, Western Cape, 6570, South Africa",
+  "label": "Knysna",
+  "lat": -34.03573,
+  "lon": 23.04848,
+  "name": "Knysna",
+  "osm": {
+   "id": 1490089707,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Johannesburg, good stops are Kroonstad, Bloemfontein, Colesberg, Graaff-Reinet, Aberdeen and Willowmore. Kroonstad comes first: a Free State town on the Vals River along the N1.",
+   "question": "Where should I stop on the drive from Johannesburg to Knysna?"
+  },
+  {
+   "answer": "The most direct road route is about 1,137 km (707 mi), roughly 13 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 1,143 km (710 mi) and 14 h 10 min of driving.",
+   "question": "How long is the drive from Johannesburg to Knysna?"
+  },
+  {
+   "answer": "On this route, Colesberg is the stop closest to halfway, about 623 km (387 mi) from Johannesburg by road.",
+   "question": "What is halfway between Johannesburg and Knysna?"
+  },
+  {
+   "answer": "September to April is warm along the Garden Route. Winter is cooler and drier inland, with crisp mornings in the Karoo.",
+   "question": "When is the best time to drive from Johannesburg to Knysna?"
+  },
+  {
+   "answer": "Yes. Start from Johannesburg, set Knysna as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Johannesburg to Knysna road trip?"
+  }
+ ],
+ "h1": "Johannesburg to Knysna Road Trip Stops",
+ "intro": "Johannesburg to Knysna runs south-west through the Free State and Karoo before crossing the Outeniqua Mountains onto the lush Garden Route coast.",
+ "kind": "between",
+ "meta_description": "Johannesburg to Knysna Road Trip Stops: Kroonstad, Bloemfontein, Colesberg and more. About 1,143 km with every stop, each leg mapped with drive times.",
+ "path": "/between/johannesburg-and-knysna",
+ "plan": {
+  "interests": "Road trip with stops: Kroonstad, Bloemfontein, Colesberg, Graaff-Reinet",
+  "origin": "Johannesburg",
+  "travel_mode": "drive",
+  "where": "Knysna"
+ },
+ "primary_query": "road trip from johannesburg to knysna",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 1137201,
+  "direct_duration_s": 49142,
+  "distance_m": 1143379,
+  "duration_s": 50866,
+  "geometry": [
+   [
+    28.0497,
+    -26.2046
+   ],
+   [
+    27.8172,
+    -26.4857
+   ],
+   [
+    27.2356,
+    -27.6533
+   ],
+   [
+    26.9786,
+    -28.5503
+   ],
+   [
+    26.6701,
+    -28.8143
+   ],
+   [
+    26.2827,
+    -28.9801
+   ],
+   [
+    26.2156,
+    -29.1164
+   ],
+   [
+    25.6709,
+    -30.4008
+   ],
+   [
+    25.5357,
+    -30.533
+   ],
+   [
+    25.0968,
+    -30.7212
+   ],
+   [
+    24.9542,
+    -31.0992
+   ],
+   [
+    24.9391,
+    -31.2749
+   ],
+   [
+    25.0344,
+    -31.379
+   ],
+   [
+    24.9591,
+    -31.7136
+   ],
+   [
+    24.6208,
+    -32.0378
+   ],
+   [
+    24.5348,
+    -32.2491
+   ],
+   [
+    24.0655,
+    -32.4769
+   ],
+   [
+    23.434,
+    -33.1254
+   ],
+   [
+    23.4883,
+    -33.2957
+   ],
+   [
+    23.128,
+    -33.6298
+   ],
+   [
+    23.1957,
+    -33.8467
+   ],
+   [
+    23.0486,
+    -34.0355
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 188052,
+    "duration_s": 7509,
+    "from": "Johannesburg",
+    "to": "Kroonstad"
+   },
+   {
+    "distance_m": 211697,
+    "duration_s": 8544,
+    "from": "Kroonstad",
+    "to": "Bloemfontein"
+   },
+   {
+    "distance_m": 223738,
+    "duration_s": 8800,
+    "from": "Bloemfontein",
+    "to": "Colesberg"
+   },
+   {
+    "distance_m": 200870,
+    "duration_s": 8784,
+    "from": "Colesberg",
+    "to": "Graaff-Reinet"
+   },
+   {
+    "distance_m": 55650,
+    "duration_s": 2284,
+    "from": "Graaff-Reinet",
+    "to": "Aberdeen"
+   },
+   {
+    "distance_m": 117514,
+    "duration_s": 5206,
+    "from": "Aberdeen",
+    "to": "Willowmore"
+   },
+   {
+    "distance_m": 145858,
+    "duration_s": 9740,
+    "from": "Willowmore",
+    "to": "Knysna"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "johannesburg-and-knysna",
+ "source_hash": "4fb696f7ed9c3668",
+ "start": {
+  "country_code": "za",
+  "geocoded_as": "Johannesburg, City of Johannesburg Metropolitan Municipality, Gauteng, 2001, South Africa",
+  "label": "Johannesburg",
+  "lat": -26.205,
+  "lon": 28.04972,
+  "name": "Johannesburg",
+  "osm": {
+   "id": 261833893,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Free State",
+   "detour_m": 4327,
+   "geocoded_as": "Kroonstad, Moqhaka Local Municipality, Fezile Dabi District Municipality, Free State, 1499, South Africa",
+   "lat": -27.65327,
+   "lon": 27.23551,
+   "name": "Kroonstad",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 35774037,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A Free State town on the Vals River along the N1."
+  },
+  {
+   "area": "Free State",
+   "detour_m": 0,
+   "geocoded_as": "Bloemfontein, Mangaung Metropolitan Municipality, Free State, 9310, South Africa",
+   "lat": -29.1164,
+   "lon": 26.2155,
+   "name": "Bloemfontein",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 26938845,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "The Free State capital and a natural halfway break on the drive south."
+  },
+  {
+   "area": "Northern Cape",
+   "detour_m": 1078,
+   "geocoded_as": "Colesberg, Umsobomvu Local Municipality, Pixley ka Seme District Municipality, Northern Cape, 9795, South Africa",
+   "lat": -30.72111,
+   "lon": 25.09667,
+   "name": "Colesberg",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 26929294,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A historic Karoo stopover town just south of the Orange River."
+  },
+  {
+   "area": "Eastern Cape",
+   "detour_m": 180,
+   "geocoded_as": "Robert Sobukwe Town, Camdeboo Local Municipality, Sarah Baartman District Municipality, Eastern Cape, 6281, South Africa",
+   "lat": -32.24918,
+   "lon": 24.53483,
+   "name": "Graaff-Reinet",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 30211701,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A Karoo heritage town surrounded by Camdeboo National Park and the Valley of Desolation."
+  },
+  {
+   "area": "Eastern Cape",
+   "detour_m": 85,
+   "geocoded_as": "Xamdeboo, Camdeboo Local Municipality, Sarah Baartman District Municipality, Eastern Cape, 6270, South Africa",
+   "lat": -32.47672,
+   "lon": 24.0658,
+   "name": "Aberdeen",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 46837481,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small Karoo town known for Victorian architecture along the N9."
+  },
+  {
+   "area": "Eastern Cape",
+   "detour_m": 773,
+   "geocoded_as": "Willowmore, Baviaans Local Municipality, Sarah Baartman District Municipality, Eastern Cape, 6445, South Africa",
+   "lat": -33.29533,
+   "lon": 23.4883,
+   "name": "Willowmore",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 46838156,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A quiet Karoo town at the western approach to the Baviaanskloof."
+  }
+ ],
+ "suggested_page": "johannesburg-to-knysna-road-trip",
+ "supporting_queries": [],
+ "title": "Johannesburg to Knysna Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:18:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:18:13+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
