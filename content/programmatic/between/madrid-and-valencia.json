@@ -1,0 +1,391 @@
+{
+ "best_season": "April to June and September to October are pleasant across both the central plateau and the Mediterranean coast. Mid-summer can be very hot inland.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "end": {
+  "country_code": "es",
+  "geocoded_as": "Valencia, Comarca de València, Valencia, Valencian Community, Spain",
+  "label": "Valencia",
+  "lat": 39.46971,
+  "lon": -0.37634,
+  "name": "Valencia",
+  "osm": {
+   "id": 344953,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Madrid, good stops are Arganda del Rey, Tarancon, Honrubia, Alarcon, Motilla del Palancar and Utiel. Arganda del Rey comes first: a town south-east of Madrid at the start of the A-3 corridor.",
+   "question": "What are the best stops between Madrid and Valencia?"
+  },
+  {
+   "answer": "The most direct road route is about 357 km (222 mi), roughly 4 h of driving without traffic or breaks. With every stop on this page it becomes about 361 km (224 mi) and 4 h 35 min of driving.",
+   "question": "How long is the drive from Madrid to Valencia?"
+  },
+  {
+   "answer": "On this route, Honrubia is the stop closest to halfway, about 170 km (106 mi) from Madrid by road.",
+   "question": "What is halfway between Madrid and Valencia?"
+  },
+  {
+   "answer": "April to June and September to October are pleasant across both the central plateau and the Mediterranean coast. Mid-summer can be very hot inland.",
+   "question": "When is the best time to drive from Madrid to Valencia?"
+  },
+  {
+   "answer": "Yes. Start from Madrid, set Valencia as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Madrid to Valencia road trip?"
+  }
+ ],
+ "h1": "Stops Between Madrid and Valencia",
+ "intro": "Madrid to Valencia follows the A-3 east across the high plains of Castile-La Mancha, passing historic fortress towns and wine country before descending to the Mediterranean.",
+ "kind": "between",
+ "meta_description": "Stops Between Madrid and Valencia: Arganda del Rey, Tarancon, Honrubia and more. About 361 km with every stop, each leg mapped with drive times.",
+ "path": "/between/madrid-and-valencia",
+ "plan": {
+  "interests": "Road trip with stops: Arganda del Rey, Tarancon, Honrubia, Alarcon",
+  "origin": "Madrid",
+  "travel_mode": "drive",
+  "where": "Valencia"
+ },
+ "primary_query": "stops between madrid and valencia",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 356651,
+  "direct_duration_s": 14430,
+  "distance_m": 361082,
+  "duration_s": 16579,
+  "geometry": [
+   [
+    -3.7037,
+    40.4176
+   ],
+   [
+    -3.6615,
+    40.4191
+   ],
+   [
+    -3.5123,
+    40.3178
+   ],
+   [
+    -3.4381,
+    40.3009
+   ],
+   [
+    -3.3964,
+    40.2666
+   ],
+   [
+    -3.3563,
+    40.2586
+   ],
+   [
+    -3.2898,
+    40.1695
+   ],
+   [
+    -3.1527,
+    40.121
+   ],
+   [
+    -3.0102,
+    40.0085
+   ],
+   [
+    -2.8071,
+    39.9152
+   ],
+   [
+    -2.7347,
+    39.9117
+   ],
+   [
+    -2.6901,
+    39.8888
+   ],
+   [
+    -2.5284,
+    39.8588
+   ],
+   [
+    -2.4273,
+    39.7881
+   ],
+   [
+    -2.4284,
+    39.7531
+   ],
+   [
+    -2.3709,
+    39.6603
+   ],
+   [
+    -2.2807,
+    39.6136
+   ],
+   [
+    -2.1592,
+    39.5637
+   ],
+   [
+    -2.0747,
+    39.5645
+   ],
+   [
+    -2.0865,
+    39.5462
+   ],
+   [
+    -2.0543,
+    39.5676
+   ],
+   [
+    -1.9117,
+    39.5634
+   ],
+   [
+    -1.9028,
+    39.5318
+   ],
+   [
+    -1.6583,
+    39.5081
+   ],
+   [
+    -1.5049,
+    39.5501
+   ],
+   [
+    -1.4112,
+    39.5255
+   ],
+   [
+    -1.205,
+    39.568
+   ],
+   [
+    -1.1724,
+    39.5322
+   ],
+   [
+    -1.0528,
+    39.4795
+   ],
+   [
+    -0.9345,
+    39.4509
+   ],
+   [
+    -0.8749,
+    39.4603
+   ],
+   [
+    -0.8072,
+    39.4291
+   ],
+   [
+    -0.6937,
+    39.4709
+   ],
+   [
+    -0.4578,
+    39.4816
+   ],
+   [
+    -0.3763,
+    39.4692
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 29740,
+    "duration_s": 1831,
+    "from": "Madrid",
+    "to": "Arganda del Rey"
+   },
+   {
+    "distance_m": 54800,
+    "duration_s": 2436,
+    "from": "Arganda del Rey",
+    "to": "Tarancon"
+   },
+   {
+    "distance_m": 85363,
+    "duration_s": 3448,
+    "from": "Tarancon",
+    "to": "Honrubia"
+   },
+   {
+    "distance_m": 23338,
+    "duration_s": 1333,
+    "from": "Honrubia",
+    "to": "Alarcon"
+   },
+   {
+    "distance_m": 17230,
+    "duration_s": 913,
+    "from": "Alarcon",
+    "to": "Motilla del Palancar"
+   },
+   {
+    "distance_m": 69419,
+    "duration_s": 3014,
+    "from": "Motilla del Palancar",
+    "to": "Utiel"
+   },
+   {
+    "distance_m": 81192,
+    "duration_s": 3605,
+    "from": "Utiel",
+    "to": "Valencia"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "madrid-and-valencia",
+ "source_hash": "03e3b6c7acbe0632",
+ "start": {
+  "country_code": "es",
+  "geocoded_as": "Madrid, Community of Madrid, Spain",
+  "label": "Madrid",
+  "lat": 40.41678,
+  "lon": -3.70351,
+  "name": "Madrid",
+  "osm": {
+   "id": 5326784,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Community of Madrid",
+   "detour_m": 596,
+   "geocoded_as": "Arganda del Rey, Community of Madrid, 28500, Spain",
+   "lat": 40.30079,
+   "lon": -3.43816,
+   "name": "Arganda del Rey",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 341635,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town south-east of Madrid at the start of the A-3 corridor."
+  },
+  {
+   "area": "Castile-La Mancha",
+   "detour_m": 1191,
+   "geocoded_as": "Tarancón, Cuenca, Castile-La Mancha, 16400, Spain",
+   "lat": 40.00861,
+   "lon": -3.01022,
+   "name": "Tarancon",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 344532,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Castilian town in Cuenca province with a historic old quarter."
+  },
+  {
+   "area": "Castile-La Mancha",
+   "detour_m": 1248,
+   "geocoded_as": "Honrubia, Cuenca, Castile-La Mancha, Spain",
+   "lat": 39.61353,
+   "lon": -2.28075,
+   "name": "Honrubia",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 346838,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A highway stop on the La Mancha plains near the Alarcón reservoir."
+  },
+  {
+   "area": "Castile-La Mancha",
+   "detour_m": 0,
+   "geocoded_as": "Alarcón, Cuenca, Castile-La Mancha, 16214, Spain",
+   "lat": 39.54624,
+   "lon": -2.08672,
+   "name": "Alarcon",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 340021,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A hilltop walled village wrapped in a bend of the Júcar River, with a medieval castle."
+  },
+  {
+   "area": "Castile-La Mancha",
+   "detour_m": 0,
+   "geocoded_as": "Motilla del Palancar, Cuenca, Castile-La Mancha, 16200, Spain",
+   "lat": 39.56333,
+   "lon": -1.91145,
+   "name": "Motilla del Palancar",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 342304,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small La Mancha town along the eastern approach toward Valencia."
+  },
+  {
+   "area": "Valencian Community",
+   "detour_m": 2513,
+   "geocoded_as": "Utiel, La Plana de Utiel-Requena, Valencia, Valencian Community, Spain",
+   "lat": 39.56808,
+   "lon": -1.20516,
+   "name": "Utiel",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 345965,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A wine town in the Utiel-Requena denomination with historic underground cellars."
+  }
+ ],
+ "suggested_page": "madrid-to-valencia-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Madrid and Valencia | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:18:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:18:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

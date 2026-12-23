@@ -1,0 +1,443 @@
+{
+ "best_season": "April to June and September to October are mild and comfortable. July and August are hot in the Po Valley and Tuscany.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "end": {
+  "country_code": "it",
+  "geocoded_as": "Florence, Tuscany, Italy",
+  "label": "Florence",
+  "lat": 43.7698,
+  "lon": 11.25564,
+  "name": "Florence",
+  "osm": {
+   "id": 42602,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Milan, good stops are Lodi, Piacenza, Fidenza, Parma, Reggio Emilia and Modena. Lodi comes first: a Lombard town south-east of Milan with a Renaissance cathedral square.",
+   "question": "What are the best stops between Milan and Florence?"
+  },
+  {
+   "answer": "The most direct road route is about 303 km (188 mi), roughly 3 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 419 km (260 mi) and 6 h 45 min of driving.",
+   "question": "How long is the drive from Milan to Florence?"
+  },
+  {
+   "answer": "On this route, Parma is the stop closest to halfway, about 178 km (111 mi) from Milan by road.",
+   "question": "What is halfway between Milan and Florence?"
+  },
+  {
+   "answer": "April to June and September to October are mild and comfortable. July and August are hot in the Po Valley and Tuscany.",
+   "question": "When is the best time to drive from Milan to Florence?"
+  },
+  {
+   "answer": "Yes. Start from Milan, set Florence as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Milan to Florence road trip?"
+  }
+ ],
+ "h1": "Stops Between Milan and Florence",
+ "intro": "Milan to Florence follows the A1 south-east through Emilia-Romagna's food cities before crossing the Apennines into Tuscany.",
+ "kind": "between",
+ "meta_description": "Stops Between Milan and Florence: Lodi, Piacenza, Fidenza and more. About 419 km with every stop, each leg mapped with drive times.",
+ "path": "/between/milan-and-florence",
+ "plan": {
+  "interests": "Road trip with stops: Lodi, Piacenza, Fidenza, Parma",
+  "origin": "Milan",
+  "travel_mode": "drive",
+  "where": "Florence"
+ },
+ "primary_query": "stops between milan and florence",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 302644,
+  "direct_duration_s": 11902,
+  "distance_m": 418958,
+  "duration_s": 24323,
+  "geometry": [
+   [
+    9.19,
+    45.4636
+   ],
+   [
+    9.2615,
+    45.4134
+   ],
+   [
+    9.2622,
+    45.3901
+   ],
+   [
+    9.3171,
+    45.3434
+   ],
+   [
+    9.4413,
+    45.2784
+   ],
+   [
+    9.5038,
+    45.2856
+   ],
+   [
+    9.4917,
+    45.2614
+   ],
+   [
+    9.5246,
+    45.2718
+   ],
+   [
+    9.5521,
+    45.1876
+   ],
+   [
+    9.6852,
+    45.1118
+   ],
+   [
+    9.7097,
+    45.0702
+   ],
+   [
+    9.6402,
+    44.8681
+   ],
+   [
+    9.6654,
+    44.8489
+   ],
+   [
+    9.6882,
+    44.8491
+   ],
+   [
+    9.7628,
+    44.907
+   ],
+   [
+    9.8158,
+    44.9082
+   ],
+   [
+    9.8297,
+    44.9289
+   ],
+   [
+    9.9355,
+    44.9143
+   ],
+   [
+    10.061,
+    44.8666
+   ],
+   [
+    10.2062,
+    44.8227
+   ],
+   [
+    10.1641,
+    44.7457
+   ],
+   [
+    10.098,
+    44.6952
+   ],
+   [
+    10.1651,
+    44.7466
+   ],
+   [
+    10.2314,
+    44.8653
+   ],
+   [
+    10.3541,
+    44.8358
+   ],
+   [
+    10.6301,
+    44.7285
+   ],
+   [
+    10.5928,
+    44.6092
+   ],
+   [
+    10.5953,
+    44.6229
+   ],
+   [
+    10.6175,
+    44.6183
+   ],
+   [
+    10.7393,
+    44.5819
+   ],
+   [
+    10.7605,
+    44.5613
+   ],
+   [
+    10.8953,
+    44.5298
+   ],
+   [
+    10.9361,
+    44.5386
+   ],
+   [
+    11.0518,
+    44.5046
+   ],
+   [
+    11.1471,
+    44.5315
+   ],
+   [
+    11.2552,
+    44.4872
+   ],
+   [
+    11.2807,
+    44.4554
+   ],
+   [
+    11.2485,
+    44.3865
+   ],
+   [
+    11.2676,
+    44.3404
+   ],
+   [
+    11.1872,
+    44.2663
+   ],
+   [
+    11.1923,
+    44.1325
+   ],
+   [
+    11.2449,
+    44.0601
+   ],
+   [
+    11.2111,
+    43.9915
+   ],
+   [
+    11.2229,
+    43.9295
+   ],
+   [
+    11.1514,
+    43.8241
+   ],
+   [
+    11.165,
+    43.7713
+   ],
+   [
+    11.2526,
+    43.7816
+   ],
+   [
+    11.2578,
+    43.7706
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 39094,
+    "duration_s": 2294,
+    "from": "Milan",
+    "to": "Lodi"
+   },
+   {
+    "distance_m": 65171,
+    "duration_s": 4256,
+    "from": "Lodi",
+    "to": "Piacenza"
+   },
+   {
+    "distance_m": 41563,
+    "duration_s": 3319,
+    "from": "Piacenza",
+    "to": "Fidenza"
+   },
+   {
+    "distance_m": 32135,
+    "duration_s": 1885,
+    "from": "Fidenza",
+    "to": "Parma"
+   },
+   {
+    "distance_m": 76356,
+    "duration_s": 3956,
+    "from": "Parma",
+    "to": "Reggio Emilia"
+   },
+   {
+    "distance_m": 33473,
+    "duration_s": 2602,
+    "from": "Reggio Emilia",
+    "to": "Modena"
+   },
+   {
+    "distance_m": 131166,
+    "duration_s": 6012,
+    "from": "Modena",
+    "to": "Florence"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "milan-and-florence",
+ "source_hash": "4beb133f3179aa6d",
+ "start": {
+  "country_code": "it",
+  "geocoded_as": "Milan, Rodano, Milan, Lombardy, Italy",
+  "label": "Milan",
+  "lat": 45.46419,
+  "lon": 9.18963,
+  "name": "Milan",
+  "osm": {
+   "id": 44915,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Lombardy",
+   "detour_m": 12129,
+   "geocoded_as": "Lodi, Lombardy, Italy",
+   "lat": 45.26131,
+   "lon": 9.49168,
+   "name": "Lodi",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 44181,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Lombard town south-east of Milan with a Renaissance cathedral square."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 39865,
+   "geocoded_as": "Piacenza, Emilia-Romagna, Italy",
+   "lat": 44.84764,
+   "lon": 9.66653,
+   "name": "Piacenza",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 43332,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic Po River city with Gothic palaces and quiet piazzas."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 9601,
+   "geocoded_as": "Fidenza, Parma, Emilia-Romagna, 43036, Italy",
+   "lat": 44.86652,
+   "lon": 10.06119,
+   "name": "Fidenza",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 43602,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small Emilia-Romagna town known for its Romanesque cathedral."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 48500,
+   "geocoded_as": "Parma, Emilia-Romagna, Italy",
+   "lat": 44.6952,
+   "lon": 10.09799,
+   "name": "Parma",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 43080,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A refined Emilia-Romagna city famous for Parmigiano-Reggiano, prosciutto and its baptistery."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 33781,
+   "geocoded_as": "Reggio Emilia, Emilia-Romagna, Italy",
+   "lat": 44.60867,
+   "lon": 10.59407,
+   "name": "Reggio Emilia",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 42965,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A walkable historic city between Parma and Modena."
+  },
+  {
+   "area": "Emilia-Romagna",
+   "detour_m": 15458,
+   "geocoded_as": "Modena, Emilia-Romagna, Italy",
+   "lat": 44.53847,
+   "lon": 10.93596,
+   "name": "Modena",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 42884,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A food and motoring city known for traditional balsamic vinegar and its UNESCO piazza."
+  }
+ ],
+ "suggested_page": "milan-to-florence-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Milan and Florence | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:19:28+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:19:33+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

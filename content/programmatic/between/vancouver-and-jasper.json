@@ -1,0 +1,484 @@
+{
+ "best_season": "June to September is best for hiking and mountain passes. Winter brings heavy snow and winter tire requirements on Highway 5 and Highway 16.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "end": {
+  "country_code": "ca",
+  "geocoded_as": "Jasper, Alberta, Canada",
+  "label": "Jasper",
+  "lat": 52.87523,
+  "lon": -118.08243,
+  "name": "Jasper",
+  "osm": {
+   "id": 6282024,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Vancouver, good stops are Chilliwack, Hope, Merritt, Kamloops, Clearwater and Valemount. Chilliwack comes first: a Fraser Valley city surrounded by farmland and mountain views.",
+   "question": "What are the best stops between Vancouver and Jasper?"
+  },
+  {
+   "answer": "The most direct road route is about 795 km (494 mi), roughly 9 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 811 km (504 mi) and 10 h 30 min of driving.",
+   "question": "How long is the drive from Vancouver to Jasper?"
+  },
+  {
+   "answer": "On this route, Kamloops is the stop closest to halfway, about 364 km (226 mi) from Vancouver by road.",
+   "question": "What is halfway between Vancouver and Jasper?"
+  },
+  {
+   "answer": "June to September is best for hiking and mountain passes. Winter brings heavy snow and winter tire requirements on Highway 5 and Highway 16.",
+   "question": "When is the best time to drive from Vancouver to Jasper?"
+  },
+  {
+   "answer": "Yes. Start from Vancouver, set Jasper as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Vancouver to Jasper road trip?"
+  }
+ ],
+ "h1": "Stops Between Vancouver and Jasper",
+ "intro": "Vancouver to Jasper follows the Trans-Canada Highway up the Fraser Valley, then climbs north along the Coquihalla and Yellowhead highways through British Columbia's interior into the Canadian Rockies.",
+ "kind": "between",
+ "meta_description": "Stops Between Vancouver and Jasper: Chilliwack, Hope, Merritt and more. About 811 km with every stop, each leg mapped with drive times.",
+ "path": "/between/vancouver-and-jasper",
+ "plan": {
+  "interests": "Road trip with stops: Chilliwack, Hope, Merritt, Kamloops",
+  "origin": "Vancouver",
+  "travel_mode": "drive",
+  "where": "Jasper"
+ },
+ "primary_query": "stops between vancouver and jasper",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Blue River",
+   "reason": "detour 2742 km off the A-to-B route (limit 198 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 794886,
+  "direct_duration_s": 35502,
+  "distance_m": 811462,
+  "duration_s": 37657,
+  "geometry": [
+   [
+    -123.1139,
+    49.2611
+   ],
+   [
+    -122.8204,
+    49.227
+   ],
+   [
+    -122.3323,
+    49.0362
+   ],
+   [
+    -122.2273,
+    49.0356
+   ],
+   [
+    -122.0729,
+    49.136
+   ],
+   [
+    -121.9618,
+    49.1444
+   ],
+   [
+    -121.9525,
+    49.171
+   ],
+   [
+    -121.9464,
+    49.148
+   ],
+   [
+    -121.7991,
+    49.1603
+   ],
+   [
+    -121.693,
+    49.2166
+   ],
+   [
+    -121.6681,
+    49.2895
+   ],
+   [
+    -121.5772,
+    49.3561
+   ],
+   [
+    -121.4418,
+    49.38
+   ],
+   [
+    -121.3627,
+    49.3617
+   ],
+   [
+    -121.3203,
+    49.3798
+   ],
+   [
+    -121.162,
+    49.5948
+   ],
+   [
+    -121.0864,
+    49.5928
+   ],
+   [
+    -121.0032,
+    49.6402
+   ],
+   [
+    -121.0115,
+    49.7524
+   ],
+   [
+    -120.8998,
+    49.8851
+   ],
+   [
+    -120.9147,
+    49.9679
+   ],
+   [
+    -120.7462,
+    50.09
+   ],
+   [
+    -120.7885,
+    50.1124
+   ],
+   [
+    -120.6298,
+    50.2316
+   ],
+   [
+    -120.6201,
+    50.418
+   ],
+   [
+    -120.4494,
+    50.5548
+   ],
+   [
+    -120.4847,
+    50.651
+   ],
+   [
+    -120.3396,
+    50.6757
+   ],
+   [
+    -120.2994,
+    50.6725
+   ],
+   [
+    -120.3361,
+    50.7452
+   ],
+   [
+    -120.2355,
+    50.9173
+   ],
+   [
+    -120.2186,
+    51.0609
+   ],
+   [
+    -120.1161,
+    51.1463
+   ],
+   [
+    -120.2132,
+    51.4146
+   ],
+   [
+    -120.1738,
+    51.5566
+   ],
+   [
+    -120.0647,
+    51.6504
+   ],
+   [
+    -119.9985,
+    51.6516
+   ],
+   [
+    -119.851,
+    51.5881
+   ],
+   [
+    -119.7349,
+    51.5875
+   ],
+   [
+    -119.6563,
+    51.6716
+   ],
+   [
+    -119.4352,
+    51.6755
+   ],
+   [
+    -119.338,
+    51.7416
+   ],
+   [
+    -119.2854,
+    51.8266
+   ],
+   [
+    -119.3458,
+    52.0284
+   ],
+   [
+    -119.1874,
+    52.2684
+   ],
+   [
+    -119.1852,
+    52.374
+   ],
+   [
+    -119.0953,
+    52.5824
+   ],
+   [
+    -119.2515,
+    52.6985
+   ],
+   [
+    -119.2802,
+    52.8316
+   ],
+   [
+    -119.4252,
+    52.9738
+   ],
+   [
+    -119.3236,
+    52.9784
+   ],
+   [
+    -119.2279,
+    53.0343
+   ],
+   [
+    -119.0716,
+    53.0131
+   ],
+   [
+    -118.6177,
+    52.8539
+   ],
+   [
+    -118.4766,
+    52.8882
+   ],
+   [
+    -118.1614,
+    52.857
+   ],
+   [
+    -118.0825,
+    52.8752
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 101723,
+    "duration_s": 5318,
+    "from": "Vancouver",
+    "to": "Chilliwack"
+   },
+   {
+    "distance_m": 54388,
+    "duration_s": 2676,
+    "from": "Chilliwack",
+    "to": "Hope"
+   },
+   {
+    "distance_m": 120730,
+    "duration_s": 4896,
+    "from": "Hope",
+    "to": "Merritt"
+   },
+   {
+    "distance_m": 87438,
+    "duration_s": 3738,
+    "from": "Merritt",
+    "to": "Kamloops"
+   },
+   {
+    "distance_m": 125579,
+    "duration_s": 5871,
+    "from": "Kamloops",
+    "to": "Clearwater"
+   },
+   {
+    "distance_m": 198784,
+    "duration_s": 9135,
+    "from": "Clearwater",
+    "to": "Valemount"
+   },
+   {
+    "distance_m": 122819,
+    "duration_s": 6023,
+    "from": "Valemount",
+    "to": "Jasper"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "vancouver-and-jasper",
+ "source_hash": "f84c7752f961dd74",
+ "start": {
+  "country_code": "ca",
+  "geocoded_as": "Vancouver, Metro Vancouver Regional District, British Columbia, Canada",
+  "label": "Vancouver",
+  "lat": 49.26087,
+  "lon": -123.11395,
+  "name": "Vancouver",
+  "osm": {
+   "id": 1852574,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "British Columbia",
+   "detour_m": 5242,
+   "geocoded_as": "Chilliwack, Kent, Fraser Valley Regional District, British Columbia, Canada",
+   "lat": 49.17098,
+   "lon": -121.95255,
+   "name": "Chilliwack",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 2221183,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Fraser Valley city surrounded by farmland and mountain views."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 1486,
+   "geocoded_as": "Hope, Fraser Valley Regional District, British Columbia, Canada",
+   "lat": 49.37998,
+   "lon": -121.44159,
+   "name": "Hope",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 2221185,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A mountain junction town at the eastern end of the Fraser Valley."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 4072,
+   "geocoded_as": "Merritt, Thompson-Nicola Regional District, British Columbia, Canada",
+   "lat": 50.11249,
+   "lon": -120.78841,
+   "name": "Merritt",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 6393390,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Nicola Valley town at the top of the Coquihalla Highway."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 3198,
+   "geocoded_as": "Kamloops, Thompson-Nicola Regional District, British Columbia, Canada",
+   "lat": 50.67583,
+   "lon": -120.33942,
+   "name": "Kamloops",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2230726,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A major interior city where the North and South Thompson rivers meet."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 1977,
+   "geocoded_as": "Clearwater, Thompson-Nicola Regional District, British Columbia, Canada",
+   "lat": 51.65035,
+   "lon": -120.06546,
+   "name": "Clearwater",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2222264,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The gateway town to Wells Gray Provincial Park and its waterfalls."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 602,
+   "geocoded_as": "Valemount, Regional District of Fraser-Fort George, British Columbia, Canada",
+   "lat": 52.83151,
+   "lon": -119.28058,
+   "name": "Valemount",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 7908776,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A mountain village near Mount Robson and the western approach to Jasper."
+  }
+ ],
+ "suggested_page": "vancouver-to-jasper-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Vancouver and Jasper | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:20:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:20:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

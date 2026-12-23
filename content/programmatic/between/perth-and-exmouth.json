@@ -1,0 +1,355 @@
+{
+ "best_season": "April to October is cooler and drier along the Coral Coast. Summer inland and north of Geraldton is very hot, with a risk of cyclones from December to March.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Exmouth, Western Australia, Australia",
+  "label": "Exmouth",
+  "lat": -21.93244,
+  "lon": 114.12581,
+  "name": "Exmouth",
+  "osm": {
+   "id": 11689998,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Perth, good stops are Cervantes, Jurien Bay, Dongara, Geraldton, Northampton and Carnarvon. Cervantes comes first: a small fishing town near Nambung National Park and the Pinnacles Desert.",
+   "question": "What are the best stops between Perth and Exmouth?"
+  },
+  {
+   "answer": "The most direct road route is about 1,250 km (776 mi), roughly 14 h 40 min of driving without traffic or breaks. With every stop on this page it becomes about 1,276 km (793 mi) and 16 h 15 min of driving.",
+   "question": "How long is the drive from Perth to Exmouth?"
+  },
+  {
+   "answer": "On this route, Northampton is the stop closest to halfway, about 541 km (336 mi) from Perth by road.",
+   "question": "What is halfway between Perth and Exmouth?"
+  },
+  {
+   "answer": "April to October is cooler and drier along the Coral Coast. Summer inland and north of Geraldton is very hot, with a risk of cyclones from December to March.",
+   "question": "When is the best time to drive from Perth to Exmouth?"
+  },
+  {
+   "answer": "Yes. Start from Perth, set Exmouth as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Perth to Exmouth road trip?"
+  }
+ ],
+ "h1": "Stops Between Perth and Exmouth",
+ "intro": "Perth to Exmouth follows the Brand Highway and North West Coastal Highway up Western Australia's Coral Coast. It is a long multi-day drive passing coastal towns, limestone formations and wide stretches of outback.",
+ "kind": "between",
+ "meta_description": "Stops Between Perth and Exmouth: Cervantes, Jurien Bay, Dongara and more. About 1,276 km with every stop, each leg mapped with drive times.",
+ "path": "/between/perth-and-exmouth",
+ "plan": {
+  "interests": "Road trip with stops: Cervantes, Jurien Bay, Dongara, Geraldton",
+  "origin": "Perth",
+  "travel_mode": "drive",
+  "where": "Exmouth"
+ },
+ "primary_query": "stops between perth and exmouth",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 1249527,
+  "direct_duration_s": 52815,
+  "distance_m": 1275766,
+  "duration_s": 58584,
+  "geometry": [
+   [
+    115.8606,
+    -31.9559
+   ],
+   [
+    115.6535,
+    -31.407
+   ],
+   [
+    115.4277,
+    -31.1627
+   ],
+   [
+    115.3643,
+    -30.8635
+   ],
+   [
+    115.2079,
+    -30.7862
+   ],
+   [
+    115.0654,
+    -30.5008
+   ],
+   [
+    115.0406,
+    -30.3039
+   ],
+   [
+    114.9601,
+    -29.7069
+   ],
+   [
+    115.0063,
+    -29.2608
+   ],
+   [
+    114.9309,
+    -29.2508
+   ],
+   [
+    114.7843,
+    -28.9112
+   ],
+   [
+    114.6252,
+    -28.783
+   ],
+   [
+    114.6544,
+    -27.8436
+   ],
+   [
+    114.7216,
+    -27.4978
+   ],
+   [
+    114.5979,
+    -27.3045
+   ],
+   [
+    114.6625,
+    -26.9446
+   ],
+   [
+    114.3018,
+    -25.9947
+   ],
+   [
+    114.307,
+    -25.7839
+   ],
+   [
+    113.657,
+    -24.8838
+   ],
+   [
+    113.7711,
+    -24.8368
+   ],
+   [
+    113.7577,
+    -24.7324
+   ],
+   [
+    113.9779,
+    -24.5184
+   ],
+   [
+    114.0457,
+    -24.3025
+   ],
+   [
+    113.9814,
+    -23.4973
+   ],
+   [
+    113.8519,
+    -23.244
+   ],
+   [
+    114.1258,
+    -21.9324
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 198612,
+    "duration_s": 9082,
+    "from": "Perth",
+    "to": "Cervantes"
+   },
+   {
+    "distance_m": 27112,
+    "duration_s": 1346,
+    "from": "Cervantes",
+    "to": "Jurien Bay"
+   },
+   {
+    "distance_m": 131133,
+    "duration_s": 5617,
+    "from": "Jurien Bay",
+    "to": "Dongara"
+   },
+   {
+    "distance_m": 68102,
+    "duration_s": 2914,
+    "from": "Dongara",
+    "to": "Geraldton"
+   },
+   {
+    "distance_m": 116002,
+    "duration_s": 6645,
+    "from": "Geraldton",
+    "to": "Northampton"
+   },
+   {
+    "distance_m": 371045,
+    "duration_s": 17690,
+    "from": "Northampton",
+    "to": "Carnarvon"
+   },
+   {
+    "distance_m": 363760,
+    "duration_s": 15288,
+    "from": "Carnarvon",
+    "to": "Exmouth"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "perth-and-exmouth",
+ "source_hash": "041a937a7ceaec27",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Perth, Western Australia, 6000, Australia",
+  "label": "Perth",
+  "lat": -31.9559,
+  "lon": 115.86058,
+  "name": "Perth",
+  "osm": {
+   "id": 29277817,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Western Australia",
+   "detour_m": 2006,
+   "geocoded_as": "Cervantes, Western Australia, 6511, Australia",
+   "lat": -30.50174,
+   "lon": 115.06599,
+   "name": "Cervantes",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11689594,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small fishing town near Nambung National Park and the Pinnacles Desert."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 0,
+   "geocoded_as": "Jurien Bay, Western Australia, 6516, Australia",
+   "lat": -30.30405,
+   "lon": 115.0406,
+   "name": "Jurien Bay",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11689593,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town with calm bays, reefs and beaches."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 613,
+   "geocoded_as": "Dongara, Western Australia, Australia",
+   "lat": -29.25081,
+   "lon": 114.9314,
+   "name": "Dongara",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11689903,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic twin town with Port Denison on the Irwin River."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 2021,
+   "geocoded_as": "Geraldton, Western Australia, 6530, Australia",
+   "lat": -28.78297,
+   "lon": 114.6239,
+   "name": "Geraldton",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 35469724,
+    "kind": "city",
+    "type": "node"
+   },
+   "why": "The main regional city on the Batavia Coast, with beaches and a harbour."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 11606,
+   "geocoded_as": "Shire of Northampton, Western Australia, Australia",
+   "lat": -27.8408,
+   "lon": 114.65423,
+   "name": "Northampton",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 11689854,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic heritage town north of Geraldton on the North West Coastal Highway."
+  },
+  {
+   "area": "Western Australia",
+   "detour_m": 7656,
+   "geocoded_as": "Carnarvon, Western Australia, Australia",
+   "lat": -24.88385,
+   "lon": 113.65707,
+   "name": "Carnarvon",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 11689979,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal town at the mouth of the Gascoyne River known for tropical fruit plantations."
+  }
+ ],
+ "suggested_page": "perth-to-exmouth-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Perth and Exmouth | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:15:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:15:51+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

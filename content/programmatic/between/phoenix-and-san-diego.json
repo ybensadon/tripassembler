@@ -1,0 +1,440 @@
+{
+ "best_season": "October to April has mild desert temperatures. May to September is extremely hot across western Arizona and the Imperial Valley.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "San Diego, San Diego County, California, United States",
+  "label": "San Diego",
+  "lat": 32.71571,
+  "lon": -117.16383,
+  "name": "San Diego",
+  "osm": {
+   "id": 253832,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Phoenix, good stops are Buckeye, Gila Bend, Dateland, Yuma, El Centro and Jacumba Hot Springs. Buckeye comes first: a desert town west of Phoenix at the edge of the White Tank Mountains.",
+   "question": "What are the best stops between Phoenix and San Diego?"
+  },
+  {
+   "answer": "The most direct road route is about 572 km (355 mi), roughly 6 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 588 km (365 mi) and 7 h 10 min of driving.",
+   "question": "How long is the drive from Phoenix to San Diego?"
+  },
+  {
+   "answer": "On this route, Yuma is the stop closest to halfway, about 305 km (190 mi) from Phoenix by road.",
+   "question": "What is halfway between Phoenix and San Diego?"
+  },
+  {
+   "answer": "October to April has mild desert temperatures. May to September is extremely hot across western Arizona and the Imperial Valley.",
+   "question": "When is the best time to drive from Phoenix to San Diego?"
+  },
+  {
+   "answer": "Yes. Start from Phoenix, set San Diego as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Phoenix to San Diego road trip?"
+  }
+ ],
+ "h1": "Stops Between Phoenix and San Diego",
+ "intro": "Phoenix to San Diego follows Interstate 8 west across the Sonoran Desert, crossing the Colorado River at Yuma and climbing over the Laguna Mountains to the Pacific coast.",
+ "kind": "between",
+ "meta_description": "Stops Between Phoenix and San Diego: Buckeye, Gila Bend, Dateland and more. About 588 km with every stop, each leg mapped with drive times.",
+ "path": "/between/phoenix-and-san-diego",
+ "plan": {
+  "interests": "Road trip with stops: Buckeye, Gila Bend, Dateland, Yuma",
+  "origin": "Phoenix",
+  "travel_mode": "drive",
+  "where": "San Diego"
+ },
+ "primary_query": "stops between phoenix and san diego",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Alpine",
+   "reason": "detour 1423 km off the A-to-B route (limit 142 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 571739,
+  "direct_duration_s": 23655,
+  "distance_m": 588168,
+  "duration_s": 25872,
+  "geometry": [
+   [
+    -112.0741,
+    33.4482
+   ],
+   [
+    -112.0921,
+    33.4619
+   ],
+   [
+    -112.4984,
+    33.4624
+   ],
+   [
+    -112.625,
+    33.4285
+   ],
+   [
+    -112.627,
+    33.3942
+   ],
+   [
+    -112.652,
+    33.1895
+   ],
+   [
+    -112.6466,
+    33.0357
+   ],
+   [
+    -112.677,
+    32.9639
+   ],
+   [
+    -112.7145,
+    32.9477
+   ],
+   [
+    -113.5409,
+    32.8012
+   ],
+   [
+    -113.541,
+    32.83
+   ],
+   [
+    -113.558,
+    32.7906
+   ],
+   [
+    -113.7133,
+    32.7316
+   ],
+   [
+    -114.1998,
+    32.6489
+   ],
+   [
+    -114.3072,
+    32.6738
+   ],
+   [
+    -114.3407,
+    32.6591
+   ],
+   [
+    -114.5411,
+    32.6767
+   ],
+   [
+    -114.6031,
+    32.694
+   ],
+   [
+    -114.6203,
+    32.7211
+   ],
+   [
+    -114.6971,
+    32.7473
+   ],
+   [
+    -114.8392,
+    32.7608
+   ],
+   [
+    -114.9284,
+    32.7111
+   ],
+   [
+    -115.0793,
+    32.7081
+   ],
+   [
+    -115.2852,
+    32.7731
+   ],
+   [
+    -115.5485,
+    32.7739
+   ],
+   [
+    -115.563,
+    32.7918
+   ],
+   [
+    -115.5704,
+    32.7743
+   ],
+   [
+    -115.7806,
+    32.773
+   ],
+   [
+    -116.0625,
+    32.7289
+   ],
+   [
+    -116.107,
+    32.676
+   ],
+   [
+    -116.1081,
+    32.6391
+   ],
+   [
+    -116.1897,
+    32.6176
+   ],
+   [
+    -116.2116,
+    32.6151
+   ],
+   [
+    -116.321,
+    32.6997
+   ],
+   [
+    -116.4195,
+    32.7284
+   ],
+   [
+    -116.4728,
+    32.7198
+   ],
+   [
+    -116.5114,
+    32.8116
+   ],
+   [
+    -116.6517,
+    32.8387
+   ],
+   [
+    -116.7863,
+    32.8396
+   ],
+   [
+    -116.8169,
+    32.8572
+   ],
+   [
+    -116.8682,
+    32.8523
+   ],
+   [
+    -116.9245,
+    32.8038
+   ],
+   [
+    -116.9731,
+    32.8022
+   ],
+   [
+    -117.0178,
+    32.7483
+   ],
+   [
+    -117.0836,
+    32.7185
+   ],
+   [
+    -117.1638,
+    32.7157
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 57377,
+    "duration_s": 2619,
+    "from": "Phoenix",
+    "to": "Buckeye"
+   },
+   {
+    "distance_m": 52665,
+    "duration_s": 2487,
+    "from": "Buckeye",
+    "to": "Gila Bend"
+   },
+   {
+    "distance_m": 83336,
+    "duration_s": 3513,
+    "from": "Gila Bend",
+    "to": "Dateland"
+   },
+   {
+    "distance_m": 112112,
+    "duration_s": 4625,
+    "from": "Dateland",
+    "to": "Yuma"
+   },
+   {
+    "distance_m": 95629,
+    "duration_s": 4077,
+    "from": "Yuma",
+    "to": "El Centro"
+   },
+   {
+    "distance_m": 71364,
+    "duration_s": 3311,
+    "from": "El Centro",
+    "to": "Jacumba Hot Springs"
+   },
+   {
+    "distance_m": 115686,
+    "duration_s": 5239,
+    "from": "Jacumba Hot Springs",
+    "to": "San Diego"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "phoenix-and-san-diego",
+ "source_hash": "8eadd6a8ed0e6063",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Phoenix, Maricopa County, Arizona, United States",
+  "label": "Phoenix",
+  "lat": 33.44844,
+  "lon": -112.07414,
+  "name": "Phoenix",
+  "osm": {
+   "id": 111257,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Arizona",
+   "detour_m": 0,
+   "geocoded_as": "Buckeye, Maricopa County, Arizona, United States",
+   "lat": 33.39421,
+   "lon": -112.6262,
+   "name": "Buckeye",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 110795,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A desert town west of Phoenix at the edge of the White Tank Mountains."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 0,
+   "geocoded_as": "Gila Bend, Maricopa County, Arizona, 85337, United States",
+   "lat": 32.94762,
+   "lon": -112.7145,
+   "name": "Gila Bend",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 110801,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A classic Sonoran Desert highway junction and fuel stop."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 7135,
+   "geocoded_as": "Dateland, Yuma County, Arizona, United States",
+   "lat": 32.82999,
+   "lon": -113.54499,
+   "name": "Dateland",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1296432874,
+    "kind": "census",
+    "type": "way"
+   },
+   "why": "A small desert stop along I-8 famous for date shakes and palm groves."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 1382,
+   "geocoded_as": "Yuma, Yuma County, Arizona, United States",
+   "lat": 32.72103,
+   "lon": -114.62032,
+   "name": "Yuma",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 16326705,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic Colorado River city known for sunshine and the Yuma Territorial Prison."
+  },
+  {
+   "area": "California",
+   "detour_m": 3870,
+   "geocoded_as": "El Centro, Imperial County, California, 92243, United States",
+   "lat": 32.792,
+   "lon": -115.56305,
+   "name": "El Centro",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 112201,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The main city of California's agricultural Imperial Valley."
+  },
+  {
+   "area": "California",
+   "detour_m": 4043,
+   "geocoded_as": "Jacumba Hot Springs, San Diego County, California, 91934, United States",
+   "lat": 32.61756,
+   "lon": -116.18974,
+   "name": "Jacumba Hot Springs",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 150956604,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A small high-desert border village in the mountains east of San Diego."
+  }
+ ],
+ "suggested_page": "phoenix-to-san-diego-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Phoenix and San Diego | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:21:57+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:22:04+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

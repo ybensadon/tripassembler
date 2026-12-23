@@ -1,0 +1,372 @@
+{
+ "best_season": "May to September is warm and best for river valleys and castle stops. Winter is cold with Christmas markets and possible snow in the Ore Mountains.",
+ "country": "Germany",
+ "country_codes": [
+  "de",
+  "cz"
+ ],
+ "end": {
+  "country_code": "cz",
+  "geocoded_as": "Prague, Czechia",
+  "label": "Prague",
+  "lat": 50.08747,
+  "lon": 14.42125,
+  "name": "Prague",
+  "osm": {
+   "id": 435514,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Berlin, good stops are Lubbenau, Grossenhain, Dresden, Pirna, Usti nad Labem and Lovosice. Lubbenau comes first: a Spreewald town south of Berlin known for wooded canals and flat-bottomed boats.",
+   "question": "What are the best stops between Berlin and Prague?"
+  },
+  {
+   "answer": "The most direct road route is about 346 km (215 mi), roughly 3 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 395 km (246 mi) and 5 h 25 min of driving.",
+   "question": "How long is the drive from Berlin to Prague?"
+  },
+  {
+   "answer": "On this route, Grossenhain is the stop closest to halfway, about 185 km (115 mi) from Berlin by road.",
+   "question": "What is halfway between Berlin and Prague?"
+  },
+  {
+   "answer": "May to September is warm and best for river valleys and castle stops. Winter is cold with Christmas markets and possible snow in the Ore Mountains.",
+   "question": "When is the best time to drive from Berlin to Prague?"
+  },
+  {
+   "answer": "Yes. Start from Berlin, set Prague as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Berlin to Prague road trip?"
+  }
+ ],
+ "h1": "Stops Between Berlin and Prague",
+ "intro": "Berlin to Prague runs south through Brandenburg and Saxony along the Elbe valley, crossing the Ore Mountains into northern Bohemia.",
+ "kind": "between",
+ "meta_description": "Stops Between Berlin and Prague: Lubbenau, Grossenhain, Dresden and more. About 395 km with every stop, each leg mapped with drive times.",
+ "path": "/between/berlin-and-prague",
+ "plan": {
+  "interests": "Road trip with stops: Lubbenau, Grossenhain, Dresden, Pirna",
+  "origin": "Berlin",
+  "travel_mode": "drive",
+  "where": "Prague"
+ },
+ "primary_query": "stops between berlin and prague",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 345939,
+  "direct_duration_s": 13735,
+  "distance_m": 395259,
+  "duration_s": 19470,
+  "geometry": [
+   [
+    13.3951,
+    52.5174
+   ],
+   [
+    13.5214,
+    52.4249
+   ],
+   [
+    13.6483,
+    52.1559
+   ],
+   [
+    13.6574,
+    52.0511
+   ],
+   [
+    13.8178,
+    51.8962
+   ],
+   [
+    13.908,
+    51.8494
+   ],
+   [
+    13.9691,
+    51.868
+   ],
+   [
+    13.8613,
+    51.748
+   ],
+   [
+    13.9538,
+    51.6051
+   ],
+   [
+    13.8999,
+    51.4974
+   ],
+   [
+    13.6707,
+    51.3038
+   ],
+   [
+    13.5312,
+    51.2912
+   ],
+   [
+    13.6535,
+    51.1397
+   ],
+   [
+    13.7456,
+    51.1242
+   ],
+   [
+    13.7381,
+    51.0494
+   ],
+   [
+    13.728,
+    51.007
+   ],
+   [
+    13.8715,
+    50.9458
+   ],
+   [
+    13.9375,
+    50.9603
+   ],
+   [
+    13.8705,
+    50.9477
+   ],
+   [
+    13.8814,
+    50.8012
+   ],
+   [
+    14.006,
+    50.7462
+   ],
+   [
+    13.9527,
+    50.6884
+   ],
+   [
+    14.0378,
+    50.6606
+   ],
+   [
+    13.9608,
+    50.6074
+   ],
+   [
+    14.0198,
+    50.5757
+   ],
+   [
+    14.0006,
+    50.5263
+   ],
+   [
+    14.0518,
+    50.515
+   ],
+   [
+    14.2046,
+    50.4233
+   ],
+   [
+    14.4906,
+    50.1524
+   ],
+   [
+    14.4207,
+    50.0879
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 95871,
+    "duration_s": 4472,
+    "from": "Berlin",
+    "to": "Lubbenau"
+   },
+   {
+    "distance_m": 89173,
+    "duration_s": 4082,
+    "from": "Lubbenau",
+    "to": "Grossenhain"
+   },
+   {
+    "distance_m": 37659,
+    "duration_s": 2694,
+    "from": "Grossenhain",
+    "to": "Dresden"
+   },
+   {
+    "distance_m": 25939,
+    "duration_s": 1483,
+    "from": "Dresden",
+    "to": "Pirna"
+   },
+   {
+    "distance_m": 52678,
+    "duration_s": 2459,
+    "from": "Pirna",
+    "to": "Usti nad Labem"
+   },
+   {
+    "distance_m": 28139,
+    "duration_s": 1321,
+    "from": "Usti nad Labem",
+    "to": "Lovosice"
+   },
+   {
+    "distance_m": 65800,
+    "duration_s": 2960,
+    "from": "Lovosice",
+    "to": "Prague"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "berlin-and-prague",
+ "source_hash": "3d622c334b57eaf9",
+ "start": {
+  "country_code": "de",
+  "geocoded_as": "Berlin, Germany",
+  "label": "Berlin",
+  "lat": 52.51739,
+  "lon": 13.39513,
+  "name": "Berlin",
+  "osm": {
+   "id": 62422,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Brandenburg",
+   "detour_m": 10790,
+   "geocoded_as": "Lübbenau/Spreewald, Oberspreewald-Lausitz - Górne Błota-Łužyca, Brandenburg, 03222, Germany",
+   "lat": 51.86801,
+   "lon": 13.96895,
+   "name": "Lubbenau",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 1322898,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Spreewald town south of Berlin known for wooded canals and flat-bottomed boats."
+  },
+  {
+   "area": "Saxony",
+   "detour_m": 17444,
+   "geocoded_as": "Großenhain, Meissen, Saxony, 01558, Germany",
+   "lat": 51.29118,
+   "lon": 13.53172,
+   "name": "Grossenhain",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 551159,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small Saxon town north of Dresden."
+  },
+  {
+   "area": "Saxony",
+   "detour_m": 0,
+   "geocoded_as": "Dresden, Saxony, Germany",
+   "lat": 51.04933,
+   "lon": 13.73814,
+   "name": "Dresden",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 191645,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Saxony's capital on the Elbe, famous for the Frauenkirche and Zwinger palace."
+  },
+  {
+   "area": "Saxony",
+   "detour_m": 13907,
+   "geocoded_as": "Pirna, Sächsische Schweiz-Osterzgebirge, Saxony, 01796, Germany",
+   "lat": 50.96028,
+   "lon": 13.93792,
+   "name": "Pirna",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 534516,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic sandstone town at the gateway to Saxon Switzerland."
+  },
+  {
+   "area": "Ústí nad Labem Region",
+   "detour_m": 8102,
+   "geocoded_as": "Ústí nad Labem, okres Ústí nad Labem, Ústí nad Labem Region, Czechia",
+   "lat": 50.66033,
+   "lon": 14.03814,
+   "name": "Usti nad Labem",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 440166,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A northern Bohemian city in the Elbe valley near Střekov Castle."
+  },
+  {
+   "area": "Ústí nad Labem Region",
+   "detour_m": 4328,
+   "geocoded_as": "Lovosice, okres Litoměřice, Ústí nad Labem Region, 410 01, Czechia",
+   "lat": 50.515,
+   "lon": 14.05176,
+   "name": "Lovosice",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 439311,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small Elbe River town below the Central Bohemian Uplands."
+  }
+ ],
+ "suggested_page": "berlin-to-prague-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Berlin and Prague | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:20:04+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:20:09+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

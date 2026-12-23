@@ -1,0 +1,399 @@
+{
+ "best_season": "April to June and September to October are warm with lighter crowds. July and August are hot and busy along the coast.",
+ "country": "Portugal",
+ "country_codes": [
+  "pt"
+ ],
+ "end": {
+  "country_code": "pt",
+  "geocoded_as": "Lagos, Faro, Portugal",
+  "label": "Lagos",
+  "lat": 37.1028,
+  "lon": -8.67287,
+  "name": "Lagos",
+  "osm": {
+   "id": 5404104,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Lisbon, good stops are Setubal, Alcacer do Sal, Grandola, Ourique, Almodovar and Silves. Setubal comes first: a port city south of Lisbon known for seafood and the Sado estuary.",
+   "question": "What are the best stops between Lisbon and Lagos?"
+  },
+  {
+   "answer": "The most direct road route is about 297 km (185 mi), roughly 3 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 352 km (219 mi) and 5 h 25 min of driving.",
+   "question": "How long is the drive from Lisbon to Lagos?"
+  },
+  {
+   "answer": "On this route, Ourique is the stop closest to halfway, about 217 km (135 mi) from Lisbon by road.",
+   "question": "What is halfway between Lisbon and Lagos?"
+  },
+  {
+   "answer": "April to June and September to October are warm with lighter crowds. July and August are hot and busy along the coast.",
+   "question": "When is the best time to drive from Lisbon to Lagos?"
+  },
+  {
+   "answer": "Yes. Start from Lisbon, set Lagos as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Lisbon to Lagos road trip?"
+  }
+ ],
+ "h1": "Stops Between Lisbon and Lagos",
+ "intro": "Lisbon to Lagos heads south across the Tagus through the Alentejo plains or down the Atlantic coast before reaching the western Algarve.",
+ "kind": "between",
+ "meta_description": "Stops Between Lisbon and Lagos: Setubal, Alcacer do Sal, Grandola and more. About 352 km with every stop, each leg mapped with drive times.",
+ "path": "/between/lisbon-and-lagos",
+ "plan": {
+  "interests": "Road trip with stops: Setubal, Alcacer do Sal, Grandola, Ourique",
+  "origin": "Lisbon",
+  "travel_mode": "drive",
+  "where": "Lagos"
+ },
+ "primary_query": "stops between lisbon and lagos",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 297073,
+  "direct_duration_s": 12006,
+  "distance_m": 351735,
+  "duration_s": 19449,
+  "geometry": [
+   [
+    -9.1368,
+    38.7083
+   ],
+   [
+    -9.179,
+    38.7103
+   ],
+   [
+    -9.1636,
+    38.6441
+   ],
+   [
+    -9.0389,
+    38.5783
+   ],
+   [
+    -8.8726,
+    38.5814
+   ],
+   [
+    -8.8726,
+    38.5402
+   ],
+   [
+    -8.8932,
+    38.5245
+   ],
+   [
+    -8.8569,
+    38.5827
+   ],
+   [
+    -8.6406,
+    38.6015
+   ],
+   [
+    -8.6098,
+    38.543
+   ],
+   [
+    -8.5306,
+    38.4684
+   ],
+   [
+    -8.5123,
+    38.3727
+   ],
+   [
+    -8.567,
+    38.1765
+   ],
+   [
+    -8.4801,
+    38.1311
+   ],
+   [
+    -8.4189,
+    38.1115
+   ],
+   [
+    -8.4123,
+    38.1226
+   ],
+   [
+    -8.2848,
+    38.0226
+   ],
+   [
+    -8.2448,
+    37.941
+   ],
+   [
+    -8.1992,
+    37.7265
+   ],
+   [
+    -8.1531,
+    37.6717
+   ],
+   [
+    -8.2237,
+    37.6511
+   ],
+   [
+    -8.2311,
+    37.6383
+   ],
+   [
+    -8.1791,
+    37.6156
+   ],
+   [
+    -8.1678,
+    37.5678
+   ],
+   [
+    -8.1092,
+    37.5127
+   ],
+   [
+    -8.0603,
+    37.5116
+   ],
+   [
+    -8.147,
+    37.506
+   ],
+   [
+    -8.183,
+    37.5224
+   ],
+   [
+    -8.2618,
+    37.404
+   ],
+   [
+    -8.2562,
+    37.2538
+   ],
+   [
+    -8.3487,
+    37.2639
+   ],
+   [
+    -8.3785,
+    37.2137
+   ],
+   [
+    -8.4272,
+    37.2003
+   ],
+   [
+    -8.4517,
+    37.1519
+   ],
+   [
+    -8.5971,
+    37.1831
+   ],
+   [
+    -8.6343,
+    37.1743
+   ],
+   [
+    -8.6728,
+    37.1028
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 49329,
+    "duration_s": 2500,
+    "from": "Lisbon",
+    "to": "Setubal"
+   },
+   {
+    "distance_m": 58045,
+    "duration_s": 2606,
+    "from": "Setubal",
+    "to": "Alcacer do Sal"
+   },
+   {
+    "distance_m": 24183,
+    "duration_s": 1561,
+    "from": "Alcacer do Sal",
+    "to": "Grandola"
+   },
+   {
+    "distance_m": 84949,
+    "duration_s": 3705,
+    "from": "Grandola",
+    "to": "Ourique"
+   },
+   {
+    "distance_m": 26336,
+    "duration_s": 1658,
+    "from": "Ourique",
+    "to": "Almodovar"
+   },
+   {
+    "distance_m": 58637,
+    "duration_s": 3866,
+    "from": "Almodovar",
+    "to": "Silves"
+   },
+   {
+    "distance_m": 50257,
+    "duration_s": 3553,
+    "from": "Silves",
+    "to": "Lagos"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "lisbon-and-lagos",
+ "source_hash": "7d5bb96591206485",
+ "start": {
+  "country_code": "pt",
+  "geocoded_as": "Lisbon, Portugal",
+  "label": "Lisbon",
+  "lat": 38.70775,
+  "lon": -9.13659,
+  "name": "Lisbon",
+  "osm": {
+   "id": 5400890,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Setúbal",
+   "detour_m": 14851,
+   "geocoded_as": "Setúbal, Portugal",
+   "lat": 38.52418,
+   "lon": -8.89323,
+   "name": "Setubal",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 5401851,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A port city south of Lisbon known for seafood and the Sado estuary."
+  },
+  {
+   "area": "Setúbal",
+   "detour_m": 11162,
+   "geocoded_as": "Alcácer do Sal, Setúbal, Portugal",
+   "lat": 38.37297,
+   "lon": -8.51227,
+   "name": "Alcacer do Sal",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 5401847,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A whitewashed river town on the Sado with a hilltop castle."
+  },
+  {
+   "area": "Setúbal",
+   "detour_m": 10755,
+   "geocoded_as": "Grândola, Setúbal, Portugal",
+   "lat": 38.17658,
+   "lon": -8.56695,
+   "name": "Grandola",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 5401848,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A traditional Alentejo town near cork oak hills and coastal access roads."
+  },
+  {
+   "area": "Beja",
+   "detour_m": 17493,
+   "geocoded_as": "Ourique, Beja, Portugal",
+   "lat": 37.65111,
+   "lon": -8.22373,
+   "name": "Ourique",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 5403271,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small Alentejo town along the inland route toward the Algarve."
+  },
+  {
+   "area": "Beja",
+   "detour_m": 24924,
+   "geocoded_as": "Almodôvar, Beja, Portugal",
+   "lat": 37.51161,
+   "lon": -8.06032,
+   "name": "Almodovar",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 5403266,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A quiet southern Alentejo town near the hills bordering the Algarve."
+  },
+  {
+   "area": "Faro",
+   "detour_m": 0,
+   "geocoded_as": "Silves, Faro, Portugal",
+   "lat": 37.26398,
+   "lon": -8.34873,
+   "name": "Silves",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 5404107,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A former Moorish capital in the Algarve hills with a red sandstone castle."
+  }
+ ],
+ "suggested_page": "lisbon-to-lagos-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Lisbon and Lagos | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-23T14:18:25+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-23T14:18:30+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
