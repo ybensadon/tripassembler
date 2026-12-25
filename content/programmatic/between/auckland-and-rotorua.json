@@ -1,0 +1,338 @@
+{
+ "best_season": "December to March is warmest. Winter is cooler, with occasional frost inland around the Waikato and Bay of Plenty.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Rotorua, Rotorua Lakes District, Bay of Plenty, New Zealand",
+  "label": "Rotorua",
+  "lat": -38.13607,
+  "lon": 176.25254,
+  "name": "Rotorua",
+  "osm": {
+   "id": 1447662046,
+   "type": "way"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Auckland, good stops are Pokeno, Hamilton, Cambridge, Putaruru and Tokoroa. Pokeno comes first: a small town south of Auckland known as a highway stop.",
+   "question": "What are the best stops between Auckland and Rotorua?"
+  },
+  {
+   "answer": "The most direct road route is about 226 km (140 mi), roughly 2 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 270 km (168 mi) and 3 h 45 min of driving.",
+   "question": "How long is the drive from Auckland to Rotorua?"
+  },
+  {
+   "answer": "On this route, Hamilton is the stop closest to halfway, about 125 km (78 mi) from Auckland by road.",
+   "question": "What is halfway between Auckland and Rotorua?"
+  },
+  {
+   "answer": "December to March is warmest. Winter is cooler, with occasional frost inland around the Waikato and Bay of Plenty.",
+   "question": "When is the best time to drive from Auckland to Rotorua?"
+  },
+  {
+   "answer": "Yes. Start from Auckland, set Rotorua as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Auckland to Rotorua road trip?"
+  }
+ ],
+ "h1": "Stops Between Auckland and Rotorua",
+ "intro": "Auckland to Rotorua runs south through the Waikato dairy country, then east toward the geothermal lakes of the Bay of Plenty. The route stays on the North Island.",
+ "kind": "between",
+ "meta_description": "Stops Between Auckland and Rotorua: Pokeno, Hamilton, Cambridge and more. About 270 km with every stop, each leg mapped with drive times.",
+ "path": "/between/auckland-and-rotorua",
+ "plan": {
+  "interests": "Road trip with stops: Pokeno, Hamilton, Cambridge, Putaruru",
+  "origin": "Auckland",
+  "travel_mode": "drive",
+  "where": "Rotorua"
+ },
+ "primary_query": "best stops between auckland and rotorua",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Tirau",
+   "reason": "detour 2570 km off the A-to-B route (limit 56 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 225898,
+  "direct_duration_s": 10343,
+  "distance_m": 270053,
+  "duration_s": 13635,
+  "geometry": [
+   [
+    174.7639,
+    -36.8523
+   ],
+   [
+    174.8474,
+    -36.9232
+   ],
+   [
+    175.0217,
+    -37.2447
+   ],
+   [
+    175.1906,
+    -37.5321
+   ],
+   [
+    175.2154,
+    -37.747
+   ],
+   [
+    175.2817,
+    -37.7879
+   ],
+   [
+    175.4062,
+    -37.8674
+   ],
+   [
+    175.4579,
+    -37.868
+   ],
+   [
+    175.4692,
+    -37.8918
+   ],
+   [
+    175.5539,
+    -37.9161
+   ],
+   [
+    175.5885,
+    -37.9457
+   ],
+   [
+    175.668,
+    -37.9418
+   ],
+   [
+    175.7067,
+    -37.9839
+   ],
+   [
+    175.7547,
+    -37.9759
+   ],
+   [
+    175.79,
+    -38.0292
+   ],
+   [
+    175.7792,
+    -38.0512
+   ],
+   [
+    175.8568,
+    -38.1599
+   ],
+   [
+    175.8705,
+    -38.2169
+   ],
+   [
+    175.9048,
+    -38.2813
+   ],
+   [
+    175.9644,
+    -38.3012
+   ],
+   [
+    176.0076,
+    -38.3459
+   ],
+   [
+    176.0372,
+    -38.3457
+   ],
+   [
+    176.1437,
+    -38.2962
+   ],
+   [
+    176.1815,
+    -38.2301
+   ],
+   [
+    176.2309,
+    -38.2016
+   ],
+   [
+    176.2525,
+    -38.1359
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 52137,
+    "duration_s": 2530,
+    "from": "Auckland",
+    "to": "Pokeno"
+   },
+   {
+    "distance_m": 72662,
+    "duration_s": 3605,
+    "from": "Pokeno",
+    "to": "Hamilton"
+   },
+   {
+    "distance_m": 23840,
+    "duration_s": 1424,
+    "from": "Hamilton",
+    "to": "Cambridge"
+   },
+   {
+    "distance_m": 41749,
+    "duration_s": 2125,
+    "from": "Cambridge",
+    "to": "Putaruru"
+   },
+   {
+    "distance_m": 22487,
+    "duration_s": 1098,
+    "from": "Putaruru",
+    "to": "Tokoroa"
+   },
+   {
+    "distance_m": 57179,
+    "duration_s": 2853,
+    "from": "Tokoroa",
+    "to": "Rotorua"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "auckland-and-rotorua",
+ "source_hash": "a1bb2c25537d8ad1",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Auckland, Waitematā, Auckland, 1010, New Zealand",
+  "label": "Auckland",
+  "lat": -36.85209,
+  "lon": 174.76318,
+  "name": "Auckland",
+  "osm": {
+   "id": 292806332,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Waikato",
+   "detour_m": 1336,
+   "geocoded_as": "Pōkeno, Waikato District, Waikato, 2472, New Zealand",
+   "lat": -37.24482,
+   "lon": 175.02195,
+   "name": "Pokeno",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 1068957730,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small town south of Auckland known as a highway stop."
+  },
+  {
+   "area": "Waikato",
+   "detour_m": 3881,
+   "geocoded_as": "Hamilton City, Waikato, New Zealand",
+   "lat": -37.78788,
+   "lon": 175.28179,
+   "name": "Hamilton",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 2595124,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The main Waikato city, with gardens and riverside paths."
+  },
+  {
+   "area": "Waikato",
+   "detour_m": 1422,
+   "geocoded_as": "Cambridge, Waipā District, Waikato, 3434, New Zealand",
+   "lat": -37.89179,
+   "lon": 175.46911,
+   "name": "Cambridge",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 60729035,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A tree-lined Waikato town near Lake Karapiro."
+  },
+  {
+   "area": "Waikato",
+   "detour_m": 11020,
+   "geocoded_as": "Putāruru, South Waikato District, Waikato, 3411, New Zealand",
+   "lat": -38.05117,
+   "lon": 175.77914,
+   "name": "Putaruru",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 331965781,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A south Waikato town near the Blue Spring."
+  },
+  {
+   "area": "Waikato",
+   "detour_m": 39277,
+   "geocoded_as": "Tokoroa, South Waikato District, Waikato, 3444, New Zealand",
+   "lat": -38.21694,
+   "lon": 175.87054,
+   "name": "Tokoroa",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 295522286,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A forestry town on the road toward the central North Island."
+  }
+ ],
+ "suggested_page": "auckland-to-rotorua-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Auckland and Rotorua | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:21:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:21:46+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

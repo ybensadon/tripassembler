@@ -1,0 +1,898 @@
+# Daily batch 2026-12-25: routes across Australia, New Zealand, South Africa, Europe, North America and Vietnam, plus history, seasonal, wildlife, skiing, solo and pets lists and island stays.
+# Every topic is a real autocomplete query from the daily CSV. Blurbs are AI-drafted from general knowledge; places must pass the geocoder gate.
+# Stay slugs for without-a-car use {destination}-for-without-a-car so they match the existing -(for|with)- stay rule.
+# CSV region labels that named a sub-region (Asturias, South Island on Auckland, Rif, Central Province, Northern Vietnam, Puntarenas, Andaman Coast) are replaced with the destination or country used by existing pages.
+
+== darwin-to-katherine-road-trip
+query: where to stop between darwin and katherine
+source: autocomplete
+tier: between
+country: Australia
+h1: Where to Stop Between Darwin and Katherine
+cc: au
+a: Darwin {Darwin, Northern Territory}
+b: Katherine {Katherine, Northern Territory}
+season: May to September is the dry season and the best time to drive. October to April is hot and wet, and some park roads can close after heavy rain.
+intro: Darwin to Katherine follows the Stuart Highway south through the Top End, passing river towns, thermal springs and the turn-off country for Litchfield and Nitmiluk.
+- Howard Springs {Howard Springs, Northern Territory} :: A rural settlement south of Darwin with nearby swimming holes in the dry season.
+- Berry Springs {Berry Springs, Northern Territory} :: A small community known for the spring-fed pools of Berry Springs Nature Park.
+- Adelaide River {Adelaide River, Northern Territory} :: A highway town on the Adelaide River, a common first stop south of Darwin.
+- Hayes Creek {Hayes Creek, Northern Territory} :: A small Stuart Highway settlement between Adelaide River and Pine Creek.
+- Pine Creek {Pine Creek, Northern Territory} :: A former gold town with a museum and a stop for fuel and food.
+- Emerald Springs {Emerald Springs, Northern Territory} :: A roadside settlement north of Katherine with access toward Douglas Hot Springs.
+
+== darwin-to-cairns-road-trip
+query: where to stop between darwin and cairns
+source: autocomplete
+tier: between
+country: Australia
+h1: Where to Stop Between Darwin and Cairns
+cc: au
+a: Darwin {Darwin, Northern Territory}
+b: Cairns {Cairns, Queensland}
+season: May to September is the dry season across the north and the most reliable time for this long drive. The wet season can flood Gulf roads.
+intro: Darwin to Cairns is a multi-day drive across the Top End, the Barkly and the Gulf Country into tropical north Queensland. Towns along the Savannah Way and inland highways are the usual overnight stops.
+- Katherine {Katherine, Northern Territory} :: A Top End town near Nitmiluk Gorge and the first major stop east of Darwin.
+- Mataranka {Mataranka, Northern Territory} :: A town known for thermal pools on the way toward the Barkly.
+- Daly Waters {Daly Waters, Northern Territory} :: A small highway settlement with a historic pub at a junction toward the Gulf.
+- Camooweal {Camooweal, Queensland} :: A Queensland border town on the Barkly Highway.
+- Mount Isa {Mount Isa, Queensland} :: A mining city and the main service stop in north-west Queensland.
+- Cloncurry {Cloncurry, Queensland} :: A Gulf Country town east of Mount Isa on the road toward the coast.
+- Hughenden {Hughenden, Queensland} :: A Flinders Highway town with dinosaur fossil displays.
+- Charters Towers {Charters Towers, Queensland} :: A historic gold town inland from Townsville and Cairns.
+
+== picton-to-christchurch-road-trip
+query: best stops between picton and christchurch
+source: autocomplete
+tier: between
+country: New Zealand
+h1: Stops Between Picton and Christchurch
+cc: nz
+a: Picton {Picton, Marlborough, New Zealand}
+b: Christchurch {Christchurch, New Zealand}
+season: December to March is warmest for coastal walks. Winter can bring frost inland and occasional snow on higher South Island roads.
+intro: Picton to Christchurch runs down the east coast of the South Island, from the Marlborough Sounds through Kaikoura to the Canterbury Plains.
+- Blenheim {Blenheim, New Zealand} :: The Marlborough wine town just south of Picton.
+- Seddon {Seddon, New Zealand} :: A small Awatere Valley town south of Blenheim.
+- Kaikoura {Kaikoura, New Zealand} :: A coastal town known for marine wildlife and mountain views.
+- Cheviot {Cheviot, New Zealand} :: A north Canterbury farming town on State Highway 1.
+- Amberley {Amberley, New Zealand} :: A north Canterbury town near the Waipara wine area.
+- Rangiora {Rangiora, New Zealand} :: A Waimakariri town just north of Christchurch.
+
+== auckland-to-rotorua-road-trip
+query: best stops between auckland and rotorua
+source: autocomplete
+tier: between
+country: New Zealand
+h1: Stops Between Auckland and Rotorua
+cc: nz
+a: Auckland {Auckland, New Zealand}
+b: Rotorua {Rotorua, New Zealand}
+season: December to March is warmest. Winter is cooler, with occasional frost inland around the Waikato and Bay of Plenty.
+intro: Auckland to Rotorua runs south through the Waikato dairy country, then east toward the geothermal lakes of the Bay of Plenty. The route stays on the North Island.
+- Pokeno {Pokeno, New Zealand} :: A small town south of Auckland known as a highway stop.
+- Hamilton {Hamilton, New Zealand} :: The main Waikato city, with gardens and riverside paths.
+- Cambridge {Cambridge, New Zealand} :: A tree-lined Waikato town near Lake Karapiro.
+- Tirau {Tirau, New Zealand} :: A highway town known for corrugated-iron buildings.
+- Putaruru {Putaruru, New Zealand} :: A south Waikato town near the Blue Spring.
+- Tokoroa {Tokoroa, New Zealand} :: A forestry town on the road toward the central North Island.
+
+== auckland-to-waitomo-road-trip
+query: stops between auckland and waitomo
+source: autocomplete
+tier: between
+country: New Zealand
+h1: Stops Between Auckland and Waitomo
+cc: nz
+a: Auckland {Auckland, New Zealand}
+b: Waitomo {Waitomo Caves, New Zealand}
+season: December to March is warmest for walking. Winter is cooler and wetter in the Waikato hill country.
+intro: Auckland to Waitomo heads south through the Waikato, then west into limestone cave country. The drive stays on the North Island.
+- Pokeno {Pokeno, New Zealand} :: A highway town south of Auckland.
+- Huntly {Huntly, New Zealand} :: A Waikato River town on the main route south.
+- Hamilton {Hamilton, New Zealand} :: The Waikato's main city and a common break on the drive.
+- Te Awamutu {Te Awamutu, New Zealand} :: A Waikato town west of Cambridge, on the way toward the caves.
+- Otorohanga {Otorohanga, New Zealand} :: The nearest town to Waitomo, known for its kiwi house.
+
+== cape-town-to-plettenberg-bay-road-trip
+query: where to stop between cape town and plettenberg bay
+source: autocomplete
+tier: between
+country: South Africa
+h1: Where to Stop Between Cape Town and Plettenberg Bay
+cc: za
+a: Cape Town {Cape Town, South Africa}
+b: Plettenberg Bay {Plettenberg Bay, South Africa}
+season: November to March is warmest along the Garden Route. Winter is cooler and wetter, with shorter days.
+intro: Cape Town to Plettenberg Bay follows the N2 along the Garden Route, passing Overberg farmland, coastal towns and forested lagoons.
+- Somerset West {Somerset West, South Africa} :: A town at the foot of the Hottentots Holland Mountains, east of Cape Town.
+- Caledon {Caledon, South Africa} :: An Overberg town known for its mineral springs.
+- Swellendam {Swellendam, South Africa} :: A historic town with Cape Dutch buildings on the N2.
+- Heidelberg {Heidelberg, Western Cape, South Africa} :: A small Western Cape town between Swellendam and Riversdale.
+- Riversdale {Riversdale, South Africa} :: A farming town on the N2 before the Garden Route coast.
+- Mossel Bay {Mossel Bay, South Africa} :: A coastal town with a harbour and museum.
+- George {George, South Africa} :: The main Garden Route city, inland from the beaches.
+- Knysna {Knysna, South Africa} :: A lagoon town known for the Heads and forested shores.
+
+== seville-to-cordoba-road-trip
+query: where to stop between seville and cordoba
+source: autocomplete
+tier: between
+country: Spain
+h1: Where to Stop Between Seville and Cordoba
+cc: es
+a: Seville {Sevilla, Spain}
+b: Cordoba {Córdoba, Spain}
+season: Spring and autumn are mild. Summer is very hot in the Guadalquivir valley, and winter is cool.
+intro: Seville to Cordoba follows the Guadalquivir valley across Andalusia, passing Roman towns, olive country and river plains. The route is in southern Spain, not Asturias.
+- Carmona {Carmona, Spain} :: A hill town east of Seville with Roman remains and a historic centre.
+- Ecija {Écija, Spain} :: A Guadalquivir town known for church towers and a hot summer climate.
+- La Carlota {La Carlota, Córdoba, Spain} :: A planned 18th-century town on the road between Ecija and Cordoba.
+- Almodovar del Rio {Almodóvar del Río, Spain} :: A riverside town with a castle above the Guadalquivir.
+- Posadas {Posadas, Córdoba, Spain} :: A river town west of Cordoba on the valley road.
+
+== seville-to-lisbon-road-trip
+query: where to stop between seville and lisbon
+source: autocomplete
+tier: between
+country: Spain
+h1: Where to Stop Between Seville and Lisbon
+cc: es,pt
+a: Seville {Sevilla, Spain}
+b: Lisbon {Lisboa, Portugal}
+season: Spring and autumn are mild. Summer is hot inland, and winter is cooler with more rain on the Atlantic side.
+intro: Seville to Lisbon crosses western Andalusia into Portugal, then continues through the Alentejo toward the Tagus. The Spanish side of the route is in Andalusia, not Asturias.
+- Huelva {Huelva, Spain} :: A port city west of Seville and the usual Spanish stop before the border.
+- Ayamonte {Ayamonte, Spain} :: A Guadiana River town at the Portuguese border.
+- Vila Real de Santo Antonio {Vila Real de Santo António, Portugal} :: A Portuguese border town across the river from Ayamonte.
+- Beja {Beja, Portugal} :: An Alentejo city with a castle and a historic centre.
+- Evora {Évora, Portugal} :: A walled Alentejo city with a Roman temple and cathedral.
+- Alcacer do Sal {Alcácer do Sal, Portugal} :: A Sado River town on the road toward Lisbon.
+- Setubal {Setúbal, Portugal} :: A port city south of Lisbon on the Sado estuary.
+
+== edinburgh-to-glencoe-road-trip
+query: stops between edinburgh and glencoe
+source: autocomplete
+tier: between
+country: United Kingdom
+h1: Stops Between Edinburgh and Glencoe
+cc: gb
+a: Edinburgh {Edinburgh, Scotland}
+b: Glencoe {Glencoe, Scotland}
+season: May to September has the longest days. Winter is short on daylight, and Highland roads can be icy.
+intro: Edinburgh to Glencoe crosses central Scotland, then follows Highland glens toward the mountains of Lochaber.
+- Linlithgow {Linlithgow, Scotland} :: A town west of Edinburgh with a palace beside a loch.
+- Stirling {Stirling, Scotland} :: A historic city with a castle on a volcanic rock.
+- Callander {Callander, Scotland} :: A town at the edge of the Trossachs.
+- Crianlarich {Crianlarich, Scotland} :: A Highland junction village on the road west.
+- Tyndrum {Tyndrum, Scotland} :: A small village at a road split toward Glencoe and Oban.
+- Bridge of Orchy {Bridge of Orchy, Scotland} :: A Highland hamlet on the A82 north of Tyndrum.
+
+== edinburgh-to-york-road-trip
+query: stops between edinburgh and york
+source: autocomplete
+tier: between
+country: United Kingdom
+h1: Stops Between Edinburgh and York
+cc: gb
+a: Edinburgh {Edinburgh, Scotland}
+b: York {York, England}
+season: May to September is mildest. Winter is cold, with short days on the east-coast route.
+intro: Edinburgh to York follows the east coast through the Scottish Borders and north-east England, passing market towns and cathedral cities.
+- Dunbar {Dunbar, Scotland} :: A harbour town on the East Lothian coast.
+- Berwick-upon-Tweed {Berwick-upon-Tweed, England} :: A border town at the mouth of the Tweed.
+- Alnwick {Alnwick, England} :: A Northumberland town with a castle and gardens.
+- Morpeth {Morpeth, England} :: A market town north of Newcastle.
+- Durham {Durham, England} :: A cathedral city on a bend of the River Wear.
+- Darlington {Darlington, England} :: A railway town south of Durham on the way to York.
+
+== dublin-to-cork-road-trip
+query: stops between dublin and cork
+source: autocomplete
+tier: between
+country: Ireland
+h1: Stops Between Dublin and Cork
+cc: ie
+a: Dublin {Dublin, Ireland}
+b: Cork {Cork, Ireland}
+season: May to September is mildest. Winter is cool and wet, with short days.
+intro: Dublin to Cork runs south-west across the midlands and Munster, passing market towns, the Rock of Cashel and river valleys.
+- Naas {Naas, Ireland} :: A Kildare town on the main road south-west of Dublin.
+- Portlaoise {Portlaoise, Ireland} :: A midlands town at a major road junction.
+- Cashel {Cashel, Ireland} :: A Tipperary town known for the Rock of Cashel.
+- Cahir {Cahir, Ireland} :: A Suir River town with a castle.
+- Fermoy {Fermoy, Ireland} :: A Blackwater River town north of Cork.
+
+== dublin-to-dingle-road-trip
+query: stops between dublin and dingle
+source: autocomplete
+tier: between
+country: Ireland
+h1: Stops Between Dublin and Dingle
+cc: ie
+a: Dublin {Dublin, Ireland}
+b: Dingle {Dingle, County Kerry, Ireland}
+season: May to September is mildest for the Kerry coast. Winter is wet and windy, with shorter opening hours in small towns.
+intro: Dublin to Dingle crosses the midlands to Limerick, then continues into County Kerry and onto the Dingle Peninsula.
+- Naas {Naas, Ireland} :: A Kildare town south-west of Dublin.
+- Portlaoise {Portlaoise, Ireland} :: A midlands junction town.
+- Limerick {Limerick, Ireland} :: A Shannon city and the main stop before Kerry.
+- Adare {Adare, Ireland} :: A village south of Limerick with thatched cottages.
+- Tralee {Tralee, Ireland} :: The county town of Kerry, gateway to the Dingle Peninsula.
+- Castlemaine {Castlemaine, Ireland} :: A village between Tralee and the road onto the peninsula.
+
+== denver-to-breckenridge-road-trip
+query: stops between denver and breckenridge
+source: autocomplete
+tier: between
+country: United States
+h1: Stops Between Denver and Breckenridge
+cc: us
+a: Denver {Denver, Colorado}
+b: Breckenridge {Breckenridge, Colorado}
+season: December to March is ski season, with snow and possible I-70 closures. Summer is cooler in the mountains than in Denver.
+intro: Denver to Breckenridge follows I-70 west through the foothills and the Continental Divide corridor into Summit County.
+- Golden {Golden, Colorado} :: A foothills town west of Denver at the start of the mountain corridor.
+- Idaho Springs {Idaho Springs, Colorado} :: A historic mining town on Clear Creek.
+- Georgetown {Georgetown, Colorado} :: A silver-mining town with Victorian buildings.
+- Silverthorne {Silverthorne, Colorado} :: A Summit County town just after the Eisenhower Tunnel.
+- Frisco {Frisco, Colorado} :: A lake town between Silverthorne and Breckenridge.
+- Dillon {Dillon, Colorado} :: A town on Dillon Reservoir, a short drive from Breckenridge.
+
+== salt-lake-city-to-las-vegas-road-trip
+query: where to stop between salt lake city and las vegas
+source: autocomplete
+tier: between
+country: United States
+h1: Where to Stop Between Salt Lake City and Las Vegas
+cc: us
+a: Salt Lake City {Salt Lake City, Utah}
+b: Las Vegas {Las Vegas, Nevada}
+season: Spring and autumn are mild. Summer is very hot south of St George, and winter can bring snow in central Utah.
+intro: Salt Lake City to Las Vegas follows I-15 south through Utah valleys and red-rock country, then into the Mojave Desert of southern Nevada.
+- Provo {Provo, Utah} :: A Utah Valley city south of Salt Lake City.
+- Nephi {Nephi, Utah} :: A small town on I-15 in central Utah.
+- Fillmore {Fillmore, Utah} :: A historic town that was once Utah's territorial capital.
+- Beaver {Beaver, Utah} :: A southern Utah town on the interstate.
+- Cedar City {Cedar City, Utah} :: A southern Utah city near Cedar Breaks and Zion approaches.
+- St George {St. George, Utah} :: A red-rock city in Utah's Dixie, close to the Nevada line.
+- Mesquite {Mesquite, Nevada} :: A desert town on I-15 just inside Nevada.
+
+== portland-to-bend-road-trip
+query: stops between portland and bend
+source: autocomplete
+tier: between
+country: United States
+h1: Stops Between Portland and Bend
+cc: us
+a: Portland {Portland, Oregon}
+b: Bend {Bend, Oregon}
+season: June to September is driest east of the Cascades. Winter can bring snow on mountain passes, and the Willamette Valley is wetter.
+intro: Portland to Bend runs south through the Willamette Valley, then east over the Cascades into high-desert central Oregon.
+- Oregon City {Oregon City, Oregon} :: A Willamette River town south of Portland.
+- Salem {Salem, Oregon} :: Oregon's capital, in the mid-Willamette Valley.
+- Albany {Albany, Oregon} :: A valley town with a historic downtown.
+- Sisters {Sisters, Oregon} :: A Cascade town west of Bend with mountain views.
+- Redmond {Redmond, Oregon} :: A high-desert city just north of Bend.
+
+== calgary-to-kelowna-road-trip
+query: stops between calgary and kelowna
+source: autocomplete
+tier: between
+country: Canada
+h1: Stops Between Calgary and Kelowna
+cc: ca
+a: Calgary {Calgary, Alberta}
+b: Kelowna {Kelowna, British Columbia}
+season: June to September is warmest. Winter brings snow in the Rockies and mountain passes, and some scenic roads are slower.
+intro: Calgary to Kelowna crosses the Rockies into the British Columbia Interior, with routes through the mountain parks or the southern valleys toward the Okanagan.
+- Canmore {Canmore, Alberta} :: A mountain town just east of Banff National Park.
+- Banff {Banff, Alberta} :: The main town in Banff National Park.
+- Radium Hot Springs {Radium Hot Springs, British Columbia} :: A Columbia Valley town at the edge of Kootenay National Park.
+- Invermere {Invermere, British Columbia} :: A lake town in the Columbia Valley.
+- Golden {Golden, British Columbia} :: A Rocky Mountain town on the Trans-Canada Highway.
+- Revelstoke {Revelstoke, British Columbia} :: A Columbia River town between Glacier National Park and the Okanagan approaches.
+
+== calgary-to-revelstoke-road-trip
+query: stops between calgary and revelstoke
+source: autocomplete
+tier: between
+country: Canada
+h1: Stops Between Calgary and Revelstoke
+cc: ca
+a: Calgary {Calgary, Alberta}
+b: Revelstoke {Revelstoke, British Columbia}
+season: June to September is warmest for mountain driving. Winter brings snow and possible highway closures in the parks.
+intro: Calgary to Revelstoke follows the Trans-Canada Highway through Banff, Lake Louise and Yoho, then down to the Columbia River.
+- Canmore {Canmore, Alberta} :: A mountain town at the eastern edge of the Rockies.
+- Banff {Banff, Alberta} :: The Banff National Park townsite.
+- Lake Louise {Lake Louise, Alberta} :: A lakeside village on the Continental Divide highway.
+- Field {Field, British Columbia} :: A small village in Yoho National Park.
+- Golden {Golden, British Columbia} :: A town at the junction of the Trans-Canada and the Columbia Valley.
+
+== hanoi-to-hoi-an-road-trip
+query: where to stop between hanoi and hoi an
+source: autocomplete
+tier: between
+country: Vietnam
+h1: Where to Stop Between Hanoi and Hoi An
+cc: vn
+a: Hanoi {Hanoi, Vietnam}
+b: Hoi An {Hội An, Vietnam}
+season: February to April is often milder in the north. September to November can bring storms to the central coast.
+intro: Hanoi to Hoi An runs south through north-central Vietnam to the central coast, passing limestone country, Hue and Da Nang. The route covers more than the north alone.
+- Ninh Binh {Ninh Bình, Vietnam} :: A city known for limestone karsts and river caves.
+- Thanh Hoa {Thanh Hóa, Vietnam} :: A coastal province capital south of Ninh Binh.
+- Vinh {Vinh, Vietnam} :: A city in Nghe An province.
+- Dong Hoi {Đồng Hới, Vietnam} :: A coastal city near the Phong Nha caves.
+- Hue {Huế, Vietnam} :: The former imperial capital, with a citadel and royal tombs.
+- Da Nang {Da Nang, Vietnam} :: A coastal city just north of Hoi An.
+
+== hanoi-to-hue-road-trip
+query: where to stop between hanoi and hue
+source: autocomplete
+tier: between
+country: Vietnam
+h1: Where to Stop Between Hanoi and Hue
+cc: vn
+a: Hanoi {Hanoi, Vietnam}
+b: Hue {Huế, Vietnam}
+season: February to April is often milder. Autumn can bring rain and storms along the north-central coast.
+intro: Hanoi to Hue follows the narrow middle of Vietnam, passing karst landscapes and coastal cities before the former imperial capital.
+- Ninh Binh {Ninh Bình, Vietnam} :: Limestone karsts and boat caves south of Hanoi.
+- Thanh Hoa {Thanh Hóa, Vietnam} :: A coastal province capital on the road south.
+- Vinh {Vinh, Vietnam} :: A city in Nghe An province.
+- Ha Tinh {Hà Tĩnh, Vietnam} :: A province capital on the coastal highway.
+- Dong Hoi {Đồng Hới, Vietnam} :: A coastal city in Quang Binh.
+- Dong Ha {Đông Hà, Vietnam} :: A town in Quang Tri, north of Hue.
+
+== best-places-to-visit-in-japan-for-history-lovers
+query: best places to visit in japan for history
+also: best cities to visit in japan for history
+source: autocomplete
+tier: deferred
+destination: Japan
+country: Japan
+area: Japan
+criteria: history-culture
+h1: Best Places to Visit in Japan for History
+cc: jp
+region: Japan
+season: March to May and October to November are mild. Summer is hot and humid, and winter is cold in the north.
+intro: Japan's historic places range from old capitals and castle towns to shrine islands and preserved merchant streets.
+- Kyoto {Kyoto, Japan} :: The former imperial capital, with temples, shrines and palace grounds.
+- Nara {Nara, Japan} :: An early capital with temple complexes and a large park.
+- Kamakura {Kamakura, Japan} :: A coastal town of temples and a Great Buddha, once a shogunal seat.
+- Himeji {Himeji, Japan} :: A city known for its original castle keep.
+- Kanazawa {Kanazawa, Japan} :: A castle town with samurai and geisha districts.
+- Nikko {Nikko, Japan} :: A mountain town of shrines and mausoleums of the Tokugawa shoguns.
+- Hiroshima {Hiroshima, Japan} :: A city with the Peace Memorial Park and nearby Miyajima shrine.
+- Takayama {Takayama, Japan} :: A mountain town with preserved merchant streets.
+- Matsumoto {Matsumoto, Japan} :: A city with an original wooden castle keep.
+
+== best-places-to-visit-in-portugal-for-history-lovers
+query: best places to visit in portugal for history
+also: historical places to visit in portugal
+source: autocomplete
+tier: deferred
+destination: Portugal
+country: Portugal
+area: Portugal
+criteria: history-culture
+h1: Best Places to Visit in Portugal for History
+cc: pt
+region: Portugal
+season: April to June and September to October are mild. July and August are hotter and busier at major sites.
+intro: Portugal's historic places include Roman towns, medieval walls, maritime-age cities and hilltop villages.
+- Lisbon {Lisbon, Portugal} :: The capital, with castle walls, old quarters and maritime museums.
+- Evora {Évora, Portugal} :: A walled Alentejo city with a Roman temple.
+- Coimbra {Coimbra, Portugal} :: A university city with a historic hilltop campus.
+- Guimaraes {Guimarães, Portugal} :: A northern city tied to the founding of Portugal.
+- Tomar {Tomar, Portugal} :: A town known for the Convent of Christ.
+- Batalha {Batalha, Portugal} :: A town built around a Gothic monastery.
+- Elvas {Elvas, Portugal} :: A border town with extensive fortifications.
+- Braga {Braga, Portugal} :: A northern city with a cathedral and nearby hilltop sanctuary.
+- Sintra {Sintra, Portugal} :: A hill town of palaces and estates near Lisbon.
+
+== best-places-to-visit-in-morocco-for-history-lovers
+query: best historical places to visit in morocco
+source: autocomplete
+tier: deferred
+destination: Morocco
+country: Morocco
+area: Morocco
+criteria: history-culture
+h1: Best Places to Visit in Morocco for History
+cc: ma
+region: Morocco
+season: March to May and September to November are mild. Summer is very hot inland, and winter can be cold in the mountains.
+intro: Morocco's historic places include imperial cities, Roman ruins, kasbahs and old medina quarters across the country, not only the Rif.
+- Fes {Fes, Morocco} :: An imperial city with a large medieval medina and historic madrasas.
+- Marrakech {Marrakech, Morocco} :: An imperial city with palaces, mosques and a busy old square.
+- Meknes {Meknes, Morocco} :: An imperial city with gates, granaries and a nearby Roman site.
+- Volubilis {Volubilis, Morocco} :: A Roman archaeological site near Meknes.
+- Rabat {Rabat, Morocco} :: The capital, with a kasbah, walls and historic monuments.
+- Tetouan {Tétouan, Morocco} :: A northern city with a medina listed as a World Heritage site.
+- Essaouira {Essaouira, Morocco} :: A walled Atlantic port with ramparts and a historic harbour.
+- Ait Ben Haddou {Aït Benhaddou, Morocco} :: A fortified earthen village on the old southern caravan route.
+- Chefchaouen {Chefchaouen, Morocco} :: A mountain town with a compact medina in the Rif foothills.
+
+== best-places-to-visit-in-poland-for-history-lovers
+query: best historical places to visit in poland
+source: autocomplete
+tier: deferred
+destination: Poland
+country: Poland
+area: Poland
+criteria: history-culture
+h1: Best Places to Visit in Poland for History
+cc: pl
+region: Poland
+season: May to September is mildest. Winter is cold, with short days.
+intro: Poland's historic places include royal cities, castle towns, reconstructed old towns and memorial sites.
+- Krakow {Kraków, Poland} :: The former royal capital, with a castle hill and a large market square.
+- Warsaw {Warsaw, Poland} :: The capital, with a reconstructed old town and royal castle.
+- Gdansk {Gdańsk, Poland} :: A Baltic port city with a historic waterfront.
+- Wroclaw {Wrocław, Poland} :: A city of islands, churches and a market square.
+- Malbork {Malbork, Poland} :: A town known for its large brick castle.
+- Torun {Toruń, Poland} :: A Gothic brick town on the Vistula.
+- Lublin {Lublin, Poland} :: An eastern city with an old town and a castle chapel.
+- Zamosc {Zamość, Poland} :: A planned Renaissance town with a large square.
+- Poznan {Poznań, Poland} :: A western city with a historic centre and cathedral island.
+
+== best-places-to-visit-in-oman-in-january
+query: best places to visit in oman in january
+source: autocomplete
+tier: deferred
+destination: Oman
+country: Oman
+area: Oman
+criteria: month-january
+h1: Best Places to Visit in Oman in January
+cc: om
+region: Oman
+season: January is cool and dry across most of Oman, and it is a popular month for coast, desert and mountain trips.
+intro: January is one of the more comfortable months in Oman, with cooler days for cities, wadis and desert camps than in summer.
+- Muscat {Muscat, Oman} :: The capital, with a corniche, forts and souks.
+- Nizwa {Nizwa, Oman} :: An inland town with a fort and a traditional market.
+- Jebel Akhdar {Jebel Akhdar, Oman} :: A high plateau with villages and cooler air than the coast.
+- Wahiba Sands {Wahiba Sands, Oman} :: A desert of dunes used for overnight camps.
+- Sur {Sur, Oman} :: A coastal town known for dhow building and nearby beaches.
+- Ras al Jinz {Ras al Jinz, Oman} :: A turtle reserve on the eastern coast.
+- Misfat al Abriyeen {Misfat Al Abriyeen, Oman} :: A mountain village of stone houses and falaj channels.
+- Bahla {Bahla, Oman} :: An oasis town with a large fort and pottery workshops.
+
+== best-places-to-visit-in-brazil-in-january
+query: best places to visit in brazil in january
+source: autocomplete
+tier: deferred
+destination: Brazil
+country: Brazil
+area: Brazil
+criteria: month-january
+h1: Best Places to Visit in Brazil in January
+cc: br
+region: Brazil
+season: January is summer. It is hot across most of Brazil, with rain in the Amazon and a busy holiday season on many coasts.
+intro: January is peak summer in Brazil, with beach towns, southern highlands and holiday travel in full swing.
+- Rio de Janeiro {Rio de Janeiro, Brazil} :: Beaches, viewpoints and a busy summer calendar.
+- Salvador {Salvador, Brazil} :: A Bahian city with a historic centre and nearby beaches.
+- Florianopolis {Florianópolis, Brazil} :: An island city of beaches in the south.
+- Buzios {Búzios, Brazil} :: A peninsula of beaches east of Rio de Janeiro.
+- Paraty {Paraty, Brazil} :: A colonial coastal town between Rio and Sao Paulo.
+- Gramado {Gramado, Brazil} :: A highland town in Rio Grande do Sul, cooler than the coast.
+- Bonito {Bonito, Mato Grosso do Sul, Brazil} :: A town known for clear rivers and sinkholes.
+- Recife {Recife, Brazil} :: A north-eastern coastal city with nearby beaches.
+
+== best-places-to-visit-in-jamaica-in-january
+query: best place to visit in jamaica in january
+source: autocomplete
+tier: deferred
+destination: Jamaica
+country: Jamaica
+area: Jamaica
+criteria: month-january
+h1: Best Places to Visit in Jamaica in January
+cc: jm
+region: Jamaica
+season: January is in the drier season, with warm days and lower rainfall than autumn.
+intro: January is a popular month in Jamaica, with warm weather for beaches, the north coast and the cooler Blue Mountains.
+- Montego Bay {Montego Bay, Jamaica} :: A north-coast resort city with beaches and an international airport.
+- Negril {Negril, Jamaica} :: A west-coast town known for a long beach and cliffs.
+- Ocho Rios {Ocho Rios, Jamaica} :: A north-coast town near waterfalls and beaches.
+- Port Antonio {Port Antonio, Jamaica} :: A harbour town on the less crowded north-east coast.
+- Kingston {Kingston, Jamaica} :: The capital, with museums and access to the Blue Mountains.
+- Treasure Beach {Treasure Beach, Jamaica} :: A south-coast community of small bays.
+- Port Royal {Port Royal, Jamaica} :: A historic harbour town at the mouth of Kingston Harbour.
+
+== best-places-to-visit-in-sri-lanka-in-february
+query: best places to visit in sri lanka in february
+source: autocomplete
+tier: deferred
+destination: Sri Lanka
+country: Sri Lanka
+area: Sri Lanka
+criteria: month-february
+h1: Best Places to Visit in Sri Lanka in February
+cc: lk
+region: Sri Lanka
+season: February is in the drier season for much of the south and west. The east coast can also be relatively dry, while the north-east monsoon is easing.
+intro: February is a common month to travel around Sri Lanka, combining the cultural triangle, hill country and southern beaches. The page covers the whole island, not only Central Province.
+- Sigiriya {Sigiriya, Sri Lanka} :: A rock fortress in the cultural triangle.
+- Kandy {Kandy, Sri Lanka} :: A hill city with a lake and the Temple of the Tooth.
+- Ella {Ella, Sri Lanka} :: A hill town with viewpoints and tea country nearby.
+- Galle {Galle, Sri Lanka} :: A walled fort city on the south-west coast.
+- Mirissa {Mirissa, Sri Lanka} :: A south-coast beach town.
+- Nuwara Eliya {Nuwara Eliya, Sri Lanka} :: A cool hill town in tea country.
+- Anuradhapura {Anuradhapura, Sri Lanka} :: An ancient capital with stupas and ruins.
+- Trincomalee {Trincomalee, Sri Lanka} :: An east-coast harbour town with beaches.
+
+== best-places-to-visit-in-vietnam-in-february
+query: best places to visit in vietnam in february
+also: best cities to visit in vietnam in february
+source: autocomplete
+tier: deferred
+destination: Vietnam
+country: Vietnam
+area: Vietnam
+criteria: month-february
+h1: Best Places to Visit in Vietnam in February
+cc: vn
+region: Vietnam
+season: February is often cooler and drier in the south. The north can still be cool, and Tet can affect opening hours and transport.
+intro: February can work for a north-to-south trip in Vietnam, with cooler northern cities, the central coast and dry-season weather in the south. The page is nationwide, not only Northern Vietnam.
+- Hanoi {Hanoi, Vietnam} :: The capital, with lakes, old streets and museums.
+- Ha Long Bay {Ha Long Bay, Vietnam} :: A bay of limestone islands, often visited by boat from the north.
+- Hue {Hue, Vietnam} :: The former imperial capital on the central coast.
+- Hoi An {Hoi An, Vietnam} :: A historic trading town near the central coast.
+- Da Lat {Da Lat, Vietnam} :: A cool highland city of lakes and pine hills.
+- Ho Chi Minh City {Ho Chi Minh City, Vietnam} :: The southern metropolis, with markets and museums.
+- Phu Quoc {Phu Quoc, Vietnam} :: A southern island with beaches.
+- Ninh Binh {Ninh Binh, Vietnam} :: Limestone karsts and river caves south of Hanoi.
+
+== best-places-to-visit-in-costa-rica-in-february
+query: best places to visit in costa rica in february
+also: where to go in costa rica in february
+source: autocomplete
+tier: deferred
+destination: Costa Rica
+country: Costa Rica
+area: Costa Rica
+criteria: month-february
+h1: Best Places to Visit in Costa Rica in February
+cc: cr
+region: Costa Rica
+season: February is in the dry season on the Pacific side. The Caribbean coast can still see rain.
+intro: February is a popular dry-season month in Costa Rica, with volcanoes, cloud forest and Pacific beaches. The page covers the whole country, not only Puntarenas.
+- Arenal Volcano {Arenal Volcano, Costa Rica} :: A volcano area with hot springs and forest trails.
+- Monteverde {Monteverde, Costa Rica} :: A cloud-forest town in the mountains.
+- Manuel Antonio {Manuel Antonio, Costa Rica} :: A Pacific park and beach town.
+- Tamarindo {Tamarindo, Costa Rica} :: A Guanacaste beach town on the north Pacific.
+- Puerto Viejo de Talamanca {Puerto Viejo de Talamanca, Costa Rica} :: A Caribbean village with beaches and nearby forest.
+- San Jose {San José, Costa Rica} :: The capital, with museums and transport links.
+- Rincon de la Vieja {Rincón de la Vieja, Costa Rica} :: A volcanic national park in Guanacaste.
+- Tortuguero {Tortuguero, Costa Rica} :: A Caribbean canal village known for turtles and wildlife.
+
+== best-places-to-visit-in-portugal-in-march
+query: best places to visit in portugal in march
+also: best cities to visit in portugal in march | where to go in portugal in march
+source: autocomplete
+tier: deferred
+destination: Portugal
+country: Portugal
+area: Portugal
+criteria: month-march
+h1: Best Places to Visit in Portugal in March
+cc: pt
+region: Portugal
+season: March is early spring, with milder days than winter and fewer visitors than summer. Rain is still possible, especially in the north.
+intro: March is a quieter month in Portugal, good for cities, historic towns and the first warmer days on the coast.
+- Lisbon {Lisbon, Portugal} :: The capital, with viewpoints, trams and neighbourhood walks.
+- Porto {Porto, Portugal} :: A riverside city known for port wine lodges.
+- Coimbra {Coimbra, Portugal} :: A university city on the Mondego.
+- Evora {Évora, Portugal} :: A walled Alentejo city.
+- Lagos {Lagos, Portugal} :: An Algarve town with cliffs and beaches.
+- Sintra {Sintra, Portugal} :: A hill town of palaces near Lisbon.
+- Braga {Braga, Portugal} :: A northern city with churches and a historic centre.
+- Aveiro {Aveiro, Portugal} :: A lagoon city known for canals and nearby beaches.
+
+== best-places-to-visit-in-spain-in-march
+query: best places to visit in spain in march
+also: best cities to visit in spain in march
+source: autocomplete
+tier: deferred
+destination: Spain
+country: Spain
+area: Spain
+criteria: month-march
+h1: Best Places to Visit in Spain in March
+cc: es
+region: Spain
+season: March is early spring. The south is milder, the north is cooler, and mountain areas can still have snow.
+intro: March is a shoulder month in Spain, useful for city trips and southern coasts before the summer crowds. The page covers the whole country, not Asturias.
+- Seville {Seville, Spain} :: An Andalusian city with a cathedral, palace and old quarters.
+- Granada {Granada, Spain} :: A city known for the Alhambra, with mountains nearby.
+- Valencia {Valencia, Spain} :: A Mediterranean city with a historic centre and a long park.
+- Barcelona {Barcelona, Spain} :: A coastal city of architecture, markets and neighbourhoods.
+- Madrid {Madrid, Spain} :: The capital, with museums, parks and historic squares.
+- Malaga {Malaga, Spain} :: A southern coastal city with museums and beaches.
+- Bilbao {Bilbao, Spain} :: A northern city with a riverside museum and old town.
+- Palma {Palma, Mallorca, Spain} :: The capital of Mallorca, milder than much of the mainland in early spring.
+
+== best-places-to-visit-in-scotland-for-off-the-beaten-path
+query: hidden gems in scotland to visit
+also: hidden places in scotland to visit | hidden gems in scotland
+source: autocomplete
+tier: deferred
+destination: Scotland
+country: United Kingdom
+area: Scotland
+criteria: off-the-beaten-path
+h1: Hidden Gems in Scotland to Visit
+cc: gb
+region: Scotland
+season: May to September has the longest days. Winter is cold and wet, with short daylight.
+intro: Away from the busiest Highland stops, Scotland has quiet islands, coastal villages, forest towns and small historic burghs.
+- Plockton {Plockton, Scotland} :: A sheltered west-coast village on Loch Carron.
+- Cromarty {Cromarty, Scotland} :: A Black Isle town at the mouth of the Cromarty Firth.
+- Dunkeld {Dunkeld, Scotland} :: A Tay valley town with a cathedral and riverside walks.
+- Culross {Culross, Scotland} :: A Fife village with a historic palace and cobbled streets.
+- Tobermory {Tobermory, Scotland} :: The main town on the Isle of Mull, with a painted harbour.
+- Kirkcudbright {Kirkcudbright, Scotland} :: A Dumfries and Galloway town known for artists and a harbour.
+- Melrose {Melrose, Scotland} :: A Borders town with abbey ruins.
+- Ullapool {Ullapool, Scotland} :: A north-west harbour village and ferry port.
+- North Berwick {North Berwick, Scotland} :: A coastal town in East Lothian with beaches and a harbour.
+
+== best-places-to-visit-in-sri-lanka-for-wildlife
+query: best places to see wildlife in sri lanka
+also: best places for wildlife in sri lanka
+source: autocomplete
+tier: deferred
+destination: Sri Lanka
+country: Sri Lanka
+area: Sri Lanka
+criteria: wildlife
+h1: Best Places to See Wildlife in Sri Lanka
+cc: lk
+region: Sri Lanka
+season: Wildlife viewing depends on the park. The dry months help in many southern and eastern parks, while rain patterns differ by coast.
+intro: Sri Lanka has national parks for elephants, leopards and birds, plus wetlands and marine areas. Parks sit across the island, not only in Central Province.
+- Yala National Park {Yala National Park, Sri Lanka} :: A south-east park known for leopards, elephants and birds.
+- Udawalawe National Park {Udawalawe National Park, Sri Lanka} :: A park around a reservoir, known for elephants.
+- Wilpattu National Park {Wilpattu National Park, Sri Lanka} :: A north-western park of lakes and forest.
+- Minneriya National Park {Minneriya National Park, Sri Lanka} :: A park known for elephants gathering near the reservoir.
+- Bundala National Park {Bundala National Park, Sri Lanka} :: A southern wetland park important for birds.
+- Sinharaja Forest Reserve {Sinharaja Forest Reserve, Sri Lanka} :: A rainforest reserve with endemic birds.
+- Horton Plains National Park {Horton Plains National Park, Sri Lanka} :: A highland park with grassland, forest and viewpoints.
+- Kumana National Park {Kumana National Park, Sri Lanka} :: An eastern park known for birds and lagoons.
+
+== best-places-to-visit-in-brazil-for-wildlife
+query: best places to see wildlife in brazil
+also: best places to see animals in brazil
+source: autocomplete
+tier: deferred
+destination: Brazil
+country: Brazil
+area: Brazil
+criteria: wildlife
+h1: Best Places to See Wildlife in Brazil
+cc: br
+region: Brazil
+season: Wildlife viewing depends on the region. The Pantanal is often easier in the dry season, while the Amazon and coast have their own rain patterns.
+intro: Brazil's wildlife areas include wetlands, rainforest, coastal reserves and island parks, spread across a very large country.
+- Pantanal {Pantanal, Brazil} :: A vast wetland known for jaguars, caiman and birds.
+- Manaus {Manaus, Brazil} :: The main gateway city for Amazon river trips.
+- Fernando de Noronha {Fernando de Noronha, Brazil} :: An Atlantic archipelago with marine life and bird colonies.
+- Bonito {Bonito, Mato Grosso do Sul, Brazil} :: A town known for clear rivers and nearby wildlife.
+- Iguazu Falls {Iguaçu Falls, Brazil} :: Waterfalls on the border, with surrounding Atlantic Forest.
+- Abrolhos {Abrolhos Marine National Park, Brazil} :: A marine park off Bahia known for whales in season and reefs.
+- Chapada dos Veadeiros {Chapada dos Veadeiros, Brazil} :: A highland national park with cerrado wildlife.
+- Mamiraua {Mamirauá Sustainable Development Reserve, Brazil} :: A flooded-forest reserve in the Amazon.
+
+== best-places-to-visit-in-thailand-in-february
+query: best places to visit in thailand in february
+also: where to go in thailand in february
+source: autocomplete
+tier: deferred
+destination: Thailand
+country: Thailand
+area: Thailand
+criteria: month-february
+h1: Best Places to Visit in Thailand in February
+cc: th
+region: Thailand
+season: February is in the cooler, drier season across much of Thailand. Sea conditions vary by coast.
+intro: February is a popular month in Thailand, with cooler weather in the north and beach weather on both the Gulf and Andaman coasts. The page is nationwide, not only the Andaman Coast.
+- Phuket {Phuket, Thailand} :: A large Andaman island with beaches, an old town and an international airport.
+- Hua Hin {Hua Hin, Thailand} :: A Gulf coast town south of Bangkok.
+- Sukhothai {Sukhothai, Thailand} :: A historic park of temple ruins in the lower north.
+- Ko Lanta {Ko Lanta, Thailand} :: An Andaman island with long beaches and a quieter pace than Phuket.
+- Koh Tao {Koh Tao, Thailand} :: A small Gulf island known for snorkeling and diving.
+- Khao Lak {Khao Lak, Thailand} :: A quieter Andaman beach area north of Phuket.
+- Lampang {Lampang, Thailand} :: A northern town with temples and a slower pace than Chiang Mai.
+- Nan {Nan, Thailand} :: A northern province town near the Laos border, with temples and mountain roads.
+- Trang {Trang, Thailand} :: A southern town and gateway to quieter Andaman islands.
+
+== best-places-to-visit-in-utah-for-skiing
+query: best ski resorts in utah
+also: best ski resorts in utah for beginners | best ski resorts in utah for families
+source: autocomplete
+tier: deferred
+destination: Utah
+country: United States
+area: Utah
+criteria: skiing
+h1: Best Places to Ski in Utah
+cc: us
+region: Utah
+season: December to April is the main ski season. Snow can linger into spring at higher resorts.
+intro: Utah's ski areas sit in the Wasatch and nearby ranges, from canyons above Salt Lake City to resort towns farther east and south.
+- Park City {Park City, Utah} :: A historic mining town with large ski areas nearby.
+- Alta {Alta, Utah} :: A Little Cottonwood Canyon resort known for snow.
+- Snowbird {Snowbird, Utah} :: A Little Cottonwood resort with a high base and tram.
+- Brighton {Brighton, Utah} :: A Big Cottonwood Canyon ski area close to Salt Lake City.
+- Solitude {Solitude Mountain Resort, Utah} :: A Big Cottonwood resort village.
+- Deer Valley {Deer Valley, Utah} :: A ski area above Park City.
+- Snowbasin {Snowbasin, Utah} :: A resort in the mountains east of Ogden.
+- Brian Head {Brian Head, Utah} :: A southern Utah ski town near Cedar Breaks.
+- Sundance {Sundance Resort, Utah} :: A resort in Provo Canyon on Mount Timpanogos.
+
+== best-places-to-visit-in-ireland-for-solo-travelers
+query: best places to visit in ireland solo
+source: autocomplete
+tier: deferred
+destination: Ireland
+country: Ireland
+area: Ireland
+criteria: solo
+h1: Best Places to Visit in Ireland for Solo Travelers
+cc: ie
+region: Ireland
+season: May to September is mildest. Winter is cool and wet, with shorter days.
+intro: Ireland is straightforward to travel alone, with walkable cities, hostels, buses and trains linking towns and coastal routes.
+- Dublin {Dublin, Ireland} :: The capital, with museums, pubs and easy transport.
+- Galway {Galway, Ireland} :: A west-coast city with a compact centre and nearby countryside.
+- Cork {Cork, Ireland} :: A southern city with a market, harbour and nearby coast.
+- Killarney {Killarney, Ireland} :: A Kerry town beside lakes and national park trails.
+- Kilkenny {Kilkenny, Ireland} :: A medieval inland city with a castle and walkable streets.
+- Dingle {Dingle, Ireland} :: A harbour town on the Dingle Peninsula.
+- Westport {Westport, Ireland} :: A Mayo town near Croagh Patrick and the coast.
+- Clifden {Clifden, Ireland} :: A Connemara town with a compact centre and coastal walks.
+- Doolin {Doolin, Ireland} :: A County Clare village near the Cliffs of Moher and ferry links.
+
+== where-to-stay-in-mallorca-for-without-a-car
+query: where to stay in mallorca without a car
+also: best place to stay in mallorca without a car | best area to stay in mallorca without a car
+source: autocomplete
+destination: Mallorca
+country: Spain
+area: Mallorca
+criteria: without-a-car
+h1: Where to Stay in Mallorca without a Car
+cc: es
+region: Mallorca
+noun: a trip without a car
+label: without a car
+season: May to October is warm for beaches. July and August are hottest and busiest, and winter is quieter with fewer seasonal buses.
+intro: Mallorca has a rail line from Palma toward the north and buses linking many coastal towns. Without a car, stay in Palma or in a town on those routes so beaches and the next town stay reachable.
+- Palma {Palma, Mallorca, Spain} :: The capital, with the main bus and train stations, a walkable old town and a seafront.
+- Port de Soller {Port de Sóller, Mallorca, Spain} :: A harbour town linked to Palma by train and tram, with a beach and promenade.
+- Soller {Sóller, Mallorca, Spain} :: A valley town on the Palma train line, a short tram ride from the port.
+- Alcudia {Alcúdia, Mallorca, Spain} :: A north-coast town with a walled old centre, beaches and bus links.
+- Port de Pollenca {Port de Pollença, Mallorca, Spain} :: A northern bay town with a promenade and buses toward Pollenca and Alcudia.
+- Inca {Inca, Mallorca, Spain} :: An inland market town on the train line from Palma.
+- Cala d'Or {Cala d'Or, Mallorca, Spain} :: A south-east resort area reached by bus from Palma and nearby towns.
+
+== where-to-stay-in-sicily-for-without-a-car
+query: where to stay in sicily without a car
+also: best place to stay in sicily without a car
+source: autocomplete
+destination: Sicily
+country: Italy
+area: Sicily
+criteria: without-a-car
+h1: Where to Stay in Sicily without a Car
+cc: it
+region: Sicily
+noun: a trip without a car
+label: without a car
+season: April to June and September to October are milder. July and August are hottest, and winter is cooler with more rain.
+intro: Sicily's larger cities are linked by trains and intercity buses. Without a car, stay in a city or coastal town on those routes rather than in a remote inland village.
+- Palermo {Palermo, Sicily, Italy} :: The capital, with the main station, buses and a walkable historic centre.
+- Catania {Catania, Sicily, Italy} :: An east-coast city with an airport, trains and buses toward Taormina and Syracuse.
+- Taormina {Taormina, Sicily, Italy} :: A hill town above the coast, reached by bus or train from the station below.
+- Syracuse {Siracusa, Sicily, Italy} :: A historic city with trains and buses, and the island quarter of Ortigia.
+- Cefalu {Cefalù, Sicily, Italy} :: A coastal town on the rail line east of Palermo.
+- Trapani {Trapani, Sicily, Italy} :: A west-coast port with trains, buses and boats toward the Egadi islands.
+- Agrigento {Agrigento, Sicily, Italy} :: A south-coast city with buses and trains, near the Valley of the Temples.
+
+== where-to-stay-in-algarve-for-without-a-car
+query: where to stay in algarve without a car
+also: best place to stay in algarve without a car
+source: autocomplete
+destination: Algarve
+country: Portugal
+area: Algarve
+criteria: without-a-car
+h1: Where to Stay in Algarve without a Car
+cc: pt
+region: Algarve
+noun: a trip without a car
+label: without a car
+season: May to October is warm for beaches. July and August are hottest and busiest, and winter is milder than northern Europe.
+intro: The Algarve has a regional railway and buses linking the main towns. Without a car, stay in a town on those routes so beaches and the next stop stay practical.
+- Faro {Faro, Portugal} :: The regional capital, with the airport, main station and buses along the coast.
+- Lagos {Lagos, Portugal} :: A west-Algarve town on the railway, with a historic centre and nearby beaches.
+- Albufeira {Albufeira, Portugal} :: A central resort town with buses and a station a short ride inland.
+- Tavira {Tavira, Portugal} :: An east-Algarve town on the railway, with a riverfront and island beaches nearby.
+- Portimao {Portimão, Portugal} :: A harbour city on the railway, close to Praia da Rocha.
+- Olhao {Olhão, Portugal} :: A fishing town east of Faro, on the railway and ferry routes to the islands.
+- Silves {Silves, Portugal} :: An inland town with a castle, reached by bus from the coast.
+- Loule {Loulé, Portugal} :: A market town inland from Faro, with bus links.
+
+== where-to-stay-in-oahu-for-without-a-car
+query: where to stay in oahu without a car
+also: best place to stay in oahu without a car
+source: autocomplete
+destination: Oahu
+country: United States
+area: Oahu
+criteria: without-a-car
+h1: Where to Stay in Oahu without a Car
+cc: us
+region: Oahu
+noun: a trip without a car
+label: without a car
+season: Oahu is warm all year. Winter can bring bigger north-shore waves, and summer is often calmer on many south-shore beaches.
+intro: Oahu has a public bus network centred on Honolulu. Without a car, stay in Waikiki or another Honolulu neighbourhood with frequent buses, then day-trip rather than changing bases.
+- Waikiki {Waikiki, Honolulu, Hawaii} :: The main visitor district, walkable, with frequent buses and a beach.
+- Honolulu {Honolulu, Hawaii} :: The city centre next to Waikiki, with downtown, Chinatown and bus hubs.
+- Kailua {Kailua, Honolulu County, Hawaii} :: A windward town with a beach, reached by bus over the Pali or around the coast.
+- Haleiwa {Haleiwa, Hawaii} :: A north-shore town on the bus route, useful as a day trip more than a first base.
+- Pearl City {Pearl City, Hawaii} :: A central town on the bus network west of Honolulu.
+- Kapolei {Kapolei, Hawaii} :: A west-side town with bus links, farther from Waikiki.
+- Hawaii Kai {Hawaii Kai, Honolulu, Hawaii} :: An east Honolulu neighbourhood with buses toward Hanauma Bay and the coast.
+
+== where-to-stay-in-curacao-for-snorkeling
+query: where to stay in curacao for snorkeling
+also: where to stay in curacao for diving
+source: autocomplete
+destination: Curacao
+country: Curacao
+area: Curacao
+criteria: snorkeling
+h1: Where to Stay in Curacao for Snorkeling
+cc: cw,nl
+region: Curacao
+noun: snorkeling
+label: for snorkeling
+season: February to September is often drier, with generally calmer water. October to January can be wetter.
+intro: Curacao's snorkeling is strongest on the west and south-west coast, where shore entries and small coves sit close to the road. Stay near those bays or in Willemstad and travel out for the day.
+- Westpunt {Westpunt, Curaçao} :: A quiet west-end village near several well-known shore snorkeling coves.
+- Playa Lagun {Playa Lagun, Curaçao} :: A small west-coast cove used for swimming and snorkeling.
+- Playa Kenepa {Playa Kenepa, Curaçao} :: A west-coast beach with clear water close to shore.
+- Lagun {Lagun, Curaçao} :: A north-west coastal area of small bays.
+- Jan Thiel {Jan Thiel, Curaçao} :: A south-coast beach area with resorts and nearby snorkeling.
+- Caracasbaai {Caracasbaai, Curaçao} :: A south-east bay known for shore diving and snorkeling.
+- Willemstad {Willemstad, Curaçao} :: The capital, useful as a base with trips to west-coast bays.
+
+== where-to-stay-in-muscat-for-first-timers
+query: where to stay in muscat for first time
+source: autocomplete
+destination: Muscat
+country: Oman
+area: Muscat
+criteria: first-timers
+h1: Where to Stay in Muscat for First Timers
+cc: om
+region: Muscat Governorate
+season: October to April is cooler. May to September is very hot, so outdoor walks are easier early or late in the day.
+intro: Muscat stretches along the coast, with older harbour quarters, newer city districts and resort strips. First visits usually start in a central district with access to Muttrah, the corniche and the main sights.
+- Muttrah {Muttrah, Muscat, Oman} :: The historic harbour quarter, with a corniche, souk and fort views.
+- Qurum {Qurum, Muscat, Oman} :: A central district with a beach, parks and hotels.
+- Al Khuwair {Al Khuwair, Muscat, Oman} :: A central neighbourhood with hotels, restaurants and road links.
+- Ruwi {Ruwi, Muscat, Oman} :: A busy commercial district inland from Muttrah.
+- Madinat Sultan Qaboos {Madinat as Sultan Qaboos, Muscat, Oman} :: A residential and hotel district west of Qurum.
+- Al Mouj {Al Mouj, Muscat, Oman} :: A marina district on the coast west of the centre.
+- Bawshar {Bawshar, Muscat, Oman} :: A large district covering much of central and western Muscat.
+- Seeb {Seeb, Muscat, Oman} :: A coastal district near the airport, west of the city centre.

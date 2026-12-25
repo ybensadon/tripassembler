@@ -1,0 +1,359 @@
+{
+ "best_season": "May to September is mildest. Winter is cold, with short days on the east-coast route.",
+ "country": "United Kingdom",
+ "country_codes": [
+  "gb"
+ ],
+ "end": {
+  "country_code": "gb",
+  "geocoded_as": "York, York and North Yorkshire, England, United Kingdom",
+  "label": "York",
+  "lat": 53.96566,
+  "lon": -1.07431,
+  "name": "York",
+  "osm": {
+   "id": 134353,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Edinburgh, good stops are Dunbar, Berwick-upon-Tweed, Alnwick, Morpeth, Durham and Darlington. Dunbar comes first: a harbour town on the East Lothian coast.",
+   "question": "What are the best stops between Edinburgh and York?"
+  },
+  {
+   "answer": "The most direct road route is about 328 km (204 mi), roughly 4 h 05 min of driving without traffic or breaks. With every stop on this page it becomes about 371 km (230 mi) and 5 h 20 min of driving.",
+   "question": "How long is the drive from Edinburgh to York?"
+  },
+  {
+   "answer": "On this route, Morpeth is the stop closest to halfway, about 175 km (109 mi) from Edinburgh by road.",
+   "question": "What is halfway between Edinburgh and York?"
+  },
+  {
+   "answer": "May to September is mildest. Winter is cold, with short days on the east-coast route.",
+   "question": "When is the best time to drive from Edinburgh to York?"
+  },
+  {
+   "answer": "Yes. Start from Edinburgh, set York as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Edinburgh to York road trip?"
+  }
+ ],
+ "h1": "Stops Between Edinburgh and York",
+ "intro": "Edinburgh to York follows the east coast through the Scottish Borders and north-east England, passing market towns and cathedral cities.",
+ "kind": "between",
+ "meta_description": "Stops Between Edinburgh and York: Dunbar, Berwick-upon-Tweed, Alnwick and more. About 371 km with every stop, each leg mapped with drive times.",
+ "path": "/between/edinburgh-and-york",
+ "plan": {
+  "interests": "Road trip with stops: Dunbar, Berwick-upon-Tweed, Alnwick, Morpeth",
+  "origin": "Edinburgh",
+  "travel_mode": "drive",
+  "where": "York"
+ },
+ "primary_query": "stops between edinburgh and york",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 327591,
+  "direct_duration_s": 14843,
+  "distance_m": 370802,
+  "duration_s": 19096,
+  "geometry": [
+   [
+    -3.1885,
+    55.9534
+   ],
+   [
+    -3.1227,
+    55.9575
+   ],
+   [
+    -3.0528,
+    55.9244
+   ],
+   [
+    -2.5158,
+    56.0021
+   ],
+   [
+    -2.3614,
+    55.9399
+   ],
+   [
+    -2.3127,
+    55.883
+   ],
+   [
+    -2.0786,
+    55.843
+   ],
+   [
+    -2.0027,
+    55.7692
+   ],
+   [
+    -1.9616,
+    55.6974
+   ],
+   [
+    -1.7443,
+    55.5168
+   ],
+   [
+    -1.7072,
+    55.4132
+   ],
+   [
+    -1.7273,
+    55.2842
+   ],
+   [
+    -1.6907,
+    55.1675
+   ],
+   [
+    -1.6282,
+    55.0363
+   ],
+   [
+    -1.6977,
+    54.9651
+   ],
+   [
+    -1.5599,
+    54.9024
+   ],
+   [
+    -1.5145,
+    54.739
+   ],
+   [
+    -1.6793,
+    54.6434
+   ],
+   [
+    -1.7454,
+    54.645
+   ],
+   [
+    -1.7471,
+    54.6685
+   ],
+   [
+    -1.6766,
+    54.564
+   ],
+   [
+    -1.5557,
+    54.5242
+   ],
+   [
+    -1.6659,
+    54.4683
+   ],
+   [
+    -1.662,
+    54.3982
+   ],
+   [
+    -1.4158,
+    54.128
+   ],
+   [
+    -1.3775,
+    54.0102
+   ],
+   [
+    -1.0741,
+    53.9659
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 49082,
+    "duration_s": 2642,
+    "from": "Edinburgh",
+    "to": "Dunbar"
+   },
+   {
+    "distance_m": 46198,
+    "duration_s": 2306,
+    "from": "Dunbar",
+    "to": "Berwick-upon-Tweed"
+   },
+   {
+    "distance_m": 48105,
+    "duration_s": 2416,
+    "from": "Berwick-upon-Tweed",
+    "to": "Alnwick"
+   },
+   {
+    "distance_m": 31263,
+    "duration_s": 1584,
+    "from": "Alnwick",
+    "to": "Morpeth"
+   },
+   {
+    "distance_m": 81783,
+    "duration_s": 4262,
+    "from": "Morpeth",
+    "to": "Durham"
+   },
+   {
+    "distance_m": 23605,
+    "duration_s": 1660,
+    "from": "Durham",
+    "to": "Darlington"
+   },
+   {
+    "distance_m": 90767,
+    "duration_s": 4226,
+    "from": "Darlington",
+    "to": "York"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "edinburgh-and-york",
+ "source_hash": "31889f5f9a6ccdbf",
+ "start": {
+  "country_code": "gb",
+  "geocoded_as": "City of Edinburgh, Scotland, United Kingdom",
+  "label": "Edinburgh",
+  "lat": 55.95335,
+  "lon": -3.18837,
+  "name": "Edinburgh",
+  "osm": {
+   "id": 1920901,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Scotland",
+   "detour_m": 3239,
+   "geocoded_as": "Dunbar, East Lothian, Scotland, EH42 1ER, United Kingdom",
+   "lat": 56.00214,
+   "lon": -2.51582,
+   "name": "Dunbar",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 29541385,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A harbour town on the East Lothian coast."
+  },
+  {
+   "area": "England",
+   "detour_m": 0,
+   "geocoded_as": "Berwick-upon-Tweed, Northumberland, North East, England, United Kingdom",
+   "lat": 55.76924,
+   "lon": -2.00265,
+   "name": "Berwick-upon-Tweed",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 8417817,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A border town at the mouth of the Tweed."
+  },
+  {
+   "area": "England",
+   "detour_m": 1854,
+   "geocoded_as": "Alnwick, Northumberland, North East, England, United Kingdom",
+   "lat": 55.41334,
+   "lon": -1.70724,
+   "name": "Alnwick",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 8418485,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Northumberland town with a castle and gardens."
+  },
+  {
+   "area": "England",
+   "detour_m": 1192,
+   "geocoded_as": "Morpeth, Northumberland, North East, England, United Kingdom",
+   "lat": 55.16754,
+   "lon": -1.69074,
+   "name": "Morpeth",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 8418555,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A market town north of Newcastle."
+  },
+  {
+   "area": "England",
+   "detour_m": 0,
+   "geocoded_as": "County Durham, North East, England, United Kingdom",
+   "lat": 54.66667,
+   "lon": -1.75,
+   "name": "Durham",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 88067,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A cathedral city on a bend of the River Wear."
+  },
+  {
+   "area": "England",
+   "detour_m": 17304,
+   "geocoded_as": "Darlington, Tees Valley, England, DL1 5PW, United Kingdom",
+   "lat": 54.52421,
+   "lon": -1.55558,
+   "name": "Darlington",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 26701366,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A railway town south of Durham on the way to York."
+  }
+ ],
+ "suggested_page": "edinburgh-to-york-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Edinburgh and York | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:25:04+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:25:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

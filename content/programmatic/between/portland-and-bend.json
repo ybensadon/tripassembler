@@ -1,0 +1,373 @@
+{
+ "best_season": "June to September is driest east of the Cascades. Winter can bring snow on mountain passes, and the Willamette Valley is wetter.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Bend, Deschutes County, Oregon, United States",
+  "label": "Bend",
+  "lat": 44.05817,
+  "lon": -121.31531,
+  "name": "Bend",
+  "osm": {
+   "id": 186761,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Portland, good stops are Oregon City, Salem, Albany, Sisters and Redmond. Oregon City comes first: a Willamette River town south of Portland.",
+   "question": "What are the best stops between Portland and Bend?"
+  },
+  {
+   "answer": "The most direct road route is about 283 km (176 mi), roughly 3 h 55 min of driving without traffic or breaks. With every stop on this page it becomes about 358 km (222 mi) and 5 h 25 min of driving.",
+   "question": "How long is the drive from Portland to Bend?"
+  },
+  {
+   "answer": "On this route, Albany is the stop closest to halfway, about 134 km (84 mi) from Portland by road.",
+   "question": "What is halfway between Portland and Bend?"
+  },
+  {
+   "answer": "June to September is driest east of the Cascades. Winter can bring snow on mountain passes, and the Willamette Valley is wetter.",
+   "question": "When is the best time to drive from Portland to Bend?"
+  },
+  {
+   "answer": "Yes. Start from Portland, set Bend as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Portland to Bend road trip?"
+  }
+ ],
+ "h1": "Stops Between Portland and Bend",
+ "intro": "Portland to Bend runs south through the Willamette Valley, then east over the Cascades into high-desert central Oregon.",
+ "kind": "between",
+ "meta_description": "Stops Between Portland and Bend: Oregon City, Salem, Albany and more. About 358 km with every stop, each leg mapped with drive times.",
+ "path": "/between/portland-and-bend",
+ "plan": {
+  "interests": "Road trip with stops: Oregon City, Salem, Albany, Sisters",
+  "origin": "Portland",
+  "travel_mode": "drive",
+  "where": "Bend"
+ },
+ "primary_query": "stops between portland and bend",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 283361,
+  "direct_duration_s": 14157,
+  "distance_m": 357824,
+  "duration_s": 19556,
+  "geometry": [
+   [
+    -122.6742,
+    45.5202
+   ],
+   [
+    -122.6422,
+    45.481
+   ],
+   [
+    -122.6437,
+    45.4487
+   ],
+   [
+    -122.5752,
+    45.4185
+   ],
+   [
+    -122.6068,
+    45.3572
+   ],
+   [
+    -122.6515,
+    45.3477
+   ],
+   [
+    -122.6792,
+    45.3661
+   ],
+   [
+    -122.7598,
+    45.3675
+   ],
+   [
+    -122.7709,
+    45.2787
+   ],
+   [
+    -122.9601,
+    45.073
+   ],
+   [
+    -122.9948,
+    44.9827
+   ],
+   [
+    -123.0337,
+    44.9393
+   ],
+   [
+    -122.9849,
+    44.8994
+   ],
+   [
+    -123.0505,
+    44.7561
+   ],
+   [
+    -123.0632,
+    44.6452
+   ],
+   [
+    -123.1059,
+    44.6365
+   ],
+   [
+    -122.9508,
+    44.629
+   ],
+   [
+    -122.9064,
+    44.5224
+   ],
+   [
+    -122.8482,
+    44.4985
+   ],
+   [
+    -122.7364,
+    44.3977
+   ],
+   [
+    -122.6291,
+    44.4135
+   ],
+   [
+    -122.5076,
+    44.39
+   ],
+   [
+    -122.2922,
+    44.4068
+   ],
+   [
+    -122.245,
+    44.3952
+   ],
+   [
+    -122.2158,
+    44.4093
+   ],
+   [
+    -122.2093,
+    44.3832
+   ],
+   [
+    -122.0197,
+    44.4104
+   ],
+   [
+    -121.9415,
+    44.4365
+   ],
+   [
+    -121.8757,
+    44.4309
+   ],
+   [
+    -121.873,
+    44.4189
+   ],
+   [
+    -121.7144,
+    44.4298
+   ],
+   [
+    -121.6237,
+    44.3705
+   ],
+   [
+    -121.5492,
+    44.291
+   ],
+   [
+    -121.3564,
+    44.2948
+   ],
+   [
+    -121.1739,
+    44.2726
+   ],
+   [
+    -121.3153,
+    44.0582
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 24831,
+    "duration_s": 1787,
+    "from": "Portland",
+    "to": "Oregon City"
+   },
+   {
+    "distance_m": 68957,
+    "duration_s": 3423,
+    "from": "Oregon City",
+    "to": "Salem"
+   },
+   {
+    "distance_m": 40673,
+    "duration_s": 2201,
+    "from": "Salem",
+    "to": "Albany"
+   },
+   {
+    "distance_m": 164410,
+    "duration_s": 8841,
+    "from": "Albany",
+    "to": "Sisters"
+   },
+   {
+    "distance_m": 31589,
+    "duration_s": 1824,
+    "from": "Sisters",
+    "to": "Redmond"
+   },
+   {
+    "distance_m": 27364,
+    "duration_s": 1480,
+    "from": "Redmond",
+    "to": "Bend"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "portland-and-bend",
+ "source_hash": "9520bbc49fbc4525",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Portland, Multnomah County, Oregon, United States",
+  "label": "Portland",
+  "lat": 45.52025,
+  "lon": -122.67419,
+  "name": "Portland",
+  "osm": {
+   "id": 186579,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Oregon",
+   "detour_m": 18995,
+   "geocoded_as": "Oregon City, Clackamas County, Oregon, 97045, United States",
+   "lat": 45.35734,
+   "lon": -122.60676,
+   "name": "Oregon City",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 186594,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Willamette River town south of Portland."
+  },
+  {
+   "area": "Oregon",
+   "detour_m": 3557,
+   "geocoded_as": "Salem, Marion County, Oregon, United States",
+   "lat": 44.93916,
+   "lon": -123.03312,
+   "name": "Salem",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 186479,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Oregon's capital, in the mid-Willamette Valley."
+  },
+  {
+   "area": "Oregon",
+   "detour_m": 28857,
+   "geocoded_as": "Albany, Linn County, Oregon, United States",
+   "lat": 44.63651,
+   "lon": -123.10593,
+   "name": "Albany",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 186475,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A valley town with a historic downtown."
+  },
+  {
+   "area": "Oregon",
+   "detour_m": 0,
+   "geocoded_as": "Sisters, Deschutes County, Oregon, 97759, United States",
+   "lat": 44.29095,
+   "lon": -121.54925,
+   "name": "Sisters",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 186776,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Cascade town west of Bend with mountain views."
+  },
+  {
+   "area": "Oregon",
+   "detour_m": 0,
+   "geocoded_as": "Redmond, Deschutes County, Oregon, 91156, United States",
+   "lat": 44.27262,
+   "lon": -121.17392,
+   "name": "Redmond",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 186775,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A high-desert city just north of Bend."
+  }
+ ],
+ "suggested_page": "portland-to-bend-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Portland and Bend | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:27:55+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:27:58+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "best_season": "January is summer. It is hot across most of Brazil, with rain in the Amazon and a busy holiday season on many coasts.",
+ "country": "Brazil",
+ "country_codes": [
+  "br"
+ ],
+ "criterion": "month-january",
+ "criterion_label": "in January",
+ "criterion_noun": "a January trip",
+ "destination": "Brazil",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Rio de Janeiro, Salvador, Florianopolis, Buzios, Paraty, Gramado, Bonito and Recife. Rio de Janeiro comes first: Beaches, viewpoints and a busy summer calendar.",
+   "question": "What are the best places to visit in Brazil in January?"
+  },
+  {
+   "answer": "January is summer. It is hot across most of Brazil, with rain in the Amazon and a busy holiday season on many coasts.",
+   "question": "What is Brazil like in January?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 2,900 km (1,802 mi) apart, between Gramado and Recife. Rio de Janeiro and Buzios are the closest pair, about 137 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Brazil?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Brazil plan made for a January trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Brazil in January?"
+  }
+ ],
+ "h1": "Best Places to Visit in Brazil in January",
+ "intro": "January is peak summer in Brazil, with beach towns, southern highlands and holiday travel in full swing.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Brazil in January: Rio de Janeiro, Salvador and more, with why each fits, a map and when to go.",
+ "path": "/best-places/brazil-in-january",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -22.91101,
+   "lon": -43.20937,
+   "name": "Rio de Janeiro",
+   "osm": {
+    "class": "boundary",
+    "id": 22076541,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Beaches, viewpoints and a busy summer calendar."
+  },
+  {
+   "area": "Bahia",
+   "geocoded_as": "Salvador, Bahia, Northeast Region, Brazil",
+   "lat": -12.98225,
+   "lon": -38.48128,
+   "name": "Salvador",
+   "osm": {
+    "class": "boundary",
+    "id": 362362,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A Bahian city with a historic centre and nearby beaches."
+  },
+  {
+   "area": "Santa Catarina",
+   "geocoded_as": "Florianópolis, Santa Catarina, South Region, Brazil",
+   "lat": -27.5973,
+   "lon": -48.54961,
+   "name": "Florianopolis",
+   "osm": {
+    "class": "boundary",
+    "id": 296561,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An island city of beaches in the south."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "geocoded_as": "Armação dos Búzios, Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -22.75978,
+   "lon": -41.88753,
+   "name": "Buzios",
+   "osm": {
+    "class": "boundary",
+    "id": 20576129,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A peninsula of beaches east of Rio de Janeiro."
+  },
+  {
+   "area": "Rio de Janeiro",
+   "geocoded_as": "Paraty, Rio de Janeiro, Southeast Region, Brazil",
+   "lat": -23.21965,
+   "lon": -44.71542,
+   "name": "Paraty",
+   "osm": {
+    "class": "boundary",
+    "id": 1277591,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A colonial coastal town between Rio and Sao Paulo."
+  },
+  {
+   "area": "Rio Grande do Sul",
+   "geocoded_as": "Gramado, Rio Grande do Sul, South Region, 95670-000, Brazil",
+   "lat": -29.37929,
+   "lon": -50.8737,
+   "name": "Gramado",
+   "osm": {
+    "class": "boundary",
+    "id": 242571,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A highland town in Rio Grande do Sul, cooler than the coast."
+  },
+  {
+   "area": "Mato Grosso do Sul",
+   "geocoded_as": "Bonito, Mato Grosso do Sul, Central-West Region, Brazil",
+   "lat": -21.12648,
+   "lon": -56.49022,
+   "name": "Bonito",
+   "osm": {
+    "class": "boundary",
+    "id": 334027,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A town known for clear rivers and sinkholes."
+  },
+  {
+   "area": "Pernambuco",
+   "geocoded_as": "Recife, Pernambuco, Northeast Region, Brazil",
+   "lat": -8.05849,
+   "lon": -34.88482,
+   "name": "Recife",
+   "osm": {
+    "class": "boundary",
+    "id": 303585,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "A north-eastern coastal city with nearby beaches."
+  }
+ ],
+ "plan": {
+  "when": "January",
+  "where": "Brazil"
+ },
+ "primary_query": "best places to visit in brazil in january",
+ "query_source": "autocomplete",
+ "region": "Brazil",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "brazil-in-january",
+ "source_hash": "394d74ffd7e8d487",
+ "suggested_page": "best-places-to-visit-in-brazil-in-january",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Brazil in January | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T15:35:35+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   -33.8694284,
+   5.2695808,
+   -73.9830625,
+   -28.6289646
+  ],
+  "region_query": "Brazil",
+  "status": "verified"
+ }
+}

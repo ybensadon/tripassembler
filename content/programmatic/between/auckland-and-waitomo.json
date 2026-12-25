@@ -1,0 +1,305 @@
+{
+ "best_season": "December to March is warmest for walking. Winter is cooler and wetter in the Waikato hill country.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Waitomo Caves, Waitomo District, Waikato, 3981, New Zealand",
+  "label": "Waitomo",
+  "lat": -38.26109,
+  "lon": 175.11032,
+  "name": "Waitomo",
+  "osm": {
+   "id": 293889084,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Auckland, good stops are Pokeno, Huntly, Hamilton, Te Awamutu and Otorohanga. Pokeno comes first: a highway town south of Auckland.",
+   "question": "What are the best stops between Auckland and Waitomo?"
+  },
+  {
+   "answer": "The most direct road route is about 194 km (120 mi), roughly 2 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 198 km (123 mi) and 2 h 55 min of driving.",
+   "question": "How long is the drive from Auckland to Waitomo?"
+  },
+  {
+   "answer": "On this route, Huntly is the stop closest to halfway, about 93 km (58 mi) from Auckland by road.",
+   "question": "What is halfway between Auckland and Waitomo?"
+  },
+  {
+   "answer": "December to March is warmest for walking. Winter is cooler and wetter in the Waikato hill country.",
+   "question": "When is the best time to drive from Auckland to Waitomo?"
+  },
+  {
+   "answer": "Yes. Start from Auckland, set Waitomo as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Auckland to Waitomo road trip?"
+  }
+ ],
+ "h1": "Stops Between Auckland and Waitomo",
+ "intro": "Auckland to Waitomo heads south through the Waikato, then west into limestone cave country. The drive stays on the North Island.",
+ "kind": "between",
+ "meta_description": "Stops Between Auckland and Waitomo: Pokeno, Huntly, Hamilton and more. About 198 km with every stop, each leg mapped with drive times.",
+ "path": "/between/auckland-and-waitomo",
+ "plan": {
+  "interests": "Road trip with stops: Pokeno, Huntly, Hamilton, Te Awamutu",
+  "origin": "Auckland",
+  "travel_mode": "drive",
+  "where": "Waitomo"
+ },
+ "primary_query": "stops between auckland and waitomo",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 193869,
+  "direct_duration_s": 9099,
+  "distance_m": 198418,
+  "duration_s": 10557,
+  "geometry": [
+   [
+    174.7639,
+    -36.8523
+   ],
+   [
+    174.8474,
+    -36.9232
+   ],
+   [
+    175.0217,
+    -37.2447
+   ],
+   [
+    175.0672,
+    -37.308
+   ],
+   [
+    175.063,
+    -37.3387
+   ],
+   [
+    175.1516,
+    -37.4448
+   ],
+   [
+    175.1588,
+    -37.5584
+   ],
+   [
+    175.1616,
+    -37.5957
+   ],
+   [
+    175.2071,
+    -37.6216
+   ],
+   [
+    175.2157,
+    -37.7476
+   ],
+   [
+    175.2817,
+    -37.7879
+   ],
+   [
+    175.2822,
+    -37.8194
+   ],
+   [
+    175.3247,
+    -37.8642
+   ],
+   [
+    175.3067,
+    -37.9169
+   ],
+   [
+    175.3257,
+    -38.0102
+   ],
+   [
+    175.2332,
+    -38.0584
+   ],
+   [
+    175.2115,
+    -38.1861
+   ],
+   [
+    175.1812,
+    -38.2525
+   ],
+   [
+    175.1106,
+    -38.2607
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 52137,
+    "duration_s": 2530,
+    "from": "Auckland",
+    "to": "Pokeno"
+   },
+   {
+    "distance_m": 40917,
+    "duration_s": 2047,
+    "from": "Pokeno",
+    "to": "Huntly"
+   },
+   {
+    "distance_m": 33114,
+    "duration_s": 1920,
+    "from": "Huntly",
+    "to": "Hamilton"
+   },
+   {
+    "distance_m": 29239,
+    "duration_s": 1795,
+    "from": "Hamilton",
+    "to": "Te Awamutu"
+   },
+   {
+    "distance_m": 27532,
+    "duration_s": 1414,
+    "from": "Te Awamutu",
+    "to": "Otorohanga"
+   },
+   {
+    "distance_m": 15478,
+    "duration_s": 850,
+    "from": "Otorohanga",
+    "to": "Waitomo"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "auckland-and-waitomo",
+ "source_hash": "31ca49bcd8771159",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Auckland, Waitematā, Auckland, 1010, New Zealand",
+  "label": "Auckland",
+  "lat": -36.85209,
+  "lon": 174.76318,
+  "name": "Auckland",
+  "osm": {
+   "id": 292806332,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Waikato",
+   "detour_m": 1336,
+   "geocoded_as": "Pōkeno, Waikato District, Waikato, 2472, New Zealand",
+   "lat": -37.24482,
+   "lon": 175.02195,
+   "name": "Pokeno",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 1068957730,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A highway town south of Auckland."
+  },
+  {
+   "area": "Waikato",
+   "detour_m": 1369,
+   "geocoded_as": "Huntly, Waikato District, Waikato, 3700, New Zealand",
+   "lat": -37.5584,
+   "lon": 175.15883,
+   "name": "Huntly",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 860209476,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A Waikato River town on the main route south."
+  },
+  {
+   "area": "Waikato",
+   "detour_m": 3726,
+   "geocoded_as": "Hamilton City, Waikato, New Zealand",
+   "lat": -37.78788,
+   "lon": 175.28179,
+   "name": "Hamilton",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 2595124,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Waikato's main city and a common break on the drive."
+  },
+  {
+   "area": "Waikato",
+   "detour_m": 2048,
+   "geocoded_as": "Te Awamutu, Waipā District, Waikato, 3840, New Zealand",
+   "lat": -38.01016,
+   "lon": 175.32578,
+   "name": "Te Awamutu",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 71342860,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A Waikato town west of Cambridge, on the way toward the caves."
+  },
+  {
+   "area": "Waikato",
+   "detour_m": 790,
+   "geocoded_as": "Ōtorohanga, Ōtorohanga District, Waikato, 3900, New Zealand",
+   "lat": -38.18604,
+   "lon": 175.21121,
+   "name": "Otorohanga",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 71354618,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "The nearest town to Waitomo, known for its kiwi house."
+  }
+ ],
+ "suggested_page": "auckland-to-waitomo-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Auckland and Waitomo | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:21:56+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:21:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "areas": [
+  {
+   "area": "",
+   "geocoded_as": "Palermo, Sicily, Italy",
+   "lat": 38.11123,
+   "lon": 13.35244,
+   "name": "Palermo",
+   "osm": {
+    "class": "boundary",
+    "id": 39513,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with the main station, buses and a walkable historic centre."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Catania, Sicily, Italy",
+   "lat": 37.50236,
+   "lon": 15.08737,
+   "name": "Catania",
+   "osm": {
+    "class": "boundary",
+    "id": 39230,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An east-coast city with an airport, trains and buses toward Taormina and Syracuse."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Taormina, Messina, Sicily, 98039, Italy",
+   "lat": 37.85122,
+   "lon": 15.28302,
+   "name": "Taormina",
+   "osm": {
+    "class": "boundary",
+    "id": 39384,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A hill town above the coast, reached by bus or train from the station below."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Siracusa, Sicily, 96100, Italy",
+   "lat": 37.03158,
+   "lon": 15.21243,
+   "name": "Syracuse",
+   "osm": {
+    "class": "boundary",
+    "id": 39169,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A historic city with trains and buses, and the island quarter of Ortigia."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Cefalù, Palermo, Sicily, 90015, Italy",
+   "lat": 38.03496,
+   "lon": 14.02446,
+   "name": "Cefalu",
+   "osm": {
+    "class": "boundary",
+    "id": 39444,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A coastal town on the rail line east of Palermo."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Trapani, Sicily, 91100, Italy",
+   "lat": 37.90037,
+   "lon": 12.71163,
+   "name": "Trapani",
+   "osm": {
+    "class": "boundary",
+    "id": 39404,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A west-coast port with trains, buses and boats toward the Egadi islands."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Agrigento, Sicily, 92100, Italy",
+   "lat": 37.3123,
+   "lon": 13.57465,
+   "name": "Agrigento",
+   "osm": {
+    "class": "boundary",
+    "id": 39202,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A south-coast city with buses and trains, near the Valley of the Temples."
+  }
+ ],
+ "best_season": "April to June and September to October are milder. July and August are hottest, and winter is cooler with more rain.",
+ "country": "Italy",
+ "country_codes": [
+  "it"
+ ],
+ "criterion": "without-a-car",
+ "criterion_label": "without a car",
+ "criterion_noun": "a trip without a car",
+ "destination": "Sicily",
+ "faqs": [
+  {
+   "answer": "For a trip without a car, start with Palermo: the capital, with the main station, buses and a walkable historic centre. Other good areas are Catania, Taormina, Syracuse, Cefalu, Trapani and Agrigento.",
+   "question": "What is the best area to stay in Sicily without a car?"
+  },
+  {
+   "answer": "The areas on this page are Palermo, Catania, Taormina, Syracuse, Cefalu and Trapani. Each one is on the map above with a note on why it fits a trip without a car.",
+   "question": "Best place to stay in Sicily without a car?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 241 km (150 mi) apart, between Syracuse and Trapani. Catania and Taormina are the closest pair, about 42 km apart.",
+   "question": "How far apart are these areas in Sicily?"
+  },
+  {
+   "answer": "April to June and September to October are milder. July and August are hottest, and winter is cooler with more rain.",
+   "question": "When is the best time to visit Sicily?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Sicily plan made for a trip without a car, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Sicily?"
+  }
+ ],
+ "h1": "Where to Stay in Sicily without a Car",
+ "hotels": [],
+ "intro": "Sicily's larger cities are linked by trains and intercity buses. Without a car, stay in a city or coastal town on those routes rather than in a remote inland village.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Sicily without a Car: Palermo, Catania, Taormina and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/sicily-for-without-a-car",
+ "plan": {
+  "where": "Sicily, Italy"
+ },
+ "primary_query": "where to stay in sicily without a car",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "sicily-for-without-a-car",
+ "source_hash": "e0ccad6929e5425e",
+ "suggested_page": "where-to-stay-in-sicily-for-without-a-car",
+ "supporting_queries": [
+  "best place to stay in sicily without a car"
+ ],
+ "title": "Where to Stay in Sicily without a Car | TripAssembler",
+ "verification": {
+  "area_count": 7,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T15:37:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   35.4929521,
+   38.8176638,
+   11.9258571,
+   15.6530796
+  ],
+  "region_query": "Sicily",
+  "status": "verified"
+ }
+}

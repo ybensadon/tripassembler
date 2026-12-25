@@ -1,0 +1,407 @@
+{
+ "best_season": "February to April is often milder. Autumn can bring rain and storms along the north-central coast.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "end": {
+  "country_code": "vn",
+  "geocoded_as": "Huế, Vietnam",
+  "label": "Hue",
+  "lat": 16.55305,
+  "lon": 107.69004,
+  "name": "Hue",
+  "osm": {
+   "id": 1891483,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Hanoi, good stops are Ninh Binh, Thanh Hoa, Vinh, Ha Tinh, Dong Hoi and Dong Ha. Ninh Binh comes first: Limestone karsts and boat caves south of Hanoi.",
+   "question": "What are the best stops between Hanoi and Hue?"
+  },
+  {
+   "answer": "The most direct road route is about 684 km (425 mi), roughly 9 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 768 km (477 mi) and 10 h 45 min of driving.",
+   "question": "How long is the drive from Hanoi to Hue?"
+  },
+  {
+   "answer": "On this route, Vinh is the stop closest to halfway, about 359 km (223 mi) from Hanoi by road.",
+   "question": "What is halfway between Hanoi and Hue?"
+  },
+  {
+   "answer": "February to April is often milder. Autumn can bring rain and storms along the north-central coast.",
+   "question": "When is the best time to drive from Hanoi to Hue?"
+  },
+  {
+   "answer": "Yes. Start from Hanoi, set Hue as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Hanoi to Hue road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Hanoi and Hue",
+ "intro": "Hanoi to Hue follows the narrow middle of Vietnam, passing karst landscapes and coastal cities before the former imperial capital.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Hanoi and Hue: Ninh Binh, Thanh Hoa, Vinh and more. About 768 km with every stop, each leg mapped with drive times.",
+ "path": "/between/hanoi-and-hue",
+ "plan": {
+  "interests": "Road trip with stops: Ninh Binh, Thanh Hoa, Vinh, Ha Tinh",
+  "origin": "Hanoi",
+  "travel_mode": "drive",
+  "where": "Hue"
+ },
+ "primary_query": "where to stop between hanoi and hue",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 684170,
+  "direct_duration_s": 32983,
+  "distance_m": 767925,
+  "duration_s": 38588,
+  "geometry": [
+   [
+    105.8538,
+    21.0282
+   ],
+   [
+    106.0135,
+    20.2857
+   ],
+   [
+    105.9718,
+    20.2572
+   ],
+   [
+    105.9294,
+    20.1621
+   ],
+   [
+    105.7998,
+    20.2372
+   ],
+   [
+    105.779,
+    20.1645
+   ],
+   [
+    105.6322,
+    20.1101
+   ],
+   [
+    105.5431,
+    19.9553
+   ],
+   [
+    105.4812,
+    19.9789
+   ],
+   [
+    105.4054,
+    19.9098
+   ],
+   [
+    105.3892,
+    19.8271
+   ],
+   [
+    105.4555,
+    19.6774
+   ],
+   [
+    105.3759,
+    19.5899
+   ],
+   [
+    105.395,
+    19.482
+   ],
+   [
+    105.4506,
+    19.4531
+   ],
+   [
+    105.4787,
+    19.2796
+   ],
+   [
+    105.5916,
+    19.0865
+   ],
+   [
+    105.6007,
+    18.885
+   ],
+   [
+    105.7003,
+    18.8144
+   ],
+   [
+    105.6902,
+    18.7357
+   ],
+   [
+    105.6869,
+    18.5691
+   ],
+   [
+    105.78,
+    18.448
+   ],
+   [
+    105.7628,
+    18.3502
+   ],
+   [
+    106.2103,
+    18.1781
+   ],
+   [
+    106.3142,
+    18.0544
+   ],
+   [
+    106.4802,
+    17.9859
+   ],
+   [
+    106.4404,
+    17.7054
+   ],
+   [
+    106.5135,
+    17.659
+   ],
+   [
+    106.5917,
+    17.4485
+   ],
+   [
+    106.624,
+    17.3212
+   ],
+   [
+    106.7468,
+    17.1569
+   ],
+   [
+    106.9197,
+    17.0107
+   ],
+   [
+    107.004,
+    16.8271
+   ],
+   [
+    107.0953,
+    16.8025
+   ],
+   [
+    107.1985,
+    16.7524
+   ],
+   [
+    107.3262,
+    16.6039
+   ],
+   [
+    107.557,
+    16.4784
+   ],
+   [
+    107.6509,
+    16.5572
+   ],
+   [
+    107.6873,
+    16.5398
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 94335,
+    "duration_s": 4547,
+    "from": "Hanoi",
+    "to": "Ninh Binh"
+   },
+   {
+    "distance_m": 89848,
+    "duration_s": 4551,
+    "from": "Ninh Binh",
+    "to": "Thanh Hoa"
+   },
+   {
+    "distance_m": 175272,
+    "duration_s": 8379,
+    "from": "Thanh Hoa",
+    "to": "Vinh"
+   },
+   {
+    "distance_m": 52577,
+    "duration_s": 3212,
+    "from": "Vinh",
+    "to": "Ha Tinh"
+   },
+   {
+    "distance_m": 165801,
+    "duration_s": 8776,
+    "from": "Ha Tinh",
+    "to": "Dong Hoi"
+   },
+   {
+    "distance_m": 104195,
+    "duration_s": 4851,
+    "from": "Dong Hoi",
+    "to": "Dong Ha"
+   },
+   {
+    "distance_m": 85896,
+    "duration_s": 4272,
+    "from": "Dong Ha",
+    "to": "Hue"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "hanoi-and-hue",
+ "source_hash": "d41293d04ea8e0a7",
+ "start": {
+  "country_code": "vn",
+  "geocoded_as": "Hà Nội, Vietnam",
+  "label": "Hanoi",
+  "lat": 21.02833,
+  "lon": 105.85404,
+  "name": "Hanoi",
+  "osm": {
+   "id": 1903516,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Ninh Bình Province",
+   "detour_m": 1523,
+   "geocoded_as": "Hoa Lư Ward, Ninh Bình Province, Vietnam",
+   "lat": 20.25725,
+   "lon": 105.97189,
+   "name": "Ninh Binh",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 19539208,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "Limestone karsts and boat caves south of Hanoi."
+  },
+  {
+   "area": "Thanh Hóa Province",
+   "detour_m": 65422,
+   "geocoded_as": "Thanh Hóa Province, Vietnam",
+   "lat": 19.97816,
+   "lon": 105.48161,
+   "name": "Thanh Hoa",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 1898590,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A coastal province capital on the road south."
+  },
+  {
+   "area": "Nghệ An Province",
+   "detour_m": 3830,
+   "geocoded_as": "Vinh, Nghệ An Province, 43212, Vietnam",
+   "lat": 18.73584,
+   "lon": 105.69061,
+   "name": "Vinh",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 7033300,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "why": "A city in Nghe An province."
+  },
+  {
+   "area": "Hà Tĩnh Province",
+   "detour_m": 16807,
+   "geocoded_as": "Hà Tĩnh Province, Vietnam",
+   "lat": 18.35048,
+   "lon": 105.7623,
+   "name": "Ha Tinh",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1898458,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A province capital on the coastal highway."
+  },
+  {
+   "area": "Quảng Trị Province",
+   "detour_m": 0,
+   "geocoded_as": "Đồng Hới, Đồng Hới Ward, Quảng Trị Province, Vietnam",
+   "lat": 17.44947,
+   "lon": 106.59117,
+   "name": "Dong Hoi",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 7040812,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "why": "A coastal city in Quang Binh."
+  },
+  {
+   "area": "Quảng Trị Province",
+   "detour_m": 1443,
+   "geocoded_as": "Đông Hà, Đông Hà Ward, Quảng Trị Province, Vietnam",
+   "lat": 16.80249,
+   "lon": 107.09534,
+   "name": "Dong Ha",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 7047277,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "why": "A town in Quang Tri, north of Hue."
+  }
+ ],
+ "suggested_page": "hanoi-to-hue-road-trip",
+ "supporting_queries": [],
+ "title": "Where to Stop Between Hanoi and Hue | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:29:05+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:29:08+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

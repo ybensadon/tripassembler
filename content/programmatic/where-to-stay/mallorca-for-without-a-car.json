@@ -1,0 +1,190 @@
+{
+ "areas": [
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Palma, Balearic Islands, Spain",
+   "lat": 39.56958,
+   "lon": 2.65007,
+   "name": "Palma",
+   "osm": {
+    "class": "boundary",
+    "id": 341321,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with the main bus and train stations, a walkable old town and a seafront."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Port de Sóller, Sóller, Serra de Tramuntana, Balearic Islands, 07108, Spain",
+   "lat": 39.79776,
+   "lon": 2.69642,
+   "name": "Port de Soller",
+   "osm": {
+    "class": "place",
+    "id": 26749604,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A harbour town linked to Palma by train and tram, with a beach and promenade."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Sóller, Serra de Tramuntana, Balearic Islands, Spain",
+   "lat": 39.7663,
+   "lon": 2.71505,
+   "name": "Soller",
+   "osm": {
+    "class": "boundary",
+    "id": 346488,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A valley town on the Palma train line, a short tram ride from the port."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Badia d'Alcúdia, Raiguer, Balearic Islands, Spain",
+   "lat": 39.80995,
+   "lon": 3.21827,
+   "name": "Alcudia",
+   "osm": {
+    "class": "natural",
+    "id": 19667998,
+    "kind": "bay",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A north-coast town with a walled old centre, beaches and bus links."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Port de Pollença, Pollença, Serra de Tramuntana, Balearic Islands, 07470, Spain",
+   "lat": 39.90801,
+   "lon": 3.08278,
+   "name": "Port de Pollenca",
+   "osm": {
+    "class": "place",
+    "id": 142778723,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A northern bay town with a promenade and buses toward Pollenca and Alcudia."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "torrent d'Inca, Llubí, Pla de Mallorca, Balearic Islands, 07430, Spain",
+   "lat": 39.72092,
+   "lon": 2.99379,
+   "name": "Inca",
+   "osm": {
+    "class": "waterway",
+    "id": 128635407,
+    "kind": "stream",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "An inland market town on the train line from Palma."
+  },
+  {
+   "area": "Balearic Islands",
+   "geocoded_as": "Caló de ses Dones, Cala d'Or, Santanyí, Migjorn, Balearic Islands, Spain",
+   "lat": 39.37115,
+   "lon": 3.23002,
+   "name": "Cala d'Or",
+   "osm": {
+    "class": "natural",
+    "id": 61381233,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A south-east resort area reached by bus from Palma and nearby towns."
+  }
+ ],
+ "best_season": "May to October is warm for beaches. July and August are hottest and busiest, and winter is quieter with fewer seasonal buses.",
+ "country": "Spain",
+ "country_codes": [
+  "es"
+ ],
+ "criterion": "without-a-car",
+ "criterion_label": "without a car",
+ "criterion_noun": "a trip without a car",
+ "destination": "Mallorca",
+ "faqs": [
+  {
+   "answer": "For a trip without a car, start with Palma: the capital, with the main bus and train stations, a walkable old town and a seafront. Other good areas are Port de Soller, Soller, Alcudia, Port de Pollenca, Inca and Cala d'Or.",
+   "question": "What is the best area to stay in Mallorca without a car?"
+  },
+  {
+   "answer": "The areas on this page are Palma, Port de Soller, Soller, Alcudia, Port de Pollenca and Inca. Each one is on the map above with a note on why it fits a trip without a car.",
+   "question": "Best place to stay in Mallorca without a car?"
+  },
+  {
+   "answer": "As the crow flies, the areas on this page are at most 66 km (41 mi) apart, between Port de Soller and Cala d'Or. Port de Soller and Soller are the closest pair, about 4 km apart.",
+   "question": "How far apart are these areas in Mallorca?"
+  },
+  {
+   "answer": "May to October is warm for beaches. July and August are hottest and busiest, and winter is quieter with fewer seasonal buses.",
+   "question": "When is the best time to visit Mallorca?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Mallorca plan made for a trip without a car, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Mallorca?"
+  }
+ ],
+ "h1": "Where to Stay in Mallorca without a Car",
+ "hotels": [],
+ "intro": "Mallorca has a rail line from Palma toward the north and buses linking many coastal towns. Without a car, stay in Palma or in a town on those routes so beaches and the next town stay reachable.",
+ "kind": "where-to-stay",
+ "meta_description": "Where to Stay in Mallorca without a Car: Palma, Port de Soller, Soller and more, with why each area fits, a map and when to go.",
+ "path": "/where-to-stay/mallorca-for-without-a-car",
+ "plan": {
+  "where": "Mallorca, Spain"
+ },
+ "primary_query": "where to stay in mallorca without a car",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "rejected_hotels": [],
+ "selection_tier": "",
+ "slug": "mallorca-for-without-a-car",
+ "source_hash": "ab6f8820227e1af5",
+ "suggested_page": "where-to-stay-in-mallorca-for-without-a-car",
+ "supporting_queries": [
+  "best place to stay in mallorca without a car",
+  "best area to stay in mallorca without a car"
+ ],
+ "title": "Where to Stay in Mallorca without a Car | TripAssembler",
+ "verification": {
+  "area_count": 7,
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the destination's bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "example hotels come from TripAssembler trip data with an official link"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T15:36:43+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "hotels_source": "TripAssembler trip pages (content/trips), official links only",
+  "min_areas": 4,
+  "reasons": [],
+  "region_bbox": [
+   39.2643359,
+   39.9625085,
+   2.3447252,
+   3.4787522
+  ],
+  "region_query": "Mallorca",
+  "status": "verified"
+ }
+}
