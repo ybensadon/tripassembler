@@ -1,45 +1,61 @@
 {
  "gate_drops": {
-  "fewer than 4 places matched": [
-   "/best-places/cotswolds-with-pets"
-  ],
   "fewer than 4 stops near the route": [
    "/between/albuquerque-and-santa-fe",
    "/between/almaty-and-bishkek",
    "/between/bilbao-and-san-sebastian",
    "/between/da-nang-and-hue",
    "/between/fes-and-chefchaouen",
-   "/between/fethiye-and-antalya",
    "/between/luang-prabang-and-vang-vieng",
    "/between/nairobi-and-arusha",
    "/between/san-jose-and-monteverde"
+  ],
+  "redirected; do not recreate": [
+   "/best-places/argentina-in-december",
+   "/best-places/cambodia-in-january",
+   "/best-places/cambodia-on-a-budget",
+   "/best-places/costa-rica-with-kids",
+   "/best-places/malaysia-for-first-timers",
+   "/best-places/malaysia-in-january",
+   "/best-places/rajasthan-in-december",
+   "/where-to-stay/jamaica-for-couples",
+   "/where-to-stay/maldives-for-couples",
+   "/where-to-stay/nicaragua-with-kids"
   ]
  },
  "hotel_drops": {},
  "item_drops": {
-  "detour": 118,
+  "detour": 120,
   "name mismatch": 34,
-  "no geocoder result": 41,
+  "no geocoder result": 40,
   "no road route": 1,
-  "not a place": 74,
-  "outside region bbox": 6
+  "not a place": 77,
+  "outside region bbox": 8
  },
  "not_written": [
-  "/best-places/cotswolds-with-pets",
-  "/between/fethiye-and-antalya"
+  "/best-places/argentina-in-december",
+  "/best-places/cambodia-in-january",
+  "/best-places/cambodia-on-a-budget",
+  "/best-places/costa-rica-with-kids",
+  "/best-places/malaysia-for-first-timers",
+  "/best-places/malaysia-in-january",
+  "/best-places/rajasthan-in-december",
+  "/where-to-stay/jamaica-for-couples",
+  "/where-to-stay/maldives-for-couples",
+  "/where-to-stay/nicaragua-with-kids"
  ],
  "pages": {
   "best-places": {
    "unverified": 0,
-   "verified": 566
+   "verified": 578
   },
   "between": {
    "unverified": 8,
-   "verified": 321
+   "verified": 340
   },
   "where-to-stay": {
    "unverified": 0,
-   "verified": 61
+   "verified": 64
   }
  },
  "unknown_countries": []

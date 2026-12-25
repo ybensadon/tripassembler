@@ -1,0 +1,403 @@
+{
+ "best_season": "Spring and autumn are mild. Summer is very hot south of St George, and winter can bring snow in central Utah.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Las Vegas, Clark County, Nevada, United States",
+  "label": "Las Vegas",
+  "lat": 36.16743,
+  "lon": -115.14841,
+  "name": "Las Vegas",
+  "osm": {
+   "id": 170117,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Salt Lake City, good stops are Provo, Nephi, Fillmore, Beaver, Cedar City and St George. Provo comes first: a Utah Valley city south of Salt Lake City.",
+   "question": "What are the best stops between Salt Lake City and Las Vegas?"
+  },
+  {
+   "answer": "The most direct road route is about 676 km (420 mi), roughly 7 h 10 min of driving without traffic or breaks. With every stop on this page it becomes about 799 km (496 mi) and 12 h 45 min of driving.",
+   "question": "How long is the drive from Salt Lake City to Las Vegas?"
+  },
+  {
+   "answer": "On this route, Beaver is the stop closest to halfway, about 394 km (245 mi) from Salt Lake City by road.",
+   "question": "What is halfway between Salt Lake City and Las Vegas?"
+  },
+  {
+   "answer": "Spring and autumn are mild. Summer is very hot south of St George, and winter can bring snow in central Utah.",
+   "question": "When is the best time to drive from Salt Lake City to Las Vegas?"
+  },
+  {
+   "answer": "Yes. Start from Salt Lake City, set Las Vegas as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Salt Lake City to Las Vegas road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Salt Lake City and Las Vegas",
+ "intro": "Salt Lake City to Las Vegas follows I-15 south through Utah valleys and red-rock country, then into the Mojave Desert of southern Nevada.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Salt Lake City and Las Vegas: Provo, Nephi, Fillmore and more. About 799 km with every stop, each leg mapped with drive times.",
+ "path": "/between/salt-lake-city-and-las-vegas",
+ "plan": {
+  "interests": "Road trip with stops: Provo, Nephi, Fillmore, Beaver",
+  "origin": "Salt Lake City",
+  "travel_mode": "drive",
+  "where": "Las Vegas"
+ },
+ "primary_query": "where to stop between salt lake city and las vegas",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 676143,
+  "direct_duration_s": 25689,
+  "distance_m": 798519,
+  "duration_s": 46012,
+  "geometry": [
+   [
+    -111.8864,
+    40.7596
+   ],
+   [
+    -111.9131,
+    40.4503
+   ],
+   [
+    -111.6587,
+    40.2338
+   ],
+   [
+    -111.6479,
+    40.13
+   ],
+   [
+    -111.7599,
+    40.0287
+   ],
+   [
+    -111.8276,
+    39.899
+   ],
+   [
+    -111.8362,
+    39.7102
+   ],
+   [
+    -112.3237,
+    38.9688
+   ],
+   [
+    -112.5979,
+    38.7201
+   ],
+   [
+    -112.6132,
+    38.4732
+   ],
+   [
+    -112.6625,
+    38.3758
+   ],
+   [
+    -112.6412,
+    38.2742
+   ],
+   [
+    -112.726,
+    38.2731
+   ],
+   [
+    -112.8283,
+    38.2136
+   ],
+   [
+    -112.9615,
+    38.2216
+   ],
+   [
+    -113.0067,
+    38.2666
+   ],
+   [
+    -113.1835,
+    38.2654
+   ],
+   [
+    -113.2892,
+    38.3377
+   ],
+   [
+    -113.2563,
+    38.3961
+   ],
+   [
+    -113.3012,
+    38.4234
+   ],
+   [
+    -113.2499,
+    38.4612
+   ],
+   [
+    -113.0108,
+    38.3971
+   ],
+   [
+    -112.9241,
+    38.2203
+   ],
+   [
+    -113.0314,
+    37.9265
+   ],
+   [
+    -113.0618,
+    37.6774
+   ],
+   [
+    -113.2023,
+    37.5417
+   ],
+   [
+    -113.3065,
+    37.284
+   ],
+   [
+    -113.4193,
+    37.1797
+   ],
+   [
+    -113.5834,
+    37.1081
+   ],
+   [
+    -113.6285,
+    36.9896
+   ],
+   [
+    -113.7963,
+    36.9548
+   ],
+   [
+    -114.1707,
+    36.7655
+   ],
+   [
+    -114.3634,
+    36.7615
+   ],
+   [
+    -114.5715,
+    36.6628
+   ],
+   [
+    -114.8275,
+    36.4676
+   ],
+   [
+    -114.9252,
+    36.3281
+   ],
+   [
+    -115.1144,
+    36.2302
+   ],
+   [
+    -115.1482,
+    36.1678
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 73068,
+    "duration_s": 3252,
+    "from": "Salt Lake City",
+    "to": "Provo"
+   },
+   {
+    "distance_m": 64684,
+    "duration_s": 2785,
+    "from": "Provo",
+    "to": "Nephi"
+   },
+   {
+    "distance_m": 96238,
+    "duration_s": 3815,
+    "from": "Nephi",
+    "to": "Fillmore"
+   },
+   {
+    "distance_m": 159625,
+    "duration_s": 14271,
+    "from": "Fillmore",
+    "to": "Beaver"
+   },
+   {
+    "distance_m": 129021,
+    "duration_s": 10646,
+    "from": "Beaver",
+    "to": "Cedar City"
+   },
+   {
+    "distance_m": 84143,
+    "duration_s": 3367,
+    "from": "Cedar City",
+    "to": "St George"
+   },
+   {
+    "distance_m": 191741,
+    "duration_s": 7877,
+    "from": "St George",
+    "to": "Las Vegas"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "salt-lake-city-and-las-vegas",
+ "source_hash": "db3493c8589e137f",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Salt Lake City, Salt Lake County, Utah, United States",
+  "label": "Salt Lake City",
+  "lat": 40.75962,
+  "lon": -111.8868,
+  "name": "Salt Lake City",
+  "osm": {
+   "id": 198770,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Utah",
+   "detour_m": 2858,
+   "geocoded_as": "Provo, Utah County, Utah, United States",
+   "lat": 40.23373,
+   "lon": -111.65871,
+   "name": "Provo",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 198903,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Utah Valley city south of Salt Lake City."
+  },
+  {
+   "area": "Utah",
+   "detour_m": 0,
+   "geocoded_as": "Nephi, Juab County, Utah, 84648, United States",
+   "lat": 39.71023,
+   "lon": -111.83632,
+   "name": "Nephi",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 198943,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on I-15 in central Utah."
+  },
+  {
+   "area": "Utah",
+   "detour_m": 1251,
+   "geocoded_as": "Fillmore, Millard County, Utah, 84631, United States",
+   "lat": 38.96881,
+   "lon": -112.32359,
+   "name": "Fillmore",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 198869,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic town that was once Utah's territorial capital."
+  },
+  {
+   "area": "Utah",
+   "detour_m": 115930,
+   "geocoded_as": "Beaver County, Utah, United States",
+   "lat": 38.33357,
+   "lon": -113.27548,
+   "name": "Beaver",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 1744354,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A southern Utah town on the interstate."
+  },
+  {
+   "area": "Utah",
+   "detour_m": 3165,
+   "geocoded_as": "Cedar City, Iron County, Utah, United States",
+   "lat": 37.67742,
+   "lon": -113.06183,
+   "name": "Cedar City",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 198880,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A southern Utah city near Cedar Breaks and Zion approaches."
+  },
+  {
+   "area": "Utah",
+   "detour_m": 1767,
+   "geocoded_as": "St. George, Washington County, Utah, United States",
+   "lat": 37.10818,
+   "lon": -113.58332,
+   "name": "St George",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 198918,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A red-rock city in Utah's Dixie, close to the Nevada line."
+  }
+ ],
+ "suggested_page": "salt-lake-city-to-las-vegas-road-trip",
+ "supporting_queries": [],
+ "title": "Where to Stop Between Salt Lake City and Las Vegas",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:27:40+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:27:45+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
