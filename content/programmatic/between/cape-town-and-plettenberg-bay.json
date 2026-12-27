@@ -1,0 +1,419 @@
+{
+ "best_season": "November to March is warmest along the Garden Route. Winter is cooler and wetter, with shorter days.",
+ "country": "South Africa",
+ "country_codes": [
+  "za"
+ ],
+ "end": {
+  "country_code": "za",
+  "geocoded_as": "Plettenberg Bay, George, Western Cape, 6600, South Africa",
+  "label": "Plettenberg Bay",
+  "lat": -34.05278,
+  "lon": 23.36944,
+  "name": "Plettenberg Bay",
+  "osm": {
+   "id": 25928781,
+   "type": "node"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Cape Town, good stops are Somerset West, Caledon, Swellendam, Heidelberg, Riversdale and Mossel Bay. Somerset West comes first: a town at the foot of the Hottentots Holland Mountains, east of Cape Town.",
+   "question": "What are the best stops between Cape Town and Plettenberg Bay?"
+  },
+  {
+   "answer": "The most direct road route is about 521 km (324 mi), roughly 6 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 542 km (337 mi) and 7 h of driving.",
+   "question": "How long is the drive from Cape Town to Plettenberg Bay?"
+  },
+  {
+   "answer": "On this route, Heidelberg is the stop closest to halfway, about 278 km (173 mi) from Cape Town by road.",
+   "question": "What is halfway between Cape Town and Plettenberg Bay?"
+  },
+  {
+   "answer": "November to March is warmest along the Garden Route. Winter is cooler and wetter, with shorter days.",
+   "question": "When is the best time to drive from Cape Town to Plettenberg Bay?"
+  },
+  {
+   "answer": "Yes. Start from Cape Town, set Plettenberg Bay as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Cape Town to Plettenberg Bay road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Cape Town and Plettenberg Bay",
+ "intro": "Cape Town to Plettenberg Bay follows the N2 along the Garden Route, passing Overberg farmland, coastal towns and forested lagoons.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Cape Town and Plettenberg Bay: Somerset West, Caledon and more. About 542 km with every stop, each leg mapped with drive times.",
+ "path": "/between/cape-town-and-plettenberg-bay",
+ "plan": {
+  "interests": "Road trip with stops: Somerset West, Caledon, Swellendam, Heidelberg",
+  "origin": "Cape Town",
+  "travel_mode": "drive",
+  "where": "Plettenberg Bay"
+ },
+ "primary_query": "where to stop between cape town and plettenberg bay",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 521239,
+  "direct_duration_s": 23028,
+  "distance_m": 542227,
+  "duration_s": 25148,
+  "geometry": [
+   [
+    18.4171,
+    -33.9287
+   ],
+   [
+    18.5677,
+    -33.9634
+   ],
+   [
+    18.8488,
+    -34.0822
+   ],
+   [
+    18.8838,
+    -34.1218
+   ],
+   [
+    18.9337,
+    -34.1276
+   ],
+   [
+    18.9294,
+    -34.151
+   ],
+   [
+    19.1225,
+    -34.1906
+   ],
+   [
+    19.1891,
+    -34.2178
+   ],
+   [
+    19.1923,
+    -34.2347
+   ],
+   [
+    19.3908,
+    -34.2086
+   ],
+   [
+    19.4279,
+    -34.23
+   ],
+   [
+    19.5449,
+    -34.2252
+   ],
+   [
+    19.6687,
+    -34.182
+   ],
+   [
+    19.9082,
+    -34.1497
+   ],
+   [
+    19.9626,
+    -34.1581
+   ],
+   [
+    20.0979,
+    -34.0864
+   ],
+   [
+    20.3529,
+    -34.1075
+   ],
+   [
+    20.402,
+    -34.0813
+   ],
+   [
+    20.442,
+    -34.021
+   ],
+   [
+    20.5676,
+    -34.0425
+   ],
+   [
+    20.6436,
+    -34.0891
+   ],
+   [
+    20.7447,
+    -34.1042
+   ],
+   [
+    20.8745,
+    -34.1183
+   ],
+   [
+    20.9386,
+    -34.1114
+   ],
+   [
+    20.9585,
+    -34.0901
+   ],
+   [
+    21.0486,
+    -34.093
+   ],
+   [
+    21.1096,
+    -34.1256
+   ],
+   [
+    21.2614,
+    -34.0949
+   ],
+   [
+    21.2552,
+    -34.1175
+   ],
+   [
+    21.3188,
+    -34.17
+   ],
+   [
+    21.5591,
+    -34.213
+   ],
+   [
+    21.8981,
+    -34.1773
+   ],
+   [
+    22.1536,
+    -34.1831
+   ],
+   [
+    22.0974,
+    -34.146
+   ],
+   [
+    22.1487,
+    -34.0765
+   ],
+   [
+    22.5097,
+    -33.9853
+   ],
+   [
+    22.7851,
+    -34.0094
+   ],
+   [
+    22.9185,
+    -34.0393
+   ],
+   [
+    22.9966,
+    -34.0267
+   ],
+   [
+    23.0924,
+    -34.045
+   ],
+   [
+    23.1629,
+    -34.0247
+   ],
+   [
+    23.3695,
+    -34.0528
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 46676,
+    "duration_s": 2147,
+    "from": "Cape Town",
+    "to": "Somerset West"
+   },
+   {
+    "distance_m": 69538,
+    "duration_s": 3493,
+    "from": "Somerset West",
+    "to": "Caledon"
+   },
+   {
+    "distance_m": 107229,
+    "duration_s": 4394,
+    "from": "Caledon",
+    "to": "Swellendam"
+   },
+   {
+    "distance_m": 54443,
+    "duration_s": 2460,
+    "from": "Swellendam",
+    "to": "Heidelberg"
+   },
+   {
+    "distance_m": 31382,
+    "duration_s": 1418,
+    "from": "Heidelberg",
+    "to": "Riversdale"
+   },
+   {
+    "distance_m": 92026,
+    "duration_s": 3898,
+    "from": "Riversdale",
+    "to": "Mossel Bay"
+   },
+   {
+    "distance_m": 140933,
+    "duration_s": 7337,
+    "from": "Mossel Bay",
+    "to": "Plettenberg Bay"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "cape-town-and-plettenberg-bay",
+ "source_hash": "e966e1fe6ac97686",
+ "start": {
+  "country_code": "za",
+  "geocoded_as": "Cape Town, City of Cape Town, Western Cape, 8001, South Africa",
+  "label": "Cape Town",
+  "lat": -33.92883,
+  "lon": 18.41722,
+  "name": "Cape Town",
+  "osm": {
+   "id": 32675806,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Western Cape",
+   "detour_m": 3013,
+   "geocoded_as": "Somerset West, City of Cape Town, Western Cape, South Africa",
+   "lat": -34.08222,
+   "lon": 18.84893,
+   "name": "Somerset West",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 761712072,
+    "kind": "town",
+    "type": "way"
+   },
+   "why": "A town at the foot of the Hottentots Holland Mountains, east of Cape Town."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 732,
+   "geocoded_as": "Caledon, Theewaterskloof Local Municipality, Overberg District Municipality, Western Cape, 7230, South Africa",
+   "lat": -34.23,
+   "lon": 19.42833,
+   "name": "Caledon",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 25928795,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "An Overberg town known for its mineral springs."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 1949,
+   "geocoded_as": "Swellendam, Swellendam Local Municipality, Overberg District Municipality, Western Cape, 6470, South Africa",
+   "lat": -34.02111,
+   "lon": 20.44194,
+   "name": "Swellendam",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 50485644,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A historic town with Cape Dutch buildings on the N2."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 1993,
+   "geocoded_as": "Heidelberg, George, Western Cape, 6665, South Africa",
+   "lat": -34.08996,
+   "lon": 20.95859,
+   "name": "Heidelberg",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 25928791,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A small Western Cape town between Swellendam and Riversdale."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 2525,
+   "geocoded_as": "Riversdale, Western Cape, South Africa",
+   "lat": -34.09491,
+   "lon": 21.26147,
+   "name": "Riversdale",
+   "order": 5,
+   "osm": {
+    "class": "landuse",
+    "id": 77737730,
+    "kind": "residential",
+    "type": "way"
+   },
+   "why": "A farming town on the N2 before the Garden Route coast."
+  },
+  {
+   "area": "Western Cape",
+   "detour_m": 10776,
+   "geocoded_as": "Mossel Bay, George, Western Cape, 6500, South Africa",
+   "lat": -34.1832,
+   "lon": 22.15362,
+   "name": "Mossel Bay",
+   "order": 6,
+   "osm": {
+    "class": "place",
+    "id": 2504777790,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A coastal town with a harbour and museum."
+  }
+ ],
+ "suggested_page": "cape-town-to-plettenberg-bay-road-trip",
+ "supporting_queries": [],
+ "title": "Where to Stop Between Cape Town and Plettenberg Bay",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:22:11+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:22:19+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

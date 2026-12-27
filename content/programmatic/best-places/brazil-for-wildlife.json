@@ -1,0 +1,192 @@
+{
+ "best_season": "Wildlife viewing depends on the region. The Pantanal is often easier in the dry season, while the Amazon and coast have their own rain patterns.",
+ "country": "Brazil",
+ "country_codes": [
+  "br"
+ ],
+ "criterion": "wildlife",
+ "criterion_label": "for wildlife",
+ "criterion_noun": "a wildlife trip",
+ "destination": "Brazil",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Pantanal, Manaus, Fernando de Noronha, Bonito, Iguazu Falls, Abrolhos and Mamiraua. Pantanal comes first: a vast wetland known for jaguars, caiman and birds.",
+   "question": "What are the best places to see wildlife in Brazil?"
+  },
+  {
+   "answer": "For wildlife, start with Pantanal, Manaus, Fernando de Noronha, Bonito and Abrolhos. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best places to see animals in Brazil?"
+  },
+  {
+   "answer": "Wildlife viewing depends on the region. The Pantanal is often easier in the dry season, while the Amazon and coast have their own rain patterns.",
+   "question": "When is the best time to visit Brazil for wildlife?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 3,840 km (2,386 mi) apart, between Fernando de Noronha and Mamiraua. Pantanal and Bonito are the closest pair, about 397 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Brazil?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Brazil plan made for a wildlife trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Brazil for wildlife?"
+  }
+ ],
+ "h1": "Best Places to See Wildlife in Brazil",
+ "intro": "Brazil's wildlife areas include wetlands, rainforest, coastal reserves and island parks, spread across a very large country.",
+ "kind": "best-places",
+ "meta_description": "Best Places to See Wildlife in Brazil: Pantanal, Manaus, Fernando de Noronha and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/brazil-for-wildlife",
+ "places": [
+  {
+   "area": "Mato Grosso",
+   "geocoded_as": "Pantanal Matogrossense National Park, Mato Grosso, Central-West Region, Brazil",
+   "lat": -17.67507,
+   "lon": -57.45534,
+   "name": "Pantanal",
+   "osm": {
+    "class": "boundary",
+    "id": 10721586,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A vast wetland known for jaguars, caiman and birds."
+  },
+  {
+   "area": "Amazonas",
+   "geocoded_as": "Manaus, Amazonas, North Region, Brazil",
+   "lat": -3.13163,
+   "lon": -59.9825,
+   "name": "Manaus",
+   "osm": {
+    "class": "boundary",
+    "id": 332493,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The main gateway city for Amazon river trips."
+  },
+  {
+   "area": "Pernambuco",
+   "geocoded_as": "Fernando de Noronha, Pernambuco, Northeast Region, Brazil",
+   "lat": -3.85375,
+   "lon": -32.4198,
+   "name": "Fernando de Noronha",
+   "osm": {
+    "class": "boundary",
+    "id": 303650,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An Atlantic archipelago with marine life and bird colonies."
+  },
+  {
+   "area": "Mato Grosso do Sul",
+   "geocoded_as": "Bonito, Mato Grosso do Sul, Central-West Region, Brazil",
+   "lat": -21.12648,
+   "lon": -56.49022,
+   "name": "Bonito",
+   "osm": {
+    "class": "boundary",
+    "id": 334027,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A town known for clear rivers and nearby wildlife."
+  },
+  {
+   "area": "Paraná",
+   "geocoded_as": "Iguazu Falls, Pista Mirante Foz do Iguaçu, Foz do Iguaçu, Paraná, South Region, 85855-750, Brazil",
+   "lat": -25.69391,
+   "lon": -54.43654,
+   "name": "Iguazu Falls",
+   "osm": {
+    "class": "waterway",
+    "id": 361426109,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "Waterfalls on the border, with surrounding Atlantic Forest."
+  },
+  {
+   "area": "Bahia",
+   "geocoded_as": "Abrolhos Archipelago, Ponta da Areia, Caravelas, Bahia, Northeast Region, Brazil",
+   "lat": -17.9634,
+   "lon": -38.70369,
+   "name": "Abrolhos",
+   "osm": {
+    "class": "place",
+    "id": 1283336,
+    "kind": "archipelago",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A marine park off Bahia known for whales in season and reefs."
+  },
+  {
+   "area": "Amazonas",
+   "geocoded_as": "Mamirauá Sustainable Development Reserve, Amazonas, North Region, Brazil",
+   "lat": -2.49665,
+   "lon": -66.98381,
+   "name": "Mamiraua",
+   "osm": {
+    "class": "leisure",
+    "id": 21270466,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A flooded-forest reserve in the Amazon."
+  }
+ ],
+ "plan": {
+  "interests": "safari, wildlife",
+  "where": "Brazil"
+ },
+ "primary_query": "best places to see wildlife in brazil",
+ "query_source": "autocomplete",
+ "region": "Brazil",
+ "rejected_candidates": [
+  {
+   "name": "Chapada dos Veadeiros",
+   "reason": "not a place (highway=residential)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "brazil-for-wildlife",
+ "source_hash": "b612efb2bcc5698e",
+ "suggested_page": "best-places-to-visit-in-brazil-for-wildlife",
+ "supporting_queries": [
+  "best places to see animals in brazil"
+ ],
+ "title": "Best Places to See Wildlife in Brazil | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:53:45+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   -33.8694284,
+   5.2695808,
+   -73.9830625,
+   -28.6289646
+  ],
+  "region_query": "Brazil",
+  "status": "verified"
+ }
+}

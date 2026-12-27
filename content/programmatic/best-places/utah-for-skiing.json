@@ -1,0 +1,223 @@
+{
+ "best_season": "December to April is the main ski season. Snow can linger into spring at higher resorts.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "criterion": "skiing",
+ "criterion_label": "for skiing",
+ "criterion_noun": "a ski trip",
+ "destination": "Utah",
+ "faqs": [
+  {
+   "answer": "Our list ranks 9 places: Park City, Alta, Snowbird, Brighton, Solitude, Deer Valley, Snowbasin, Brian Head and Sundance. Park City comes first: a historic mining town with large ski areas nearby.",
+   "question": "What are the best places to ski in Utah?"
+  },
+  {
+   "answer": "For skiing, start with Park City, Alta, Snowbird, Brighton and Brian Head. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best ski resorts in Utah for beginners?"
+  },
+  {
+   "answer": "For skiing, start with Park City, Alta, Snowbird, Brighton and Brian Head. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best ski resorts in Utah for families?"
+  },
+  {
+   "answer": "December to April is the main ski season. Snow can linger into spring at higher resorts.",
+   "question": "When is the best time to visit Utah for skiing?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 399 km (248 mi) apart, between Snowbasin and Brian Head. Alta and Snowbird are the closest pair, about 2 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Utah?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Utah plan made for a ski trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Utah for skiing?"
+  }
+ ],
+ "h1": "Best Places to Ski in Utah",
+ "intro": "Utah's ski areas sit in the Wasatch and nearby ranges, from canyons above Salt Lake City to resort towns farther east and south.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Ski in Utah: Park City, Alta, Snowbird and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/utah-for-skiing",
+ "places": [
+  {
+   "area": "Utah",
+   "geocoded_as": "Park City, Summit County, Utah, United States",
+   "lat": 40.64609,
+   "lon": -111.498,
+   "name": "Park City",
+   "osm": {
+    "class": "boundary",
+    "id": 198864,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "A historic mining town with large ski areas nearby."
+  },
+  {
+   "area": "Utah",
+   "geocoded_as": "Alta, Salt Lake County, Utah, United States",
+   "lat": 40.5904,
+   "lon": -111.63522,
+   "name": "Alta",
+   "osm": {
+    "class": "boundary",
+    "id": 198913,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A Little Cottonwood Canyon resort known for snow."
+  },
+  {
+   "area": "Utah",
+   "geocoded_as": "Snowbird, Salt Lake County, Utah, 85092, United States",
+   "lat": 40.58075,
+   "lon": -111.6573,
+   "name": "Snowbird",
+   "osm": {
+    "class": "place",
+    "id": 150937306,
+    "kind": "locality",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A Little Cottonwood resort with a high base and tram."
+  },
+  {
+   "area": "Utah",
+   "geocoded_as": "Brighton, Salt Lake County, Utah, United States",
+   "lat": 40.60182,
+   "lon": -111.58331,
+   "name": "Brighton",
+   "osm": {
+    "class": "boundary",
+    "id": 18500026,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A Big Cottonwood Canyon ski area close to Salt Lake City."
+  },
+  {
+   "area": "Utah",
+   "geocoded_as": "Solitude Mountain Resort, Up & Away, Solitude, Brighton, Salt Lake County, Utah, 85092, United States",
+   "lat": 40.62311,
+   "lon": -111.59763,
+   "name": "Solitude",
+   "osm": {
+    "class": "leisure",
+    "id": 2632717877,
+    "kind": "sports_centre",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A Big Cottonwood resort village."
+  },
+  {
+   "area": "Utah",
+   "geocoded_as": "Deer Valley Resort, Wasatch County, Utah, 84055, United States",
+   "lat": 40.61216,
+   "lon": -111.48232,
+   "name": "Deer Valley",
+   "osm": {
+    "class": "leisure",
+    "id": 682241434,
+    "kind": "resort",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A ski area above Park City."
+  },
+  {
+   "area": "Utah",
+   "geocoded_as": "Snowbasin Resort, Snowbasin Trail, Weber County, Utah, 84403, United States",
+   "lat": 41.20037,
+   "lon": -111.86525,
+   "name": "Snowbasin",
+   "osm": {
+    "class": "leisure",
+    "id": 1201185853,
+    "kind": "sports_centre",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A resort in the mountains east of Ogden."
+  },
+  {
+   "area": "Utah",
+   "geocoded_as": "Brian Head, Iron County, Utah, 84719, United States",
+   "lat": 37.69276,
+   "lon": -112.85078,
+   "name": "Brian Head",
+   "osm": {
+    "class": "boundary",
+    "id": 198879,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "A southern Utah ski town near Cedar Breaks."
+  },
+  {
+   "area": "Utah",
+   "geocoded_as": "Sundance Resort, 8841, Novice Trail, Utah County, Utah, 84604, United States",
+   "lat": 40.39135,
+   "lon": -111.57836,
+   "name": "Sundance",
+   "osm": {
+    "class": "leisure",
+    "id": 9283850704,
+    "kind": "resort",
+    "type": "node"
+   },
+   "rank": 9,
+   "why": "A resort in Provo Canyon on Mount Timpanogos."
+  }
+ ],
+ "plan": {
+  "interests": "skiing",
+  "when": "Winter",
+  "where": "Utah, United States"
+ },
+ "primary_query": "best ski resorts in utah",
+ "query_source": "autocomplete",
+ "region": "Utah",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "utah-for-skiing",
+ "source_hash": "d3e4ff8108c90317",
+ "suggested_page": "best-places-to-visit-in-utah-for-skiing",
+ "supporting_queries": [
+  "best ski resorts in utah for beginners",
+  "best ski resorts in utah for families"
+ ],
+ "title": "Best Places to Ski in Utah | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T15:35:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 9,
+  "reasons": [],
+  "region_bbox": [
+   36.9978085,
+   42.0019504,
+   -114.0528506,
+   -109.0415767
+  ],
+  "region_query": "Utah",
+  "status": "verified"
+ }
+}

@@ -345,7 +345,10 @@ class SmokeTests(unittest.TestCase):
         self.assertIn('type="button"', text)
         self.assertIn('action="/assemble"', text)
         self.assertNotIn('role="meter"', text)
-        self.assertIn("Start with where", text)
+        self.assertNotIn("Start with where", text)
+        self.assertNotIn("We match the level to prices", text)
+        self.assertNotIn("Skip this and we'll suggest one from your answers", text)
+        self.assertNotIn("AI trip planner · Fresh every time · day-by-day", text)
         self.assertIn('href="/flights">Flights</a>', text)
         self.assertIn('class="site-header', text)
         self.assertNotIn("perfect stay", text.lower())
@@ -418,16 +421,15 @@ class SmokeTests(unittest.TestCase):
         ld = json.loads(text.split('<script type="application/ld+json">', 1)[1].split("</script>", 1)[0])
         self.assertEqual([item["@type"] for item in ld["@graph"]], ["WebSite", "Organization"])
 
-    def test_home_hub_list_above_footer(self):
+    def test_home_city_guides_listed_once(self):
         text = self.client.get("/").text
-        self.assertIn('id="all-city-guides"', text)
-        listing = text.split('id="all-city-guides"', 1)[1].split("</nav>", 1)[0]
-        self.assertLess(text.index('id="all-city-guides"'), text.index('<footer class="site-footer"'))
+        self.assertNotIn('id="all-city-guides"', text)
+        self.assertNotIn("All city guides", text)
+        self.assertIn('id="hub-strip"', text)
+        strip = text.split('id="hub-strip"', 1)[1].split("</ul>", 1)[0]
         hubs = app.home_hubs()
-        for token, display, _country in hubs:
-            self.assertIn(f'<li><a href="/destinations/{token}">{html.escape(display)}</a></li>', listing)
-        self.assertEqual(listing.count("<li>"), len(hubs))
-        self.assertNotIn("<img", listing)
+        self.assertEqual(re.findall(r'href="/destinations/([a-z0-9-]+)"', strip), [token for token, _display, _country in hubs])
+        self.assertEqual(strip.count("<img "), len(hubs))
 
     def test_home_hero_credit_and_no_api_calls(self):
         calls = []

@@ -1,0 +1,370 @@
+{
+ "best_season": "December to March is warmest for coastal walks. Winter can bring frost inland and occasional snow on higher South Island roads.",
+ "country": "New Zealand",
+ "country_codes": [
+  "nz"
+ ],
+ "end": {
+  "country_code": "nz",
+  "geocoded_as": "Christchurch, Christchurch City, Canterbury, New Zealand",
+  "label": "Christchurch",
+  "lat": -43.53095,
+  "lon": 172.63643,
+  "name": "Christchurch",
+  "osm": {
+   "id": 2730349,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Picton, good stops are Blenheim, Seddon, Kaikoura, Cheviot and Amberley. Blenheim comes first: the Marlborough wine town just south of Picton.",
+   "question": "What are the best stops between Picton and Christchurch?"
+  },
+  {
+   "answer": "The most direct road route is about 338 km (210 mi), roughly 4 h 45 min of driving without traffic or breaks. With every stop on this page it becomes about 338 km (210 mi) and 4 h 55 min of driving.",
+   "question": "How long is the drive from Picton to Christchurch?"
+  },
+  {
+   "answer": "On this route, Kaikoura is the stop closest to halfway, about 157 km (98 mi) from Picton by road.",
+   "question": "What is halfway between Picton and Christchurch?"
+  },
+  {
+   "answer": "December to March is warmest for coastal walks. Winter can bring frost inland and occasional snow on higher South Island roads.",
+   "question": "When is the best time to drive from Picton to Christchurch?"
+  },
+  {
+   "answer": "Yes. Start from Picton, set Christchurch as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Picton to Christchurch road trip?"
+  }
+ ],
+ "h1": "Stops Between Picton and Christchurch",
+ "intro": "Picton to Christchurch runs down the east coast of the South Island, from the Marlborough Sounds through Kaikoura to the Canterbury Plains.",
+ "kind": "between",
+ "meta_description": "Stops Between Picton and Christchurch: Blenheim, Seddon, Kaikoura and more. About 338 km with every stop, each leg mapped with drive times.",
+ "path": "/between/picton-and-christchurch",
+ "plan": {
+  "interests": "Road trip with stops: Blenheim, Seddon, Kaikoura, Cheviot",
+  "origin": "Picton",
+  "travel_mode": "drive",
+  "where": "Christchurch"
+ },
+ "primary_query": "best stops between picton and christchurch",
+ "query_source": "autocomplete",
+ "rejected_candidates": [
+  {
+   "name": "Rangiora",
+   "reason": "detour 335 km off the A-to-B route (limit 84 km)"
+  }
+ ],
+ "route": {
+  "direct_distance_m": 337655,
+  "direct_duration_s": 17110,
+  "distance_m": 338223,
+  "duration_s": 17554,
+  "geometry": [
+   [
+    174.0068,
+    -41.2909
+   ],
+   [
+    173.947,
+    -41.374
+   ],
+   [
+    173.9688,
+    -41.4154
+   ],
+   [
+    173.9547,
+    -41.5118
+   ],
+   [
+    174.0406,
+    -41.5452
+   ],
+   [
+    174.0731,
+    -41.6714
+   ],
+   [
+    174.1492,
+    -41.7765
+   ],
+   [
+    174.116,
+    -41.8962
+   ],
+   [
+    173.955,
+    -42.0563
+   ],
+   [
+    173.9233,
+    -42.1176
+   ],
+   [
+    173.9318,
+    -42.1544
+   ],
+   [
+    173.8308,
+    -42.2481
+   ],
+   [
+    173.7567,
+    -42.2875
+   ],
+   [
+    173.7514,
+    -42.3118
+   ],
+   [
+    173.72,
+    -42.3102
+   ],
+   [
+    173.6752,
+    -42.3515
+   ],
+   [
+    173.6812,
+    -42.4006
+   ],
+   [
+    173.5924,
+    -42.4281
+   ],
+   [
+    173.5008,
+    -42.5173
+   ],
+   [
+    173.4454,
+    -42.5439
+   ],
+   [
+    173.4159,
+    -42.6018
+   ],
+   [
+    173.3235,
+    -42.6395
+   ],
+   [
+    173.2665,
+    -42.7393
+   ],
+   [
+    173.2738,
+    -42.8114
+   ],
+   [
+    173.2064,
+    -42.8706
+   ],
+   [
+    173.0961,
+    -42.899
+   ],
+   [
+    173.0796,
+    -42.9329
+   ],
+   [
+    172.9042,
+    -42.9858
+   ],
+   [
+    172.8398,
+    -43.0285
+   ],
+   [
+    172.7672,
+    -43.0507
+   ],
+   [
+    172.7334,
+    -43.1513
+   ],
+   [
+    172.7456,
+    -43.1982
+   ],
+   [
+    172.6403,
+    -43.3891
+   ],
+   [
+    172.636,
+    -43.5306
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 28279,
+    "duration_s": 1490,
+    "from": "Picton",
+    "to": "Blenheim"
+   },
+   {
+    "distance_m": 24533,
+    "duration_s": 1276,
+    "from": "Blenheim",
+    "to": "Seddon"
+   },
+   {
+    "distance_m": 104336,
+    "duration_s": 5190,
+    "from": "Seddon",
+    "to": "Kaikoura"
+   },
+   {
+    "distance_m": 68312,
+    "duration_s": 3798,
+    "from": "Kaikoura",
+    "to": "Cheviot"
+   },
+   {
+    "distance_m": 65980,
+    "duration_s": 3088,
+    "from": "Cheviot",
+    "to": "Amberley"
+   },
+   {
+    "distance_m": 46783,
+    "duration_s": 2712,
+    "from": "Amberley",
+    "to": "Christchurch"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "picton-and-christchurch",
+ "source_hash": "253878db5ec3f5ae",
+ "start": {
+  "country_code": "nz",
+  "geocoded_as": "Picton, Marlborough District, Marlborough, 7220, New Zealand",
+  "label": "Picton",
+  "lat": -41.29092,
+  "lon": 174.00691,
+  "name": "Picton",
+  "osm": {
+   "id": 53442053,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "Marlborough",
+   "detour_m": 868,
+   "geocoded_as": "Blenheim, Marlborough District, Marlborough, 7201, New Zealand",
+   "lat": -41.51187,
+   "lon": 173.95459,
+   "name": "Blenheim",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 56041485,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "The Marlborough wine town just south of Picton."
+  },
+  {
+   "area": "Marlborough",
+   "detour_m": 0,
+   "geocoded_as": "Seddon, Marlborough District, Marlborough, 7210, New Zealand",
+   "lat": -41.6712,
+   "lon": 174.07337,
+   "name": "Seddon",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 1093449345,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A small Awatere Valley town south of Blenheim."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 0,
+   "geocoded_as": "Kaikōura, Kaikōura District, Canterbury, 7300, New Zealand",
+   "lat": -42.4006,
+   "lon": 173.68114,
+   "name": "Kaikoura",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 205039578,
+    "kind": "town",
+    "type": "node"
+   },
+   "why": "A coastal town known for marine wildlife and mountain views."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 461,
+   "geocoded_as": "Cheviot, Hurunui District, Canterbury, 7310, New Zealand",
+   "lat": -42.81165,
+   "lon": 173.2735,
+   "name": "Cheviot",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 204966690,
+    "kind": "village",
+    "type": "node"
+   },
+   "why": "A north Canterbury farming town on State Highway 1."
+  },
+  {
+   "area": "Canterbury",
+   "detour_m": 528,
+   "geocoded_as": "Amberley, Hurunui District, Canterbury, New Zealand",
+   "lat": -43.1513,
+   "lon": 172.73299,
+   "name": "Amberley",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 19463860,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A north Canterbury town near the Waipara wine area."
+  }
+ ],
+ "suggested_page": "picton-to-christchurch-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Picton and Christchurch | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:21:26+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:21:31+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

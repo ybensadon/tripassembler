@@ -1,0 +1,181 @@
+{
+ "best_season": "January is in the drier season, with warm days and lower rainfall than autumn.",
+ "country": "Jamaica",
+ "country_codes": [
+  "jm"
+ ],
+ "criterion": "month-january",
+ "criterion_label": "in January",
+ "criterion_noun": "a January trip",
+ "destination": "Jamaica",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Montego Bay, Negril, Ocho Rios, Port Antonio, Kingston, Treasure Beach and Port Royal. Montego Bay comes first: a north-coast resort city with beaches and an international airport.",
+   "question": "What are the best places to visit in Jamaica in January?"
+  },
+  {
+   "answer": "January is in the drier season, with warm days and lower rainfall than autumn.",
+   "question": "What is Jamaica like in January?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 201 km (125 mi) apart, between Negril and Port Antonio. Kingston and Port Royal are the closest pair, about 6 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Jamaica?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Jamaica plan made for a January trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Jamaica in January?"
+  }
+ ],
+ "h1": "Best Places to Visit in Jamaica in January",
+ "intro": "January is a popular month in Jamaica, with warm weather for beaches, the north coast and the cooler Blue Mountains.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Jamaica in January: Montego Bay, Negril, Ocho Rios and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/jamaica-in-january",
+ "places": [
+  {
+   "area": "Saint James",
+   "geocoded_as": "Montego Bay, Saint James, Cornwall County, Jamaica",
+   "lat": 18.47246,
+   "lon": -77.92174,
+   "name": "Montego Bay",
+   "osm": {
+    "class": "place",
+    "id": 1286677876,
+    "kind": "city",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A north-coast resort city with beaches and an international airport."
+  },
+  {
+   "area": "Westmoreland",
+   "geocoded_as": "Negril, Westmoreland, Cornwall County, Jamaica",
+   "lat": 18.27795,
+   "lon": -78.34948,
+   "name": "Negril",
+   "osm": {
+    "class": "place",
+    "id": 290111762,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A west-coast town known for a long beach and cliffs."
+  },
+  {
+   "area": "Saint Ann",
+   "geocoded_as": "Ocho Rios, Saint Ann, Middlesex County, Jamaica",
+   "lat": 18.4081,
+   "lon": -77.10111,
+   "name": "Ocho Rios",
+   "osm": {
+    "class": "place",
+    "id": 290801759,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A north-coast town near waterfalls and beaches."
+  },
+  {
+   "area": "Portland",
+   "geocoded_as": "Port Antonio, Portland, Surrey County, Jamaica",
+   "lat": 18.17517,
+   "lon": -76.44742,
+   "name": "Port Antonio",
+   "osm": {
+    "class": "place",
+    "id": 1289718715,
+    "kind": "town",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A harbour town on the less crowded north-east coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kingston, Surrey County, Jamaica",
+   "lat": 17.97121,
+   "lon": -76.79281,
+   "name": "Kingston",
+   "osm": {
+    "class": "place",
+    "id": 53371112,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "The capital, with museums and access to the Blue Mountains."
+  },
+  {
+   "area": "Saint Elizabeth",
+   "geocoded_as": "Treasure Beach, Saint Elizabeth, Cornwall County, Jamaica",
+   "lat": 17.88037,
+   "lon": -77.75651,
+   "name": "Treasure Beach",
+   "osm": {
+    "class": "place",
+    "id": 7057107933,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A south-coast community of small bays."
+  },
+  {
+   "area": "Kingston",
+   "geocoded_as": "Port Royal, Kingston, Surrey County, Kingston 1, Jamaica",
+   "lat": 17.93608,
+   "lon": -76.8418,
+   "name": "Port Royal",
+   "osm": {
+    "class": "place",
+    "id": 53370352,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A historic harbour town at the mouth of Kingston Harbour."
+  }
+ ],
+ "plan": {
+  "when": "January",
+  "where": "Jamaica"
+ },
+ "primary_query": "best place to visit in jamaica in january",
+ "query_source": "autocomplete",
+ "region": "Jamaica",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "jamaica-in-january",
+ "source_hash": "88c1dfef237aa0b9",
+ "suggested_page": "best-places-to-visit-in-jamaica-in-january",
+ "supporting_queries": [],
+ "title": "Best Places to Visit in Jamaica in January | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:38:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   16.5899443,
+   18.7256394,
+   -78.5782366,
+   -75.7541143
+  ],
+  "region_query": "Jamaica",
+  "status": "verified"
+ }
+}

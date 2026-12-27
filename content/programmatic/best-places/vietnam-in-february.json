@@ -1,0 +1,202 @@
+{
+ "best_season": "February is often cooler and drier in the south. The north can still be cool, and Tet can affect opening hours and transport.",
+ "country": "Vietnam",
+ "country_codes": [
+  "vn"
+ ],
+ "criterion": "month-february",
+ "criterion_label": "in February",
+ "criterion_noun": "a February trip",
+ "destination": "Vietnam",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Hanoi, Ha Long Bay, Hue, Hoi An, Da Lat, Ho Chi Minh City, Phu Quoc and Ninh Binh. Hanoi comes first: the capital, with lakes, old streets and museums.",
+   "question": "What are the best places to visit in Vietnam in February?"
+  },
+  {
+   "answer": "For in February, start with Hanoi, Hue, Hoi An, Da Lat and Ho Chi Minh City. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best cities to visit in Vietnam in February?"
+  },
+  {
+   "answer": "February is often cooler and drier in the south. The north can still be cool, and Tet can affect opening hours and transport.",
+   "question": "What is Vietnam like in February?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,232 km (765 mi) apart, between Ha Long Bay and Phu Quoc. Hanoi and Ninh Binh are the closest pair, about 87 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Vietnam?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Vietnam plan made for a February trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Vietnam in February?"
+  }
+ ],
+ "h1": "Best Places to Visit in Vietnam in February",
+ "intro": "February can work for a north-to-south trip in Vietnam, with cooler northern cities, the central coast and dry-season weather in the south. The page is nationwide, not only Northern Vietnam.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Visit in Vietnam in February: Hanoi, Ha Long Bay, Hue and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/vietnam-in-february",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Hà Nội, Vietnam",
+   "lat": 21.02833,
+   "lon": 105.85404,
+   "name": "Hanoi",
+   "osm": {
+    "class": "boundary",
+    "id": 1903516,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with lakes, old streets and museums."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hạ Long Bay, Quang Ninh City, Vietnam",
+   "lat": 20.90844,
+   "lon": 107.06828,
+   "name": "Ha Long Bay",
+   "osm": {
+    "class": "natural",
+    "id": 2707025319,
+    "kind": "bay",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A bay of limestone islands, often visited by boat from the north."
+  },
+  {
+   "area": "Huế",
+   "geocoded_as": "Huế, Vietnam",
+   "lat": 16.55305,
+   "lon": 107.69004,
+   "name": "Hue",
+   "osm": {
+    "class": "boundary",
+    "id": 1891483,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The former imperial capital on the central coast."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Hoi An, Đà Nẵng, 51319, Vietnam",
+   "lat": 15.87959,
+   "lon": 108.33194,
+   "name": "Hoi An",
+   "osm": {
+    "class": "place",
+    "id": 110506070,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A historic trading town near the central coast."
+  },
+  {
+   "area": "Lâm Đồng Province",
+   "geocoded_as": "Da Lat, Lâm Đồng Province, 02633, Vietnam",
+   "lat": 11.94024,
+   "lon": 108.43758,
+   "name": "Da Lat",
+   "osm": {
+    "class": "place",
+    "id": 369486906,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A cool highland city of lakes and pine hills."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Ho Chi Minh City, Vietnam",
+   "lat": 10.77373,
+   "lon": 106.7166,
+   "name": "Ho Chi Minh City",
+   "osm": {
+    "class": "boundary",
+    "id": 1973756,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "The southern metropolis, with markets and museums."
+  },
+  {
+   "area": "An Giang Province",
+   "geocoded_as": "Phú Quốc, Đặc khu Thổ Châu, An Giang Province, 92515, Vietnam",
+   "lat": 10.22879,
+   "lon": 104.01436,
+   "name": "Phu Quoc",
+   "osm": {
+    "class": "boundary",
+    "id": 7135978,
+    "kind": "historic",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A southern island with beaches."
+  },
+  {
+   "area": "Ninh Bình Province",
+   "geocoded_as": "Hoa Lư Ward, Ninh Bình Province, Vietnam",
+   "lat": 20.25725,
+   "lon": 105.97189,
+   "name": "Ninh Binh",
+   "osm": {
+    "class": "boundary",
+    "id": 19539208,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "Limestone karsts and river caves south of Hanoi."
+  }
+ ],
+ "plan": {
+  "when": "February",
+  "where": "Vietnam"
+ },
+ "primary_query": "best places to visit in vietnam in february",
+ "query_source": "autocomplete",
+ "region": "Vietnam",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "vietnam-in-february",
+ "source_hash": "1bd8e79df79fda15",
+ "suggested_page": "best-places-to-visit-in-vietnam-in-february",
+ "supporting_queries": [
+  "best cities to visit in vietnam in february"
+ ],
+ "title": "Best Places to Visit in Vietnam in February | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T15:35:37+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   7.6920852,
+   23.3926918,
+   102.1438643,
+   114.8572578
+  ],
+  "region_query": "Vietnam",
+  "status": "verified"
+ }
+}

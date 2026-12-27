@@ -344,7 +344,6 @@ def form_html(state, errors, prefill_note=""):
   <input type="hidden" name="search" value="1">
   {f'<input type="hidden" name="trip" value="{esc(state.get("trip"))}">' if state.get("trip") else ""}
   <div class="fs-foot">
-    <p class="hint">No account or email needed.</p>
     <button type="submit" class="hp-submit">Search flights <span aria-hidden="true">→</span></button>
   </div>
 </form>'''

@@ -203,7 +203,7 @@ class AssembleAndFlightsTests(unittest.TestCase):
         self.assertEqual(bare.status_code, 200)
         self.assertIn("Search <em>flights</em>", bare.text)
         self.assertIn('href="/flights" aria-current="page"', bare.text)
-        self.assertIn("No account or email needed.", bare.text)
+        self.assertNotIn("No account or email needed.", bare.text)
         self.assertNotIn("$", bare.text.split("<main", 1)[-1].split("</main>", 1)[0])
         results = self.client.get("/flights", params={
             "search": "1",

@@ -1,0 +1,329 @@
+{
+ "best_season": "May to September is mildest. Winter is cool and wet, with short days.",
+ "country": "Ireland",
+ "country_codes": [
+  "ie"
+ ],
+ "end": {
+  "country_code": "ie",
+  "geocoded_as": "Cork, County Cork, Munster, Ireland",
+  "label": "Cork",
+  "lat": 51.89851,
+  "lon": -8.47264,
+  "name": "Cork",
+  "osm": {
+   "id": 11797890,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Dublin, good stops are Naas, Portlaoise, Cashel, Cahir and Fermoy. Naas comes first: a Kildare town on the main road south-west of Dublin.",
+   "question": "What are the best stops between Dublin and Cork?"
+  },
+  {
+   "answer": "The most direct road route is about 256 km (159 mi), roughly 3 h of driving without traffic or breaks. With every stop on this page it becomes about 258 km (160 mi) and 3 h 30 min of driving.",
+   "question": "How long is the drive from Dublin to Cork?"
+  },
+  {
+   "answer": "On this route, Cashel is the stop closest to halfway, about 161 km (100 mi) from Dublin by road.",
+   "question": "What is halfway between Dublin and Cork?"
+  },
+  {
+   "answer": "May to September is mildest. Winter is cool and wet, with short days.",
+   "question": "When is the best time to drive from Dublin to Cork?"
+  },
+  {
+   "answer": "Yes. Start from Dublin, set Cork as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Dublin to Cork road trip?"
+  }
+ ],
+ "h1": "Stops Between Dublin and Cork",
+ "intro": "Dublin to Cork runs south-west across the midlands and Munster, passing market towns, the Rock of Cashel and river valleys.",
+ "kind": "between",
+ "meta_description": "Stops Between Dublin and Cork: Naas, Portlaoise, Cashel and more. About 258 km with every stop, each leg mapped with drive times.",
+ "path": "/between/dublin-and-cork",
+ "plan": {
+  "interests": "Road trip with stops: Naas, Portlaoise, Cashel, Cahir",
+  "origin": "Dublin",
+  "travel_mode": "drive",
+  "where": "Cork"
+ },
+ "primary_query": "stops between dublin and cork",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 255950,
+  "direct_duration_s": 10929,
+  "distance_m": 258210,
+  "duration_s": 12736,
+  "geometry": [
+   [
+    -6.2602,
+    53.3494
+   ],
+   [
+    -6.321,
+    53.3395
+   ],
+   [
+    -6.6575,
+    53.2215
+   ],
+   [
+    -6.7147,
+    53.2072
+   ],
+   [
+    -6.7857,
+    53.1607
+   ],
+   [
+    -7.0204,
+    53.1445
+   ],
+   [
+    -7.0483,
+    53.1165
+   ],
+   [
+    -7.1455,
+    53.1028
+   ],
+   [
+    -7.2381,
+    53.0496
+   ],
+   [
+    -7.3001,
+    53.034
+   ],
+   [
+    -7.4295,
+    52.99
+   ],
+   [
+    -7.4459,
+    52.947
+   ],
+   [
+    -7.4864,
+    52.9163
+   ],
+   [
+    -7.4963,
+    52.8079
+   ],
+   [
+    -7.5975,
+    52.7209
+   ],
+   [
+    -7.7476,
+    52.6509
+   ],
+   [
+    -7.8879,
+    52.5167
+   ],
+   [
+    -7.9241,
+    52.375
+   ],
+   [
+    -8.2273,
+    52.2793
+   ],
+   [
+    -8.2866,
+    52.2308
+   ],
+   [
+    -8.2752,
+    52.1382
+   ],
+   [
+    -8.3078,
+    52.0499
+   ],
+   [
+    -8.3896,
+    51.9545
+   ],
+   [
+    -8.3778,
+    51.902
+   ],
+   [
+    -8.4727,
+    51.8985
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 32161,
+    "duration_s": 2209,
+    "from": "Dublin",
+    "to": "Naas"
+   },
+   {
+    "distance_m": 52590,
+    "duration_s": 2450,
+    "from": "Naas",
+    "to": "Portlaoise"
+   },
+   {
+    "distance_m": 76398,
+    "duration_s": 3246,
+    "from": "Portlaoise",
+    "to": "Cashel"
+   },
+   {
+    "distance_m": 17342,
+    "duration_s": 885,
+    "from": "Cashel",
+    "to": "Cahir"
+   },
+   {
+    "distance_m": 41996,
+    "duration_s": 1850,
+    "from": "Cahir",
+    "to": "Fermoy"
+   },
+   {
+    "distance_m": 37723,
+    "duration_s": 2097,
+    "from": "Fermoy",
+    "to": "Cork"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "dublin-and-cork",
+ "source_hash": "081923bcbc2a6ad2",
+ "start": {
+  "country_code": "ie",
+  "geocoded_as": "Dublin, County Dublin, Leinster, Ireland",
+  "label": "Dublin",
+  "lat": 53.34938,
+  "lon": -6.26056,
+  "name": "Dublin",
+  "osm": {
+   "id": 1109531,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "The Municipal District of Naas",
+   "detour_m": 0,
+   "geocoded_as": "Naas, The Municipal District of Naas, County Kildare, Leinster, Ireland",
+   "lat": 53.22147,
+   "lon": -6.65741,
+   "name": "Naas",
+   "order": 1,
+   "osm": {
+    "class": "place",
+    "id": 2049465,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A Kildare town on the main road south-west of Dublin."
+  },
+  {
+   "area": "The Municipal District of Portlaoise",
+   "detour_m": 178,
+   "geocoded_as": "Portlaoise, The Municipal District of Portlaoise, County Laois, Leinster, Ireland",
+   "lat": 53.03401,
+   "lon": -7.30006,
+   "name": "Portlaoise",
+   "order": 2,
+   "osm": {
+    "class": "place",
+    "id": 14579138,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A midlands town at a major road junction."
+  },
+  {
+   "area": "The Municipal District of Cahir — Cashel",
+   "detour_m": 455,
+   "geocoded_as": "Cashel, The Municipal District of Cahir — Cashel, County Tipperary, Munster, Ireland",
+   "lat": 52.51675,
+   "lon": -7.88793,
+   "name": "Cashel",
+   "order": 3,
+   "osm": {
+    "class": "place",
+    "id": 14583695,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A Tipperary town known for the Rock of Cashel."
+  },
+  {
+   "area": "The Municipal District of Cahir — Cashel",
+   "detour_m": 1523,
+   "geocoded_as": "Cahir, The Municipal District of Cahir — Cashel, County Tipperary, Munster, Ireland",
+   "lat": 52.37499,
+   "lon": -7.92424,
+   "name": "Cahir",
+   "order": 4,
+   "osm": {
+    "class": "place",
+    "id": 14571172,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A Suir River town with a castle."
+  },
+  {
+   "area": "The Municipal District of Fermoy",
+   "detour_m": 956,
+   "geocoded_as": "Fermoy, The Municipal District of Fermoy, County Cork, Munster, Ireland",
+   "lat": 52.13817,
+   "lon": -8.27522,
+   "name": "Fermoy",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 14587084,
+    "kind": "town",
+    "type": "relation"
+   },
+   "why": "A Blackwater River town north of Cork."
+  }
+ ],
+ "suggested_page": "dublin-to-cork-road-trip",
+ "supporting_queries": [],
+ "title": "Stops Between Dublin and Cork | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:25:17+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:25:20+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 5
+ }
+}

@@ -3621,6 +3621,7 @@ def render_home(error="", values=None):
         "trip_style": style,
     })
     summary_class = "is-empty" if sentence == trip_form.EMPTY_SUMMARY else "is-ready"
+    summary_hidden = " hidden" if not sentence else ""
     set_open = bool(values.get("budget_total") or values.get("budget_currency") or amount_bad or currency_bad)
     currency = values.get("budget_currency") or ""
     currency_options = ['<option value="">Choose</option>']
@@ -3628,7 +3629,7 @@ def render_home(error="", values=None):
         selected = " selected" if code == currency else ""
         currency_options.append(f'<option value="{code}"{selected}>{code}</option>')
     style_hints = {
-        "": "Skip this and we'll suggest one from your answers. You can change it on your trip.",
+        "": "",
         "one_base": "One hotel or rental, with day trips.",
         "several_stops": "Move between places during the trip. No home start needed.",
         "road_trip_home": "Drive from home, with stops along the way.",
@@ -3658,6 +3659,7 @@ def render_home(error="", values=None):
         "%%TRAVEL_MODE%%": html.escape("drive" if road else mode, quote=True),
         "%%TRIP_STYLE%%": html.escape(style, quote=True),
         "%%STYLE_HINT%%": esc(style_hints.get(style, style_hints[""])),
+        "%%STYLE_HINT_HIDDEN%%": "" if style_hints.get(style, style_hints[""]) else " hidden",
         "%%PACE%%": html.escape(pace, quote=True),
         "%%BUDGET_LEVEL%%": html.escape(level, quote=True),
         "%%SPEND%%": html.escape(",".join(spend), quote=True),
@@ -3697,6 +3699,7 @@ def render_home(error="", values=None):
         "%%CURRENCY_OPTIONS%%": "".join(currency_options),
         "%%SUMMARY%%": esc(sentence),
         "%%SUMMARY_CLASS%%": summary_class,
+        "%%SUMMARY_HIDDEN%%": summary_hidden,
         "%%FLIGHTS_HREF%%": html.escape(flights_href, quote=True),
         "%%FORM_TS%%": html.escape(issue_form_token(), quote=True),
         "%%HONEYPOT%%": HONEYPOT_FIELD,
@@ -3705,7 +3708,6 @@ def render_home(error="", values=None):
         "%%HOME_TRIPS%%": home_trip_cards_html(),
         "%%HUB_STRIP%%": home_hub_strip_html(),
         "%%HUB_CREDIT%%": home_hub_credit_html(),
-        "%%HUB_LIST%%": home_hub_list_html(),
         "%%MOST_SAVED%%": most_saved_html(),
     })
 
@@ -7762,23 +7764,6 @@ def home_hub_credit_html():
         f'<a href="{site}" target="_blank" rel="noopener">Unsplash</a>: '
         + " · ".join(parts)
         + "</p>"
-    )
-
-
-def home_hub_list_html():
-    """Plain-text list of every city guide, above the footer."""
-    items = [
-        f'<li><a href="/destinations/{esc(token)}">{esc(display)}</a></li>'
-        for token, display, _country in home_hubs()
-    ]
-    if not items:
-        return ""
-    return (
-        '<nav class="hp-hub-list" id="all-city-guides" aria-labelledby="all-city-guides-title"><div class="wrap">'
-        '<h2 id="all-city-guides-title">All city guides</h2>'
-        f'<ul>{"".join(items)}</ul>'
-        '<p><a href="/destinations">Every destination and itinerary →</a></p>'
-        "</div></nav>"
     )
 
 

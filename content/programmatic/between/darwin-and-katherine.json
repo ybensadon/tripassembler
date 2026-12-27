@@ -1,0 +1,387 @@
+{
+ "best_season": "May to September is the dry season and the best time to drive. October to April is hot and wet, and some park roads can close after heavy rain.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Katherine, Northern Territory, 0850, Australia",
+  "label": "Katherine",
+  "lat": -14.46462,
+  "lon": 132.2636,
+  "name": "Katherine",
+  "osm": {
+   "id": 11716419,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Darwin, good stops are Howard Springs, Berry Springs, Adelaide River, Hayes Creek, Emerald Springs and Pine Creek. Howard Springs comes first: a rural settlement south of Darwin with nearby swimming holes in the dry season.",
+   "question": "What are the best stops between Darwin and Katherine?"
+  },
+  {
+   "answer": "The most direct road route is about 315 km (196 mi), roughly 3 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 412 km (256 mi) and 6 h 40 min of driving.",
+   "question": "How long is the drive from Darwin to Katherine?"
+  },
+  {
+   "answer": "On this route, Hayes Creek is the stop closest to halfway, about 243 km (151 mi) from Darwin by road.",
+   "question": "What is halfway between Darwin and Katherine?"
+  },
+  {
+   "answer": "May to September is the dry season and the best time to drive. October to April is hot and wet, and some park roads can close after heavy rain.",
+   "question": "When is the best time to drive from Darwin to Katherine?"
+  },
+  {
+   "answer": "Yes. Start from Darwin, set Katherine as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Darwin to Katherine road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Darwin and Katherine",
+ "intro": "Darwin to Katherine follows the Stuart Highway south through the Top End, passing river towns, thermal springs and the turn-off country for Litchfield and Nitmiluk.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Darwin and Katherine: Howard Springs, Berry Springs and more. About 412 km with every stop, each leg mapped with drive times.",
+ "path": "/between/darwin-and-katherine",
+ "plan": {
+  "interests": "Road trip with stops: Howard Springs, Berry Springs, Adelaide River, Hayes Creek",
+  "origin": "Darwin",
+  "travel_mode": "drive",
+  "where": "Katherine"
+ },
+ "primary_query": "where to stop between darwin and katherine",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 314732,
+  "direct_duration_s": 12337,
+  "distance_m": 411816,
+  "duration_s": 24067,
+  "geometry": [
+   [
+    130.8411,
+    -12.4604
+   ],
+   [
+    130.853,
+    -12.4356
+   ],
+   [
+    130.8918,
+    -12.4325
+   ],
+   [
+    131.0141,
+    -12.4976
+   ],
+   [
+    131.0532,
+    -12.49
+   ],
+   [
+    131.0143,
+    -12.4981
+   ],
+   [
+    131.0727,
+    -12.5607
+   ],
+   [
+    131.0802,
+    -12.6731
+   ],
+   [
+    131.0317,
+    -12.685
+   ],
+   [
+    131.0091,
+    -12.7219
+   ],
+   [
+    131.0317,
+    -12.685
+   ],
+   [
+    131.0801,
+    -12.6734
+   ],
+   [
+    131.1425,
+    -12.86
+   ],
+   [
+    131.1046,
+    -13.0748
+   ],
+   [
+    131.107,
+    -13.2388
+   ],
+   [
+    131.2014,
+    -13.2988
+   ],
+   [
+    131.2171,
+    -13.3649
+   ],
+   [
+    131.2978,
+    -13.4157
+   ],
+   [
+    131.4557,
+    -13.5819
+   ],
+   [
+    131.445,
+    -13.6594
+   ],
+   [
+    131.4047,
+    -13.6602
+   ],
+   [
+    131.3529,
+    -13.788
+   ],
+   [
+    131.3845,
+    -13.727
+   ],
+   [
+    131.4063,
+    -13.6579
+   ],
+   [
+    131.445,
+    -13.6594
+   ],
+   [
+    131.4444,
+    -13.5962
+   ],
+   [
+    131.4753,
+    -13.5692
+   ],
+   [
+    131.5495,
+    -13.6304
+   ],
+   [
+    131.6305,
+    -13.6311
+   ],
+   [
+    131.8356,
+    -13.8239
+   ],
+   [
+    131.8491,
+    -13.8972
+   ],
+   [
+    131.9881,
+    -14.0824
+   ],
+   [
+    132.0765,
+    -14.2905
+   ],
+   [
+    132.2636,
+    -14.4646
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 28787,
+    "duration_s": 1645,
+    "from": "Darwin",
+    "to": "Howard Springs"
+   },
+   {
+    "distance_m": 40877,
+    "duration_s": 2576,
+    "from": "Howard Springs",
+    "to": "Berry Springs"
+   },
+   {
+    "distance_m": 77072,
+    "duration_s": 3126,
+    "from": "Berry Springs",
+    "to": "Adelaide River"
+   },
+   {
+    "distance_m": 96036,
+    "duration_s": 7697,
+    "from": "Adelaide River",
+    "to": "Hayes Creek"
+   },
+   {
+    "distance_m": 46524,
+    "duration_s": 4195,
+    "from": "Hayes Creek",
+    "to": "Emerald Springs"
+   },
+   {
+    "distance_m": 32312,
+    "duration_s": 1433,
+    "from": "Emerald Springs",
+    "to": "Pine Creek"
+   },
+   {
+    "distance_m": 90209,
+    "duration_s": 3395,
+    "from": "Pine Creek",
+    "to": "Katherine"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "darwin-and-katherine",
+ "source_hash": "9f7d39aa4ae1e826",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Darwin, Northern Territory, 0800, Australia",
+  "label": "Darwin",
+  "lat": -12.46044,
+  "lon": 130.84105,
+  "name": "Darwin",
+  "osm": {
+   "id": 1639099539,
+   "type": "node"
+  }
+ },
+ "stops": [
+  {
+   "area": "",
+   "detour_m": 12491,
+   "geocoded_as": "Howard Springs, Northern Territory, 0835, Australia",
+   "lat": -12.49,
+   "lon": 131.05323,
+   "name": "Howard Springs",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11716459,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A rural settlement south of Darwin with nearby swimming holes in the dry season."
+  },
+  {
+   "area": "",
+   "detour_m": 14845,
+   "geocoded_as": "Berry Springs, Northern Territory, 0838, Australia",
+   "lat": -12.7219,
+   "lon": 131.0103,
+   "name": "Berry Springs",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11716476,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small community known for the spring-fed pools of Berry Springs Nature Park."
+  },
+  {
+   "area": "",
+   "detour_m": 540,
+   "geocoded_as": "Adelaide River, Northern Territory, 0846, Australia",
+   "lat": -13.23877,
+   "lon": 131.10701,
+   "name": "Adelaide River",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11716605,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A highway town on the Adelaide River, a common first stop south of Darwin."
+  },
+  {
+   "area": "",
+   "detour_m": 61994,
+   "geocoded_as": "Hayes Creek, Douglas-Daly, Northern Territory, 0822, Australia",
+   "lat": -13.71336,
+   "lon": 131.36364,
+   "name": "Hayes Creek",
+   "order": 4,
+   "osm": {
+    "class": "waterway",
+    "id": 693831650,
+    "kind": "stream",
+    "type": "way"
+   },
+   "why": "A small Stuart Highway settlement between Adelaide River and Pine Creek."
+  },
+  {
+   "area": "",
+   "detour_m": 24,
+   "geocoded_as": "Emerald Springs, Douglas-Daly, Northern Territory, 0822, Australia",
+   "lat": -13.63105,
+   "lon": 131.63051,
+   "name": "Emerald Springs",
+   "order": 5,
+   "osm": {
+    "class": "place",
+    "id": 891841597,
+    "kind": "locality",
+    "type": "node"
+   },
+   "why": "A roadside settlement north of Katherine with access toward Douglas Hot Springs."
+  },
+  {
+   "area": "",
+   "detour_m": 0,
+   "geocoded_as": "Pine Creek, Northern Territory, 0847, Australia",
+   "lat": -13.82402,
+   "lon": 131.83548,
+   "name": "Pine Creek",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 11716601,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A former gold town with a museum and a stop for fuel and food."
+  }
+ ],
+ "suggested_page": "darwin-to-katherine-road-trip",
+ "supporting_queries": [],
+ "title": "Where to Stop Between Darwin and Katherine | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-25T14:20:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-25T14:20:57+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

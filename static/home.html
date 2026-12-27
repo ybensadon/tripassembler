@@ -35,7 +35,6 @@
   <div class="hp-slides" id="heroSlides">%%HERO_SLIDES%%</div>
   <div class="hp-hero-copy">
     <h1 class="hp-hero-heading" id="hp-title">
-      <span class="hp-kicker"><span aria-hidden="true"></span>AI trip planner · Fresh every time · day-by-day</span>
       <span class="hp-title">Assemble the <em>perfect</em> trip.</span>
     </h1>
     <p class="hp-lede">Your constraints, not a wish list. Pick a destination, tap what fits, and get a day-by-day plan built around your answers.</p>
@@ -88,7 +87,7 @@
         <p class="tf-q" id="qStyle">How do you want to stay? <span class="optional">optional</span></p>
         <div class="chips tf-answers" role="group" aria-labelledby="qStyle">%%STYLE_CHIPS%%</div>
         <input type="hidden" name="trip_style" id="trip_style" value="%%TRIP_STYLE%%">
-        <div class="hint" id="tripStyleHint">%%STYLE_HINT%%</div>
+        <div class="hint" id="tripStyleHint"%%STYLE_HINT_HIDDEN%%>%%STYLE_HINT%%</div>
         <p class="tf-start-jump" id="startJump"><a href="#driveStart" id="startJumpLink">Add where the drive starts ↑</a></p>
       </div>
       <div class="hp-field tf-block c4">
@@ -110,7 +109,6 @@
         <p class="tf-q" id="qBud">What budget level? <span class="optional">optional</span></p>
         <div class="chips tf-answers" role="group" aria-labelledby="qBud">%%BUDGET_CHIPS%%</div>
         <input type="hidden" name="budget_level" id="budget_level" value="%%BUDGET_LEVEL%%">
-        <div class="hint">We match the level to prices where you’re going.</div>
       </div>
       <div class="hp-field tf-block c6">
         <p class="tf-q" id="qSpend">Where to spend more? <span class="optional">optional, pick any</span></p>
@@ -146,7 +144,7 @@
     <input type="hidden" name="formEngagedMs" id="formEngagedMs" value="">
     <p class="tf-flights-link">Need flights? <a id="flightsLink" href="%%FLIGHTS_HREF%%">Search flights <span aria-hidden="true">→</span></a></p>
     <div class="hp-plan-foot tf-foot">
-      <p class="tf-live %%SUMMARY_CLASS%%" id="tripSummary" role="status" aria-live="polite">%%SUMMARY%%</p>
+      <p class="tf-live %%SUMMARY_CLASS%%" id="tripSummary" role="status" aria-live="polite"%%SUMMARY_HIDDEN%%>%%SUMMARY%%</p>
       <div class="hp-actions">
         <a class="hp-example" href="/?example=1">Try an example</a>
         <button type="submit" class="hp-submit">Assemble my trip <span aria-hidden="true">→</span></button>
@@ -176,7 +174,6 @@
   </section>
   <div class="wrap">%%MOST_SAVED%%</div>
 </main>
-%%HUB_LIST%%
 %%FOOTER%%
 <script>
 (function () {
@@ -190,7 +187,7 @@
   var levelLabels = {cheap: "keep it cheap", mid: "mid-range", comfortable: "comfortable", splurge: "splurge"};
   var spendLabels = {stays: "stays", food: "food", experiences: "experiences", getting_around: "getting around"};
   var styleHints = {
-    "": "Skip this and we’ll suggest one from your answers. You can change it on your trip.",
+    "": "",
     one_base: "One hotel or rental, with day trips.",
     several_stops: "Move between places during the trip. No home start needed.",
     road_trip_home: "Drive from home, with stops along the way."
@@ -259,7 +256,7 @@
       var grouped = new Intl.NumberFormat(undefined, { maximumFractionDigits: 2 }).format(Number(amount));
       bits.push("with a total budget of " + grouped + " " + currency);
     }
-    if (!bits.length) return "Start with where you’re going. Tap any answers that fit.";
+    if (!bits.length) return "";
     var text = bits[0];
     if (bits.length > 1) text += ", " + bits.slice(1).join(", ");
     if (text.charAt(text.length - 1) !== ".") text += ".";
@@ -271,8 +268,9 @@
     if (!el) return;
     var text = summary();
     el.textContent = text;
-    var empty = text.indexOf("Start with where") === 0;
+    var empty = !text;
     el.className = "tf-live " + (empty ? "is-empty" : "is-ready");
+    el.hidden = empty;
   }
 
   function syncFlights() {
@@ -336,7 +334,11 @@
     if (mode && road) mode.value = "drive";
     else if (mode && mode.value === "drive" && !road) mode.value = "either";
     var hint = document.getElementById("tripStyleHint");
-    if (hint) hint.textContent = styleHints[val("trip_style")] || styleHints[""];
+    if (hint) {
+      var hintText = styleHints[val("trip_style")] || "";
+      hint.textContent = hintText;
+      hint.hidden = !hintText;
+    }
     var jump = document.getElementById("startJump");
     if (jump) jump.classList.toggle("is-on", road);
     if (announce && road && !was) {

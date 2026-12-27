@@ -85,7 +85,7 @@ _ISO_DATE_RE = re.compile(r"\b(\d{4}-\d{2}-\d{2})\b")
 DRIVE_START_ERROR = "Add where the drive starts so the map can begin there."
 CURRENCY_ERROR = "Choose a currency."
 AMOUNT_ERROR = "Enter the amount in numbers."
-EMPTY_SUMMARY = "Start with where you\u2019re going. Tap any answers that fit."
+EMPTY_SUMMARY = ""
 
 
 def _clean(value, limit=240):
