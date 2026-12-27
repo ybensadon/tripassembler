@@ -2,71 +2,91 @@
   "slug": "bangkok-pet-friendly",
   "title": "Pet-Friendly Hotels in Bangkok: Published Rules",
   "location": "Bangkok, Thailand",
-  "summary": "Four nights in Bangkok only at hotels that publish a pet rule. Kimpton Maa-Lai welcomes pets that fit in the elevator. Capella takes one small dog and charges for it. Siam Kempinski takes small pets in specific Garden Wing rooms and does not let them into the restaurants or the gardens. The Peninsula's current listings say no pets.",
-  "who": "People traveling with a dog who need the policy in writing before they fly, not a vague promise that Thailand is easy.",
+  "summary": "Four nights in Bangkok at five hotels that publish their pet rules. Kimpton Maa-Lai welcomes pets of any size, weight or breed that fit in the elevator, at no extra charge, with a THB 500 leash deposit and diapers required. Capella Bangkok takes dogs up to 10 kg, two per room at most. Siam Kempinski takes up to two pets of up to 11 kg each, only in four Garden Wing room types, for THB 1,500++ a night. Rosewood Bangkok takes one pet up to 10 kg for THB 2,500 plus tax and service, and Anantara Siam takes one dog or cat up to 10 kg, only in a Garden Pool Suite or Deluxe Room, for THB 1,500 net a night. Dogs are not allowed on the BTS Skytrain, and in Lumphini Park they are allowed only in the fenced Lumpini Dog Park on the Wireless Road side.",
+  "who": "People traveling with a dog or cat who need the policy in writing before they fly: size and weight limits, how many pets, which rooms, the fee, and where the pet may go inside the hotel.",
   "best_time": "November to February is the kinder weather. March to May is dangerously hot for a walk. The rainy season shortens every outing. Dogs feel the heat before you do.",
   "nights": 4,
   "length_label": "4 nights",
   "hook": "4 nights · A written pet policy · Heat, sidewalks, and temples",
   "budget": {
-    "lodging_per_night": "$250–700",
-    "per_day_total": "$350–800"
+    "lodging_per_night": "",
+    "per_day_total": ""
   },
   "constraints": [
-    "Published pet rules only",
-    "No invented pet resort",
-    "Temples are not dog attractions"
+    "Only hotels that publish their pet rules on their own site",
+    "Weight limits, pet numbers, room types and fees as each hotel states them",
+    "No pets on the BTS; dogs in Lumphini Park only in the Lumpini Dog Park"
   ],
   "neighborhoods": [
     {
-      "name": "Langsuan and Siam",
-      "why": "Kimpton Maa-Lai and Siam Kempinski are on this side of the city, near malls and the BTS. Useful with a dog you may need to take back upstairs often."
+      "name": "Langsuan, Ploenchit and Ratchadamri",
+      "why": "Kimpton Maa-Lai is on Soi Ton Son off Langsuan, Rosewood Bangkok is on Phloen Chit Road and connects to Exit 1 of Ploenchit BTS station, and Anantara Siam is on Rajadamri Road, a minute's walk from Exit 4 of Ratchadamri BTS station. The BTS is useful for the people, not the pet: no pets are allowed on it."
     },
     {
-      "name": "Charoen Krung",
-      "why": "Capella is on the river. The hotel grounds are the walk. The old-road sidewalks outside are not a reliable dog route."
+      "name": "Siam",
+      "why": "Siam Kempinski is at 991/9 Rama 1 Road, with a covered walkway to Siam Paragon. Pets stay in Garden Wing rooms and are not allowed in the restaurants, public areas or gardens."
+    },
+    {
+      "name": "Charoen Krung, by the river",
+      "why": "Capella Bangkok is at 300/2 Charoenkrung Road. Dogs are not allowed in the pool, the spa or the restaurants, except the outdoor area at Phra Nakhon."
     }
   ],
   "hotels": [
     {
       "name": "Kimpton Maa-Lai Bangkok",
-      "area": "Langsuan",
-      "why": "The clearest yes. The hotel's own policy welcomes pets that fit in the elevator, with no nightly stay fee, a THB 500 leash deposit, and pets must wear diapers. Pets are not allowed in the bars. A THB 500 cleaning fee applies per time per area if there is an accident.",
-      "price_range": "$220–450",
-      "url": "https://www.google.com/maps/search/?api=1&query=Kimpton%20Maa-Lai%20Bangkok%20Bangkok",
-      "url_kind": "map"
+      "area": "Soi Ton Son, off Langsuan",
+      "why": "The most flexible rules of the five. The hotel welcomes pets of any size, weight or breed that fit in the elevator, and its pet-friendly page says there is no extra charge. Pets must be on a leash or in a stroller, and must wear diapers at all times. A leash can be borrowed from the concierge for a THB 500 cash deposit. Designated pet areas are the pet floors, the lobby, the guest elevators and CRAFT; pets are not allowed in the bars. A cleaning fee of THB 500 applies per time per area if there is an accident. Check-in 15:00, check-out 12:00.",
+      "price_range": "Live rate on kimptonmaalaibangkok.com",
+      "url": "https://www.kimptonmaalaibangkok.com/facilities/pet-friendly-hotel-apartment-bangkok/pet-friendly-policy/",
+      "url_kind": "official"
     },
     {
       "name": "Capella Bangkok",
-      "area": "Charoen Krung, by the river",
-      "why": "Dogs only, one dog up to 10 kg, and a fee on the order of THB 3,000++ a night. Not at the pool, the spa, or most restaurants. The hotel names Phra Nakhon as the dining exception. Confirm the fee for your dates.",
-      "price_range": "$500–1,100",
-      "url": "https://www.google.com/maps/search/?api=1&query=Capella%20Bangkok%20Bangkok",
-      "url_kind": "map"
+      "area": "300/2 Charoenkrung Road, by the river",
+      "why": "Dogs only, up to 10 kg (22 lbs), with a maximum of two dogs per room, according to the hotel's FAQ. Dogs must not be left unattended in the room and are not permitted in public facilities, including the swimming pool, Auriga Wellness or the dining outlets, except the outdoor area at Phra Nakhon. The FAQ does not state a pet fee, so ask for it in writing when you book.",
+      "price_range": "Live rate on capellahotels.com",
+      "url": "https://capellahotels.com/en/capella-bangkok/faqs",
+      "url_kind": "official"
     },
     {
       "name": "Siam Kempinski Hotel Bangkok",
-      "area": "Siam",
-      "why": "Up to two pets around 11 kg, only in named Garden Wing room types, for a fee around THB 1,500++ a night. Pets are not permitted in the restaurants, the public areas, or the gardens. This is a room-and-walk policy, not a resort where the dog joins lunch.",
-      "price_range": "$280–600",
-      "url": "https://www.google.com/maps/search/?api=1&query=Siam%20Kempinski%20Hotel%20Bangkok%20Bangkok",
-      "url_kind": "map"
+      "area": "991/9 Rama 1 Road, Siam",
+      "why": "Up to two pets per room, each up to 11 kg (25 lbs), exclusively in Garden Wing accommodation: Premier Room, Executive Suite, Garden Suite and Terrace Suite. The pet stay fee is THB 1,500++ per night. Pets must be leashed or in a carrier outside the room and are not permitted in restaurants, public areas or the hotel gardens. Owners sign a Pet Agreement Form at check-in, and in-room dining is available all day.",
+      "price_range": "Live rate on kempinski.com",
+      "url": "https://www.kempinski.com/en/siam-hotel/overview/services-and-facilities/pet-is-welcome",
+      "url_kind": "official"
+    },
+    {
+      "name": "Rosewood Bangkok",
+      "area": "Phloen Chit Road, connected to Ploenchit BTS",
+      "why": "One pet up to 10 kg (22 lb), with a pet supplement of THB 2,500 excluding 7% VAT and 10% service charge, for a maximum of 7 nights. The pet's name and breed are required when you book, and more than one pet needs authorization from the Managing Director. Pets are not allowed in the restaurants, bar, pool or surrounding areas, and dogs must be in a carrier or on a leash around the property.",
+      "price_range": "Live rate on rosewoodhotels.com",
+      "url": "https://www.rosewoodhotels.com/en/bangkok/hotel-policy",
+      "url_kind": "official"
+    },
+    {
+      "name": "Anantara Siam Bangkok Hotel",
+      "area": "155 Rajadamri Road",
+      "why": "Dogs and cats only, one pet per room, up to 10 kg. The hotel's pet policy (dated July 3, 2026) allows pets only in the Garden Pool Suite and Deluxe Room, for THB 1,500 net per pet per night, and provides a pet mat and bowls. Pets may be in the lobby in a stroller and on the Garden Pool Suite patio; they are not allowed in the restaurants, bars, the Health Club or the pool area. Pets must not be left unattended, and housekeeping services the room only when the pet is out or supervised.",
+      "price_range": "Live rate on anantara.com",
+      "url": "https://www.anantara.com/en/siam-bangkok",
+      "url_kind": "official"
     }
   ],
   "itinerary": [
     {
       "day": 1,
-      "title": "The room, the grass, and an early walk",
-      "description": "Arrive, confirm the pet rules at the desk, and do not overwalk a jet-lagged dog.",
-      "morning": "Check in and sign whatever pet form they hand you. Ask again where the dog can relieve itself.",
-      "afternoon": "A short walk at the coolest hour you have left. In Langsuan that may be a small patch and a sidewalk. Do not march to a temple.",
-      "evening": "Dinner. At Capella, a small dog may be welcome at Phra Nakhon and not elsewhere. At the Kempinski, plan on in-room dining if the dog cannot be left.",
+      "title": "Check in and learn the pet rules",
+      "description": "Arrive, sign the pet form if there is one, and find where the pet can go.",
+      "morning": "Check in and confirm the room type you booked allows pets: at Siam Kempinski that means a Garden Wing Premier Room, Executive Suite, Garden Suite or Terrace Suite, and at Anantara Siam a Garden Pool Suite or Deluxe Room.",
+      "afternoon": "Ask the desk where pets may walk on the property, and where the nearest place to relieve the pet is.",
+      "evening": "Dinner. At Capella, dogs are allowed only in the outdoor area at Phra Nakhon; at Siam Kempinski, Rosewood and Anantara Siam, pets are not allowed in the restaurants, so plan on in-room dining.",
       "activities": [
-        "Check in and sign whatever pet form they hand you. Ask again where the dog can relieve itself.",
-        "A short walk at the coolest hour you have left. In Langsuan that may be a small patch and a sidewalk. Do not march to a temple.",
-        "Dinner. At Capella, a small dog may be welcome at Phra Nakhon and not elsewhere. At the Kempinski, plan on in-room dining if the dog cannot be left."
+        "Check in and confirm the room type you booked allows pets: at Siam Kempinski that means a Garden Wing Premier Room, Executive Suite, Garden Suite or Terrace Suite, and at Anantara Siam a Garden Pool Suite or Deluxe Room.",
+        "Ask the desk where pets may walk on the property, and where the nearest place to relieve the pet is.",
+        "Dinner. At Capella, dogs are allowed only in the outdoor area at Phra Nakhon; at Siam Kempinski, Rosewood and Anantara Siam, pets are not allowed in the restaurants, so plan on in-room dining."
       ],
-      "tips": "Pavement gets hot enough to burn paws. If you cannot hold the back of your hand on it, do not walk the dog.",
+      "tips": "At Kimpton Maa-Lai, pets must wear diapers at all times.",
       "wiki_title": "Lumphini Park",
       "image": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Aerial_view_of_Lumphini_Park.jpg/960px-Aerial_view_of_Lumphini_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -78,17 +98,17 @@
     },
     {
       "day": 2,
-      "title": "The city without the dog",
-      "description": "One big sight, done by the humans, while the dog stays in a planned way.",
-      "morning": "Grand Palace and Wat Phra Kaew, or Wat Pho. Dogs do not go in. Shoes come off. A dog on a leash at the gate is not a workaround.",
-      "afternoon": "Only go if someone can stay with the dog in the room, or you have a sitter the hotel trusts. Do not tie a dog outside a temple.",
-      "evening": "A cool evening walk, short, near the hotel. Then in-room or a pet-allowed corner for dinner.",
+      "title": "Temples for the humans",
+      "description": "One big sight, done without the pet.",
+      "morning": "Grand Palace and Wat Phra Kaew, or Wat Pho, without the pet.",
+      "afternoon": "Only go if someone can stay with the pet in the room. Capella and Anantara Siam do not allow pets to be left unattended in the room.",
+      "evening": "A short walk near the hotel in the cooler evening.",
       "activities": [
-        "Grand Palace and Wat Phra Kaew, or Wat Pho. Dogs do not go in. Shoes come off. A dog on a leash at the gate is not a workaround.",
-        "Only go if someone can stay with the dog in the room, or you have a sitter the hotel trusts. Do not tie a dog outside a temple.",
-        "A cool evening walk, short, near the hotel. Then in-room or a pet-allowed corner for dinner."
+        "Grand Palace and Wat Phra Kaew, or Wat Pho, without the pet.",
+        "Only go if someone can stay with the pet in the room. Capella and Anantara Siam do not allow pets to be left unattended in the room.",
+        "A short walk near the hotel in the cooler evening."
       ],
-      "tips": "Many taxis and some boats will refuse a dog. Ask before you get in, or use a car the hotel books.",
+      "tips": "Pets are not allowed on the BTS Skytrain, not even in a closed bag; only guide dogs are permitted. Use a car for any trip with the pet.",
       "wiki_title": "Grand Palace",
       "image": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/0005574_-_Wat_Phra_Kaew_006.jpg/960px-0005574_-_Wat_Phra_Kaew_006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -100,32 +120,32 @@
     },
     {
       "day": 3,
-      "title": "A park morning",
-      "description": "The best legal, practical outdoor hour for a dog in this city.",
-      "morning": "Lumphini Park early, if your hotel can reach it without a miserable transfer, or the hotel's own designated pet area if the park is a production.",
-      "afternoon": "Back before the heat. The middle of the day is air-conditioning, water, and sleep.",
-      "evening": "A mall can be a human errand. Most malls are not dog venues. One person goes, one stays, or you go dogless.",
+      "title": "Lumpini Dog Park",
+      "description": "The fenced dog park on the Wireless Road side of Lumphini Park.",
+      "morning": "Go early to the Lumpini Dog Park on the Wireless Road side, near Gate 1, where fenced zones are split by dog size and dogs can run off the leash. Dogs are not allowed in the rest of Lumphini Park, except certified guide dogs.",
+      "afternoon": "Back before the heat. The middle of the day is air-conditioning, water and sleep.",
+      "evening": "A quiet evening near the hotel.",
       "activities": [
-        "Lumphini Park early, if your hotel can reach it without a miserable transfer, or the hotel's own designated pet area if the park is a production.",
-        "Back before the heat. The middle of the day is air-conditioning, water, and sleep.",
-        "A mall can be a human errand. Most malls are not dog venues. One person goes, one stays, or you go dogless."
+        "Go early to the Lumpini Dog Park on the Wireless Road side, near Gate 1, where fenced zones are split by dog size and dogs can run off the leash. Dogs are not allowed in the rest of Lumphini Park, except certified guide dogs.",
+        "Back before the heat. The middle of the day is air-conditioning, water and sleep.",
+        "A quiet evening near the hotel."
       ],
       "tips": "Bring water. A dog from a temperate climate will overheat here faster than the itinerary expects.",
       "wiki_title": ""
     },
     {
       "day": 4,
-      "title": "Leave without a midday hike",
-      "description": "The departure is a car and a crate plan, not a last temple.",
-      "morning": "A very early walk if the flight allows it. Skip it if you would be on hot concrete.",
-      "afternoon": "Hotel car to the airport. Confirm the airline's crate, breed, and embargo rules before you ever reach this morning. Bangkok heat embargoes are real.",
-      "evening": "Papers, water, and the pet fee receipt. Eat.",
+      "title": "Check out and fly",
+      "description": "Settle the pet fee and head to the airport by car.",
+      "morning": "A short early walk if the flight allows it.",
+      "afternoon": "Check the pet fee on the bill: THB 1,500++ a night at Siam Kempinski, THB 2,500 plus VAT and service at Rosewood, THB 1,500 net a night at Anantara Siam, and no extra charge at Kimpton Maa-Lai. Take a hotel car to the airport, and confirm the airline's crate rules before the trip.",
+      "evening": "Papers, water and the pet fee receipt.",
       "activities": [
-        "A very early walk if the flight allows it. Skip it if you would be on hot concrete.",
-        "Hotel car to the airport. Confirm the airline's crate, breed, and embargo rules before you ever reach this morning. Bangkok heat embargoes are real.",
-        "Papers, water, and the pet fee receipt. Eat."
+        "A short early walk if the flight allows it.",
+        "Check the pet fee on the bill: THB 1,500++ a night at Siam Kempinski, THB 2,500 plus VAT and service at Rosewood, THB 1,500 net a night at Anantara Siam, and no extra charge at Kimpton Maa-Lai. Take a hotel car to the airport, and confirm the airline's crate rules before the trip.",
+        "Papers, water and the pet fee receipt."
       ],
-      "tips": "Do not switch hotels on the last night because a rooftop looked fun. The policy is why you are here.",
+      "tips": "Rosewood's pet supplement applies for a maximum of 7 nights.",
       "wiki_title": "Wat Pho",
       "image": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg/960px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -177,9 +197,9 @@
       }
     },
     {
-      "name": "Lumphini Park",
-      "why": "The central park most likely to be a practical dog walk.",
-      "tip": "Early morning. The loop is the walk. Midday is not.",
+      "name": "Lumpini Dog Park",
+      "why": "A fenced dog park on the Wireless Road side of Lumphini Park, near Gate 1, opened on a former car park in February 2026, with zones split by dog size.",
+      "tip": "Dogs are not allowed in the rest of Lumphini Park, except certified guide dogs.",
       "wiki_title": ""
     },
     {
@@ -211,14 +231,14 @@
   ],
   "scenic_routes": [
     {
-      "name": "Early hotel loop",
-      "detail": "Whatever short circuit the concierge will draw for a dog: a soi, a patch of grass, back inside. The scenic part is surviving it.",
-      "distance": "15–25 minutes"
+      "name": "Hotel pet areas",
+      "detail": "At Kimpton Maa-Lai, the designated pet areas are the pet floors, lobby, guest elevators and CRAFT. At Anantara Siam, pets may be in the lobby in a stroller and on the Garden Pool Suite patio.",
+      "distance": "On the property"
     },
     {
-      "name": "Lumphini outer path",
-      "detail": "A morning lap, if you can get there without a refused taxi. Leave as the sun gets serious.",
-      "distance": "About 2.5 km"
+      "name": "Lumpini Dog Park",
+      "detail": "The fenced dog park on the Wireless Road side of Lumphini Park, near Gate 1.",
+      "distance": "A morning outing"
     },
     {
       "name": "River look, without the dog",
@@ -226,7 +246,7 @@
       "distance": "An hour"
     }
   ],
-  "transport": "A hotel car, booked in advance, that has agreed to carry a dog. Taxis and tuk-tuks can refuse. The BTS is a poor tool with a pet. Boats are a human outing. The airport transfer is a private car, and the airline crate rules matter more than the hotel.",
+  "transport": "With a pet, plan on cars. The BTS Skytrain does not allow pets, not even in a closed bag; only guide dogs are permitted. Taxis and tuk-tuks can refuse a dog, so book a hotel car that has agreed to carry the pet, including for the airport transfer.",
   "food": [
     {
       "name": "In-room dinner",
@@ -251,26 +271,35 @@
   ],
   "tips": [
     "Heat is the welfare issue. Walk at dawn or after sunset, test the pavement, carry water, and do not be proud.",
-    "Sidewalks are broken, blocked, and sometimes absent. A stroller for a small dog is not a joke.",
-    "Temples mean shoes off and no dogs. The Grand Palace is not a pet destination. Do not invent one.",
-    "Get the pet policy by email: weight, count, fee, rooms, and where the dog may walk. Listings go stale. The Peninsula currently reads as no pets, whatever older guides say."
+    "Book the right room type: Garden Wing only at Siam Kempinski, and Garden Pool Suite or Deluxe Room only at Anantara Siam.",
+    "No pets on the BTS Skytrain, and dogs in Lumphini Park only in the Lumpini Dog Park.",
+    "Get the pet policy by email before booking: weight, number of pets, room type, fee, and where the pet may go.",
+    "The Peninsula Bangkok's own site has promoted dog stays, while booking sites list no pets; ask for its current policy in writing before relying on it."
   ],
   "faqs": [
     {
-      "question": "Does the Peninsula Bangkok take dogs?",
-      "answer": "Current published listings say no. Do not book it for a pet unless you have a written yes for your dates. This trip uses hotels whose own pages say yes."
+      "question": "Which hotels in Bangkok are pet friendly?",
+      "answer": "Five that publish their rules: Kimpton Maa-Lai (pets that fit in the elevator, no extra charge), Capella Bangkok (dogs up to 10 kg), Siam Kempinski (up to 11 kg, Garden Wing only), Rosewood Bangkok (one pet up to 10 kg) and Anantara Siam (one dog or cat up to 10 kg, Garden Pool Suite or Deluxe Room)."
+    },
+    {
+      "question": "How much is the pet fee at Bangkok hotels?",
+      "answer": "Kimpton Maa-Lai says no extra charge, with a THB 500 leash deposit. Siam Kempinski charges THB 1,500++ a night, Rosewood Bangkok THB 2,500 plus 7% VAT and 10% service, and Anantara Siam THB 1,500 net per pet per night. Capella's FAQ does not state a fee."
+    },
+    {
+      "question": "Can I bring a big dog to a Bangkok hotel?",
+      "answer": "Kimpton Maa-Lai is the one without a weight cap: it accepts pets of any size, weight or breed that fit in the elevator. The other four cap pets at 10 or 11 kg."
+    },
+    {
+      "question": "Are pets allowed on the BTS Skytrain?",
+      "answer": "No. The BTS does not allow pets, even in a closed bag; only guide dogs are permitted."
+    },
+    {
+      "question": "Can I bring my dog to Lumphini Park?",
+      "answer": "Only to the Lumpini Dog Park on the Wireless Road side, near Gate 1. Dogs are not allowed in the rest of the park, except certified guide dogs."
     },
     {
       "question": "Can my dog come to the Grand Palace?",
-      "answer": "No. Plan a person to stay with the dog, or a sitter. Outside the gate is not a solution."
-    },
-    {
-      "question": "Are the fees per night?",
-      "answer": "Capella and Siam Kempinski charge a nightly pet fee. Kimpton Maa-Lai's published policy does not charge a stay fee. It charges a THB 500 leash deposit and a THB 500 cleaning fee per time per area if there is an accident, and pets must wear diapers. Confirm the number."
-    },
-    {
-      "question": "Is a big dog possible?",
-      "answer": "Kimpton is the one that does not set a kilogram cap, as long as the dog fits in the elevator and follows the rules. Capella is 10 kg. The Kempinski is about 11 kg and only in certain rooms."
+      "answer": "No. Plan for someone to stay with the dog, and remember dogs cannot be left unattended in the room at Capella or Anantara Siam."
     }
   ],
   "map_places": [
@@ -340,13 +369,13 @@
       }
     }
   ],
-  "budget_notes": "The room is a luxury or upper-mid rate, and the pet fee can add $40–100 a night at Capella and the Kempinski. A sitter, if you want to see a temple properly, is another cost. Cars instead of the BTS add up. Food can stay moderate if some dinners are in the room. Do not budget a 'pet resort' activity. It is not a thing you need, and the comic version of one does not exist.",
+  "budget_notes": "Room rates are live on each hotel's site. Pet fees per night: none at Kimpton Maa-Lai (THB 500 leash deposit), THB 1,500++ at Siam Kempinski, THB 2,500 plus 7% VAT and 10% service at Rosewood Bangkok, THB 1,500 net at Anantara Siam; Capella's FAQ does not state a fee. Cars instead of the BTS add to the cost when the pet comes along.",
   "card_image": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/0005574_-_Wat_Phra_Kaew_006.jpg/960px-0005574_-_Wat_Phra_Kaew_006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "title": "Grand Palace",
     "page": "https://en.wikipedia.org/wiki/Grand_Palace"
   },
-  "meta_description": "Only hotels with a published pet rule: Kimpton Maa-Lai takes pets that fit the elevator, Capella one dog up to 10 kg, Siam Kempinski Garden Wing only.",
+  "meta_description": "Pet-friendly hotels in Bangkok with published rules: Kimpton Maa-Lai, Capella, Siam Kempinski, Rosewood and Anantara Siam, with weight limits and fees.",
   "related_slugs": [
     "maui-pet-friendly",
     "tulum-pet-friendly",
@@ -400,10 +429,10 @@
       }
     ],
     "ground_transfer": {
-      "mode": "Airport Rail Link plus BTS or taxi, or a hotel car",
-      "time": "about 45 to 80 minutes",
-      "cost": "The rail link is the cheaper typical arrival. A taxi or hotel car costs more and is the right call with a dog or a lot of bags.",
-      "detail": "Continue to Langsuan and Siam. With a pet, book a hotel car that has agreed. Do not improvise a taxi."
+      "mode": "Hotel car that has agreed to carry a pet",
+      "time": "Depends on traffic",
+      "cost": "Hotel car rates on request",
+      "detail": "Pets are not allowed on the BTS Skytrain, so arrange a car from the airport to the hotel."
     },
     "booking_tips": [
       "Compare a nonstop with a one-stop on your dates before you pay extra for the shorter trip.",
@@ -411,5 +440,32 @@
       "Tell the transfer the neighborhood, not only the city. Shoulder season and midweek departures are usually the cheaper pattern."
     ],
     "drive_option": null
-  }
+  },
+  "see_also": [
+    {
+      "to": "/destinations/bangkok",
+      "anchor": "Bangkok trip ideas and where to stay",
+      "sentence": "More Bangkok stays: {link}."
+    },
+    {
+      "to": "/between/bangkok-and-phuket",
+      "anchor": "stops between Bangkok and Phuket",
+      "sentence": "Heading south after Bangkok? {link}."
+    },
+    {
+      "to": "/best-places/thailand-in-december",
+      "anchor": "best places to visit in Thailand in December",
+      "sentence": "For the cool season, see {link}."
+    },
+    {
+      "to": "/pages/phuket-old-town-walkable.html",
+      "anchor": "walkable Phuket Old Town",
+      "sentence": "Continuing to Phuket? {link} is a car-light base."
+    },
+    {
+      "to": "/pages/bali-beach-week-without-pets.html",
+      "anchor": "Bali beach week without pets",
+      "sentence": "Traveling without the pet next time? See {link}."
+    }
+  ]
 }
