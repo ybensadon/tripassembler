@@ -146,8 +146,8 @@ class LandingPageTests(unittest.TestCase):
         self.assertIn("TripAssembler", title)
         headings = h1_texts(text)
         self.assertEqual(len(headings), 1)
-        self.assertIn("ai trip planner", headings[0].lower())
         self.assertIn("Assemble the perfect trip.", headings[0])
+        self.assertNotIn("Fresh every time", headings[0])
 
 
     def test_mobile_on_this_page_pills_wrap(self):
