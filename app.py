@@ -35,6 +35,7 @@ import indexnow
 import trip_review
 import trip_form
 import flights
+import geo_block
 
 app = FastAPI()
 
@@ -6905,6 +6906,15 @@ async def canonical_requests(request, call_next):
         return _transport_headers(request, RedirectResponse(location, status_code=301))
     response = await call_next(request)
     return _transport_headers(request, response)
+
+
+@app.middleware("http")
+async def restrict_blocked_countries(request, call_next):
+    """Drop CN/IN visitors before redirects, HTML rendering, or GA4 injection."""
+    blocked = await geo_block.maybe_block(request)
+    if blocked is not None:
+        return blocked
+    return await call_next(request)
 
 
 # --- Admin review of visitor-generated trips ---------------------------------------------
