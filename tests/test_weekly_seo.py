@@ -5,6 +5,7 @@ import re
 import sys
 import tempfile
 import unittest
+from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TMP = tempfile.mkdtemp(prefix="tripassembler-weekly-seo-")
@@ -19,8 +20,34 @@ sys.path.insert(0, ROOT)
 import programmatic  # noqa: E402
 
 
+PROG_HREF = re.compile(r"^/(?:best-places|between|where-to-stay|places)/")
+DEST_LINK_CAP = 12
+US_DESTINATIONS = ("new-york", "miami", "los-angeles", "maui")
+UNRELATED_US_WIDE = (
+    "/best-places/colorado-for-skiing",
+    "/best-places/utah-for-skiing",
+    "/best-places/vermont-with-kids",
+)
+
+
 def hrefs(text):
     return [html.unescape(h) for h in re.findall(r'<a\b[^>]*\bhref="([^"]+)"', text)]
+
+
+def ideas_hrefs(text):
+    match = re.search(r'<section class="guide-section" id="ideas".*?</section>', text, re.S)
+    return hrefs(match.group(0)) if match else []
+
+
+def article_prog_hrefs(text):
+    article = text.split('<article class="text-article">', 1)
+    body = article[1] if len(article) == 2 else text
+    out = []
+    for href in hrefs(body):
+        path = href.split("#", 1)[0]
+        if PROG_HREF.match(path):
+            out.append(path)
+    return out
 
 
 class WeeklySeoTests(unittest.TestCase):
@@ -138,6 +165,55 @@ class WeeklySeoTests(unittest.TestCase):
                 hub_links[target] = set(hrefs(self.client.get(target).text))
             if place["path"] not in hub_links[target]:
                 missing.append((place["path"], target))
+        self.assertEqual(missing, [])
+
+    def test_us_destination_hubs_keep_near_links_local_and_capped(self):
+        for token in US_DESTINATIONS:
+            with self.subTest(token=token):
+                response = self.client.get(f"/destinations/{token}")
+                self.assertEqual(response.status_code, 200)
+                links = ideas_hrefs(response.text)
+                self.assertLessEqual(len(links), DEST_LINK_CAP)
+                self.assertEqual(len(links), len(set(links)))
+                for path in UNRELATED_US_WIDE:
+                    self.assertNotIn(path, links)
+                self.assertNotIn("Best Places to Ski in Colorado", response.text)
+
+    def test_country_hubs_do_not_repeat_programmatic_links(self):
+        seen_hubs = set()
+        for hub in programmatic.hubs():
+            if hub.get("type") != "country":
+                continue
+            path = programmatic.hub_link(hub)[0]
+            if path in seen_hubs:
+                continue
+            seen_hubs.add(path)
+            response = self.client.get(path)
+            self.assertEqual(response.status_code, 200, path)
+            links = article_prog_hrefs(response.text)
+            counts = Counter(links)
+            dups = sorted(item for item, count in counts.items() if count > 1)
+            with self.subTest(hub=path):
+                self.assertEqual(dups, [], f"{path} repeats {dups}")
+        self.assertIn("/best-places/italy", seen_hubs)
+        self.assertIn("/best-places/united-kingdom", seen_hubs)
+
+    def test_sitemap_programmatic_urls_stay_on_hubs_and_indexes(self):
+        sitemap_paths = set()
+        for name in ("best-places", "between", "where-to-stay", "places"):
+            xml = self.client.get(f"/sitemaps/{name}.xml").text
+            for loc in re.findall(r"<loc>([^<]+)</loc>", xml):
+                sitemap_paths.add(loc.split("https://www.tripassembler.com", 1)[-1])
+        linked = set()
+        for path in ("/best-places", "/between", "/where-to-stay", "/places"):
+            linked.update(href.split("#", 1)[0] for href in hrefs(self.client.get(path).text))
+        for hub in programmatic.hubs():
+            if hub.get("type") != "country" or not hub.get("indexable"):
+                continue
+            target = programmatic.hub_link(hub)[0]
+            for number, hub_path in enumerate(programmatic.hub_paths(hub) if hub.get("merged") is None else [target], start=1):
+                linked.update(href.split("#", 1)[0] for href in hrefs(self.client.get(hub_path).text))
+        missing = sorted(path for path in sitemap_paths if path not in linked)
         self.assertEqual(missing, [])
 
     def test_homepage_and_about_stay_unchanged_in_voice(self):

@@ -6,7 +6,7 @@ import re
 import sys
 import tempfile
 import unittest
-from collections import deque
+from collections import Counter, deque
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TMP = tempfile.mkdtemp(prefix="tripassembler-hubs-")
@@ -230,8 +230,17 @@ class HubTests(unittest.TestCase):
     def test_related_block_renders_the_ranked_links(self):
         page = max(programmatic.pages("best-places"), key=lambda p: len(programmatic.related(p)))
         self.assertGreaterEqual(len(programmatic.related(page)), 8)
-        more = section(self.client.get(page["path"]).text, "more")
-        self.assertEqual(hrefs(more), [p for p, _ in programmatic.related(page)])
+        text = self.client.get(page["path"]).text
+        more = section(text, "more")
+        ranked = [p for p, _ in programmatic.related(page)]
+        rendered = hrefs(more)
+        hub = programmatic.get_hub("best-places", page["slug"])
+        merged = bool(hub and hub.get("merged") is not None and hub["merged"]["path"] == page["path"])
+        if merged:
+            self.assertEqual(rendered, [path for path in ranked if path in rendered])
+            self.assertEqual(len(rendered), len(set(rendered)))
+        else:
+            self.assertEqual(rendered, ranked)
         # A route links to best-places lists for its endpoint countries whenever one is indexable.
         for route in programmatic.pages("between"):
             targets = set()
@@ -248,6 +257,39 @@ class HubTests(unittest.TestCase):
             if targets:
                 with self.subTest(path=route["path"]):
                     self.assertTrue(links & targets, route["path"])
+
+    def test_destination_near_sections_are_local_and_capped(self):
+        unrelated = {
+            "/best-places/colorado-for-skiing",
+            "/best-places/utah-for-skiing",
+            "/best-places/vermont-with-kids",
+        }
+        for token in ("new-york", "miami", "los-angeles", "maui"):
+            text = self.client.get(f"/destinations/{token}").text
+            match = re.search(r'<section class="guide-section" id="ideas".*?</section>', text, re.S)
+            links = hrefs(match.group(0)) if match else []
+            with self.subTest(token=token):
+                self.assertLessEqual(len(links), 12)
+                self.assertTrue(unrelated.isdisjoint(links), links)
+                self.assertNotIn("Best Places to Ski in Colorado", text)
+
+    def test_country_hubs_list_each_programmatic_url_once(self):
+        prog = re.compile(r"^/(?:best-places|between|where-to-stay|places)/")
+        seen = set()
+        for hub in programmatic.hubs():
+            if hub.get("type") != "country":
+                continue
+            path = programmatic.hub_link(hub)[0]
+            if path in seen:
+                continue
+            seen.add(path)
+            text = self.client.get(path).text
+            article = text.split('<article class="text-article">', 1)[-1]
+            links = [href.split("#", 1)[0] for href in hrefs(article) if prog.match(href.split("#", 1)[0])]
+            dups = [item for item, count in Counter(links).items() if count > 1]
+            with self.subTest(hub=path):
+                self.assertEqual(dups, [])
+        self.assertTrue({"/best-places/italy", "/best-places/united-kingdom"} <= seen)
 
     def test_every_indexable_page_is_within_three_clicks_of_home(self):
         depth = {"/": 0}

@@ -130,7 +130,12 @@ class RelatedFillTests(unittest.TestCase):
             with self.subTest(hub=hub["path"]):
                 text = self.client.get(hub["path"]).text
                 self.assertNotIn("noindex", text.split("</head>")[0])
-                self.assertEqual(hrefs(section(text, "more")), [p for p, _ in programmatic.hub_related(hub)])
+                rendered = hrefs(section(text, "more"))
+                ranked = [p for p, _ in programmatic.hub_related(hub)]
+                article = text.split('<article class="text-article">', 1)[-1]
+                before_more = article.split('<section id="more">', 1)[0]
+                earlier = set(hrefs(before_more))
+                self.assertEqual(rendered, [path for path in ranked if path not in earlier])
 
     def test_us_routes_link_nearby_us_routes(self):
         page = programmatic.get("between", "dallas-and-austin")
