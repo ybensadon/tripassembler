@@ -10089,6 +10089,58 @@ def _criterion_line(page):
     return f'<p class="pg-note">{bits}</p>'
 
 
+def _seasonal_shift_html(page):
+    links = programmatic.seasonal_shift_links(page)
+    if not links:
+        return ""
+    bits = [f'<a href="{esc(path)}">{esc(label)}</a>' for path, label in links]
+    joined = bits[0] if len(bits) == 1 else " and ".join(bits)
+    return f'<p class="pg-note">If the trip slips into the new year, see {joined}.</p>'
+
+
+def _hub_cross_html(hub):
+    """Place, route, stay and trip-style links that keep sitemap pages off a single hub."""
+    if not hub:
+        return ""
+    sections = []
+    places = programmatic.hub_place_links(hub)
+    if places:
+        sections.append(
+            '<section id="place-guides"><h2>Place guides</h2>'
+            + _pg_link_list(places, "planner-links pg-hub-list")
+            + "</section>"
+        )
+    routes = programmatic.hub_route_links(hub)
+    if routes:
+        sections.append(
+            '<section id="country-routes"><h2>Road trips</h2>'
+            + _pg_link_list(routes, "planner-links pg-hub-list")
+            + "</section>"
+        )
+    stays = programmatic.hub_stay_links(hub)
+    if stays:
+        sections.append(
+            '<section id="country-stays"><h2>Where to stay</h2>'
+            + _pg_link_list(stays, "planner-links pg-hub-list")
+            + "</section>"
+        )
+    lists = programmatic.hub_list_links(hub)
+    if lists:
+        sections.append(
+            '<section id="country-lists"><h2>Best places lists</h2>'
+            + _pg_link_list(lists, "planner-links pg-hub-list")
+            + "</section>"
+        )
+    styles = programmatic.hub_style_links(hub)
+    if styles:
+        sections.append(
+            '<section id="trip-styles"><h2>Trip styles</h2>'
+            + _pg_link_list(styles, "planner-links pg-hub-list")
+            + "</section>"
+        )
+    return "".join(sections)
+
+
 def _hub_intro_html(hub):
     text = programmatic.hub_intro_text(hub)
     parts = [f"<p>{esc(part)}</p>" for part in text.split("\n\n") if part.strip()]
@@ -10190,6 +10242,7 @@ def render_programmatic_page(page):
         + f'<p class="lede">{esc(page.get("intro"))}</p>'
         + _see_also_html(page)
         + _criterion_line(page)
+        + _seasonal_shift_html(page)
         + updated
         + f'<p class="planner-cta">{button}</p>'
         + "</div></section>"
@@ -10200,6 +10253,7 @@ def render_programmatic_page(page):
         + main
         + all_lists
         + place_guides
+        + (_hub_cross_html(merged_hub) if merged_hub else "")
         + (_related_hubs_html(merged_hub) if merged_hub else "")
         + '<section id="more"><h2>Related</h2>' + "".join(more) + "</section>"
         + '<section id="faq"><h2>Frequently asked questions</h2>' + faqs + "</section>"
@@ -10263,6 +10317,52 @@ def render_programmatic_index(kind):
         sections.append(
             f'<h2 id="more-lists">More {_PG_NOUN[kind]}s</h2>'
             + _pg_link_list([(p["path"], p["h1"]) for p in sorted(loose, key=lambda p: p["h1"].lower())], "planner-links pg-hub-list")
+        )
+    listed = {path for path, _label in (
+        [programmatic.hub_link(h) for h in style_hubs + country_hubs] + [(p["path"], p["h1"]) for p in loose]
+    )}
+    dest_countries = {
+        _pg_norm_country(bucket.get("country"))
+        for bucket in destination_groups().values()
+        if bucket.get("hub")
+    }
+    singles = []
+    for page in programmatic.pages(kind):
+        if page["path"] in listed:
+            continue
+        parents = 0
+        if kind == "between":
+            for country in programmatic.page_countries(page):
+                hub = programmatic.get_hub("between", programmatic.slugify(country))
+                if hub and hub.get("indexable"):
+                    parents += 1
+        else:
+            if programmatic.hub_for_page(page):
+                parents += 1
+            for part in programmatic.criterion_parts(page):
+                info = programmatic.criterion_hub(part)
+                if not info:
+                    continue
+                hub = programmatic.get_hub(kind, info[0])
+                if hub and hub.get("indexable"):
+                    parents += 1
+                    break
+        countries = programmatic.page_countries(page) or [page.get("country")]
+        if parents > 1 or any(_pg_norm_country(country) in dest_countries for country in countries if country):
+            continue
+        if kind == "between":
+            # Country best-places hubs already list these routes when that hub is indexable.
+            if any((programmatic.get_hub("best-places", programmatic.slugify(country)) or {}).get("indexable")
+                   for country in countries if country):
+                continue
+        singles.append(page)
+    if singles:
+        sections.append(
+            f'<h2 id="single-hub">More {_PG_NOUN[kind]}s on one hub</h2>'
+            + _pg_link_list(
+                [(p["path"], p["h1"]) for p in sorted(singles, key=lambda p: p["h1"].lower())],
+                "planner-links pg-hub-list",
+            )
         )
     title = pg_index_title(kind)
     heading, lede = _pg_index_copy(kind)
@@ -10423,6 +10523,7 @@ def render_pg_hub(hub, number=1):
         + _pg_link_list(rows, "planner-links pg-hub-list")
         + _pg_pager(hub, number)
         + "</section>"
+        + (_hub_cross_html(hub) if number == 1 else "")
         + (_related_hubs_html(hub) if number == 1 else "")
         + (('<section id="more"><h2>Related</h2>' + _pg_link_list(extra, "planner-links pg-related") + "</section>") if extra else "")
         + "</article></div>"
@@ -10454,17 +10555,34 @@ def pg_hub_section(token, display, country):
             ends = {slugify((page.get(side) or {}).get("name") or "") for side in ("start", "end")}
         if token in ends or (wanted and _pg_norm_country(page.get("country")) == wanted):
             items.append((page["path"], page["h1"]))
-    if not items:
+    place_items = []
+    if wanted:
+        for place in programmatic.places():
+            if _pg_norm_country(place.get("country")) == wanted:
+                place_items.append((place["path"], place["name"]))
+        place_items.sort(key=lambda pair: pair[1].lower())
+    if not items and not place_items:
         return ""
-    heading = ("Best places, road trips and where to stay" if any(p.startswith("/where-to-stay/") for p, _ in items[:8])
+    heading = ("Best places, road trips and where to stay" if any(p.startswith("/where-to-stay/") for p, _ in items)
                else "Best places and road trips")
-    return (
-        '<section class="guide-section" id="ideas" aria-labelledby="ideas-title">'
-        '<p class="eyebrow">Trip ideas</p>'
-        f'<h2 class="section-title" id="ideas-title">{heading} near {esc(display)}</h2>'
-        + _pg_link_list(items[:8], "planner-links pg-hub-links")
-        + "</section>"
-    )
+    blocks = []
+    if items:
+        blocks.append(
+            '<section class="guide-section" id="ideas" aria-labelledby="ideas-title">'
+            '<p class="eyebrow">Trip ideas</p>'
+            f'<h2 class="section-title" id="ideas-title">{heading} near {esc(display)}</h2>'
+            + _pg_link_list(items, "planner-links pg-hub-links")
+            + "</section>"
+        )
+    if place_items:
+        blocks.append(
+            '<section class="guide-section" id="place-guides" aria-labelledby="place-guides-title">'
+            '<p class="eyebrow">Places</p>'
+            f'<h2 class="section-title" id="place-guides-title">Place guides in {esc(country or display)}</h2>'
+            + _pg_link_list(place_items, "planner-links pg-hub-links")
+            + "</section>"
+        )
+    return "".join(blocks)
 
 
 def _pg_hub_response(hub, number):
@@ -10553,6 +10671,37 @@ async def where_to_stay_hub_page(slug: str, number: int):
 # ---- Place pages: /places and /places/{slug} ------------------------------------------
 
 PLACE_ROUTER_NOTE = "Road times are routing estimates from OSRM without traffic or breaks; airports are from OurAirports."
+
+# Sourced nearest-airport answers for place pages that needed a clear getting-there paragraph.
+# Distances and times are the published figures for these three places only.
+PLACE_GETTING_THERE = {
+    "galle": (
+        "The nearest domestic airport is Koggala Airport (KCT), roughly 16 km (10 miles) southeast of Galle "
+        "(about 20 minutes by car). The main international gateway is Bandaranaike International Airport (CMB) "
+        "near Colombo, roughly 153 km (95 miles) north (about 2 hours by car via the Southern Expressway, or "
+        "about 3.5–4 hours by bus or train). Mattala Rajapaksa International Airport (HRI) in Hambantota is "
+        "about 128 km east by road (about 2 hours 10 minutes), though with much more limited scheduled flight "
+        "connectivity than CMB."
+    ),
+    "ko-lanta": (
+        "Koh Lanta has no airport. The main and fastest gateway is Krabi International Airport (KBV), roughly "
+        "70–88 km away, typically 2 to 2.5 hours by shared minivan or private transfer, including the short car "
+        "ferry from Hua Hin pier to Koh Lanta Noi and the Siri Lanta Bridge to Koh Lanta Yai (the car ferry "
+        "operates roughly 6 AM to 10 PM). Alternatives include Trang Airport (TST) (about 2.5 to 3 hours by "
+        "road and ferry, domestic flights) and Phuket International Airport (HKT) (wider international network, "
+        "about 3.5 to 4 hours by road and ferry, or seasonal ferry or speedboat via Koh Phi Phi)."
+    ),
+    "chamonix": (
+        "Chamonix has no airport and no direct train. The nearest major international airport is Geneva Airport "
+        "(GVA), roughly 88–99 km northwest via the A40 Autoroute Blanche, about 1 hour 15 minutes to 1 hour "
+        "30 minutes by car or private transfer (longer in peak winter traffic or snow), roughly 1 hour 40 minutes "
+        "to 2 hours 10 minutes by scheduled coach, or about 2.5+ hours by train with changes (airport to Geneva "
+        "Cornavin, Léman Express L3 to Saint-Gervais-les-Bains-Le Fayet, then the Mont-Blanc Express to Chamonix). "
+        "Geneva Airport also has a French sector (Secteur France) for arrivals from France. Alternative airports "
+        "include Chambéry (CMF) (about 145 km, about 1.5 hours by road, seasonal flights) and Lyon-Saint Exupéry "
+        "(LYS) (about 220 km, about 2.5 hours by road)."
+    ),
+}
 
 
 def place_plan_href(place):
@@ -10659,6 +10808,9 @@ def _place_road(entry):
 
 def _place_getting_there(place):
     parts = []
+    sourced = PLACE_GETTING_THERE.get(place.get("slug") or "")
+    if sourced:
+        parts.append("<h3>Nearest airport / getting there</h3>" + f"<p>{esc(sourced)}</p>")
     airports = place.get("airports") or []
     if airports:
         items = []
@@ -10783,6 +10935,16 @@ def render_places_hub():
         + _pg_link_list(sorted(items, key=lambda pair: pair[1].lower()), "planner-links pg-hub-list")
         for country, items in sorted(by_country.items())
     )
+    extra_lists = []
+    for page in programmatic.pages("best-places"):
+        hub = programmatic.get_hub("best-places", page["slug"])
+        if hub and hub.get("merged") is not None and hub["merged"]["path"] == page["path"] and not hub.get("children"):
+            extra_lists.append((page["path"], page["h1"]))
+    if extra_lists:
+        sections += (
+            '<h2 id="country-lists">Country lists</h2>'
+            + _pg_link_list(sorted(extra_lists, key=lambda pair: pair[1].lower()), "planner-links pg-hub-list")
+        )
     title = places_hub_title()
     desc = places_hub_meta()
     published, modified = page_dates.programmatic_span("places")
