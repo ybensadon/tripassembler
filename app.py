@@ -10098,40 +10098,57 @@ def _seasonal_shift_html(page):
     return f'<p class="pg-note">If the trip slips into the new year, see {joined}.</p>'
 
 
-def _hub_cross_html(hub):
+def _link_key(href):
+    return str(href or "").split("#", 1)[0]
+
+
+def _unseen_links(items, seen):
+    """Keep the first occurrence of each href and record it in `seen`."""
+    out = []
+    for href, label in items or []:
+        key = _link_key(href)
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        out.append((href, label))
+    return out
+
+
+def _hub_cross_html(hub, seen=None):
     """Place, route, stay and trip-style links that keep sitemap pages off a single hub."""
     if not hub:
         return ""
+    seen = seen if seen is not None else set()
     sections = []
-    places = programmatic.hub_place_links(hub)
+    places = _unseen_links(programmatic.hub_place_links(hub), seen)
     if places:
         sections.append(
             '<section id="place-guides"><h2>Place guides</h2>'
             + _pg_link_list(places, "planner-links pg-hub-list")
             + "</section>"
         )
-    routes = programmatic.hub_route_links(hub)
+    routes = _unseen_links(programmatic.hub_route_links(hub), seen)
     if routes:
         sections.append(
             '<section id="country-routes"><h2>Road trips</h2>'
             + _pg_link_list(routes, "planner-links pg-hub-list")
             + "</section>"
         )
-    stays = programmatic.hub_stay_links(hub)
+    stays = _unseen_links(programmatic.hub_stay_links(hub), seen)
     if stays:
         sections.append(
             '<section id="country-stays"><h2>Where to stay</h2>'
             + _pg_link_list(stays, "planner-links pg-hub-list")
             + "</section>"
         )
-    lists = programmatic.hub_list_links(hub)
+    lists = _unseen_links(programmatic.hub_list_links(hub), seen)
     if lists:
         sections.append(
             '<section id="country-lists"><h2>Best places lists</h2>'
             + _pg_link_list(lists, "planner-links pg-hub-list")
             + "</section>"
         )
-    styles = programmatic.hub_style_links(hub)
+    styles = _unseen_links(programmatic.hub_style_links(hub), seen)
     if styles:
         sections.append(
             '<section id="trip-styles"><h2>Trip styles</h2>'
@@ -10149,8 +10166,10 @@ def _hub_intro_html(hub):
     return '<div class="pg-intro">' + "".join(parts) + "</div>"
 
 
-def _related_hubs_html(hub):
+def _related_hubs_html(hub, seen=None):
     links = programmatic.related_hub_links(hub)
+    if seen is not None:
+        links = _unseen_links(links, seen)
     if not links:
         return ""
     return '<section id="related-hubs"><h2>Related hubs</h2>' + _pg_link_list(links, "planner-links pg-related") + "</section>"
@@ -10170,6 +10189,19 @@ def render_programmatic_page(page):
         candidate = programmatic.get_hub("best-places", page["slug"])
         if candidate and candidate.get("merged") is not None and candidate["merged"]["path"] == page["path"]:
             merged_hub = candidate
+    seen_links = {page["path"]}
+    if merged_hub:
+        seen_links.update(child["path"] for child in merged_hub.get("children") or [])
+        for place in page.get("places") or []:
+            href = programmatic.place_link(page, place)
+            if href:
+                seen_links.add(href)
+    for path, _label in programmatic.criterion_links(page):
+        seen_links.add(path)
+    for item in page.get("see_also") or []:
+        target = (item or {}).get("to") or ""
+        if target:
+            seen_links.add(_link_key(target))
     if kind == "where-to-stay":
         eyebrow = " · ".join(bit for bit in ("Where to stay", page.get("destination"), page.get("criterion_label")) if bit)
         toc = [("areas", "The areas"), ("map", "Map")]
@@ -10227,8 +10259,9 @@ def render_programmatic_page(page):
             + _pg_link_list([(p["path"], p["h1"]) for p in merged_hub["children"]], "planner-links pg-hub-list")
             + "</section>"
         )
-    more = [_pg_link_list(related, "planner-links pg-related")] if related else []
     stay_places = programmatic.stay_place_links(page)
+    if merged_hub:
+        stay_places = _unseen_links(stay_places, seen_links)
     place_guides = ('<section id="place-guides"><h2>Place guides</h2>'
                     + _pg_link_list(stay_places, "planner-links pg-related") + "</section>") if stay_places else ""
     faqs = "".join(
@@ -10253,9 +10286,11 @@ def render_programmatic_page(page):
         + main
         + all_lists
         + place_guides
-        + (_hub_cross_html(merged_hub) if merged_hub else "")
-        + (_related_hubs_html(merged_hub) if merged_hub else "")
-        + '<section id="more"><h2>Related</h2>' + "".join(more) + "</section>"
+        + (_hub_cross_html(merged_hub, seen_links) if merged_hub else "")
+        + (_related_hubs_html(merged_hub, seen_links) if merged_hub else "")
+        + '<section id="more"><h2>Related</h2>' + _pg_link_list(
+            _unseen_links(related, seen_links) if merged_hub else related, "planner-links pg-related"
+        ) + "</section>"
         + '<section id="faq"><h2>Frequently asked questions</h2>' + faqs + "</section>"
         + '<section id="start" class="planner-start"><h2>Start your trip</h2>'
         + f"<p>{button}</p></section>"
@@ -10504,10 +10539,18 @@ def render_pg_hub(hub, number=1):
     else:
         rows = [(p["path"], p["h1"]) for p in children]
     extra = programmatic.hub_related(hub)
+    seen_links = {hub.get("path") or path}
+    seen_links.update(child["path"] for child in hub.get("children") or [])
     items = [
         {"@type": "ListItem", "position": (number - 1) * size + index, "name": label, "url": BASE_URL + href}
         for index, (href, label) in enumerate(rows, start=1)
     ]
+    cross_html = ""
+    related_hubs_html = ""
+    if number == 1:
+        cross_html = _hub_cross_html(hub, seen_links)
+        related_hubs_html = _related_hubs_html(hub, seen_links)
+        extra = _unseen_links(extra, seen_links)
     body = (
         '<section class="text-hero"><div class="wrap">'
         + breadcrumb_nav_from(crumbs)
@@ -10523,8 +10566,8 @@ def render_pg_hub(hub, number=1):
         + _pg_link_list(rows, "planner-links pg-hub-list")
         + _pg_pager(hub, number)
         + "</section>"
-        + (_hub_cross_html(hub) if number == 1 else "")
-        + (_related_hubs_html(hub) if number == 1 else "")
+        + cross_html
+        + related_hubs_html
         + (('<section id="more"><h2>Related</h2>' + _pg_link_list(extra, "planner-links pg-related") + "</section>") if extra else "")
         + "</article></div>"
     )
@@ -10545,16 +10588,115 @@ def render_pg_hub(hub, number=1):
     return site_shell(title, body, head, robots="" if hub["indexable"] else _PG_ROBOTS)
 
 
-def pg_hub_section(token, display, country):
-    """Verified programmatic pages for a destination hub (same country, or a route from/to the city)."""
-    wanted = _pg_norm_country(country)
-    items = []
+DEST_HUB_LINK_CAP = 10
+DEST_NEAR_KM = 200.0
+_DEST_REGION_ALIASES = {
+    "maui": frozenset({"hawaii", "maui"}),
+    "oahu": frozenset({"hawaii", "oahu"}),
+    "los-angeles": frozenset({"california", "los-angeles", "southern-california"}),
+    "miami": frozenset({"florida", "miami"}),
+    "new-york": frozenset({"new-york"}),
+    "rome": frozenset({"rome", "lazio"}),
+    "lisbon": frozenset({"lisbon"}),
+    "london": frozenset({"london"}),
+}
+
+
+def _page_name_slugs(page):
+    names = []
+    for key in ("destination", "region"):
+        if page.get(key):
+            names.append(page.get(key))
+    if page.get("kind") == "between":
+        for side in ("start", "end"):
+            names.append((page.get(side) or {}).get("name"))
+        for stop in page.get("stops") or []:
+            names.append(stop.get("name"))
+    for key in ("places", "areas"):
+        for item in page.get(key) or []:
+            names.append(item.get("name"))
+    return {programmatic.slugify(name) for name in names if name}
+
+
+def _destination_aliases(token, display):
+    aliases = {token, programmatic.slugify(display)}
+    aliases |= set(_DEST_REGION_ALIASES.get(token) or ())
+    return {alias for alias in aliases if alias}
+
+
+def _destination_point(token, display):
+    wanted = {token, programmatic.slugify(display)}
+    place = programmatic.get_place(token)
+    if place and place.get("lat") is not None and place.get("lon") is not None:
+        return {"lat": place["lat"], "lon": place["lon"]}
+    for place in programmatic.places(indexable_only=False):
+        if place.get("slug") in wanted or programmatic.slugify(place.get("name")) in wanted:
+            if place.get("lat") is not None and place.get("lon") is not None:
+                return {"lat": place["lat"], "lon": place["lon"]}
     for page in programmatic.pages():
-        ends = set()
-        if page.get("kind") == "between":
-            ends = {slugify((page.get(side) or {}).get("name") or "") for side in ("start", "end")}
-        if token in ends or (wanted and _pg_norm_country(page.get("country")) == wanted):
-            items.append((page["path"], page["h1"]))
+        for point in programmatic.page_points(page):
+            if programmatic.slugify(point.get("name")) in wanted:
+                return point
+    return None
+
+
+def _page_is_country_wide(page):
+    dest = programmatic.slugify(page.get("destination"))
+    country = programmatic.slugify(page.get("country"))
+    return bool(dest and country and dest == country)
+
+
+def _destination_page_rank(page, token, display, country, aliases, city_point):
+    """(priority, distance) when the page belongs on this destination hub, else None.
+
+    Priority 0 is a city match; priority 1 is a same-region or nearby match.
+    Country-wide lists are kept only when they name the city.
+    """
+    names = _page_name_slugs(page)
+    dest = programmatic.slugify(page.get("destination"))
+    region = programmatic.slugify(page.get("region"))
+    city_slugs = {token, programmatic.slugify(display)}
+    slug = page.get("slug") or ""
+    if dest in city_slugs or slug == token or slug.startswith(token + "-"):
+        return (0, 0.0)
+    if names & city_slugs:
+        return (0, 1.0)
+    if _page_is_country_wide(page):
+        return None
+    wanted = _pg_norm_country(country)
+    same_country = bool(wanted) and _pg_norm_country(page.get("country")) == wanted
+    if page.get("kind") == "between":
+        same_country = same_country or any(_pg_norm_country(name) == wanted for name in programmatic.page_countries(page))
+    if not same_country:
+        return None
+    distance = None
+    if city_point:
+        distance = programmatic._min_km([city_point], programmatic.page_points(page))
+    if dest in aliases or region in aliases:
+        return (1, distance if distance is not None else 0.0)
+    if distance is not None and distance <= DEST_NEAR_KM:
+        return (1, distance)
+    return None
+
+
+def destination_hub_links(token, display, country):
+    """City/region programmatic links for a destination hub, city matches first, capped."""
+    aliases = _destination_aliases(token, display)
+    city_point = _destination_point(token, display)
+    ranked = []
+    for page in programmatic.pages():
+        rank = _destination_page_rank(page, token, display, country, aliases, city_point)
+        if rank is None:
+            continue
+        ranked.append((rank[0], rank[1], page["path"], page["h1"]))
+    ranked.sort(key=lambda row: (row[0], row[1], row[2]))
+    return [(path, label) for _priority, _distance, path, label in ranked[:DEST_HUB_LINK_CAP]]
+
+
+def pg_hub_section(token, display, country):
+    """Verified programmatic pages genuinely about this city or its region."""
+    wanted = _pg_norm_country(country)
+    items = destination_hub_links(token, display, country)
     place_items = []
     if wanted:
         for place in programmatic.places():
