@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 # Nominatim/OSRM response cache for scripts/programmatic/build.py (rebuildable)
 scripts/programmatic/cache/
+# Unpacked at runtime from data/dbip-country-lite.mmdb.gz
+data/dbip-country-lite.mmdb

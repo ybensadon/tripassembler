@@ -4,6 +4,19 @@ FastAPI app that turns a short trip form into a day-by-day plan. The home page, 
 
 ## Environment
 
+### `GEO_BLOCK_ENABLED` and `BLOCKED_COUNTRIES`
+
+On Render, visitors from China (`CN`) and India (`IN`) receive `403 Forbidden` with the plain-text body `Access restricted in your region.` The check runs in middleware before redirects, HTML rendering, and GA4 injection. DNS stays on Squarespace; this is an application-level IP country block.
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `GEO_BLOCK_ENABLED` | `1` | Set to `0` to turn the country block off. |
+| `BLOCKED_COUNTRIES` | `CN,IN` | Comma-separated ISO 3166-1 alpha-2 country codes to refuse. |
+
+The visitor IP uses the same header order as the rest of the app: `CF-Connecting-IP`, then `True-Client-IP`, then the first `X-Forwarded-For` hop, then the socket address. A valid `CF-IPCountry` value is used when present; otherwise the country is looked up in the committed DB-IP Country Lite database (`data/dbip-country-lite.mmdb.gz`, about 4 MB gzipped / 8 MB unpacked, memory-mapped at lookup). `/healthz`, loopback and private addresses, and verified Google/Bing crawlers stay allowed. Crawler checks use published IP ranges or reverse DNS, never the `User-Agent` string alone. If the IP cannot be parsed or the database is missing, the request is allowed.
+
+Refresh the monthly database with `python3 scripts/fetch_geo_db.py`. Attribution: IP geolocation by [DB-IP](https://db-ip.com).
+
 ### `GA_MEASUREMENT_ID`
 
 GA4 measurement ID, for example `G-XXXXXXXX`.
@@ -70,7 +83,7 @@ Unsplash calls are counted per hour against `UNSPLASH_HOURLY_LIMIT` (default 50,
 
 Stops without coordinates are geocoded with OpenStreetMap Nominatim (at most one request a second, cached permanently in `geocode_cache.sqlite` under `PAGES_DIR`, including misses). The map keeps the OpenStreetMap attribution. `GEOCODE_CACHE` overrides that database.
 
-Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, `SITE_OWNER_NAME`, `CONTACT_EMAIL`, and `FB_APP_ID`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path. Wikipedia image and coordinate caches default to `wiki_image_cache.json` and `coord_cache.json` under `PAGES_DIR`. `WIKI_CACHE` and `COORD_CACHE` override those paths.
+Other variables the app already reads: `OPENAI_API_KEY`, `GOOGLE_MAPS_API_KEY`, `BASE_URL`, `PAGES_DIR`, `INDEX_FILE`, `SITE_OWNER_NAME`, `CONTACT_EMAIL`, `FB_APP_ID`, `GEO_BLOCK_ENABLED`, and `BLOCKED_COUNTRIES`. An optional `SOCIAL_PROOF_SALT` overrides the salt file, and `SOCIAL_PROOF_DB` overrides the database path. Wikipedia image and coordinate caches default to `wiki_image_cache.json` and `coord_cache.json` under `PAGES_DIR`. `WIKI_CACHE` and `COORD_CACHE` override those paths.
 
 ## Quality gate for visitor trips
 
