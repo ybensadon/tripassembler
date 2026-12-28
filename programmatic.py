@@ -1867,6 +1867,120 @@ def related_hub_links(hub):
     return out
 
 
+def _live_programmatic_path(kind, slug):
+    """Canonical path when the page is verified, indexable and not redirected."""
+    page = get(kind, slug)
+    if not page or not is_verified(page):
+        return None
+    path = page.get("path") or ""
+    if not path or is_redirected(path):
+        return None
+    return page
+
+
+def seasonal_shift_links(page):
+    """[(path, h1)] from a December page to its live January and February matches."""
+    if not page or page.get("kind") not in KINDS:
+        return []
+    slug = page.get("slug") or ""
+    if "december" not in slug or is_redirected(page.get("path") or ""):
+        return []
+    out = []
+    for month in ("january", "february"):
+        target_slug = slug.replace("december", month)
+        if target_slug == slug:
+            continue
+        target = _live_programmatic_path(page["kind"], target_slug)
+        if not target:
+            continue
+        out.append((target["path"], target.get("h1") or target["path"]))
+    return out
+
+
+def hub_place_links(hub):
+    """Indexable place pages that belong on this country hub."""
+    if not hub or hub.get("type") != "country":
+        return []
+    country = hub.get("country") or ""
+    if not country or country == "Multi-country":
+        return []
+    out = []
+    if hub.get("kind") == "between":
+        seen = set()
+        child_paths = {child.get("path") for child in hub.get("children") or []}
+        for place in places():
+            if place.get("path") in seen:
+                continue
+            mentions = {m.get("path") for m in live_mentions(place)}
+            if mentions & child_paths:
+                seen.add(place["path"])
+                out.append((place["path"], place["name"]))
+    else:
+        for place in places():
+            if (place.get("country") or "") == country:
+                out.append((place["path"], place["name"]))
+    out.sort(key=lambda pair: pair[1].lower())
+    return out
+
+
+def hub_route_links(hub):
+    """Road-trip pages for a best-places or where-to-stay country hub."""
+    if not hub or hub.get("type") != "country" or hub.get("kind") == "between":
+        return []
+    other = get_hub("between", hub.get("slug") or "")
+    if not other or not other.get("indexable"):
+        return []
+    return [(child["path"], child.get("h1") or child["path"]) for child in other.get("children") or []]
+
+
+def hub_stay_links(hub):
+    """Where-to-stay guides for a best-places or between country hub."""
+    if not hub or hub.get("type") != "country" or hub.get("kind") == "where-to-stay":
+        return []
+    other = get_hub("where-to-stay", hub.get("slug") or "")
+    if not other or not other.get("indexable"):
+        return []
+    return [(child["path"], child.get("h1") or child["path"]) for child in other.get("children") or []]
+
+
+def hub_style_links(hub):
+    """Indexable trip-style hubs used by this country hub's children."""
+    if not hub or hub.get("type") != "country":
+        return []
+    out, seen = [], set()
+    for child in hub.get("children") or []:
+        for part in criterion_parts(child):
+            info = criterion_hub(part)
+            if not info:
+                continue
+            other = get_hub(hub["kind"], info[0])
+            if not other or not other.get("indexable"):
+                continue
+            path, label = hub_link(other)
+            if path in seen or is_redirected(path):
+                continue
+            seen.add(path)
+            out.append((path, label))
+    out.sort(key=lambda pair: pair[1].lower())
+    return out
+
+
+def hub_list_links(hub):
+    """Best-places lists for a between or where-to-stay country hub."""
+    if not hub or hub.get("type") != "country" or hub.get("kind") == "best-places":
+        return []
+    other = get_hub("best-places", hub.get("slug") or "")
+    if not other or not other.get("indexable"):
+        return []
+    links = []
+    merged = other.get("merged")
+    if merged is not None:
+        links.append((merged["path"], merged.get("h1") or merged["path"]))
+    for child in other.get("children") or []:
+        links.append((child["path"], child.get("h1") or child["path"]))
+    return links
+
+
 def _first_sentence(text):
     text = " ".join(str(text or "").split())
     if not text:
