@@ -1,0 +1,181 @@
+{
+ "best_season": "October to April is cooler for walking souks and harbours. Summer is very hot.",
+ "country": "Oman",
+ "country_codes": [
+  "om"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Oman",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Muttrah, Muscat, Nizwa, Sur, Salalah, Sohar and Bahla. Muttrah comes first: the harbour quarter of Muscat, with a souk and waterfront restaurants.",
+   "question": "What are the best places to eat in Oman?"
+  },
+  {
+   "answer": "October to April is cooler for walking souks and harbours. Summer is very hot.",
+   "question": "When is the best time to visit Oman for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 870 km (541 mi) apart, between Muscat and Salalah. Muttrah and Muscat are the closest pair, about 4 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Oman?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Oman plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Oman for food?"
+  }
+ ],
+ "h1": "Best Places to Eat in Oman",
+ "intro": "Omani food centres on rice, grilled fish, bread and dates, with souks and harbour towns as the usual places to eat. These stops cover the capital and other regional centres.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Eat in Oman: Muttrah, Muscat, Nizwa and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/oman-for-foodies",
+ "places": [
+  {
+   "area": "Muscat Governorate",
+   "geocoded_as": "Matrah, Matrah Province, Muscat Governorate, Oman",
+   "lat": 23.62343,
+   "lon": 58.55891,
+   "name": "Muttrah",
+   "osm": {
+    "class": "boundary",
+    "id": 19169124,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The harbour quarter of Muscat, with a souk and waterfront restaurants."
+  },
+  {
+   "area": "Muscat Governorate",
+   "geocoded_as": "Muscat, Muscat Province, Muscat Governorate, Oman",
+   "lat": 23.61236,
+   "lon": 58.59381,
+   "name": "Muscat",
+   "osm": {
+    "class": "boundary",
+    "id": 19168058,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The capital, with the widest range of Omani and international restaurants."
+  },
+  {
+   "area": "Ad Dakhiliyah Governorate",
+   "geocoded_as": "Nizwa Province, Ad Dakhiliyah Governorate, 611, Oman",
+   "lat": 22.93239,
+   "lon": 57.5311,
+   "name": "Nizwa",
+   "osm": {
+    "class": "boundary",
+    "id": 19563318,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An inland town with a traditional market and nearby villages."
+  },
+  {
+   "area": "Ash Sharqiyah South Governorate",
+   "geocoded_as": "Sur Province, Ash Sharqiyah South Governorate, 411, Oman",
+   "lat": 22.56931,
+   "lon": 59.52955,
+   "name": "Sur",
+   "osm": {
+    "class": "boundary",
+    "id": 19558488,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A coastal town known for dhow building and seafood."
+  },
+  {
+   "area": "Dhofar Governorate",
+   "geocoded_as": "Salalah Province, Dhofar Governorate, Oman",
+   "lat": 17.01749,
+   "lon": 54.10109,
+   "name": "Salalah",
+   "osm": {
+    "class": "boundary",
+    "id": 19582270,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "The southern city, with markets and coconut-influenced dishes."
+  },
+  {
+   "area": "Al Batinah North Governorate",
+   "geocoded_as": "Sohar Province, Al Batinah North Governorate, Oman",
+   "lat": 24.34199,
+   "lon": 56.72984,
+   "name": "Sohar",
+   "osm": {
+    "class": "boundary",
+    "id": 19567555,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A northern port city with a corniche and markets."
+  },
+  {
+   "area": "Ad Dakhiliyah Governorate",
+   "geocoded_as": "Bahla Province, Ad Dakhiliyah Governorate, Oman",
+   "lat": 22.99847,
+   "lon": 57.31681,
+   "name": "Bahla",
+   "osm": {
+    "class": "boundary",
+    "id": 19563382,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "An oasis town with a fort and pottery workshops."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Oman"
+ },
+ "primary_query": "best places to eat in oman",
+ "query_source": "autocomplete",
+ "region": "Oman",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "oman-for-foodies",
+ "source_hash": "21a676b760c5c1ba",
+ "suggested_page": "best-places-to-visit-in-oman-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Eat in Oman | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-28T20:02:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   16.4649608,
+   26.702678,
+   52.0000004,
+   60.054577
+  ],
+  "region_query": "Oman",
+  "status": "verified"
+ }
+}

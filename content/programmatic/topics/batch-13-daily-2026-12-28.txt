@@ -1,0 +1,221 @@
+# Daily batch 2026-12-28: fully cached routes and guides only.
+# Every topic is a real autocomplete query from the daily CSV. Blurbs are AI-drafted from general knowledge; places must pass the geocoder gate.
+# Skipped as duplicates of live pages: Portland, Maine to Bar Harbor (/between/portland-and-bar-harbor) and New York City to Boston (/between/new-york-and-boston).
+# Left out because geocoding or routing was incomplete when the batch was stopped: minneapolis-duluth, anchorage-seward, cordoba-granada, denver-colorado-springs, and the remaining best-places and stay rows.
+
+== sydney-to-dubbo-road-trip
+query: stops between sydney and dubbo
+also: road trip from sydney to dubbo | where to stop between sydney and dubbo
+source: autocomplete
+tier: between
+country: Australia
+h1: Stops Between Sydney and Dubbo
+cc: au
+a: Sydney {Sydney, New South Wales}
+b: Dubbo {Dubbo, New South Wales}
+season: March to May and September to November are mild. Summer inland is hot, and winter mornings can be cold west of the Blue Mountains.
+intro: Sydney to Dubbo runs west through the Blue Mountains and the central west of New South Wales, passing mountain towns, orchards and inland farming centres.
+- Katoomba {Katoomba, New South Wales} :: A Blue Mountains town near Echo Point and the Three Sisters.
+- Lithgow {Lithgow, New South Wales} :: A town at the western edge of the Blue Mountains.
+- Bathurst {Bathurst, New South Wales} :: A historic inland city with a wide main street.
+- Orange {Orange, New South Wales} :: A cool-climate town known for food and nearby vineyards.
+- Wellington {Wellington, New South Wales} :: A town at the junction of the Macquarie and Bell rivers, east of Dubbo.
+- Molong {Molong, New South Wales} :: A small central-west town between Orange and Wellington.
+
+== strahan-to-hobart-road-trip
+query: stops between strahan and hobart
+also: places to stop between strahan and hobart | where to stop between strahan and hobart
+source: autocomplete
+tier: between
+country: Australia
+h1: Stops Between Strahan and Hobart
+cc: au
+a: Strahan {Strahan, Tasmania}
+b: Hobart {Hobart, Tasmania}
+season: December to March is warmest. Winter is wet and cold inland, and mountain roads can be icy.
+intro: Strahan to Hobart crosses western Tasmania, then follows highland lakes and the Derwent valley toward the capital.
+- Queenstown {Queenstown, Tasmania} :: A former mining town in the west, with colourful hills around the centre.
+- Derwent Bridge {Derwent Bridge, Tasmania} :: A small highland settlement near the Franklin-Gordon Wild Rivers area.
+- Tarraleah {Tarraleah, Tasmania} :: A highland village on the Lyell Highway.
+- Ouse {Ouse, Tasmania} :: A Derwent valley town on the road toward Hobart.
+- Hamilton {Hamilton, Tasmania} :: A historic sandstone town in the Derwent valley.
+- New Norfolk {New Norfolk, Tasmania} :: A riverside town just north of Hobart.
+
+== canberra-to-adelaide-road-trip
+query: road trip from canberra to adelaide
+also: where to stop between canberra and adelaide
+source: autocomplete
+tier: between
+country: Australia
+h1: Canberra to Adelaide Road Trip Stops
+cc: au
+a: Canberra {Canberra, Australian Capital Territory}
+b: Adelaide {Adelaide, South Australia}
+season: March to May and September to November are mild. Summer inland is hot, and winter nights can be cold on the plains.
+intro: Canberra to Adelaide crosses inland New South Wales and the Murray River towns into South Australia. It is a long drive through farming country rather than a coastal route.
+- Yass {Yass, New South Wales} :: A town north-west of Canberra on the Hume corridor.
+- Gundagai {Gundagai, New South Wales} :: A Murrumbidgee River town known as a highway stop.
+- Hay {Hay, New South Wales} :: A plains town on the long inland stretch west.
+- Balranald {Balranald, New South Wales} :: A Murray region town near the South Australian border approaches.
+- Mildura {Mildura, Victoria} :: A Murray River city with orchards and a riverfront.
+- Renmark {Renmark, South Australia} :: A Riverland town just inside South Australia.
+- Murray Bridge {Murray Bridge, South Australia} :: A Murray River town east of Adelaide.
+
+== noosa-to-brisbane-road-trip
+query: places to stop between noosa and brisbane
+also: scenic drive from noosa to brisbane
+source: autocomplete
+tier: between
+country: Australia
+h1: Places to Stop Between Noosa and Brisbane
+cc: au
+a: Noosa {Noosa Heads, Queensland}
+b: Brisbane {Brisbane, Queensland}
+season: April to October is drier and milder. Summer is hot and humid, with afternoon storms.
+intro: Noosa to Brisbane runs south through the Sunshine Coast hinterland and northern Brisbane suburbs, with beach towns and inland villages close to the highway.
+- Noosaville {Noosaville, Queensland} :: The river town next to Noosa Heads, with cafes and a marina.
+- Eumundi {Eumundi, Queensland} :: A hinterland village known for its markets.
+- Yandina {Yandina, Queensland} :: A small Sunshine Coast hinterland town.
+- Nambour {Nambour, Queensland} :: The main hinterland town inland from the coast.
+- Beerwah {Beerwah, Queensland} :: A town near the Glass House Mountains.
+- Caboolture {Caboolture, Queensland} :: A town north of Brisbane on the main highway.
+
+== edmonton-to-jasper-road-trip
+query: stops between edmonton and jasper
+also: road trip from edmonton to jasper | scenic route from edmonton to jasper | places to stop between edmonton and jasper
+source: autocomplete
+tier: between
+country: Canada
+h1: Stops Between Edmonton and Jasper
+cc: ca
+a: Edmonton {Edmonton, Alberta}
+b: Jasper {Jasper, Alberta}
+season: June to September is warmest. Winter brings snow, and mountain sections of the Yellowhead Highway can be icy.
+intro: Edmonton to Jasper follows the Yellowhead Highway west through Alberta parkland and foothills into Jasper National Park.
+- Spruce Grove {Spruce Grove, Alberta} :: A city just west of Edmonton.
+- Entwistle {Entwistle, Alberta} :: A small town on the Pembina River.
+- Edson {Edson, Alberta} :: A highway town in west-central Alberta.
+- Hinton {Hinton, Alberta} :: The last major town before Jasper National Park.
+- Brule {Brule, Alberta} :: A small settlement near the park's eastern approaches.
+
+== fes-to-merzouga-road-trip
+query: stops between fes and merzouga
+also: road trip from fes to merzouga | where to stop between fes and merzouga
+source: autocomplete
+tier: between
+country: Morocco
+h1: Stops Between Fes and Merzouga
+cc: ma
+a: Fes {Fes, Morocco}
+b: Merzouga {Merzouga, Morocco}
+season: March to May and September to November are milder. Summer is very hot toward the desert, and winter nights can be cold.
+intro: Fes to Merzouga runs south through the Middle Atlas and Ziz valley toward the dunes of Erg Chebbi. It is a long desert-approach drive with mountain and oasis towns along the way.
+- Ifrane {Ifrane, Morocco} :: A Middle Atlas town with a cooler climate and cedar forest nearby.
+- Midelt {Midelt, Morocco} :: A town between the Middle and High Atlas.
+- Errachidia {Errachidia, Morocco} :: A regional city on the road toward the Ziz valley.
+- Erfoud {Erfoud, Morocco} :: An oasis town used as a base for the desert south of the Ziz.
+- Rissani {Rissani, Morocco} :: A market town near the Tafilalet oases, close to Merzouga.
+
+== edmonton-to-vancouver-road-trip
+query: road trip from edmonton to vancouver
+also: scenic route from edmonton to vancouver | where to stop between edmonton and vancouver
+source: autocomplete
+tier: between
+country: Canada
+h1: Edmonton to Vancouver Road Trip Stops
+cc: ca
+a: Edmonton {Edmonton, Alberta}
+b: Vancouver {Vancouver, British Columbia}
+season: June to September is warmest. Winter brings snow on mountain passes, and some high routes are slower.
+intro: Edmonton to Vancouver is a long drive west across Alberta and British Columbia, with routes through Jasper or the southern Rockies before the Fraser Valley and the coast.
+- Edson {Edson, Alberta} :: A Yellowhead Highway town west of Edmonton.
+- Hinton {Hinton, Alberta} :: A foothills town before the mountain parks.
+- Jasper {Jasper, Alberta} :: The main town in Jasper National Park.
+- Kamloops {Kamloops, British Columbia} :: An Interior city at a major highway junction.
+- Hope {Hope, British Columbia} :: A Fraser Valley town at the start of the mountain approaches from the coast.
+- Chilliwack {Chilliwack, British Columbia} :: A Fraser Valley city east of Vancouver.
+
+== durban-to-cape-town-road-trip
+query: road trip from durban to cape town
+also: scenic route from durban to cape town | where to stop between durban and cape town
+source: autocomplete
+tier: between
+country: South Africa
+h1: Durban to Cape Town Road Trip Stops
+cc: za
+a: Durban {Durban, South Africa}
+b: Cape Town {Cape Town, South Africa}
+season: November to March is warmest along the coast. Winter is cooler, with rain more common on the Garden Route and Cape Peninsula.
+intro: Durban to Cape Town is a multi-day coastal and inland drive across the Eastern and Western Cape, with Wild Coast, Karoo and Garden Route options depending on the chosen road.
+- Port Shepstone {Port Shepstone, South Africa} :: A south-coast town south of Durban.
+- Kokstad {Kokstad, South Africa} :: An inland town on the route toward the Eastern Cape.
+- Mthatha {Mthatha, South Africa} :: A city in the Eastern Cape on the N2.
+- East London {East London, South Africa} :: A coastal city with a harbour and beaches.
+- Gqeberha {Gqeberha, South Africa} :: The Nelson Mandela Bay city, formerly Port Elizabeth.
+- Knysna {Knysna, South Africa} :: A Garden Route lagoon town.
+- George {George, South Africa} :: The main Garden Route city inland from the beaches.
+
+== best-places-to-visit-in-oman-for-foodies
+query: best places to eat in oman
+source: autocomplete
+tier: deferred
+destination: Oman
+country: Oman
+area: Oman
+criteria: food
+h1: Best Places to Eat in Oman
+cc: om
+region: Oman
+season: October to April is cooler for walking souks and harbours. Summer is very hot.
+intro: Omani food centres on rice, grilled fish, bread and dates, with souks and harbour towns as the usual places to eat. These stops cover the capital and other regional centres.
+- Muttrah {Muttrah, Muscat} :: The harbour quarter of Muscat, with a souk and waterfront restaurants.
+- Muscat {Muscat, Oman} :: The capital, with the widest range of Omani and international restaurants.
+- Nizwa {Nizwa, Oman} :: An inland town with a traditional market and nearby villages.
+- Sur {Sur, Oman} :: A coastal town known for dhow building and seafood.
+- Salalah {Salalah, Oman} :: The southern city, with markets and coconut-influenced dishes.
+- Sohar {Sohar, Oman} :: A northern port city with a corniche and markets.
+- Bahla {Bahla, Oman} :: An oasis town with a fort and pottery workshops.
+
+== where-to-stay-in-portugal-with-kids
+query: where to stay in portugal with kids
+also: where to stay in portugal with family | best area to stay in portugal for families | best places to stay in portugal for families
+source: autocomplete
+destination: Portugal
+country: Portugal
+area: Portugal
+criteria: kids
+h1: Where to Stay in Portugal with Kids
+cc: pt
+region: Portugal
+season: April to June and September to October are mild. July and August are hotter and busier on the coast.
+intro: Families in Portugal often pick a city with parks and a beach town with calmer water. These areas cover Lisbon, the Algarve, the north and a few easier coastal bases.
+- Lisbon {Lisbon, Portugal} :: The capital, with parks, trams and day trips to nearby beaches.
+- Cascais {Cascais, Portugal} :: A coastal town near Lisbon with a promenade and family beaches.
+- Lagos {Lagos, Portugal} :: An Algarve town with a historic centre and sheltered coves.
+- Albufeira {Albufeira, Portugal} :: A central Algarve resort town with beaches and a busy old town.
+- Tavira {Tavira, Portugal} :: An east-Algarve town with a riverfront and island beaches nearby.
+- Porto {Porto, Portugal} :: The northern city, with a riverside centre and nearby beaches at Foz.
+- Vilamoura {Vilamoura, Portugal} :: An Algarve marina resort with beaches and a flat promenade.
+- Nazare {Nazaré, Portugal} :: A central-coast town with a beach, funicular and clifftop viewpoint.
+
+== where-to-stay-in-morocco-for-couples
+query: best area to stay in morocco for couples
+also: best places to stay in morocco for couples | where to stay in morocco for couples
+source: autocomplete
+destination: Morocco
+country: Morocco
+area: Morocco
+criteria: couples-romantic
+h1: Best Area to Stay in Morocco for Couples
+cc: ma
+region: Morocco
+season: March to May and September to November are mild. Summer is very hot inland, and winter can be cold in the mountains and desert nights.
+intro: Couples in Morocco often split time between a medina city, a coastal town and a desert or mountain stay. These areas cover the best-known romantic bases.
+- Marrakech {Marrakech, Morocco} :: An imperial city with riads, gardens and a busy old square.
+- Fes {Fes, Morocco} :: An imperial city with a large medieval medina.
+- Chefchaouen {Chefchaouen, Morocco} :: A mountain town with a compact blue-washed medina.
+- Essaouira {Essaouira, Morocco} :: A walled Atlantic port with ramparts and a harbour.
+- Merzouga {Merzouga, Morocco} :: A desert village used as a base for Erg Chebbi dunes.
+- Rabat {Rabat, Morocco} :: The capital, with a kasbah, gardens and a calmer pace than Marrakech.
+- Casablanca {Casablanca, Morocco} :: A large coastal city with a corniche and the Hassan II Mosque.
+- Asilah {Asilah, Morocco} :: A small Atlantic town with a walled medina and nearby beaches.

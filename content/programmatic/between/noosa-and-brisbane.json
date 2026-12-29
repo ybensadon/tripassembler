@@ -1,0 +1,393 @@
+{
+ "best_season": "April to October is drier and milder. Summer is hot and humid, with afternoon storms.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Brisbane, Queensland, Australia",
+  "label": "Brisbane",
+  "lat": -27.46896,
+  "lon": 153.0235,
+  "name": "Brisbane",
+  "osm": {
+   "id": 14027280,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Noosa, good stops are Noosaville, Eumundi, Yandina, Nambour, Beerwah and Caboolture. Noosaville comes first: the river town next to Noosa Heads, with cafes and a marina.",
+   "question": "What are the best stops between Noosa and Brisbane?"
+  },
+  {
+   "answer": "The most direct road route is about 148 km (92 mi), roughly 2 h of driving without traffic or breaks. With every stop on this page it becomes about 177 km (110 mi) and 2 h 50 min of driving.",
+   "question": "How long is the drive from Noosa to Brisbane?"
+  },
+  {
+   "answer": "On this route, Beerwah is the stop closest to halfway, about 102 km (63 mi) from Noosa by road.",
+   "question": "What is halfway between Noosa and Brisbane?"
+  },
+  {
+   "answer": "April to October is drier and milder. Summer is hot and humid, with afternoon storms.",
+   "question": "When is the best time to drive from Noosa to Brisbane?"
+  },
+  {
+   "answer": "Yes. Start from Noosa, set Brisbane as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Noosa to Brisbane road trip?"
+  }
+ ],
+ "h1": "Places to Stop Between Noosa and Brisbane",
+ "intro": "Noosa to Brisbane runs south through the Sunshine Coast hinterland and northern Brisbane suburbs, with beach towns and inland villages close to the highway.",
+ "kind": "between",
+ "meta_description": "Places to Stop Between Noosa and Brisbane: Noosaville, Eumundi, Yandina and more. About 177 km with every stop, each leg mapped with drive times.",
+ "path": "/between/noosa-and-brisbane",
+ "plan": {
+  "interests": "Road trip with stops: Noosaville, Eumundi, Yandina, Nambour",
+  "origin": "Noosa",
+  "travel_mode": "drive",
+  "where": "Brisbane"
+ },
+ "primary_query": "places to stop between noosa and brisbane",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 147636,
+  "direct_duration_s": 7064,
+  "distance_m": 176860,
+  "duration_s": 10169,
+  "geometry": [
+   [
+    152.9356,
+    -26.3233
+   ],
+   [
+    152.9689,
+    -26.3086
+   ],
+   [
+    152.9761,
+    -26.3744
+   ],
+   [
+    153.0175,
+    -26.376
+   ],
+   [
+    153.0449,
+    -26.3972
+   ],
+   [
+    153.0517,
+    -26.4197
+   ],
+   [
+    153.0347,
+    -26.4438
+   ],
+   [
+    153.0098,
+    -26.4552
+   ],
+   [
+    152.9829,
+    -26.4466
+   ],
+   [
+    152.9838,
+    -26.4395
+   ],
+   [
+    152.9568,
+    -26.4662
+   ],
+   [
+    152.9475,
+    -26.4878
+   ],
+   [
+    152.9691,
+    -26.5595
+   ],
+   [
+    152.9595,
+    -26.5658
+   ],
+   [
+    152.9728,
+    -26.6072
+   ],
+   [
+    152.9599,
+    -26.6257
+   ],
+   [
+    152.9688,
+    -26.6165
+   ],
+   [
+    152.9869,
+    -26.6225
+   ],
+   [
+    153.0046,
+    -26.6898
+   ],
+   [
+    153.0445,
+    -26.7232
+   ],
+   [
+    153.0486,
+    -26.7455
+   ],
+   [
+    153.0292,
+    -26.852
+   ],
+   [
+    152.9921,
+    -26.8504
+   ],
+   [
+    152.9672,
+    -26.8637
+   ],
+   [
+    152.9604,
+    -26.8574
+   ],
+   [
+    152.9602,
+    -26.9544
+   ],
+   [
+    152.9436,
+    -27.0106
+   ],
+   [
+    152.9509,
+    -27.0835
+   ],
+   [
+    152.9774,
+    -27.0857
+   ],
+   [
+    152.9778,
+    -27.1567
+   ],
+   [
+    152.9899,
+    -27.2056
+   ],
+   [
+    153.019,
+    -27.2509
+   ],
+   [
+    153.0102,
+    -27.338
+   ],
+   [
+    153.0374,
+    -27.4169
+   ],
+   [
+    153.0239,
+    -27.4687
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 23498,
+    "duration_s": 1343,
+    "from": "Noosa",
+    "to": "Noosaville"
+   },
+   {
+    "distance_m": 15302,
+    "duration_s": 938,
+    "from": "Noosaville",
+    "to": "Eumundi"
+   },
+   {
+    "distance_m": 14359,
+    "duration_s": 859,
+    "from": "Eumundi",
+    "to": "Yandina"
+   },
+   {
+    "distance_m": 8460,
+    "duration_s": 632,
+    "from": "Yandina",
+    "to": "Nambour"
+   },
+   {
+    "distance_m": 40474,
+    "duration_s": 1931,
+    "from": "Nambour",
+    "to": "Beerwah"
+   },
+   {
+    "distance_m": 26604,
+    "duration_s": 1619,
+    "from": "Beerwah",
+    "to": "Caboolture"
+   },
+   {
+    "distance_m": 48163,
+    "duration_s": 2848,
+    "from": "Caboolture",
+    "to": "Brisbane"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "noosa-and-brisbane",
+ "source_hash": "1af4d16a9afca455",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Noosa Shire, Queensland, Australia",
+  "label": "Noosa",
+  "lat": -26.31824,
+  "lon": 152.9308,
+  "name": "Noosa",
+  "osm": {
+   "id": 11676212,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Queensland",
+   "detour_m": 6908,
+   "geocoded_as": "Noosaville, Noosa Heads, Queensland, 4566, Australia",
+   "lat": -26.42484,
+   "lon": 153.05751,
+   "name": "Noosaville",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 11676215,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The river town next to Noosa Heads, with cafes and a marina."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 479,
+   "geocoded_as": "Eumundi, Queensland, Australia",
+   "lat": -26.46609,
+   "lon": 152.95637,
+   "name": "Eumundi",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 11676225,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A hinterland village known for its markets."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 3775,
+   "geocoded_as": "Yandina, Queensland, Australia",
+   "lat": -26.56589,
+   "lon": 152.95961,
+   "name": "Yandina",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 11676228,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small Sunshine Coast hinterland town."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 4900,
+   "geocoded_as": "Nambour, Queensland, Australia",
+   "lat": -26.62573,
+   "lon": 152.95995,
+   "name": "Nambour",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 11619073,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The main hinterland town inland from the coast."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 8091,
+   "geocoded_as": "Beerwah, Queensland, 4519, Australia",
+   "lat": -26.85731,
+   "lon": 152.96041,
+   "name": "Beerwah",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 11675249,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town near the Glass House Mountains."
+  },
+  {
+   "area": "Queensland",
+   "detour_m": 7004,
+   "geocoded_as": "Caboolture, Queensland, 4510, Australia",
+   "lat": -27.08393,
+   "lon": 152.95109,
+   "name": "Caboolture",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 11677915,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town north of Brisbane on the main highway."
+  }
+ ],
+ "suggested_page": "noosa-to-brisbane-road-trip",
+ "supporting_queries": [
+  "scenic drive from noosa to brisbane"
+ ],
+ "title": "Places to Stop Between Noosa and Brisbane | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-28T21:39:54+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-28T21:39:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
