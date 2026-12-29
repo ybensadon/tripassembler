@@ -1,0 +1,418 @@
+{
+ "best_season": "June to September is warmest. Winter brings snow on mountain passes, and some high routes are slower.",
+ "country": "Canada",
+ "country_codes": [
+  "ca"
+ ],
+ "end": {
+  "country_code": "ca",
+  "geocoded_as": "Vancouver, Metro Vancouver Regional District, British Columbia, Canada",
+  "label": "Vancouver",
+  "lat": 49.26087,
+  "lon": -123.11395,
+  "name": "Vancouver",
+  "osm": {
+   "id": 1852574,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Edmonton, good stops are Edson, Hinton, Jasper, Kamloops, Hope and Chilliwack. Edson comes first: a Yellowhead Highway town west of Edmonton.",
+   "question": "Where should I stop on the drive from Edmonton to Vancouver?"
+  },
+  {
+   "answer": "The most direct road route is about 1,159 km (720 mi), roughly 14 h 30 min of driving without traffic or breaks. With every stop on this page it becomes about 1,169 km (726 mi) and 14 h 55 min of driving.",
+   "question": "How long is the drive from Edmonton to Vancouver?"
+  },
+  {
+   "answer": "On this route, Jasper is the stop closest to halfway, about 366 km (227 mi) from Edmonton by road.",
+   "question": "What is halfway between Edmonton and Vancouver?"
+  },
+  {
+   "answer": "The route on this page runs Edmonton, Edson, Hinton, Jasper, Kamloops, Hope, Chilliwack, then Vancouver, about 1,169 km (726 mi) in total.",
+   "question": "What is the route from Edmonton to Vancouver?"
+  },
+  {
+   "answer": "Edson: A Yellowhead Highway town west of Edmonton. Hinton: A foothills town before the mountain parks. Jasper: The main town in Jasper National Park.",
+   "question": "What is there to see between Edmonton and Vancouver?"
+  },
+  {
+   "answer": "June to September is warmest. Winter brings snow on mountain passes, and some high routes are slower.",
+   "question": "When is the best time to drive from Edmonton to Vancouver?"
+  }
+ ],
+ "h1": "Edmonton to Vancouver Road Trip Stops",
+ "intro": "Edmonton to Vancouver is a long drive west across Alberta and British Columbia, with routes through Jasper or the southern Rockies before the Fraser Valley and the coast.",
+ "kind": "between",
+ "meta_description": "Edmonton to Vancouver Road Trip Stops: Edson, Hinton, Jasper and more. About 1,169 km with every stop, each leg mapped with drive times.",
+ "path": "/between/edmonton-and-vancouver",
+ "plan": {
+  "interests": "Road trip with stops: Edson, Hinton, Jasper, Kamloops",
+  "origin": "Edmonton",
+  "travel_mode": "drive",
+  "where": "Vancouver"
+ },
+ "primary_query": "road trip from edmonton to vancouver",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 1159119,
+  "direct_duration_s": 52346,
+  "distance_m": 1169115,
+  "duration_s": 53802,
+  "geometry": [
+   [
+    -113.4912,
+    53.5462
+   ],
+   [
+    -113.5571,
+    53.5815
+   ],
+   [
+    -115.4089,
+    53.6208
+   ],
+   [
+    -116.4419,
+    53.5863
+   ],
+   [
+    -117.2398,
+    53.5521
+   ],
+   [
+    -117.5886,
+    53.3991
+   ],
+   [
+    -117.7884,
+    53.2403
+   ],
+   [
+    -117.964,
+    53.1873
+   ],
+   [
+    -118.0944,
+    53.0371
+   ],
+   [
+    -118.0825,
+    52.8752
+   ],
+   [
+    -118.6177,
+    52.8539
+   ],
+   [
+    -119.1964,
+    53.0333
+   ],
+   [
+    -119.4244,
+    52.9751
+   ],
+   [
+    -119.0952,
+    52.5841
+   ],
+   [
+    -119.3458,
+    52.0284
+   ],
+   [
+    -119.2856,
+    51.8256
+   ],
+   [
+    -119.4352,
+    51.6755
+   ],
+   [
+    -119.6563,
+    51.6716
+   ],
+   [
+    -119.8168,
+    51.5837
+   ],
+   [
+    -120.0432,
+    51.651
+   ],
+   [
+    -120.1738,
+    51.5566
+   ],
+   [
+    -120.2132,
+    51.4141
+   ],
+   [
+    -120.116,
+    51.1467
+   ],
+   [
+    -120.2186,
+    51.0609
+   ],
+   [
+    -120.3396,
+    50.6757
+   ],
+   [
+    -120.486,
+    50.6494
+   ],
+   [
+    -120.4503,
+    50.5533
+   ],
+   [
+    -120.6205,
+    50.4181
+   ],
+   [
+    -120.6309,
+    50.2306
+   ],
+   [
+    -120.9144,
+    49.9694
+   ],
+   [
+    -121.0033,
+    49.6407
+   ],
+   [
+    -121.1622,
+    49.5948
+   ],
+   [
+    -121.3203,
+    49.3799
+   ],
+   [
+    -121.4418,
+    49.38
+   ],
+   [
+    -121.5788,
+    49.3555
+   ],
+   [
+    -121.7991,
+    49.1604
+   ],
+   [
+    -121.9525,
+    49.171
+   ],
+   [
+    -122.333,
+    49.0367
+   ],
+   [
+    -122.821,
+    49.2274
+   ],
+   [
+    -123.1139,
+    49.2611
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 202183,
+    "duration_s": 8989,
+    "from": "Edmonton",
+    "to": "Edson"
+   },
+   {
+    "distance_m": 86272,
+    "duration_s": 3783,
+    "from": "Edson",
+    "to": "Hinton"
+   },
+   {
+    "distance_m": 77361,
+    "duration_s": 4208,
+    "from": "Hinton",
+    "to": "Jasper"
+   },
+   {
+    "distance_m": 444542,
+    "duration_s": 20947,
+    "from": "Jasper",
+    "to": "Kamloops"
+   },
+   {
+    "distance_m": 203037,
+    "duration_s": 7933,
+    "from": "Kamloops",
+    "to": "Hope"
+   },
+   {
+    "distance_m": 54362,
+    "duration_s": 2674,
+    "from": "Hope",
+    "to": "Chilliwack"
+   },
+   {
+    "distance_m": 101358,
+    "duration_s": 5268,
+    "from": "Chilliwack",
+    "to": "Vancouver"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "edmonton-and-vancouver",
+ "source_hash": "55484e0ae4235513",
+ "start": {
+  "country_code": "ca",
+  "geocoded_as": "Edmonton, Alberta, Canada",
+  "label": "Edmonton",
+  "lat": 53.54621,
+  "lon": -113.49124,
+  "name": "Edmonton",
+  "osm": {
+   "id": 2564500,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Alberta",
+   "detour_m": 1183,
+   "geocoded_as": "Edson, Alberta, Canada",
+   "lat": 53.58587,
+   "lon": -116.44285,
+   "name": "Edson",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6546946,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Yellowhead Highway town west of Edmonton."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 248,
+   "geocoded_as": "Town of Hinton, Alberta, Canada",
+   "lat": 53.39905,
+   "lon": -117.58868,
+   "name": "Hinton",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6546333,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A foothills town before the mountain parks."
+  },
+  {
+   "area": "Alberta",
+   "detour_m": 64,
+   "geocoded_as": "Jasper, Alberta, Canada",
+   "lat": 52.87523,
+   "lon": -118.08243,
+   "name": "Jasper",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 6282024,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The main town in Jasper National Park."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 2029,
+   "geocoded_as": "Kamloops, Thompson-Nicola Regional District, British Columbia, Canada",
+   "lat": 50.67583,
+   "lon": -120.33942,
+   "name": "Kamloops",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 2230726,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An Interior city at a major highway junction."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 1320,
+   "geocoded_as": "Hope, Fraser Valley Regional District, British Columbia, Canada",
+   "lat": 49.37998,
+   "lon": -121.44159,
+   "name": "Hope",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 2221185,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Fraser Valley town at the start of the mountain approaches from the coast."
+  },
+  {
+   "area": "British Columbia",
+   "detour_m": 5151,
+   "geocoded_as": "Chilliwack, Kent, Fraser Valley Regional District, British Columbia, Canada",
+   "lat": 49.17098,
+   "lon": -121.95255,
+   "name": "Chilliwack",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 2221183,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Fraser Valley city east of Vancouver."
+  }
+ ],
+ "suggested_page": "edmonton-to-vancouver-road-trip",
+ "supporting_queries": [
+  "scenic route from edmonton to vancouver",
+  "where to stop between edmonton and vancouver"
+ ],
+ "title": "Edmonton to Vancouver Road Trip Stops | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-29T00:36:48+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-29T00:37:43+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
