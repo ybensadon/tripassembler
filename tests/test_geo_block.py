@@ -1,8 +1,10 @@
 """Country blocking for CN/IN visitors. No network."""
 import os
+import socket
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TMP = tempfile.mkdtemp(prefix="tripassembler-geo-")
@@ -28,6 +30,9 @@ CN_IP = "223.5.5.5"
 IN_IP = "49.36.0.1"
 US_IP = "8.8.8.8"
 GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+BINGBOT_UA = "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)"
+GOOGLEBOT_RANGE_IP = "66.249.66.1"
+BINGBOT_RANGE_IP = "157.55.39.1"
 
 
 class GeoBlockTests(unittest.TestCase):
@@ -110,10 +115,108 @@ class GeoBlockTests(unittest.TestCase):
     def test_verified_googlebot_range_is_allowed_even_if_country_is_blocked(self):
         allowed = self.get(
             "/",
-            "66.249.66.1",
+            GOOGLEBOT_RANGE_IP,
             **{"CF-IPCountry": "CN", "User-Agent": GOOGLEBOT_UA},
         )
         self.assertEqual(allowed.status_code, 200)
+
+    def _forward_confirmed_dns(self, hostname):
+        def gethostbyaddr(ip):
+            return hostname, [], [ip]
+
+        def getaddrinfo(host, port, family=0, type=0, proto=0, flags=0):
+            resolved = (host or "").rstrip(".").lower()
+            expected = hostname.rstrip(".").lower()
+            if resolved != expected:
+                raise socket.gaierror("name mismatch")
+            return [(socket.AF_INET, socket.SOCK_STREAM, 6, "", (IN_IP, 0))]
+
+        return patch.multiple(
+            geo_block.socket,
+            gethostbyaddr=gethostbyaddr,
+            getaddrinfo=getaddrinfo,
+        )
+
+    def test_forward_confirmed_googleusercontent_from_india_is_blocked(self):
+        hostname = "12.34.56.78.bc.googleusercontent.com"
+        with self._forward_confirmed_dns(hostname):
+            blocked = self.get(
+                "/",
+                IN_IP,
+                **{"CF-IPCountry": "IN", "User-Agent": GOOGLEBOT_UA},
+            )
+        self.assert_blocked(blocked)
+
+    def test_forward_confirmed_googlebot_hostname_is_allowed(self):
+        hostname = "crawl-49-36-0-1.googlebot.com"
+        with self._forward_confirmed_dns(hostname):
+            allowed = self.get("/", IN_IP, **{"CF-IPCountry": "IN"})
+        self.assertEqual(allowed.status_code, 200)
+
+    def test_forward_confirmed_google_hostname_is_allowed(self):
+        hostname = "rate-limited-proxy-49-36-0-1.google.com"
+        with self._forward_confirmed_dns(hostname):
+            allowed = self.get("/", IN_IP, **{"CF-IPCountry": "IN"})
+        self.assertEqual(allowed.status_code, 200)
+
+    def test_forward_confirmed_bing_hostname_is_allowed(self):
+        hostname = "msnbot-49-36-0-1.search.msn.com"
+        with self._forward_confirmed_dns(hostname):
+            allowed = self.get(
+                "/",
+                IN_IP,
+                **{"CF-IPCountry": "IN", "User-Agent": BINGBOT_UA},
+            )
+        self.assertEqual(allowed.status_code, 200)
+
+    def test_lookalike_crawler_hostnames_are_blocked(self):
+        for hostname in (
+            "evilgooglebot.com",
+            "googlebot.com.evil.com",
+            "notgoogle.com",
+            "google.com.evil.com",
+            "search.msn.com.evil.com",
+            "evilsearch.msn.com",
+        ):
+            geo_block.reset_runtime_state()
+            with self._forward_confirmed_dns(hostname):
+                blocked = self.get("/", IN_IP, **{"CF-IPCountry": "IN"})
+            self.assertEqual(blocked.status_code, 403, hostname)
+
+    def test_googlebot_hostname_without_forward_confirmation_is_blocked(self):
+        def gethostbyaddr(ip):
+            return "crawl-49-36-0-1.googlebot.com", [], [ip]
+
+        def getaddrinfo(host, port, family=0, type=0, proto=0, flags=0):
+            return [(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("8.8.8.8", 0))]
+
+        with patch.multiple(
+            geo_block.socket,
+            gethostbyaddr=gethostbyaddr,
+            getaddrinfo=getaddrinfo,
+        ):
+            blocked = self.get("/", IN_IP, **{"CF-IPCountry": "IN"})
+        self.assert_blocked(blocked)
+
+    def test_listed_bingbot_range_is_allowed_even_if_country_is_blocked(self):
+        allowed = self.get(
+            "/",
+            BINGBOT_RANGE_IP,
+            **{"CF-IPCountry": "IN", "User-Agent": BINGBOT_UA},
+        )
+        self.assertEqual(allowed.status_code, 200)
+
+    def test_crawler_hostname_suffix_matching_uses_label_boundaries(self):
+        self.assertTrue(geo_block._dns_hostname_ok("googlebot.com"))
+        self.assertTrue(geo_block._dns_hostname_ok("crawl-1-2-3-4.googlebot.com."))
+        self.assertTrue(geo_block._dns_hostname_ok("rate-limited-proxy-1-2-3-4.google.com"))
+        self.assertTrue(geo_block._dns_hostname_ok("msnbot-1-2-3-4.search.msn.com"))
+        self.assertFalse(geo_block._dns_hostname_ok("12.34.56.78.bc.googleusercontent.com"))
+        self.assertFalse(geo_block._dns_hostname_ok("googleusercontent.com"))
+        self.assertFalse(geo_block._dns_hostname_ok("evilgooglebot.com"))
+        self.assertFalse(geo_block._dns_hostname_ok("googlebot.com.evil.com"))
+        self.assertFalse(geo_block._dns_hostname_ok("notgoogle.com"))
+        self.assertFalse(geo_block._dns_hostname_ok("google.com.evil.com"))
 
     def test_cf_ipcountry_xx_falls_back_to_database(self):
         blocked = self.get("/", CN_IP, **{"CF-IPCountry": "XX"})
@@ -129,3 +232,7 @@ class GeoBlockTests(unittest.TestCase):
     def test_unparseable_ip_fails_open(self):
         allowed = self.get("/", "not-an-ip")
         self.assertEqual(allowed.status_code, 200)
+
+
+if __name__ == "__main__":
+    unittest.main()
