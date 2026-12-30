@@ -1,0 +1,181 @@
+{
+ "best_season": "March to May and September to November are best. Summer is very hot in the south, and high Atlas trails can hold snow in winter.",
+ "country": "Morocco",
+ "country_codes": [
+  "ma"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Morocco",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Mount Toubkal, Imlil, Aroumd, Chefchaouen, Akchour and Jebel Saghro. Mount Toubkal comes first: the highest peak in North Africa, climbed from Imlil.",
+   "question": "What are the best hikes in Morocco?"
+  },
+  {
+   "answer": "For hiking, start with Imlil, Aroumd, Chefchaouen and Akchour. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Morocco?"
+  },
+  {
+   "answer": "March to May and September to November are best. Summer is very hot in the south, and high Atlas trails can hold snow in winter.",
+   "question": "When is the best time to visit Morocco for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 530 km (329 mi) apart, between Mount Toubkal and Akchour. Mount Toubkal and Aroumd are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Morocco?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Morocco plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Morocco for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Morocco",
+ "intro": "Morocco's hiking centres on the High Atlas, with gorge, desert-edge and northern mountain walks as well. These places cover the main trekking bases.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Morocco: Mount Toubkal, Imlil, Aroumd and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/morocco-for-hikers",
+ "places": [
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Toubkal, Asni, Caïdat d'Asni, Cercle d'Asni, Al Haouz Province, Marrakech-Safi, Morocco",
+   "lat": 31.05983,
+   "lon": -7.91494,
+   "name": "Mount Toubkal",
+   "osm": {
+    "class": "natural",
+    "id": 87828608,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The highest peak in North Africa, climbed from Imlil."
+  },
+  {
+   "area": "Béni Mellal-Khénifra",
+   "geocoded_as": "Imlil, caïdat d'Imi-Nifri, cercle d'Oultana, Azilal Province, Béni Mellal-Khénifra, 22003, Morocco",
+   "lat": 31.75543,
+   "lon": -7.01211,
+   "name": "Imlil",
+   "osm": {
+    "class": "boundary",
+    "id": 2887275,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The main High Atlas trailhead village for Toubkal."
+  },
+  {
+   "area": "Marrakech-Safi",
+   "geocoded_as": "Aroumd, Asni, Caïdat d'Asni, Cercle d'Asni, Al Haouz Province, Marrakech-Safi, Morocco",
+   "lat": 31.12572,
+   "lon": -7.91679,
+   "name": "Aroumd",
+   "osm": {
+    "class": "place",
+    "id": 250767881,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A village above Imlil on the path toward the high peaks."
+  },
+  {
+   "area": "Tangier-Tetouan-Al-Hoceima",
+   "geocoded_as": "Chefchaouen ⵜⵛⴻⴼⵜⵛⴰⵡⴻⵏ شفشاون, Chefchaouen, Chefchaouen Province, Tangier-Tetouan-Al-Hoceima, Morocco",
+   "lat": 35.17008,
+   "lon": -5.27666,
+   "name": "Chefchaouen",
+   "osm": {
+    "class": "boundary",
+    "id": 4666456,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A Rif mountain town used as a base for nearby hill walks."
+  },
+  {
+   "area": "Tangier-Tetouan-Al-Hoceima",
+   "geocoded_as": "Akchour أقشور, Talambote تلمبوط, Caïdat de Talambote قيادة تلمبوط, Cercle de Bou Ahmed دائرة بو أحمد, Chefchaouen Province, Tangier-Tetouan-Al-Hoceima, Morocco",
+   "lat": 35.24264,
+   "lon": -5.18186,
+   "name": "Akchour",
+   "osm": {
+    "class": "place",
+    "id": 4009264925,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A village near Chefchaouen known for waterfall walks."
+  },
+  {
+   "area": "Drâa-Tafilalet",
+   "geocoded_as": "Hôtel Saghro, Avenue des Far شارع الجيش الملكي, Ait Tasga, Tinghir, Pachalik de Tinghir باشوية تنغير, Tinghir Province, Drâa-Tafilalet, Morocco",
+   "lat": 31.52342,
+   "lon": -5.53146,
+   "name": "Jebel Saghro",
+   "osm": {
+    "class": "tourism",
+    "id": 378059593,
+    "kind": "hotel",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A dry mountain range between the Atlas and the desert, with multi-day walks."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Morocco"
+ },
+ "primary_query": "best hikes in morocco",
+ "query_source": "autocomplete",
+ "region": "Morocco",
+ "rejected_candidates": [
+  {
+   "name": "Todra Gorge",
+   "reason": "name mismatch: Todgha Gorge, Toudgha El Oulia, caïdat de Toudgha, Cercle de"
+  },
+  {
+   "name": "Dades Gorge",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "morocco-for-hikers",
+ "source_hash": "b522b1dca812cc54",
+ "suggested_page": "best-places-to-visit-in-morocco-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in morocco"
+ ],
+ "title": "Best Hikes in Morocco | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T14:57:02+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   20.667252,
+   35.996545,
+   -17.3190239,
+   -0.998429
+  ],
+  "region_query": "Morocco",
+  "status": "verified"
+ }
+}

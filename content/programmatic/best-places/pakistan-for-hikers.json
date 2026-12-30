@@ -1,0 +1,181 @@
+{
+ "best_season": "May to October is the main trekking season in the north. High passes can still hold snow in early summer.",
+ "country": "Pakistan",
+ "country_codes": [
+  "pk"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Pakistan",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Fairy Meadows, Hunza Valley, Skardu, Nanga Parbat, Deosai National Park and Rakaposhi. Fairy Meadows comes first: a meadow camp with views of Nanga Parbat.",
+   "question": "What are the best hikes in Pakistan?"
+  },
+  {
+   "answer": "For hiking, start with Fairy Meadows, Hunza Valley, Skardu and Deosai National Park. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Pakistan?"
+  },
+  {
+   "answer": "May to October is the main trekking season in the north. High passes can still hold snow in early summer.",
+   "question": "When is the best time to visit Pakistan for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 212 km (132 mi) apart, between Hunza Valley and Deosai National Park. Fairy Meadows and Nanga Parbat are the closest pair, about 17 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Pakistan?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Pakistan plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Pakistan for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Pakistan",
+ "intro": "Pakistan's hiking is concentrated in the northern mountains, with valley walks and high camps around Hunza, Skardu and Nanga Parbat. These places cover the main trekking areas.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Pakistan: Fairy Meadows, Hunza Valley, Skardu and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/pakistan-for-hikers",
+ "places": [
+  {
+   "area": "Gilgit-Baltistan",
+   "geocoded_as": "Fairy Meadows, Diamer District, Diamer-Astore Division, Gilgit-Baltistan, Pakistan",
+   "lat": 35.3872,
+   "lon": 74.57893,
+   "name": "Fairy Meadows",
+   "osm": {
+    "class": "place",
+    "id": 547944866,
+    "kind": "suburb",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A meadow camp with views of Nanga Parbat."
+  },
+  {
+   "area": "Gilgit-Baltistan",
+   "geocoded_as": "Misgar Valley, Upper Hunza Tehsil, Hunza District, Gilgit Division, Gilgit-Baltistan, Pakistan",
+   "lat": 36.7867,
+   "lon": 74.76813,
+   "name": "Hunza Valley",
+   "osm": {
+    "class": "place",
+    "id": 1317152499,
+    "kind": "village",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "A Karakoram valley with village walks and high viewpoints."
+  },
+  {
+   "area": "Gilgit-Baltistan",
+   "geocoded_as": "Skardu, Skardu Tehsil, Skardu District, Baltistan Division, Gilgit-Baltistan, Pakistan",
+   "lat": 35.28713,
+   "lon": 75.65531,
+   "name": "Skardu",
+   "osm": {
+    "class": "place",
+    "id": 4029819717,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The Baltistan hub for treks toward the high peaks."
+  },
+  {
+   "area": "Gilgit-Baltistan",
+   "geocoded_as": "Nanga Parbat, Shounter Tehsil, Astore District, Diamer-Astore Division, Gilgit-Baltistan, Pakistan",
+   "lat": 35.23846,
+   "lon": 74.58954,
+   "name": "Nanga Parbat",
+   "osm": {
+    "class": "natural",
+    "id": 290594790,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A high Himalayan peak with base-camp walks."
+  },
+  {
+   "area": "Gilgit-Baltistan",
+   "geocoded_as": "Deosai National Park, Gilgit-Baltistan, Pakistan",
+   "lat": 34.96901,
+   "lon": 75.47804,
+   "name": "Deosai National Park",
+   "osm": {
+    "class": "boundary",
+    "id": 17007574,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A high plateau park with summer walking."
+  },
+  {
+   "area": "Gilgit-Baltistan",
+   "geocoded_as": "Rakaposhi, Sikandarabad Tehsil, Nagar District, Gilgit Division, Gilgit-Baltistan, Pakistan",
+   "lat": 36.14265,
+   "lon": 74.48837,
+   "name": "Rakaposhi",
+   "osm": {
+    "class": "natural",
+    "id": 272011266,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A Karakoram peak seen from Hunza and Nagar trails."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Pakistan"
+ },
+ "primary_query": "best hikes in pakistan",
+ "query_source": "autocomplete",
+ "region": "Pakistan",
+ "rejected_candidates": [
+  {
+   "name": "Fairy Meadows Base",
+   "reason": "not a place (highway=trunk)"
+  },
+  {
+   "name": "Naltar Valley",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "pakistan-for-hikers",
+ "source_hash": "7939bde5ac5d33a7",
+ "suggested_page": "best-places-to-visit-in-pakistan-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in pakistan"
+ ],
+ "title": "Best Hikes in Pakistan | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T15:05:19+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   23.4341977,
+   37.091675,
+   60.872855,
+   77.1203914
+  ],
+  "region_query": "Pakistan",
+  "status": "verified"
+ }
+}
