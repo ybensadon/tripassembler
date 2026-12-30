@@ -1,0 +1,380 @@
+{
+ "best_season": "June to September is warmest. Winter brings snow and ice on I-35, and spring can still be cold.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Duluth, Saint Louis County, Minnesota, United States",
+  "label": "Duluth",
+  "lat": 46.78383,
+  "lon": -92.10527,
+  "name": "Duluth",
+  "osm": {
+   "id": 136669,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Minneapolis, good stops are Forest Lake, Hinckley, Sandstone, Moose Lake, Barnum and Scanlon. Forest Lake comes first: a lake town just north of the Twin Cities.",
+   "question": "What are the best stops between Minneapolis and Duluth?"
+  },
+  {
+   "answer": "The most direct road route is about 248 km (154 mi), roughly 2 h 50 min of driving without traffic or breaks. With every stop on this page it becomes about 267 km (166 mi) and 3 h 25 min of driving.",
+   "question": "How long is the drive from Minneapolis to Duluth?"
+  },
+  {
+   "answer": "On this route, Hinckley is the stop closest to halfway, about 133 km (83 mi) from Minneapolis by road.",
+   "question": "What is halfway between Minneapolis and Duluth?"
+  },
+  {
+   "answer": "The route on this page runs Minneapolis, Forest Lake, Hinckley, Sandstone, Moose Lake, Barnum, Scanlon, then Duluth, about 267 km (166 mi) in total.",
+   "question": "What is the route from Minneapolis to Duluth?"
+  },
+  {
+   "answer": "Forest Lake: A lake town just north of the Twin Cities. Hinckley: A town at the I-35 and highway 48 junction, with a fire museum. Sandstone: A small town near Banning State Park on the Kettle River.",
+   "question": "What is there to see between Minneapolis and Duluth?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Minneapolis to Duluth into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Minneapolis to Duluth road trip?"
+  }
+ ],
+ "h1": "Stops Between Minneapolis and Duluth",
+ "intro": "Minneapolis to Duluth follows I-35 north through Minnesota lake and forest country, with small towns and state parks along the way.",
+ "kind": "between",
+ "meta_description": "Stops Between Minneapolis and Duluth: Forest Lake, Hinckley, Sandstone and more. About 267 km with every stop, each leg mapped with drive times.",
+ "path": "/between/minneapolis-and-duluth",
+ "plan": {
+  "interests": "Road trip with stops: Forest Lake, Hinckley, Sandstone, Moose Lake",
+  "origin": "Minneapolis",
+  "travel_mode": "drive",
+  "where": "Duluth"
+ },
+ "primary_query": "stops between minneapolis and duluth",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 248108,
+  "direct_duration_s": 10317,
+  "distance_m": 267420,
+  "duration_s": 12245,
+  "geometry": [
+   [
+    -93.2661,
+    44.9776
+   ],
+   [
+    -93.2506,
+    44.9721
+   ],
+   [
+    -93.2356,
+    45.0014
+   ],
+   [
+    -93.1874,
+    45.0124
+   ],
+   [
+    -93.1853,
+    45.1426
+   ],
+   [
+    -93.0533,
+    45.1993
+   ],
+   [
+    -93.0037,
+    45.2776
+   ],
+   [
+    -92.9851,
+    45.2792
+   ],
+   [
+    -93.0028,
+    45.2814
+   ],
+   [
+    -93.0046,
+    45.3325
+   ],
+   [
+    -92.9901,
+    45.8019
+   ],
+   [
+    -92.9436,
+    46.0112
+   ],
+   [
+    -92.8868,
+    46.1252
+   ],
+   [
+    -92.8674,
+    46.1311
+   ],
+   [
+    -92.8663,
+    46.1798
+   ],
+   [
+    -92.8255,
+    46.2335
+   ],
+   [
+    -92.8267,
+    46.3209
+   ],
+   [
+    -92.7438,
+    46.4363
+   ],
+   [
+    -92.7628,
+    46.4355
+   ],
+   [
+    -92.7619,
+    46.4543
+   ],
+   [
+    -92.7287,
+    46.4518
+   ],
+   [
+    -92.6733,
+    46.5052
+   ],
+   [
+    -92.6888,
+    46.503
+   ],
+   [
+    -92.6305,
+    46.5318
+   ],
+   [
+    -92.5289,
+    46.636
+   ],
+   [
+    -92.4278,
+    46.7073
+   ],
+   [
+    -92.3658,
+    46.6962
+   ],
+   [
+    -92.2837,
+    46.7059
+   ],
+   [
+    -92.163,
+    46.7366
+   ],
+   [
+    -92.1048,
+    46.7841
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 48025,
+    "duration_s": 2247,
+    "from": "Minneapolis",
+    "to": "Forest Lake"
+   },
+   {
+    "distance_m": 84960,
+    "duration_s": 3524,
+    "from": "Forest Lake",
+    "to": "Hinckley"
+   },
+   {
+    "distance_m": 17527,
+    "duration_s": 866,
+    "from": "Hinckley",
+    "to": "Sandstone"
+   },
+   {
+    "distance_m": 41013,
+    "duration_s": 1881,
+    "from": "Sandstone",
+    "to": "Moose Lake"
+   },
+   {
+    "distance_m": 12054,
+    "duration_s": 667,
+    "from": "Moose Lake",
+    "to": "Barnum"
+   },
+   {
+    "distance_m": 33285,
+    "duration_s": 1532,
+    "from": "Barnum",
+    "to": "Scanlon"
+   },
+   {
+    "distance_m": 30556,
+    "duration_s": 1528,
+    "from": "Scanlon",
+    "to": "Duluth"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "minneapolis-and-duluth",
+ "source_hash": "618ec96f95312249",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Minneapolis, Hennepin County, Minnesota, United States",
+  "label": "Minneapolis",
+  "lat": 44.9773,
+  "lon": -93.26547,
+  "name": "Minneapolis",
+  "osm": {
+   "id": 136712,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Minnesota",
+   "detour_m": 2727,
+   "geocoded_as": "Forest Lake, Washington County, Minnesota, 55025, United States",
+   "lat": 45.27911,
+   "lon": -92.98516,
+   "name": "Forest Lake",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 136806,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A lake town just north of the Twin Cities."
+  },
+  {
+   "area": "Minnesota",
+   "detour_m": 2332,
+   "geocoded_as": "Hinckley, Pine County, Minnesota, United States",
+   "lat": 46.01134,
+   "lon": -92.94437,
+   "name": "Hinckley",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 136926,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town at the I-35 and highway 48 junction, with a fire museum."
+  },
+  {
+   "area": "Minnesota",
+   "detour_m": 2395,
+   "geocoded_as": "Sandstone, Pine County, Minnesota, United States",
+   "lat": 46.13106,
+   "lon": -92.86742,
+   "name": "Sandstone",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 136915,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town near Banning State Park on the Kettle River."
+  },
+  {
+   "area": "Minnesota",
+   "detour_m": 5158,
+   "geocoded_as": "Moose Lake, Carlton County, Minnesota, 55767, United States",
+   "lat": 46.45437,
+   "lon": -92.76198,
+   "name": "Moose Lake",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 137333,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town on Moosehead Lake, about halfway along the drive."
+  },
+  {
+   "area": "Minnesota",
+   "detour_m": 2791,
+   "geocoded_as": "Barnum, Carlton County, Minnesota, United States",
+   "lat": 46.503,
+   "lon": -92.68853,
+   "name": "Barnum",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 137322,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town south of Cloquet on I-35."
+  },
+  {
+   "area": "Minnesota",
+   "detour_m": 3911,
+   "geocoded_as": "Scanlon, Carlton County, Minnesota, United States",
+   "lat": 46.70727,
+   "lon": -92.42727,
+   "name": "Scanlon",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 136604,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town just south of Cloquet on the approach to Duluth."
+  }
+ ],
+ "suggested_page": "minneapolis-to-duluth-road-trip",
+ "supporting_queries": [
+  "scenic drive from minneapolis to duluth",
+  "scenic route from minneapolis to duluth",
+  "places to stop between minneapolis and duluth",
+  "road trip from minneapolis to duluth"
+ ],
+ "title": "Stops Between Minneapolis and Duluth | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T14:41:25+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-30T14:41:28+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
