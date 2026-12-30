@@ -1,0 +1,187 @@
+{
+ "best_season": "Curacao is dry for most of the year. Rain is more likely from October to January.",
+ "country": "Curacao",
+ "country_codes": [
+  "cw",
+  "nl"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Curacao",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Willemstad, Punda, Otrobanda, Pietermaai, Jan Thiel, Westpunt and Mambo Beach. Willemstad comes first: the capital, with the widest restaurant choice in Punda and Otrobanda.",
+   "question": "What are the best places to eat in Curacao?"
+  },
+  {
+   "answer": "Curacao is dry for most of the year. Rain is more likely from October to January.",
+   "question": "When is the best time to visit Curacao for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 45 km (28 mi) apart, between Jan Thiel and Westpunt. Willemstad and Punda are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Curacao?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Curacao plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Curacao for food?"
+  }
+ ],
+ "h1": "Best Places to Eat in Curacao",
+ "intro": "Curacao's food mixes Dutch, Caribbean and Latin influences. These districts and towns are the usual places to eat on the island.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Eat in Curacao: Willemstad, Punda, Otrobanda and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/curacao-for-foodies",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Willemstad, Curacao, Netherlands",
+   "lat": 12.10667,
+   "lon": -68.93513,
+   "name": "Willemstad",
+   "osm": {
+    "class": "place",
+    "id": 11905868,
+    "kind": "town",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with the widest restaurant choice in Punda and Otrobanda."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Punda, Willemstad, Curacao, Netherlands",
+   "lat": 12.10538,
+   "lon": -68.93366,
+   "name": "Punda",
+   "osm": {
+    "class": "place",
+    "id": 7237830,
+    "kind": "suburb",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The historic centre across Sint Anna Bay, with cafes and local cooking."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Otrobanda, Willemstad, Curacao, Netherlands",
+   "lat": 12.11026,
+   "lon": -68.93798,
+   "name": "Otrobanda",
+   "osm": {
+    "class": "place",
+    "id": 9507102,
+    "kind": "suburb",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "The district west of the bay, with markets and neighbourhood restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Beach House Pietermaai, 18, Pietermaaiweg, Pietermaai, Punda, Willemstad, Curacao, Netherlands",
+   "lat": 12.10292,
+   "lon": -68.93049,
+   "name": "Pietermaai",
+   "osm": {
+    "class": "tourism",
+    "id": 371915039,
+    "kind": "guest_house",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A restored district of colourful houses and small restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Jan Thiel, Curacao, Netherlands",
+   "lat": 12.08521,
+   "lon": -68.87656,
+   "name": "Jan Thiel",
+   "osm": {
+    "class": "place",
+    "id": 9507152,
+    "kind": "neighbourhood",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A south-east beach area with casual restaurants near the sand."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Westpunt, Curacao, Netherlands",
+   "lat": 12.38082,
+   "lon": -69.16259,
+   "name": "Westpunt",
+   "osm": {
+    "class": "natural",
+    "id": 11228804109,
+    "kind": "cape",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A west-end village used as a base for beach days and simple kitchens."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Mambo Beach, Koraal Specht, Curacao, Netherlands",
+   "lat": 12.08654,
+   "lon": -68.89902,
+   "name": "Mambo Beach",
+   "osm": {
+    "class": "natural",
+    "id": 395118963,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 7,
+   "why": "A beach strip near Willemstad with bars and restaurants."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Curacao"
+ },
+ "primary_query": "best places to eat in curacao",
+ "query_source": "autocomplete",
+ "region": "Curacao",
+ "rejected_candidates": [
+  {
+   "name": "Salinja",
+   "reason": "not a place (highway=secondary)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "curacao-for-foodies",
+ "source_hash": "7c59ae8c883a5751",
+ "suggested_page": "best-places-to-visit-in-curacao-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Eat in Curacao | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T15:26:27+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   11.777,
+   12.592,
+   -69.3673493,
+   -68.4413348
+  ],
+  "region_query": "Curacao",
+  "status": "verified"
+ }
+}

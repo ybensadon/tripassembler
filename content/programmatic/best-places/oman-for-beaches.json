@@ -131,7 +131,7 @@
  ],
  "selection_tier": "deferred",
  "slug": "oman-for-beaches",
- "source_hash": "incomplete",
+ "source_hash": "eb880f65796f019e",
  "suggested_page": "best-places-to-visit-in-oman-for-beaches",
  "supporting_queries": [],
  "title": "Best Beaches in Oman | TripAssembler",
@@ -152,7 +152,12 @@
   "min_places": 4,
   "place_count": 5,
   "reasons": [],
-  "region_bbox": null,
+  "region_bbox": [
+   16.4649608,
+   26.702678,
+   52.0000004,
+   60.054577
+  ],
   "region_query": "Oman",
   "status": "verified"
  }
