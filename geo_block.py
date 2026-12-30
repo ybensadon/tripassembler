@@ -36,12 +36,13 @@ BLOCK_HEADERS = {
 }
 HEALTH_PATHS = frozenset({"/healthz", "/health", "/api/health"})
 _INVALID_CF_COUNTRIES = frozenset({"XX", "T1"})
-_GOOGLE_DNS_SUFFIXES = (".googlebot.com", ".google.com", ".googleusercontent.com")
-_OTHER_DNS_SUFFIXES = (
-    ".search.msn.com",
-    ".duckduckgo.com",
-    ".applebot.apple.com",
-    ".crawl.yahoo.net",
+_GOOGLE_DNS_HOSTS = ("googlebot.com", "google.com")
+_REJECTED_DNS_HOSTS = ("googleusercontent.com",)
+_OTHER_DNS_HOSTS = (
+    "search.msn.com",
+    "duckduckgo.com",
+    "applebot.apple.com",
+    "crawl.yahoo.net",
 )
 _DNS_TIMEOUT = 1.5
 
@@ -246,13 +247,20 @@ def ip_in_crawler_ranges(ip):
     return False
 
 
+def _host_matches_domain(name, domain):
+    """True when name is domain or a subdomain, using DNS label boundaries."""
+    return name == domain or name.endswith("." + domain)
+
+
 def _dns_hostname_ok(host):
     name = (host or "").rstrip(".").lower()
     if not name:
         return False
-    if name == "googlebot.com" or name.endswith(_GOOGLE_DNS_SUFFIXES):
+    if any(_host_matches_domain(name, domain) for domain in _REJECTED_DNS_HOSTS):
+        return False
+    if any(_host_matches_domain(name, domain) for domain in _GOOGLE_DNS_HOSTS):
         return True
-    return any(name == suffix[1:] or name.endswith(suffix) for suffix in _OTHER_DNS_SUFFIXES)
+    return any(_host_matches_domain(name, domain) for domain in _OTHER_DNS_HOSTS)
 
 
 def _reverse_dns_verified(ip):
