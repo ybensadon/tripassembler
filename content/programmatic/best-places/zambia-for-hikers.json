@@ -1,0 +1,202 @@
+{
+ "best_season": "May to October is drier for walking. November to April is the rainy season, and some tracks become difficult.",
+ "country": "Zambia",
+ "country_codes": [
+  "zm"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Zambia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Victoria Falls, Livingstone, Mutinondo Wilderness, Nyika Plateau, South Luangwa National Park, Kundalila Falls, Lumangwe Falls and Kasanka National Park. Victoria Falls comes first: the waterfall on the Zambezi, with paths along the gorge rim.",
+   "question": "What are the best hikes in Zambia?"
+  },
+  {
+   "answer": "For hiking, start with Livingstone. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Zambia?"
+  },
+  {
+   "answer": "May to October is drier for walking. November to April is the rainy season, and some tracks become difficult.",
+   "question": "When is the best time to visit Zambia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,168 km (725 mi) apart, between Victoria Falls and Nyika Plateau. Victoria Falls and Livingstone are the closest pair, about 8 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Zambia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Zambia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Zambia for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Zambia",
+ "intro": "Zambia's walking includes waterfall gorges, escarpment trails and park tracks. These places cover the main hiking areas.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Zambia: Victoria Falls, Livingstone, Mutinondo Wilderness and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/zambia-for-hikers",
+ "places": [
+  {
+   "area": "Southern Province",
+   "geocoded_as": "Main Falls, Livingstone, Livingstone District, Southern Province, Zambia",
+   "lat": -17.92399,
+   "lon": 25.85201,
+   "name": "Victoria Falls",
+   "osm": {
+    "class": "natural",
+    "id": 579843539,
+    "kind": "cliff",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "The waterfall on the Zambezi, with paths along the gorge rim."
+  },
+  {
+   "area": "Southern Province",
+   "geocoded_as": "Livingstone, Livingstone District, Southern Province, Zambia",
+   "lat": -17.85314,
+   "lon": 25.86143,
+   "name": "Livingstone",
+   "osm": {
+    "class": "place",
+    "id": 89085357,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "The town beside Victoria Falls, used as a walking and activity base."
+  },
+  {
+   "area": "Muchinga Province",
+   "geocoded_as": "Mutinondo Wilderness, Lavushimanda District, Muchinga Province, Zambia",
+   "lat": -12.43975,
+   "lon": 31.30596,
+   "name": "Mutinondo Wilderness",
+   "osm": {
+    "class": "leisure",
+    "id": 9634797,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A private wilderness of granite hills and rivers in northern Zambia."
+  },
+  {
+   "area": "Eastern Province",
+   "geocoded_as": "Nyika National Park, Chama District, Eastern Province, Zambia",
+   "lat": -10.61613,
+   "lon": 33.63815,
+   "name": "Nyika Plateau",
+   "osm": {
+    "class": "leisure",
+    "id": 10610280,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A high grassland plateau with walking trails, shared with Malawi."
+  },
+  {
+   "area": "Muchinga Province",
+   "geocoded_as": "South Luangwa National Park, Muchinga Province, Zambia",
+   "lat": -13.05164,
+   "lon": 31.54003,
+   "name": "South Luangwa National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 8183160,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A major park with walking safaris in the dry season."
+  },
+  {
+   "area": "Central Province",
+   "geocoded_as": "Kundalila Falls, Chitambo District, Central Province, Zambia",
+   "lat": -13.15404,
+   "lon": 30.70399,
+   "name": "Kundalila Falls",
+   "osm": {
+    "class": "waterway",
+    "id": 3228406525,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A waterfall in central Zambia with a short approach walk."
+  },
+  {
+   "area": "Northern Province",
+   "geocoded_as": "Lumangwe Falls, Mporokoso District, Northern Province, Zambia",
+   "lat": -9.54272,
+   "lon": 29.38694,
+   "name": "Lumangwe Falls",
+   "osm": {
+    "class": "waterway",
+    "id": 3228426873,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "A wide waterfall on the Kalungwishi River in the north."
+  },
+  {
+   "area": "Central Province",
+   "geocoded_as": "Kasanka National Park, Chitambo District, Central Province, Zambia",
+   "lat": -12.52919,
+   "lon": 30.22931,
+   "name": "Kasanka National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 9051967,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "A small park of wetlands and forest with walking routes."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Zambia"
+ },
+ "primary_query": "best hikes in zambia",
+ "query_source": "autocomplete",
+ "region": "Zambia",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "zambia-for-hikers",
+ "source_hash": "869983d11f8c0349",
+ "suggested_page": "best-places-to-visit-in-zambia-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in zambia"
+ ],
+ "title": "Best Hikes in Zambia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T15:10:13+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   -18.0762145,
+   -8.2749338,
+   21.9990553,
+   33.7088556
+  ],
+  "region_query": "Zambia",
+  "status": "verified"
+ }
+}
