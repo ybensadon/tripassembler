@@ -1,0 +1,159 @@
+{
+ "best_season": "October to April is cooler for walking. Summer hiking is limited to early mornings, especially in the highlands.",
+ "country": "Saudi Arabia",
+ "country_codes": [
+  "sa"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Saudi Arabia",
+ "faqs": [
+  {
+   "answer": "Our list ranks 4 places: Edge of the World, AlUla, Rijal Almaa and Harrat Khaybar. Edge of the World comes first: a limestone escarpment north-west of Riyadh with cliff-edge walks.",
+   "question": "What are the best hikes in Saudi Arabia?"
+  },
+  {
+   "answer": "For hiking, start with AlUla and Rijal Almaa. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Saudi Arabia?"
+  },
+  {
+   "answer": "October to April is cooler for walking. Summer hiking is limited to early mornings, especially in the highlands.",
+   "question": "When is the best time to visit Saudi Arabia for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,028 km (639 mi) apart, between AlUla and Rijal Almaa. AlUla and Harrat Khaybar are the closest pair, about 194 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Saudi Arabia?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Saudi Arabia plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Saudi Arabia for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Saudi Arabia",
+ "intro": "Hiking in Saudi Arabia ranges from desert escarpments to Asir mountain trails. These places cover the best-known walking areas.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Saudi Arabia: Edge of the World, AlUla, Rijal Almaa and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/saudi-arabia-for-hikers",
+ "places": [
+  {
+   "area": "Riyadh Region",
+   "geocoded_as": "Edge of the world, Walking path to Edge of the World, Huraymila, Riyadh Region, Saudi Arabia",
+   "lat": 24.9472,
+   "lon": 45.99101,
+   "name": "Edge of the World",
+   "osm": {
+    "class": "tourism",
+    "id": 11838399969,
+    "kind": "attraction",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A limestone escarpment north-west of Riyadh with cliff-edge walks."
+  },
+  {
+   "area": "Medina Province",
+   "geocoded_as": "Al-Ula, Al Ula, Medina Province, 43522, Saudi Arabia",
+   "lat": 26.5589,
+   "lon": 37.95965,
+   "name": "AlUla",
+   "osm": {
+    "class": "place",
+    "id": 7700293159,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "An oasis region with desert trails among sandstone formations."
+  },
+  {
+   "area": "'Asir Province",
+   "geocoded_as": "Rijal Almaa, 'Asir Province, 63296, Saudi Arabia",
+   "lat": 18.21249,
+   "lon": 42.27334,
+   "name": "Rijal Almaa",
+   "osm": {
+    "class": "boundary",
+    "id": 12436484,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A mountain village used as a start for Asir valley walks."
+  },
+  {
+   "area": "Medina Province",
+   "geocoded_as": "Harrat Khaybar, Madinah – Tabuk road, Addhelah, بئر بن معنز, Khaybar, Medina Province, Saudi Arabia",
+   "lat": 25.33758,
+   "lon": 39.34028,
+   "name": "Harrat Khaybar",
+   "osm": {
+    "class": "historic",
+    "id": 13303051661,
+    "kind": "archaeological_site",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A volcanic field north of Medina with lava landscapes."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Saudi Arabia"
+ },
+ "primary_query": "best hikes in saudi arabia",
+ "query_source": "autocomplete",
+ "region": "Saudi Arabia",
+ "rejected_candidates": [
+  {
+   "name": "Jebel Sawda",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Wadi Al Disah",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Jebel Fihrayn",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Shada Mountains",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "saudi-arabia-for-hikers",
+ "source_hash": "77f2820c0c210a82",
+ "suggested_page": "best-places-to-visit-in-saudi-arabia-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in saudi arabia"
+ ],
+ "title": "Best Hikes in Saudi Arabia | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T14:32:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 4,
+  "reasons": [],
+  "region_bbox": [
+   16.29,
+   32.1542832,
+   34.4571718,
+   55.6666851
+  ],
+  "region_query": "Saudi Arabia",
+  "status": "verified"
+ }
+}
