@@ -1,0 +1,164 @@
+{
+ "best_season": "October to April is cooler for swimming and coastal walks. Summer is very hot.",
+ "country": "Oman",
+ "country_codes": [
+  "om"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Oman",
+ "faqs": [
+  {
+   "answer": "Our list ranks 5 places: Qurum Beach, Al Bustan, Yiti, Ras Al Jinz and Masirah Island. Qurum Beach comes first: a long city beach in Muscat with a promenade.",
+   "question": "What are the best beaches in Oman?"
+  },
+  {
+   "answer": "October to April is cooler for swimming and coastal walks. Summer is very hot.",
+   "question": "When is the best time to visit Oman for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 357 km (222 mi) apart, between Qurum Beach and Masirah Island. Al Bustan and Yiti are the closest pair, about 9 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Oman?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Oman plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Oman for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Oman",
+ "intro": "Oman has a long coast of city beaches, quiet coves and southern sand. These places cover Muscat and other well-known swimming spots.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Oman: Qurum Beach, Al Bustan, Yiti and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/oman-for-beaches",
+ "places": [
+  {
+   "area": "Muscat Governorate",
+   "geocoded_as": "Qurum Beach, Bawshar Province, Muscat Governorate, Oman",
+   "lat": 23.62557,
+   "lon": 58.47982,
+   "name": "Qurum Beach",
+   "osm": {
+    "class": "natural",
+    "id": 335014829,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A long city beach in Muscat with a promenade."
+  },
+  {
+   "area": "Muscat Governorate",
+   "geocoded_as": "Al Bustan, Muscat Province, Muscat Governorate, Oman",
+   "lat": 23.57268,
+   "lon": 58.60582,
+   "name": "Al Bustan",
+   "osm": {
+    "class": "boundary",
+    "id": 19169992,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A sheltered bay south of Muscat with a sandy beach."
+  },
+  {
+   "area": "Muscat Governorate",
+   "geocoded_as": "Yiti, Muscat Province, Muscat Governorate, Oman",
+   "lat": 23.50912,
+   "lon": 58.65993,
+   "name": "Yiti",
+   "osm": {
+    "class": "boundary",
+    "id": 19174225,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A coastal village east of Muscat with a wide beach and nearby coves."
+  },
+  {
+   "area": "Ash Sharqiyah South Governorate",
+   "geocoded_as": "Ras Al Jinz Turtle Reserve, Junayz al Janubi, Sur Province, Ash Sharqiyah South Governorate, Oman",
+   "lat": 22.41883,
+   "lon": 59.83001,
+   "name": "Ras Al Jinz",
+   "osm": {
+    "class": "natural",
+    "id": 364894699,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A turtle beach at Oman's eastern tip."
+  },
+  {
+   "area": "Ash Sharqiyah South Governorate",
+   "geocoded_as": "Al Masira, Masirah Province, Ash Sharqiyah South Governorate, Oman",
+   "lat": 20.42922,
+   "lon": 58.79552,
+   "name": "Masirah Island",
+   "osm": {
+    "class": "place",
+    "id": 4803835,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A large island off the east coast with long empty beaches."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Oman"
+ },
+ "primary_query": "best beaches in oman",
+ "query_source": "autocomplete",
+ "region": "Oman",
+ "rejected_candidates": [
+  {
+   "name": "Fazayah Beach",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Al Mughsail",
+   "reason": "not a place (amenity=parking)"
+  },
+  {
+   "name": "Bandar Al Khayran",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "oman-for-beaches",
+ "source_hash": "eb880f65796f019e",
+ "suggested_page": "best-places-to-visit-in-oman-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Oman | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T14:25:22+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 5,
+  "reasons": [],
+  "region_bbox": [
+   16.4649608,
+   26.702678,
+   52.0000004,
+   60.054577
+  ],
+  "region_query": "Oman",
+  "status": "verified"
+ }
+}

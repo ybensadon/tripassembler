@@ -1,0 +1,171 @@
+{
+ "best_season": "June to October is drier. The coast is warm year-round, and April and May are wetter.",
+ "country": "Tanzania",
+ "country_codes": [
+  "tz"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Tanzania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Dar es Salaam, Stone Town, Arusha, Moshi, Mwanza and Bagamoyo. Dar es Salaam comes first: the largest city, with the widest range of Tanzanian and international restaurants.",
+   "question": "What are the best places to eat in Tanzania?"
+  },
+  {
+   "answer": "June to October is drier. The coast is warm year-round, and April and May are wetter.",
+   "question": "When is the best time to visit Tanzania for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 853 km (530 mi) apart, between Dar es Salaam and Mwanza. Stone Town and Bagamoyo are the closest pair, about 44 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Tanzania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Tanzania plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Tanzania for food?"
+  }
+ ],
+ "h1": "Best Places to Eat in Tanzania",
+ "intro": "Tanzanian food mixes Swahili coastal cooking, grilled meat and inland staples. These stops cover Dar es Salaam, Zanzibar towns and a few mainland centres.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Eat in Tanzania: Dar es Salaam, Stone Town, Arusha and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/tanzania-for-foodies",
+ "places": [
+  {
+   "area": "Coastal Zone",
+   "geocoded_as": "Dar es Salaam, Coastal Zone, Tanzania",
+   "lat": -6.81608,
+   "lon": 39.28036,
+   "name": "Dar es Salaam",
+   "osm": {
+    "class": "boundary",
+    "id": 7202037,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The largest city, with the widest range of Tanzanian and international restaurants."
+  },
+  {
+   "area": "Zanzibar Urban/West",
+   "geocoded_as": "Stone Town, Mkunazini, Mjini, Zanzibar Urban/West, Zanzibar, Tanzania",
+   "lat": -6.16265,
+   "lon": 39.18966,
+   "name": "Stone Town",
+   "osm": {
+    "class": "boundary",
+    "id": 5974457,
+    "kind": "protected_area",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "The historic centre of Zanzibar City, with markets and rooftop restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Arusha, Arusha Municipal, Arusha, Northern Zone, 23103, Tanzania",
+   "lat": -3.36968,
+   "lon": 36.68808,
+   "name": "Arusha",
+   "osm": {
+    "class": "place",
+    "id": 255603098,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "The northern safari gateway, with cafes and Tanzanian cooking."
+  },
+  {
+   "area": "Kilimanjaro",
+   "geocoded_as": "Moshi, Moshi Urban, Kilimanjaro, Northern Zone, 25107, Tanzania",
+   "lat": -3.34865,
+   "lon": 37.34352,
+   "name": "Moshi",
+   "osm": {
+    "class": "place",
+    "id": 255602805,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A Kilimanjaro town with markets and a busy local food scene."
+  },
+  {
+   "area": "Mwanza Region",
+   "geocoded_as": "Mwanza, Nyamagana, Mwanza Region, Lake Zone, 33214, Tanzania",
+   "lat": -2.51969,
+   "lon": 32.90144,
+   "name": "Mwanza",
+   "osm": {
+    "class": "place",
+    "id": 255590322,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A Lake Victoria city with fish dishes and a lively centre."
+  },
+  {
+   "area": "Pwani Region",
+   "geocoded_as": "Bagamoyo, Pwani Region, Coastal Zone, Tanzania",
+   "lat": -6.44221,
+   "lon": 38.90622,
+   "name": "Bagamoyo",
+   "osm": {
+    "class": "place",
+    "id": 258155223,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A historic coastal town north of Dar es Salaam with seafood and Swahili cooking."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Tanzania"
+ },
+ "primary_query": "best places to eat in tanzania",
+ "query_source": "autocomplete",
+ "region": "Tanzania",
+ "rejected_candidates": [
+  {
+   "name": "Forodhani Gardens",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "tanzania-for-foodies",
+ "source_hash": "242c3ac4b4258e2b",
+ "suggested_page": "best-places-to-visit-in-tanzania-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Eat in Tanzania | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T14:21:31+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -11.761254,
+   -0.9854812,
+   29.3269773,
+   40.6584071
+  ],
+  "region_query": "Tanzania",
+  "status": "verified"
+ }
+}

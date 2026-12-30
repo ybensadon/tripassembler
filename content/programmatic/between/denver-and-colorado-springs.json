@@ -1,0 +1,359 @@
+{
+ "best_season": "May to October is mildest. Winter storms can slow I-25, and summer afternoons can bring hail.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Colorado Springs, El Paso County, Colorado, United States",
+  "label": "Colorado Springs",
+  "lat": 38.83396,
+  "lon": -104.82535,
+  "name": "Colorado Springs",
+  "osm": {
+   "id": 113141,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Denver, good stops are Englewood, Littleton, Lone Tree, Castle Pines, Castle Rock and Larkspur. Englewood comes first: a city just south of Denver on the I-25 corridor.",
+   "question": "What are the best stops between Denver and Colorado Springs?"
+  },
+  {
+   "answer": "The most direct road route is about 110 km (68 mi), roughly 1 h 20 min of driving without traffic or breaks. With every stop on this page it becomes about 128 km (79 mi) and 1 h 55 min of driving.",
+   "question": "How long is the drive from Denver to Colorado Springs?"
+  },
+  {
+   "answer": "On this route, Castle Rock is the stop closest to halfway, about 59 km (37 mi) from Denver by road.",
+   "question": "What is halfway between Denver and Colorado Springs?"
+  },
+  {
+   "answer": "Englewood: A city just south of Denver on the I-25 corridor. Littleton: A south-metro city with a historic downtown near the highway. Lone Tree: A south-metro city between Denver and Castle Rock.",
+   "question": "What is there to see between Denver and Colorado Springs?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Denver to Colorado Springs into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Denver to Colorado Springs road trip?"
+  },
+  {
+   "answer": "May to October is mildest. Winter storms can slow I-25, and summer afternoons can bring hail.",
+   "question": "When is the best time to drive from Denver to Colorado Springs?"
+  }
+ ],
+ "h1": "Stops Between Denver and Colorado Springs",
+ "intro": "Denver to Colorado Springs is a short I-25 drive along the Front Range, with suburban towns and a few older settlements on the way.",
+ "kind": "between",
+ "meta_description": "Stops Between Denver and Colorado Springs: Englewood, Littleton, Lone Tree and more. About 128 km with every stop, each leg mapped with drive times.",
+ "path": "/between/denver-and-colorado-springs",
+ "plan": {
+  "interests": "Road trip with stops: Englewood, Littleton, Lone Tree, Castle Pines",
+  "origin": "Denver",
+  "travel_mode": "drive",
+  "where": "Colorado Springs"
+ },
+ "primary_query": "stops between denver and colorado springs",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 109711,
+  "direct_duration_s": 4771,
+  "distance_m": 127667,
+  "duration_s": 6844,
+  "geometry": [
+   [
+    -104.9855,
+    39.7392
+   ],
+   [
+    -104.9878,
+    39.6482
+   ],
+   [
+    -104.9878,
+    39.6422
+   ],
+   [
+    -105.006,
+    39.6423
+   ],
+   [
+    -105.0167,
+    39.6133
+   ],
+   [
+    -104.9882,
+    39.613
+   ],
+   [
+    -104.9876,
+    39.5637
+   ],
+   [
+    -104.8893,
+    39.5636
+   ],
+   [
+    -104.8856,
+    39.5363
+   ],
+   [
+    -104.8695,
+    39.5361
+   ],
+   [
+    -104.8677,
+    39.5268
+   ],
+   [
+    -104.8802,
+    39.4704
+   ],
+   [
+    -104.8734,
+    39.4716
+   ],
+   [
+    -104.8793,
+    39.4299
+   ],
+   [
+    -104.8586,
+    39.3723
+   ],
+   [
+    -104.8961,
+    39.2878
+   ],
+   [
+    -104.8843,
+    39.2288
+   ],
+   [
+    -104.8789,
+    39.2432
+   ],
+   [
+    -104.8782,
+    39.2186
+   ],
+   [
+    -104.8507,
+    39.1898
+   ],
+   [
+    -104.866,
+    39.1177
+   ],
+   [
+    -104.8565,
+    39.0655
+   ],
+   [
+    -104.8013,
+    38.9611
+   ],
+   [
+    -104.836,
+    38.8846
+   ],
+   [
+    -104.8254,
+    38.8339
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 10694,
+    "duration_s": 797,
+    "from": "Denver",
+    "to": "Englewood"
+   },
+   {
+    "distance_m": 6302,
+    "duration_s": 476,
+    "from": "Englewood",
+    "to": "Littleton"
+   },
+   {
+    "distance_m": 20249,
+    "duration_s": 1217,
+    "from": "Littleton",
+    "to": "Lone Tree"
+   },
+   {
+    "distance_m": 9423,
+    "duration_s": 535,
+    "from": "Lone Tree",
+    "to": "Castle Pines"
+   },
+   {
+    "distance_m": 12480,
+    "duration_s": 667,
+    "from": "Castle Pines",
+    "to": "Castle Rock"
+   },
+   {
+    "distance_m": 17252,
+    "duration_s": 882,
+    "from": "Castle Rock",
+    "to": "Larkspur"
+   },
+   {
+    "distance_m": 51268,
+    "duration_s": 2270,
+    "from": "Larkspur",
+    "to": "Colorado Springs"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "denver-and-colorado-springs",
+ "source_hash": "0f70849469d8ca72",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Denver, Colorado, United States",
+  "label": "Denver",
+  "lat": 39.73924,
+  "lon": -104.98486,
+  "name": "Denver",
+  "osm": {
+   "id": 1411339,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Colorado",
+   "detour_m": 4150,
+   "geocoded_as": "Englewood, Arapahoe County, Colorado, 80110, United States",
+   "lat": 39.64821,
+   "lon": -104.98796,
+   "name": "Englewood",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 7243979,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city just south of Denver on the I-25 corridor."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 10078,
+   "geocoded_as": "Littleton, Arapahoe County, Colorado, United States",
+   "lat": 39.61332,
+   "lon": -105.01665,
+   "name": "Littleton",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 112959,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A south-metro city with a historic downtown near the highway."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 3302,
+   "geocoded_as": "Lone Tree, Douglas County, Colorado, 80124, United States",
+   "lat": 39.5363,
+   "lon": -104.88558,
+   "name": "Lone Tree",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 112328,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A south-metro city between Denver and Castle Rock."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 1495,
+   "geocoded_as": "Castle Pines, Douglas County, Colorado, 80108, United States",
+   "lat": 39.47029,
+   "lon": -104.88044,
+   "name": "Castle Pines",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 10943848,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city just south of Castle Rock."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 837,
+   "geocoded_as": "Castle Rock, Douglas County, Colorado, United States",
+   "lat": 39.37226,
+   "lon": -104.85868,
+   "name": "Castle Rock",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 112343,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town named for the butte above I-25."
+  },
+  {
+   "area": "Colorado",
+   "detour_m": 3737,
+   "geocoded_as": "Larkspur, Douglas County, Colorado, United States",
+   "lat": 39.22885,
+   "lon": -104.88449,
+   "name": "Larkspur",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 9607305,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on I-25 north of Monument."
+  }
+ ],
+ "suggested_page": "denver-to-colorado-springs-road-trip",
+ "supporting_queries": [
+  "scenic drive from denver to colorado springs",
+  "places to stop between denver and colorado springs",
+  "road trip from denver to colorado springs"
+ ],
+ "title": "Stops Between Denver and Colorado Springs | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T14:46:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2026-12-30T14:46:59+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

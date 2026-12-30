@@ -1,0 +1,177 @@
+{
+ "best_season": "June to October is drier for mountain trails. The long rains usually fall from March to May.",
+ "country": "Tanzania",
+ "country_codes": [
+  "tz"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Tanzania",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Mount Kilimanjaro, Mount Meru, Ol Doinyo Lengai, Usambara Mountains, Udzungwa Mountains and Mount Hanang. Mount Kilimanjaro comes first: Africa's highest mountain, climbed on several established routes.",
+   "question": "What are the best hikes in Tanzania?"
+  },
+  {
+   "answer": "For hiking, start with Mount Kilimanjaro, Mount Meru, Ol Doinyo Lengai, Usambara Mountains and Udzungwa Mountains. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best hiking trails in Tanzania?"
+  },
+  {
+   "answer": "June to October is drier for mountain trails. The long rains usually fall from March to May.",
+   "question": "When is the best time to visit Tanzania for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 596 km (370 mi) apart, between Ol Doinyo Lengai and Udzungwa Mountains. Mount Kilimanjaro and Mount Meru are the closest pair, about 72 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Tanzania?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Tanzania plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Tanzania for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Tanzania",
+ "intro": "Tanzania's hiking is led by Kilimanjaro and Mount Meru, with forest and crater walks in the north and south. These places cover the main walking areas.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Tanzania: Mount Kilimanjaro, Mount Meru, Ol Doinyo Lengai and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/tanzania-for-hikers",
+ "places": [
+  {
+   "area": "Kilimanjaro",
+   "geocoded_as": "Mount Kilimanjaro View Lodge, Materuni Waterfall Trail, Materuni, Moshi Rural, Kilimanjaro, Northern Zone, Tanzania",
+   "lat": -3.23774,
+   "lon": 37.39396,
+   "name": "Mount Kilimanjaro",
+   "osm": {
+    "class": "tourism",
+    "id": 4346253378,
+    "kind": "guest_house",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Africa's highest mountain, climbed on several established routes."
+  },
+  {
+   "area": "Arusha",
+   "geocoded_as": "Mount Meru, Arusha, Northern Zone, Tanzania",
+   "lat": -3.24343,
+   "lon": 36.74979,
+   "name": "Mount Meru",
+   "osm": {
+    "class": "natural",
+    "id": 568971584,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A volcano in Arusha National Park, often walked as a shorter high-altitude trek."
+  },
+  {
+   "area": "Arusha",
+   "geocoded_as": "Ol Doinyo Lengai, Monduli, Arusha, Northern Zone, Tanzania",
+   "lat": -2.75955,
+   "lon": 35.91409,
+   "name": "Ol Doinyo Lengai",
+   "osm": {
+    "class": "natural",
+    "id": 255620945,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "An active volcano near Lake Natron with a steep summit walk."
+  },
+  {
+   "area": "Tanga Region",
+   "geocoded_as": "West Usambara Mountains, Tanga Region, Northern Zone, Tanzania",
+   "lat": -4.76394,
+   "lon": 38.43302,
+   "name": "Usambara Mountains",
+   "osm": {
+    "class": "natural",
+    "id": 606739926,
+    "kind": "mountain_range",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "Forested mountains in the northeast with village and ridge walks."
+  },
+  {
+   "area": "Morogoro Region",
+   "geocoded_as": "Udzungwa Mountains National Park Campsite, R670, Namwawala, Kilombero, Morogoro Region, Coastal Zone, Tanzania",
+   "lat": -8.10399,
+   "lon": 36.3252,
+   "name": "Udzungwa Mountains",
+   "osm": {
+    "class": "tourism",
+    "id": 11374145526,
+    "kind": "camp_site",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A southern highland park with waterfall trails in montane forest."
+  },
+  {
+   "area": "Manyara Region",
+   "geocoded_as": "Mount Hanang Nature Forest Reserve, Getequli, Hanang, Manyara Region, Northern Zone, Tanzania",
+   "lat": -4.44552,
+   "lon": 35.40623,
+   "name": "Mount Hanang",
+   "osm": {
+    "class": "leisure",
+    "id": 13456129,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A peak south of the Ngorongoro highlands with a long day or overnight climb."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Tanzania"
+ },
+ "primary_query": "best hikes in tanzania",
+ "query_source": "autocomplete",
+ "region": "Tanzania",
+ "rejected_candidates": [
+  {
+   "name": "Uluguru Mountains",
+   "reason": "no geocoder result"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "tanzania-for-hikers",
+ "source_hash": "ce24a633f848e3b7",
+ "suggested_page": "best-places-to-visit-in-tanzania-for-hikers",
+ "supporting_queries": [
+  "best hiking trails in tanzania"
+ ],
+ "title": "Best Hikes in Tanzania | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T14:19:58+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -11.761254,
+   -0.9854812,
+   29.3269773,
+   40.6584071
+  ],
+  "region_query": "Tanzania",
+  "status": "verified"
+ }
+}

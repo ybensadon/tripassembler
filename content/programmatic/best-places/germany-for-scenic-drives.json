@@ -1,0 +1,191 @@
+{
+ "best_season": "May to October is best for mountain and castle roads. Winter can close high Alpine sections.",
+ "country": "Germany",
+ "country_codes": [
+  "de"
+ ],
+ "criterion": "scenic-drives",
+ "criterion_label": "for scenic drives",
+ "criterion_noun": "scenic drives",
+ "destination": "Germany",
+ "faqs": [
+  {
+   "answer": "Our list ranks 7 places: Rhine Gorge, Black Forest, Berchtesgaden, Moselle Valley, Saxon Switzerland, Zugspitze and Rothenburg ob der Tauber. Rhine Gorge comes first: a Rhine valley of castles, vineyards and river towns.",
+   "question": "Scenic drives in Germany?"
+  },
+  {
+   "answer": "For scenic drives, start with Rhine Gorge, Black Forest, Berchtesgaden and Rothenburg ob der Tauber. Each one is on the map above with a note on why it fits.",
+   "question": "What are the best scenic drives in Germany?"
+  },
+  {
+   "answer": "May to October is best for mountain and castle roads. Winter can close high Alpine sections.",
+   "question": "When is the best time to visit Germany for scenic drives?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 549 km (341 mi) apart, between Moselle Valley and Saxon Switzerland. Rhine Gorge and Moselle Valley are the closest pair, about 92 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Germany?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Germany plan made for scenic drives, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Germany for scenic drives?"
+  }
+ ],
+ "h1": "Scenic Drives in Germany",
+ "intro": "Germany's scenic drives follow river valleys, castle roads and Alpine foothills. These stops sit on well-known touring routes.",
+ "kind": "best-places",
+ "meta_description": "Scenic Drives in Germany: Rhine Gorge, Black Forest, Berchtesgaden and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/germany-for-scenic-drives",
+ "places": [
+  {
+   "area": "Rhineland-Palatinate",
+   "geocoded_as": "UNESCO Welterbe Oberes Mittelrheintal, Rhein-Lahn-Kreis, Rhineland-Palatinate, Germany",
+   "lat": 50.15994,
+   "lon": 7.72722,
+   "name": "Rhine Gorge",
+   "osm": {
+    "class": "boundary",
+    "id": 246602883,
+    "kind": "protected_area",
+    "type": "way"
+   },
+   "rank": 1,
+   "why": "A Rhine valley of castles, vineyards and river towns."
+  },
+  {
+   "area": "Baden-Württemberg",
+   "geocoded_as": "Black Forest, Baden-Württemberg, Germany",
+   "lat": 48.26344,
+   "lon": 8.16475,
+   "name": "Black Forest",
+   "osm": {
+    "class": "place",
+    "id": 3255371,
+    "kind": "region",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "A forested upland with ridge roads and spa towns."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Berchtesgaden, Landkreis Berchtesgadener Land, Bavaria, Germany",
+   "lat": 47.63302,
+   "lon": 13.00201,
+   "name": "Berchtesgaden",
+   "osm": {
+    "class": "boundary",
+    "id": 941837,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An Alpine town used as a base for high mountain roads."
+  },
+  {
+   "area": "Rhineland-Palatinate",
+   "geocoded_as": "Mosel, Euren, Trier, Trierweiler, Rhineland-Palatinate, 54294, Germany",
+   "lat": 49.73085,
+   "lon": 6.62417,
+   "name": "Moselle Valley",
+   "osm": {
+    "class": "waterway",
+    "id": 156569326,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A winding wine valley with riverside villages."
+  },
+  {
+   "area": "Saxony",
+   "geocoded_as": "Saxon Switzerland, Sächsische Schweiz-Osterzgebirge, Saxony, Germany",
+   "lat": 50.91557,
+   "lon": 14.14002,
+   "name": "Saxon Switzerland",
+   "osm": {
+    "class": "natural",
+    "id": 202443898,
+    "kind": "mountain_range",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "A sandstone landscape of gorges and viewpoints near the Elbe."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Zugspitze, Grainau, Landkreis Garmisch-Partenkirchen, Bavaria, 82491, Germany",
+   "lat": 47.42121,
+   "lon": 10.9863,
+   "name": "Zugspitze",
+   "osm": {
+    "class": "natural",
+    "id": 27384190,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "Germany's highest peak, reached by road to nearby Garmisch-Partenkirchen."
+  },
+  {
+   "area": "Bavaria",
+   "geocoded_as": "Rothenburg ob der Tauber, Ansbach (district), Bavaria, 91541, Germany",
+   "lat": 49.3658,
+   "lon": 10.16292,
+   "name": "Rothenburg ob der Tauber",
+   "osm": {
+    "class": "boundary",
+    "id": 287759,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "A walled town on the Romantic Road."
+  }
+ ],
+ "plan": {
+  "where": "Germany"
+ },
+ "primary_query": "scenic drives in germany",
+ "query_source": "autocomplete",
+ "region": "Germany",
+ "rejected_candidates": [
+  {
+   "name": "Romantic Road",
+   "reason": "not a place (highway=bus_stop)"
+  }
+ ],
+ "selection_tier": "deferred",
+ "slug": "germany-for-scenic-drives",
+ "source_hash": "98a3afd91a0b61ab",
+ "suggested_page": "best-places-to-visit-in-germany-for-scenic-drives",
+ "supporting_queries": [
+  "best scenic drives in germany"
+ ],
+ "title": "Scenic Drives in Germany | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T15:03:02+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 7,
+  "reasons": [],
+  "region_bbox": [
+   47.2701114,
+   55.099161,
+   5.8663153,
+   15.0419296
+  ],
+  "region_query": "Germany",
+  "status": "verified"
+ }
+}

@@ -26,10 +26,10 @@
  "hotel_drops": {},
  "item_drops": {
   "detour": 120,
-  "name mismatch": 34,
-  "no geocoder result": 40,
-  "no road route": 1,
-  "not a place": 77,
+  "name mismatch": 35,
+  "no geocoder result": 50,
+  "no road route": 2,
+  "not a place": 83,
   "outside region bbox": 8
  },
  "not_written": [
@@ -47,15 +47,15 @@
  "pages": {
   "best-places": {
    "unverified": 0,
-   "verified": 579
+   "verified": 600
   },
   "between": {
    "unverified": 8,
-   "verified": 348
+   "verified": 352
   },
   "where-to-stay": {
    "unverified": 0,
-   "verified": 66
+   "verified": 70
   }
  },
  "unknown_countries": []

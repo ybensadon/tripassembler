@@ -1,0 +1,196 @@
+{
+ "best_season": "February to May is drier on the islands. September to November is wetter, with a higher chance of storms.",
+ "country": "Honduras",
+ "country_codes": [
+  "hn"
+ ],
+ "criterion": "beaches",
+ "criterion_label": "for beaches",
+ "criterion_noun": "a beach trip",
+ "destination": "Honduras",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: West Bay, West End, Utila, Cayos Cochinos, Tela, Trujillo, Roatan and Guanaja. West Bay comes first: the main swimming beach on Roatan, with clear water and a sandy shore.",
+   "question": "What are the best beaches in Honduras?"
+  },
+  {
+   "answer": "February to May is drier on the islands. September to November is wetter, with a higher chance of storms.",
+   "question": "When is the best time to visit Honduras for beaches?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 183 km (113 mi) apart, between Tela and Guanaja. West Bay and West End are the closest pair, about 3 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Honduras?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Honduras plan made for a beach trip, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Honduras for beaches?"
+  }
+ ],
+ "h1": "Best Beaches in Honduras",
+ "intro": "Honduras's best-known beaches are on the Bay Islands, with quieter mainland coves on the north coast. These places cover both.",
+ "kind": "best-places",
+ "meta_description": "Best Beaches in Honduras: West Bay, West End, Utila and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/honduras-for-beaches",
+ "places": [
+  {
+   "area": "Bay Islands",
+   "geocoded_as": "West Bay, Roatán, Bay Islands, 33166, Honduras",
+   "lat": 16.27516,
+   "lon": -86.59773,
+   "name": "West Bay",
+   "osm": {
+    "class": "place",
+    "id": 2612847302,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "The main swimming beach on Roatan, with clear water and a sandy shore."
+  },
+  {
+   "area": "Bay Islands",
+   "geocoded_as": "West End, Roatán, Bay Islands, 34104, Honduras",
+   "lat": 16.30467,
+   "lon": -86.59286,
+   "name": "West End",
+   "osm": {
+    "class": "place",
+    "id": 450570692,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A village beach on Roatan with a walkable shore road."
+  },
+  {
+   "area": "Bay Islands",
+   "geocoded_as": "Utila, Bay Islands, 34201, Honduras",
+   "lat": 16.10051,
+   "lon": -86.89499,
+   "name": "Utila",
+   "osm": {
+    "class": "place",
+    "id": 7115114882,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A smaller Bay Island with beaches and a compact town."
+  },
+  {
+   "area": "Bay Islands",
+   "geocoded_as": "Cayos Cochinos, Roatán, Bay Islands, Honduras",
+   "lat": 15.97364,
+   "lon": -86.4785,
+   "name": "Cayos Cochinos",
+   "osm": {
+    "class": "place",
+    "id": 11055707753,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A small archipelago of cays off the north coast."
+  },
+  {
+   "area": "Atlántida",
+   "geocoded_as": "Tela, Atlántida, 31301, Honduras",
+   "lat": 15.78248,
+   "lon": -87.4514,
+   "name": "Tela",
+   "osm": {
+    "class": "boundary",
+    "id": 6050679,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A mainland beach town with a long Caribbean shore."
+  },
+  {
+   "area": "Colón",
+   "geocoded_as": "Trujillo, Colón, 32101, Honduras",
+   "lat": 15.91797,
+   "lon": -85.95296,
+   "name": "Trujillo",
+   "osm": {
+    "class": "boundary",
+    "id": 6049959,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A historic north-coast town with nearby beaches."
+  },
+  {
+   "area": "Bay Islands",
+   "geocoded_as": "Roatán, Bay Islands, Honduras",
+   "lat": 16.34902,
+   "lon": -86.49775,
+   "name": "Roatan",
+   "osm": {
+    "class": "place",
+    "id": 5989963,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 7,
+   "why": "The largest Bay Island, with beaches along the west and north shores."
+  },
+  {
+   "area": "Bay Islands",
+   "geocoded_as": "Guanaja, Bay Islands, Honduras",
+   "lat": 16.44212,
+   "lon": -85.88702,
+   "name": "Guanaja",
+   "osm": {
+    "class": "place",
+    "id": 2393429973,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 8,
+   "why": "A hillier Bay Island with quiet coves."
+  }
+ ],
+ "plan": {
+  "interests": "beaches",
+  "where": "Honduras"
+ },
+ "primary_query": "best beaches in honduras",
+ "query_source": "autocomplete",
+ "region": "Honduras",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "honduras-for-beaches",
+ "source_hash": "5c9a569ba19fb8fa",
+ "suggested_page": "best-places-to-visit-in-honduras-for-beaches",
+ "supporting_queries": [],
+ "title": "Best Beaches in Honduras | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T15:21:35+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   12.9808386,
+   17.619522,
+   -89.3568207,
+   -82.18164
+  ],
+  "region_query": "Honduras",
+  "status": "verified"
+ }
+}

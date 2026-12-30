@@ -1,0 +1,197 @@
+{
+ "best_season": "Aruba is dry for most of the year. Brief showers are more likely from October to December.",
+ "country": "Aruba",
+ "country_codes": [
+  "aw",
+  "nl"
+ ],
+ "criterion": "food",
+ "criterion_label": "for food",
+ "criterion_noun": "food lovers",
+ "destination": "Aruba",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Oranjestad, Palm Beach, Noord, Savaneta, San Nicolas, Eagle Beach, Santa Cruz and Paradera. Oranjestad comes first: the capital, with restaurants around the harbour and main streets.",
+   "question": "What are the best places to eat in Aruba?"
+  },
+  {
+   "answer": "Aruba is dry for most of the year. Brief showers are more likely from October to December.",
+   "question": "When is the best time to visit Aruba for food?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 21 km (13 mi) apart, between Palm Beach and San Nicolas. Palm Beach and Noord are the closest pair, about 1 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Aruba?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Aruba plan made for food lovers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Aruba for food?"
+  }
+ ],
+ "h1": "Best Places to Eat in Aruba",
+ "intro": "Eating in Aruba centres on Oranjestad, the hotel strip and a few local towns. These places cover the main dining areas.",
+ "kind": "best-places",
+ "meta_description": "Best Places to Eat in Aruba: Oranjestad, Palm Beach, Noord and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/aruba-for-foodies",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Oranjestad, Aruba, Netherlands",
+   "lat": 12.5201,
+   "lon": -70.03713,
+   "name": "Oranjestad",
+   "osm": {
+    "class": "boundary",
+    "id": 14034189,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with restaurants around the harbour and main streets."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Palm Beach, Aruba, Netherlands",
+   "lat": 12.57044,
+   "lon": -70.03941,
+   "name": "Palm Beach",
+   "osm": {
+    "class": "place",
+    "id": 378040153,
+    "kind": "neighbourhood",
+    "type": "way"
+   },
+   "rank": 2,
+   "why": "The main hotel strip, with beachfront restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Noord, Aruba, Netherlands",
+   "lat": 12.56453,
+   "lon": -70.03193,
+   "name": "Noord",
+   "osm": {
+    "class": "place",
+    "id": 378040154,
+    "kind": "suburb",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A town inland from Palm Beach with local restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Savaneta, Aruba, Netherlands",
+   "lat": 12.45264,
+   "lon": -69.94965,
+   "name": "Savaneta",
+   "osm": {
+    "class": "place",
+    "id": 4258604522,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A south-coast fishing village known for seafood."
+  },
+  {
+   "area": "",
+   "geocoded_as": "San Nicolaas, Aruba, Netherlands",
+   "lat": 12.43637,
+   "lon": -69.909,
+   "name": "San Nicolas",
+   "osm": {
+    "class": "boundary",
+    "id": 669446919,
+    "kind": "administrative",
+    "type": "way"
+   },
+   "rank": 5,
+   "why": "The southern town, with murals and casual local kitchens."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Eagle Beach, Bushiri, Oranjestad West, Oranjestad, Aruba, Netherlands",
+   "lat": 12.54656,
+   "lon": -70.05991,
+   "name": "Eagle Beach",
+   "osm": {
+    "class": "natural",
+    "id": 25590792,
+    "kind": "beach",
+    "type": "way"
+   },
+   "rank": 6,
+   "why": "A wide west-coast beach with nearby restaurants."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Santa Cruz, Aruba, Netherlands",
+   "lat": 12.51136,
+   "lon": -69.98043,
+   "name": "Santa Cruz",
+   "osm": {
+    "class": "place",
+    "id": 4182294398,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "An inland village with Aruban cooking away from the hotel strip."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Paradera, Aruba, Netherlands",
+   "lat": 12.53543,
+   "lon": -70.00499,
+   "name": "Paradera",
+   "osm": {
+    "class": "place",
+    "id": 4599172433,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 8,
+   "why": "A central residential area with neighbourhood restaurants."
+  }
+ ],
+ "plan": {
+  "interests": "food",
+  "where": "Aruba"
+ },
+ "primary_query": "best places to eat in aruba",
+ "query_source": "autocomplete",
+ "region": "Aruba",
+ "rejected_candidates": [],
+ "selection_tier": "deferred",
+ "slug": "aruba-for-foodies",
+ "source_hash": "e7f3b979568542a3",
+ "suggested_page": "best-places-to-visit-in-aruba-for-foodies",
+ "supporting_queries": [],
+ "title": "Best Places to Eat in Aruba | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2026-12-30T15:28:46+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   12.2578295,
+   12.823,
+   -70.2695876,
+   -69.661226
+  ],
+  "region_query": "Aruba",
+  "status": "verified"
+ }
+}
