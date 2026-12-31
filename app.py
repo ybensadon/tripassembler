@@ -3644,10 +3644,7 @@ def render_home(error="", values=None):
         "%%BASE_URL%%": html.escape(BASE_URL, quote=True),
         "%%STYLES%%": html.escape(STYLES_HREF, quote=True),
         "%%SITE_HEAD%%": site_head_html(),
-        "%%FOOTER%%": (
-            ('<div class="wrap">' + page_dates.updated_line(page_dates.for_page("home")) + "</div>")
-            if page_dates.for_page("home") else ""
-        ) + site_footer_html(),
+        "%%FOOTER%%": site_footer_html(),
         "%%ORIGIN%%": html.escape(origin, quote=True),
         "%%WHERE%%": html.escape(values.get("where", ""), quote=True),
         "%%WHERE_INVALID%%": "true" if where_bad else "false",
@@ -6007,7 +6004,10 @@ def build_trip_html(assembly, records, slug):
     located = trip_geo.lat_lng(assembly)
     if not center and located:
         center = [{"lat": located[0], "lng": located[1]}]
-    hero_html = trip_view.hero_html(assembly, records, route, center, crumbs_html, slug=slug, updated=modified or "")
+    hero_html = trip_view.hero_html(
+        assembly, records, route, center, crumbs_html, slug=slug,
+        created=trip_created_date(slug),
+    )
     body_class = "trip-page cover-photo" if "trip-hero has-photo" in hero_html else "trip-page"
     fragments = trip_view.map_fragments(points, open_url, _map_url, route=len(labels) >= 2)
     actions = trip_actions_block(slug, absolute_public_url(image_url))
@@ -8137,7 +8137,7 @@ def render_destinations_index():
         '<h1>Where to <em>next</em></h1>'
         '<p class="lede">Every published itinerary, grouped by city. '
         "A city with more than one trip, or a written guide, has its own page.</p>"
-        + page_dates.updated_line(dest_modified) + "</div>"
+        "</div>"
         '<div class="stat-row">'
         f'<div class="stat"><strong>{trip_count}</strong><span>{"itinerary" if trip_count == 1 else "itineraries"}</span></div>'
         f'<div class="stat"><strong>{city_count}</strong><span>{"city" if city_count == 1 else "cities"}</span></div>'
@@ -8373,8 +8373,6 @@ def render_destination_hub(token):
     plan_href = "/?" + urlencode({"where": place}) + "#plan"
     photo = guide["photo"]
     count = len(trips)
-    hub_updated = page_dates.latest_among(trip.get("slug") for trip in trips if trip.get("slug"))
-
     chips = []
     if guide["best_months"]:
         chips.append(f'<span class="pill">☀ Best: {esc(guide["best_months"])}</span>')
@@ -8393,7 +8391,6 @@ def render_destination_hub(token):
         + f'<p class="eyebrow">{esc(country)} · {esc(trip_seo.plural(count, "itinerary"))}</p>'
         + f'<h1>{esc(display)}<span class="h1-sub"> Itineraries &amp; Where to Stay</span></h1>'
         + f'<p class="guide-lede">{esc(description)}</p>'
-        + page_dates.updated_line(hub_updated, css="guide-updated")
         + (f'<div class="guide-chips">{"".join(chips)}</div>' if chips else "")
         + "</div>"
         + photo_credit_html(photo)
@@ -8583,7 +8580,6 @@ def _text_page(title_tag, description, url, crumb, eyebrow, heading, lede, toc, 
         + f'<p class="eyebrow">{esc(eyebrow)}</p>'
         + f"<h1>{esc(heading)}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
-        + page_dates.updated_line(dates[1])
         + "</div></section>"
         + '<div class="text-layout">'
         + _toc_html(toc)
@@ -9277,9 +9273,6 @@ async def flights_page(
     )
     url = html.escape(BASE_URL + "/flights", quote=True)
     flights_published, flights_modified = page_dates.for_page_pair("flights")
-    flights_line = page_dates.updated_line(flights_modified)
-    if flights_line:
-        body = body.replace("</p>" + chr(10) + "</div></section>", "</p>" + chr(10) + flights_line + chr(10) + "</div></section>", 1)
     head = (
         f'<link rel="canonical" href="{url}">\n'
         f'<meta name="description" content="{esc(description)}">\n'
@@ -9556,7 +9549,6 @@ def _planner_page(path, title_tag, description, crumb, eyebrow, heading, lede, c
         + f'<p class="eyebrow">{esc(eyebrow)}</p>'
         + f"<h1>{esc(heading)}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
-        + page_dates.updated_line(modified)
         + f'<p class="planner-cta">{plan_button}</p>'
         + "</div></section>"
         + '<div class="text-layout">'
@@ -10192,7 +10184,6 @@ def render_programmatic_page(page):
     plan_href = pg_plan_href(page)
     label = "Plan this road trip" if kind == "between" else "Plan this trip"
     button = _plan_anchor(plan_href, f"{label} →")
-    updated = page_dates.updated_line(page_dates.for_programmatic(kind, page["slug"]))
     related = programmatic.related(page)
     merged_hub = None
     if kind == "best-places" and programmatic.is_verified(page):
@@ -10282,11 +10273,12 @@ def render_programmatic_page(page):
         + breadcrumb_nav_from(crumbs)
         + f'<p class="eyebrow">{esc(eyebrow)}</p>'
         + f"<h1>{esc(page['h1'])}</h1>"
+        + (page_dates.created_line(page_dates.programmatic_pair(kind, page["slug"])[0])
+           if programmatic.is_verified(page) else "")
         + f'<p class="lede">{esc(page.get("intro"))}</p>'
         + _see_also_html(page)
         + _criterion_line(page)
         + _seasonal_shift_html(page)
-        + updated
         + f'<p class="planner-cta">{button}</p>'
         + "</div></section>"
         + '<div class="text-layout pg-layout">'
@@ -10424,7 +10416,6 @@ def render_programmatic_index(kind):
         + f'<p class="eyebrow">{esc(index_label)}</p>'
         + f"<h1>{esc(heading)}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
-        + page_dates.updated_line(modified)
         + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Plan a trip →</a></p>'
         + "</div></section>"
         + '<div class="text-layout pg-index">'
@@ -10567,7 +10558,6 @@ def render_pg_hub(hub, number=1):
         + f'<p class="eyebrow">{esc(PG_INDEX[kind][1])}</p>'
         + f"<h1>{esc(heading)}{esc(f' (page {number})') if number > 1 else ''}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
-        + page_dates.updated_line(modified)
         + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Plan a trip →</a></p>'
         + "</div></section>"
         + '<div class="text-layout pg-index">'
@@ -11038,7 +11028,6 @@ def render_place_page(place):
         + f'<p class="eyebrow">{esc(where or programmatic.PLACES_LABEL)}</p>'
         + f"<h1>{esc(place['name'])}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
-        + page_dates.updated_line(page_dates.for_programmatic("places", place["slug"]))
         + f'<p class="planner-cta">{button}</p>'
         + "</div></section>"
         + '<div class="text-layout pg-layout">'
@@ -11106,7 +11095,6 @@ def render_places_hub():
         + '<p class="eyebrow">Places</p>'
         + f"<h1>{esc(programmatic.PLACES_LABEL)}</h1>"
         + f'<p class="lede">{esc(desc)}</p>'
-        + page_dates.updated_line(modified)
         + "</div></section>"
         + '<div class="text-layout pg-layout"><article class="text-article">'
         + sections
@@ -11250,6 +11238,16 @@ _LD_JSON_RE = re.compile(
 )
 
 
+def trip_created_date(slug):
+    """Visible Created date for an indexable catalog trip, or ''."""
+    if not slug or is_listed_private(slug):
+        return ""
+    if not (load_curated(slug) or legacy_page(slug)):
+        return ""
+    published, _modified = trip_date_pair(slug)
+    return published or ""
+
+
 def trip_date_pair(slug, data=None, created_at=None):
     """Published and modified dates for a trip page, as YYYY-MM-DD or None."""
     if data is None:
@@ -11287,13 +11285,20 @@ def ensure_lazy_map(document):
     return document
 
 
+_VISIBLE_TRIP_DATE_RE = re.compile(
+    r'<p class="(?:hero-updated|page-updated)">\s*'
+    r'<time datetime="\d{4}-\d{2}-\d{2}">(?:Updated|Created) [^<]+</time>\s*</p>',
+    re.I,
+)
+
+
 def ensure_trip_dates(document, slug):
-    """Add a visible Updated line and Article datePublished / dateModified."""
+    """Show Created on indexable catalog trips; keep Article JSON-LD dates."""
     published, modified = trip_date_pair(slug)
-    if not modified:
-        return document
-    if 'class="hero-updated"' not in document and 'class="page-updated"' not in document:
-        line = page_dates.updated_line(modified, css="hero-updated")
+    document = _VISIBLE_TRIP_DATE_RE.sub("", document or "")
+    created = trip_created_date(slug)
+    if created:
+        line = page_dates.created_line(created, css="hero-updated")
         document, n = re.subn(
             r'(<h1\b[^>]*class="[^"]*trip-title[^"]*"[^>]*>.*?</h1>)',
             r"\1" + line,
@@ -11309,6 +11314,8 @@ def ensure_trip_dates(document, slug):
                 count=1,
                 flags=re.I | re.S,
             )
+    if not modified:
+        return document
 
     def replacer(match):
         raw = match.group(1)

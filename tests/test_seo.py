@@ -111,8 +111,9 @@ class SeoTests(unittest.TestCase):
         page = self.client.get("/pages/amsterdam-canal-belt-walkable.html")
         self.assertEqual(page.status_code, 200)
         published, modified = page_dates.for_trip("amsterdam-canal-belt-walkable")
-        self.assertIn(f'<time datetime="{modified}">Updated {page_dates.format_display(modified)}</time>', page.text)
+        self.assertIn(f'<time datetime="{published}">Created {page_dates.format_display(published)}</time>', page.text)
         self.assertIn('class="hero-updated"', page.text)
+        self.assertNotIn(">Updated ", page.text)
         article = article_node(page.text)
         self.assertIsNotNone(article)
         self.assertEqual(article.get("dateModified"), modified)
@@ -121,12 +122,12 @@ class SeoTests(unittest.TestCase):
     def test_hub_shows_updated_from_latest_trip(self):
         page = self.client.get("/destinations/lisbon")
         self.assertEqual(page.status_code, 200)
-        latest = page_dates.latest_among(
-            trip["slug"] for trip in app.destination_groups()["lisbon"]["trips"]
-        )
-        self.assertEqual(latest, "2026-12-01")
-        self.assertIn(f'<time datetime="{latest}">Updated December 1, 2026</time>', page.text)
-        self.assertIn('class="guide-updated"', page.text)
+        published, modified = app.trip_dates_span(app.destination_groups()["lisbon"]["trips"])
+        self.assertEqual(modified, "2026-12-01")
+        self.assertNotIn(">Created ", page.text)
+        self.assertNotIn(">Updated ", page.text)
+        self.assertIn(f'"datePublished": "{published}"', page.text)
+        self.assertIn(f'"dateModified": "{modified}"', page.text)
 
     def test_contact_and_about_hide_placeholders_by_default(self):
         contact = self.client.get("/contact")
@@ -237,9 +238,12 @@ class SeoTests(unittest.TestCase):
         out = app.finish_served_page("amsterdam-canal-belt-walkable", stale)
         self.assertNotIn("unpkg.com/maplibre", out)
         self.assertIn('id="trip-map-loader"', out)
-        self.assertIn("Updated November 30, 2026", out)
+        published, modified = page_dates.for_trip("amsterdam-canal-belt-walkable")
+        self.assertIn(f"Created {page_dates.format_display(published)}", out)
+        self.assertNotIn("Updated November 30, 2026", out)
         article = article_node(out)
-        self.assertEqual(article.get("dateModified"), "2026-11-30")
+        self.assertEqual(article.get("dateModified"), modified)
+        self.assertEqual(article.get("datePublished"), published)
         self.assertIn('href="/contact"', out)
         self.assertIn("google-add-preferred-source-btn", out)
 

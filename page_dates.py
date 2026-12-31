@@ -1,4 +1,4 @@
-"""Change dates for sitemap lastmod and visible Updated lines.
+"""Change dates for sitemap lastmod and visible Created lines.
 
 Render deploys may not have a usable .git history, so dates are stored in
 content/page_dates.json (generated from git). Trip JSON may also set
@@ -75,12 +75,24 @@ def format_display(iso):
 
 
 def updated_line(iso, css="page-updated"):
+    """Legacy helper. Visible pages use created_line(); Updated is not shown."""
     iso = parse_iso(iso)
     if not iso:
         return ""
     label = format_display(iso)
     return (
         f'<p class="{css}"><time datetime="{iso}">Updated {label}</time></p>'
+    )
+
+
+def created_line(iso, css="page-updated"):
+    """Visible first-publish line: Created <Month D, YYYY>."""
+    iso = parse_iso(iso)
+    if not iso:
+        return ""
+    label = format_display(iso)
+    return (
+        f'<p class="{css}"><time datetime="{iso}">Created {label}</time></p>'
     )
 
 
@@ -141,6 +153,27 @@ def git_dates(path):
     if not days:
         return None
     return days[-1], days[0]
+
+
+def git_published(path):
+    """First-commit date for a file, or None. Never today's date."""
+    dates = git_dates(path)
+    return dates[0] if dates else None
+
+
+def git_published_for_page(name):
+    """First-commit date for a static page source, or None."""
+    rel_file = PAGE_FILES.get(name)
+    if rel_file:
+        return git_published(os.path.join(ROOT_DIR, rel_file))
+    func = PAGE_FUNCTIONS.get(name)
+    if func and git_available():
+        out = _git("log", "-L", f":{func}:app.py", "--format=%as")
+        if out:
+            days = [parse_iso(line) for line in out.splitlines() if parse_iso(line)]
+            if days:
+                return days[-1]
+    return git_published(APP_PATH)
 
 
 def _from_mapping(data):
@@ -204,8 +237,11 @@ def for_trip(slug, data=None, created_at=None):
     if isinstance(entry, dict):
         man_pub = parse_iso(entry.get("published"))
         man_mod = parse_iso(entry.get("modified"))
+    published = explicit_pub or man_pub
+    if not published:
+        published = git_published(trip_source_path(slug))
     fallback = parse_iso(created_at)
-    return _pair(explicit_pub or man_pub, explicit_mod or man_mod, fallback)
+    return _pair(published, explicit_mod or man_mod, fallback)
 
 
 def for_page(name):
@@ -219,9 +255,9 @@ def for_page_pair(name):
     """(published, modified) for a static page from the manifest; published may be None."""
     entry = (load_manifest().get("pages") or {}).get(name) or {}
     if not isinstance(entry, dict):
-        return None, None
+        entry = {}
     modified = parse_iso(entry.get("modified"))
-    published = parse_iso(entry.get("published"))
+    published = parse_iso(entry.get("published")) or git_published_for_page(name)
     if published and modified and published > modified:
         published = modified
     return published, modified
@@ -231,11 +267,16 @@ def programmatic_pair(kind, slug):
     """(published, modified) for a programmatic page, from the manifest."""
     entry = (load_manifest().get("programmatic") or {}).get(f"{kind}/{slug}") or {}
     if not isinstance(entry, dict):
-        return None, None
+        entry = {}
     modified = parse_iso(entry.get("modified"))
-    published = parse_iso(entry.get("published")) or modified
+    published = parse_iso(entry.get("published"))
+    if not published:
+        published = git_published(os.path.join(PROGRAMMATIC_DIR, kind, f"{slug}.json"))
+    published = published or modified
     if published and modified and published > modified:
         published = modified
+    if not modified:
+        modified = published
     return published, modified
 
 
