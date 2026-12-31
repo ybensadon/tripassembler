@@ -632,3 +632,43 @@
 @media print {
   .day-fold::details-content { content-visibility: visible; display: block; }
 }
+
+/* Button type on trip pages. Icon-only hearts and map zoom stay as they are. */
+.trip-page .btn,
+.trip-page .plan-own a,
+.ready-btn,
+.sheet-peek {
+  font-size: 18px;
+  min-height: 56px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+.day-tab,
+.make-mine,
+.day-toggle,
+.book-copy,
+.maps-link,
+.info-link,
+.trip-page .trip-actions .actions > button,
+.trip-page .share-wrap > button,
+.trip-page .actions button,
+.ready-close,
+.ready-email-row button,
+.map-toggle button {
+  font-size: 16px;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+.share-menu button {
+  min-height: 48px;
+  white-space: nowrap;
+}
+.share-menu .share-name { font-size: 16px; }
+.sheet-peek { width: 100%; }

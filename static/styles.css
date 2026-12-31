@@ -426,3 +426,20 @@ a.btn.header-new {
   .share-glyph svg { width: 32px; height: 32px; }
   .share-menu button { min-width: 76px; }
 }
+
+/* Button type for pages that still use the older stylesheet. */
+.btn:not(.header-new) {
+  font-size: 18px;
+  min-height: 56px;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+.actions button,
+.share-wrap > button,
+.share-menu button {
+  font-size: 16px;
+  min-height: 48px;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+.share-menu .share-name { font-size: 16px; }

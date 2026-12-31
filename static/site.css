@@ -1489,3 +1489,69 @@ body.site-page {
   .fs-results-head { flex-direction: column; }
   .fs-table th:nth-child(3), .fs-table td:nth-child(3) { display: none; }
 }
+
+/* Button type: larger labels, no wrap. Icon-only controls stay as they are. */
+.hp-submit,
+.fs-page .hp-submit,
+.btn-pill,
+a.btn:not(.header-new),
+.plan-own a,
+.site-page .plan-own a,
+.cta a.btn,
+a.tab-plan {
+  font-size: 18px;
+  min-height: 56px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+header.site-header a.btn.header-new,
+.site-menu-panel a.menu-plan {
+  font-size: 16px;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+button.chip,
+a.chip,
+.dest-chip,
+.guide-tabs a:not(.tab-plan),
+.tf-own-toggle,
+.fs-pax-more,
+.hp-pause {
+  font-size: 16px;
+  min-height: 48px;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+button.chip,
+a.chip,
+.dest-chip,
+.guide-tabs a:not(.tab-plan) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.dest-chip { height: auto; }
+.home-page .chip,
+.home-page .tf-block .chip,
+.fs-page .chip,
+.home-page .segment .chip {
+  font-size: 16px;
+  min-height: 48px;
+}
+.tf-own-toggle,
+.fs-pax-more,
+.hp-pause {
+  display: inline-flex;
+  align-items: center;
+}
+.hp-pause { font-size: 16px; }
+@media (max-width: 767px) {
+  .hp-pause { font-size: 16px; }
+}

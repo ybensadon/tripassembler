@@ -3025,7 +3025,7 @@ def plan_from_link(location):
     return (
         '<p class="plan-own"><a href="'
         + html.escape(href, quote=True)
-        + '">Planning from a specific city? Build your own trip</a></p>'
+        + '" aria-label="Planning from a specific city? Build your own trip">Plan trip</a></p>'
     )
 
 
@@ -3562,20 +3562,23 @@ _DETAIL_KEYS = ("budget", "who", "when", "interests")
 def _chip_buttons(field, options, selected, multi=False):
     chosen = {item for item in (selected or [])} if multi else ({selected} if selected else set())
     parts = []
-    for label, value in options:
+    for option in options:
+        label, value = option[0], option[1]
+        aria = option[2] if len(option) > 2 else ""
         on = "true" if value in chosen else "false"
         multi_attr = ' data-multi="1"' if multi else ""
+        aria_attr = f' aria-label="{html.escape(aria, quote=True)}"' if aria else ""
         parts.append(
             f'<button type="button" class="chip" data-field="{html.escape(field, quote=True)}"'
             f'{multi_attr} aria-pressed="{on}" data-label="{html.escape(label, quote=True)}" '
-            f'data-value="{html.escape(value, quote=True)}">'
+            f'data-value="{html.escape(value, quote=True)}"{aria_attr}>'
             f"{html.escape(label)}</button>"
         )
     return "".join(parts)
 
 
 def _known_values(options):
-    return {value.casefold() for _label, value in options}
+    return {option[1].casefold() for option in options}
 
 
 def _own_hidden(value, options):
@@ -3673,7 +3676,7 @@ def render_home(error="", values=None):
         "%%STYLE_CHIPS%%": _chip_buttons("trip_style", (
             ("One base", "one_base"),
             ("Several stops", "several_stops"),
-            ("Road trip from home", "road_trip_home"),
+            ("Road trip", "road_trip_home", "Road trip from home"),
         ), style),
         "%%INTEREST_CHIPS%%": _chip_buttons("interests", trip_form.INTEREST_CHIPS, [
             part.strip() for part in interests.split(",") if part.strip()
@@ -3691,7 +3694,8 @@ def render_home(error="", values=None):
         "%%DRIVE_HIDDEN%%": "" if road else " hidden",
         "%%DEST_SPAN%%": "c6" if road else "c12",
         "%%ORIGIN_DISABLED%%": "" if road else " disabled",
-        "%%SET_LABEL%%": "Remove set budget" if set_open else "Have a set budget?",
+        "%%SET_LABEL%%": "Clear budget" if set_open else "Set budget",
+        "%%SET_ARIA%%": "Remove set budget" if set_open else "Have a set budget?",
         "%%SET_EXPANDED%%": "true" if set_open else "false",
         "%%SET_HIDDEN%%": "" if set_open else " hidden",
         "%%CURRENCY_OPTIONS%%": "".join(currency_options),
@@ -3754,6 +3758,7 @@ BRAND_SVG = (
 # Home form anchor. Every Plan a trip link uses this, including on the home page.
 PLAN_HREF = "/#plan"
 PLAN_LABEL = "Plan a trip"
+HEADER_PLAN_LABEL = "Plan trip"
 NAV_ITEMS = (
     ("destinations", "Destinations", "/destinations"),
     ("flights", "Flights", "/flights"),
@@ -3789,11 +3794,11 @@ def site_header_html(home=False, active="", overlay=False):
         '    <a class="brand site-brand" href="/">' + BRAND_SVG + name + "</a>\n"
         '    <nav class="site-nav" aria-label="Main">'
         + "".join(links)
-        + f'<a class="btn header-new" href="{PLAN_HREF}">{PLAN_LABEL}</a></nav>\n'
+        + f'<a class="btn header-new" href="{PLAN_HREF}" aria-label="Plan a trip">{HEADER_PLAN_LABEL}</a></nav>\n'
         '    <details class="site-menu"><summary aria-label="Menu">' + _MENU_ICON + "</summary>"
         '<nav class="site-menu-panel" aria-label="Menu">'
         + "".join(menu)
-        + f'<a class="menu-plan" href="{PLAN_HREF}">{PLAN_LABEL}</a></nav></details>\n'
+        + f'<a class="menu-plan" href="{PLAN_HREF}" aria-label="Plan a trip">{HEADER_PLAN_LABEL}</a></nav></details>\n'
         "  </div>\n"
         "</header>"
     )
@@ -4573,7 +4578,7 @@ def render_simple(title, message):
         + esc(title)
         + "</h2><p>"
         + esc(message)
-        + '</p></div><a class="btn" href="/">Assemble a trip</a></div>'
+        + '</p></div><a class="btn" href="/" aria-label="Assemble a trip">Assemble trip</a></div>'
     )
     return page_shell(title + " | TripAssembler", body)
 
@@ -4617,7 +4622,7 @@ def render_assembling(job, job_id=""):
         )
         panel = ""
         recap = ""
-        actions = '<p class="btn-row"><a class="btn-pill btn-accent" href="/">Assemble a trip</a></p>'
+        actions = '<p class="btn-row"><a class="btn-pill btn-accent" href="/" aria-label="Assemble a trip">Assemble trip</a></p>'
         script = ""
         head_extra = "<noscript></noscript>"
         status = 404
@@ -4742,10 +4747,10 @@ PAGE_TEMPLATE = """
     {more_city_html}
     {related_html}
     <div class="actions">
-      <button type="button" data-action="print">Print / Save PDF</button>
+      <button type="button" data-action="print" aria-label="Print or save PDF">Print</button>
     </div>
     <div class="cta">
-      <a class='btn' href='/' style='width:auto;'>Assemble another trip</a>
+      <a class='btn' href='/' aria-label='Assemble another trip'>Assemble trip</a>
     </div>
   </div>
   {map_aside}
@@ -6774,7 +6779,7 @@ def render_not_found():
         "<h1>That page is <em>not here</em></h1>"
         "<p>The link does not match a trip we publish. Browse destinations, or open one of these current trips.</p>"
         '<div class="nf-actions">'
-        f'<a class="btn-pill btn-accent" href="{PLAN_HREF}">Assemble a trip →</a>'
+        f'<a class="btn-pill btn-accent" href="{PLAN_HREF}" aria-label="Assemble a trip">Assemble trip →</a>'
         '<a class="btn-pill btn-glass" href="/destinations">All destinations</a>'
         '<a class="btn-pill btn-glass" href="/about">About</a></div></div></section>'
         + grid
@@ -7550,7 +7555,7 @@ async def email_unsubscribe(t: str = ""):
     body = (
         '<section class="nf-hero"><div class="nf-copy"><p class="eyebrow">Email</p>'
         f"<h1>Unsubscribe</h1><p>{esc(message)}</p>"
-        f'<div class="nf-actions"><a class="btn-pill btn-accent" href="/">Back to TripAssembler</a></div>'
+        f'<div class="nf-actions"><a class="btn-pill btn-accent" href="/" aria-label="Back to TripAssembler">Homepage</a></div>'
         "</div></section>"
     )
     response = HTMLResponse(site_shell("Unsubscribe | TripAssembler", body, robots="noindex"))
@@ -8069,9 +8074,11 @@ def render_destinations_index():
     ]
     for key, label in city_guides.TAGS:
         if counts.get(key):
+            chip_label = city_guides.TAG_CHIP_LABELS.get(key, label)
+            aria = f' aria-label="{esc(label)}"' if chip_label != label else ""
             chips.append(
-                f'<button type="button" class="dest-chip" data-tag="{esc(key)}" aria-pressed="false">'
-                f"{esc(label)} <span>{counts[key]}</span></button>"
+                f'<button type="button" class="dest-chip" data-tag="{esc(key)}" aria-pressed="false"{aria}>'
+                f"{esc(chip_label)} <span>{counts[key]}</span></button>"
             )
     more = "".join(_more_card_html(bucket) for bucket in singles)
     more_html = ""
@@ -8396,20 +8403,25 @@ def render_destination_hub(token):
         + photo_credit_html(photo)
         + "</section>"
     )
-    tabs = [("trips", "Itineraries")]
+    tabs = [("trips", "Itineraries", "")]
     if paragraphs.get("when"):
-        tabs.append(("when", "When to go"))
+        tabs.append(("when", "Best time", "When to go"))
     if paragraphs.get("stay"):
-        tabs.append(("stay", "Where to stay"))
+        tabs.append(("stay", "Stays", "Where to stay"))
     if paragraphs.get("around") or paragraphs.get("cost"):
-        tabs.append(("around", "Getting around"))
+        tabs.append(("around", "Getting around", ""))
     if trip_seo.city_access(token):
-        tabs.append(("there", "Getting there"))
-    tabs.append(("nearby", "Nearby"))
+        tabs.append(("there", "Getting there", ""))
+    tabs.append(("nearby", "Nearby", ""))
     tabs_html = (
         '<nav class="guide-tabs" aria-label="On this page"><div class="wrap">'
-        + "".join(f'<a href="#{key}">{esc(label)}</a>' for key, label in tabs)
-        + _plan_anchor(plan_href, f"Plan a {esc(display)} trip", css="tab-plan", style="")
+        + "".join(
+            f'<a href="#{key}"'
+            + (f' aria-label="{esc(aria)}"' if aria else "")
+            + f">{esc(label)}</a>"
+            for key, label, aria in tabs
+        )
+        + _plan_anchor(plan_href, f"Plan {esc(display)}", css="tab-plan", style="", aria=f"Plan a {display} trip")
         + "</div></nav>"
     )
     word = _NUMBER_WORDS.get(count)
@@ -8640,7 +8652,7 @@ def render_about():
         "<p>Use the form on the home page. Your answers are sent as a trip request and come back as a new page "
         "with stays, a route, and a day-by-day plan. Treat it as a starting point and check current prices before you book. "
         "There is no account to create.</p>"
-        f'<p><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Assemble a trip →</a></p>'
+        f'<p><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff" aria-label="Assemble a trip">Assemble trip →</a></p>'
         '<p>How we handle the form, saved trips, and analytics is on the <a href="/privacy">privacy page</a>.</p>'
         "</section>"
         + who_behind_html()
@@ -8853,7 +8865,7 @@ def render_saved():
         + '<div class="saved-head-grid"><div><h1>Saved trips</h1>'
         '<p class="lede">A trip you save is kept in this browser only. No account, no sign-in.</p></div>'
         '<div class="saved-actions"><span class="pill" style="background:#fff;box-shadow:var(--ta-card)">🔒 On this device</span>'
-        f'<a class="btn-pill btn-ink" href="{PLAN_HREF}" style="color:#fff">Plan a new trip</a></div>'
+        f'<a class="btn-pill btn-ink" href="{PLAN_HREF}" style="color:#fff" aria-label="Plan a new trip">Plan trip</a></div>'
         "</div></div></section>"
         '<main class="saved-main"><div class="wrap">'
         '<p class="saved-status" id="savedStatus" aria-live="polite"></p>'
@@ -8863,7 +8875,7 @@ def render_saved():
         '<h2 id="saved-empty-title">Nothing saved yet</h2>'
         "<p>Tap <strong>♡ Save</strong> on any trip page and it shows up here, in this browser.</p>"
         '<div class="nf-actions"><a class="btn-pill btn-accent" href="/destinations" style="color:#fff">Browse destinations</a>'
-        f'<a class="btn-pill btn-ghost-light" href="{PLAN_HREF}">Assemble a trip</a></div></div>'
+        f'<a class="btn-pill btn-ghost-light" href="{PLAN_HREF}" aria-label="Assemble a trip">Assemble trip</a></div></div>'
         + empty_media
         + "</section>"
         '<noscript><p class="saved-note">Saved trips are read from this browser with JavaScript. '
@@ -8972,7 +8984,7 @@ def render_contact():
         "<p>TripAssembler turns a few real constraints into a day-by-day trip: "
         "how to get there, neighborhoods, a few places to stay, and a plan for the days. "
         "Treat a page as a starting point and check current prices before you book.</p>"
-        f'<p><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Assemble a trip →</a></p>'
+        f'<p><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff" aria-label="Assemble a trip">Assemble trip →</a></p>'
         "</section>"
     )
     aside = (
@@ -9539,8 +9551,13 @@ def _planner_page(path, title_tag, description, crumb, eyebrow, heading, lede, c
     url = BASE_URL + path
     published, modified = page_dates.for_page_pair(path.strip("/"))
     crumbs = [("Home", "/"), (crumb, "")]
+    plan_aria = {
+        "Plan trip →": "Plan my trip with AI",
+        "Build itinerary →": "Build my itinerary",
+    }.get(cta_label, "")
+    aria_attr = f' aria-label="{html.escape(plan_aria, quote=True)}"' if plan_aria else ""
     plan_button = (
-        f'<a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">'
+        f'<a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff"{aria_attr}>'
         f"{esc(cta_label)}</a>"
     )
     body = (
@@ -9651,7 +9668,7 @@ def render_ai_trip_planner():
         "AI Trip Planner for Fresh, Custom Trips",
         "Tell us where you want to go and what matters. "
         "Our AI trip planner builds a fresh, custom day-by-day trip around your answers.",
-        "Plan my trip with AI →",
+        "Plan trip →",
         "How the AI trip planner works",
         "Three short steps from a few constraints to a custom trip plan.",
         steps,
@@ -9716,7 +9733,7 @@ def render_itinerary_planner():
         "Trip Itinerary Planner for Day-by-Day Plans",
         "Build a trip itinerary day by day. Tell us your constraints, and the itinerary "
         "planner lays out each day, plus how to get there and where to stay.",
-        "Build my itinerary →",
+        "Build itinerary →",
         "How the itinerary planner works",
         "Three short steps from your trip details to a day-by-day itinerary.",
         steps,
@@ -10044,11 +10061,13 @@ def _pg_route_summary(page):
     )
 
 
-def _plan_anchor(href, label, css="btn-pill btn-accent", style="text-decoration:none;color:#fff"):
+def _plan_anchor(href, label, css="btn-pill btn-accent", style="text-decoration:none;color:#fff", aria=""):
     """Plan buttons point at /?when=&where= variants. nofollow keeps them out of the crawl."""
     rel = ' rel="nofollow"' if str(href or "").startswith("/?") else ""
     style_attr = f' style="{style}"' if style else ""
-    return f'<a class="{css}" href="{html.escape(href, quote=True)}"{rel}{style_attr}>{label}</a>'
+    aria_attr = f' aria-label="{html.escape(aria, quote=True)}"' if aria else ""
+    class_attr = f' class="{css}"' if css else ""
+    return f'<a{class_attr} href="{html.escape(href, quote=True)}"{rel}{style_attr}{aria_attr}>{label}</a>'
 
 
 TRIP_SEE_ALSO_LIMIT = 5
@@ -10182,8 +10201,8 @@ def render_programmatic_page(page):
     url = BASE_URL + page["path"]
     crumbs = programmatic.breadcrumbs(page)
     plan_href = pg_plan_href(page)
-    label = "Plan this road trip" if kind == "between" else "Plan this trip"
-    button = _plan_anchor(plan_href, f"{label} →")
+    plan_aria = "Plan this road trip" if kind == "between" else "Plan this trip"
+    button = _plan_anchor(plan_href, "Plan trip →", aria=plan_aria)
     related = programmatic.related(page)
     merged_hub = None
     if kind == "best-places" and programmatic.is_verified(page):
@@ -10416,7 +10435,7 @@ def render_programmatic_index(kind):
         + f'<p class="eyebrow">{esc(index_label)}</p>'
         + f"<h1>{esc(heading)}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
-        + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Plan a trip →</a></p>'
+        + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff" aria-label="Plan a trip">Plan trip →</a></p>'
         + "</div></section>"
         + '<div class="text-layout pg-index">'
         + '<article class="text-article"><section id="all">'
@@ -10558,7 +10577,7 @@ def render_pg_hub(hub, number=1):
         + f'<p class="eyebrow">{esc(PG_INDEX[kind][1])}</p>'
         + f"<h1>{esc(heading)}{esc(f' (page {number})') if number > 1 else ''}</h1>"
         + f'<p class="lede">{esc(lede)}</p>'
-        + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff">Plan a trip →</a></p>'
+        + f'<p class="planner-cta"><a class="btn-pill btn-accent" href="{PLAN_HREF}" style="text-decoration:none;color:#fff" aria-label="Plan a trip">Plan trip →</a></p>'
         + "</div></section>"
         + '<div class="text-layout pg-index">'
         + '<article class="text-article"><section id="all">'
@@ -10987,7 +11006,7 @@ def render_place_page(place):
     url = BASE_URL + place["path"]
     crumbs = programmatic.place_breadcrumbs(place)
     plan_href = place_plan_href(place)
-    button = _plan_anchor(plan_href, "Plan a trip here →")
+    button = _plan_anchor(plan_href, "Plan trip →", aria="Plan a trip here")
     mentions = programmatic.live_mentions(place)
     location = programmatic.place_location_line(place)
     where = programmatic.place_location_tail(place)
