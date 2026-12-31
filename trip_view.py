@@ -994,7 +994,7 @@ def _planned_as_html(assembly):
     )
 
 
-def hero_html(assembly, records, route, points, crumbs="", slug="", updated=""):
+def hero_html(assembly, records, route, points, crumbs="", slug="", updated="", created=""):
     title = _text((assembly or {}).get("title")) or "Your trip"
     summary = _text((assembly or {}).get("summary"))
     location = _text((assembly or {}).get("location"))
@@ -1015,7 +1015,7 @@ def hero_html(assembly, records, route, points, crumbs="", slug="", updated=""):
     location_html = ""
     if location:
         location_html = f'<p class="trip-location"><strong>Location:</strong> {esc(location)}</p>'
-    updated_html = page_dates.updated_line(updated, css="hero-updated") if updated else ""
+    created_html = page_dates.created_line(created, css="hero-updated") if created else ""
     planned_html = _planned_as_html(assembly)
     if photo:
         media = _img(photo, title or location or "Trip", eager=True)
@@ -1023,12 +1023,12 @@ def hero_html(assembly, records, route, points, crumbs="", slug="", updated=""):
         return (
             f'<section class="trip-hero has-photo">{media}'
             f'<div class="hero-shade"></div><div class="hero-copy">{crumbs}{kicker_html}'
-            f'<h1 class="trip-title">{esc(title)}</h1>{planned_html}{updated_html}{summary_html}{chip_row}{location_html}</div>'
+            f'<h1 class="trip-title">{esc(title)}</h1>{created_html}{planned_html}{summary_html}{chip_row}{location_html}</div>'
             f'{credit}</section>'
         )
     return (
         f'<section class="trip-hero no-photo"><div class="hero-copy">{crumbs}{kicker_html}'
-        f'<h1 class="trip-title">{esc(title)}</h1>{planned_html}{updated_html}{summary_html}{chip_row}{location_html}</div></section>'
+        f'<h1 class="trip-title">{esc(title)}</h1>{created_html}{planned_html}{summary_html}{chip_row}{location_html}</div></section>'
     )
 
 
