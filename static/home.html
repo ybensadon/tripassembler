@@ -39,7 +39,7 @@
     </h1>
     <p class="hp-lede">Your constraints, not a wish list. Pick a destination, tap what fits, and get a day-by-day plan built around your answers.</p>
   </div>
-  <button type="button" class="hp-pause" id="heroPause" aria-pressed="false" aria-controls="heroSlides" hidden>Pause photos</button>
+  <button type="button" class="hp-pause" id="heroPause" aria-pressed="false" aria-controls="heroSlides" aria-label="Pause photos" hidden>Pause</button>
 </section>
 
 <div class="hp-plan-wrap">
@@ -616,7 +616,8 @@
     pause.addEventListener("click", function () {
       paused = !paused;
       pause.setAttribute("aria-pressed", paused ? "true" : "false");
-      pause.textContent = paused ? "Play photos" : "Pause photos";
+      pause.textContent = paused ? "Play" : "Pause";
+      pause.setAttribute("aria-label", paused ? "Play photos" : "Pause photos");
     });
   }
 })();

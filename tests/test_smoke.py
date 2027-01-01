@@ -1245,7 +1245,7 @@ class SmokeTests(unittest.TestCase):
         legacy = self.client.get("/pages/amsterdam-canal-belt-walkable")
         self.assertEqual(legacy.status_code, 200)
         self.assertIn("Amsterdam", legacy.text)
-        self.assertIn("Assemble trip", legacy.text)
+        self.assertIn("Plan trip", legacy.text)
         self.assertNotIn('class="hero-photo"', legacy.text)
         self.assertNotIn("Suggested Itinerary", legacy.text)
         self.assertIn("<h2>Where to stay</h2>", legacy.text)

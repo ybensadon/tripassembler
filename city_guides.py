@@ -768,7 +768,7 @@ TAGS = (
     ("nature", "Nature"),
 )
 TAG_CHIP_LABELS = {
-    "two-bedrooms": "2BR",
+    "two-bedrooms": "2 bedrooms",
 }
 TAG_LABELS = dict(TAGS)
 
