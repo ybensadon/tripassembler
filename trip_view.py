@@ -365,7 +365,7 @@ def _img(photo, alt, eager=False):
         if srcset:
             display = raw_src
             if eager:
-                display = page_perf.unsplash_url(raw_src, 800, max(1, round(height * 800 / max(width, 1))))
+                display = page_perf.unsplash_url(raw_src, 800)
             src = _attr(display)
             srcset_html = (
                 f' srcset="{html.escape(srcset, quote=True)}" sizes="100vw"'

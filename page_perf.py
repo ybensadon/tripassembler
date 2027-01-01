@@ -307,7 +307,8 @@ def unsplash_url(url, width, height=None):
     query.setdefault("fit", "crop")
     query.setdefault("q", "75")
     query["w"] = str(int(width))
-    if height:
+    # Keep the original crop. Adding h= changes which part of the photo is shown.
+    if height and "h" in query:
         query["h"] = str(int(height))
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), parts.fragment))
 
@@ -412,7 +413,7 @@ def enhance_images(document):
             return tag
         # Prefer a smaller default src on large heroes; srcset still offers the crop.
         if width >= 1400:
-            mobile = unsplash_url(src, 800, max(1, round(height * 800 / width)) if height else None)
+            mobile = unsplash_url(src, 800)
             tag = _set_attr(tag, "src", mobile)
         tag = _set_attr(tag, "srcset", srcset)
         tag = _set_attr(tag, "sizes", sizes)
