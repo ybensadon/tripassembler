@@ -14,6 +14,7 @@ import trip_geo
 import trip_photos
 import page_dates
 import trip_seo
+import page_perf
 
 
 _PERIODS = (
@@ -357,8 +358,20 @@ def _img(photo, alt, eager=False):
     height = max(200, min(height, 1800))
     loading = "eager" if eager else "lazy"
     priority = ' fetchpriority="high"' if eager else ""
+    srcset_html = ""
+    raw_src = html.unescape(src)
+    if "images.unsplash.com" in raw_src:
+        srcset = page_perf.unsplash_srcset(raw_src, (800, 1200, 1600), height=height, base_width=width)
+        if srcset:
+            display = raw_src
+            if eager:
+                display = page_perf.unsplash_url(raw_src, 800, max(1, round(height * 800 / max(width, 1))))
+            src = _attr(display)
+            srcset_html = (
+                f' srcset="{html.escape(srcset, quote=True)}" sizes="100vw"'
+            )
     return (
-        f'<img src="{src}" width="{width}" height="{height}" alt="{esc(alt)}" '
+        f'<img src="{src}"{srcset_html} width="{width}" height="{height}" alt="{esc(alt)}" '
         f'loading="{loading}" decoding="async"{priority} '
         f'onerror="this.parentNode.classList.add(\'no-photo\');this.remove()">'
     )
@@ -1242,8 +1255,11 @@ _MAP_LOADER = r"""
       io.observe(el);
     }
   }
-  watch(document.querySelector(".trip-map"));
-  watch(document.getElementById("map-sheet"));
+  function arm() {
+    watch(document.querySelector(".trip-map"));
+    watch(document.getElementById("map-sheet"));
+    if (!("IntersectionObserver" in window)) start();
+  }
   var sheet = document.getElementById("map-sheet");
   var toggle = document.getElementById("sheet-toggle");
   if (sheet && toggle) {
@@ -1254,7 +1270,12 @@ _MAP_LOADER = r"""
       if (typeof window.__taResizeTripMaps === "function") window.__taResizeTripMaps();
     });
   }
-  if (!("IntersectionObserver" in window)) start();
+  function startWhenIdle() {
+    if ("requestIdleCallback" in window) requestIdleCallback(arm, { timeout: 2000 });
+    else setTimeout(arm, 1);
+  }
+  if (document.readyState === "complete") startWhenIdle();
+  else window.addEventListener("load", startWhenIdle);
 })();
 </script>
 """
