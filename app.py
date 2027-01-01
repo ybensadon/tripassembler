@@ -4708,7 +4708,6 @@ PAGE_TEMPLATE = """
 <link rel="stylesheet" href="{trip_css_href}" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="{trip_css_href}"></noscript>
 <link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
 {map_head}
 <script type="application/ld+json">{json_ld}</script>
 {breadcrumb_ld}
@@ -8362,21 +8361,7 @@ def _nearby_html(token, groups):
     return f'<div class="nearby" id="related-destinations">{"".join(tiles)}</div>'
 
 
-_DEST_HUB_HTML = {}
-
-
 def render_destination_hub(token):
-    stamp = int(time.time() // 300)
-    cached = _DEST_HUB_HTML.get(token)
-    if cached and cached[0] == stamp:
-        return cached[1]
-    html_out = _render_destination_hub(token)
-    if html_out:
-        _DEST_HUB_HTML[token] = (stamp, html_out)
-    return html_out
-
-
-def _render_destination_hub(token):
     groups = destination_groups()
     bucket = groups.get(token or "")
     if not bucket or not bucket.get("hub"):
