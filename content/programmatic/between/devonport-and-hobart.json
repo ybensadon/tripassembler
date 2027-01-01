@@ -1,0 +1,397 @@
+{
+ "best_season": "December to March is warmest. Winter is cold inland, and highland sections can be icy.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Hobart, Tasmania, Australia",
+  "label": "Hobart",
+  "lat": -42.88251,
+  "lon": 147.32812,
+  "name": "Hobart",
+  "osm": {
+   "id": 10632745,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Devonport, good stops are Latrobe, Deloraine, Westbury, Campbell Town, Ross and Oatlands. Latrobe comes first: a small town just south of Devonport.",
+   "question": "Where should I stop on the drive from Devonport to Hobart?"
+  },
+  {
+   "answer": "The most direct road route is about 280 km (174 mi), roughly 3 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 286 km (178 mi) and 3 h 50 min of driving.",
+   "question": "How long is the drive from Devonport to Hobart?"
+  },
+  {
+   "answer": "On this route, Campbell Town is the stop closest to halfway, about 154 km (96 mi) from Devonport by road.",
+   "question": "What is halfway between Devonport and Hobart?"
+  },
+  {
+   "answer": "Latrobe: A small town just south of Devonport. Deloraine: A Meander Valley town with a riverside centre. Westbury: A historic village west of Launceston.",
+   "question": "What is there to see between Devonport and Hobart?"
+  },
+  {
+   "answer": "December to March is warmest. Winter is cold inland, and highland sections can be icy.",
+   "question": "When is the best time to drive from Devonport to Hobart?"
+  },
+  {
+   "answer": "Yes. Start from Devonport, set Hobart as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Devonport to Hobart road trip?"
+  }
+ ],
+ "h1": "Road Trip from Devonport to Hobart",
+ "intro": "Devonport to Hobart crosses northern Tasmania and the Midlands, with river towns and historic villages on the way south.",
+ "kind": "between",
+ "meta_description": "Road Trip from Devonport to Hobart: Latrobe, Deloraine, Westbury and more. About 286 km with every stop, each leg mapped with drive times.",
+ "path": "/between/devonport-and-hobart",
+ "plan": {
+  "interests": "Road trip with stops: Latrobe, Deloraine, Westbury, Campbell Town",
+  "origin": "Devonport",
+  "travel_mode": "drive",
+  "where": "Hobart"
+ },
+ "primary_query": "road trip from devonport to hobart",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 279699,
+  "direct_duration_s": 12447,
+  "distance_m": 286397,
+  "duration_s": 13878,
+  "geometry": [
+   [
+    146.3612,
+    -41.18
+   ],
+   [
+    146.4005,
+    -41.2005
+   ],
+   [
+    146.4243,
+    -41.2298
+   ],
+   [
+    146.4106,
+    -41.2349
+   ],
+   [
+    146.4641,
+    -41.2488
+   ],
+   [
+    146.521,
+    -41.3051
+   ],
+   [
+    146.5638,
+    -41.4713
+   ],
+   [
+    146.6606,
+    -41.5247
+   ],
+   [
+    146.8325,
+    -41.5282
+   ],
+   [
+    146.8477,
+    -41.5153
+   ],
+   [
+    146.9829,
+    -41.5536
+   ],
+   [
+    147.0465,
+    -41.5339
+   ],
+   [
+    147.1083,
+    -41.5814
+   ],
+   [
+    147.1515,
+    -41.5766
+   ],
+   [
+    147.2116,
+    -41.5966
+   ],
+   [
+    147.2456,
+    -41.6588
+   ],
+   [
+    147.4464,
+    -41.8344
+   ],
+   [
+    147.4955,
+    -41.9284
+   ],
+   [
+    147.4929,
+    -42.0302
+   ],
+   [
+    147.3864,
+    -42.1799
+   ],
+   [
+    147.4108,
+    -42.2625
+   ],
+   [
+    147.3727,
+    -42.3018
+   ],
+   [
+    147.3446,
+    -42.3235
+   ],
+   [
+    147.3308,
+    -42.373
+   ],
+   [
+    147.2799,
+    -42.3899
+   ],
+   [
+    147.257,
+    -42.4409
+   ],
+   [
+    147.2063,
+    -42.4497
+   ],
+   [
+    147.1798,
+    -42.4796
+   ],
+   [
+    147.229,
+    -42.58
+   ],
+   [
+    147.2226,
+    -42.6296
+   ],
+   [
+    147.2783,
+    -42.6862
+   ],
+   [
+    147.2261,
+    -42.7487
+   ],
+   [
+    147.2517,
+    -42.8142
+   ],
+   [
+    147.3014,
+    -42.836
+   ],
+   [
+    147.3283,
+    -42.8826
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 10363,
+    "duration_s": 626,
+    "from": "Devonport",
+    "to": "Latrobe"
+   },
+   {
+    "distance_m": 43965,
+    "duration_s": 2090,
+    "from": "Latrobe",
+    "to": "Deloraine"
+   },
+   {
+    "distance_m": 15937,
+    "duration_s": 900,
+    "from": "Deloraine",
+    "to": "Westbury"
+   },
+   {
+    "distance_m": 83432,
+    "duration_s": 3780,
+    "from": "Westbury",
+    "to": "Campbell Town"
+   },
+   {
+    "distance_m": 12164,
+    "duration_s": 742,
+    "from": "Campbell Town",
+    "to": "Ross"
+   },
+   {
+    "distance_m": 36403,
+    "duration_s": 1654,
+    "from": "Ross",
+    "to": "Oatlands"
+   },
+   {
+    "distance_m": 84133,
+    "duration_s": 4085,
+    "from": "Oatlands",
+    "to": "Hobart"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "devonport-and-hobart",
+ "source_hash": "7fd514ddde331313",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Devonport, Tasmania, Australia",
+  "label": "Devonport",
+  "lat": -41.17976,
+  "lon": 146.3613,
+  "name": "Devonport",
+  "osm": {
+   "id": 10632642,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Tasmania",
+   "detour_m": 2553,
+   "geocoded_as": "Latrobe, Tasmania, Australia",
+   "lat": -41.23479,
+   "lon": 146.41002,
+   "name": "Latrobe",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 10586164,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town just south of Devonport."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 0,
+   "geocoded_as": "Deloraine, Tasmania, Australia",
+   "lat": -41.52509,
+   "lon": 146.65993,
+   "name": "Deloraine",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 10598716,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Meander Valley town with a riverside centre."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 1793,
+   "geocoded_as": "Westbury, Tasmania, 7303, Australia",
+   "lat": -41.52815,
+   "lon": 146.83252,
+   "name": "Westbury",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 10598712,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic village west of Launceston."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 353,
+   "geocoded_as": "Campbell Town, Tasmania, 7210, Australia",
+   "lat": -41.92842,
+   "lon": 147.49588,
+   "name": "Campbell Town",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 10604273,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Midlands town on the Heritage Highway."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 0,
+   "geocoded_as": "Ross, Tasmania, 7209, Australia",
+   "lat": -42.03017,
+   "lon": 147.49301,
+   "name": "Ross",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 10604251,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A stone-village stop on the Midlands Highway."
+  },
+  {
+   "area": "Tasmania",
+   "detour_m": 0,
+   "geocoded_as": "Oatlands, Tasmania, Australia",
+   "lat": -42.30187,
+   "lon": 147.37287,
+   "name": "Oatlands",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 10622291,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A historic Midlands town with sandstone buildings."
+  }
+ ],
+ "suggested_page": "devonport-to-hobart-road-trip",
+ "supporting_queries": [
+  "where to stop between devonport and hobart"
+ ],
+ "title": "Road Trip from Devonport to Hobart | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-01T22:31:23+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2027-01-01T22:31:29+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
