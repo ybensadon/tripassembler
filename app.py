@@ -7653,7 +7653,7 @@ def home_hubs():
 
 def _hero_srcset(item):
     return ", ".join(
-        f"{city_guides.photo_src(item, width)} {width}w" for width in (640, 800, 1400, 2000)
+        f"{city_guides.photo_src(item, width)} {width}w" for width in (480, 640, 824, 1280, 1650, 2000)
     )
 
 
@@ -7672,7 +7672,7 @@ def home_hero_html():
         display, country = hubs[token]
         place = f"{display}, {country}" if country and country.casefold() != display.casefold() else display
         first = not slides
-        src = html.escape(city_guides.photo_src(item, 800), quote=True)
+        src = html.escape(city_guides.photo_src(item, 824), quote=True)
         srcset = html.escape(_hero_srcset(item), quote=True)
         photo_alt = " ".join(str(item.get("alt") or "").split())
         if not photo_alt:
@@ -7805,14 +7805,14 @@ def photo_img_html(item, width, height, alt, eager=False, css=""):
     srcset = ""
     sizes = ""
     if int(width) > 200:
-        widths = (400, 800) if int(width) <= 900 else (800, 1400, 2000)
+        widths = (400, 640, 800) if int(width) <= 900 else (480, 640, 824, 1280, 1650, 2000)
         srcset_value = page_perf.unsplash_srcset(src, widths, height=height, base_width=width)
         if srcset_value:
             srcset = f' srcset="{html.escape(srcset_value, quote=True)}"'
             sizes_value = "100vw" if int(width) > 900 else "(max-width: 767px) 92vw, 400px"
             sizes = f' sizes="{sizes_value}"'
             if eager and int(width) >= 1400:
-                src = page_perf.unsplash_url(src, 800, max(1, round(int(height) * 800 / int(width))) if height else None)
+                src = page_perf.unsplash_url(src, 824, max(1, round(int(height) * 824 / int(width))) if height else None)
     return (
         f'<img src="{html.escape(src, quote=True)}"{srcset}{sizes} alt="{esc(alt or item.get("alt") or "")}" '
         f'width="{int(width)}" height="{int(height)}" {loading} decoding="async"{klass}>'
@@ -9852,8 +9852,13 @@ PG_MAP_SCRIPT = r"""<script id="pg-map-script">
     }
   }
   function startWhenIdle() {
-    if ("requestIdleCallback" in window) requestIdleCallback(arm, { timeout: 2000 });
-    else setTimeout(arm, 1);
+    var hero = document.querySelector('img[fetchpriority="high"]');
+    function go() {
+      if ("requestIdleCallback" in window) requestIdleCallback(arm, { timeout: 2000 });
+      else setTimeout(arm, 1);
+    }
+    if (hero && !hero.complete) hero.addEventListener("load", go, { once: true });
+    else go();
   }
   if (document.readyState === "complete") startWhenIdle();
   else window.addEventListener("load", startWhenIdle);

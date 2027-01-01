@@ -342,12 +342,12 @@ def hotlink(raw, width=1600, height=0):
     query = [(key, value) for key, value in parse_qsl(parsed.query, keep_blank_values=True)]
     have = {key for key, _value in query}
     extra = []
-    if "auto" not in have:
-        extra.append(("auto", "format"))
+    if "fm" not in have and "auto" not in have:
+        extra.append(("fm", "avif"))
     if "fit" not in have:
         extra.append(("fit", "crop"))
     if "q" not in have:
-        extra.append(("q", "75"))
+        extra.append(("q", "65"))
     if "w" not in have and width:
         extra.append(("w", str(int(width))))
     if height and "h" not in have:

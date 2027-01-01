@@ -361,11 +361,11 @@ def _img(photo, alt, eager=False):
     srcset_html = ""
     raw_src = html.unescape(src)
     if "images.unsplash.com" in raw_src:
-        srcset = page_perf.unsplash_srcset(raw_src, (800, 1200, 1600), height=height, base_width=width)
+        srcset = page_perf.unsplash_srcset(raw_src, (480, 640, 824, 1280, 1600), height=height, base_width=width)
         if srcset:
             display = raw_src
             if eager:
-                display = page_perf.unsplash_url(raw_src, 800)
+                display = page_perf.unsplash_url(raw_src, 824)
             src = _attr(display)
             srcset_html = (
                 f' srcset="{html.escape(srcset, quote=True)}" sizes="100vw"'
@@ -1271,8 +1271,13 @@ _MAP_LOADER = r"""
     });
   }
   function startWhenIdle() {
-    if ("requestIdleCallback" in window) requestIdleCallback(arm, { timeout: 2000 });
-    else setTimeout(arm, 1);
+    var hero = document.querySelector('img[fetchpriority="high"]');
+    function go() {
+      if ("requestIdleCallback" in window) requestIdleCallback(arm, { timeout: 2000 });
+      else setTimeout(arm, 1);
+    }
+    if (hero && !hero.complete) hero.addEventListener("load", go, { once: true });
+    else go();
   }
   if (document.readyState === "complete") startWhenIdle();
   else window.addEventListener("load", startWhenIdle);

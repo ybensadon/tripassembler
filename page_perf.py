@@ -127,6 +127,28 @@ CRITICAL_CSS = (
     ".hp-lede{margin:18px 0 0;max-width:560px;font-size:18px;line-height:1.6;color:rgba(255,255,255,.92)}"
     ".hp-plan-wrap{position:relative;z-index:5;max-width:1120px;margin:-108px auto 0;padding:0 24px}"
     ".hp-plan{background:#fff;border-radius:24px;padding:22px 24px 18px}"
+    ".hp-credit{position:absolute;right:24px;bottom:132px;z-index:3;border-radius:999px;padding:4px 10px;"
+    "background:rgba(0,0,0,.36);font-size:11px;line-height:1.3;color:rgba(255,255,255,.92)}"
+    ".hp-slide .hp-credit{opacity:0}"
+    ".hp-slide.is-on .hp-credit{opacity:1}"
+    ".hp-pause{position:absolute;left:max(32px,calc((100vw - 1320px)/2 + 32px));bottom:132px;z-index:3;"
+    "border:0;border-radius:999px;padding:4px 10px;background:rgba(0,0,0,.36);color:rgba(255,255,255,.92);"
+    "font:500 16px/1.3 Inter,\"Inter Fallback\",system-ui,sans-serif;min-height:48px;display:inline-flex;"
+    "align-items:center;box-sizing:border-box;white-space:nowrap;cursor:pointer}"
+    ".hp-pause[hidden]{display:none}"
+    ".hp-front{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}"
+    ".hp-field{position:relative;min-width:0}"
+    ".home-page .hp-field label{display:flex;align-items:center;gap:7px;margin:0 0 7px;"
+    "font:600 13.5px/1.3 Inter,\"Inter Fallback\",system-ui,sans-serif;color:#1C1A17}"
+    ".hp-field label svg{width:16px;height:16px;flex:none}"
+    ".home-page .hp-field input[type=text]{width:100%;box-sizing:border-box;border:1px solid #E7DFD2;"
+    "border-radius:12px;padding:12px 14px;background:#FBF8F3;color:#1C1A17;font:16px/1.3 Inter,\"Inter Fallback\",sans-serif}"
+    ".home-page .tf-q{margin:0;font:600 13.5px/1.3 Inter,\"Inter Fallback\",sans-serif;color:#1C1A17}"
+    ".home-page .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}"
+    ".home-page .chip{appearance:none;min-height:48px;border:1px solid #E7DFD2;border-radius:999px;"
+    "padding:5px 11px;background:#fff;color:#57524A;font:500 16px/1.2 Inter,\"Inter Fallback\",sans-serif;"
+    "display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}"
+    ".tf-own-toggle{display:inline-flex;align-items:center;min-height:48px;font-size:16px}"
     ".site-menu{display:none;position:relative}"
     ".site-menu>summary{list-style:none;width:36px;height:36px;border-radius:999px;display:grid;"
     "place-items:center;background:#fff;box-shadow:inset 0 0 0 1px #E7DFD2;color:#1C1A17}"
@@ -191,6 +213,9 @@ CRITICAL_CSS = (
     ".hp-lede{font-size:16px}"
     ".hp-plan-wrap{margin-top:-64px;padding:0 14px}"
     ".hp-plan{padding:18px 16px 16px;border-radius:20px}"
+    ".hp-credit{right:12px;bottom:82px;max-width:calc(100% - 120px);font-size:10px}"
+    ".hp-pause{left:12px;bottom:82px;font-size:16px}"
+    ".hp-front{grid-template-columns:1fr;gap:16px}"
     ".trip-hero.has-photo{height:auto;min-height:460px}"
     ".trip-hero .trip-title{font-size:36px}"
     ".trip-hero.has-photo .hero-copy{position:relative;inset:auto;height:auto;justify-content:flex-start;padding:20px 20px 28px}"
@@ -303,9 +328,10 @@ def unsplash_url(url, width, height=None):
     if "images.unsplash.com" not in (parts.netloc or ""):
         return raw
     query = dict(parse_qsl(parts.query, keep_blank_values=True))
-    query["auto"] = "format"
+    query.pop("auto", None)
+    query["fm"] = "avif"
     query.setdefault("fit", "crop")
-    query.setdefault("q", "75")
+    query["q"] = "65"
     query["w"] = str(int(width))
     # Keep the original crop. Adding h= changes which part of the photo is shown.
     if height and "h" in query:
@@ -403,17 +429,17 @@ def enhance_images(document):
             widths = (width,)
             sizes = f"{width}px"
         elif width and width <= 900:
-            widths = (400, 800)
+            widths = (400, 640, 800)
             sizes = "(max-width: 767px) 92vw, 400px"
         else:
-            widths = (800, 1400, 2000)
+            widths = (480, 640, 824, 1280, 1650, 2000)
             sizes = "100vw"
         srcset = unsplash_srcset(src, widths, height=height or None, base_width=width or None)
         if not srcset:
             return tag
         # Prefer a smaller default src on large heroes; srcset still offers the crop.
         if width >= 1400:
-            mobile = unsplash_url(src, 800)
+            mobile = unsplash_url(src, 824)
             tag = _set_attr(tag, "src", mobile)
         tag = _set_attr(tag, "srcset", srcset)
         tag = _set_attr(tag, "sizes", sizes)
@@ -450,8 +476,12 @@ def _preload_href(attrs):
                 except ValueError:
                     width = 0
             candidates.append((width, url))
-        # Mobile Lighthouse is ~412 CSS px at 1.75x, so an ~800px file is enough.
-        ranked = [item for item in candidates if item[0] >= 800] or candidates
+        # Prefer the same URL as the img src when it is already in the srcset.
+        for width, url in candidates:
+            if url == src:
+                return src
+        # Mobile viewport is about 412 CSS px. Cap DPR at 2, so ~824px is enough.
+        ranked = [item for item in candidates if item[0] >= 824] or candidates
         ranked.sort(key=lambda item: item[0] or 10**9)
         if ranked:
             return ranked[0][1]
@@ -471,6 +501,10 @@ def inject_lcp_preload(document):
     if attrs.get("sizes"):
         extra += f' imagesizes="{html.escape(attrs["sizes"], quote=True)}"'
     link = f'<link rel="preload" as="image" href="{href}"{extra} fetchpriority="high">\n'
+    # Start the LCP image before font preloads so it is not queued behind them.
+    marker = '<meta name="viewport" content="width=device-width, initial-scale=1.0">'
+    if marker in document:
+        return document.replace(marker, marker + "\n" + link, 1)
     return document.replace("</head>", link + "</head>", 1)
 
 
@@ -516,6 +550,56 @@ def _defer_publisher(document):
     return _PUBLISHER_RE.sub(deferred_publisher_script(), document)
 
 
+_LAZY_SCRIPT = """<script id="ta-lazy-images">
+(function () {
+  var imgs = document.querySelectorAll("img[data-defer-src]");
+  if (!imgs.length) return;
+  function show(img) {
+    if (img.getAttribute("data-defer-srcset")) img.srcset = img.getAttribute("data-defer-srcset");
+    img.src = img.getAttribute("data-defer-src");
+    img.removeAttribute("data-defer-src");
+    img.removeAttribute("data-defer-srcset");
+  }
+  if (!("IntersectionObserver" in window)) {
+    for (var i = 0; i < imgs.length; i++) show(imgs[i]);
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      io.unobserve(entry.target);
+      show(entry.target);
+    });
+  }, { rootMargin: "0px" });
+  for (var j = 0; j < imgs.length; j++) io.observe(imgs[j]);
+})();
+</script>"""
+
+
+def defer_lazy_images(document):
+    """Keep below-fold photos out of the first load. Layout size stays on the tag."""
+    if not document or "loading=\"lazy\"" not in document:
+        return document
+
+    def replacer(match):
+        tag = match.group(0)
+        attrs = _attrs(tag)
+        if attrs.get("loading") != "lazy" or attrs.get("fetchpriority") == "high":
+            return tag
+        src = attrs.get("src") or ""
+        if not src or src.startswith("data:"):
+            return tag
+        tag = re.sub(r'\ssrc="', ' data-defer-src="', tag, count=1)
+        if attrs.get("srcset"):
+            tag = re.sub(r'\ssrcset="', ' data-defer-srcset="', tag, count=1)
+        return tag
+
+    updated = _IMG_RE.sub(replacer, document)
+    if updated != document and 'id="ta-lazy-images"' not in updated and "</body>" in updated:
+        updated = updated.replace("</body>", _LAZY_SCRIPT + "\n</body>", 1)
+    return updated
+
+
 def optimize_html(document):
     """Apply font, CSS, image, and third-party loading fixes to one HTML document."""
     if not document or "</head>" not in document:
@@ -525,6 +609,7 @@ def optimize_html(document):
     document = _async_stylesheets(document)
     document = enhance_images(document)
     document = inject_lcp_preload(document)
+    document = defer_lazy_images(document)
     document = _defer_publisher(document)
     return document
 
