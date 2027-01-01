@@ -767,6 +767,9 @@ TAGS = (
     ("two-bedrooms", "Two bedrooms"),
     ("nature", "Nature"),
 )
+TAG_CHIP_LABELS = {
+    "two-bedrooms": "2 bedrooms",
+}
 TAG_LABELS = dict(TAGS)
 
 _NO_PETS = re.compile(r"no pets|leave the dog|without pets|pet-friendly search, unmet|a no from|not pet", re.I)

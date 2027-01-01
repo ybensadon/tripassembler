@@ -39,7 +39,7 @@
     </h1>
     <p class="hp-lede">Your constraints, not a wish list. Pick a destination, tap what fits, and get a day-by-day plan built around your answers.</p>
   </div>
-  <button type="button" class="hp-pause" id="heroPause" aria-pressed="false" aria-controls="heroSlides" hidden>Pause photos</button>
+  <button type="button" class="hp-pause" id="heroPause" aria-pressed="false" aria-controls="heroSlides" aria-label="Pause photos" hidden>Pause</button>
 </section>
 
 <div class="hp-plan-wrap">
@@ -68,7 +68,7 @@
       <div class="hp-field tf-block c6">
         <p class="tf-q" id="qLen">How long?</p>
         <div class="chips tf-answers" role="group" aria-labelledby="qLen">%%WHEN_CHIPS%%</div>
-        <button type="button" class="tf-own-toggle" aria-expanded="%%WHEN_EXPANDED%%" aria-controls="whenWrap">+ Or type your own</button>
+        <button type="button" class="tf-own-toggle" aria-expanded="%%WHEN_EXPANDED%%" aria-controls="whenWrap" aria-label="Or type your own">+ Custom</button>
         <div class="tf-own" id="whenWrap"%%WHEN_OWN_HIDDEN%%>
           <label class="tf-own-label" for="when">Or type your own</label>
           <input id="when" type="text" name="when" value="%%WHEN%%" placeholder="e.g. 5 nights, or June 10–15" autocomplete="off">
@@ -77,7 +77,7 @@
       <div class="hp-field tf-block c6">
         <p class="tf-q" id="qWho">Who’s coming?</p>
         <div class="chips tf-answers" role="group" aria-labelledby="qWho">%%WHO_CHIPS%%</div>
-        <button type="button" class="tf-own-toggle" aria-expanded="%%WHO_EXPANDED%%" aria-controls="whoWrap">+ Or type your own</button>
+        <button type="button" class="tf-own-toggle" aria-expanded="%%WHO_EXPANDED%%" aria-controls="whoWrap" aria-label="Or type your own">+ Custom</button>
         <div class="tf-own" id="whoWrap"%%WHO_OWN_HIDDEN%%>
           <label class="tf-own-label" for="who">Or type your own</label>
           <input id="who" type="text" name="who" value="%%WHO%%" placeholder="e.g. 2 adults and 1 child, 2 bedrooms" autocomplete="off">
@@ -98,7 +98,7 @@
       <div class="hp-field tf-block c8">
         <p class="tf-q" id="qInt">What matters to you? <span class="optional">pick any</span></p>
         <div class="chips tf-answers" role="group" aria-labelledby="qInt">%%INTEREST_CHIPS%%</div>
-        <button type="button" class="tf-own-toggle" aria-expanded="%%INTERESTS_EXPANDED%%" aria-controls="interestsWrap">+ Add something else</button>
+        <button type="button" class="tf-own-toggle" aria-expanded="%%INTERESTS_EXPANDED%%" aria-controls="interestsWrap" aria-label="Add something else">+ Add more</button>
         <div class="tf-own" id="interestsWrap"%%INTERESTS_OWN_HIDDEN%%>
           <label class="tf-own-label" for="interests">Add something else</label>
           <input id="interests" type="text" name="interests" value="%%INTERESTS%%" placeholder="e.g. temples, a day trip to Nara" autocomplete="off">
@@ -116,7 +116,7 @@
         <input type="hidden" name="spend_more" id="spend_more" value="%%SPEND%%">
       </div>
       <div class="hp-field tf-block c12 tf-setbudget-block">
-        <button type="button" class="tf-own-toggle tf-setbudget-toggle" id="setBudgetToggle" aria-expanded="%%SET_EXPANDED%%" aria-controls="setBudget">%%SET_LABEL%%</button>
+        <button type="button" class="tf-own-toggle tf-setbudget-toggle" id="setBudgetToggle" aria-expanded="%%SET_EXPANDED%%" aria-controls="setBudget" aria-label="%%SET_ARIA%%">%%SET_LABEL%%</button>
         <div class="tf-setbudget" id="setBudget"%%SET_HIDDEN%%>
           <div class="tf-grid tf-setbudget-grid">
             <div class="hp-field c3">
@@ -147,7 +147,7 @@
       <p class="tf-live %%SUMMARY_CLASS%%" id="tripSummary" role="status" aria-live="polite"%%SUMMARY_HIDDEN%%>%%SUMMARY%%</p>
       <div class="hp-actions">
         <a class="hp-example" href="/?example=1">Try an example</a>
-        <button type="submit" class="hp-submit">Assemble my trip <span aria-hidden="true">→</span></button>
+        <button type="submit" class="hp-submit" aria-label="Assemble my trip">Assemble trip <span aria-hidden="true">→</span></button>
       </div>
     </div>
   </form>
@@ -307,7 +307,8 @@
     if (!box || !btn) return;
     var open = !box.hidden;
     btn.setAttribute("aria-expanded", open ? "true" : "false");
-    btn.textContent = open ? "Remove set budget" : "Have a set budget?";
+    btn.textContent = open ? "Clear budget" : "Set budget";
+    btn.setAttribute("aria-label", open ? "Remove set budget" : "Have a set budget?");
   }
 
   function syncRoad(announce) {
@@ -615,7 +616,8 @@
     pause.addEventListener("click", function () {
       paused = !paused;
       pause.setAttribute("aria-pressed", paused ? "true" : "false");
-      pause.textContent = paused ? "Play photos" : "Pause photos";
+      pause.textContent = paused ? "Play" : "Pause";
+      pause.setAttribute("aria-label", paused ? "Play photos" : "Pause photos");
     });
   }
 })();

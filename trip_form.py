@@ -32,14 +32,14 @@ SPEND_LABELS = {
 WHEN_CHIPS = (
     ("A weekend", "2 nights"),
     ("3–4 nights", "3–4 nights"),
-    ("About a week", "7 nights"),
+    ("A week", "7 nights", "About a week"),
     ("2 weeks", "14 nights"),
 )
 WHO_CHIPS = (
     ("Solo", "Solo"),
     ("2 adults", "Couple"),
-    ("Family with kids", "Family with kids"),
-    ("Group of friends", "Group of friends"),
+    ("With kids", "Family with kids", "Family with kids"),
+    ("Friends", "Group of friends", "Group of friends"),
 )
 PACE_CHIPS = (
     ("Relaxed", "Relaxed pace"),
@@ -61,7 +61,7 @@ MUST_CHIPS = (
     ("Pet-friendly", "Pet-friendly"),
 )
 BUDGET_CHIPS = (
-    ("Keep it cheap", "cheap"),
+    ("Cheap", "cheap", "Keep it cheap"),
     ("Mid-range", "mid"),
     ("Comfortable", "comfortable"),
     ("Splurge", "splurge"),
@@ -219,9 +219,11 @@ def _who_label(who):
 
 def _when_label(when):
     text = _clean(when, 80)
-    for label, value in WHEN_CHIPS:
+    for option in WHEN_CHIPS:
+        value = option[1]
+        summary = option[2] if len(option) > 2 else option[0]
         if text.lower() == value.lower():
-            return label
+            return summary
     return text
 
 

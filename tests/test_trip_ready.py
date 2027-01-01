@@ -83,7 +83,8 @@ class ReadyToBookTest(unittest.TestCase):
         self.assertNotIn("haven't visited", html_out)
         self.assertNotIn("visits or tests", html_out)
         self.assertGreaterEqual(html_out.count('class="book-check"'), 3)
-        self.assertIn("Copy all links", html_out)
+        self.assertIn("Copy links", html_out)
+        self.assertIn('aria-label="Copy all links"', html_out)
         self.assertEqual(trip_ready.book_card_html([]), "")
 
     def test_page_has_ready_panel_book_tab_and_data(self):

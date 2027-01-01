@@ -335,6 +335,9 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("Family with kids", text)
         self.assertIn("Pet-friendly", text)
         self.assertIn("About a week", text)
+        self.assertIn(">Cheap</button>", text)
+        self.assertIn(">With kids</button>", text)
+        self.assertIn(">A week</button>", text)
         self.assertIn("Relaxed", text)
         self.assertIn("Try an example", text)
         self.assertIn("Need flights?", text)
@@ -473,6 +476,8 @@ class SmokeTests(unittest.TestCase):
         self.assertNotIn('name="flight_priority"', form)
         self.assertIn('id="driveStart" hidden', form)
         for chip in ("No car", "Private pool", "Family with kids", "Keep it cheap", "Road trip from home"):
+            self.assertIn(chip, form)
+        for chip in (">With kids</button>", ">Cheap</button>", ">Road trip</button>"):
             self.assertIn(chip, form)
         self.assertIn('id="tripSummary"', form)
         self.assertNotIn("0 of 6", form)
@@ -791,6 +796,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("CDG", paris.text)
         self.assertIn("RER B", paris.text)
         self.assertIn("Planning from a specific city? Build your own trip", paris.text)
+        self.assertIn(">Plan trip</a>", paris.text)
         deauville = self.client.get("/pages/deauville-beach-hotels.html")
         self.assertIn("Saint-Lazare", deauville.text)
         brighton = self.client.get("/pages/brighton-seafront-and-lanes-hotels.html")
@@ -1239,7 +1245,7 @@ class SmokeTests(unittest.TestCase):
         legacy = self.client.get("/pages/amsterdam-canal-belt-walkable")
         self.assertEqual(legacy.status_code, 200)
         self.assertIn("Amsterdam", legacy.text)
-        self.assertIn("Assemble another trip", legacy.text)
+        self.assertIn("Plan trip", legacy.text)
         self.assertNotIn('class="hero-photo"', legacy.text)
         self.assertNotIn("Suggested Itinerary", legacy.text)
         self.assertIn("<h2>Where to stay</h2>", legacy.text)
@@ -1915,7 +1921,8 @@ class SmokeTests(unittest.TestCase):
 
     def assert_new_trip_header(self, text):
         self.assertIn('class="btn header-new" href="/#plan"', text)
-        self.assertIn(">Plan a trip</a>", text)
+        self.assertIn(">Plan trip</a>", text)
+        self.assertIn('aria-label="Plan a trip"', text)
         self.assertIn("site-brand-mark", text)
         for href in ('href="/destinations"', 'href="/saved"', 'href="/about"'):
             self.assertIn(href, text.split("</header>", 1)[0])
@@ -2236,6 +2243,7 @@ class SmokeTests(unittest.TestCase):
             self.assert_heading_order(page.text, token)
             self.assertIn(f"Getting to {display}", page.text, token)
             self.assertIn("Planning from a specific city? Build your own trip", page.text, token)
+            self.assertIn(">Plan trip</a>", page.text, token)
             self.assertIn("#plan", page.text, token)
             self.assertNotIn("#origin", page.text, token)
             intro = self._guide_copy(page.text)
@@ -3173,7 +3181,7 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("<h3>Kiyomizu-dera</h3>", page)
         self.assertNotIn("<h3>Kiyomizu-dera, Kyoto, Japan</h3>", page)
         self.assertIn("query=Kiyomizu-dera,Kyoto,Japan", page)
-        self.assertIn('id="sheet-label">Map · Day ', page)
+        self.assertIn('id="sheet-label">Show map', page)
         self.assertNotIn('class="map-sheet is-open"', page)
         self.assertIn("map-pin", page)
         self.assertIn('"line-color": "#D2512B"', page)

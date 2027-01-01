@@ -27,7 +27,8 @@ CABIN_LABELS = {
 FLEX = ("exact", "1", "3", "7")
 FLEX_LABELS = {"exact": "Exact dates", "1": "± 1 day", "3": "± 3 days", "7": "± 1 week"}
 STOPS = ("any", "nonstop", "1")
-STOPS_LABELS = {"any": "Any", "nonstop": "Nonstop only", "1": "1 stop at most"}
+STOPS_LABELS = {"any": "Any", "nonstop": "Nonstop only", "1": "1 stop"}
+STOP_CHIP_ARIA = {"1": "1 stop at most"}
 STOPS_SUMMARY = {"any": "Any stops", "nonstop": "Nonstop only", "1": "1 stop at most"}
 _DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _PRICE_RE = re.compile(r"[$€£¥]|(\b\d[\d,]*(?:\.\d+)?\s*(?:usd|eur|gbp|dollars|euros|pounds)\b)", re.I)
@@ -250,9 +251,11 @@ def _chip_row(name, options, selected, label):
     buttons = []
     for value, text in options:
         on = "true" if value == selected else "false"
+        aria = STOP_CHIP_ARIA.get(value, "") if name == "stops" else ""
+        aria_attr = f' aria-label="{esc(aria)}"' if aria else ""
         buttons.append(
             f'<button type="button" class="chip" data-field="{esc(name)}" data-label="{esc(text)}" '
-            f'data-value="{esc(value)}" aria-pressed="{on}">{esc(text)}</button>'
+            f'data-value="{esc(value)}" aria-pressed="{on}"{aria_attr}>{esc(text)}</button>'
         )
     return f'<div class="chips" role="group" aria-label="{esc(label)}">{"".join(buttons)}</div>'
 
@@ -317,7 +320,7 @@ def form_html(state, errors, prefill_note=""):
         <output id="paxOut" aria-live="polite">{esc(_people_label(state))}</output>
         <button type="button" class="fs-step" id="paxPlus" aria-label="More adults">+</button>
       </div>
-      <button type="button" class="fs-pax-more" id="paxMore" aria-expanded="false" aria-controls="paxDetail">Adults, children, infants</button>
+      <button type="button" class="fs-pax-more" id="paxMore" aria-expanded="false" aria-controls="paxDetail" aria-label="Adults, children, infants">Passengers</button>
       <div id="paxDetail" class="fs-pax-detail" hidden>
         <label>Adults <input id="fsAdults" name="adults" type="number" min="1" max="9" value="{int(state.get("adults") or 1)}"></label>
         <label>Children <input id="fsChildren" name="children" type="number" min="0" max="9" value="{int(state.get("children") or 0)}"></label>
@@ -479,8 +482,8 @@ def results_html(state):
         "<h3>Compare flights and fares</h3>"
         "<p>TripAssembler doesn't show live fares or schedules. Open this search on Google Flights "
         "to see current flights, times, and prices.</p>"
-        f'<a class="hp-submit fs-out" href="{esc(url)}" target="_blank" rel="noopener noreferrer">'
-        'Search Google Flights <span aria-hidden="true">↗</span></a>'
+        f'<a class="hp-submit fs-out" href="{esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Search Google Flights">'
+        'Google Flights <span aria-hidden="true">↗</span></a>'
         f'<p class="hint">{esc(HANDOFF_NOTE)}</p>'
         "</div>"
     )

@@ -240,8 +240,8 @@ def book_card_html(items):
             )
         parts.append("</ul>")
     parts.append(
-        '<p class="book-tools"><button type="button" class="book-copy" data-book="copy-all">'
-        'Copy all links</button> <span class="book-status" role="status" aria-live="polite"></span></p>'
+        '<p class="book-tools"><button type="button" class="book-copy" data-book="copy-all" aria-label="Copy all links">'
+        'Copy links</button> <span class="book-status" role="status" aria-live="polite"></span></p>'
     )
     parts.append("</div>")
     return "".join(parts)
@@ -599,7 +599,7 @@ EMAIL_FORM_HTML = (
     '<div class="ready-email-row">'
     '<input id="ready-email-input" type="email" name="email" autocomplete="email" '
     'inputmode="email" placeholder="you@example.com" required>'
-    '<button type="submit">Email me this trip</button></div>'
+    '<button type="submit" aria-label="Email me this trip">Email trip</button></div>'
     '<label class="ready-consent"><input type="checkbox" name="consent" required> '
     "<span>Send me this one email with the trip link and booking list from info@tripassembler.com. "
     "No newsletter. Every email has an unsubscribe link.</span></label>"

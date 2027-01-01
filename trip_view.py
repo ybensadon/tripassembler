@@ -385,7 +385,7 @@ def _stop_html(stop, seq, encode_place):
     maps = _maps_href(stop.get("maps_label"), encode_place)
     maps_html = ""
     if maps:
-        maps_html = f'<a class="maps-link" href="{esc(maps)}">Open in Maps</a>'
+        maps_html = f'<a class="maps-link" href="{esc(maps)}" aria-label="Open in Maps">Open Maps</a>'
     heart = (
         '<button type="button" class="stop-heart" data-action="save" data-heart="1" '
         'aria-label="Save this trip">♡</button>'
@@ -1184,9 +1184,9 @@ def nav_html(assembly, actions_html):
     elif _text((assembly or {}).get("transport")):
         tabs.append('<a class="day-tab" href="#getting-around">Getting around</a>')
     if _has_tips_costs(assembly):
-        tabs.append('<a class="day-tab" href="#tips">Tips &amp; costs</a>')
+        tabs.append('<a class="day-tab" href="#tips" aria-label="Tips and costs">Tips</a>')
     mine = _plan_href((assembly or {}).get("location"))
-    mine_html = f'<a class="make-mine" href="{esc(mine)}">Make it mine</a>' if mine else ""
+    mine_html = f'<a class="make-mine" href="{esc(mine)}" aria-label="Make it mine">Make mine</a>' if mine else ""
     return (
         '<div class="trip-nav"><div class="trip-nav-inner">'
         f'<div class="trip-tabs">{"".join(tabs)}</div>'
@@ -1340,7 +1340,11 @@ window.__taInitTripMap = function () {
     var sub = document.getElementById("map-day-sub");
     if (sub) sub.textContent = dayLine.length + (dayLine.length === 1 ? " stop" : " stops");
     var sheetLabel = document.getElementById("sheet-label");
-    if (sheetLabel) sheetLabel.textContent = "Map · " + dayTitle();
+    if (sheetLabel) {
+      sheetLabel.textContent = "Show map";
+      var sheetToggle = document.getElementById("sheet-toggle");
+      if (sheetToggle) sheetToggle.setAttribute("aria-label", "Map for " + dayTitle());
+    }
   }
 
   function makeMap(id) {
@@ -1436,9 +1440,9 @@ def map_fragments(points, open_url, embed_url, route):
         first_day = next((point.get("day") for point in points if point.get("day")), 1)
         sheet = (
             '<div class="map-sheet" id="map-sheet"><div class="sheet-card">'
-            '<button type="button" class="sheet-peek" id="sheet-toggle" aria-expanded="false">'
+            f'<button type="button" class="sheet-peek" id="sheet-toggle" aria-expanded="false" aria-label="Map for Day {esc(first_day)}">'
             '<span class="sheet-grip" aria-hidden="true"></span>'
-            f'<span id="sheet-label">Map · Day {esc(first_day)}</span></button>'
+            '<span id="sheet-label">Show map</span></button>'
             f'<div class="sheet-body"><div class="sheet-map"><div id="trip-sheet-map" class="map-canvas"></div></div>{open_html}'
             "</div></div></div>"
         )
@@ -1457,9 +1461,9 @@ def map_fragments(points, open_url, embed_url, route):
         aside = f'<aside class="trip-map" aria-label="Trip map"><div class="map-frame">{frame}{open_html}</div></aside>'
         sheet = (
             '<div class="map-sheet" id="map-sheet"><div class="sheet-card">'
-            '<button type="button" class="sheet-peek" id="sheet-toggle" aria-expanded="false">'
+            '<button type="button" class="sheet-peek" id="sheet-toggle" aria-expanded="false" aria-label="Show map">'
             '<span class="sheet-grip" aria-hidden="true"></span>'
-            '<span id="sheet-label">Map</span></button>'
+            '<span id="sheet-label">Show map</span></button>'
             f'<div class="sheet-body"><div class="sheet-map">{frame}</div>{open_html}</div></div></div>'
             "<script>document.getElementById('sheet-toggle').addEventListener('click',function(){"
             "var sheet=document.getElementById('map-sheet');"
