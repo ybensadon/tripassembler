@@ -1,0 +1,175 @@
+{
+ "best_season": "November to March is the main southern trekking season. The desert north can be walked most of the year, with cold nights.",
+ "country": "Chile",
+ "country_codes": [
+  "cl"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Chile",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Torres del Paine, Cerro Castillo, Conguillio National Park, Villarrica, Pucon and Dientes de Navarino. Torres del Paine comes first: Patagonia's best-known park, with the W and O circuits.",
+   "question": "What are the best hikes in Chile?"
+  },
+  {
+   "answer": "November to March is the main southern trekking season. The desert north can be walked most of the year, with cold nights.",
+   "question": "When is the best time to visit Chile for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,843 km (1,145 mi) apart, between Conguillio National Park and Dientes de Navarino. Villarrica and Pucon are the closest pair, about 21 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Chile?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Chile plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Chile for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Chile",
+ "intro": "Chile's hiking runs from desert altiplano trails to lake-district volcanoes and Patagonian parks. These places cover the main walking areas.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Chile: Torres del Paine, Cerro Castillo, Conguillio National Park and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/chile-for-hikers",
+ "places": [
+  {
+   "area": "Magallanes and Chilean Antarctica Region",
+   "geocoded_as": "Torres del Paine National Park, Magallanes and Chilean Antarctica Region, Chile",
+   "lat": -51.04058,
+   "lon": -72.98453,
+   "name": "Torres del Paine",
+   "osm": {
+    "class": "boundary",
+    "id": 2622290,
+    "kind": "national_park",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "Patagonia's best-known park, with the W and O circuits."
+  },
+  {
+   "area": "Magallanes and Chilean Antarctica Region",
+   "geocoded_as": "Cerro Castillo, Torres del Paine, Provincia de Última Esperanza, Magallanes and Chilean Antarctica Region, Chile",
+   "lat": -51.25625,
+   "lon": -72.34469,
+   "name": "Cerro Castillo",
+   "osm": {
+    "class": "place",
+    "id": 1277118445,
+    "kind": "hamlet",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A Patagonian park south of Coyhaique with a multi-day trek."
+  },
+  {
+   "area": "Araucania Region",
+   "geocoded_as": "Conguillío National Park, Provincia de Cautín, Araucania Region, Chile",
+   "lat": -38.65509,
+   "lon": -71.68471,
+   "name": "Conguillio National Park",
+   "osm": {
+    "class": "leisure",
+    "id": 18454200,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "An Araucania park of araucaria forest and the Llaima volcano."
+  },
+  {
+   "area": "Araucania Region",
+   "geocoded_as": "Villarrica, Provincia de Cautín, Araucania Region, Chile",
+   "lat": -39.27809,
+   "lon": -72.22744,
+   "name": "Villarrica",
+   "osm": {
+    "class": "boundary",
+    "id": 1734921,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 4,
+   "why": "A lake town used as a base for volcano and forest walks."
+  },
+  {
+   "area": "Araucania Region",
+   "geocoded_as": "Pucón, Provincia de Cautín, Araucania Region, Chile",
+   "lat": -39.27312,
+   "lon": -71.97776,
+   "name": "Pucon",
+   "osm": {
+    "class": "boundary",
+    "id": 1734577,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A lake-district town for volcano climbs and national-park trails."
+  },
+  {
+   "area": "Magallanes and Chilean Antarctica Region",
+   "geocoded_as": "Paso de los Dientes, Cape Horn, Provincia de la Antártica Chilena, Magallanes and Chilean Antarctica Region, Chile",
+   "lat": -55.00546,
+   "lon": -67.66379,
+   "name": "Dientes de Navarino",
+   "osm": {
+    "class": "mountain_pass",
+    "id": 4512987138,
+    "kind": "yes",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A remote trek on Navarino Island near Puerto Williams."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Chile"
+ },
+ "primary_query": "best hikes in chile",
+ "query_source": "autocomplete",
+ "region": "Chile",
+ "rejected_candidates": [
+  {
+   "name": "Altos de Lircay",
+   "reason": "not a place (highway=residential)"
+  },
+  {
+   "name": "Radal Siete Tazas",
+   "reason": "not a place (highway=residential)"
+  }
+ ],
+ "selection_tier": "",
+ "slug": "chile-for-hikers",
+ "source_hash": "bd7b751d15d9d08d",
+ "suggested_page": "best-places-to-visit-in-chile-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in Chile | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-01T17:50:51+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -56.725,
+   -17.4983832,
+   -109.6795789,
+   -66.0753474
+  ],
+  "region_query": "Chile",
+  "status": "verified"
+ }
+}

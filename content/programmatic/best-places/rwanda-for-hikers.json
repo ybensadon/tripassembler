@@ -1,0 +1,175 @@
+{
+ "best_season": "June to September and December to February are drier for trails. March to May is the long rainy season.",
+ "country": "Rwanda",
+ "country_codes": [
+  "rw"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Rwanda",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Mount Bisoke, Mount Karisimbi, Mount Muhabura, Gishwati-Mukura National Park, Cyamudongo Forest and Mount Sabyinyo. Mount Bisoke comes first: a Virunga volcano with a crater-lake hike from the park edge.",
+   "question": "What are the best hikes in Rwanda?"
+  },
+  {
+   "answer": "June to September and December to February are drier for trails. March to May is the long rainy season.",
+   "question": "When is the best time to visit Rwanda for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 151 km (94 mi) apart, between Mount Muhabura and Cyamudongo Forest. Mount Bisoke and Mount Karisimbi are the closest pair, about 7 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Rwanda?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Rwanda plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Rwanda for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Rwanda",
+ "intro": "Rwanda's hiking includes volcano climbs, forest trails and lake-shore walks. These places cover the main walking areas.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Rwanda: Mount Bisoke, Mount Karisimbi, Mount Muhabura and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/rwanda-for-hikers",
+ "places": [
+  {
+   "area": "Northern Province",
+   "geocoded_as": "Mount Bisoke, Musanze District, Northern Province, Rwanda",
+   "lat": -1.4581,
+   "lon": 29.48532,
+   "name": "Mount Bisoke",
+   "osm": {
+    "class": "natural",
+    "id": 310987482,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "A Virunga volcano with a crater-lake hike from the park edge."
+  },
+  {
+   "area": "Northern Province",
+   "geocoded_as": "Mount Karisimbi, Musanze District, Northern Province, Rwanda",
+   "lat": -1.50615,
+   "lon": 29.45036,
+   "name": "Mount Karisimbi",
+   "osm": {
+    "class": "natural",
+    "id": 309204570,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "Rwanda's highest volcano, climbed as a longer trek."
+  },
+  {
+   "area": "Northern Province",
+   "geocoded_as": "Mount Muhabura, Gahunga, Burera District, Northern Province, Rwanda",
+   "lat": -1.38301,
+   "lon": 29.67791,
+   "name": "Mount Muhabura",
+   "osm": {
+    "class": "natural",
+    "id": 309205852,
+    "kind": "volcano",
+    "type": "node"
+   },
+   "rank": 3,
+   "why": "A steep Virunga peak on the Uganda border."
+  },
+  {
+   "area": "Western Province",
+   "geocoded_as": "Mukura Forest, Mukura, Rutsiro District, Western Province, Rwanda",
+   "lat": -1.99456,
+   "lon": 29.52058,
+   "name": "Gishwati-Mukura National Park",
+   "osm": {
+    "class": "natural",
+    "id": 1330595271,
+    "kind": "wood",
+    "type": "way"
+   },
+   "rank": 4,
+   "why": "A western forest park with walking trails."
+  },
+  {
+   "area": "Western Province",
+   "geocoded_as": "Cyamudongo Forest, Nkungu, Rusizi District, Western Province, Rwanda",
+   "lat": -2.55188,
+   "lon": 28.98818,
+   "name": "Cyamudongo Forest",
+   "osm": {
+    "class": "natural",
+    "id": 13359221,
+    "kind": "wood",
+    "type": "relation"
+   },
+   "rank": 5,
+   "why": "A small forest patch south of Nyungwe, used for shorter walks."
+  },
+  {
+   "area": "Northern Province",
+   "geocoded_as": "Mount Sabyinyo 3rd Peak, Musanze District, Northern Province, Rwanda",
+   "lat": -1.3878,
+   "lon": 29.59202,
+   "name": "Mount Sabyinyo",
+   "osm": {
+    "class": "natural",
+    "id": 3720014520,
+    "kind": "peak",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "A Virunga volcano with a ridge trail near the park headquarters."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Rwanda"
+ },
+ "primary_query": "best hikes in rwanda",
+ "query_source": "autocomplete",
+ "region": "Rwanda",
+ "rejected_candidates": [
+  {
+   "name": "Congo Nile Trail",
+   "reason": "not a place (highway=secondary)"
+  },
+  {
+   "name": "Mukura Forest",
+   "reason": "same OpenStreetMap place as an earlier item"
+  }
+ ],
+ "selection_tier": "",
+ "slug": "rwanda-for-hikers",
+ "source_hash": "709c8837d2cee65d",
+ "suggested_page": "best-places-to-visit-in-rwanda-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in Rwanda | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-01T17:44:50+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   -2.8397643,
+   -1.0474083,
+   28.861696,
+   30.8990738
+  ],
+  "region_query": "Rwanda",
+  "status": "verified"
+ }
+}
