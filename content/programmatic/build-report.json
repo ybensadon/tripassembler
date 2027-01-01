@@ -26,11 +26,12 @@
  "hotel_drops": {},
  "item_drops": {
   "detour": 120,
-  "name mismatch": 35,
-  "no geocoder result": 50,
+  "name mismatch": 36,
+  "no geocoder result": 51,
   "no road route": 2,
-  "not a place": 83,
-  "outside region bbox": 8
+  "not a place": 86,
+  "outside region bbox": 8,
+  "same openstreetmap": 1
  },
  "not_written": [
   "/best-places/argentina-in-december",
@@ -47,7 +48,7 @@
  "pages": {
   "best-places": {
    "unverified": 0,
-   "verified": 600
+   "verified": 610
   },
   "between": {
    "unverified": 8,
@@ -55,7 +56,7 @@
   },
   "where-to-stay": {
    "unverified": 0,
-   "verified": 70
+   "verified": 71
   }
  },
  "unknown_countries": []
