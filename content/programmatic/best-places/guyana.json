@@ -1,0 +1,195 @@
+{
+ "best_season": "February to April and August to November are relatively drier. Rain can fall in any month, especially in the interior.",
+ "country": "Guyana",
+ "country_codes": [
+  "gy"
+ ],
+ "criterion": "general",
+ "criterion_label": "",
+ "criterion_noun": "a first look",
+ "destination": "Guyana",
+ "faqs": [
+  {
+   "answer": "Our list ranks 8 places: Georgetown, Kaieteur Falls, Iwokrama, Bartica, Lethem, Shell Beach, Mahdia and New Amsterdam. Georgetown comes first: the capital, with wooden landmarks, a market and the seawall.",
+   "question": "Where to go in Guyana?"
+  },
+  {
+   "answer": "February to April and August to November are relatively drier. Rain can fall in any month, especially in the interior.",
+   "question": "When is the best time to visit Guyana?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 519 km (323 mi) apart, between Lethem and Shell Beach. Kaieteur Falls and Mahdia are the closest pair, about 39 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Guyana?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Guyana plan made for a first look, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Guyana?"
+  }
+ ],
+ "h1": "Where to Go in Guyana",
+ "intro": "Guyana pairs a coastal capital with rainforest, rivers and a few interior towns. These places cover the usual first stops.",
+ "kind": "best-places",
+ "meta_description": "Where to Go in Guyana: Georgetown, Kaieteur Falls, Iwokrama and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/guyana",
+ "places": [
+  {
+   "area": "Demerara-Mahaica",
+   "geocoded_as": "City of Georgetown, Demerara-Mahaica, Guyana",
+   "lat": 6.80326,
+   "lon": -58.14554,
+   "name": "Georgetown",
+   "osm": {
+    "class": "boundary",
+    "id": 11210397,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 1,
+   "why": "The capital, with wooden landmarks, a market and the seawall."
+  },
+  {
+   "area": "Potaro-Siparuni",
+   "geocoded_as": "Kaieteur Falls, Kaieteur, Rest of Region 8, Potaro-Siparuni, Guyana",
+   "lat": 5.17494,
+   "lon": -59.48065,
+   "name": "Kaieteur Falls",
+   "osm": {
+    "class": "waterway",
+    "id": 697380057,
+    "kind": "waterfall",
+    "type": "node"
+   },
+   "rank": 2,
+   "why": "A tall waterfall in the interior, reached by air or a long overland trip."
+  },
+  {
+   "area": "Potaro-Siparuni",
+   "geocoded_as": "Iwokrama Wilderness Reserve, Potaro-Siparuni, Guyana",
+   "lat": 4.48243,
+   "lon": -58.87185,
+   "name": "Iwokrama",
+   "osm": {
+    "class": "leisure",
+    "id": 16813621,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 3,
+   "why": "A rainforest reserve in central Guyana."
+  },
+  {
+   "area": "Cuyuni-Mazaruni",
+   "geocoded_as": "Bartica, Bartica East Central, Bartica, Cuyuni-Mazaruni, Guyana",
+   "lat": 6.40533,
+   "lon": -58.62143,
+   "name": "Bartica",
+   "osm": {
+    "class": "place",
+    "id": 726945706,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A river town at the confluence of the Essequibo, Cuyuni and Mazaruni."
+  },
+  {
+   "area": "Upper Takutu-Upper Essequibo",
+   "geocoded_as": "Lethem, Third Street, Ireng - Sawariwau, Upper Takutu-Upper Essequibo, Guyana",
+   "lat": 3.375,
+   "lon": -59.79587,
+   "name": "Lethem",
+   "osm": {
+    "class": "place",
+    "id": 343756782,
+    "kind": "city",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A Rupununi town near the Brazilian border."
+  },
+  {
+   "area": "Barima-Waini",
+   "geocoded_as": "Shell Beach Protected Area, Rest of Region 1, Barima-Waini, Guyana",
+   "lat": 8.00292,
+   "lon": -59.1772,
+   "name": "Shell Beach",
+   "osm": {
+    "class": "leisure",
+    "id": 16795756,
+    "kind": "nature_reserve",
+    "type": "relation"
+   },
+   "rank": 6,
+   "why": "A remote northwest beach used by nesting sea turtles."
+  },
+  {
+   "area": "Potaro-Siparuni",
+   "geocoded_as": "Mahdia, Mahdia - Kurubrong River - Mona Falls, Potaro-Siparuni, Guyana",
+   "lat": 5.28206,
+   "lon": -59.14953,
+   "name": "Mahdia",
+   "osm": {
+    "class": "place",
+    "id": 697397853,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 7,
+   "why": "An interior mining town used as a stop toward the rainforest."
+  },
+  {
+   "area": "East Berbice-Corentyne",
+   "geocoded_as": "New Amsterdam, East Berbice-Corentyne, Guyana",
+   "lat": 6.24264,
+   "lon": -57.51684,
+   "name": "New Amsterdam",
+   "osm": {
+    "class": "boundary",
+    "id": 11218359,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "rank": 8,
+   "why": "A Berbice river town east of Georgetown."
+  }
+ ],
+ "plan": {
+  "where": "Guyana"
+ },
+ "primary_query": "where to go in guyana",
+ "query_source": "autocomplete",
+ "region": "Guyana",
+ "rejected_candidates": [],
+ "selection_tier": "",
+ "slug": "guyana",
+ "source_hash": "8cc585f4c438c238",
+ "suggested_page": "best-places-to-visit-in-guyana",
+ "supporting_queries": [],
+ "title": "Where to Go in Guyana | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-01T17:03:33+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 8,
+  "reasons": [],
+  "region_bbox": [
+   1.1710017,
+   8.6038842,
+   -61.3827449,
+   -56.4689543
+  ],
+  "region_query": "Guyana",
+  "status": "verified"
+ }
+}

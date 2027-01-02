@@ -7698,13 +7698,31 @@ def home_hero_html():
         trip_photos.track_display(item)
         who = html.escape(city_guides.photographer_url(item), quote=True)
         site = html.escape(city_guides.unsplash_url(), quote=True)
+        pause = ""
+        if first:
+            pause = (
+                '<button type="button" class="hp-pause" id="heroPause" '
+                'aria-pressed="false" aria-controls="heroSlides" aria-label="Pause photos">'
+                '<svg class="hp-icon-pause" viewBox="0 0 12 12" width="12" height="12" '
+                'aria-hidden="true" focusable="false">'
+                '<rect x="2.1" y="1.4" width="2.7" height="9.2" rx="0.45" fill="currentColor"/>'
+                '<rect x="7.2" y="1.4" width="2.7" height="9.2" rx="0.45" fill="currentColor"/>'
+                "</svg>"
+                '<svg class="hp-icon-play" viewBox="0 0 12 12" width="12" height="12" '
+                'aria-hidden="true" focusable="false" hidden>'
+                '<path d="M3.1 1.6v8.8L10.5 6z" fill="currentColor"/>'
+                "</svg>"
+                "</button>"
+            )
         slides.append(
             f'<figure{state} data-place="{esc(display)}">{img}'
             '<figcaption class="hp-credit">'
+            f"{pause}"
+            '<span class="hp-credit-copy">'
             f'<a class="hp-credit-place" href="/destinations/{esc(token)}">{esc(display)}</a>'
             f' · Photo by <a href="{who}" target="_blank" rel="noopener">{esc(item.get("name"))}</a>'
             f' on <a href="{site}" target="_blank" rel="noopener">Unsplash</a>'
-            "</figcaption></figure>"
+            "</span></figcaption></figure>"
         )
     return "".join(slides)
 

@@ -1,0 +1,175 @@
+{
+ "best_season": "June to August is the hiking season, with long days. Trails can stay snowy into early summer.",
+ "country": "Greenland",
+ "country_codes": [
+  "gl"
+ ],
+ "criterion": "hiking",
+ "criterion_label": "for hiking",
+ "criterion_noun": "hikers",
+ "destination": "Greenland",
+ "faqs": [
+  {
+   "answer": "Our list ranks 6 places: Qeqertarsuaq, Kulusuk, Uunartoq, Igaliku, Narsarsuaq and Sisimiut hills. Qeqertarsuaq comes first: Disko Island's main town, with walks toward basalt mountains and glaciers.",
+   "question": "What are the best hikes in Greenland?"
+  },
+  {
+   "answer": "June to August is the hiking season, with long days. Trails can stay snowy into early summer.",
+   "question": "When is the best time to visit Greenland for hiking?"
+  },
+  {
+   "answer": "As the crow flies, the places on this list are at most 1,145 km (711 mi) apart, between Uunartoq and Igaliku. Igaliku and Narsarsuaq are the closest pair, about 19 km apart, so they fit well on the same day or two.",
+   "question": "How far apart are these places in Greenland?"
+  },
+  {
+   "answer": "Yes. Tell us where you are starting from, how many nights you have and one must-have, and our AI builds a fresh, custom Greenland plan made for hikers, with places to stay and each day laid out.",
+   "question": "Can TripAssembler plan a trip to Greenland for hiking?"
+  }
+ ],
+ "h1": "Best Hikes in Greenland",
+ "intro": "Greenland hiking is about fjord ridges, ice-edge walks and town trails. These places cover the main walking areas.",
+ "kind": "best-places",
+ "meta_description": "Best Hikes in Greenland: Qeqertarsuaq, Kulusuk, Uunartoq and more, with why each one fits, a map with every place, and when to go.",
+ "path": "/best-places/greenland-for-hikers",
+ "places": [
+  {
+   "area": "",
+   "geocoded_as": "Qeqertarsuaq, Qeqertalik, 3953, Greenland",
+   "lat": 69.24623,
+   "lon": -53.53537,
+   "name": "Qeqertarsuaq",
+   "osm": {
+    "class": "place",
+    "id": 996562205,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 1,
+   "why": "Disko Island's main town, with walks toward basalt mountains and glaciers."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Kulusuk Island, Kulusuk, Sermersooq, Greenland",
+   "lat": 65.55184,
+   "lon": -37.11688,
+   "name": "Kulusuk",
+   "osm": {
+    "class": "place",
+    "id": 11004953,
+    "kind": "island",
+    "type": "relation"
+   },
+   "rank": 2,
+   "why": "An east-coast island settlement with tundra walks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Uunartoq, Avannaata, Greenland",
+   "lat": 70.62667,
+   "lon": -54.42131,
+   "name": "Uunartoq",
+   "osm": {
+    "class": "waterway",
+    "id": 1465131914,
+    "kind": "river",
+    "type": "way"
+   },
+   "rank": 3,
+   "why": "A south Greenland island known for hot springs and coastal walks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Igaliku, Kujalleq, Greenland",
+   "lat": 60.98914,
+   "lon": -45.42104,
+   "name": "Igaliku",
+   "osm": {
+    "class": "place",
+    "id": 1928931258,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 4,
+   "why": "A south Greenland settlement with Norse ruins and farm tracks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Narsarsuaq, Kujalleq, 3923, Greenland",
+   "lat": 61.15555,
+   "lon": -45.42386,
+   "name": "Narsarsuaq",
+   "osm": {
+    "class": "place",
+    "id": 5118647850,
+    "kind": "village",
+    "type": "node"
+   },
+   "rank": 5,
+   "why": "A south Greenland hub with valley and glacier-view walks."
+  },
+  {
+   "area": "",
+   "geocoded_as": "Sisimiut, Qeqqata, 3911, Greenland",
+   "lat": 66.93719,
+   "lon": -53.66648,
+   "name": "Sisimiut hills",
+   "osm": {
+    "class": "place",
+    "id": 1913331768,
+    "kind": "town",
+    "type": "node"
+   },
+   "rank": 6,
+   "why": "The trailhead town for coastal and inland walks, including the Arctic Circle Trail."
+  }
+ ],
+ "plan": {
+  "interests": "hiking",
+  "where": "Greenland"
+ },
+ "primary_query": "best hikes in greenland",
+ "query_source": "autocomplete",
+ "region": "Greenland",
+ "rejected_candidates": [
+  {
+   "name": "Arctic Circle Trail",
+   "reason": "no geocoder result"
+  },
+  {
+   "name": "Lyngmark Glacier",
+   "reason": "name mismatch: Watsons Bay, Qeqertarsuaq, Qeqertalik, Greenland"
+  }
+ ],
+ "selection_tier": "",
+ "slug": "greenland-for-hikers",
+ "source_hash": "90a193985752a858",
+ "suggested_page": "best-places-to-visit-in-greenland-for-hikers",
+ "supporting_queries": [],
+ "title": "Best Hikes in Greenland | TripAssembler",
+ "verification": {
+  "checks": [
+   "geocoder result in an allowed country code",
+   "inside the region bounding box from the geocoder",
+   "result is a place, park or natural feature",
+   "result name matches the candidate"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-01T19:04:10+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_places": 4,
+  "place_count": 6,
+  "reasons": [],
+  "region_bbox": [
+   59.515387,
+   83.875172,
+   -74.1250416,
+   -10.0288759
+  ],
+  "region_query": "Greenland",
+  "status": "verified"
+ }
+}

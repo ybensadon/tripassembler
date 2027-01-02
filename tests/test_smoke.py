@@ -467,6 +467,42 @@ class SmokeTests(unittest.TestCase):
         self.assertIn("prefers-reduced-motion: reduce", text)
         self.assertIn("Assemble the <em>perfect</em> trip.", text)
 
+    def test_homepage_hero_pause_is_icon_before_credit(self):
+        text = self.client.get("/").text
+        hero = text.split('id="heroSlides"', 1)[1].split("</section>", 1)[0]
+        slides = re.findall(r"<figure\b.*?</figure>", hero, re.S)
+        self.assertGreaterEqual(len(slides), 1)
+        first = slides[0]
+        self.assertIn('id="heroPause"', first)
+        self.assertEqual(text.count('id="heroPause"'), 1)
+        button = re.search(r"<button\b[^>]*id=\"heroPause\"[^>]*>.*?</button>", first, re.S)
+        self.assertIsNotNone(button)
+        markup = button.group(0)
+        self.assertIn('type="button"', markup)
+        self.assertIn('aria-label="Pause photos"', markup)
+        self.assertIn('aria-pressed="false"', markup)
+        self.assertIn('aria-controls="heroSlides"', markup)
+        self.assertIn("<svg", markup)
+        self.assertIn("hp-icon-pause", markup)
+        self.assertIn("hp-icon-play", markup)
+        visible = re.sub(r"<[^>]+>", "", markup)
+        self.assertEqual(visible.strip(), "")
+        self.assertNotIn(">Pause<", markup)
+        self.assertNotIn(">Play<", markup)
+        credit = first.split('<figcaption class="hp-credit">', 1)[1]
+        self.assertLess(credit.index('id="heroPause"'), credit.index('class="hp-credit-copy"'))
+        self.assertLess(credit.index('id="heroPause"'), credit.index("Photo by"))
+        self.assertIn('pause.setAttribute("aria-label", paused ? "Play photos" : "Pause photos")', text)
+        self.assertIn('pause.setAttribute("aria-pressed", paused ? "true" : "false")', text)
+        self.assertIn('if (reduce)', text)
+        self.assertIn("paused = true", text)
+        css = self.client.get("/site.css").text
+        pause_rule = css.split(".hp-pause {", 1)[1].split("}", 1)[0]
+        self.assertIn("background: transparent", pause_rule)
+        self.assertIn("width: 24px", pause_rule)
+        self.assertIn("height: 24px", pause_rule)
+        self.assertNotIn("border-radius: 999px", pause_rule)
+
     def test_home_plan_card_layout(self):
         text = self.client.get("/").text
         form = text.split('<form id="plan"', 1)[1].split("</form>", 1)[0]

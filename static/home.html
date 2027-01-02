@@ -39,7 +39,6 @@
     </h1>
     <p class="hp-lede">Your constraints, not a wish list. Pick a destination, tap what fits, and get a day-by-day plan built around your answers.</p>
   </div>
-  <button type="button" class="hp-pause" id="heroPause" aria-pressed="false" aria-controls="heroSlides" aria-label="Pause photos" hidden>Pause</button>
 </section>
 
 <div class="hp-plan-wrap">
@@ -564,12 +563,27 @@
   var slides = box.querySelectorAll(".hp-slide");
   if (slides.length < 2) return;
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduce) return;
   var pause = document.getElementById("heroPause");
+  var pauseIcon = pause && pause.querySelector(".hp-icon-pause");
+  var playIcon = pause && pause.querySelector(".hp-icon-play");
   var index = 0;
   var timer = null;
   var paused = false;
   var HOLD = 6000;
+
+  function syncPause() {
+    if (!pause) return;
+    pause.setAttribute("aria-pressed", paused ? "true" : "false");
+    pause.setAttribute("aria-label", paused ? "Play photos" : "Pause photos");
+    if (pauseIcon) pauseIcon.hidden = paused;
+    if (playIcon) playIcon.hidden = !paused;
+  }
+
+  function dockPause() {
+    if (!pause) return;
+    var credit = slides[index].querySelector(".hp-credit");
+    if (credit && pause.parentNode !== credit) credit.insertBefore(pause, credit.firstChild);
+  }
 
   function load(slide) {
     var img = slide && slide.querySelector("img[data-src]");
@@ -596,6 +610,7 @@
     target.classList.add("is-on");
     target.removeAttribute("aria-hidden");
     index = next;
+    dockPause();
     load(slides[(index + 1) % slides.length]);
   }
 
@@ -609,6 +624,20 @@
     timer = setInterval(tick, HOLD);
   }
 
+  if (pause) {
+    pause.addEventListener("click", function () {
+      paused = !paused;
+      syncPause();
+      if (!paused && !timer) start();
+    });
+  }
+
+  if (reduce) {
+    paused = true;
+    syncPause();
+    return;
+  }
+
   function loadNext() {
     load(slides[1]);
   }
@@ -619,15 +648,6 @@
   if (document.readyState === "complete") armSlides();
   else window.addEventListener("load", armSlides);
   start();
-  if (pause) {
-    pause.hidden = false;
-    pause.addEventListener("click", function () {
-      paused = !paused;
-      pause.setAttribute("aria-pressed", paused ? "true" : "false");
-      pause.textContent = paused ? "Play" : "Pause";
-      pause.setAttribute("aria-label", paused ? "Play photos" : "Pause photos");
-    });
-  }
 })();
 </script>
 <script id="place-suggest-script">
