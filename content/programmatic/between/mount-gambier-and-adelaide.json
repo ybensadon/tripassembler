@@ -1,0 +1,329 @@
+{
+ "best_season": "October to April is warmer. Winter is cooler and wetter inland, and country roads can be foggy in the morning.",
+ "country": "Australia",
+ "country_codes": [
+  "au"
+ ],
+ "end": {
+  "country_code": "au",
+  "geocoded_as": "Adelaide, South Australia, Australia",
+  "label": "Adelaide",
+  "lat": -34.92818,
+  "lon": 138.59993,
+  "name": "Adelaide",
+  "osm": {
+   "id": 11381689,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Mount Gambier, good stops are Penola, Naracoorte, Keith, Coonalpyn, Tailem Bend and Murray Bridge. Penola comes first: a Coonawarra wine town north of Mount Gambier.",
+   "question": "What are the best stops between Mount Gambier and Adelaide?"
+  },
+  {
+   "answer": "The most direct road route is about 435 km (270 mi), roughly 5 h 15 min of driving without traffic or breaks. With every stop on this page it becomes about 441 km (274 mi) and 5 h 35 min of driving.",
+   "question": "How long is the drive from Mount Gambier to Adelaide?"
+  },
+  {
+   "answer": "On this route, Keith is the stop closest to halfway, about 211 km (131 mi) from Mount Gambier by road.",
+   "question": "What is halfway between Mount Gambier and Adelaide?"
+  },
+  {
+   "answer": "October to April is warmer. Winter is cooler and wetter inland, and country roads can be foggy in the morning.",
+   "question": "When is the best time to drive from Mount Gambier to Adelaide?"
+  },
+  {
+   "answer": "Yes. Start from Mount Gambier, set Adelaide as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Mount Gambier to Adelaide road trip?"
+  }
+ ],
+ "h1": "Where to Stop Between Mount Gambier and Adelaide",
+ "intro": "Mount Gambier to Adelaide runs through South Australian farmland and wine country, with small towns on the Dukes and Princes highways.",
+ "kind": "between",
+ "meta_description": "Where to Stop Between Mount Gambier and Adelaide: Penola, Naracoorte, Keith and more. About 441 km with every stop, each leg mapped with drive times.",
+ "path": "/between/mount-gambier-and-adelaide",
+ "plan": {
+  "interests": "Road trip with stops: Penola, Naracoorte, Keith, Coonalpyn",
+  "origin": "Mount Gambier",
+  "travel_mode": "drive",
+  "where": "Adelaide"
+ },
+ "primary_query": "where to stop between mount gambier and adelaide",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 434879,
+  "direct_duration_s": 19016,
+  "distance_m": 440905,
+  "duration_s": 20052,
+  "geometry": [
+   [
+    140.7843,
+    -37.8302
+   ],
+   [
+    140.8398,
+    -37.3768
+   ],
+   [
+    140.8545,
+    -37.2123
+   ],
+   [
+    140.7411,
+    -36.9571
+   ],
+   [
+    140.6228,
+    -36.7405
+   ],
+   [
+    140.3603,
+    -36.4792
+   ],
+   [
+    140.3527,
+    -36.0981
+   ],
+   [
+    140.2359,
+    -35.9655
+   ],
+   [
+    140.1238,
+    -35.9372
+   ],
+   [
+    139.8586,
+    -35.6967
+   ],
+   [
+    139.7679,
+    -35.5192
+   ],
+   [
+    139.615,
+    -35.4265
+   ],
+   [
+    139.4534,
+    -35.2529
+   ],
+   [
+    139.2634,
+    -35.1297
+   ],
+   [
+    139.1918,
+    -35.1523
+   ],
+   [
+    138.9925,
+    -35.1152
+   ],
+   [
+    138.9304,
+    -35.0591
+   ],
+   [
+    138.8395,
+    -35.0583
+   ],
+   [
+    138.6,
+    -34.9286
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 52172,
+    "duration_s": 2567,
+    "from": "Mount Gambier",
+    "to": "Penola"
+   },
+   {
+    "distance_m": 50138,
+    "duration_s": 2248,
+    "from": "Penola",
+    "to": "Naracoorte"
+   },
+   {
+    "distance_m": 108952,
+    "duration_s": 4681,
+    "from": "Naracoorte",
+    "to": "Keith"
+   },
+   {
+    "distance_m": 65378,
+    "duration_s": 2841,
+    "from": "Keith",
+    "to": "Coonalpyn"
+   },
+   {
+    "distance_m": 64420,
+    "duration_s": 2773,
+    "from": "Coonalpyn",
+    "to": "Tailem Bend"
+   },
+   {
+    "distance_m": 24680,
+    "duration_s": 1246,
+    "from": "Tailem Bend",
+    "to": "Murray Bridge"
+   },
+   {
+    "distance_m": 75165,
+    "duration_s": 3694,
+    "from": "Murray Bridge",
+    "to": "Adelaide"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "mount-gambier-and-adelaide",
+ "source_hash": "f9cb4dc169c74f84",
+ "start": {
+  "country_code": "au",
+  "geocoded_as": "Mount Gambier, South Australia, 5290, Australia",
+  "label": "Mount Gambier",
+  "lat": -37.83014,
+  "lon": 140.78426,
+  "name": "Mount Gambier",
+  "osm": {
+   "id": 3801000,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "South Australia",
+   "detour_m": 0,
+   "geocoded_as": "Penola, South Australia, 5277, Australia",
+   "lat": -37.37617,
+   "lon": 140.84042,
+   "name": "Penola",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 6704642,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Coonawarra wine town north of Mount Gambier."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 929,
+   "geocoded_as": "Naracoorte, South Australia, Australia",
+   "lat": -36.95753,
+   "lon": 140.74135,
+   "name": "Naracoorte",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 6714090,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A country town near the Naracoorte Caves."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 1046,
+   "geocoded_as": "Keith, South Australia, 5267, Australia",
+   "lat": -36.09842,
+   "lon": 140.35302,
+   "name": "Keith",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 6709001,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A highway town in the upper southeast."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 234,
+   "geocoded_as": "Coonalpyn, South Australia, 5265, Australia",
+   "lat": -35.69694,
+   "lon": 139.85876,
+   "name": "Coonalpyn",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 6701652,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A small town on the Dukes Highway."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 714,
+   "geocoded_as": "Tailem Bend, South Australia, 5260, Australia",
+   "lat": -35.25293,
+   "lon": 139.45338,
+   "name": "Tailem Bend",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 7071383,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Murray River town at the junction toward Adelaide."
+  },
+  {
+   "area": "South Australia",
+   "detour_m": 3218,
+   "geocoded_as": "Murray Bridge, South Australia, Australia",
+   "lat": -35.13095,
+   "lon": 139.26516,
+   "name": "Murray Bridge",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 7084881,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A river city on the last stretch into Adelaide."
+  }
+ ],
+ "suggested_page": "mount-gambier-to-adelaide-road-trip",
+ "supporting_queries": [
+  "drive from mount gambier to adelaide"
+ ],
+ "title": "Where to Stop Between Mount Gambier and Adelaide",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-01T22:26:49+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2027-01-01T22:26:55+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

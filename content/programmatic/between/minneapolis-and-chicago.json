@@ -1,0 +1,439 @@
+{
+ "best_season": "May to October is mildest. Winter driving can be icy, and lake-effect snow is possible near Chicago.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Chicago, South Chicago Township, Cook County, Illinois, United States",
+  "label": "Chicago",
+  "lat": 41.87556,
+  "lon": -87.62442,
+  "name": "Chicago",
+  "osm": {
+   "id": 122604,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Minneapolis, good stops are Rochester, La Crosse, Tomah, Wisconsin Dells, Madison and Rockford. Rochester comes first: a southern Minnesota city on the route toward Wisconsin.",
+   "question": "Where should I stop on the drive from Minneapolis to Chicago?"
+  },
+  {
+   "answer": "The most direct road route is about 658 km (409 mi), roughly 7 h 35 min of driving without traffic or breaks. With every stop on this page it becomes about 744 km (463 mi) and 9 h 45 min of driving.",
+   "question": "How long is the drive from Minneapolis to Chicago?"
+  },
+  {
+   "answer": "On this route, Wisconsin Dells is the stop closest to halfway, about 402 km (250 mi) from Minneapolis by road.",
+   "question": "What is halfway between Minneapolis and Chicago?"
+  },
+  {
+   "answer": "Rochester: A southern Minnesota city on the route toward Wisconsin. La Crosse: A Mississippi River city on the Wisconsin side. Tomah: A junction town in west-central Wisconsin.",
+   "question": "What is there to see between Minneapolis and Chicago?"
+  },
+  {
+   "answer": "May to October is mildest. Winter driving can be icy, and lake-effect snow is possible near Chicago.",
+   "question": "When is the best time to drive from Minneapolis to Chicago?"
+  },
+  {
+   "answer": "Yes. Start from Minneapolis, set Chicago as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Minneapolis to Chicago road trip?"
+  }
+ ],
+ "h1": "Road Trip from Minneapolis to Chicago",
+ "intro": "Minneapolis to Chicago crosses Wisconsin, with river towns, the Dells and Madison on the usual interstate route.",
+ "kind": "between",
+ "meta_description": "Road Trip from Minneapolis to Chicago: Rochester, La Crosse, Tomah and more. About 744 km with every stop, each leg mapped with drive times.",
+ "path": "/between/minneapolis-and-chicago",
+ "plan": {
+  "interests": "Road trip with stops: Rochester, La Crosse, Tomah, Wisconsin Dells",
+  "origin": "Minneapolis",
+  "travel_mode": "drive",
+  "where": "Chicago"
+ },
+ "primary_query": "road trip from minneapolis to chicago",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 658158,
+  "direct_duration_s": 27173,
+  "distance_m": 744451,
+  "duration_s": 35172,
+  "geometry": [
+   [
+    -93.2661,
+    44.9776
+   ],
+   [
+    -93.2019,
+    44.8976
+   ],
+   [
+    -93.0415,
+    44.8125
+   ],
+   [
+    -92.9943,
+    44.6029
+   ],
+   [
+    -92.91,
+    44.496
+   ],
+   [
+    -92.9263,
+    44.4063
+   ],
+   [
+    -92.8456,
+    44.4001
+   ],
+   [
+    -92.7082,
+    44.3225
+   ],
+   [
+    -92.6483,
+    44.2145
+   ],
+   [
+    -92.5315,
+    44.1517
+   ],
+   [
+    -92.463,
+    44.0235
+   ],
+   [
+    -92.3567,
+    43.9498
+   ],
+   [
+    -91.8693,
+    43.9306
+   ],
+   [
+    -91.6621,
+    43.9566
+   ],
+   [
+    -91.5593,
+    43.9102
+   ],
+   [
+    -91.4185,
+    43.9322
+   ],
+   [
+    -91.2513,
+    43.8122
+   ],
+   [
+    -91.2025,
+    43.8764
+   ],
+   [
+    -90.9609,
+    43.8889
+   ],
+   [
+    -90.7588,
+    43.9431
+   ],
+   [
+    -90.5923,
+    43.9393
+   ],
+   [
+    -90.504,
+    43.9786
+   ],
+   [
+    -90.4323,
+    43.9822
+   ],
+   [
+    -90.1626,
+    43.8906
+   ],
+   [
+    -89.7715,
+    43.626
+   ],
+   [
+    -89.8068,
+    43.6236
+   ],
+   [
+    -89.7982,
+    43.5725
+   ],
+   [
+    -89.4966,
+    43.4945
+   ],
+   [
+    -89.4498,
+    43.3251
+   ],
+   [
+    -89.3245,
+    43.1757
+   ],
+   [
+    -89.3247,
+    43.1169
+   ],
+   [
+    -89.3831,
+    43.0739
+   ],
+   [
+    -89.3695,
+    43.0425
+   ],
+   [
+    -89.2851,
+    43.0469
+   ],
+   [
+    -89.1362,
+    42.9904
+   ],
+   [
+    -89.0051,
+    42.7991
+   ],
+   [
+    -88.9754,
+    42.5189
+   ],
+   [
+    -89.0198,
+    42.4921
+   ],
+   [
+    -89.0117,
+    42.4008
+   ],
+   [
+    -89.0938,
+    42.2716
+   ],
+   [
+    -88.7842,
+    42.2331
+   ],
+   [
+    -88.313,
+    42.0715
+   ],
+   [
+    -88.0189,
+    42.0558
+   ],
+   [
+    -87.7831,
+    41.9818
+   ],
+   [
+    -87.6244,
+    41.8756
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 140376,
+    "duration_s": 6909,
+    "from": "Minneapolis",
+    "to": "Rochester"
+   },
+   {
+    "distance_m": 115064,
+    "duration_s": 5241,
+    "from": "Rochester",
+    "to": "La Crosse"
+   },
+   {
+    "distance_m": 70454,
+    "duration_s": 3292,
+    "from": "La Crosse",
+    "to": "Tomah"
+   },
+   {
+    "distance_m": 75916,
+    "duration_s": 3381,
+    "from": "Tomah",
+    "to": "Wisconsin Dells"
+   },
+   {
+    "distance_m": 89557,
+    "duration_s": 4436,
+    "from": "Wisconsin Dells",
+    "to": "Madison"
+   },
+   {
+    "distance_m": 115707,
+    "duration_s": 5506,
+    "from": "Madison",
+    "to": "Rockford"
+   },
+   {
+    "distance_m": 137376,
+    "duration_s": 6407,
+    "from": "Rockford",
+    "to": "Chicago"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "minneapolis-and-chicago",
+ "source_hash": "16499a846db44531",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Minneapolis, Hennepin County, Minnesota, United States",
+  "label": "Minneapolis",
+  "lat": 44.9773,
+  "lon": -93.26547,
+  "name": "Minneapolis",
+  "osm": {
+   "id": 136712,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Minnesota",
+   "detour_m": 41254,
+   "geocoded_as": "Rochester, Olmsted County, Minnesota, United States",
+   "lat": 44.02344,
+   "lon": -92.46302,
+   "name": "Rochester",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 137100,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A southern Minnesota city on the route toward Wisconsin."
+  },
+  {
+   "area": "Wisconsin",
+   "detour_m": 31701,
+   "geocoded_as": "La Crosse, La Crosse County, Wisconsin, United States",
+   "lat": 43.81228,
+   "lon": -91.25144,
+   "name": "La Crosse",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 251414,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Mississippi River city on the Wisconsin side."
+  },
+  {
+   "area": "Wisconsin",
+   "detour_m": 4136,
+   "geocoded_as": "Tomah, Monroe County, Wisconsin, 54660, United States",
+   "lat": 43.97858,
+   "lon": -90.50402,
+   "name": "Tomah",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 251430,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A junction town in west-central Wisconsin."
+  },
+  {
+   "area": "Wisconsin",
+   "detour_m": 5319,
+   "geocoded_as": "Wisconsin Dells, Columbia County, Wisconsin, 53965, United States",
+   "lat": 43.62562,
+   "lon": -89.77156,
+   "name": "Wisconsin Dells",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 251800,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A river town known for sandstone gorges and boat trips."
+  },
+  {
+   "area": "Wisconsin",
+   "detour_m": 11347,
+   "geocoded_as": "Madison, Dane County, Wisconsin, United States",
+   "lat": 43.07469,
+   "lon": -89.38417,
+   "name": "Madison",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 3352040,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "The Wisconsin capital, on an isthmus between two lakes."
+  },
+  {
+   "area": "Illinois",
+   "detour_m": 15730,
+   "geocoded_as": "Rockford, Rockford Township, Winnebago County, Illinois, United States",
+   "lat": 42.27139,
+   "lon": -89.09397,
+   "name": "Rockford",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 127020,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A northern Illinois city on the last stretch to Chicago."
+  }
+ ],
+ "suggested_page": "minneapolis-to-chicago-road-trip",
+ "supporting_queries": [
+  "scenic drive from minneapolis to chicago",
+  "places to stop between minneapolis and chicago",
+  "where to stop between minneapolis and chicago"
+ ],
+ "title": "Road Trip from Minneapolis to Chicago | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-01T23:00:13+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2027-01-01T23:00:16+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

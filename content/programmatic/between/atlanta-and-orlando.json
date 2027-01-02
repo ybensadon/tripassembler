@@ -1,0 +1,375 @@
+{
+ "best_season": "March to May and October to November are mild. Summer is hot and humid, with afternoon storms.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Orlando, Orange County, Florida, United States",
+  "label": "Orlando",
+  "lat": 28.54212,
+  "lon": -81.37905,
+  "name": "Orlando",
+  "osm": {
+   "id": 1128379,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Atlanta, good stops are Macon, Tifton, Valdosta, Lake City, Gainesville and Ocala. Macon comes first: a central Georgia city on I-75.",
+   "question": "What are the best stops between Atlanta and Orlando?"
+  },
+  {
+   "answer": "The most direct road route is about 705 km (438 mi), roughly 8 h of driving without traffic or breaks. With every stop on this page it becomes about 745 km (463 mi) and 9 h 05 min of driving.",
+   "question": "How long is the drive from Atlanta to Orlando?"
+  },
+  {
+   "answer": "On this route, Valdosta is the stop closest to halfway, about 381 km (237 mi) from Atlanta by road.",
+   "question": "What is halfway between Atlanta and Orlando?"
+  },
+  {
+   "answer": "Macon: A central Georgia city on I-75. Tifton: A south Georgia town on I-75. Valdosta: A city near the Florida line on I-75.",
+   "question": "What is there to see between Atlanta and Orlando?"
+  },
+  {
+   "answer": "March to May and October to November are mild. Summer is hot and humid, with afternoon storms.",
+   "question": "When is the best time to drive from Atlanta to Orlando?"
+  },
+  {
+   "answer": "Yes. Start from Atlanta, set Orlando as the destination, and our AI builds a fresh, custom road trip plan with stops, places to stay and each day laid out.",
+   "question": "Can TripAssembler plan my Atlanta to Orlando road trip?"
+  }
+ ],
+ "h1": "Stops Between Atlanta and Orlando",
+ "intro": "Atlanta to Orlando runs south on I-75 and I-10 or through central Georgia and north Florida, with river cities and college towns on the way.",
+ "kind": "between",
+ "meta_description": "Stops Between Atlanta and Orlando: Macon, Tifton, Valdosta and more. About 745 km with every stop, each leg mapped with drive times.",
+ "path": "/between/atlanta-and-orlando",
+ "plan": {
+  "interests": "Road trip with stops: Macon, Tifton, Valdosta, Lake City",
+  "origin": "Atlanta",
+  "travel_mode": "drive",
+  "where": "Orlando"
+ },
+ "primary_query": "stops between atlanta and orlando",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 704826,
+  "direct_duration_s": 28706,
+  "distance_m": 744918,
+  "duration_s": 32743,
+  "geometry": [
+   [
+    -84.3898,
+    33.7545
+   ],
+   [
+    -84.3915,
+    33.6005
+   ],
+   [
+    -84.2221,
+    33.4959
+   ],
+   [
+    -83.9948,
+    33.0854
+   ],
+   [
+    -83.6324,
+    32.8407
+   ],
+   [
+    -83.7446,
+    32.6746
+   ],
+   [
+    -83.7639,
+    32.038
+   ],
+   [
+    -83.7069,
+    31.8085
+   ],
+   [
+    -83.5678,
+    31.6153
+   ],
+   [
+    -83.5109,
+    31.4549
+   ],
+   [
+    -83.3608,
+    30.903
+   ],
+   [
+    -83.3177,
+    30.8175
+   ],
+   [
+    -83.2783,
+    30.8328
+   ],
+   [
+    -83.2744,
+    30.7503
+   ],
+   [
+    -83.1761,
+    30.6293
+   ],
+   [
+    -82.6395,
+    30.1894
+   ],
+   [
+    -82.6563,
+    30.1166
+   ],
+   [
+    -82.5038,
+    29.7632
+   ],
+   [
+    -82.4194,
+    29.658
+   ],
+   [
+    -82.325,
+    29.6519
+   ],
+   [
+    -82.3317,
+    29.5601
+   ],
+   [
+    -82.2225,
+    29.3582
+   ],
+   [
+    -82.1853,
+    29.1865
+   ],
+   [
+    -82.1401,
+    29.1872
+   ],
+   [
+    -82.1853,
+    29.1862
+   ],
+   [
+    -82.1851,
+    29.079
+   ],
+   [
+    -82.0845,
+    28.851
+   ],
+   [
+    -81.6812,
+    28.5602
+   ],
+   [
+    -81.379,
+    28.5421
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 135374,
+    "duration_s": 5886,
+    "from": "Atlanta",
+    "to": "Macon"
+   },
+   {
+    "distance_m": 166676,
+    "duration_s": 6880,
+    "from": "Macon",
+    "to": "Tifton"
+   },
+   {
+    "distance_m": 78564,
+    "duration_s": 3412,
+    "from": "Tifton",
+    "to": "Valdosta"
+   },
+   {
+    "distance_m": 100016,
+    "duration_s": 4428,
+    "from": "Valdosta",
+    "to": "Lake City"
+   },
+   {
+    "distance_m": 74965,
+    "duration_s": 3656,
+    "from": "Lake City",
+    "to": "Gainesville"
+   },
+   {
+    "distance_m": 61530,
+    "duration_s": 2979,
+    "from": "Gainesville",
+    "to": "Ocala"
+   },
+   {
+    "distance_m": 127792,
+    "duration_s": 5502,
+    "from": "Ocala",
+    "to": "Orlando"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "atlanta-and-orlando",
+ "source_hash": "42e09708a6ac70a7",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Atlanta, Fulton County, Georgia, United States",
+  "label": "Atlanta",
+  "lat": 33.75447,
+  "lon": -84.38982,
+  "name": "Atlanta",
+  "osm": {
+   "id": 119557,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Georgia",
+   "detour_m": 11729,
+   "geocoded_as": "Macon, Bibb County, Georgia, United States",
+   "lat": 32.84069,
+   "lon": -83.6324,
+   "name": "Macon",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 119694,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A central Georgia city on I-75."
+  },
+  {
+   "area": "Georgia",
+   "detour_m": 1309,
+   "geocoded_as": "Tifton, Tift County, Georgia, 31794, United States",
+   "lat": 31.45497,
+   "lon": -83.51083,
+   "name": "Tifton",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 119766,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A south Georgia town on I-75."
+  },
+  {
+   "area": "Georgia",
+   "detour_m": 5502,
+   "geocoded_as": "Valdosta, Lowndes County, Georgia, United States",
+   "lat": 30.8327,
+   "lon": -83.27849,
+   "name": "Valdosta",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 119603,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city near the Florida line on I-75."
+  },
+  {
+   "area": "Florida",
+   "detour_m": 4364,
+   "geocoded_as": "Lake City, Columbia County, Florida, 32056, United States",
+   "lat": 30.18943,
+   "lon": -82.63948,
+   "name": "Lake City",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 118877,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A north Florida junction town."
+  },
+  {
+   "area": "Florida",
+   "detour_m": 8090,
+   "geocoded_as": "Gainesville, Alachua County, Florida, United States",
+   "lat": 29.65197,
+   "lon": -82.32498,
+   "name": "Gainesville",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 118870,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A university city in north-central Florida."
+  },
+  {
+   "area": "Florida",
+   "detour_m": 9097,
+   "geocoded_as": "Ocala, Marion County, Florida, United States",
+   "lat": 29.1872,
+   "lon": -82.14009,
+   "name": "Ocala",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 119060,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city north of Orlando, known for horse country."
+  }
+ ],
+ "suggested_page": "atlanta-to-orlando-road-trip",
+ "supporting_queries": [
+  "best stops between atlanta and orlando",
+  "places to stop between atlanta and orlando",
+  "where to stop between atlanta and orlando"
+ ],
+ "title": "Stops Between Atlanta and Orlando | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-01T22:55:01+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2027-01-01T22:51:06+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}

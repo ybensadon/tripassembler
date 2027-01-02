@@ -1,0 +1,403 @@
+{
+ "best_season": "May to October is mildest. Winter brings lake-effect snow, especially near the Great Lakes.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Chicago, South Chicago Township, Cook County, Illinois, United States",
+  "label": "Chicago",
+  "lat": 41.87556,
+  "lon": -87.62442,
+  "name": "Chicago",
+  "osm": {
+   "id": 122604,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Cleveland, good stops are Sandusky, Toledo, Elkhart, South Bend, Michigan City and Gary. Sandusky comes first: a Lake Erie city west of Cleveland.",
+   "question": "What are the best stops between Cleveland and Chicago?"
+  },
+  {
+   "answer": "The most direct road route is about 554 km (344 mi), roughly 6 h 25 min of driving without traffic or breaks. With every stop on this page it becomes about 634 km (394 mi) and 8 h 30 min of driving.",
+   "question": "How long is the drive from Cleveland to Chicago?"
+  },
+  {
+   "answer": "On this route, Toledo is the stop closest to halfway, about 211 km (131 mi) from Cleveland by road.",
+   "question": "What is halfway between Cleveland and Chicago?"
+  },
+  {
+   "answer": "Pick two or three of the stops above, then use the form to add your dates and one must-have. Our AI turns the route from Cleveland to Chicago into a fresh, custom day-by-day plan with places to stay.",
+   "question": "How do I plan a Cleveland to Chicago road trip?"
+  },
+  {
+   "answer": "Sandusky: A Lake Erie city west of Cleveland. Toledo: A northwest Ohio city near the Michigan line. Elkhart: A northern Indiana city on the toll road.",
+   "question": "What is there to see between Cleveland and Chicago?"
+  },
+  {
+   "answer": "May to October is mildest. Winter brings lake-effect snow, especially near the Great Lakes.",
+   "question": "When is the best time to drive from Cleveland to Chicago?"
+  }
+ ],
+ "h1": "Stops Between Cleveland and Chicago",
+ "intro": "Cleveland to Chicago follows the Ohio Turnpike and Indiana Toll Road, with lake cities and industrial towns along the way.",
+ "kind": "between",
+ "meta_description": "Stops Between Cleveland and Chicago: Sandusky, Toledo, Elkhart and more. About 634 km with every stop, each leg mapped with drive times.",
+ "path": "/between/cleveland-and-chicago",
+ "plan": {
+  "interests": "Road trip with stops: Sandusky, Toledo, Elkhart, South Bend",
+  "origin": "Cleveland",
+  "travel_mode": "drive",
+  "where": "Chicago"
+ },
+ "primary_query": "stops between cleveland and chicago",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 553984,
+  "direct_duration_s": 23207,
+  "distance_m": 633612,
+  "duration_s": 30586,
+  "geometry": [
+   [
+    -81.6929,
+    41.5001
+   ],
+   [
+    -81.6947,
+    41.4747
+   ],
+   [
+    -81.7627,
+    41.4674
+   ],
+   [
+    -82.0514,
+    41.4646
+   ],
+   [
+    -82.1053,
+    41.4059
+   ],
+   [
+    -82.3719,
+    41.3345
+   ],
+   [
+    -82.6169,
+    41.3231
+   ],
+   [
+    -83.1107,
+    41.4025
+   ],
+   [
+    -83.165,
+    41.3604
+   ],
+   [
+    -83.1542,
+    41.2952
+   ],
+   [
+    -83.1575,
+    41.3673
+   ],
+   [
+    -83.4624,
+    41.4918
+   ],
+   [
+    -83.4775,
+    41.6277
+   ],
+   [
+    -83.5378,
+    41.6529
+   ],
+   [
+    -83.6665,
+    41.5902
+   ],
+   [
+    -84.3428,
+    41.5876
+   ],
+   [
+    -84.8138,
+    41.6286
+   ],
+   [
+    -85.0265,
+    41.7474
+   ],
+   [
+    -85.6447,
+    41.7542
+   ],
+   [
+    -85.7952,
+    41.7391
+   ],
+   [
+    -85.8594,
+    41.6013
+   ],
+   [
+    -85.9424,
+    41.6534
+   ],
+   [
+    -86.0526,
+    41.6164
+   ],
+   [
+    -86.2083,
+    41.6249
+   ],
+   [
+    -86.25,
+    41.6832
+   ],
+   [
+    -86.2562,
+    41.7236
+   ],
+   [
+    -86.457,
+    41.756
+   ],
+   [
+    -86.731,
+    41.6669
+   ],
+   [
+    -86.895,
+    41.7076
+   ],
+   [
+    -86.8968,
+    41.6589
+   ],
+   [
+    -87.0975,
+    41.6081
+   ],
+   [
+    -87.3371,
+    41.6021
+   ],
+   [
+    -87.4886,
+    41.617
+   ],
+   [
+    -87.5244,
+    41.7031
+   ],
+   [
+    -87.6305,
+    41.7785
+   ],
+   [
+    -87.6244,
+    41.8756
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 147885,
+    "duration_s": 6709,
+    "from": "Cleveland",
+    "to": "Sandusky"
+   },
+   {
+    "distance_m": 62754,
+    "duration_s": 3200,
+    "from": "Sandusky",
+    "to": "Toledo"
+   },
+   {
+    "distance_m": 220651,
+    "duration_s": 9821,
+    "from": "Toledo",
+    "to": "Elkhart"
+   },
+   {
+    "distance_m": 42429,
+    "duration_s": 2626,
+    "from": "Elkhart",
+    "to": "South Bend"
+   },
+   {
+    "distance_m": 65055,
+    "duration_s": 3262,
+    "from": "South Bend",
+    "to": "Michigan City"
+   },
+   {
+    "distance_m": 47098,
+    "duration_s": 2362,
+    "from": "Michigan City",
+    "to": "Gary"
+   },
+   {
+    "distance_m": 47740,
+    "duration_s": 2607,
+    "from": "Gary",
+    "to": "Chicago"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "cleveland-and-chicago",
+ "source_hash": "83682735847d9f96",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Cleveland, Cuyahoga County, Ohio, United States",
+  "label": "Cleveland",
+  "lat": 41.49966,
+  "lon": -81.69368,
+  "name": "Cleveland",
+  "osm": {
+   "id": 182130,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Ohio",
+   "detour_m": 31139,
+   "geocoded_as": "Sandusky County, Ohio, United States",
+   "lat": 41.29516,
+   "lon": -83.15554,
+   "name": "Sandusky",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 911303,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Lake Erie city west of Cleveland."
+  },
+  {
+   "area": "Ohio",
+   "detour_m": 16196,
+   "geocoded_as": "Toledo, Lucas County, Ohio, United States",
+   "lat": 41.65291,
+   "lon": -83.53782,
+   "name": "Toledo",
+   "order": 2,
+   "osm": {
+    "class": "boundary",
+    "id": 182514,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A northwest Ohio city near the Michigan line."
+  },
+  {
+   "area": "Indiana",
+   "detour_m": 27590,
+   "geocoded_as": "Elkhart County, Indiana, United States",
+   "lat": 41.60128,
+   "lon": -85.85906,
+   "name": "Elkhart",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 1802080,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A northern Indiana city on the toll road."
+  },
+  {
+   "area": "Indiana",
+   "detour_m": 10244,
+   "geocoded_as": "South Bend, Saint Joseph County, Indiana, United States",
+   "lat": 41.68338,
+   "lon": -86.25001,
+   "name": "South Bend",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 127646,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A northern Indiana city near Notre Dame."
+  },
+  {
+   "area": "Indiana",
+   "detour_m": 7166,
+   "geocoded_as": "Michigan City, LaPorte County, Indiana, United States",
+   "lat": 41.70754,
+   "lon": -86.89503,
+   "name": "Michigan City",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 127358,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A Lake Michigan town west of South Bend."
+  },
+  {
+   "area": "Indiana",
+   "detour_m": 952,
+   "geocoded_as": "Gary, Calumet Township, Lake County, Indiana, United States",
+   "lat": 41.6021,
+   "lon": -87.33706,
+   "name": "Gary",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 127298,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An Indiana city on the approach to Chicago."
+  }
+ ],
+ "suggested_page": "cleveland-to-chicago-road-trip",
+ "supporting_queries": [
+  "road trip from cleveland to chicago",
+  "places to stop between cleveland and chicago",
+  "where to stop between cleveland and chicago"
+ ],
+ "title": "Stops Between Cleveland and Chicago | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-02T00:00:24+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2027-01-02T00:00:27+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
