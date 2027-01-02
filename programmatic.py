@@ -135,6 +135,7 @@ _stamp_memo = {"dir": None, "sig": None, "value": None}
 def reset_data_caches():
     """Forget remembered stamps and loaded data, e.g. after editing data files in local dev or tests."""
     _stamp_memo.update(dir=None, sig=None, value=None)
+    _place_stamp_memo.update(dir=None, sig=None, value=None)
     _cache.update(stamp=None, pages=None)
     _place_cache.update(stamp=None, places=None, derived=None)
     _topup_cache.update(key=None, data=None, selected=None)
@@ -1308,9 +1309,25 @@ PLACE_MIN_NEARBY = 2
 PLACE_NEARBY_KM = 150.0
 PLACE_NEARBY_CAP = 6
 _place_cache = {"stamp": None, "places": None, "derived": None}
+# load_places() is called once per place while a hub decides which place pages to link.
+# Restatting every place file on each of those calls made destination hubs take seconds.
+_place_stamp_memo = {"dir": None, "sig": None, "value": None}
 
 
 def _place_stamp():
+    return _place_stamp_inner(force=_place_cache.get("places") is None)
+
+
+def _place_stamp_inner(force=False):
+    try:
+        dir_mtime = os.stat(PLACES_DIR).st_mtime_ns
+    except OSError:
+        dir_mtime = None
+    page_stamp = _stamp()
+    sig = (dir_mtime, page_stamp)
+    memo = _place_stamp_memo
+    if not force and memo["value"] is not None and memo["dir"] == PLACES_DIR and memo["sig"] == sig:
+        return memo["value"]
     parts = []
     if os.path.isdir(PLACES_DIR):
         for name in sorted(os.listdir(PLACES_DIR)):
@@ -1320,7 +1337,9 @@ def _place_stamp():
                 except OSError:
                     continue
                 parts.append((name, st.st_mtime_ns, st.st_size))
-    return (tuple(parts), _stamp())
+    value = (tuple(parts), page_stamp)
+    memo.update(dir=PLACES_DIR, sig=sig, value=value)
+    return value
 
 
 def load_places():

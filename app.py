@@ -6713,6 +6713,12 @@ def prepare_persistent_state():
 @asynccontextmanager
 async def _app_lifespan(_application):
     prepare_persistent_state()
+    # Destination hubs and country hubs ask for every place page. Build that index before the first request.
+    try:
+        programmatic.load_pages()
+        programmatic.places()
+    except Exception:
+        log.exception("Place index warm-up failed")
     # Related links: use the precomputed file, or build them off the request path if it is missing or stale.
     try:
         status = programmatic.start_related_warmup()
@@ -6728,7 +6734,27 @@ async def _app_lifespan(_application):
         )
     except Exception:  # never keep the app from starting
         log.exception("IndexNow programmatic check failed to start")
-    yield
+    warm_task = asyncio.create_task(_warm_curated_trips())
+    try:
+        yield
+    finally:
+        warm_task.cancel()
+
+
+async def _warm_curated_trips():
+    """Render curated trips in the background so the first visitor does not pay the cold lookup."""
+    for slug in curated_slugs():
+        curated = load_curated(slug)
+        if not curated:
+            continue
+        try:
+            # Cache-only: a background warm-up must not spend the geocoder or photo budget
+            # or pause lookups for the next visitor.
+            await render_curated(curated, slug, 0.0)
+        except asyncio.CancelledError:
+            raise
+        except Exception:
+            log.warning("curated trip warm-up failed for %s", slug, exc_info=True)
 
 
 app.router.lifespan_context = _app_lifespan
