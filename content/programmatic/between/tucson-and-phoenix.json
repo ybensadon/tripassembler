@@ -1,0 +1,383 @@
+{
+ "best_season": "October to April is mild. Summer is very hot, and monsoon storms can bring dust and flash floods.",
+ "country": "United States",
+ "country_codes": [
+  "us"
+ ],
+ "end": {
+  "country_code": "us",
+  "geocoded_as": "Phoenix, Maricopa County, Arizona, United States",
+  "label": "Phoenix",
+  "lat": 33.44844,
+  "lon": -112.07414,
+  "name": "Phoenix",
+  "osm": {
+   "id": 111257,
+   "type": "relation"
+  }
+ },
+ "faqs": [
+  {
+   "answer": "In order from Tucson, good stops are Marana, Picacho Peak, Eloy, Casa Grande, Chandler and Tempe. Marana comes first: a town northwest of Tucson on I-10.",
+   "question": "What are the best stops between Tucson and Phoenix?"
+  },
+  {
+   "answer": "The most direct road route is about 182 km (113 mi), roughly 2 h of driving without traffic or breaks. With every stop on this page it becomes about 203 km (126 mi) and 2 h 50 min of driving.",
+   "question": "How long is the drive from Tucson to Phoenix?"
+  },
+  {
+   "answer": "On this route, Eloy is the stop closest to halfway, about 92 km (57 mi) from Tucson by road.",
+   "question": "What is halfway between Tucson and Phoenix?"
+  },
+  {
+   "answer": "The route on this page runs Tucson, Marana, Picacho Peak, Eloy, Casa Grande, Chandler, Tempe, then Phoenix, about 203 km (126 mi) in total.",
+   "question": "What is the route from Tucson to Phoenix?"
+  },
+  {
+   "answer": "Marana: A town northwest of Tucson on I-10. Picacho Peak: A desert peak and state park beside I-10. Eloy: A farming town on I-10 between Tucson and Casa Grande.",
+   "question": "What is there to see between Tucson and Phoenix?"
+  },
+  {
+   "answer": "October to April is mild. Summer is very hot, and monsoon storms can bring dust and flash floods.",
+   "question": "When is the best time to drive from Tucson to Phoenix?"
+  }
+ ],
+ "h1": "Stops Between Tucson and Phoenix",
+ "intro": "Tucson to Phoenix follows I-10 across desert basins, with small towns and mountain views along the interstate.",
+ "kind": "between",
+ "meta_description": "Stops Between Tucson and Phoenix: Marana, Picacho Peak, Eloy and more. About 203 km with every stop, each leg mapped with drive times.",
+ "path": "/between/tucson-and-phoenix",
+ "plan": {
+  "interests": "Road trip with stops: Marana, Picacho Peak, Eloy, Casa Grande",
+  "origin": "Tucson",
+  "travel_mode": "drive",
+  "where": "Phoenix"
+ },
+ "primary_query": "stops between tucson and phoenix",
+ "query_source": "autocomplete",
+ "rejected_candidates": [],
+ "route": {
+  "direct_distance_m": 181695,
+  "direct_duration_s": 7322,
+  "distance_m": 202958,
+  "duration_s": 10287,
+  "geometry": [
+   [
+    -110.975,
+    32.2231
+   ],
+   [
+    -111.0518,
+    32.3232
+   ],
+   [
+    -111.1219,
+    32.3939
+   ],
+   [
+    -111.2162,
+    32.4623
+   ],
+   [
+    -111.2113,
+    32.4484
+   ],
+   [
+    -111.2162,
+    32.4623
+   ],
+   [
+    -111.2628,
+    32.496
+   ],
+   [
+    -111.3716,
+    32.6313
+   ],
+   [
+    -111.3929,
+    32.6481
+   ],
+   [
+    -111.4039,
+    32.6424
+   ],
+   [
+    -111.3929,
+    32.6481
+   ],
+   [
+    -111.4139,
+    32.6628
+   ],
+   [
+    -111.5121,
+    32.7233
+   ],
+   [
+    -111.5836,
+    32.7552
+   ],
+   [
+    -111.7099,
+    32.8333
+   ],
+   [
+    -111.7401,
+    32.8295
+   ],
+   [
+    -111.7402,
+    32.8669
+   ],
+   [
+    -111.7536,
+    32.8772
+   ],
+   [
+    -111.752,
+    33.0047
+   ],
+   [
+    -111.843,
+    33.1199
+   ],
+   [
+    -111.8414,
+    33.288
+   ],
+   [
+    -111.8931,
+    33.2939
+   ],
+   [
+    -111.8906,
+    33.3849
+   ],
+   [
+    -111.9264,
+    33.3863
+   ],
+   [
+    -111.9649,
+    33.3883
+   ],
+   [
+    -111.9747,
+    33.4103
+   ],
+   [
+    -112.0077,
+    33.4113
+   ],
+   [
+    -112.0276,
+    33.4262
+   ],
+   [
+    -112.0649,
+    33.4294
+   ],
+   [
+    -112.065,
+    33.4482
+   ],
+   [
+    -112.0741,
+    33.4482
+   ]
+  ],
+  "legs": [
+   {
+    "distance_m": 37884,
+    "duration_s": 1801,
+    "from": "Tucson",
+    "to": "Marana"
+   },
+   {
+    "distance_m": 30490,
+    "duration_s": 1556,
+    "from": "Marana",
+    "to": "Picacho Peak"
+   },
+   {
+    "distance_m": 23616,
+    "duration_s": 1182,
+    "from": "Picacho Peak",
+    "to": "Eloy"
+   },
+   {
+    "distance_m": 23792,
+    "duration_s": 1083,
+    "from": "Eloy",
+    "to": "Casa Grande"
+   },
+   {
+    "distance_m": 48980,
+    "duration_s": 2669,
+    "from": "Casa Grande",
+    "to": "Chandler"
+   },
+   {
+    "distance_m": 19416,
+    "duration_s": 978,
+    "from": "Chandler",
+    "to": "Tempe"
+   },
+   {
+    "distance_m": 18781,
+    "duration_s": 1020,
+    "from": "Tempe",
+    "to": "Phoenix"
+   }
+  ]
+ },
+ "selection_tier": "between",
+ "slug": "tucson-and-phoenix",
+ "source_hash": "73d549618a998911",
+ "start": {
+  "country_code": "us",
+  "geocoded_as": "Tucson, Pima County, Arizona, United States",
+  "label": "Tucson",
+  "lat": 32.22288,
+  "lon": -110.97485,
+  "name": "Tucson",
+  "osm": {
+   "id": 253824,
+   "type": "relation"
+  }
+ },
+ "stops": [
+  {
+   "area": "Arizona",
+   "detour_m": 4161,
+   "geocoded_as": "Marana, Pima County, Arizona, United States",
+   "lat": 32.44837,
+   "lon": -111.21147,
+   "name": "Marana",
+   "order": 1,
+   "osm": {
+    "class": "boundary",
+    "id": 110749,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A town northwest of Tucson on I-10."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 3730,
+   "geocoded_as": "Picacho Peak State Park, Pinal County, Arizona, United States",
+   "lat": 32.63928,
+   "lon": -111.40513,
+   "name": "Picacho Peak",
+   "order": 2,
+   "osm": {
+    "class": "leisure",
+    "id": 325284266,
+    "kind": "nature_reserve",
+    "type": "way"
+   },
+   "why": "A desert peak and state park beside I-10."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 0,
+   "geocoded_as": "Eloy, Pinal County, Arizona, United States",
+   "lat": 32.75552,
+   "lon": -111.5833,
+   "name": "Eloy",
+   "order": 3,
+   "osm": {
+    "class": "boundary",
+    "id": 110775,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A farming town on I-10 between Tucson and Casa Grande."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 4454,
+   "geocoded_as": "Casa Grande, Pinal County, Arizona, United States",
+   "lat": 32.87728,
+   "lon": -111.75368,
+   "name": "Casa Grande",
+   "order": 4,
+   "osm": {
+    "class": "boundary",
+    "id": 110768,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city at the I-10 and I-8 junction."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 8739,
+   "geocoded_as": "Chandler, Maricopa County, Arizona, United States",
+   "lat": 33.28799,
+   "lon": -111.84152,
+   "name": "Chandler",
+   "order": 5,
+   "osm": {
+    "class": "boundary",
+    "id": 110798,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "An East Valley city on the approach to Phoenix."
+  },
+  {
+   "area": "Arizona",
+   "detour_m": 7732,
+   "geocoded_as": "Tempe, Maricopa County, Arizona, United States",
+   "lat": 33.38632,
+   "lon": -111.92644,
+   "name": "Tempe",
+   "order": 6,
+   "osm": {
+    "class": "boundary",
+    "id": 110833,
+    "kind": "administrative",
+    "type": "relation"
+   },
+   "why": "A city on the south side of Phoenix, around Tempe Town Lake."
+  }
+ ],
+ "suggested_page": "tucson-to-phoenix-road-trip",
+ "supporting_queries": [
+  "scenic drive from tucson to phoenix",
+  "scenic route from tucson to phoenix",
+  "places to stop between tucson and phoenix"
+ ],
+ "title": "Stops Between Tucson and Phoenix | TripAssembler",
+ "verification": {
+  "checks": [
+   "endpoints and stops geocoded inside the route countries",
+   "result is a place, park or natural feature",
+   "result name matches the candidate",
+   "road detour via the stop at most 25% of the direct route or 40 km",
+   "every leg has a routed distance and duration"
+  ],
+  "geocoder": {
+   "endpoint": "https://nominatim.openstreetmap.org/search",
+   "fetched_at": "2027-01-02T00:04:03+00:00",
+   "license": "ODbL 1.0, © OpenStreetMap contributors",
+   "policy": "1 request per second, identifying User-Agent, results cached",
+   "provider": "OpenStreetMap Nominatim"
+  },
+  "min_stops": 4,
+  "reasons": [],
+  "router": {
+   "data": "© OpenStreetMap contributors",
+   "endpoint": "https://router.project-osrm.org/route/v1/driving/",
+   "fetched_at": "2027-01-02T00:04:07+00:00",
+   "note": "durations are routing estimates without traffic or breaks",
+   "profile": "driving",
+   "provider": "OSRM (Project OSRM demo server)"
+  },
+  "status": "verified",
+  "stop_count": 6
+ }
+}
