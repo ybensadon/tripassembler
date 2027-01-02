@@ -621,7 +621,7 @@ def photo_src(item, width=1200, height=None):
     """Hotlinked images.unsplash.com URL at a given crop."""
     if not item or not item.get("id"):
         return ""
-    url = f"https://images.unsplash.com/photo-{item['id']}?auto=format&fit=crop&q=75&w={int(width)}"
+    url = f"https://images.unsplash.com/photo-{item['id']}?fm=avif&fit=crop&q=65&w={int(width)}"
     if height:
         url += f"&h={int(height)}"
     return url

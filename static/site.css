@@ -14,8 +14,8 @@
   --ta-moss: #5E7A5A;
   --ta-card: 0 1px 2px rgba(28, 26, 23, .05), 0 8px 24px -12px rgba(28, 26, 23, .18);
   --ta-lift: 0 2px 4px rgba(28, 26, 23, .06), 0 18px 40px -16px rgba(28, 26, 23, .28);
-  --ta-display: Fraunces, Georgia, serif;
-  --ta-sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ta-display: Fraunces, "Fraunces Fallback", Georgia, serif;
+  --ta-sans: Inter, "Inter Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 /* ---------- Header ---------- */

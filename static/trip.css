@@ -12,14 +12,14 @@
   --night: #17212B;
   background: var(--paper);
   color: var(--ink);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: Inter, "Inter Fallback", system-ui, sans-serif;
   font-feature-settings: "ss01", "cv11";
 }
 .trip-page h1,
 .trip-page h2,
 .trip-page .glance-value,
 .trip-page .stop-copy h3 {
-  font-family: Fraunces, Georgia, serif;
+  font-family: Fraunces, "Fraunces Fallback", Georgia, serif;
   font-weight: 500;
   letter-spacing: -0.02em;
 }
@@ -208,7 +208,7 @@
 }
 /* Your trip is ready: shown once, right after /assemble. */
 .ready-panel { border: 1px solid var(--accent); background: var(--accent-soft); }
-.ready-panel .ready-title { font-family: Fraunces, Georgia, serif; font-size: 22px; font-weight: 600; margin: 0 0 6px; }
+.ready-panel .ready-title { font-family: Fraunces, "Fraunces Fallback", Georgia, serif; font-size: 22px; font-weight: 600; margin: 0 0 6px; }
 .ready-panel .ready-lede { margin: 0 0 14px; color: var(--ink-soft); }
 .ready-email { margin: 0 0 14px; }
 .ready-email > label:first-child { display: block; font-weight: 600; margin-bottom: 6px; }
@@ -400,7 +400,7 @@
   color: var(--ink);
   border: 2px solid #fff;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: Inter, "Inter Fallback", system-ui, sans-serif;
   font-size: 13px;
   font-weight: 650;
 }
@@ -445,7 +445,7 @@
 .stop-photo.no-photo .when-chip { background: #fff; }
 .photo-fallback {
   padding: 28px 18px 8px;
-  font-family: Fraunces, Georgia, serif;
+  font-family: Fraunces, "Fraunces Fallback", Georgia, serif;
   font-size: 22px;
   line-height: 1.2;
 }

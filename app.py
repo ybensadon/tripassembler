@@ -36,6 +36,7 @@ import trip_review
 import trip_form
 import flights
 import geo_block
+import page_perf
 
 app = FastAPI()
 
@@ -67,17 +68,7 @@ def ga_head_html():
     if not measurement_id:
         return ""
     safe = html.escape(measurement_id, quote=True)
-    return (
-        "<!-- Google tag (gtag.js) -->\n"
-        f'<script async src="https://www.googletagmanager.com/gtag/js?id={safe}"></script>\n'
-        "<script>\n"
-        "  window.dataLayer = window.dataLayer || [];\n"
-        "  function gtag(){dataLayer.push(arguments);}\n"
-        "  gtag('js', new Date());\n"
-        "\n"
-        f"  gtag('config', '{safe}');\n"
-        "</script>\n"
-    )
+    return page_perf.deferred_gtag_html(measurement_id)
 
 
 _ROBOTS_META_RE = re.compile(r"<meta\s+[^>]*name=[\"']robots[\"'][^>]*>", re.I)
@@ -156,6 +147,8 @@ async def _html_with_analytics(request, response):
         updated = updated.replace("</body>", _TRIP_READY_SNIPPET + "\n</body>", 1)
     if _has_page_param(request):
         updated = _html_noindex(updated)
+    if response.status_code == 200 or "</head>" in updated:
+        updated = page_perf.optimize_html(updated)
     if updated == text and not streamed:
         return response
     return _rebuild_html(response, updated.encode("utf-8"))
@@ -509,18 +502,12 @@ def _site_css_version():
 
 SITE_CSS_VERSION = _site_css_version()
 SITE_CSS_HREF = f"/site.css?v={SITE_CSS_VERSION}"
-FONTS_HTML = (
-    '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
-    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-    '<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;'
-    '0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" '
-    'rel="stylesheet">\n'
-)
+FONTS_HTML = page_perf.fonts_html()
 
 
 def site_head_html(fonts=True):
     """Fonts and the shared header/footer stylesheet, for any page's <head>."""
-    link = f'<link rel="stylesheet" href="{html.escape(SITE_CSS_HREF, quote=True)}">\n'
+    link = page_perf.stylesheet_tag(SITE_CSS_HREF)
     return (FONTS_HTML if fonts else "") + link
 
 
@@ -3807,7 +3794,12 @@ def site_header_html(home=False, active="", overlay=False):
 def _ensure_site_css(document):
     if "/site.css" in (document or "") or "</head>" not in (document or ""):
         return document
-    return document.replace("</head>", site_head_html(fonts="fonts.googleapis.com" not in document) + "</head>", 1)
+    has_fonts = (
+        "fonts.googleapis.com" in document
+        or "/fonts/fraunces-latin." in document
+        or "font-family:Fraunces" in document
+    )
+    return document.replace("</head>", site_head_html(fonts=not has_fonts) + "</head>", 1)
 
 
 def ensure_site_header(document):
@@ -4467,9 +4459,7 @@ def who_behind_html(heading="h2"):
     )
 
 
-FAVORITES_SCRIPT = (
-    '<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>'
-)
+FAVORITES_SCRIPT = page_perf.deferred_publisher_script()
 
 
 def site_footer_html():
@@ -4522,8 +4512,7 @@ def page_shell(title, body_html, head_extra="", script=""):
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
         + ICON_LINKS
         + "<title>" + esc(title) + "</title>\n"
-        + CRITICAL_CSS
-        + '\n<link rel="stylesheet" href="' + html.escape(STYLES_HREF, quote=True) + '">\n'
+        + page_perf.stylesheet_tag(STYLES_HREF)
         + site_head_html()
         + (head_extra or "")
         + "</head>\n<body>\n"
@@ -4555,8 +4544,7 @@ def site_shell(title, body_html, head_extra="", script="", active="", overlay=Fa
         + ICON_LINKS
         + "<title>" + esc(title) + "</title>\n"
         + robots_tag
-        + SITE_CRITICAL_CSS
-        + '\n<link rel="stylesheet" href="' + html.escape(STYLES_HREF, quote=True) + '">\n'
+        + page_perf.stylesheet_tag(STYLES_HREF)
         + site_head_html()
         + '<link rel="preconnect" href="https://images.unsplash.com">\n'
         + (head_extra or "")
@@ -4712,15 +4700,13 @@ PAGE_TEMPLATE = """
 <meta name="twitter:title" content="{title_tag}">
 <meta name="twitter:description" content="{meta_desc}">
 {social_extra}
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>body{{margin:0;background:#FBF8F3;color:#1C1A17;font-family:Inter,system-ui,sans-serif}}</style>
-<link rel="stylesheet" href="{styles_href}">
-<link rel="stylesheet" href="{site_css_href}">
-<link rel="stylesheet" href="{trip_css_href}">
-<link rel="preconnect" href="https://www.google.com">
-<link rel="preconnect" href="https://maps.gstatic.com" crossorigin>
+{font_head}
+<link rel="stylesheet" href="{styles_href}" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="{styles_href}"></noscript>
+<link rel="stylesheet" href="{site_css_href}" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="{site_css_href}"></noscript>
+<link rel="stylesheet" href="{trip_css_href}" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="{trip_css_href}"></noscript>
 <link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin>
 {map_head}
 <script type="application/ld+json">{json_ld}</script>
@@ -6021,6 +6007,7 @@ def build_trip_html(assembly, records, slug):
         meta_desc=esc(desc),
         page_url=esc(page_url),
         json_ld=json_ld,
+        font_head=page_perf.fonts_html().rstrip(),
         styles_href=html.escape(STYLES_HREF, quote=True),
         trip_css_href=html.escape(TRIP_CSS_HREF, quote=True),
         site_css_href=html.escape(SITE_CSS_HREF, quote=True),
@@ -7666,7 +7653,7 @@ def home_hubs():
 
 def _hero_srcset(item):
     return ", ".join(
-        f"{city_guides.photo_src(item, width)} {width}w" for width in (800, 1400, 2000)
+        f"{city_guides.photo_src(item, width)} {width}w" for width in (480, 640, 824, 1280, 1650, 2000)
     )
 
 
@@ -7685,7 +7672,7 @@ def home_hero_html():
         display, country = hubs[token]
         place = f"{display}, {country}" if country and country.casefold() != display.casefold() else display
         first = not slides
-        src = html.escape(city_guides.photo_src(item, 2000), quote=True)
+        src = html.escape(city_guides.photo_src(item, 824), quote=True)
         srcset = html.escape(_hero_srcset(item), quote=True)
         photo_alt = " ".join(str(item.get("alt") or "").split())
         if not photo_alt:
@@ -7700,10 +7687,13 @@ def home_hero_html():
         if first:
             img = (
                 f'<img src="{src}" srcset="{srcset}" sizes="100vw" alt="{alt}" '
-                'fetchpriority="high" decoding="async">'
+                'width="1600" height="1067" fetchpriority="high" decoding="async">'
             )
         else:
-            img = f'<img data-src="{src}" data-srcset="{srcset}" sizes="100vw" alt="{alt}" decoding="async">'
+            img = (
+                f'<img data-src="{src}" data-srcset="{srcset}" sizes="100vw" alt="{alt}" '
+                'width="1600" height="1067" decoding="async">'
+            )
         state = ' class="hp-slide is-on"' if first else ' class="hp-slide" aria-hidden="true"'
         trip_photos.track_display(item)
         who = html.escape(city_guides.photographer_url(item), quote=True)
@@ -7830,8 +7820,19 @@ def photo_img_html(item, width, height, alt, eager=False, css=""):
     src = city_guides.photo_src(item, width, height)
     loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
     klass = f' class="{css}"' if css else ""
+    srcset = ""
+    sizes = ""
+    if int(width) > 200:
+        widths = (400, 640, 800) if int(width) <= 900 else (480, 640, 824, 1280, 1650, 2000)
+        srcset_value = page_perf.unsplash_srcset(src, widths, height=height, base_width=width)
+        if srcset_value:
+            srcset = f' srcset="{html.escape(srcset_value, quote=True)}"'
+            sizes_value = "100vw" if int(width) > 900 else "(max-width: 767px) 92vw, 400px"
+            sizes = f' sizes="{sizes_value}"'
+            if eager and int(width) >= 1400:
+                src = page_perf.unsplash_url(src, 824, max(1, round(int(height) * 824 / int(width))) if height else None)
     return (
-        f'<img src="{html.escape(src, quote=True)}" alt="{esc(alt or item.get("alt") or "")}" '
+        f'<img src="{html.escape(src, quote=True)}"{srcset}{sizes} alt="{esc(alt or item.get("alt") or "")}" '
         f'width="{int(width)}" height="{int(height)}" {loading} decoding="async"{klass}>'
     )
 
@@ -9391,6 +9392,20 @@ async def site_css(v: str = ""):
     return FileResponse(SITE_CSS_PATH, media_type="text/css", headers={"Cache-Control": cache})
 
 
+@app.get("/fonts/{filename}")
+async def font_file(filename: str):
+    if filename not in page_perf.FONT_FILES:
+        return HTMLResponse(render_simple("Page not found", "That file is not here."), status_code=404)
+    path = page_perf.font_path(filename)
+    if not os.path.isfile(path):
+        return HTMLResponse(render_simple("Page not found", "That file is not here."), status_code=404)
+    return FileResponse(
+        path,
+        media_type="font/woff2",
+        headers={"Cache-Control": "public, max-age=31536000, immutable"},
+    )
+
+
 @app.get("/trip.css")
 async def trip_css(v: str = ""):
     if not os.path.isfile(TRIP_CSS_PATH):
@@ -9844,14 +9859,27 @@ PG_MAP_SCRIPT = r"""<script id="pg-map-script">
     script.onload = draw;
     document.head.appendChild(script);
   }
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
-      if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); }
-    }, { rootMargin: "240px" });
-    io.observe(el);
-  } else {
-    load();
+  function arm() {
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); }
+      }, { rootMargin: "240px" });
+      io.observe(el);
+    } else {
+      load();
+    }
   }
+  function startWhenIdle() {
+    var hero = document.querySelector('img[fetchpriority="high"]');
+    function go() {
+      if ("requestIdleCallback" in window) requestIdleCallback(arm, { timeout: 2000 });
+      else setTimeout(arm, 1);
+    }
+    if (hero && !hero.complete) hero.addEventListener("load", go, { once: true });
+    else go();
+  }
+  if (document.readyState === "complete") startWhenIdle();
+  else window.addEventListener("load", startWhenIdle);
 })();
 </script>"""
 
@@ -11313,12 +11341,20 @@ def ensure_lazy_map(document):
         return document
     document = _MAPLIBRE_LINK_RE.sub("", document)
     document = _MAPLIBRE_SRC_RE.sub("", document)
-    if 'id="trip-map-loader"' not in document:
-        injection = trip_view._MAP_SCRIPT + trip_view._MAP_LOADER + "\n"
-        if "</body>" in document:
-            document = document.replace("</body>", injection + "</body>", 1)
-        else:
-            document += injection
+    loader = trip_view._MAP_SCRIPT + trip_view._MAP_LOADER + "\n"
+    if 'id="trip-map-loader"' in document:
+        document = re.sub(
+            r'<script id="trip-map-loader">.*?</script>\s*',
+            trip_view._MAP_LOADER.strip() + "\n",
+            document,
+            count=1,
+            flags=re.S,
+        )
+        return document
+    if "</body>" in document:
+        document = document.replace("</body>", loader + "</body>", 1)
+    else:
+        document += loader
     return document
 
 
@@ -11535,7 +11571,12 @@ def fix_stored_route_map(document):
 
 def rewrite_stored_redirects(document):
     """Point stored-page hrefs at the current slug so a retired URL is not linked."""
-    if not document or 'href="/pages/' not in document:
+    if not document or (
+        'href="/pages/' not in document
+        and 'href="/trip/' not in document
+        and 'href="/trips/' not in document
+        and 'href="/page/' not in document
+    ):
         return document
 
     def replacer(match):
@@ -11545,7 +11586,17 @@ def rewrite_stored_redirects(document):
             return f'href="/pages/{target}.html"'
         return match.group(0)
 
-    return re.sub(r'href="/pages/([a-z0-9-]+)\.html"', replacer, document)
+    document = re.sub(r'href="/pages/([a-z0-9-]+)\.html"', replacer, document)
+
+    def trip_replacer(match):
+        slug = match.group(2)
+        target = follow_redirect(slug) or slug
+        if live_page(target) or curated_or_disk(target) or legacy_page(target):
+            return f'href="/pages/{target}.html"'
+        return match.group(0)
+
+    document = re.sub(r'href="/(trip|trips|page)/([a-z0-9-]+)(?:\.html)?"', trip_replacer, document)
+    return re.sub(r'href="/pages/([a-z0-9-]+)"', replacer, document)
 
 
 def finish_served_page(slug, document):
